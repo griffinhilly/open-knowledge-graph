@@ -23,7 +23,7 @@ status: validated
 Some materials let heat or electricity pass through them easily — these are called conductors. Metals like copper, iron, and aluminum are excellent conductors of both heat and electricity. Other materials block heat or electricity — these are called insulators. Wood, rubber, plastic, and fabric are good insulators. This is why pots have metal bottoms (to conduct heat from the stove) but plastic or wooden handles (to insulate your hand from the heat).
 
 ## How It's Best Learned
-Place metal, wooden, and plastic spoons in a cup of hot water. After a few minutes, touch the tops — the metal spoon feels hot, the others do not. For electricity, use a simple battery-and-bulb circuit and test whether the bulb lights when different materials are placed in the circuit (test a coin, a rubber band, a paper clip, a pencil eraser, and aluminum foil).
+For heat, put a metal, a wooden and a plastic spoon in cold water with ice cubes for five minutes, then touch the dry tops: the metal one feels cold first. For electricity, use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder. Never button, lithium, rechargeable, 9 volt or car batteries. The bulb is always in the loop; never a wire or foil from end to end. A grown-up is beside the child and stays; the grown-up builds it and puts the battery in last. Wire or battery warm: the child lets go and steps back; the grown-up opens the loop at a cool, coated part and leaves a hot battery alone until it is cold. Nothing goes near an outlet. Test a paper clip, rubber band, eraser and wood only in the gap of the loop with the bulb. No loose foil, no coin.
 
 ## Common Misconceptions
 - Thinking all metals conduct only electricity but not heat (metals conduct both).
@@ -57,7 +57,7 @@ Place metal, wooden, and plastic spoons in a cup of hot water. After a few minut
 
 ## Explainer
 
-On a cold morning, touch a metal railing and then touch a wooden fence post. The metal feels freezing cold, while the wood feels merely cool. But here is a fact that might surprise you: they are both exactly the same temperature. The difference is not temperature — it is **conductivity**, a property that describes how easily heat or electricity moves through a material.
+On a cold morning, touch a metal railing and then touch a wooden fence post. (Below freezing, never touch metal with a wet hand or the tongue: skin sticks.) The metal feels freezing cold, while the wood feels merely cool. But here is a fact that might surprise you: they are both exactly the same temperature. The difference is not temperature — it is **conductivity**, a property that describes how easily heat or electricity moves through a material.
 
 **Conductors** are materials that let heat or electricity pass through them quickly. Most metals — copper, aluminum, iron, steel, gold — are excellent conductors of both heat and electricity. That metal railing feels cold because it conducts heat away from your warm hand very fast. Your hand loses warmth rapidly, which your brain interprets as "cold." The wood does not pull heat away nearly as fast, so your hand stays warm and the wood feels less cold.
 
@@ -67,4 +67,4 @@ This difference between conductors and insulators is the reason many everyday ob
 
 Here is an important point: conductors do not create heat or electricity. They just allow it to pass through. And insulators do not destroy heat — they just slow it down. A thermos keeps your hot chocolate warm by using insulating materials (including a vacuum, which is the best insulator of all) to slow the heat from escaping. Eventually the drink does cool down, because no insulator is perfect — but it takes much longer than it would in a regular cup.
 
-Understanding conductors and insulators keeps you safe and helps you make smart choices. Never touch an electrical wire with wet hands (water is a fair conductor and could let electricity flow through you). Use oven mitts (insulators) when grabbing hot dishes. And now you know why that metal bench at the bus stop feels so much colder than the wooden one next to it — even though they are the exact same temperature.
+Understanding conductors and insulators keeps you safe and helps you make smart choices. Never touch a bare or broken wire, with wet or dry hands; tell a grown-up. Nothing wet near an outlet. Grown-ups use dry oven mitts for hot dishes; you keep away from them. And now you know why that metal bench at the bus stop feels so much colder than the wooden one next to it — even though they are the exact same temperature.

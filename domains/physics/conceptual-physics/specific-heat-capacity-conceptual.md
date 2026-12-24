@@ -28,7 +28,7 @@ status: validated
 Specific heat capacity is the amount of heat energy needed to raise the temperature of 1 kilogram of a substance by 1 degree Celsius. Different materials have different specific heats: water has a very high specific heat (4,186 J/kg·°C), meaning it takes a lot of energy to heat up and releases a lot of energy when cooling down. Metals have low specific heats, so they heat up and cool down quickly. Specific heat explains why coastal climates are milder than inland climates.
 
 ## How It's Best Learned
-Heat equal masses of water and cooking oil with the same heat source and measure the temperature rise — the oil heats up much faster because it has a lower specific heat. Compare how quickly a metal pan and a wooden spoon heat up when placed in the same oven. Discuss why swimming pools stay warm in the evening after the air has cooled.
+Take two open plastic cups, one with dry sand, one with the same mass of water, put both in the sun for 30 minutes with a thermometer (not mercury) in each: the sand warms more. Then in the shade: which cools faster? No heating of oil, no oven, no stove: hot oil burns skin badly and can catch fire. For oil and metal, compare the numbers in a table. Discuss why swimming pools stay warm in the evening after the air has cooled.
 
 ## Common Misconceptions
 - All materials heat up at the same rate when given the same energy. (Different materials have different specific heats — metal heats up faster than water for the same energy input.)
@@ -57,11 +57,11 @@ Heat equal masses of water and cooking oil with the same heat source and measure
 ```
 
 ## Explainer
-Have you ever noticed how a metal slide at a playground gets scorching hot on a summer day while the nearby lake stays cool? Both receive the same sunlight, so why the huge difference in temperature? The answer is **specific heat capacity** — a property that describes how much energy a material needs to change its temperature.
+Have you ever noticed how a metal slide at a playground gets scorching hot on a summer day while the nearby lake stays cool? (Such a slide can burn skin; an adult checks it, a child does not test it by touch.) Both receive the same sunlight, so why the huge difference in temperature? The answer is **specific heat capacity** — a property that describes how much energy a material needs to change its temperature.
 
 **Specific heat capacity** (often just called "specific heat") is defined as the amount of heat energy required to raise the temperature of **1 kilogram** of a substance by **1 degree Celsius**. Its symbol is c, and its units are J/(kg·°C). Water has a specific heat of about **4,186 J/(kg·°C)**, which is remarkably high. Copper's specific heat is only about **385 J/(kg·°C)** — roughly 11 times lower. This means heating 1 kg of copper by 1°C takes about 11 times less energy than heating 1 kg of water by the same amount.
 
-This is why metals feel like they heat up and cool down so quickly. When you put a metal pan on a hot stove, its low specific heat means a small amount of heat energy produces a large temperature increase. Water, by contrast, absorbs enormous amounts of heat with modest temperature changes. This is why water is used as a coolant in car engines and power plants — it can absorb a lot of heat without getting dangerously hot.
+This is why metals feel like they heat up and cool down so quickly. When you put a metal pan on a hot stove, its low specific heat means a small amount of heat energy produces a large temperature increase. Water, by contrast, absorbs enormous amounts of heat with modest temperature changes. This is why water is used as a coolant in car engines and power plants — it can absorb a lot of heat while its temperature rises only slowly. (Hot water and steam still burn.)
 
 Water's high specific heat has a profound impact on **climate**. Coastal cities experience milder temperatures than inland cities at the same latitude. During summer, the ocean absorbs vast amounts of solar energy without heating up much, keeping nearby land cooler. During winter, the ocean releases that stored energy slowly, keeping coastal areas warmer. San Francisco and Wichita are at similar latitudes, but San Francisco has a much narrower temperature range between summer and winter thanks to the Pacific Ocean's moderating effect.
 

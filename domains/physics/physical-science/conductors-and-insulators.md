@@ -21,7 +21,9 @@ status: validated
 A conductor is a material that lets electricity flow through it easily. Most metals — like copper, aluminum, and iron — are good conductors, which is why wires are made of metal. An insulator is a material that does not let electricity flow easily. Rubber, plastic, glass, and wood are common insulators. Wires are coated in plastic insulation to keep electricity safely inside and prevent shocks.
 
 ## How It's Best Learned
-Set up a simple circuit with a gap. Have students test whether different objects (a coin, a pencil, a rubber band, a paper clip, a piece of wood) complete the circuit and light the bulb. Sort materials into conductors and insulators based on the results.
+Sort pictures or things on the table (spoon, paper clip, rubber band, wooden block, plastic lid) into "conducts" and "does not"; then check with a video of a tester.
+
+With a circuit: Only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder. Never button, lithium, rechargeable, 9 volt or car batteries. The bulb is always in the loop; never a wire or foil from end to end. A grown-up is beside the child and stays; the grown-up builds it and puts the battery in last. Wire or battery warm: the child lets go, steps back and calls. The grown-up takes the battery out once it is cool and does not use it again. Smoke: everyone out, 911 from outside. Nothing goes near an outlet. The thing to test goes only into the gap of the loop with the bulb. Never test the outlet, a cord, a plug or water.
 
 ## Common Misconceptions
 - All metals are perfect conductors. (All metals conduct, but some are much better than others. Copper and silver are excellent; iron is less so.)
@@ -41,7 +43,7 @@ Set up a simple circuit with a gap. Have students test whether different objects
 - question: "Rubber is a good insulator."
   type: true-false
   answer: true
-  explanation: "Rubber does not let electricity flow through it easily, which is why it is used to coat wires and make protective gloves for electricians."
+  explanation: "Rubber does not let electricity flow through it easily, which is why it is used to coat wires and to make the special tested gloves of electricians. Kitchen or garden gloves protect nobody from a shock."
 
 - question: "What is the purpose of the plastic coating around electrical wires?"
   type: short-answer
@@ -50,7 +52,7 @@ Set up a simple circuit with a gap. Have students test whether different objects
 ```
 
 ## Explainer
-If you look at an electrical cord, you will see a colorful plastic coating on the outside. Peel that back (carefully, and only when it is unplugged!) and you will find shiny metal wire inside. There are two different materials doing two different jobs. The metal wire is a **conductor** — it lets electricity flow through it easily. The plastic coating is an **insulator** — it blocks electricity from escaping.
+If you look at an electrical cord, you will see a colorful plastic coating on the outside. Under it, where you cannot see it, is shiny metal wire (look at a drawing of a cut cable). Never peel, cut or bend open a cord, plugged in or not. If you see metal through the coating: do not touch it, tell a grown-up. There are two different materials doing two different jobs. The metal wire is a **conductor** — it lets electricity flow through it easily. The plastic coating is an **insulator** — it blocks electricity from escaping.
 
 **Conductors** work well because their atoms have electrons that are free to move. In metals like copper, silver, and aluminum, some electrons are loosely held and can drift from atom to atom when a battery or other source pushes them. Copper is the most common conductor in wiring because it conducts electricity very well and is relatively affordable. Silver actually conducts slightly better, but it costs much more, so it is only used in special applications.
 

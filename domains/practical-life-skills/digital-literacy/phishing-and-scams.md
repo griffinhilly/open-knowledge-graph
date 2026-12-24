@@ -24,61 +24,80 @@ status: validated
 # Phishing and Online Scams
 
 ## Core Idea
-Phishing is a social engineering attack where an attacker impersonates a trusted entity — a bank, employer, or government agency — to trick you into revealing credentials, clicking malware links, or transferring money. Attacks arrive via email, text (smishing), phone (vishing), and social media. The tell-tale signs are urgency, mismatched URLs, spelling errors, and requests for sensitive information that legitimate organizations never make.
+A scam is a trick to get money, passwords, pictures or facts out of you. Phishing is a scam by message: somebody pretends to be a bank, a school or a friend. It comes by email, text, call, game chat or social media. It pulls at a feeling: a gift, fear, trust, or a secret to keep. It can look perfect, so check by a way of your own, and tell a grown-up.
 
 ## How It's Best Learned
-Walk through real phishing email examples and identify the specific red flags in each. Practice hovering over links to inspect the real URL before clicking.
+1. Somebody reads you a made-up message. Raise your hand at the word where it pulls at you.
+2. Name the pull: gift, fear, false friend, or silence.
+3. How could you check without answering and without its link? Call the number you always use, or ask the person face to face.
+4. Mix in ordinary messages, because not every message is a trap.
+5. Make a family rule: if a message wants something quickly, we stop and show it to each other.
+6. Practice telling: I pressed something, can you help me?
+
+Use only made-up messages on paper. A real one is shown to a grown-up, not opened. If you clicked, typed, paid or sent something, tell a grown-up you trust at once. It is not your fault and you are not in trouble. If the first one does not help, tell another. If you are stuck, ask: what do I feel right now, and who wants me to feel it?
 
 ## Common Misconceptions
-- Phishing can target anyone, not just the technologically naive — highly convincing spear-phishing targets executives and professionals.
-- A familiar-looking email address does not mean the sender is legitimate; display names are trivially spoofed.
-- Banks and government agencies will never ask for your password or full Social Security number via email.
+- You think only stupid people are fooled. Scams work with feelings, and everybody has them.
+- You see no spelling mistakes and the right logo, so you think it is real. Both are easy to copy.
+- It comes from the account of your friend, so you trust it. Accounts can be taken over.
+- You just ask back whether it is real. They will say yes.
+- You pressed it, so you think you must keep quiet now. Telling at once is what helps most.
+- You promised to keep a secret. A secret that keeps you away from the people who look after you may always be told. Tell a grown-up you trust, and another one if nobody listens.
 
 ## Questions
 
 ```yaml
-- question: "You receive an email that appears to come from your bank's official address, saying 'Your account will be suspended in 24 hours — click here immediately to verify your identity.' What is the best first response?"
+- question: "A message says: hi, it is Grandpa, this is my new number, please send money today. How do you find out?"
   type: multiple-choice
   options:
-    - "Click the link immediately — it came from the bank's official email address, so it must be legitimate"
-    - "Reply to the email asking for more details before deciding"
-    - "Do not click; hover over the link to inspect the actual destination URL, then call the bank directly using a number from their official website — not one in the email"
-    - "Ignore it entirely — banks never send urgent emails"
+    - "Write back and ask whether it is really Grandpa"
+    - "Ask the new number for the birthday of Grandpa"
+    - "With a grown-up, call his old number"
+    - "Send a little money first and see what happens"
   answer: 2
-  explanation: "This message uses two classic phishing tactics: a spoofed sender identity and urgency ('24 hours'). Display names and even sender addresses can be faked. The correct defense is to not click any links, inspect the actual URL by hovering, and verify through a separate trusted channel (calling the bank's official number). Option A is the trap the attackers designed; option D is too dismissive since some urgent bank communications are legitimate."
+  explanation: "Whoever wrote can answer anything. The old number is one you know."
 
-- question: "A professional receives an email that correctly references their employer, their current project, and their manager's name, then urgently asks them to wire money. Why is this more dangerous than a generic phishing email?"
+- question: "A message knows your first name and the name of your school. What does that show?"
   type: multiple-choice
   options:
-    - "It isn't — generic phishing is more dangerous because it reaches millions of people at once"
-    - "Because it uses personal information to seem credible, making the psychological pressure to comply much harder to resist and the red flags much harder to spot"
-    - "Because it arrived by email rather than text, which is a more trusted channel"
-    - "Because it mentions money, which triggers security filters"
-  answer: 1
-  explanation: "This is a spear-phishing attack — targeted at a specific individual using harvested personal data. The personal details defeat the 'I'd recognize a scam' confidence, because the email seems to come from someone who already knows you. The urgency further suppresses skepticism. This is why 'I'm too smart to fall for phishing' is a dangerous belief — the most convincing attacks are designed to fool exactly that person."
+    - "Nothing; such facts can be found or bought"
+    - "That it comes from your school"
+    - "That the writer is a friend of the family"
+    - "That you must answer it before the end of the day"
+  answer: 0
+  explanation: "A trick with facts about you is harder to notice. Show it to a grown-up."
 
-- question: "Phishing emails are easy to spot because they always contain obvious spelling errors and come from clearly suspicious email addresses."
+- question: "A message without spelling mistakes and with the right logo is safe."
   type: true-false
   answer: false
-  explanation: "This describes generic, mass-sent phishing — but sophisticated attacks, especially spear-phishing targeted at specific individuals, may have flawless grammar, no spelling errors, and spoofed sender addresses that look identical to legitimate ones. Relying on spelling errors as your filter will cause you to miss the most dangerous attacks."
+  explanation: "Both are easy to copy. Look at what it wants, and check in your own way."
 
-- question: "The urgency tactics in phishing messages — such as 'your account will be locked in 24 hours' — are deliberately designed to suppress your skepticism and push you into acting without careful thought."
+- question: "Hurry in a message is a reason to slow down."
   type: true-false
   answer: true
-  explanation: "Urgency is the most powerful psychological lever in social engineering. When people feel rushed or threatened, they bypass careful evaluation and focus on taking the prescribed action. Phishers engineer this state intentionally. Recognizing urgency as a manipulation tactic — and treating it as a reason to slow down rather than speed up — is one of the most important defensive habits."
+  explanation: "Hurry is used so that you do not think or ask. An honest person can wait until you have asked somebody."
 
-- question: "Why does phishing work on intelligent, tech-savvy people, not just those who are new to technology? What does this tell you about the right defense strategy?"
+- question: "Lee pressed a link and typed the family password. Then Lee saw that the page was false. What should Lee do, and why?"
   type: short-answer
-  answer: "Phishing exploits human psychology — trust, urgency, fear — not technical ignorance. Even experts can be rushed or deceived by a well-crafted, personalized message that looks exactly like a communication they would normally receive. The right defense is behavioral, not just technical: slow down when you feel pressured, verify through a separate trusted channel (call the institution directly using a number you find independently), and remember that any legitimate organization will wait for you to verify before taking action."
-  explanation: "The common assumption that 'smart people don't fall for scams' is exactly the confidence phishers count on. Spear-phishing attacks are designed with research — they reference real people, real projects, real relationships. No amount of general intelligence fully protects against a message specifically crafted to seem legitimate to you. The defense must be habitual and procedural, not IQ-dependent."
+  answer: "Tell a grown-up right now. The sooner the password is changed on the real site, and everywhere else it was used, the less can happen."
+  explanation: "Lee is not in trouble. The one who made the page did wrong."
 ```
 
 ## Explainer
 
-Phishing works because it exploits trust, not technical ignorance. You already know from internet safety basics that not every website or email is what it claims to be. Phishing is the systematic exploitation of that gap — attackers craft messages that look exactly like ones from your bank, your employer, or a government agency, then use psychological pressure to make you act before you think. The attack doesn't need to bypass your antivirus; it needs to bypass you.
+A **scam** pulls at a feeling so that you act before you think. Here are four pulls:
 
-The core mechanism is **social engineering**: manipulating human behavior rather than breaking technical systems. The most effective phishing messages share a common structure — they establish a credible sender identity, create urgency or fear ("Your account will be suspended in 24 hours"), and offer a clear action that feels safe but isn't (clicking a link that leads to a fake login page). Each element is designed to suppress your skepticism. Urgency is the most powerful lever: when you feel rushed, you're less likely to pause and inspect the details.
+- A gift, such as: you won a bicycle, just pay for sending it.
+- Fear, such as: your account closes tonight.
+- A false friend, such as: hi, it is Grandpa, new number.
+- Silence, such as: do not tell your parents.
 
-The technical tells are learnable with practice. **URL inspection** is your most reliable tool: hover over any link before clicking and read the actual destination, not the display text. Phishers use tricks like `paypal.com.attacker.net` (where `attacker.net` is the actual domain), character substitutions like `paypa1.com`, or long URLs designed to bury the real domain at the end. **Email headers** can reveal spoofed senders — a message may display as "Bank of America Support" but originate from `support@totally-not-bank.ru`. And while spelling errors are a classic tell, sophisticated spear-phishing attacks — those targeted at specific individuals using personal information — may have none.
+Silence is the most important one. Whoever wants you to hide something from the people who look after you is not on your side.
 
-**Spear-phishing** represents the evolution beyond mass phishing. Where a generic phishing email goes to millions of people hoping a few will bite, spear-phishing is tailored to you: it may reference your employer, your recent purchase, or your colleague's name (harvested from LinkedIn or a data breach). This is why the "I'd recognize a scam" confidence is dangerous — the most convincing attacks are designed for you specifically. The defense is behavioral: slow down, verify through a separate channel (call the bank directly using a number from their official website, not one in the email), and remember that any legitimate organization will wait for you to verify before taking action.
+A message can look and sound right, and a voice can be copied too. So stop and do not answer. Do not use its link or number. Take your own way: the number you always use, or the person face to face. Show it to a grown-up. Nobody honest asks for a password, a code, gift cards or silence.
+
+If you clicked, typed, paid or sent something, tell a grown-up you trust at once. It is not your fault and you are not in trouble. If the first one does not help, tell another.
+
+Then a grown-up acts at once: changes the password, or calls the bank or card company with the number on the card. Keep a gift card and its receipt. In the US, a grown-up reports it at ReportFraud.ftc.gov. Somebody asks for a fee to get lost money back? That is a scam too.
+
+Does a message frighten you, or does somebody want you to hide something? Send nothing, pay nothing and do not answer. Erase nothing. Show it to a grown-up you trust now, and to another one if nobody listens. If you are in danger now, call 911, or your own emergency number outside the US. You are not in trouble, and telling later still helps.

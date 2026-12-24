@@ -23,7 +23,7 @@ status: validated
 Burning is a chemical change where a material reacts with oxygen and releases heat and light. A candle flame, a campfire, and a gas stove all involve burning. For something to burn, three things must be present: fuel (something to burn), oxygen (from the air), and heat (to start the reaction). Take away any one of these three, and the fire goes out. Burning creates new substances — like ash, carbon dioxide gas, and water vapor — that are completely different from the original fuel.
 
 ## How It's Best Learned
-Show a candle burning under a glass jar — when the oxygen runs out, the flame dies, proving fire needs oxygen. Discuss the "fire triangle" (fuel, oxygen, heat) using diagrams. Compare the properties of a match before and after it burns — the charred matchstick is a different substance from the original wood.
+Cut the fire triangle out of paper in three pieces (fuel, oxygen, heat); take one piece away and say why the fire stops. Watch a video of a candle under a jar and of a match before and after burning; draw both and name the new substances. No candle, match or lighter in the lesson. A child who finds matches or a lighter leaves them and tells a grown-up.
 
 ## Common Misconceptions
 - Thinking fire "eats" or destroys matter rather than changing it into new substances (ash, gases).
@@ -38,11 +38,11 @@ Show a candle burning under a glass jar — when the oxygen runs out, the flame 
   type: multiple-choice
   options:
     - "The candle got too hot and melted completely"
-    - "The candle used up all the oxygen inside the jar, so burning could not continue"
+    - "The flame used up too much oxygen to keep burning"
     - "The glass blocked the light from reaching the flame"
     - "The jar trapped too much smoke, which put the fire out"
   answer: 1
-  explanation: "Burning requires oxygen. Inside the sealed jar, the flame used up the available oxygen. Once the oxygen was gone, the burning reaction could not continue, and the flame went out. This demonstrates one side of the fire triangle — remove the oxygen and the fire stops."
+  explanation: "Burning requires oxygen. Inside the sealed jar the flame used up oxygen until too little was left, and it went out. This demonstrates one side of the fire triangle — remove the oxygen and the fire stops."
 
 - question: "When wood burns, the matter in the wood is substantially destroyed."
   type: true-false
@@ -52,7 +52,7 @@ Show a candle burning under a glass jar — when the oxygen runs out, the flame 
 - question: "What three things are needed for fire to exist?"
   type: short-answer
   answer: "Fuel (something to burn, like wood or paper), oxygen (from the air), and heat (enough to start the reaction). These three are called the fire triangle."
-  explanation: "The fire triangle explains both how fires start and how they can be stopped. Remove the fuel (clear the area), remove the oxygen (smother with a blanket or use a fire extinguisher), or remove the heat (spray with water) — take away any one of the three and the fire goes out."
+  explanation: "The fire triangle explains both how fires start and how they can be stopped. Take away fuel, oxygen or heat, and the fire goes out. Firefighters use this. A child near a fire that should not be there: get out, shout, stay out, call 911 from outside. Children do not put out fires."
 ```
 
 ## Explainer
@@ -65,4 +65,4 @@ When something burns, it does not just vanish. The fuel transforms into **new su
 
 The heat and light a fire produces come from the chemical reaction itself. When the fuel's particles rearrange and combine with oxygen, energy is released. This is why campfires are warm and candles glow. The energy was stored inside the fuel all along — burning is just the process that releases it. This is also why food gives you energy: your body "burns" food in a slow, controlled chemical reaction that releases the stored energy without actual flames.
 
-Understanding the fire triangle also explains how to **put out a fire**. Dump water on it — the water absorbs heat and removes the heat side of the triangle. Smother it with a blanket — the blanket blocks oxygen. Clear away the firewood — you remove the fuel. Firefighters use all three strategies depending on the situation. Science is not just about understanding the world — it is about knowing what to do with that understanding.
+The fire triangle also explains how firefighters **put out a fire**: water takes away heat, foam or a cover keeps oxygen out, clearing the wood takes away fuel. They pick the right way for each fire: water on burning oil throws the fire around. Are you near a fire that should not be there? Get out, shout, stay out, call 911 from outside. Children do not put out fires. Science is not just about understanding the world — it is about knowing what to do with that understanding.

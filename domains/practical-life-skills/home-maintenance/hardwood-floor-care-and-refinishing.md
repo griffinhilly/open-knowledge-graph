@@ -20,10 +20,10 @@ status: validated
 # Hardwood Floor Care and Refinishing
 
 ## Core Idea
-Hardwood floors require regular maintenance (sweeping, appropriate cleaning) and periodic refinishing to maintain beauty and durability. Refinishing involves sanding to remove old finish and stain, then applying new protective coatings. This labor-intensive project protects the investment and restores appearance.
+Hardwood floors require regular maintenance (sweeping, appropriate cleaning) and periodic refinishing to maintain beauty and durability. Refinishing involves sanding to remove old finish and stain, then applying new protective coatings. This labor-intensive project protects the investment and restores appearance. Refinishing is mostly a job for a flooring professional: the machine is heavy, the dust may hold lead and the vapor can burn.
 
 ## How It's Best Learned
-Watch professional demonstration; start with small areas for practice if attempting DIY refinishing to understand sanding technique and dust management.
+Do the water-drop test in three places (worn path, corner, under a table), write down what happens within a minute, and wipe the drops up. Sweep, then clean one square with a barely damp cloth. Look at a video of a professional who sands a floor and list the protection they use. No practice sanding at home by a learner.
 
 ## Common Misconceptions
 - 'Water is safe for hardwood floor cleaning' (excess water causes swelling; damp-mop only).
@@ -42,7 +42,7 @@ Watch professional demonstration; start with small areas for practice if attempt
   answer: 2
   explanation: "The water-bead test reveals finish failure before visible wear appears. The protective finish — not the wood — is what repels water. Once the finish wears through in high-traffic areas, moisture contacts raw wood directly even if the wood itself looks undamaged. Waiting until scratches appear means allowing preventable moisture damage. Option D would actually make things worse — wet-mopping a floor with compromised finish drives moisture into the wood."
 
-- question: "A first-time refinisher stops the drum sander to check their progress but leaves the spinning drum in contact with the floor for a few seconds. What is the likely result?"
+- question: "A trained floor sander stops the machine to check the progress but leaves the spinning drum in contact with the floor for a few seconds. What is the likely result?"
   type: multiple-choice
   options:
     - "The floor will look fine — stationary contact is less aggressive than moving contact"
@@ -50,7 +50,7 @@ Watch professional demonstration; start with small areas for practice if attempt
     - "The finish will be removed cleanly in a smooth circular patch"
     - "The drum sander automatically lifts when it stops moving forward"
   answer: 1
-  explanation: "A drum sander removes material continuously while spinning. Pausing with the drum in contact concentrates all that abrasion on one spot, creating a visible dip that shows through the final finish. The key technique rule is: always keep the machine moving when the drum is in contact with the floor. This is the most common and costly beginner mistake in DIY floor refinishing."
+  explanation: "A drum sander removes material continuously while spinning. Pausing with the drum in contact concentrates all that abrasion on one spot, creating a visible dip that shows through the final finish. The key technique rule is: always keep the machine moving when the drum is in contact with the floor. This is one reason why this work belongs to a professional."
 
 - question: "Mopping a hardwood floor with a fully wet mop is safe as long as you dry the floor immediately afterward."
   type: true-false
@@ -74,6 +74,12 @@ Building on your understanding of floor types, hardwood stands apart from lamina
 
 **Daily care** for hardwood is primarily about keeping debris and moisture off the finish. Fine grit from shoes and pet claws acts like sandpaper on every step, gradually scratching the protective finish layer. A routine of sweeping or dust-mopping frequently (rather than weekly) dramatically extends the life of the finish. When mopping is needed, use a barely damp mop — not wet. Hardwood planks are joined with small gaps that allow natural expansion and contraction with humidity. Standing water seeps into those gaps, penetrates the finish at its edges, and causes the wood fibers to swell and cup. This damage is often permanent. The rule is: damp, not wet.
 
-**Refinishing** is the process of stripping the old finish down to bare wood and applying new protective coats. It's necessary when the finish itself wears through in high-traffic areas — typically doorways, kitchen paths, and hallways — allowing moisture and grime to contact raw wood directly. You can detect finish failure before visible scratches appear: water dropped on a worn area will soak in quickly rather than bead up. The refinishing sequence is: sand progressively (starting with coarse grit to remove old finish, working to fine grit for smooth wood), vacuum and tack-cloth all dust, apply stain if desired, then apply multiple coats of **polyurethane** or oil-based finish with light sanding between coats.
+**Refinishing** is the process of stripping the old finish down to bare wood and applying new protective coats. It's necessary when the finish itself wears through in high-traffic areas — typically doorways, kitchen paths, and hallways — allowing moisture and grime to contact raw wood directly. You can detect finish failure before visible scratches appear: water dropped on a worn area will soak in quickly rather than bead up. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Old finish and stain can hold lead too. Old floor tiles, their glue and sheet backing under or beside the wood may hold asbestos: never sand them; a trained professional takes a sample.
 
-The most critical refinishing skill is **drum sander technique**. A drum sander is powerful enough to create visible dips if you pause or apply uneven pressure — always keep the machine moving when the drum is in contact with the floor. Sand with the grain, never across it, to avoid cross-grain scratches that show through the new finish. Most floors can be refinished 3–5 times over their lifetime before the wood gets too thin. For engineered hardwood (a veneer over plywood), the veneer layer limits how many times refinishing is possible — sometimes only once. Knowing your floor type before you start is essential, and when in doubt, a professional assessment before a first DIY refinish is worth the consultation fee.
+Sanding machines are for an adult who has been shown how, or a flooring professional: eye, ear and dust protection (respirator), children and pets out of the house, cord behind the machine. Empty the dust bag outdoors into a metal can with water: fine sanding dust with old finish can heat up and catch fire.
+
+Many floor finishes give off vapor that burns. Use a water-based one. All flames and pilot lights out (gas company or plumber for the pilot light), no switches or sparks, windows open until it is dry, nobody sleeps there. Three floor workers in Massachusetts died when finish vapor caught fire, one from the pilot light of a water heater. Cloths with oil-based stain, oil paint or linseed oil can catch fire by themselves. Never leave them crumpled or in a bin. At once after use: under water in a metal can with a tight lid.
+
+The sequence the professional follows is: sand progressively (starting with coarse grit to remove old finish, working to fine grit for smooth wood), vacuum and tack-cloth all dust, apply stain if desired, then apply multiple coats of **polyurethane** or oil-based finish with light sanding between coats.
+
+The most critical refinishing skill is **drum sander technique**. A drum sander is powerful enough to create visible dips if you pause or apply uneven pressure — always keep the machine moving when the drum is in contact with the floor. Sand with the grain, never across it, to avoid cross-grain scratches that show through the new finish. Most floors can be refinished 3–5 times over their lifetime before the wood gets too thin. For engineered hardwood (a veneer over plywood), the veneer layer limits how many times refinishing is possible — sometimes only once. Knowing your floor type before you start is essential, and when in doubt, a professional assessment is worth the fee; for a home built before 1978 it is needed.

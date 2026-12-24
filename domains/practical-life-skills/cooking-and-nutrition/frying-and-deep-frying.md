@@ -29,12 +29,22 @@ status: validated
 Deep frying cooks food by fully submerging it in oil heated to 325-375°F (163-190°C). At the correct temperature, the moisture at the food's surface instantly vaporizes, creating an outward pressure of steam that prevents oil from soaking in — this is why properly fried food is crispy, not greasy. Oil selection matters: each oil has a smoke point (the temperature at which it breaks down, producing acrid fumes and harmful compounds), so high-smoke-point oils like peanut, canola, and refined avocado are preferred. Batters and breadings create a barrier that protects the food inside while developing a crunchy exterior through the Maillard reaction and starch crisping.
 
 ## How It's Best Learned
-Start by shallow-frying in a heavy skillet (less oil, less risk) before attempting full deep frying. Use a thermometer to maintain a consistent oil temperature and observe what happens when food is added to too-cool oil (greasy, soggy) versus properly heated oil (immediate sizzle, crispy result). Fry plain potato slices at different temperatures to see the effect of 325°F versus 375°F on texture and color.
+The learner puts the steps in order on cards. An adult learner reads the oil thermometer and writes down oil temperature, time and result; a child gets these numbers from the adult afterward. The adult fries one small batch of dry potato slices at 350°F (177°C); compare with a photo of food fried too cool.
+
+An adult does it and stays at the pan the whole time; children and pets are out of the kitchen until the oil is cool.
+
+Deep heavy pot, not more than half full of oil, on a back burner, handle turned in, lid or baking sheet next to it. Thermometer in the oil the whole time.
+
+Food dry and thawed: water or ice makes hot oil boil over. Lower it in slowly, away from the body.
+
+Oil that smokes is too hot and can catch fire: burner off. Never leave the pan. Pan on fire: burner off if you can reach it safely, slide a lid on from the side, leave it until cold, never water, never carry the pan. Not out: everyone out, then 911.
+
+Oil cools fully before anybody moves the pot.
 
 ## Common Misconceptions
 - Fried food is greasy because it absorbs oil during cooking — food absorbs most of its oil during cooling, not cooking; oil temperature that is too low is the primary cause of greasiness during cooking.
 - Any oil works for deep frying — oils with low smoke points (extra virgin olive oil, unrefined coconut oil) break down at frying temperatures, producing off-flavors and potentially harmful compounds.
-- Deep frying is extremely dangerous at home — while hot oil demands respect and caution (never adding water, never overfilling the pot, keeping a lid nearby), millions of home cooks fry safely with proper technique and attention.
+- Once you know how, deep frying is safe. (Wrong: cooking is a leading cause of home fires, and hot oil burns deeply; skill does not replace staying at the pan, a pot at most half full, dry food and a lid beside it.)
 
 ## Questions
 
@@ -57,7 +67,7 @@ Start by shallow-frying in a heavy skillet (less oil, less risk) before attempti
     - "The chicken absorbs oil evenly throughout cooking while still submerged, so post-fry oil contact has no effect"
     - "The chicken will continue to cook in the pooled oil, improving the crust further"
   answer: 1
-  explanation: "Most oil absorption occurs during cooling, not during frying. When the food is removed and stops producing steam, the surface becomes porous and oil can flow inward. This is why you should drain fried food immediately and serve it hot — every extra moment sitting in or near oil after cooking increases absorption. The crust being 'set' (option A) does not prevent oil absorption; it just gives the oil something to soak into."
+  explanation: "Most oil absorption occurs during cooling, not during frying. When the food is removed and stops producing steam, the surface becomes porous and oil can flow inward. This is why you should drain fried food immediately and serve it hot — every extra moment sitting in or near oil after cooking increases absorption. Chicken is done only when a food thermometer in the thickest part shows 165°F (74°C); a brown crust does not show it. The crust being 'set' (option A) does not prevent oil absorption; it just gives the oil something to soak into."
 
 - question: "Properly fried food absorbs most of its oil while it is fully submerged in the hot fryer."
   type: true-false
@@ -79,8 +89,20 @@ Start by shallow-frying in a heavy skillet (less oil, less risk) before attempti
 
 From sautéing, you know that cooking in fat is different from cooking in water — fat gets far hotter, transfers heat more efficiently, and creates browning through the Maillard reaction. Deep frying takes this logic to its extreme: instead of a thin layer of fat touching one side of the food, you submerge the food completely in a large volume of oil maintained at a precise temperature. The result is simultaneous heat transfer from all directions, extremely rapid cooking, and a distinctive crispy exterior.
 
-The physical mechanism behind good frying is the **steam barrier**. When food enters oil at 325–375°F, the surface moisture instantly vaporizes. This rapid evaporation creates a cloud of steam bubbles that you see as the characteristic violent sizzle. That outward flow of steam is not just a visual cue — it physically prevents oil from penetrating the food. As long as the steam is flowing outward, the oil cannot flow inward. The moment the food is removed from the oil and starts to cool, the steam production stops, and the food surface becomes porous. This is when most oil absorption actually occurs, which is why you should drain fried food immediately and serve it hot. It also explains the main cause of greasy fried food: **oil that is too cool**. Undertemperature oil doesn't vaporize surface moisture fast enough to create a proper steam barrier, so oil slowly soaks in throughout cooking.
+The physical mechanism behind good frying is the **steam barrier**. When food enters oil at 325–375°F, the surface moisture instantly vaporizes. This rapid evaporation creates a cloud of steam bubbles that you see as the characteristic violent sizzle. That outward flow of steam is not just a visual cue — it physically prevents oil from penetrating the food. As long as the steam is flowing outward, the oil cannot flow inward. The moment the food is removed from the oil and starts to cool, the steam production stops, and the food surface becomes porous. This is when most oil absorption actually occurs, which is why you should drain fried food immediately and serve it hot.
 
-**Smoke point** is the temperature at which an oil begins to thermally degrade, producing acrid smoke, off-flavors, and potentially harmful compounds. Refined oils with high smoke points — peanut (450°F), canola (400°F), refined avocado (520°F), vegetable shortening (370°F) — are preferred for deep frying because frying temperatures are typically 325–375°F, and you need a safety margin. Extra virgin olive oil has a smoke point around 375°F, leaving almost no margin, and its delicate flavor compounds are destroyed at frying temperatures anyway — a waste of an expensive oil. Choose a neutral, high-smoke-point oil and you gain the flavor of the food, not the fat.
+An adult does it and stays at the pan the whole time; children and pets are out of the kitchen until the oil is cool.
 
-**Batters and breadings** serve as engineered coatings that protect the food inside while creating an extreme crust outside. Starch molecules in flour or panko undergo rapid gelatinization and then dehydration in the hot oil, creating a rigid, porous, crunchy shell. Egg in the batter helps bind the coating and contributes to browning. Leaveners in tempura batter create carbon dioxide bubbles that make the crust lighter and more delicate. The food inside — whether fish, chicken, or a vegetable — steams gently within this protective shell. The practical rule for all of it is the same: keep the oil at temperature, don't crowd the fryer (adding too much food at once drops the oil temperature dramatically), and use a thermometer until you can read the oil by sound and behavior.
+Deep heavy pot, not more than half full of oil, on a back burner, handle turned in, lid or baking sheet next to it. Thermometer in the oil the whole time.
+
+Food dry and thawed: water or ice makes hot oil boil over. Lower it in slowly, away from the body.
+
+Oil that smokes is too hot and can catch fire: burner off. Never leave the pan. Pan on fire: burner off if you can reach it safely, slide a lid on from the side, leave it until cold, never water, never carry the pan. Not out: everyone out, then 911.
+
+Oil cools fully before anybody moves the pot.
+
+Back to the steam barrier. It also explains the main cause of greasy fried food: **oil that is too cool**. Undertemperature oil doesn't vaporize surface moisture fast enough to create a proper steam barrier, so oil slowly soaks in throughout cooking.
+
+**Smoke point** is the temperature at which an oil begins to thermally degrade, producing acrid smoke, off-flavors, and potentially harmful compounds. Refined oils with high smoke points — peanut (450°F), canola (400°F), refined avocado (520°F) — are preferred for deep frying because frying temperatures are typically 325–375°F, and you need a safety margin. Extra virgin olive oil has a smoke point around 375°F, leaving almost no margin, and its delicate flavor compounds are destroyed at frying temperatures anyway — a waste of an expensive oil. Choose a neutral, high-smoke-point oil and you gain the flavor of the food, not the fat.
+
+**Batters and breadings** serve as engineered coatings that protect the food inside while creating an extreme crust outside. Starch molecules in flour or panko undergo rapid gelatinization and then dehydration in the hot oil, creating a rigid, porous, crunchy shell. Egg in the batter helps bind the coating and contributes to browning. Leaveners in tempura batter create carbon dioxide bubbles that make the crust lighter and more delicate. The food inside — whether fish, chicken, or a vegetable — steams gently within this protective shell. The practical rule for all of it is the same: keep the oil at temperature, don't crowd the fryer (adding too much food at once drops the oil temperature dramatically), and use a thermometer every time; sound and look do not show that oil is too hot. Food thermometer in the thickest part: poultry 165°F (74°C); ground beef and pork 160°F (71°C); whole cuts of beef, pork, veal and lamb 145°F (63°C), then 3 minutes of rest; fish 145°F (63°C). Color, clear juice and touch do not show that it is safe.

@@ -24,7 +24,7 @@ status: validated
 Elastic potential energy is energy stored in an object when it is stretched, compressed, or deformed from its natural shape. Springs, rubber bands, and bungee cords all store elastic potential energy when you stretch or compress them. The more you deform the object, the more energy it stores. When released, this stored energy converts into kinetic energy or other forms of energy.
 
 ## How It's Best Learned
-Stretch a rubber band and feel how it pulls back harder the more you stretch it. Launch small objects with rubber bands stretched to different lengths and observe how farther stretching produces faster launches. Compress a spring toy and watch it jump — the more you compress, the higher it goes.
+A grown-up is beside the child and stays, and fixes a wide rubber band between two heavy chair legs near the floor. A toy car is pushed back against the band a little, then further, and let go along the floor: measure how far it rolls each time. Nothing is shot through the air; nobody's face is near the band; look at the band for cracks first. Put it away after. With a spring toy, press a pop-up toy down on the floor, a little and then fully, with the face well back.
 
 ## Common Misconceptions
 - Only springs store elastic potential energy. (Rubber bands, trampolines, bows, bungee cords, and even compressed air store elastic potential energy.)

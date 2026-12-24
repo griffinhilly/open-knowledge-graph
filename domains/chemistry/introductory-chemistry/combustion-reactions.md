@@ -25,7 +25,7 @@ status: validated
 A combustion reaction occurs when a substance reacts rapidly with oxygen gas, releasing energy in the form of heat and light. When the substance contains carbon and hydrogen (which most fuels do), the products are carbon dioxide and water. Combustion is always exothermic — it releases more energy than it absorbs. Burning wood, gasoline, natural gas, and candle wax are all everyday examples of combustion reactions.
 
 ## How It's Best Learned
-Observe a candle burning and identify the reactants (wax and oxygen from the air) and products (carbon dioxide and water vapor — you can see water condense on a cold plate held above the flame). Connect this to the general pattern: fuel + oxygen → carbon dioxide + water + energy.
+Watch a video of a candle with a cold plate held above it; name the reactants (wax, oxygen) and the products (carbon dioxide, water on the plate). Build CH4 + 2 O2 with paper atoms and rearrange them into CO2 + 2 H2O; count the atoms on both sides. A candle demonstration is only for an adult or teacher, with hair and sleeves tied back and nothing that burns near.
 
 ## Common Misconceptions
 - The flame is not a "thing" — it is the visible region where combustion gases are hot enough to glow.
@@ -47,10 +47,10 @@ Observe a candle burning and identify the reactants (wax and oxygen from the air
   answer: false
   explanation: "While it is true that combustion needs a spark or initial heat to get started (activation energy), the reaction itself releases far more energy than it absorbs, making it exothermic. The initial spark overcomes the activation energy barrier, and then the reaction sustains itself by producing heat."
 
-- question: "Why does a fire go out when you smother it with a blanket?"
+- question: "Why does a small pan fire go out when an adult slides a lid over it?"
   type: short-answer
   answer: "Smothering a fire cuts off its oxygen supply. Without oxygen, the combustion reaction cannot continue."
-  explanation: "Combustion requires three things: fuel, oxygen, and sufficient heat. Removing any one of these stops the reaction. A blanket blocks oxygen from reaching the fire, preventing the fuel from reacting. This is the principle behind many fire extinguishing methods — they remove oxygen, fuel, or heat."
+  explanation: "Combustion requires three things: fuel, oxygen, and sufficient heat. Removing any one of these stops the reaction. An ordinary blanket can burn. Adults: water only on burning wood or paper outdoors; never on burning oil or anything plugged in. Oil that smokes is too hot and can catch fire: burner off. Never leave the pan. Pan on fire: burner off if you can reach it safely, slide a lid on from the side, leave it until cold, never water, never carry the pan. Not out: everyone out, then 911. The lid keeps oxygen from the fire. This is the principle behind many fire extinguishing methods — they remove oxygen, fuel, or heat."
 ```
 
 ## Explainer
@@ -60,6 +60,6 @@ The most familiar combustion reactions involve **hydrocarbons** — molecules ma
 
 Combustion is always **exothermic**. The energy released by forming the bonds in CO2 and H2O is greater than the energy required to break the bonds in the fuel and O2. This net energy release is what makes flames hot. You might wonder: if combustion releases energy, why do you need a match or spark to start a fire? The answer is **activation energy** — every reaction needs a minimum energy push to get started, even exothermic ones. The match provides that initial push, and then the heat produced by the reaction itself keeps it going.
 
-When there is not enough oxygen for complete combustion, **incomplete combustion** occurs. Instead of all the carbon becoming CO2, some forms **carbon monoxide** (CO, a poisonous gas) or solid **carbon** (soot). This is why a properly adjusted gas stove burns with a clean blue flame (complete combustion), while a smoky campfire produces black soot and smoke (incomplete combustion). Ensuring adequate oxygen supply is critical for both efficiency and safety.
+When there is not enough oxygen for complete combustion, **incomplete combustion** occurs. Instead of all the carbon becoming CO2, some forms **carbon monoxide** (CO, a poisonous gas) or solid **carbon** (soot). This is why a properly adjusted gas stove burns with a clean blue flame (complete combustion), while a smoky campfire produces black soot and smoke (incomplete combustion). Carbon monoxide has no smell and no color and can kill. Never burn charcoal, a grill, a camp stove or a generator inside a home, tent, garage or vehicle, also not with open windows. Have CO alarms on every level and near bedrooms. Alarm sounds, or headache, dizziness, nausea together: everyone out into fresh air, then 911.
 
 Combustion reactions have shaped human history. Learning to control fire was one of the earliest and most transformative human achievements. Today, combustion of fossil fuels (coal, oil, natural gas) provides the majority of the world's energy. However, the carbon dioxide produced by combustion is also the primary driver of climate change, which is why scientists and engineers are working to develop cleaner energy alternatives. Understanding combustion — what it produces and how much energy it releases — is essential for addressing one of the biggest challenges of our time.

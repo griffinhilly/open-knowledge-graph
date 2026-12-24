@@ -20,61 +20,73 @@ status: validated
 # Smartphone Basics
 
 ## Core Idea
-A smartphone is a pocket computer running either iOS (Apple) or Android (Google), each with its own app ecosystem, settings structure, and design philosophy. Core competencies include installing and updating apps from the official store, navigating system settings (WiFi, Bluetooth, display, storage), managing battery life through background app control, and understanding the difference between cellular data and WiFi. Because smartphones hold personal data, location history, and constant internet access, basic security awareness — screen locks, app updates, and knowing what you have installed — matters from day one.
+A smartphone is a small computer that can also make calls. It reaches the internet by Wi-Fi or by mobile data, and Bluetooth links it with things nearby. Most phones run iOS or Android, and names and places in the settings differ. A phone has an owner, so ask before you take, change, buy or install. Even a locked phone can call for help.
 
 ## How It's Best Learned
-Explore your phone's Settings app systematically: check storage usage, review which apps have background access, and verify your screen lock is enabled. Install one new app from the official store, grant only the permissions it genuinely needs, and then check your battery usage screen to see which apps consume the most power.
+1. Make a phone of cardboard with a lock screen: a clock and the word Emergency.
+2. Practice a call for help on it, never on a real phone. Say where you are, what has happened and who is hurt. Hang up only when the helper says so.
+3. With the owner of a real phone beside you, find the light, larger letters and silent mode. Set all back.
+4. Look together at the battery page. What used the most?
+5. Look at the storage page. What fills it?
+6. Find out together how each phone at home makes an emergency call while it is locked. Look, do not press.
+
+You install nothing and buy nothing. If you tapped something that costs money, tell the owner. You are not in trouble. No phone at home? The cardboard one is enough, and learn your address. If you are stuck, use the search box in the settings.
 
 ## Common Misconceptions
-- Closing apps by swiping them away does not save battery on modern phones — the operating system already suspends background apps, and force-closing them actually uses more energy when they restart.
-- Storage warnings often stem from cached data, old photos, and message attachments rather than the apps themselves; clearing caches can recover significant space without uninstalling anything.
-- Charging your phone overnight does not damage modern lithium-ion batteries — built-in circuitry stops charging at full capacity.
+- You think closing all apps saves the battery. The makers say to close an app only when it is stuck, and a darker screen helps more.
+- You think a locked phone cannot help. It has a way to an emergency call.
+- You call 911 by mistake and want to hang up quickly. Stay on and say that it was a mistake. If you have hung up already and they call back, answer, and tell a grown-up. You are not in trouble.
+- You think Wi-Fi, mobile data and Bluetooth are the same. They differ in how far they reach and in what they cost.
+- You think gems in a game are not money. 4.99 is real money.
+- You think under the pillow is a good place to charge. A phone gets warm and needs air.
 
 ## Questions
 
 ```yaml
-- question: "Your phone's battery is draining faster than usual. A friend advises you to close all your apps by swiping them away. Is this good advice?"
+- question: "A friend says: close all your apps, that saves the battery. Is that good advice?"
   type: multiple-choice
   options:
-    - "Yes — closing all open apps is the most effective way to save battery"
-    - "No — the OS already suspends background apps; force-closing them actually uses more power when they restart"
-    - "Yes — swiping away apps permanently frees up storage space"
-    - "No — you should delete and reinstall the apps instead"
+    - "Yes, close every app after each use"
+    - "No, close an app only when it is stuck"
+    - "Yes, it also makes more room for photos"
+    - "No, delete the apps and get them again"
   answer: 1
-  explanation: "This is one of the most pervasive smartphone myths. Modern operating systems (iOS and Android) automatically suspend background apps — they sit frozen in memory using almost no battery. Force-closing them removes them from memory, so the next time you open them, the OS must load them from storage and re-initialize them, consuming more energy than simply resuming a suspended app. The real battery drains are screen brightness, location services, and apps with active background refresh enabled — things visible in the battery usage screen."
+  explanation: "Resting apps use hardly any power. A darker screen helps more. Look at the battery page to see what used the most."
 
-- question: "You install a flashlight app that requests access to your contacts, location, and microphone during setup. What is the most appropriate response?"
+- question: "A new flashlight app wants to know your place and to hear the microphone. What is best?"
   type: multiple-choice
   options:
-    - "Grant all permissions to ensure the app works correctly"
-    - "Deny contacts, location, and microphone — a flashlight only needs camera access for the flash"
-    - "Deny all permissions and uninstall the app immediately"
-    - "Grant only location permission since that is the least sensitive"
-  answer: 1
-  explanation: "The permission system exists precisely to limit apps to only what they genuinely need. A flashlight app needs camera permission to control the flash — it has no legitimate reason to access your contacts, location, or microphone. Granting unnecessary permissions gives the app (and potentially its developers) access to sensitive personal data. Approving every permission request without reading it defeats the entire purpose of the permission system. Evaluating whether each request is necessary for the app's stated function is the core security habit."
+    - "Say yes, or the light stays off"
+    - "Say yes to the place, but not to the microphone"
+    - "Say no; the phone has a light built in"
+    - "Turn the phone off and never use a light again"
+  answer: 2
+  explanation: "A lamp needs neither. The owner decides which apps are on the phone."
 
-- question: "Apps built for iOS cannot run on Android, and vice versa."
+- question: "A locked phone can still be used to call for help in an emergency."
   type: true-false
   answer: true
-  explanation: "True. iOS and Android are separate operating systems with incompatible app formats and different programming environments. An iOS app is compiled for Apple's hardware and APIs; an Android app is compiled for a completely different runtime. This means your app library — including purchases — is tied to your platform. Switching platforms means starting your app library over, which is a practical consideration when choosing a device."
+  explanation: "The lock screen has a way to an emergency call. In the US the number is 911. Never try it out for fun."
 
-- question: "Charging your smartphone overnight will degrade the battery because it continues drawing full power after reaching 100%."
+- question: "A phone may charge under a pillow."
   type: true-false
   answer: false
-  explanation: "False. Modern smartphones include battery management circuitry that automatically stops charging when the battery reaches full capacity. The phone may trickle-charge to maintain 100% as small amounts of charge naturally drain, but it does not continuously push power into a full battery. Lithium-ion battery degradation is caused primarily by heat, deep discharge cycles, and very high charge rates — not by leaving the phone on the charger overnight."
+  explanation: "A phone gets warm and needs air. Charge it on a bare, hard table, by day or evening while a grown-up is awake. Unplug it when it is full."
 
-- question: "Why does it matter which permissions you grant to a newly installed app, and what role does the smartphone's permission system play in protecting you?"
+- question: "In a game on the phone of your dad a box offers 80 gems for 4.99. What do you do, and what if you have tapped already?"
   type: short-answer
-  answer: "Each permission grants an app access to a part of your personal data or hardware — your location, camera, microphone, contacts, etc. Granting unnecessary permissions exposes data the app has no legitimate need for, increasing your risk if the app is poorly designed or malicious. The smartphone's permission system enforces these limits: apps cannot access your camera or contacts at all without your explicit approval. It is a technical safeguard, but only works if you read permission requests rather than approving them automatically."
-  explanation: "The permission system is one of the most important security features distinguishing smartphones from traditional computers, where apps often have broad access to the file system. By reviewing and granting only necessary permissions, users maintain control over what data each app can reach. The habit of asking 'does this app actually need this?' for each permission is the practical skill the system is designed to encourage."
+  answer: "Close it or ask Dad. It is real money."
+  explanation: "If it has happened, tell Dad soon. He can ask the shop for the money back. You are not in trouble."
 ```
 
 ## Explainer
 
-Your smartphone is a full computer that also happens to make calls. Like the file systems you learned about in your prerequisite, a smartphone organizes data into a hierarchical structure — photos live in a Photos folder, app data lives in app-specific sandboxes, and system files are separate and largely inaccessible. The major difference from a desktop is that smartphones use a **permission system**: when you install an app, it cannot access your camera, contacts, or location without explicitly asking you. This is a security feature. Approving every permission request without reading it undermines the protection it provides.
+A phone in the pocket is a computer. It has a screen, memory, storage and programs called **apps**. It also has radios, which send and receive without a cable.
 
-The two dominant platforms — **iOS** (Apple) and **Android** (Google) — run different operating systems with different design philosophies but accomplish the same tasks. iOS is more locked down: Apple controls both the hardware and software, which means apps are more tightly vetted and settings are less customizable, but the system tends to behave more consistently. Android is more open: Google publishes the OS but manufacturers (Samsung, Pixel, etc.) customize it, which means more flexibility but also more variation between devices. For most everyday tasks, the practical difference is minor. The important distinction is that apps purchased or built for one platform do not run on the other — your app library is tied to your platform.
+**Wi-Fi** joins the network at home. **Mobile data** works on a walk and may cost extra. **Bluetooth** links headphones a few steps away. **Airplane mode** stops calls and mobile data. Wi-Fi and Bluetooth can stay on or be switched on again. What is stored still works.
 
-Battery life is managed by the operating system, not by you manually. The **battery usage screen** (found in Settings) shows you which apps have consumed the most power. Background app refresh — apps staying active while you use others — is the leading drain. You can limit this by disabling background refresh for apps that do not need it (news apps, social media). Turning off **Bluetooth** and **location services** when not in use also extends battery life, because these radios scan continuously when active. Airplane mode cuts all wireless radios at once and is the fastest way to extend battery when you need the phone to last.
+The screen lock keeps strangers out, and the number code belongs to the owner. A locked phone still has a way to an emergency call. In the US call 911, say where you are and what has happened, and stay on the line. Called by mistake? Say so. An old phone without a contract can often still reach 911, but the helpers cannot call it back. Say first where you are, do not hang up, and call again if the line breaks. A grown-up puts old phones away. In a fire, get out first and call from outside.
 
-Storage management follows from what you learned about file systems. Most storage warnings are caused by photos, videos, and app caches — not the apps themselves. Your phone's Settings will tell you exactly how space is allocated. Enabling cloud backup for photos (iCloud, Google Photos) lets you delete local copies and recover gigabytes without losing anything. The practical skill is checking storage before it fills up rather than after — a phone with less than 10% free storage slows down and prevents OS updates.
+A bright screen uses much **battery**. Resting apps use hardly any, so close an app only when it is stuck. Heat harms a battery: not in the sun in a car, not under a pillow while charging. If the back bulges, do not press it, charge it or carry it about. Tell a grown-up now. Hissing, a strong smell, great heat, smoke or fire: nobody picks it up. Everybody gets out at once, then calls 911 from outside.
+
+Videos and photos fill the storage. Copy before you erase. The owner gets apps from the official store. Apps ask for things, so ask: what for? A game offers gems for money? Ask the owner.

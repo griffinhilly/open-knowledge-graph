@@ -22,61 +22,79 @@ status: validated
 # Reading an Email
 
 ## Core Idea
-Email is a way for people to send written messages to each other online. To read an email, you go to your email account (like Gmail or Outlook) and sign in with your password. Your inbox shows a list of messages, and you click on one to open and read it.
+An email is a written message that travels over the internet and waits for you. The list of messages is called the inbox. Before you open one, you see who wrote it, what it is about and when it came. A child reads email with a grown-up, in an account that a grown-up looks after.
 
 ## How It's Best Learned
-Help children log into an email account. Show them the inbox with received emails. Click on one together and read it, pointing out the sender's name and the message.
+1. On paper, somebody writes six made-up emails with from, day, subject and two sentences.
+2. Look only at the outside and guess: which one needs an answer today?
+3. Unfold and read. What does it want from me, and by when?
+4. For two emails about the same thing, the later one counts. Look at the day.
+5. Tell somebody in two sentences what the email wants.
+6. Then go on with a grown-up, who opens their own mailbox and chooses an email.
+
+Do not press links or open files without asking.
+
+If you pressed, opened or answered something, or an email frightens you or wants a secret, do not answer it, send nothing and pay nothing. Keep it, and tell a grown-up you trust at once. It is not your fault. If the first one does not help, tell another.
+
+If you wait for an email and it is not there, a grown-up looks in the spam folder. Is reading slow? Let somebody read the text aloud, and you decide. If you are stuck, put a finger on the line that answers: what should I do?
 
 ## Common Misconceptions
-- Not knowing that spam or junk emails might be in a separate folder.
-- Clicking on suspicious links in emails without checking who sent them.
-- Not realizing email addresses can be spoofed (fake sender).
+- You think what does not arrive does not exist. It may lie in the spam folder, so ask a grown-up to look.
+- You think the name in large letters shows who wrote. Anybody can type a name, so look at the address after the @.
+- You think the address fits, so it is safe. That is a good sign, but no proof, because accounts can be taken over.
+- You read the subject and stop. What you should do often stands in the last line, so read to the end.
+- You go by the first email about the bus. The later one counts.
+- You think thick letters mean important. Mostly they mean not opened yet.
 
 ## Questions
 
 ```yaml
-- question: "You receive an email with the display name 'Your Bank' asking you to click a link to verify your account. What should you check before clicking?"
+- question: "An email shows the name Town Library. The address behind it is win77@prizes.example. What does that tell you?"
   type: multiple-choice
   options:
-    - "The subject line, to see if it mentions your account number"
-    - "The actual email address the message was sent from, not just the display name shown"
-    - "Whether the email is in your inbox rather than your Spam folder"
-    - "How long the link is — longer links are generally safer than short ones"
-  answer: 1
-  explanation: "The display name ('Your Bank') is just text anyone can type — it tells you nothing about where the email actually came from. The real sender's email address (visible by clicking on or hovering over the sender name) is what reveals the true origin. A message claiming to be from a bank but arriving from a random address like xz291@freemail.ru is almost certainly a scam. Checking the actual address, not the display name, is the single most important email safety habit."
+    - "The library has a prize for you"
+    - "It is fine, the name is right"
+    - "The library has moved into another building"
+    - "Name and address do not fit: do not answer, ask a grown-up"
+  answer: 3
+  explanation: "The name can be typed by anybody. Also when both fit, that is no proof: an account can be taken over."
 
-- question: "You are expecting an important email from a friend but can't find it in your inbox. Where else should you look?"
+- question: "You wait for an email from a friend, but it is not in the inbox. Where can a grown-up look?"
   type: multiple-choice
   options:
-    - "The Sent folder, which stores copies of messages you have received"
-    - "The Spam or Junk folder, where email services sometimes automatically sort legitimate messages"
-    - "Your web browser's download folder, where email attachments are stored"
-    - "You cannot find it — emails are either in the inbox or permanently lost"
+    - "In the folder for sent emails"
+    - "In the spam folder"
+    - "In the list of web pages visited today"
+    - "In the folder where you keep drafts"
   answer: 1
-  explanation: "Email services automatically filter incoming messages they suspect are spam or advertising into Spam or Junk folders. Legitimate messages sometimes get caught by these filters incorrectly. If you're expecting something that hasn't appeared in your inbox, checking the Spam/Junk folder is the first place to look. The Sent folder contains messages you sent — not messages you received."
+  explanation: "The program sometimes takes a good email for junk. If it is there, one can mark it as not spam."
 
-- question: "If an email's display name shows 'Amazon', the message was definitely sent from Amazon's official email servers."
+- question: "An email shows the name of your school. So it surely comes from your school."
   type: true-false
   answer: false
-  explanation: "Display names are freely set by whoever sends the email — they can be anything. This is called spoofing: a scammer can make an email display as 'Amazon', 'PayPal', or 'Your Bank' while the actual sending address is completely unrelated. The only reliable indicator of the true sender is the actual email address, not the display name. This is why checking the real address before clicking links is so important."
+  explanation: "A name can be typed by anybody. Look at the address, and if in doubt ask the school or a grown-up."
 
-- question: "In a typical email inbox list view, each row shows the sender, the subject line, and when the message arrived."
+- question: "The inbox is a list. Each line shows who wrote, what about and when it came."
   type: true-false
   answer: true
-  explanation: "The inbox is a list where each row is one message, and the three key pieces of information shown at a glance are: who sent it (sender), what it's about (subject line), and when it arrived (date/time). Unread messages are often bolded or highlighted. Clicking a row opens the full message. This is the same 'click to go deeper' navigation pattern used in web browsers."
+  explanation: "Thick letters mostly mean not opened yet. Open a line to read the whole email."
 
-- question: "What is email spoofing, and why does it matter when deciding whether to click a link in an email?"
+- question: "An email says: No practice this week. We sing again next Thursday. Learn page four until then. What does it want from you, and by when?"
   type: short-answer
-  answer: "Spoofing is when someone sends an email that displays a trusted name (like 'PayPal' or 'Your Bank') as the sender, while the actual email address the message came from belongs to someone completely different. The display name is just text — anyone can type anything. The real email address, visible by examining the sender details, reveals the true origin. This matters because scammers use spoofing to make fake emails look like they came from trusted sources, tricking people into clicking malicious links or revealing personal information. Checking the actual address — not just the display name — is what catches these fakes."
-  explanation: "Understanding spoofing changes how you read emails fundamentally: you can no longer trust the name you see. The practical skill is knowing where to look (the actual email address behind the display name) and what red flags to notice (an address that doesn't match the organization it claims to be from)."
+  answer: "Learn page four, by next Thursday. And do not come this week."
+  explanation: "The subject and the first line give the news. What you should do stands at the end."
 ```
 
 ## Explainer
 
-Email works a lot like a digital post office. When someone sends you a message, it travels across the internet — which you already know how to connect to — and lands in your **inbox**, a kind of personal mailbox that belongs to your email address. Your email address is unique to you (like a home address) and looks like a name followed by "@" and a service name, such as `yourname@gmail.com`. When you sign in to a service like Gmail or Outlook, you're unlocking your personal mailbox so you can see what's arrived.
+An email works like a letter that waits in a box until you look. The box is the **inbox**. It is a list, and each line shows the sender, the subject and the day. Thick letters mostly mean: not opened yet.
 
-The inbox is just a list. Each row represents one message, and it usually shows you three things at a glance: who sent it (**the sender**), what the message is about (**the subject line**), and when it arrived. Unread messages are often bold or highlighted. Clicking on a row opens the full message, where you can read everything the sender wrote. This is the same navigation pattern you've already used in a web browser — clicking to go deeper, using the back button to return to the list.
+Open one and read the head first: who, when, what about. Then read the text. The head tells you what kind of news to expect. Ask two things: what does it want from me? By when? Often that stands at the end, beside the word please. Some emails want nothing, so you do not need to answer. If two are about the same thing, the later one counts.
 
-Not everything in your inbox belongs there. Email services automatically sort some incoming messages — advertising, newsletters, or suspected scams — into separate folders like **Spam** or **Junk**. That's why an important message might seem to disappear: it was sorted away from your main inbox. It's worth checking those folders if you're expecting something that hasn't arrived.
+Look for signs. Re: before the subject means an answer. A paper clip means that a file came along, so ask before you open it.
 
-One important safety habit: check the sender's actual email address before clicking any link in a message. The sender's name you see displayed (like "Amazon") can be anything the sender types — but the real email address (shown in parentheses or when you hover) reveals where the message actually came from. A message claiming to be from a bank but arriving from a random address like `xz291@freemail.ru` is almost certainly fake. This is called **spoofing** — when someone disguises who they are — and recognizing it is one of the most practical digital skills you can build early.
+An address looks like rosa@mail.example. Before the @ is the person, and after it is the service. The name can be typed by anybody. Town Library with an address at prizes.example does not fit, so ask a grown-up. If it fits, that is a good sign and no proof.
+
+There are folders for sent, drafts, trash and spam. If an email that you wait for is missing, it may lie in spam.
+
+The mailbox is looked after by a grown-up, so read together. No email at home? Practice with paper. Many families use other ways to write to each other.

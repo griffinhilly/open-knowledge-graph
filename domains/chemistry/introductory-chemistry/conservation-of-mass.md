@@ -26,7 +26,11 @@ status: validated
 The law of conservation of mass states that in a chemical reaction, the total mass of the reactants equals the total mass of the products. No matter is created or destroyed — atoms simply rearrange. If you carefully measure all reactants going in and all products coming out (including any gases), the masses will balance. This law, established by Antoine Lavoisier in the late 1700s, is one of the most fundamental principles in all of chemistry.
 
 ## How It's Best Learned
-Perform a reaction in a sealed container (like a zip-lock bag) and measure the mass before and after. Vinegar and baking soda in a sealed bag is a classic: the bag inflates with gas, but the mass stays the same. Then repeat without sealing to see how escaping gas makes it seem like mass was lost.
+Part 1: weigh a closed plastic box with toy bricks built as one model, take the model apart inside, and weigh again: same mass.
+
+Part 2: weigh an open cup with a little vinegar and, beside it on the same scale, a paper with one teaspoon of baking soda. Pour the soda in, wait until the fizzing stops, and weigh cup and paper again: the scale shows less, because gas went into the room. Goggles on, face away.
+
+The sealed version is shown on a video. Never close a bag, bottle or jar in which gas forms: it can burst.
 
 ## Common Misconceptions
 - When something burns and seems to disappear, the mass has not been destroyed — it has been converted to gases (like CO2 and water vapor) that escape into the air.

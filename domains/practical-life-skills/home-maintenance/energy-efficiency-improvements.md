@@ -31,7 +31,7 @@ Energy-efficient homes use less fuel for heating and cooling, reducing utility b
   options:
     - "Replace old single-pane windows with double-pane windows"
     - "Install a new high-efficiency furnace"
-    - "Seal air leaks around electrical outlets, attic hatches, and plumbing penetrations"
+    - "Seal air leaks around window and door frames, attic hatches, and plumbing penetrations"
     - "Add solar panels to offset electricity consumption"
   answer: 2
   explanation: "Air sealing is the highest-ROI improvement: it costs $50–$200 in materials and can reduce heating and cooling costs by 10–20%. Window replacement (option A) is typically last to pencil out, costing $300–$1,000 per window with a 20–30 year payback. Furnace replacement and solar are significant investments that assume you've already minimized losses through the building envelope."
@@ -54,7 +54,7 @@ Energy-efficient homes use less fuel for heating and cooling, reducing utility b
 - question: "Air sealing is typically the highest-ROI energy efficiency improvement because air convection accounts for a surprisingly large share of heating and cooling loss, and the materials cost is very low."
   type: true-false
   answer: true
-  explanation: "Air leakage (convection) is responsible for a large portion of energy loss in many homes, and sealing gaps with caulk, spray foam, and weatherstripping costs only $50–$200 in materials. This combination — high impact, low cost — produces a payback period measured in months rather than years or decades, making it the best starting point before investing in more expensive improvements."
+  explanation: "Air leakage (convection) is responsible for a large portion of energy loss in many homes, and sealing gaps with caulk, spray foam, and weatherstripping costs only $50–$200 in materials (chimneys, flues, vents and electrical boxes are not sealed with foam or caulk). This combination — high impact, low cost — produces a payback period measured in months rather than years or decades, making it the best starting point before investing in more expensive improvements."
 
 - question: "Explain why the correct order of energy efficiency improvements (audit → air sealing → insulation → HVAC → appliances/windows) maximizes the return on investment."
   type: short-answer
@@ -66,7 +66,9 @@ Energy-efficient homes use less fuel for heating and cooling, reducing utility b
 
 Your work on home systems and insulation gives you the framework to think about energy efficiency systematically. A home loses energy through three mechanisms: **conduction** (heat moving through solid materials like walls, roofs, and floors), **convection** (air leaking in and out through gaps and cracks), and **radiation** (heat transferring via infrared through windows and walls). Most energy-efficiency improvements target one or more of these pathways, and the highest-ROI improvements almost always address air leakage first — because it's cheap to fix and responsible for a surprisingly large portion of heating and cooling loss.
 
-The best starting point is a **home energy audit**, either a professional blower-door test (which pressurizes the home to measure air leakage and find where it occurs) or a DIY audit using your hand, a stick of incense, or an inexpensive thermal camera. Common air leak locations are attic hatches, electrical outlets and switches on exterior walls, plumbing and HVAC penetrations, fireplace dampers, and the sill plate (where the house framing sits on the foundation). Sealing these with caulk, spray foam, or weatherstripping typically costs $50–$200 in materials and can reduce heating and cooling costs by 10–20%. No other improvement delivers a better cost-per-dollar-saved ratio.
+The best starting point is a **home energy audit**, either a professional blower-door test (which pressurizes the home to measure air leakage and find where it occurs) or a simple check with a tissue or strip of paper on a windy day, or an inexpensive thermal camera (no candle, match or incense). Common air leak locations are attic hatches, electrical outlets and switches on exterior walls, plumbing and HVAC penetrations, fireplace dampers, and the sill plate (where the house framing sits on the foundation). Who seals what: an adult seals window and door frames and the attic hatch from below. For outlets and switches, the only thing is a foam gasket put behind the cover by an electrician; never foam or caulk in an electrical box. Fireplace damper, flue, chimney and furnace vent: never foam or caulk there; call a chimney or heating professional. Never block a vent or the air opening of a gas appliance. A tighter house needs working CO alarms on every floor, and a check of gas appliances. Spray foam: adult only, no child near, windows open, no flame or pilot light. An attic with pebble-like loose insulation may hold asbestos: stay out.
+
+Sealing typically costs $50–$200 in materials and can reduce heating and cooling costs by 10–20%. No other improvement delivers a better cost-per-dollar-saved ratio.
 
 After air sealing, **insulation** is the next priority — particularly in the attic, where heat loss is greatest (heat rises) and installation is most accessible. Insulation improvements in walls and floors are more expensive and disruptive, typically justified only during major renovations. **HVAC improvements** (programmable thermostats, furnace tune-ups, duct sealing) often follow because even a well-insulated home wastes energy if conditioned air leaks out of ducts before reaching living spaces. A programmable thermostat that drops the temperature 8°F for 8 hours a day saves roughly 10% on annual heating costs with no comfort tradeoff.
 

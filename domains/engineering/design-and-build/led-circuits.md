@@ -25,21 +25,23 @@ status: validated
 An LED (Light-Emitting Diode) is a small, efficient light that is used in nearly every electronic device — from phone screens to traffic lights to holiday decorations. Unlike a regular light bulb, an LED only allows current to flow in one direction: the longer leg (anode) must connect to the positive side of the battery and the shorter leg (cathode) to the negative side. If connected backward, the LED will not light up and may be damaged. LEDs also need a resistor in the circuit to limit current, or the LED will burn out quickly. Building LED circuits teaches directional current flow and the engineering concept of protecting components from excessive current.
 
 ## How It's Best Learned
-Give students an LED, a coin cell battery (3V), and have them make it light by sandwiching the LED legs around the battery — positive leg on the positive side. Then have them flip it — nothing lights. This immediately demonstrates polarity. Then build a proper circuit with wires and add a resistor, explaining that it limits current to protect the LED. Challenge students to build a circuit with multiple LEDs (series vs. parallel) and observe the brightness differences. Create LED greeting cards or name badges as a project that combines circuits with design.
+A grown-up is beside the child and stays; the grown-up builds the circuit and puts the batteries in last. Use two new plain zinc-carbon AA batteries, 1.5 volts each, in a holder for two (3 volts together), a 100 ohm resistor and a red LED, all in one loop. The resistor and the LED are always in the loop; never a wire from end to end. No button or coin battery, no lithium, rechargeable or 9 volt battery. A swallowed button battery burns the throat within hours: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666. Wire or battery warm: the child lets go and steps back; the grown-up opens the loop at a cool, coated part and leaves a hot battery alone until it is cold.
+
+The child sees that the LED lights, the grown-up turns the LED round, and the child says what changed: this shows polarity. The child draws the loop and marks the long leg (+) and the short leg. Compare series and parallel in drawings, not with more batteries. For design, the child draws a card or badge on paper with a colored spot where the light would be; no battery goes into a card.
 
 ## Common Misconceptions
 - LEDs work the same way as regular light bulbs. (LEDs are diodes — they only allow current in one direction. Regular bulbs work with current flowing in either direction. LEDs also use much less energy and last much longer.)
-- If an LED does not light up, it is broken. (The most common reason is reversed polarity — the LED is connected backward. Try flipping it before assuming it is broken.)
+- If an LED does not light up, it is broken. (The most common reason is reversed polarity — the LED is connected backward. The grown-up takes the battery out and turns the LED round before anybody says it is broken.)
 - LEDs do not need resistors because they are low-power. (Without a resistor, too much current flows through the LED, and it burns out quickly — sometimes within seconds. The resistor is a critical protection component.)
 
 ## Questions
 
 ```yaml
-- question: "You connect an LED to a battery and it does not light up, but you know the battery is good. What is the most likely problem?"
+- question: "A battery, a resistor and an LED are in one loop. The LED does not light up, but the battery is good. What is the most likely problem?"
   type: multiple-choice
   options: ["The LED is burned out", "The wires are too thin", "The LED is connected backward — the positive and negative legs are reversed", "LEDs do not work with batteries"]
   answer: 2
-  explanation: "LEDs are diodes, which means they only allow current to flow in one direction. If the longer leg (positive, anode) is connected to the negative terminal and vice versa, no current flows and the LED stays dark. Flipping the LED should fix the problem immediately."
+  explanation: "LEDs are diodes, which means they only allow current to flow in one direction. If the longer leg (positive, anode) is connected to the negative terminal and vice versa, no current flows and the LED stays dark. Turning the LED round should fix it: the grown-up takes the battery out first, turns the LED, then puts the battery back."
 
 - question: "An LED does not need a resistor because LEDs use very little power."
   type: true-false
@@ -61,4 +63,4 @@ This polarity — the fact that direction matters — is the first new concept L
 
 The second important lesson is **protecting components**. If you connect an LED directly to a battery without anything limiting the current, too much current flows and the LED **burns out** — sometimes within seconds. To prevent this, engineers add a **resistor** to the circuit. A resistor is a component that limits how much current can flow, like a narrow section of pipe that restricts water flow. With the right resistor, the LED gets enough current to glow brightly but not so much that it is damaged. This is a fundamental engineering principle: designing circuits that protect their own components.
 
-Once you understand polarity and resistors, you can build impressive LED projects. An LED greeting card uses a coin cell battery, a small switch, and an LED hidden inside a paper fold. An LED name badge puts your name in lights. Multiple LEDs can be connected in series (one after another in a single loop — they share the current and may be dimmer) or in parallel (each with its own loop back to the battery — each gets full brightness, but the battery drains faster). Each arrangement has trade-offs, and choosing the right one is an engineering decision.
+Once you understand polarity and resistors, you can understand how impressive LED projects work. Shop-bought light-up cards and badges hide a tiny coin battery. It stays shut in: do not open one. If the battery comes out, give it to a grown-up at once. If anybody may have swallowed one: emergency room at once, National Battery Ingestion Hotline 1-800-498-8666. Look at such things and find the LED; do not build one. Multiple LEDs can be connected in series (one after another in a single loop — they share the current and may be dimmer) or in parallel (each with its own loop back to the battery — each gets full brightness, but the battery drains faster). Each arrangement has trade-offs, and choosing the right one is an engineering decision.

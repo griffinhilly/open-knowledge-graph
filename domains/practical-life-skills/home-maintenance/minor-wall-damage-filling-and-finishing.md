@@ -21,13 +21,17 @@ status: validated
 # Minor Wall Damage Filling and Finishing
 
 ## Core Idea
-Nail holes, small cracks, and gouges in drywall are filled with spackle or joint compound, sanded smooth, and painted. This technique works for damage under 1 inch; larger cracks require tape and multiple coats.
+Nail holes, small cracks, and gouges in drywall are filled with spackle or joint compound, smoothed and painted, after asking how old the house is. This technique works for damage under 1 inch; larger cracks require tape and multiple coats.
 
 ## How It's Best Learned
-Fill a nail hole in an inconspicuous area. Sand it level. Apply a second coat if needed. Paint to match the wall. Practice on several holes to develop judgment about filling thickness and sanding technique.
+Practice on a piece of cardboard with a small dent: fill it with playdough, press it smooth, spread the edge thin.
+
+On a real wall: first ask when the house was built. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+Paint and filler known to be new: an adult fills the nail hole, lets it dry and smooths it with a barely damp sponge instead of sandpaper. The learner looks from the side with a lamp and says whether it shows. No damp sponge near an outlet or switch. Dry powder filler is mixed by an adult: do not breathe the dust.
 
 ## Common Misconceptions
-- One coat of spackle is sufficient. - You can fill cracks without using tape. - Sanding is optional. - All drywall compounds dry white and don't shrink.
+- One coat of spackle is sufficient. - You can fill cracks without using tape. - "Sanding is always the first step." (No: in a home built before 1978, or of unknown age, no sanding before the paint is tested. New filler can be smoothed with a barely damp sponge.) - All drywall compounds dry white and don't shrink.
 
 ## Questions
 
@@ -36,7 +40,7 @@ Fill a nail hole in an inconspicuous area. Sand it level. Apply a second coat if
   type: multiple-choice
   options:
     - "Sand aggressively to level the surrounding wall down to match the divot"
-    - "Apply a thin second coat of spackle to fill the shrinkage divot, then sand smooth"
+    - "Add a thin second coat of spackle, then smooth it with a barely damp sponge"
     - "The divot means you used the wrong product — remove the spackle and switch to joint compound"
     - "Paint over it directly; the divot is too small to show through paint"
   answer: 1
@@ -74,6 +78,8 @@ From your study of interior finish damage types, you know how to identify the ch
 
 **Spackle** and **joint compound** are the two primary fill materials, and they behave differently. Lightweight spackle dries quickly (30-60 minutes) and is ideal for small holes under half an inch — nail holes, picture hooks, small dings. It comes pre-mixed, shrinks minimally, and sands easily. Joint compound (sometimes called "mud") dries more slowly (overnight), shrinks more as it dries, and is better suited for larger repairs and any area that will be taped. For nail holes, spackle is almost always the right choice. The key rule is this: **expect shrinkage**. Even spackle shrinks slightly as moisture evaporates. A fill that looks level when wet will typically show a slight divot once dry, requiring a second thin coat. Applying one thick coat and hoping for a flat result is the most common beginner mistake.
 
-The application sequence builds from the inside out. For a nail hole, the approach is: apply a thin first coat slightly proud of the surface (slightly above flush), let it dry completely, sand lightly with 120-grit sandpaper until level, apply a thin second coat if needed to fill any remaining divot, dry again, sand with 220-grit for a smooth final surface. **Feathering** — gradually thinning the compound out over a wider area around the repair — is the technique that makes a patch blend invisibly. A hard edge at the perimeter of a patch reads as a visible bump when light grazes the wall. A feathered edge transitions gradually enough that the eye doesn't detect it.
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Old wall filler, bumpy ceilings, old floor tiles and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill or sweep it; a trained professional takes the sample. Do not work near an outlet or switch: never push a tool or wet filler into a hole beside one.
+
+The application sequence builds from the inside out. For a nail hole, the approach is: apply a thin first coat slightly proud of the surface (slightly above flush), let it dry completely, wipe with a barely damp sponge until level, apply a thin second coat if needed, dry again, wipe smooth again. If sanding is needed: only new filler, an adult with a dust mask and eye protection, children out of the room, dust wiped up damp. **Feathering** — gradually thinning the compound out over a wider area around the repair — is the technique that makes a patch blend invisibly. A hard edge at the perimeter of a patch reads as a visible bump when light grazes the wall. A feathered edge transitions gradually enough that the eye doesn't detect it.
 
 Paint matching completes the repair, and from your study of paint product selection you know that sheen level and color must both match. A patched area painted with flat paint on a wall finished in eggshell will show the repair even if the color is perfect — sheen difference creates visible texture variation in raking light. Test paint compatibility: prime the patch first (especially over spackle, which is highly absorbent and will cause paint to dry to a different sheen than the surrounding wall). Apply paint in thin coats using the same application method as the original finish. For repairs in high-traffic or high-visibility areas, feathering and priming are not optional steps — they are what separates a professional-looking repair from one that is immediately visible to anyone who knows what to look for.

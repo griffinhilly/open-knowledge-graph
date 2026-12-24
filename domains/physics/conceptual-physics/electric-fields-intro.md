@@ -24,7 +24,7 @@ status: validated
 An electric field is an invisible region of influence around any charged object. It describes the force that would be felt by a positive test charge placed at any point in the surrounding space. Electric field lines point away from positive charges and toward negative charges. The field is stronger where the lines are closer together. Electric fields allow charges to exert forces on each other without touching — they are how charges "communicate" across space.
 
 ## How It's Best Learned
-Sprinkle small pieces of thread or grass seed in oil between charged plates to see field line patterns. Draw field lines around single charges and pairs of charges. Discuss how the concept of a field replaces the mysterious "action at a distance" — the field exists in the space between charges and mediates the force.
+Watch a video or use a simulation of seeds in oil between charged plates to see field line patterns. At the table, rub a balloon on hair and hold it near tiny bits of paper; note how the distance changes the pull. No high-voltage supply and no home-made one. Draw field lines around single charges and pairs of charges. Discuss how the concept of a field replaces the mysterious "action at a distance" — the field exists in the space between charges and mediates the force.
 
 ## Common Misconceptions
 - Electric fields only exist between charged objects. (Every charged object has a field that extends in all directions through all of space, though it weakens with distance.)

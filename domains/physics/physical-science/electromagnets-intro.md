@@ -20,10 +20,18 @@ status: validated
 # Electromagnets
 
 ## Core Idea
-An electromagnet is a magnet made by wrapping wire around an iron nail or rod and running electricity through the wire. When the electricity flows, the nail becomes a magnet that can pick up paper clips and other iron objects. When the electricity stops, the magnetism goes away. Unlike permanent magnets, electromagnets can be turned on and off, and their strength can be changed by adding more wire coils or more battery power.
+An electromagnet is a magnet made by wrapping wire around an iron nail or rod and running electricity through the wire. When the electricity flows, the nail becomes a magnet that can pick up paper clips and other iron objects. When the electricity stops, the magnetism goes away. Unlike permanent magnets, electromagnets can be turned on and off, and their strength can be changed by adding more wire coils or more current (engineers do this).
 
 ## How It's Best Learned
-Have students wrap insulated wire around a large iron nail, connect it to a battery, and count how many paper clips it can pick up. Change the number of coils and the number of batteries and compare results. Turn the battery off to see the magnetism disappear.
+A grown-up is beside the child and stays; the grown-up connects the battery, the child wraps and counts.
+
+Use one new plain zinc-carbon AA battery, 1.5 volts, in a holder; coated wire, 40 to 60 turns around a big iron nail (blunt end up or taped); and a small bulb in a holder in the same loop, always: without it the wire is a short circuit and gets hot enough to burn.
+
+Connect for a few seconds at a time, then the grown-up takes the battery out. Wire or battery warm: let go, step back and call. The grown-up takes the battery out once it is cool and does not use it again. Smoke: everyone out, 911 from outside.
+
+Compare 20, 40 and 60 turns. The battery stays the same: no second battery, no bigger one, never 9 volt, lithium, rechargeable, and never an outlet.
+
+Paper clips are counted and put away: small children choke on them. Keep away from phones, cards and pacemakers.
 
 ## Common Misconceptions
 - Electromagnets are permanent. (They only work when electricity is flowing; turn off the current and the magnetism stops.)
@@ -52,10 +60,10 @@ Have students wrap insulated wire around a large iron nail, connect it to a batt
 ```
 
 ## Explainer
-What if you could build a magnet that turns on and off with the flip of a switch? That is exactly what an **electromagnet** is. Take an iron nail, wrap wire around it many times, and connect the wire to a battery. The moment electricity flows, the nail becomes a magnet. Turn off the battery, and the magnetism disappears. This ability to control magnetism is what makes electromagnets so incredibly useful.
+What if you could build a magnet that turns on and off with the flip of a switch? That is exactly what an **electromagnet** is. Picture an iron nail with coated wire wrapped around it many times. When electricity flows through the wire, the nail becomes a magnet. When it stops, the magnetism is gone. (Building one: only as in "How It's Best Learned", with a grown-up.) This ability to control magnetism is what makes electromagnets so incredibly useful.
 
 Here is how it works. When electric current flows through a wire, it creates a small magnetic field around the wire. A straight wire's field is too weak to notice. But when you **coil** the wire into a tight spiral around an iron core, each loop's magnetic field adds to the next. The iron core strengthens the field even more by aligning its atoms with the magnetic force. The result is a magnet strong enough to pick up handfuls of paper clips or, in industrial versions, entire cars.
 
-You can control the **strength** of an electromagnet in two easy ways. First, add more coils of wire — each coil adds more magnetic force. Second, increase the electric current by using a stronger battery or more batteries. Scientists and engineers adjust these two factors to make electromagnets as strong or as weak as they need for any job.
+You can control the **strength** of an electromagnet in two easy ways. First, add more coils of wire — each coil adds more magnetic force. Second, more electric current. That also makes the wire hotter, so only engineers with the right wire and cooling do this; at home the battery stays the same. Scientists and engineers adjust these two factors to make electromagnets as strong or as weak as they need for any job.
 
 Electromagnets are everywhere in modern life. Inside a junkyard crane, a giant electromagnet picks up scrap metal and drops it by cutting the power. Inside your doorbell, a small electromagnet pulls a metal arm to strike the bell. Electric motors — in fans, washing machines, and electric cars — use electromagnets to spin. MRI machines in hospitals use extremely powerful electromagnets to create images of the inside of your body. The combination of electricity and magnetism is one of the most powerful partnerships in all of science.
