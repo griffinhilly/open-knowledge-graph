@@ -1,7 +1,13 @@
 name: Correction
-description: Report an error in an existing topic (wrong prerequisite, inaccurate content, etc.)
+description: Report an error in an existing topic (unsafe advice, inaccurate content, wrong prerequisite, etc.)
 labels: ["correction"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. This form is public: please leave out names, phone numbers and anything private about you or a child.
+
+        This form is not for emergencies. If somebody is in danger now, call 911 or your local emergency number.
   - type: input
     id: topic-id
     attributes:
@@ -15,10 +21,12 @@ body:
     attributes:
       label: Error Type
       options:
+        - Unsafe or harmful advice
         - Wrong prerequisite (should be added or removed)
         - Incorrect core idea or explanation
         - Wrong domain or course placement
         - Wrong developmental stage
+        - Quiz question or practice card is wrong or unclear
         - Duplicate of another topic
         - Other
     validations:

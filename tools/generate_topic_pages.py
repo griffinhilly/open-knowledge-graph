@@ -113,6 +113,20 @@ def load_all_topics():
     return all_data, all_sections
 
 
+CORRECTION_FORM = "https://github.com/griffinhilly/open-knowledge-graph/issues/new"
+
+
+def correction_link(tid, title):
+    """Link to the GitHub correction form with the topic filled in.
+
+    `topic-id` is the field id in .github/ISSUE_TEMPLATE/correction.yml.
+    """
+    query = urllib.parse.urlencode(
+        {"template": "correction.yml", "title": f"Correction: {title}", "topic-id": tid})
+    return (f'<p class="correction">Something wrong, unclear or unsafe on this page? '
+            f'<a href="{CORRECTION_FORM}?{html_mod.escape(query)}" rel="nofollow">Suggest a correction</a></p>')
+
+
 def build_graphs(all_data):
     """Build prerequisite and dependent graphs."""
     prereqs_of = defaultdict(list)   # tid -> [(prereq_id, type)]
@@ -530,6 +544,7 @@ h1 {{
 }}
 .hidden {{ display:none; }}
 
+.correction {{ font-size:14px; color:#99a; margin:20px 0; }}
 .score-bar {{
   display:flex; gap:12px; align-items:center;
   padding:16px 20px; margin-bottom:28px;
@@ -558,6 +573,8 @@ h1 {{
 </div>
 
 {all_questions_html}
+
+{correction_link(tid, title)}
 
 </div>
 <script>
@@ -1076,6 +1093,7 @@ h1 {{
 }}
 .goal-toggle .star {{ font-size:14px; }}
 
+.correction {{ font-size:14px; color:#99a; margin:20px 0; }}
 .site-context {{
   font-size:12.5px; color:#556; margin-bottom:20px;
 }}
@@ -1263,6 +1281,8 @@ h1 {{
 {"<div class='explainer-section'><h2>Explainer</h2>" + markdown_to_html(explainer) + "</div>" if explainer else ""}
 
 {_render_cta(is_reflective, tid, questions)}
+
+{correction_link(tid, title)}
 
 <div class="section">
   <h2>Prerequisite Chain</h2>

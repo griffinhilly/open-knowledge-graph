@@ -94,10 +94,14 @@ A **scam** pulls at a feeling so that you act before you think. Here are four pu
 
 Silence is the most important one. Whoever wants you to hide something from the people who look after you is not on your side.
 
-A message can look and sound right, and a voice can be copied too. So stop and do not answer. Do not use its link or number. Take your own way: the number you always use, or the person face to face. Show it to a grown-up. Nobody honest asks for a password, a code, gift cards or silence.
+A message can look and sound right, and a voice can be copied too. So stop and do not answer. Do not use its link or number. Take your own way: the number you always use, or the person face to face. Show it to a grown-up. Nobody honest asks for a password, a code, a private picture, gift cards or silence.
 
 If you clicked, typed, paid or sent something, tell a grown-up you trust at once. It is not your fault and you are not in trouble. If the first one does not help, tell another.
 
 Then a grown-up acts at once: changes the password, or calls the bank or card company with the number on the card. Keep a gift card and its receipt. In the US, a grown-up reports it at ReportFraud.ftc.gov. Somebody asks for a fee to get lost money back? That is a scam too.
 
-Does a message frighten you, or does somebody want you to hide something? Send nothing, pay nothing and do not answer. Erase nothing. Show it to a grown-up you trust now, and to another one if nobody listens. If you are in danger now, call 911, or your own emergency number outside the US. You are not in trouble, and telling later still helps.
+Does somebody threaten you, perhaps with a picture of you? Does somebody ask for a private picture? Does somebody you know only online want to meet you? Send nothing more, pay nothing, do not go and stop answering. Keep the account and the messages. Tell a grown-up you trust now, and another one if nobody listens. If you are in danger now, call 911. You have done nothing wrong, also if you sent something or paid.
+
+For grown-ups: stay calm, do not scold, and do not leave the child alone with it. Call 911 if there is danger now. Report the person to the site, then block them, and erase neither the account nor the messages. In the US, also report it at report.cybertip.org or 1-800-843-5678, day and night. Free help to take pictures down without uploading them: takeitdown.ncmec.org. Nobody copies the picture or sends it on. Elsewhere, the police or a child helpline.
+
+Do you want to die or hurt yourself, or does somebody say so? Tell a grown-up at once, and another one if nobody listens. Call 911 if anybody is hurt or in danger now. Nobody stays alone with this. In the US you can call or text 988, day or night.
