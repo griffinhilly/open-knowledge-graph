@@ -30,7 +30,7 @@ PA system design involves understanding coverage patterns, speaker placement, ti
 Gain before feedback — the amount of gain achievable before the microphone picks up its own amplified signal and causes feedback — is the fundamental constraint of live sound. It is maximized by: using directional microphones, positioning microphones close to sources, keeping monitors behind (rather than in front of) microphones, using acoustic treatment to reduce room modes, and applying narrow parametric EQ cuts at feedback frequencies (identified through a ring-out process before the show).
 
 ## How It's Best Learned
-Ring out a wedge in an empty room with the vocal mic in its performance position: raise the monitor gain until a tone starts to feed back, find its frequency on an analyzer, notch it with a narrow cut, and repeat for the next two or three. Then compute the delay for a fill speaker as its distance from the main PA divided by about 340 m/s; 17 m gives about 50 ms.
+Work with a short recording of feedback, at low level on speakers: read its frequency on an analyzer and set a narrow cut there, then repeat with two or three other recordings. A real wedge is rung out only with an experienced engineer who has a hand on the fader: nobody near the wedge, nobody wearing in-ear monitors, hearing protection on, limiter on, raise slowly, pull down at the first ring. Feedback can jump to a very loud howl; 85 dBA and more can harm hearing for good, and louder does it faster. Then compute the delay for a fill speaker as its distance from the main PA divided by about 340 m/s; 17 m gives about 50 ms.
 
 ## Common Misconceptions
 - Feedback can only be stopped by turning everything down. (Directional mics, close placement, monitor positioning and narrow EQ cuts all raise the gain available before feedback.)
@@ -69,7 +69,7 @@ Ring out a wedge in an empty room with the vocal mic in its performance position
     - "Replace the wedge monitor with an omnidirectional speaker"
     - "Increase the main PA volume to mask the feedback"
   answer: 1
-  explanation: "Feedback occurs at specific room resonant frequencies. A narrow EQ notch (high Q, 3–6 dB cut) at the feedback frequency breaks the loop without significantly degrading the monitor mix. This is more surgical than broad level reduction."
+  explanation: "Pull that one wedge down at once for a moment, to protect ears, then find the frequency; turning all monitors down for good is no fix. Feedback happens at certain frequencies. A narrow EQ notch (high Q, 3–6 dB cut) at the feedback frequency breaks the loop without significantly degrading the monitor mix. This is more surgical than broad level reduction."
 
 ```
 

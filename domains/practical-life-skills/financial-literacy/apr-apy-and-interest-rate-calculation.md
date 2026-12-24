@@ -48,10 +48,10 @@ APR and APY are interchangeable (they account for compounding differently). High
   type: multiple-choice
   options:
     - "Bank A, because 6% is greater than 5.9%"
-    - "Bank B, because APY already includes compounding and is the correct basis for comparison"
-    - "Bank A, because monthly compounding produces more interest than annual compounding"
+    - "Bank B, because an APY is always better than an APR"
+    - "Bank A, because 6% compounded monthly is about 6.17% APY, more than 5.9%"
     - "They are equivalent — APR and APY represent the same rate expressed differently"
-  answer: 1
+  answer: 2
   explanation: "Bank A's 6% APR compounded monthly converts to APY = (1 + 0.06/12)^12 − 1 ≈ 6.17%. Since Bank B's APY of 5.9% is lower than 6.17%, Bank A is actually better. The trap in option A is comparing the stated rates directly (6% vs. 5.9%) without converting to the same basis. APY is the correct comparison because it captures the full effect of compounding — always compare APYs when evaluating savings accounts."
 
 - question: "A credit card advertises a 20% APR. Why might advertising APR rather than APY be considered favorable to the lender?"
@@ -88,4 +88,4 @@ Here's a concrete example. Suppose a savings account advertises a 6% APR, compou
 
 The same arithmetic applies in reverse for borrowing, but now you're the one paying the interest. A credit card with a 24% APR compounded daily has an APY of about 27.1%. The advertised APR looks lower than the true annual cost. Lenders are legally required to disclose APR under the Truth in Lending Act in the U.S., which means the advertised number is often the one that makes the product look more attractive. Savvy borrowers convert APR to APY to understand the real cost: APY = (1 + APR/n)^n − 1, where n is the number of compounding periods per year.
 
-The strategic implication is straightforward: when you're **saving**, look for the highest APY. When you're **borrowing**, look for the lowest APY (even if the lender advertises APR). The same 5% stated rate can translate to very different real costs depending on how often the interest compounds. For mortgages and auto loans with monthly payments, the math is more complex because principal reduces over time — but understanding APR vs. APY is the foundation that makes those more advanced calculations interpretable.
+The strategic implication is straightforward: when you're **saving**, look for the highest APY. When you're **borrowing**, compare APR with APR for the same amount and the same number of years: the APR of a loan also includes fees that the lender charges. Then compare the total you pay back. On a credit card, paying the full statement balance by the due date usually means no interest at all. The same 5% stated rate can translate to very different real costs depending on how often the interest compounds. For mortgages and auto loans with monthly payments, the math is more complex because principal reduces over time — but understanding APR vs. APY is the foundation that makes those more advanced calculations interpretable.

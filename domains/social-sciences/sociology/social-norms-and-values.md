@@ -30,7 +30,7 @@ status: validated
 Social norms are shared expectations about appropriate behavior in given situations. They range from folkways (informal, weakly enforced customs like table manners) to mores (strongly held moral norms) to taboos (absolute prohibitions). Values are the broader principles—freedom, loyalty, equality—that underlie and justify norms. Sanctions, both positive (rewards) and negative (punishments), enforce norms and can be formal (laws, institutional rules) or informal (gossip, ostracism, praise). Understanding how norms vary by context, culture, and social position is foundational to analyzing conformity and deviance.
 
 ## How It's Best Learned
-Conduct a 'norm-breaking' experiment (standing the wrong way in an elevator, maintaining unusual eye contact) and observe reactions. Compare formal and informal sanctions for the same behavior in different social contexts.
+Watch filmed norm-breaking experiments, such as the elevator scene, and list each reaction: looks, moving away, jokes, words. Or break a harmless custom among friends or family who will take it well, such as eating dessert first, and explain it right after. Do not stare at strangers, stand too close, follow or touch: it frightens people and can end in violence. Compare formal and informal sanctions for the same behavior in different social contexts.
 
 ## Common Misconceptions
 - Norms are not the same as averages — many people violate widely-held norms, yet the norms persist.
@@ -45,7 +45,7 @@ Conduct a 'norm-breaking' experiment (standing the wrong way in an elevator, mai
     - "Disappeared, since most people violate it"
     - "Never truly existed since it was never uniformly followed"
     - "Persisted as a prescriptive expectation even though most behavior deviates from it, because norms are not statistical averages"
-    - "Become a folkway rather than a mere"
+    - "Become a taboo rather than a folkway"
   answer: 2
   explanation: "This question targets the most important misconception about norms: that they describe what most people do. They don't — norms prescribe what people *should* do, backed by social pressure and internal guilt. The awkwardness and apologies show that the norm is still operating. If norms were just averages, no one would feel guilty about doing what most people do. A norm can persist robustly even when most individuals violate it."
 
@@ -55,7 +55,7 @@ Conduct a 'norm-breaking' experiment (standing the wrong way in an elevator, mai
     - "Both violate mores; both produce moral outrage"
     - "The dinner behavior violates a folkway (producing social awkwardness or disapproval); the fraud violates a more (producing moral condemnation)"
     - "Both violate folkways; both produce mild discomfort"
-    - "The dinner behavior violates a taboo; the fraud violates a mere"
+    - "The dinner behavior violates a taboo; the fraud violates a folkway"
   answer: 1
   explanation: "Folkways are informal customs whose violation produces mild social discomfort or judgment — eating with your hands is rude, not evil. Mores are norms with genuine moral weight whose violation triggers condemnation, because they protect important social values. The key distinction is moral force: a folkway violation makes you look bad; a more violation makes you a bad person, at least in the eyes of that group."
 
@@ -83,4 +83,4 @@ The most useful way to think about norms is as a hierarchy of constraint and mor
 
 **Values** sit above norms in the conceptual hierarchy — they are the broad principles (freedom, loyalty, justice, family, achievement) that norms operationalize. The relationship between them is not perfectly consistent, which is where a great deal of social tension lives. American culture endorses equality as a value while historically maintaining and still practicing discriminatory norms. This gap between espoused values and enacted norms is not hypocrisy in a simple psychological sense — it reflects the fact that abstract values and specific behavioral habits are maintained by different social mechanisms and can be out of sync for long periods.
 
-**Sanctions** are the enforcement mechanism that gives norms their teeth. They can be formal — codified in law, institutional rules, or official procedures (a prison sentence, a traffic fine, academic expulsion) — or informal — delivered through the reactions of others in everyday life (gossip, ostracism, praise, disapproval, a raised eyebrow). Informal sanctions are often more powerful than formal ones for sustaining everyday norms, because they operate constantly and do not require institutional machinery. The experiment described in the learning advice — violating a minor norm and observing reactions — makes this visible: even a trivial deviation from expected behavior (standing the wrong way in an elevator) triggers discomfort and subtle corrective behavior in bystanders who never consciously registered that a norm was operating.
+**Sanctions** are the enforcement mechanism that gives norms their teeth. They can be formal — codified in law, institutional rules, or official procedures (a prison sentence, a traffic fine, academic expulsion) — or informal — delivered through the reactions of others in everyday life (gossip, ostracism, praise, disapproval, a raised eyebrow). Informal sanctions are often more powerful than formal ones for sustaining everyday norms, because they operate constantly and do not require institutional machinery. Filmed norm-breaking experiments make this visible: even a trivial deviation from expected behavior (standing the wrong way in an elevator) triggers discomfort and subtle corrective behavior in bystanders who never consciously registered that a norm was operating.

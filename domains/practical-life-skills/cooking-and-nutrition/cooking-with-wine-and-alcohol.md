@@ -29,13 +29,13 @@ status: validated
 # Cooking with Wine and Alcohol
 
 ## Core Idea
-Adding wine, beer, or spirits to dishes adds flavor and acidity that burns off during cooking, leaving concentrated flavors and depth. Different alcohols bring distinct flavor profiles—wine adds acidity and tannins, beer adds sweetness, spirits add warmth.
+Adding wine, beer, or spirits to dishes adds flavor and acidity that grow stronger as the liquid cooks down. Part of the alcohol always stays in the dish; how much depends on time and method. Leave it out for children, in pregnancy, and for people who do not drink or are in recovery; stock with a little vinegar or lemon juice does the job. Different alcohols bring distinct flavor profiles—wine adds acidity and tannins, beer adds sweetness, spirits add warmth.
 
 ## How It's Best Learned
-Deglaze a pan with both wine and water in parallel, comparing flavor depth. Taste wine-based sauces at various reduction stages to understand how alcohol burns off and flavors concentrate.
+An adult makes two small pan sauces, one with wine and one with stock and a little vinegar, and compares the flavor. Turn the burner off and take the pan off the heat before the wine goes in, pour it from a measuring cup, not the bottle, keep a lid beside the stove, and never pour alcohol into a smoking pan. Taste the sauce early and late in the reduction to notice how the flavors grow stronger; alcohol is still in it. The tasters are adults who can have alcohol.
 
 ## Common Misconceptions
-- Alcohol remains in the finished dish (prolonged cooking burns off most or all)
+- All the alcohol cooks off (some always stays: about 85% when it is added to a boiling sauce and taken off the heat, 75% after flaming, 40% after 15 minutes of simmering, 25% after 1 hour, 10% after 2 hours, 5% after 2.5 hours)
 - Any wine works the same (cheap cooking wine differs from quality wine; beer and spirits create different profiles)
 - You must use wine (water and stock can deglaze, but wine adds unique depth)
 
@@ -62,15 +62,15 @@ Deglaze a pan with both wine and water in parallel, comparing flavor depth. Tast
   answer: 2
   explanation: "The fond — the caramelized brown bits stuck to the pan — dissolves more readily in acidic liquid. Wine's acidity (from tartaric and malic acids) accelerates this dissolution, releasing concentrated Maillard reaction products into the sauce. Additionally, wine's own flavor compounds (fruit acids, tannins, esters) remain in the sauce as the liquid reduces, contributing layered flavor that plain water cannot provide."
 
-- question: "Alcohol added to a dish at the beginning of a long braise (2+ hours) will be nearly completely cooked off by the time the dish is served."
+- question: "A braise that simmers for 2.5 hours still holds a small part, about 5%, of the alcohol that was added."
   type: true-false
   answer: true
-  explanation: "Alcohol boils at 78°C, well below water's 100°C. In prolonged cooking, the vast majority of alcohol evaporates. Studies show that a 2.5-hour simmer retains less than 5% of added alcohol. Short-cooking methods (flambéing for 15 seconds) retain much more. The common fear that wine-braised dishes remain alcoholic is unfounded for extended cooking — what remains is the flavor, not the intoxicant."
+  explanation: "Alcohol boils at 78°C, but it is mixed with water and leaves slowly. Left over: 40% after 15 minutes of simmering, 25% after 1 hour, 10% after 2 hours, 5% after 2.5 hours, and 75% after flaming. So 'it all cooks off' is wrong; anyone who must avoid alcohol, as in pregnancy or recovery, leaves it out."
 
 - question: "The main reason to use wine in cooking rather than plain water is to retain some alcohol content in the finished dish for flavor."
   type: true-false
   answer: false
-  explanation: "The alcohol is largely cooked off during the cooking process, so residual alcohol is not the point. Wine contributes acidity (which brightens flavor and dissolves fond), natural sugars (which add body and browning potential), and a complex array of flavor compounds — tannins, esters, fruit acids — that remain after the alcohol evaporates. Using wine is about flavor chemistry, not alcohol content."
+  explanation: "Some alcohol stays, much of it in quick sauces, but it is not the reason to use wine. Wine contributes acidity (which brightens flavor and dissolves fond), natural sugars (which add body and browning potential), and a complex array of flavor compounds — tannins, esters, fruit acids — that grow stronger as the liquid cooks down. Using wine is about flavor chemistry, not alcohol content."
 
 - question: "Why does the instruction 'don't cook with wine you wouldn't drink' exist? What happens to a bad wine's flaws during cooking?"
   type: short-answer
@@ -80,10 +80,10 @@ Deglaze a pan with both wine and water in parallel, comparing flavor depth. Tast
 
 ## Explainer
 
-When you add wine to a hot pan, several things happen at once. The alcohol — which boils at 78°C, well below water — begins to evaporate immediately, carrying with it volatile aromatics from the wine. Those aromatics contact the hot proteins and browned bits in the pan, driving new flavor reactions. Meanwhile, the acidity of the wine (from tartaric and malic acids) brightens the overall dish in the same way a squeeze of lemon would. From your work on seasoning and flavor basics, you know that acid balances fat and richness; wine delivers this alongside its own layered flavor.
+Take the pan off the heat before you add wine, beer or spirits, and pour from a cup, never from the bottle: alcohol vapor can catch fire. Turn the burner and the exhaust fan off first, keep a lid within reach, and keep hair, sleeves and face back. Then put the pan back on low heat, not over a high gas flame. If it catches fire, turn the burner off if you can reach it safely, slide the lid on from the side and leave it on; no water, and do not carry the pan. If the fire is not out at once, everyone gets out and calls 911 from outside. When you add wine to a hot pan, several things happen at once. The alcohol — which boils at 78°C, well below water — begins to evaporate immediately, carrying with it volatile aromatics from the wine. Those aromatics contact the hot proteins and browned bits in the pan, driving new flavor reactions. Meanwhile, the acidity of the wine (from tartaric and malic acids) brightens the overall dish in the same way a squeeze of lemon would. From your work on seasoning and flavor basics, you know that acid balances fat and richness; wine delivers this alongside its own layered flavor.
 
 The **deglazing** action you may have encountered is alcohol's most visible role. The liquid dissolves the **fond** — the caramelized brown bits stuck to the pan bottom — releasing concentrated Maillard reaction products back into the sauce. This is why pan sauces built on a deglaze taste far more complex than sauces made in a clean pan. Wine does this particularly well because its acidity helps dissolve the fond more efficiently than plain water, and its flavor compounds contribute their own depth as the liquid reduces.
 
 As the wine reduces, water and alcohol evaporate while the flavor compounds and natural sugars concentrate. A sauce reduced by half has roughly double the flavor intensity of the original liquid. **Reduction** is your primary technique for building body and flavor: keep the heat moderate and stir occasionally, watching the sauce thicken. Taste as you go — the flavor shifts noticeably every few minutes. Red wine sauces develop earthy, tannic depth; white wine sauces stay brighter and more acidic.
 
-Different alcohols make fundamentally different contributions. A dry white wine (like Sauvignon Blanc) adds acidity and floral notes — ideal for seafood and cream sauces. A red wine (like Burgundy) brings tannins and dark fruit — suited to braised red meats. Beer adds malt sweetness and bitter hops, working well in braises and stews. Spirits like brandy or bourbon contribute caramelized sugar notes and intense aromatic compounds; a small amount goes a long way. Use whatever you would drink — the rule "don't cook with wine you wouldn't drink" exists because off-flavors in a bad wine will concentrate as the liquid reduces, not disappear.
+Different alcohols make fundamentally different contributions. A dry white wine (like Sauvignon Blanc) adds acidity and floral notes — ideal for seafood and cream sauces. A red wine (like Burgundy) brings tannins and dark fruit — suited to braised red meats. Beer adds malt sweetness and bitter hops, working well in braises and stews. Spirits like brandy or bourbon bring caramel notes and strong aroma; a small amount is enough. They catch fire most easily: add them only off the heat, measured in a cup, with the lid ready. Flaming is not needed for flavor and leaves about 75% of the alcohol. Use whatever you would drink — the rule "don't cook with wine you wouldn't drink" exists because off-flavors in a bad wine will concentrate as the liquid reduces, not disappear.

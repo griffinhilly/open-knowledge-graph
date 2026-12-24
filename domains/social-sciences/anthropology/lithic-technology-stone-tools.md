@@ -26,7 +26,7 @@ status: validated
 Stone tools are among the earliest evidence of human behavior, spanning millions of years. Archaeologists analyze raw material selection, flaking techniques, tool morphology, and use-wear patterns to understand prehistoric technologies and knowledge. Tool typologies track cultural change; differences in tool kits reflect adaptation to different environments and prey species, revealing how material culture embodies ecological and cultural knowledge.
 
 ## How It's Best Learned
-Learn to identify tool types (Oldowan, Acheulean, Mousterian, Upper Paleolithic). Examine how tool technology reflects cognitive abilities and environmental adaptation. Experiment with stone tool knapping.
+Learn to identify tool types (Oldowan, Acheulean, Mousterian, Upper Paleolithic). Examine how tool technology reflects cognitive abilities and environmental adaptation. Watch a film of an experienced knapper, or a demonstration at a museum from behind the barrier, and note the order of the blows and what each one removes. Then plan the steps on a bar of soap or a block of clay with a wooden modeling tool, or refit printed or cast flakes to a core. Do not strike stone: flakes sharper than a razor fly off, and the dust harms the lungs for good (silicosis). Trained knappers work in the open air with eye and hand protection.
 
 ## Common Misconceptions
 - Simple stone tools reflect simple minds; creating stone tools requires sophisticated motor control, planning, and technical knowledge.

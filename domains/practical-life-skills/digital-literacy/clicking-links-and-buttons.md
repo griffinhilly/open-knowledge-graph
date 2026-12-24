@@ -25,7 +25,7 @@ status: validated
 Websites have links (usually blue, underlined text) and buttons (usually colored boxes) that you can click on with your mouse. Clicking a link takes you to a different web page, usually related to the text. Clicking a button might submit a form, play a video, or do something else on the website.
 
 ## How It's Best Learned
-Open a website with children and find a link. Have them move the mouse over it to see it change or highlight. Then click it and see the new page load.
+Open a website with children and find a link. Have them move the mouse over it to see it change or highlight. Then, on a page that a grown-up has opened and chosen, the child clicks the link and sees the new page load, with the grown-up beside them.
 
 ## Common Misconceptions
 - Thinking all blue text is a link (only underlined blue text usually is).
@@ -53,7 +53,7 @@ Open a website with children and find a link. Have them move the mouse over it t
     - "Whether the text is capitalized and whether it is inside a colored box"
     - "The font style and whether other links appear nearby on the page"
   answer: 1
-  explanation: "The most reliable signals are behavioral: the cursor changes from an arrow to a pointing hand when hovering over a link, and the destination URL appears in the browser's status bar (bottom-left corner) before you click. These signals work even when links are styled unconventionally — not blue, not underlined — which is common on modern websites. Color and font style alone are unreliable because they are purely design choices."
+  explanation: "The most reliable signals are behavioral: the cursor changes from an arrow to a pointing hand when hovering over a link, and the destination URL appears in the browser's status bar (bottom-left corner) before you click. These signals work even when links are styled unconventionally — not blue, not underlined — which is common on modern websites. Color and font style alone are unreliable because they are purely design choices. The signals show that it is a link and where it goes, not that it is safe: if you are not sure, ask a grown-up first."
 
 - question: "When you hover your mouse over a link, the cursor changes from an arrow to a pointing hand."
   type: true-false
@@ -79,4 +79,4 @@ A **hyperlink** (usually just called a "link") is text or an image that, when cl
 
 A **button** is an interactive element that performs an action on the current page rather than navigating you away. Common examples: "Submit" on a form, "Play" on a video, "Add to Cart" in an online store, or "Download" for a file. Buttons typically look like raised or colored rectangles with a label inside. When you click a button, the page responds immediately — a video starts, a form sends, a file begins downloading. The core distinction from links is: a link navigates you somewhere new; a button does something where you already are. Modern websites sometimes blur this visual distinction, but the behavioral difference stays consistent.
 
-One important habit to develop early: before clicking any link or button, pause briefly to ask whether it makes sense in context. Legitimate websites don't surprise you with unexpected requests. A link that matches the page topic and shows a recognizable URL in the bottom corner is almost certainly safe. A button that suddenly appears while you're reading a recipe, urging you to "Download a Critical Update Now," is suspicious. The cursor-to-pointing-hand signal and the URL preview at the bottom of the browser are your two most reliable checking tools. Building the reflex of glancing at the URL before clicking is one of the most valuable habits in digital literacy.
+One important habit to develop early: before clicking any link or button, pause briefly to ask whether it makes sense in context. Legitimate websites don't surprise you with unexpected requests. A link that fits the page and shows an address you know is a good sign, but no proof: fake sites copy real names and looks. Ask a grown-up before you click a link in a message, a pop-up or an ad. Never type a password, name or address, and never download, on a page that a link brought you to. Ask a grown-up, who goes to the real site by its own address. A button that suddenly appears while you're reading a recipe, urging you to "Download a Critical Update Now," is suspicious. The pointing hand shows that something is a link, not that it is safe. The address preview helps you notice a wrong address. When you are not sure, do not click, and ask a grown-up. Building the reflex of glancing at the URL before clicking is one of the most valuable habits in digital literacy.

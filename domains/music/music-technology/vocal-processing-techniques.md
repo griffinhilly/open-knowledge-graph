@@ -32,7 +32,7 @@ Pitch correction (Auto-Tune, Melodyne) operates on two paradigms. Real-time corr
 Doubling — recording a second take of the same vocal line and layering it with the first — adds width, thickness, and a natural chorus effect. ADT (Automatic Double Tracking) uses a short modulated delay (25–35 ms) to simulate this effect without a second recording.
 
 ## How It's Best Learned
-Process one vocal take in stages and bounce after each: high-pass, de-ess, EQ, compression, then reverb on a send, comparing each version with the previous one at matched level. To find sibilance, sweep a narrow EQ boost between 5 and 10 kHz during an "s" until it turns harsh, then set the de-esser's frequency there.
+Process one vocal take in stages and bounce after each: high-pass, de-ess, EQ, compression, then reverb on a send, comparing each version with the previous one at matched level. To find sibilance, use a spectrum analyzer: play an "s" and read where the peak stands between 5 and 10 kHz, and set the de-esser there. Check by ear at low level, with the de-esser's own listen function if it has one, and do not boost the harsh band in headphones.
 
 ## Common Misconceptions
 - Pitch correction can rescue any performance. (It works best when the singer's pitch intention is clear; heavy correction of a wandering take tends to sound processed.)

@@ -44,7 +44,7 @@ status: validated
 Baking is a dry-heat cooking method using an enclosed oven where temperature precision and ingredient ratios are critical. Unlike stovetop cooking, baking involves chemical reactions — leavening agents (baking soda, baking powder, yeast) produce CO₂ gas that causes dough or batter to rise, and gluten development from flour and water creates structure. Measuring by weight rather than volume yields more consistent results because flour density varies significantly with packing.
 
 ## How It's Best Learned
-Start with simple recipes like banana bread or drop cookies where the ratio is forgiving. Practice using a kitchen scale. Deliberately overbake one batch and underbake another to calibrate visual and tactile doneness cues. Learn the difference between creaming, folding, and stirring methods.
+Start with simple recipes like banana bread or drop cookies where the ratio is forgiving. Practice using a kitchen scale. Bake one tray and check it at the recipe's earliest time and again every two minutes, writing down color, edges, spring and the toothpick test each time until it is done. Wear dry oven mitts, stand to the side as the door opens so that the hot air passes you, and set the tray on the stovetop or a rack before you test it. Compare finished items from the start and the end of the recipe's time range. Nobody eats dough, batter or a half-baked middle: raw flour and egg can carry germs. What is not done goes back in the oven. Learn the difference between creaming, folding, and stirring methods.
 
 ## Common Misconceptions
 - More leavening produces more rise — excess baking soda/powder creates a soapy off-flavor and can cause collapse.

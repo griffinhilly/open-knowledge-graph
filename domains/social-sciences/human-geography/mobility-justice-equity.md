@@ -21,10 +21,10 @@ status: validated
 Not everyone can move freely; borders, documents, class, race, and gender restrict who can travel and migrate. Whose movement is valued, facilitated, and rewarded versus whose is criminalized and restricted reveals how power is geographically organized. Mobility justice asks how to achieve equitable access to movement and opportunity across different geographies.
 
 ## How It's Best Learned
-Compare immigration policies and how they differently affect people from different countries. Map border walls and checkpoints. Study visa regimes and document how mobility is restricted by citizenship. Interview migrants, refugees, and undocumented people about how borders constrain movement.
+Compare immigration policies and how they differently affect people from different countries. Map border walls and checkpoints. Study visa regimes and document how mobility is restricted by citizenship. Read or listen to interviews already published by archives, museums, journalists or refugee organizations, and compare how borders shaped each journey. Do not interview people about their immigration status for a class: notes or recordings can expose them to arrest or deportation, and questions can bring back trauma. Such interviews belong in research approved by an ethics board, with free consent, no names or status written down and support ready.
 
 ## Common Misconceptions
-Mobility is not freely available to all—borders, documentation, and economic status control who can move. Free movement is a privilege of wealthy global citizens while poor people face mobility restrictions. Restricting migration does not protect jobs—it exploits vulnerable migrants and depresses wages.
+Mobility is not freely available to all—borders, documentation, and economic status control who can move. Free movement is a privilege of wealthy global citizens while poor people face mobility restrictions. Whether restricting migration protects jobs is disputed among economists; what is clear is that people without papers are easier to exploit, because reporting an employer can put them at risk.
 
 ## Questions
 
