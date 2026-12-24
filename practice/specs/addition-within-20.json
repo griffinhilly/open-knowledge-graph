@@ -1,0 +1,353 @@
+{
+ "topic": "addition-within-20",
+ "understand": {
+  "all": "altogether means both groups",
+  "teen": "a number from 11 to 19 is ten and some more",
+  "part": "if the whole and one part are known, the other part can be found",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "any": {
+   "claim": "produce",
+   "does": "adds two numbers in its own way and tells how"
+  },
+  "part": {
+   "claim": "explain",
+   "does": "finds the hidden part of a known total"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "uses one sum to tell a sum next to it"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "two numbers to add: lay them out, name the first pile, then touch only the others while counting on | a missing part: lay out the part you know, add blocks up to the whole, count only the ones that you added"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the numbers already in the problem: a part, or the whole in a sum with a missing part",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "lay it out with blocks and ask: which numbers do we know? do we want all of them, or the part that is missing?"
+  },
+  "adds-what-it-sees": {
+   "looks": "picks the two numbers added together where a part is missing",
+   "suggests": "may read every sum as: add what you see",
+   "next": "say it as a story: there are 8, there should be 13; how many still have to come?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "your-way-is-fine",
+   "can": "any",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "soft toys at a party",
+      "cars in a garage",
+      "children on a bus"
+     ]
+    },
+    "rows": [
+     {
+      "a": 8,
+      "b": 4,
+      "t": 12,
+      "off": 11
+     },
+     {
+      "a": 9,
+      "b": 5,
+      "t": 14,
+      "off": 13
+     },
+     {
+      "a": 11,
+      "b": 4,
+      "t": 15,
+      "off": 14
+     },
+     {
+      "a": 6,
+      "b": 7,
+      "t": 13,
+      "off": 12
+     },
+     {
+      "a": 12,
+      "b": 5,
+      "t": 17,
+      "off": 16
+     },
+     {
+      "a": 13,
+      "b": 3,
+      "t": 16,
+      "off": 15
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards | paper and pencil",
+   "setup": "the blocks stand for {who}",
+   "ask": "say: there are {a} {who}, and {b} more come | ask: how many are there now? take blocks, fingers, paper or just your head | then: how did you work it out? | answer: {t}",
+   "watch": [
+    {
+     "see": "counts both groups from one, gets {t}",
+     "means": "right | a sure way",
+     "next": "ask: is there a group that you do not need to count again?"
+    },
+    {
+     "see": "goes on from one of the numbers, gets {t}",
+     "means": "right | keeps one number in mind",
+     "next": "ask: could you have started with the other one?"
+    },
+    {
+     "see": "uses ten, or a sum it knows, gets {t}",
+     "means": "right | puts numbers together in a handy way",
+     "next": "ask child to show it to you with the blocks"
+    },
+    {
+     "see": "says {off}",
+     "means": "may have counted the last one of the first group again",
+     "next": "count the first group, cover it, touch only the ones that came"
+    },
+    {
+     "see": "takes a long time",
+     "means": "may be working it out",
+     "next": "no clock and no hurry; thinking time is not a mistake"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil: sitting down"
+  },
+  {
+   "id": "how-many-hide-in-the-box",
+   "can": "part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": 14,
+      "s": 8,
+      "h": 6,
+      "add": 22
+     },
+     {
+      "t": 13,
+      "s": 9,
+      "h": 4,
+      "add": 22
+     },
+     {
+      "t": 12,
+      "s": 7,
+      "h": 5,
+      "add": 19
+     },
+     {
+      "t": 15,
+      "s": 8,
+      "h": 7,
+      "add": 23
+     },
+     {
+      "t": 17,
+      "s": 14,
+      "h": 3,
+      "add": 31
+     },
+     {
+      "t": 16,
+      "s": 12,
+      "h": 4,
+      "add": 28
+     }
+    ]
+   },
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards | a box with a lid",
+   "setup": "before child looks: {h} blocks in the box, lid on; the other {s} beside it",
+   "ask": "say: there are {t} altogether, the ones out here and the ones in the box | child counts the ones outside: {s} | ask: how many are in the box? how can you find out without opening it? | then open and count | answer: {h}",
+   "watch": [
+    {
+     "see": "goes on from {s} to {t}, counts the steps, gets {h}",
+     "means": "right | sees that a part is missing",
+     "next": "swap: child hides some for you"
+    },
+    {
+     "see": "takes {s} away from {t}, gets {h}",
+     "means": "right | uses minus for a missing part",
+     "next": "ask: which plus sum goes with it?"
+    },
+    {
+     "see": "says {t}",
+     "means": "may tell the whole and not the part",
+     "next": "sweep a hand over all: {t} is all of these and those"
+    },
+    {
+     "see": "says {add}",
+     "means": "may add the two numbers heard",
+     "next": "ask: can there be more in the box than there are altogether?"
+    },
+    {
+     "see": "shakes the box",
+     "means": "wants to know | cannot tell how many that way",
+     "next": "say: a good guess first; then we open it"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "the-sum-next-door",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "8 and 5 is 13",
+      "q": "9 and 4",
+      "ans": "13",
+      "why": "one moved over, none came in",
+      "build": "8 and 5",
+      "move": "move one block from the 5 to the 8",
+      "sl": "sees one number change and not the other",
+      "slm": "two changes at once are hard to hold",
+      "sln": "lay out both sums, one above the other"
+     },
+     {
+      "k": "7 and 6 is 13",
+      "q": "7 and 7",
+      "ans": "14",
+      "why": "one more came",
+      "build": "7 and 6",
+      "move": "put one more block to the 6",
+      "sl": "says 12",
+      "slm": "may go one step the wrong way from the first sum",
+      "sln": "do it with the blocks: are there more now, or fewer?"
+     },
+     {
+      "k": "9 and 5 is 14",
+      "q": "10 and 5",
+      "ans": "15",
+      "why": "one more came",
+      "build": "9 and 5",
+      "move": "put one more block to the 9",
+      "sl": "says 13",
+      "slm": "may go one step the wrong way from the first sum",
+      "sln": "do it with the blocks: are there more now, or fewer?"
+     },
+     {
+      "k": "8 and 8 is 16",
+      "q": "8 and 7",
+      "ans": "15",
+      "why": "one is missing",
+      "build": "8 and 8",
+      "move": "take one block from one of the piles",
+      "sl": "says 17",
+      "slm": "may go one step the wrong way from the first sum",
+      "sln": "do it with the blocks: are there more now, or fewer?"
+     },
+     {
+      "k": "9 and 6 is 15",
+      "q": "10 and 5",
+      "ans": "15",
+      "why": "one moved over, none came in",
+      "build": "9 and 6",
+      "move": "move one block from the 6 to the 9",
+      "sl": "sees one number change and not the other",
+      "slm": "two changes at once are hard to hold",
+      "sln": "lay out both sums, one above the other"
+     }
+    ]
+   },
+   "materials": "17 large blocks, or other large things that are all alike, such as spoons or playing cards, kept back at first",
+   "setup": "say: {k}; you can believe me, or check it",
+   "ask": "ask: and {q}? more, less or the same? how do you know? | then show it: lay out {build}, and {move} | answer: {ans}; {why}",
+   "watch": [
+    {
+     "see": "compares with the first sum, tells what changed",
+     "means": "may see how a change in the parts changes the whole",
+     "next": "child gives you a sum and one next door"
+    },
+    {
+     "see": "works it out from the start, gets {ans}",
+     "means": "right | did not need the first sum",
+     "next": "ask: is it more, less or the same as the first? why?"
+    },
+    {
+     "see": "{sl}",
+     "means": "{slm}",
+     "next": "{sln}"
+    },
+    {
+     "see": "guesses more, less or the same, gives no reason",
+     "means": "cannot tell from this whether child knows it",
+     "next": "show it with the blocks: what came, what went?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "sums-to-twenty",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "add"
+    ],
+    "max": 20,
+    "min": 11
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-missing-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "missing"
+    ],
+    "max": 20,
+    "min": 11
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "each way of adding by itself": "counting on, making ten and near doubles have their own pages",
+  "comparing two ways": "mental-math-strategies-addition-1st",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

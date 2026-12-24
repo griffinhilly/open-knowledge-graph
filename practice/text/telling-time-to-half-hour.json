@@ -1,0 +1,187 @@
+{
+ "title": "Telling time to half past",
+ "intro": "Your child is learning that o'clock and half past take turns all through the day. The two hands have to fit each other: at half past, the long hand is on 6 and the short hand is halfway.",
+ "errors": {
+  "takes-the-next-hour": {
+   "means": "Your child may be one hour too far, or be guessing.",
+   "next": "Touch the two numbers beside the short hand and say which it left last."
+  },
+  "takes-the-hour-before": {
+   "means": "Your child may be looking for the number the short hand is coming to. At half past 3 it is coming to 4, so that clock is taken for half past 4.",
+   "next": "Set the o'clock first, move both hands slowly, stop halfway and ask, \"Which number did it leave?\""
+  },
+  "swaps-the-hands": {
+   "means": "Your child may have the two hands mixed up.",
+   "next": "Lay a long and a short paper hand side by side and say which one names the hour."
+  },
+  "says-the-whole-hour": {
+   "means": "Your child may hear the hour and miss the half.",
+   "next": "Set the clock to o'clock, then half past, and ask what is different."
+  }
+ },
+ "tasks": {
+  "half-hour-steps": {
+   "title": "Half hour steps",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper.",
+   "setup": "Set the clock to {a}. Each time, move both hands half an hour on: the long hand half of the way around, and the short hand halfway to the next number, or on to it.",
+   "say": "\"It is {a}.\" Move the hands and have your child say the new time, four times. Then your child goes on once or twice without the clock. The answer: {b}, {c}, {d}, {e}.",
+   "watch": [
+    {
+     "see": "Takes turns with o'clock and half past, with the right hours.",
+     "means": "Your child may see half past as a step between two o'clocks.",
+     "next": "Go back in half hours and ask, \"What was before {a}?\""
+    },
+    {
+     "see": "Says {skip} straight after {a}.",
+     "means": "Your child may be counting hours only.",
+     "next": "{look}"
+    },
+    {
+     "see": "Says half past twice with a new hour each time.",
+     "means": "Your child may keep the word and change only the number.",
+     "next": "Look at the long hand: top is o'clock, bottom is half past."
+    },
+    {
+     "see": "Gets it with the clock but stops without it.",
+     "means": "The clock was helping.",
+     "next": "Clap softly for half past and stamp for o'clock."
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach.",
+   "values": {
+    "move the long hand slowly down to 6, stop: is it back at the top yet?": "Move the long hand slowly down to 6, stop and ask, \"Is it back at the top yet?\"",
+    "move the long hand slowly up to 12, stop: what time is it here?": "Move the long hand slowly up to 12, stop and ask, \"What time is it here?\""
+   }
+  },
+  "clock-with-a-fault": {
+   "title": "Clock with a fault",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper, and a soft toy.",
+   "setup": "The toy has set the clock: {f}. The toy wants it to show {t}.",
+   "say": "In a toy voice, say, \"Look, {t}.\" Ask your child, \"What would you change, and why?\" Your child mends the clock. The answer: {fix}. Roughly halfway is right.",
+   "watch": [
+    {
+     "see": "Moves what is wrong and tells why.",
+     "means": "Your child may know how the two hands go together.",
+     "next": "Let your child set a clock with a fault for you."
+    },
+    {
+     "see": "Takes both hands off and starts afresh.",
+     "means": "That works well too.",
+     "next": "Ask, \"What was wrong with the way the toy had it?\""
+    },
+    {
+     "see": "Finds nothing wrong.",
+     "means": "Your child may be looking at one hand only.",
+     "next": "Move both hands slowly there from the hour before, and compare with the toy's clock."
+    },
+    {
+     "see": "Changes the time the toy says and leaves the hands.",
+     "means": "That can fit too, if the two hands agree.",
+     "next": "Ask, \"Is the long hand on 6 and the short hand halfway? Then what time is it?\""
+    },
+    {
+     "see": "Puts the short hand on 6, or leaves it there.",
+     "means": "Your child may think half past means that every hand goes to 6.",
+     "next": "Lay the hands side by side and ask, \"Which one tells the hour?\""
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach."
+  },
+  "early-or-late": {
+   "title": "Early or late",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper, and two soft toys.",
+   "setup": "Set the clock like this: {now}. Do not say the time. The toys are just arriving, for {what}.",
+   "say": "\"{st} at {b}. Here is the clock now.\" Ask, \"What do you tell the toys: too early, just in time, or too late? How do you know?\" The answer: the clock shows {nt}, so it is {ans}.",
+   "watch": [
+    {
+     "see": "Reads the clock and compares it with {b}.",
+     "means": "Your child may be using half past to decide something.",
+     "next": "Ask, \"What will the clock look like in half an hour?\""
+    },
+    {
+     "see": "Says in time when it is not.",
+     "means": "Your child may not be looking at the long hand. If your child says that there is time to wait, the clock was read well.",
+     "next": "Ask, \"Where is the long hand now? Where should it be at {b}?\""
+    },
+    {
+     "see": "Says early for late, or late for early.",
+     "means": "The two words may be mixed up.",
+     "next": "Ask, \"Is that time still to come, or has it gone by?\""
+    },
+    {
+     "see": "Makes up what happens to the toys.",
+     "means": "It is a good story.",
+     "next": "Let it end, then ask what the clock says."
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach.",
+   "values": {
+    "the puppet show begins": "The puppet show begins",
+    "the train leaves": "The train leaves",
+    "the birthday party begins": "The birthday party begins"
+   }
+  },
+  "near-the-six-near-the-twelve": {
+   "title": "Near the 6 or 12",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper.",
+   "setup": "Before your child looks, set the long hand on 6 and the short hand halfway between {h} and {k}, with the short hand on top so that both can be seen.",
+   "say": "\"What time is it? How can you tell?\" Then ask, \"How would a phone show it?\" The answer: half past {h}, {dig}.",
+   "watch": [
+    {
+     "see": "Says half past {h}, or {h} thirty.",
+     "means": "Your child may look for the number that the short hand has left.",
+     "next": "Ask, \"What time will it be when the long hand is at the top again?\""
+    },
+    {
+     "see": "Says {near}.",
+     "means": "Your child may be taking the number that is coming.",
+     "next": "Set {h} o'clock, move both hands slowly to here and ask, \"Which hour are we still in?\""
+    },
+    {
+     "see": "Says 6 o'clock.",
+     "means": "Your child may be reading the long hand, or leaving out the half.",
+     "next": "Ask, \"Which hand is the short one? Is the long one at the top?\""
+    },
+    {
+     "see": "Says it cannot be read, or mixes up the hands.",
+     "means": "These are the hard ones: hands close together, or near the 12.",
+     "next": "Lift the long hand off, read the short one, then put it back."
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach."
+  },
+  "set-my-clock": {
+   "title": "Set my clock",
+   "materials": "Two paper clocks with 1 to 12, each with a clearly long and a clearly short paper hand.",
+   "setup": "Set your child's clock: long hand on 6, short hand halfway between {h} and {k}. Sit back to back with your child, with the hands off your own clock.",
+   "say": "\"Tell me where to put my hands. Do not tell me the time.\" Do exactly what is said. Then lay the clocks side by side and ask, \"Do they match? What time is it?\" The answer: long hand on 6, short hand halfway between {h} and {k}, which is half past {h}.",
+   "watch": [
+    {
+     "see": "Tells which hand goes where, also between the two numbers.",
+     "means": "Your child may see what makes this half past.",
+     "next": "Swap: you tell and your child sets."
+    },
+    {
+     "see": "Says the short one is on {h}, or on {k}.",
+     "means": "Between is harder to say.",
+     "next": "Put it right on the number and ask, \"What is different?\""
+    },
+    {
+     "see": "Says only, \"One on 6, one there.\"",
+     "means": "Your child may forget that the listener cannot see.",
+     "next": "Ask, \"Which hand? Where is there?\""
+    },
+    {
+     "see": "Says the time.",
+     "means": "That is right, and quicker. The rule is hard to keep.",
+     "next": "Say, \"Yes. And if I did not know how that looks?\""
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach."
+  },
+  "pick-half-past": {
+   "title": "Pick half past",
+   "about": "This checks whether your child can pick the clock that shows the half past you say."
+  }
+ }
+}

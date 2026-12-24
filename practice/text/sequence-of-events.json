@@ -1,0 +1,152 @@
+{
+ "title": "What happened first",
+ "intro": "Your child is learning that the order of events is the order in which things happened. A story may tell them in another order.",
+ "errors": {
+  "told-first-is-first": {
+   "means": "Your child may be reading the order of telling as the order of happening. Young children often do.",
+   "next": "Look for before, after, had or already. Draw a line and put the two on it."
+  },
+  "middle-one": {
+   "means": "Your child has seen that the order is mixed and stopped one step too soon.",
+   "next": "Ask, \"Did anything happen before that?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "put-in-order": {
+   "title": "Put in order",
+   "about": "Your child puts events in the order they must have happened."
+  },
+  "what-happened-first": {
+   "title": "What happened first",
+   "about": "Your child finds what happened first when a story tells it another way."
+  },
+  "mend-the-strips": {
+   "title": "Mend the strips",
+   "materials": "Paper, a pencil and blunt scissors.",
+   "setup": "Write each on its own strip: {s1} / {s2} / {s3} / {s4} / {s5} Then mix the strips. Cut with blunt scissors, sitting down.",
+   "say": "\"Put them in order and read the story. Which words or facts told you the order? Can two strips change places so the story still works? Why, or why not?\" Here: {free}. Last, take one strip away and ask, \"Which one could we do without?\"",
+   "watch": [
+    {
+     "see": "Tries a swap and says what goes wrong.",
+     "means": "Your child may see that some events need the ones before.",
+     "next": "Your child writes five strips for you, with two that can change places."
+    },
+    {
+     "see": "Orders them and cannot say how.",
+     "means": "Your child has a feeling for stories.",
+     "next": "Take two strips and ask, \"Could this one come first?\""
+    },
+    {
+     "see": "Makes another order that works.",
+     "means": "That is right, if the story holds together.",
+     "next": "Ask, \"What changes in the story now?\""
+    },
+    {
+     "see": "Finds the reading slow.",
+     "means": "The words may be in the way.",
+     "next": "You read and your child moves the strips."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "start-with-the-end": {
+   "title": "Start with the end",
+   "materials": "Nothing needed. Paper for a line if you like.",
+   "setup": "Say, \"Here is how a story ends: {end}.\"",
+   "say": "\"Make up what happened before, but tell the end first.\" Words that help are it had all begun, an hour before, by then and after that. Then you say back what you think happened in the real order: first, next, last. Ask, \"Did I get it right?\"",
+   "watch": [
+    {
+     "see": "You can follow it, and the order you say back is right.",
+     "means": "Your child may be able to play with order and keep it clear.",
+     "next": "Try starting in the middle."
+    },
+    {
+     "see": "You say it back wrong.",
+     "means": "Either of you may have lost a step.",
+     "next": "Find the missing word, such as before, after or already."
+    },
+    {
+     "see": "Tells it from the start anyway.",
+     "means": "That is the usual way, and easier.",
+     "next": "Ask only for the first sentence to be the end."
+    },
+    {
+     "see": "Has no idea what to tell.",
+     "means": "A blank start is hard.",
+     "next": "Ask, \"Who was there? What went wrong first?\""
+    }
+   ]
+  },
+  "then-or-so": {
+   "title": "Then or so",
+   "materials": "Paper and a pencil.",
+   "setup": "Choose {from}. Draw a long line on the paper.",
+   "say": "\"Put five main events on the line in the order they happened, a few words each. Between each two, write then or so. So means the first one made the next one happen.\" Ask, \"How do you know it was the cause, and not only before it? Which event could you leave out? Which one not?\"",
+   "watch": [
+    {
+     "see": "Uses then for some and so for others, with reasons.",
+     "means": "Your child may see that after does not have to mean because.",
+     "next": "Ask, \"What would have happened without the third one?\""
+    },
+    {
+     "see": "Writes so everywhere.",
+     "means": "Your child may feel that a story is one chain.",
+     "next": "Ask, \"If this had not happened, would the next one still have happened?\""
+    },
+    {
+     "see": "Puts in many small things.",
+     "means": "It is hard to leave out what one likes.",
+     "next": "Ask, \"What if you could keep only three?\""
+    },
+    {
+     "see": "Puts it in the order it was told.",
+     "means": "The story may jump.",
+     "next": "Ask, \"When did that really happen?\""
+    }
+   ],
+   "safety": "If it is a film, choose it together."
+  }
+ },
+ "lines": {
+  "kite": "A kite story. What happens first, next and last? Tap them in order. Then tap the check mark.",
+  "kite.why": "A kite is made before it flies. It flies before it gets stuck.",
+  "letter": "A letter to an aunt. Order the steps, first to last. Tap them in order. Then tap the check mark.",
+  "letter.why": "A letter is written, sent and opened. Only then can an answer come.",
+  "birds": "A nest of birds. What happens first, next and last? Tap them in order. Then tap the check mark.",
+  "birds.why": "Eggs need a nest, chicks come from eggs, and flying needs feathers.",
+  "snow": "A snowman. What happens first, next and last? Tap them in order. Then tap the check mark.",
+  "snow.why": "No snow means no snowballs. The snowman stands before the sun melts him.",
+  "cake": "A birthday cake. Order the steps, first to last. Tap them in order. Then tap the check mark.",
+  "cake.why": "Batter goes in the pan before baking. Icing goes on a cooled cake.",
+  "early.hens": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.umbrella": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.cup": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.race": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.doors": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.circus": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.pie": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.house": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.boots": "The story tells it out of order. What happened first? Tap one. Then tap the check mark.",
+  "early.hens.why": "Before that takes us back. First the stove, then hens, then tea.",
+  "early.umbrella.why": "The laughing was an hour before. The story starts with the wet end.",
+  "early.cup.why": "Had reached looks back. She reached, the cup broke, then she swept.",
+  "early.race.why": "The winter of running came before the race.",
+  "early.doors.why": "The crowd came at dawn. Then the bell rang and the doors opened.",
+  "early.circus.why": "She tells about a year long past. The tea and telling come later.",
+  "early.pie.why": "The pie came after the car and before bed.",
+  "early.house.why": "The story goes back step by step. The shop is furthest back.",
+  "early.boots.why": "Had already tells that the key came before the boots."
+ }
+}

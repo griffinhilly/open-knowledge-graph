@@ -1,0 +1,132 @@
+{
+ "title": "Concrete and abstract nouns",
+ "intro": "Your child is learning that a concrete noun names something the senses can reach, and an abstract noun names an idea, a feeling, a quality or a time.",
+ "errors": {
+  "cannot-hold-it-so-abstract": {
+   "means": "Your child may be thinking of touching only.",
+   "next": "Ask, \"Could you hear, see, smell or feel it?\""
+  },
+  "feels-real-so-concrete": {
+   "means": "Your child may take concrete to mean real or strong.",
+   "next": "Ask, for example, \"Do you see the anger, or a red face?\""
+  },
+  "one-word-one-label": {
+   "means": "Your child may be going by the word, not by the sentence.",
+   "next": "Ask, \"What does it name here?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may see part of the clue only.",
+   "next": "Put the two words side by side and say how they differ."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know the word yet, or may be guessing.",
+   "next": "Talk about the right one and use it in a sentence."
+  }
+ },
+ "tasks": {
+  "with-the-senses": {
+   "title": "Can the senses reach it?",
+   "about": "This checks whether your child can tell concrete from abstract by the sentence."
+  },
+  "the-idea-behind-it": {
+   "title": "The idea behind it",
+   "about": "This checks whether your child can find the idea behind something one can see."
+  },
+  "show-it-do-not-say-it": {
+   "title": "Show it, hide it",
+   "materials": "Paper and a pencil.",
+   "setup": "Give your child one word in secret: {w}.",
+   "say": "Say, \"Write or tell two sentences that show it. You may not use the word itself. Only things somebody could see or hear may come in.\" You guess the word. For example: {ex}. Then trade places. Ask, \"Which small thing gave it away?\"",
+   "watch": [
+    {
+     "see": "Uses things one can see or hear.",
+     "means": "Your child may know how to carry an idea with things.",
+     "next": "Look for such a place in a story."
+    },
+    {
+     "see": "Uses another idea word, such as brave for courage.",
+     "means": "That explains the word and does not show it.",
+     "next": "Ask, \"What would a camera film?\""
+    },
+    {
+     "see": "Makes you guess a neighbor of the word.",
+     "means": "The same signs can fit two ideas.",
+     "next": "Ask, \"What could we add?\""
+    },
+    {
+     "see": "Tells of something from home.",
+     "means": "Real life is the first place to look.",
+     "next": "Listen. An invented person works as well."
+    }
+   ]
+  },
+  "hard-to-place": {
+   "title": "A hard noun",
+   "materials": "You need nothing.",
+   "setup": "Pick this noun: {w}.",
+   "say": "Say, \"People do not agree about this noun: {w}. Give one reason why it is concrete and one why it is abstract.\" For example, concrete: {c}. Abstract: {a}. Then say, \"Decide, and tell me which reason was stronger.\" You may take the other side.",
+   "watch": [
+    {
+     "see": "Gives a reason for both sides.",
+     "means": "Your child may be using the idea as a tool, not as a label.",
+     "next": "Let your child pick the next hard noun."
+    },
+    {
+     "see": "Decides at once.",
+     "means": "One side may seem plain.",
+     "next": "Say, \"Now talk as if you thought the other thing.\""
+    },
+    {
+     "see": "Says it depends on the sentence.",
+     "means": "That is a strong answer.",
+     "next": "Ask for the two sentences."
+    },
+    {
+     "see": "Asks what the book says.",
+     "means": "Books do not agree on these.",
+     "next": "Say so: the reason is what counts."
+    }
+   ]
+  },
+  "draw-the-idea": {
+   "title": "Draw the idea",
+   "materials": "Paper and pencils.",
+   "setup": "Ask your child to draw {w}, with no letters and no numbers.",
+   "say": "Say, \"Draw {w}. No letters and no numbers.\" Somebody who did not hear the word guesses. Then ask, \"Did you draw {w}, or something that makes us think of it?\" Many people draw {ex}.",
+   "watch": [
+    {
+     "see": "Says that the drawing shows a sign of it.",
+     "means": "Your child may see the line between the two kinds.",
+     "next": "Ask, \"Could you draw a spoon itself?\""
+    },
+    {
+     "see": "Says that the drawing is {w}.",
+     "means": "For your child, the picture means it.",
+     "next": "Ask, \"If I rub the picture out, is all {w} gone?\""
+    },
+    {
+     "see": "Says it cannot be drawn.",
+     "means": "That is a good point.",
+     "next": "Ask, \"What could you draw so that people think of it?\""
+    },
+    {
+     "see": "Draws it, and the guesser is wrong.",
+     "means": "Pictures of ideas can be read in many ways.",
+     "next": "Ask what else it could mean."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sense": "What does the word in capitals name here? Tap one. Then tap the check mark.",
+  "sense.c": "At least one sense can reach it.",
+  "sense.a": "You can think of it or feel it inside. What you see or hear are only its signs.",
+  "sense.key": "Here it is no key of metal. It means what helps most, and that is an idea.",
+  "scene": "Which idea does this show? Tap one. Then tap the check mark.",
+  "scene.why": "You can see or hear what happens. The idea is the name we give it."
+ }
+}

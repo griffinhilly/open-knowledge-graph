@@ -1,0 +1,185 @@
+{
+ "title": "What people say in stories",
+ "intro": "Your child is learning to tell who is speaking in a story, to hear how it sounds, and to notice that people do not always say what they mean.",
+ "errors": {
+  "takes-the-one-spoken-to": {
+   "means": "Your child may take the first name for the speaker.",
+   "next": "Ask, \"Whose name goes with said or asked?\""
+  },
+  "takes-the-one-spoken-about": {
+   "means": "Your child may take any name for the speaker.",
+   "next": "Cover what stands between the marks and read the rest."
+  },
+  "taps-another-word": {
+   "means": "This may be a guess, or a slip of the finger.",
+   "next": "Read the sentence aloud together and ask the question again."
+  },
+  "takes-the-words": {
+   "means": "Your child may not put the words and the action together yet.",
+   "next": "Ask, \"What does the body do while the mouth says that?\""
+  },
+  "misses-what-talk-does": {
+   "means": "Your child may not ask what happens because of the talk.",
+   "next": "Ask, \"What is different after these words?\""
+  },
+  "mixes-teller-and-speaker": {
+   "means": "Your child may not be using the quotation marks.",
+   "next": "Read only what stands between the marks."
+  },
+  "loses-the-turns": {
+   "means": "Your child may lose track when the names stop.",
+   "next": "Read it with two people, one line each."
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three answers, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the clue again. Your child says in their own words what it tells."
+  }
+ },
+ "tasks": {
+  "who-is-talking": {
+   "title": "Who is talking?",
+   "about": "This checks whether your child can find who speaks, and not who is spoken to or about."
+  },
+  "hear-the-mood": {
+   "title": "Hear the mood",
+   "about": "This checks whether your child can hear a mood in the words."
+  },
+  "say-and-mean": {
+   "title": "Say and mean",
+   "about": "This checks whether your child can put words and actions together to see what somebody means."
+  },
+  "one-line-four-ways": {
+   "title": "One line, four ways",
+   "materials": "Four slips of paper.",
+   "setup": "Write on the slips, one each: {a}, {b}, {c}, {d}. The line is “{line}”",
+   "say": "Your child draws a slip in secret and says the line that way. You guess which one. Then you draw. After each round ask, \"What did the voice do? Faster, louder, a stop, a higher end?\" Then ask, \"In a book there is no voice. What could the writer add so that we hear it?\" For example: she whispered, or he threw down his bag.",
+   "watch": [
+    {
+     "see": "Changes the voice, and can say how.",
+     "means": "Your child may hear how much a voice adds to words.",
+     "next": "Your child writes the line with one action that shows it."
+    },
+    {
+     "see": "Makes a face and keeps the voice the same.",
+     "means": "The face helps, but a listener on the phone would miss it.",
+     "next": "Play it back to back."
+    },
+    {
+     "see": "You guess another slip that fits as well.",
+     "means": "Lines can sound like two things at once.",
+     "next": "Ask, \"What would have made it clear?\""
+    },
+    {
+     "see": "Does not want to act.",
+     "means": "Your child may feel watched.",
+     "next": "You say the lines, and your child guesses. Your child may also pass."
+    }
+   ],
+   "safety": "Voices show a mood. Nobody copies how a real person speaks, a stutter or an accent to laugh at it."
+  },
+  "no-names-needed": {
+   "title": "No names needed",
+   "materials": "Paper and pencil, or just talk.",
+   "setup": "What happened: {told}",
+   "say": "\"Make it a talk, six lines or more. Write it or play both parts. Use no names and no he said. A listener must still know who is speaking.\" Also: {one}, and {two}. Read it out. You point to who is speaking after each line. Ask, \"Which words gave it away?\" Last, your child puts in two actions, such as she counted the coins again.",
+   "watch": [
+    {
+     "see": "Makes the two sound different all the way.",
+     "means": "Your child may be hearing each person in their head.",
+     "next": "Try three speakers, and see where names are needed."
+    },
+    {
+     "see": "Makes both sound the same.",
+     "means": "The first try often does.",
+     "next": "Ask, \"Which of the two uses short sentences? Who asks questions?\""
+    },
+    {
+     "see": "Makes one of them only silly or only mean.",
+     "means": "That is a start. People are more than one thing.",
+     "next": "Ask, \"What does that one want?\" Let that one say it."
+    },
+    {
+     "see": "Writes what they do and little talk.",
+     "means": "Telling comes easily.",
+     "next": "Say one line as the first person and wait for an answer."
+    }
+   ]
+  },
+  "listen-behind-the-words": {
+   "title": "Behind the words",
+   "materials": "One of these: {from}.",
+   "setup": "Read, watch or listen to a short talk between two people in it, then stop.",
+   "say": "Ask, \"What did they say? What did they mean? Is it the same? What showed it: a word, a stop, a look, something they did?\" Then ask, \"What is different in the story after this talk?\" Your child says one line the way that person really meant it, in plain words. Swap, and your child finds the next one.",
+   "watch": [
+    {
+     "see": "Finds a line where words and meaning part.",
+     "means": "Your child may be reading between the lines.",
+     "next": "Ask, \"Why do they not say it straight?\""
+    },
+    {
+     "see": "Takes it word for word.",
+     "means": "Many lines do mean just what they say.",
+     "next": "Look for one where somebody does something at the same time."
+    },
+    {
+     "see": "Sees another meaning than you.",
+     "means": "Both can be right if the scene supports it.",
+     "next": "Each of you shows the word or the look."
+    },
+    {
+     "see": "Starts on real people: that is how my friend talks.",
+     "means": "That is a good link, and private.",
+     "next": "Listen. With a real person the best way to know is to ask."
+    }
+   ],
+   "safety": "For a film or recording, you choose it with your child."
+  }
+ },
+ "lines": {
+  "speaker": "Tap the one who is speaking. Tap one. Then tap the check mark.",
+  "speaker.why": "Find who said, asked, called, told or laughed. That is the speaker. A name inside the quotation marks is not the speaker. The one who is asked, told or looked at is not the speaker either.",
+  "sound": "How does the speaker sound most of all? Tap one. Then tap the check mark.",
+  "sound.why": "The words, the length and the marks tell you.",
+  "sound.bossy": "One order comes after another, and there is no please.",
+  "sound.boastful": "The speaker claims to be better than everybody.",
+  "sound.shy": "The speaker starts, stops and takes it back.",
+  "sound.worried": "What if, and the same question twice: the speaker is thinking of what may go wrong.",
+  "sound.angry": "There are exclamation marks, the word always, and blame.",
+  "sound.grateful": "The speaker sees how much somebody did, and will remember it.",
+  "sound.curious": "Question after question comes, to find something out.",
+  "sound.sleepy": "Half words and five more: somebody has just been woken.",
+  "sound.joking": "Legs cannot go on vacation. It is said for a laugh.",
+  "sound.polite": "Excuse me and would you mind: the speaker asks with care.",
+  "sound.jealous": "The speaker looks at what somebody else has.",
+  "sound.sorry": "My fault, I should have: the speaker owns up to it.",
+  "sound.stubborn": "It is no three times, and it will not change.",
+  "mean.hat": "What does Bea most likely think of the hat? Tap one. Then tap the check mark.",
+  "mean.hat.why": "Her words are kind, but her eyes say something else to Tim.",
+  "mean.knee": "What is most likely true? Tap one. Then tap the check mark.",
+  "mean.knee.why": "The bitten lip and wet eyes do not fit his words.",
+  "mean.warm": "What does Grandma most likely want? Tap one. Then tap the check mark.",
+  "mean.warm.why": "She looks at the window and says it twice. People often hint and do not ask.",
+  "mean.coat": "How much does Lu want to go? Tap one. Then tap the check mark.",
+  "mean.coat.why": "She says I guess, but the coat and the door show that she can hardly wait.",
+  "mean.plum": "What does Jo do with his answer? Tap one. Then tap the check mark.",
+  "mean.plum.why": "He does not say yes or no. The chin is a clue.",
+  "mean.road": "What do the driver's words do in the story? Tap one. Then tap the check mark.",
+  "mean.road.why": "After the driver speaks, the bus goes through the forest. Talk can move a story on.",
+  "mean.dragon": "What is Pip doing? Tap one. Then tap the check mark.",
+  "mean.dragon.why": "There is one small lizard. His number grows as he talks.",
+  "mean.soup": "Who tells us that the soup was cold and gray? Tap one. Then tap the check mark.",
+  "mean.soup.why": "These words have no quotation marks. The guest says only one word: delicious.",
+  "mean.fine": "How does Ana most likely feel? Tap one. Then tap the check mark.",
+  "mean.fine.why": "She says fine, but the door says that it is not.",
+  "mean.turns": "Who says “Apples”? Tap one. Then tap the check mark.",
+  "mean.turns.why": "The two take turns. Mo asks, Fay answers, Mo asks, Fay answers."
+ }
+}

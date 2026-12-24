@@ -1,0 +1,465 @@
+{
+ "topic": "tally-charts",
+ "understand": {
+  "one": "one line for each thing or each time, made as it happens",
+  "five": "the fifth line goes across the four: the bundle is 5, the crossing line is one of them",
+  "rows": "each kind has its own row",
+  "read": "read by fives, then the single lines; how wide the marks are does not count"
+ },
+ "can": {
+  "record": {
+   "claim": "produce",
+   "does": "marks each event once, in the right row"
+  },
+  "bundle": {
+   "claim": "explain",
+   "does": "finds and mends a bundle that is not five"
+  },
+  "add": {
+   "claim": "produce",
+   "does": "goes on with a row that is already started"
+  },
+  "match": {
+   "claim": "recognize",
+   "does": "checks a chart against the real things and mends it"
+  },
+  "compare": {
+   "claim": "recognize",
+   "does": "tells which row has more, and how many more"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tells why the fifth line goes across"
+  }
+ },
+ "errors": {
+  "bundle-as-one": {
+   "looks": "says the number of bundles and lines, as if each bundle were one",
+   "suggests": "may see a bundle as one mark",
+   "next": "lay five sticks, the fifth across; count the sticks in it; then say five for the whole bundle"
+  },
+  "skips-the-crossing-line": {
+   "looks": "counts four for each bundle",
+   "suggests": "may not count the line that lies across",
+   "next": "make a bundle together; count each stick as it goes down, with the crossing one as five"
+  },
+  "crossing-line-is-extra": {
+   "looks": "counts six for each bundle",
+   "suggests": "may count the crossing line twice, or as one on top of five",
+   "next": "count the lines of one bundle, touching each once"
+  }
+ },
+ "tasks": [
+  {
+   "id": "in-or-out",
+   "can": "record",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "target": [
+      "a laundry basket",
+      "a big box",
+      "a paper circle on the floor"
+     ],
+     "far": [
+      "one big step away",
+      "three big steps away"
+     ]
+    }
+   },
+   "materials": "{target} | one rolled-up pair of socks | paper | crayon",
+   "setup": "adult draws two rows, with a small picture for each: one for in, one for out | throwing place is {far} | show once: the fifth line in a row goes across the four",
+   "ask": "ask first: will there be more in, or more out? | child throws ten times | after each throw child makes one line in the right row | adult keeps count of the throws | then: how many in? how many out? what does the chart tell us about your guess? | the two rows together make 10",
+   "watch": [
+    {
+     "see": "one line after each throw, in the right row",
+     "means": "may see that each line stands for one throw",
+     "next": "add a row: touched the edge"
+    },
+    {
+     "see": "throws again before making the line",
+     "means": "the throwing is the fun part",
+     "next": "swap: adult throws, child marks"
+    },
+    {
+     "see": "draws the fifth line standing like the others",
+     "means": "the count is still right",
+     "next": "say: the fifth one ties them up; try it on the next five"
+    },
+    {
+     "see": "the two rows do not make 10",
+     "means": "a line may be missing, or one too many | easy to happen",
+     "next": "five throws only, look at the chart after each"
+    }
+   ],
+   "safety": "soft socks only, nothing breakable near | clear floor | crayon: not for a child who mouths things"
+  },
+  {
+   "id": "is-this-a-five",
+   "can": "bundle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "drawn": "five lines standing and one across",
+      "n": 6,
+      "ans": "6, so one standing line has to go",
+      "st": 5
+     },
+     {
+      "drawn": "three lines standing and one across",
+      "n": 4,
+      "ans": "4, so one more standing line is needed",
+      "st": 3
+     },
+     {
+      "drawn": "six lines standing and one across",
+      "n": 7,
+      "ans": "7, so two standing lines have to go",
+      "st": 6
+     }
+    ]
+   },
+   "materials": "paper | crayon | a soft toy",
+   "setup": "adult draws one good bundle: four lines standing side by side and one across them | beside it the bundle made by the toy: {drawn}",
+   "ask": "toy says: mine is a bundle of five too | ask: how many lines has the toy made? what has to change to make a proper bundle? | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts {n}, tells what to change",
+     "means": "may know that the crossing line is one of the five",
+     "next": "child makes a bundle with a slip for adult to find"
+    },
+    {
+     "see": "counts only the standing lines, says {st}",
+     "means": "may think the crossing line is not a line to count",
+     "next": "count with one clap for each line, also the one across"
+    },
+    {
+     "see": "says 5 at once",
+     "means": "may know the picture, not count the lines",
+     "next": "touch and count each line, the crossing one too"
+    },
+    {
+     "see": "says the crossing line is worth five",
+     "means": "may take the line for the whole bundle",
+     "next": "build one from five craft sticks: how many sticks?"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things | craft sticks: not for a child who mouths things"
+  },
+  {
+   "id": "go-on-with-the-row",
+   "can": "add",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "birds at the window",
+      "buses going by",
+      "people in red hats"
+     ]
+    },
+    "rows": [
+     {
+      "s": 3,
+      "k": 4,
+      "how": "one more stands, one goes across, two start a new group",
+      "row": "3 single lines",
+      "t": 7,
+      "end": "one bundle and 2 single lines"
+     },
+     {
+      "s": 4,
+      "k": 2,
+      "how": "one goes across, one starts a new group",
+      "row": "4 single lines",
+      "t": 6,
+      "end": "one bundle and 1 single line"
+     },
+     {
+      "s": 8,
+      "k": 3,
+      "how": "one more stands, one goes across, one starts a new group",
+      "row": "one bundle and 3 single lines",
+      "t": 11,
+      "end": "two bundles and 1 single line"
+     },
+     {
+      "s": 9,
+      "k": 2,
+      "how": "one goes across, one starts a new group",
+      "row": "one bundle and 4 single lines",
+      "t": 11,
+      "end": "two bundles and 1 single line"
+     },
+     {
+      "s": 6,
+      "k": 5,
+      "how": "three more stand, one goes across, one starts a new group",
+      "row": "one bundle and 1 single line",
+      "t": 11,
+      "end": "two bundles and 1 single line"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "pretend: we are counting {what} | adult draws the row so far: {row}, that is {s} | one bundle: four lines standing side by side and one across them",
+   "ask": "say: now {k} more come | child puts in the lines | then: how many altogether? | answer: {end}, {t}; {how}",
+   "watch": [
+    {
+     "see": "fills up the group, crosses it, starts a new one",
+     "means": "may see what a bundle needs",
+     "next": "say another number of {what} to put in"
+    },
+    {
+     "see": "starts a new group at once",
+     "means": "the count can still be right | the bundles will not all be five",
+     "next": "point to the single lines that were there before: is that group full? how many are in it?"
+    },
+    {
+     "see": "makes the right lines, counts them all from one",
+     "means": "a sure way",
+     "next": "cover the bundle: this is five; go on from there"
+    },
+    {
+     "see": "puts too many or too few",
+     "means": "may lose count while drawing",
+     "next": "adult says them one at a time: here comes one"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "does-the-chart-tell-the-truth",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pile": "6 spoons and 4 socks",
+      "chart": "spoon row: one bundle and 2 single lines; sock row: 4 single lines",
+      "fix": "one line too many for the spoons: there are 6"
+     },
+     {
+      "pile": "8 spoons and 3 socks",
+      "chart": "spoon row: one bundle and 2 single lines; sock row: 3 single lines",
+      "fix": "one line is missing for the spoons: there are 8"
+     },
+     {
+      "pile": "5 spoons and 6 socks",
+      "chart": "spoon row: one bundle and 1 single line; sock row: one bundle",
+      "fix": "the two rows have changed places: 5 spoons, 6 socks"
+     },
+     {
+      "pile": "9 spoons and 5 socks",
+      "chart": "spoon row: one bundle and 4 single lines; sock row: 4 single lines",
+      "fix": "one line is missing for the socks: there are 5, so the fifth goes across"
+     }
+    ]
+   },
+   "materials": "{pile}, single socks | paper | crayon",
+   "setup": "things in one mixed pile | adult draws the chart, with a small picture at the start of each row | {chart}",
+   "ask": "say: this chart should tell about our pile; there is a slip in it | ask: how can you find it? | child checks and mends the chart | answer: {fix}",
+   "watch": [
+    {
+     "see": "sorts and counts the things, then counts the lines",
+     "means": "may see that lines stand for things",
+     "next": "child makes a chart with a slip for adult"
+    },
+    {
+     "see": "puts one thing on each line",
+     "means": "a good way: one line, one thing",
+     "next": "ask: what does it mean if a line is left over, or a thing?"
+    },
+    {
+     "see": "looks only at the chart",
+     "means": "may forget that it tells about the pile",
+     "next": "point to one row, ask: where are the things that these lines stand for? then the other row"
+    },
+    {
+     "see": "changes the pile to fit the chart",
+     "means": "that makes them match too",
+     "next": "say: these are all the things we have; can the chart change?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | crayon: not for a child who mouths things"
+  },
+  {
+   "id": "wide-marks-close-marks",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pet": [
+      "cats and dogs",
+      "apples and bananas",
+      "buses and cars"
+     ]
+    },
+    "rows": [
+     {
+      "w": 6,
+      "wr": "one bundle and 1 single line",
+      "t": 8,
+      "tr": "one bundle and 3 single lines",
+      "d": 2
+     },
+     {
+      "w": 7,
+      "wr": "one bundle and 2 single lines",
+      "t": 9,
+      "tr": "one bundle and 4 single lines",
+      "d": 2
+     },
+     {
+      "w": 7,
+      "wr": "one bundle and 2 single lines",
+      "t": 10,
+      "tr": "two bundles",
+      "d": 3
+     },
+     {
+      "w": 8,
+      "wr": "one bundle and 3 single lines",
+      "t": 12,
+      "tr": "two bundles and 2 single lines",
+      "d": 4
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "two rows, one below the other, about {pet} | top row, drawn big and far apart, so that it is the longer row: {wr} | bottom row, drawn small and close: {tr}",
+   "ask": "say: the chart is about {pet}, one kind in each row | ask: which row has more, the top or the bottom? how do you know? | then: how many more? | answer: the bottom, {t} against {w}, so {d} more",
+   "watch": [
+    {
+     "see": "counts by fives and singles, says the bottom",
+     "means": "may read the marks, not the length",
+     "next": "ask: how could we draw it so that the longer row really has more?"
+    },
+    {
+     "see": "says the top",
+     "means": "may go by how long the row looks",
+     "next": "count each row, write the number beside it"
+    },
+    {
+     "see": "says {t} for how many more",
+     "means": "may hear: how many in the bigger one",
+     "next": "join each line of the top row to one below; count those left"
+    },
+    {
+     "see": "says the bottom without counting",
+     "means": "right | one of two, so it may be a guess",
+     "next": "ask: how many in each?"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "loose-or-bundled",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 12,
+      "b": 14,
+      "br": "two bundles and 4 single lines"
+     },
+     {
+      "a": 13,
+      "b": 17,
+      "br": "three bundles and 2 single lines"
+     },
+     {
+      "a": 14,
+      "b": 16,
+      "br": "three bundles and 1 single line"
+     },
+     {
+      "a": 11,
+      "b": 18,
+      "br": "three bundles and 3 single lines"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | crayon",
+   "setup": "before child looks: sheet one: {a} lines standing in one long row, none across | sheet two: {br} | show one sheet at a time",
+   "ask": "ask: how many lines on this sheet? | then the other | ask: which sheet was easier to read? why do people draw the fifth line across? | answer: {a} on sheet one, {b} on sheet two; a bundle can be read as 5 without counting every line",
+   "watch": [
+    {
+     "see": "counts the bundles as 5, tells why it helps",
+     "means": "may see what the bundles are for",
+     "next": "child shows a friend how to read one"
+    },
+    {
+     "see": "counts every line on both sheets",
+     "means": "right too, only slower",
+     "next": "cover a bundle: how many are hiding here?"
+    },
+    {
+     "see": "gets lost on sheet one",
+     "means": "long rows of the same thing are hard to keep track of | that is the point",
+     "next": "ask: what could we draw to make it easier?"
+    },
+    {
+     "see": "counts each bundle as one",
+     "means": "may see one thing where there are five lines",
+     "next": "touch the five lines of one bundle, then say 5"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "how-many-marks",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "tallyRead",
+   "params": {
+    "bundles": [
+     1,
+     3
+    ],
+    "ones": [
+     0,
+     4
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "counting bundles by fives, many bundles": "skip-counting-by-5s-fluency",
+  "asking people a question": "picture-graph-simple",
+  "a chart of the things in a bag": "the lesson does this"
+ }
+}

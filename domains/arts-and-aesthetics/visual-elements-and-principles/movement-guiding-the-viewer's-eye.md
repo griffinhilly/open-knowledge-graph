@@ -30,7 +30,7 @@ Movement is the principle of guiding the viewer's eye through a composition usin
 ## Questions
 
 ```yaml
-- question: "An artist arranges three figures so each figure's gaze points toward the next, forming a triangle of eye contact. What principle is at work?"
+- question: "An artist arranges three figures so each figure looks at the next one, and the three looks form a triangle. What principle is at work?"
   type: multiple-choice
   options:
     - "Actual line — the gazes form visible connecting lines between the figures"
@@ -38,40 +38,49 @@ Movement is the principle of guiding the viewer's eye through a composition usin
     - "Symmetrical balance — the three figures are arranged in equal proportion"
     - "Color movement — the figures must share a warm color for this effect to function"
   answer: 1
-  explanation: "Gaze direction is one of the most powerful implied lines in figurative art — viewers instinctively look where depicted figures are looking. No actual drawn line exists between the figures, but the directional force of each gaze creates an invisible path the eye follows. This is implied movement, not actual line. The misconception in option A is that 'line' requires a visible mark — it does not."
+  explanation: "Many people look where a painted figure looks. There is no drawn line between the figures; the eye joins them, which makes an implied line. A line in this sense needs no visible mark."
 
-- question: "An artist wants to prevent the viewer's eye from 'falling off' the edge of a painting. The best compositional strategy is to:"
+- question: "A road in a drawing runs off the right edge. Which change is meant to bring the eye back into the picture?"
   type: multiple-choice
   options:
-    - "Place the focal point in the exact center so the eye remains anchored there"
-    - "Use a bright, contrasting color at every edge to create a visual frame"
-    - "Design a circular visual path that guides the eye through the composition and returns it inward"
-    - "Avoid all diagonal lines, since diagonals always lead the eye toward the corners and edges"
-  answer: 2
-  explanation: "Effective movement is about controlled circulation — the eye enters, travels through areas of interest, reaches the focal point, and is guided back through the composition rather than out. A centered focal point (option A) can trap the eye rather than move it. Bright edge colors (option B) would actually pull the eye outward. Diagonals (option D) create dynamic energy but don't inherently lead off the edge — they can be used to direct the eye inward."
+    - "Draw the road darker"
+    - "Add a figure at the right edge who looks into the picture"
+    - "Add an arrow that points to the right"
+    - "Leave more empty space at the right edge"
+  answer: 1
+  explanation: "Many people look where a figure looks, so a look into the picture invites the eye back. A darker road or an arrow to the right pulls it out even more. Test it: ask somebody where they looked. Some artists want the eye to leave the page."
 
 - question: "Visual movement in a composition can only be created through actual drawn lines, such as roads, rivers, or edges."
   type: true-false
   answer: false
-  explanation: "Movement is also created by implied lines (aligned edges that the eye connects without a drawn line), directional forces (pointing shapes, figures in motion, gaze direction), and color pathways (a trail of warm tones through a cool field). These can be as powerful as — or more powerful than — actual drawn lines, precisely because their subtlety keeps the viewer from consciously noticing the manipulation."
+  explanation: "Movement is also created by implied lines (aligned edges that the eye connects without a drawn line), directional forces (pointing shapes, figures in motion, gaze direction), and color pathways (a trail of warm tones through a cool field). Such lines have gaps, yet many people follow them. Which one works better depends on the picture, so try it out."
 
 - question: "A diagonal composition typically creates a more dynamic, energetic feeling than a horizontal composition."
   type: true-false
   answer: true
-  explanation: "Horizontal and vertical elements feel stable because they echo the horizon and gravity. Diagonal elements imply instability, motion, and tension — the eye cannot rest on them the way it rests on a horizontal line. This is why action scenes and emotionally charged compositions tend to use strong diagonals, while peaceful, meditative images favor horizontals."
+  explanation: "Slanted lines often seem more lively and level ones calmer. Many people say so, not all. That is why action scenes often use strong slants, and quiet pictures often use level lines."
 
 - question: "What is the difference between 'actual line' and 'implied line' as tools for creating visual movement? Why might an artist choose implied movement over literal lines?"
   type: short-answer
-  answer: "Actual line is a physical mark drawn on the surface — a road, a river, an edge. The eye follows it directly. Implied line is a path the eye constructs by connecting elements that share alignment, direction, or gaze — the line doesn't exist as a mark but the brain perceives it. Artists choose implied movement because it creates visual flow without visual clutter; the viewer is guided without being consciously led, making the experience feel more natural and immersive."
+  answer: "Actual line is a physical mark drawn on the surface — a road, a river, an edge. The eye follows it directly. Implied line is a path the eye constructs by connecting elements that share alignment, direction, or gaze — the line doesn't exist as a mark but the brain perceives it. An artist may choose it because nothing extra has to be drawn, and the viewer has a small part in making the line."
   explanation: "The deeper point is that movement operates on perception, not just physical marks. A composition can be filled with invisible structural paths that organize the viewer's experience. Understanding this distinction helps artists see the 'architecture' of a composition — the pathways that don't appear on the surface but determine how the image is read."
 ```
 
 ## Explainer
 
-From your study of line, you know that a line has direction — it leads the eye from one point toward another. And from emphasis, you know that focal points attract the eye. Movement is what connects these ideas: it is the principle of creating a deliberate visual path that carries the viewer's attention from one area of a composition to the next, rather than letting the eye wander randomly or get stuck in one place.
+From your study of line, you know that a line has direction — it leads the eye from one point toward another. And from emphasis, you know that focal points attract the eye. Movement is what connects these ideas: it is the principle of arranging a picture so that it invites the eye from one place to the next.
 
-The simplest form of movement is **actual line** — a road receding into the distance, a pointing finger, a river cutting across a landscape. The eye follows these lines instinctively, the way you follow a path through a forest. But movement can also be created through **implied lines**, which are more subtle and often more powerful. When several objects are arranged so their edges or centers align, the eye connects them into a line that does not physically exist. A row of trees, three figures whose heads form a diagonal, or a sequence of color patches that step across the canvas — all create implied directional movement without a single drawn line.
+The simplest form of movement is **actual line** — a road receding into the distance, a fence, a river cutting across a landscape. Many eyes go along such lines, as feet go along a path; you can also leave the path. But movement can also be created through **implied lines**, which nobody drew, such as the line from a pointing hand. When several objects are arranged so their edges or centers align, the eye connects them into a line that does not physically exist. A row of trees, three figures whose heads form a diagonal, or a sequence of color patches that step across the canvas — all create implied directional movement without a single drawn line.
 
-**Directional forces** extend the concept further. Shapes themselves suggest movement: a triangle points; an elongated rectangle leads the eye along its length; a figure in motion implies a trajectory the eye follows into the space ahead of the figure. Color can also create movement — a trail of warm tones through a cool composition acts as a visual pathway, pulling the eye along the warm "stepping stones." Even the gaze of a depicted figure generates movement: viewers instinctively look where a painted person is looking, which is why eye contact and gaze direction are among the most powerful compositional tools in figurative art.
+**Directional forces** extend the concept further. Shapes themselves suggest movement: a triangle points; an elongated rectangle leads the eye along its length; a figure in motion implies a trajectory the eye follows into the space ahead of the figure. Color can also create movement — a trail of warm tones through a cool composition acts as a visual pathway, pulling the eye along the warm "stepping stones." Even the gaze of a depicted figure generates movement: many people look where a painted person looks. Try it: draw a face twice, once looking at you and once looking to the side.
 
-The goal is not movement for its own sake but **controlled circulation**. A well-composed image guides the viewer's eye in a circuit — entering the composition (often at a point of high contrast or an element near an edge), traveling through secondary areas of interest, arriving at the focal point, and then being guided back through the image rather than off the edge. Diagonal compositions tend to create more dynamic movement than horizontal or vertical ones, because diagonals imply energy and instability. Curved paths feel more graceful and leisurely than angular ones. The key is intention: every strong composition answers the question "where does the eye go first, second, and third?" with a deliberate sequence rather than an accident.
+Pictures invite the eye; they do not control it. In studies viewers looked at strong places, but not always in the planned order, and children tended to go first to what stands out most. Slanted lines often seem more lively than level ones, and bends more gentle than corners, though people differ.
+
+Here is how to practice:
+
+1. Choose a picture. Where did you look first, and next? Ask two others.
+2. Cover one part with paper. Where does your eye go now?
+3. Draw a figure with a thing on each side. Turn its eyes to one of them and show it to somebody.
+4. Draw a road that runs off the page. Add something that brings the eye back.
+
+If you are stuck, move loose paper scraps before you draw. Small pieces are a choking risk for a child under 3 or one who mouths things. Use a printed copy, and do not touch or draw on real artworks.

@@ -1,0 +1,420 @@
+{
+ "topic": "tens-and-ones-base-ten",
+ "understand": {
+  "layers": "34 is 30 with 4 laid on its zero, not 304",
+  "place": "the same digit is worth ten times as much one place to the left",
+  "zero": "the 0 in 30 says: no single ones; without it the 3 would mean three",
+  "equal": "one ten and ten ones are exactly the same amount, so nine ones for a ten is not a fair swap"
+ },
+ "can": {
+  "layers": {
+   "claim": "explain",
+   "does": "makes a number from its tens card and its ones card, tells what is hidden"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a number heard as tens and ones, in any order, also with none of one kind"
+  },
+  "worth": {
+   "claim": "recognize",
+   "does": "tells in which number a digit has a given worth, and makes another one"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "judges whether a swap of ones for a ten is fair"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "tells the number shown by up to nine tens and some ones"
+  }
+ },
+ "errors": {
+  "each-ten-as-one": {
+   "looks": "counts each rod as one, so 6 tens 3 ones is 9",
+   "suggests": "may see a rod as one thing, not yet as ten",
+   "next": "lay ten squares along one strip, count them"
+  },
+  "counts-ones-by-ten": {
+   "looks": "goes on counting by tens on the single blocks, so 6 tens 3 ones is 90",
+   "suggests": "may carry on with the tens when the ones begin",
+   "next": "say: sixty, stop; now ones: sixty-one"
+  },
+  "swaps-the-digits": {
+   "looks": "picks 36 for 63",
+   "suggests": "may mix up which digit shows the tens",
+   "next": "say the tens first, write them, then the ones"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-this-a-fair-swap",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": 10,
+      "ans": "yes, fair: ten squares are just as much as one strip",
+      "odd": "says not fair, because ten pieces are more than one piece",
+      "oddm": "may count pieces, not squares",
+      "oddn": "lay the ten squares along the strip"
+     },
+     {
+      "k": 9,
+      "ans": "not even: Toy would get only nine for ten; child gains one square",
+      "odd": "says not even, because nine pieces are more than one piece",
+      "oddm": "right that it is not even | the reason may be the number of pieces, not of squares",
+      "oddn": "lay the nine squares along the strip: which is longer?"
+     },
+     {
+      "k": 11,
+      "ans": "not even: Toy would get eleven for ten; Toy gains one square",
+      "odd": "says not even, because eleven pieces are more than one piece",
+      "oddm": "right answer | the reason may be the number of pieces",
+      "oddn": "now offer ten squares for the strip: is that even?"
+     },
+     {
+      "k": 8,
+      "ans": "not even: Toy would get only eight for ten; child gains two squares",
+      "odd": "says not even, because eight pieces are more than one piece",
+      "oddm": "right that it is not even | the reason may be the number of pieces, not of squares",
+      "oddn": "lay the eight squares along the strip: which is longer?"
+     }
+    ]
+   },
+   "materials": "one paper strip, ten squares long, squares marked | {k} single paper squares of the same size | a soft toy",
+   "setup": "Toy has the strip | child has the {k} squares",
+   "ask": "Toy says: I give you my strip, you give me all your squares | ask: is that an even swap? who would gain? how can you be sure? | child may lay them side by side | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts, or lays them side by side, then decides",
+     "means": "may know that one strip is ten",
+     "next": "ask: how many squares would be even for two strips?"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "wants to swap whatever it is, to be nice to Toy",
+     "means": "kindness comes first here",
+     "next": "ask: and if both want exactly the same?"
+    },
+    {
+     "see": "decides without counting",
+     "means": "may trust the look",
+     "next": "ask: how many squares are on the strip? how many have you got?"
+    }
+   ],
+   "safety": "paper squares: choking risk under 3 or if child mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "the-card-on-top",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 34,
+      "T": 30,
+      "o": 4,
+      "t": 3,
+      "long": "304",
+      "back": "40"
+     },
+     {
+      "n": 47,
+      "T": 40,
+      "o": 7,
+      "t": 4,
+      "long": "407",
+      "back": "70"
+     },
+     {
+      "n": 25,
+      "T": 20,
+      "o": 5,
+      "t": 2,
+      "long": "205",
+      "back": "50"
+     },
+     {
+      "n": 62,
+      "T": 60,
+      "o": 2,
+      "t": 6,
+      "long": "602",
+      "back": "20"
+     },
+     {
+      "n": 58,
+      "T": 50,
+      "o": 8,
+      "t": 5,
+      "long": "508",
+      "back": "80"
+     },
+     {
+      "n": 81,
+      "T": 80,
+      "o": 1,
+      "t": 8,
+      "long": "801",
+      "back": "10"
+     }
+    ]
+   },
+   "materials": "one long card with {T}, one short card with {o}, just as wide as one digit | a line under each number to show which way up | paper and pencil",
+   "setup": "the two cards lie apart",
+   "ask": "say: this one is {T}, this one is {o}. Together they make {n} | ask: can you put one card on top of the other so that we can read {n}? | then: what is hiding under the {o}? | then: how much is the {t} worth? | answer: the {o} goes on the 0 | a 0 is hiding | the {t} is worth {T}; {t} tens is right too",
+   "watch": [
+    {
+     "see": "covers the 0, says that the {t} means {T}",
+     "means": "may see both parts inside the number",
+     "next": "make another number: which cards do you need for 76?"
+    },
+    {
+     "see": "lays the cards side by side: {long}",
+     "means": "may write what is heard: first {T}, then {o} | an important step",
+     "next": "ask: which digit in {T} says that there are no single ones? the {o} can go on it"
+    },
+    {
+     "see": "covers the {t}: now it says {back}",
+     "means": "may not see which place is for the ones",
+     "next": "read it aloud: is that the number we want? try the other digit"
+    },
+    {
+     "see": "says that the {t} is worth {t}",
+     "means": "may take the digit at face value | very common",
+     "next": "lift the short card: what does the long one say?"
+    }
+   ],
+   "safety": "paper cards: choking risk under 3 or if child mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "knock-ten-tap-one",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 23,
+      "play": "first 3 soft taps, then 2 knocks",
+      "tk": "2 tens, 3 ones",
+      "slip": 32,
+      "sm": "may write in the order heard",
+      "sn": "ask: which sound was the ten? how many of those?"
+     },
+     {
+      "n": 41,
+      "play": "first 1 soft tap, then 4 knocks",
+      "tk": "4 tens, 1 one",
+      "slip": 14,
+      "sm": "may write in the order heard",
+      "sn": "ask: which sound was the ten? how many of those?"
+     },
+     {
+      "n": 30,
+      "play": "3 knocks, no soft taps",
+      "tk": "3 tens, no ones",
+      "slip": 3,
+      "sm": "may leave out that there are no ones, or may count each knock as one",
+      "sn": "ask: how much is one knock? | then: what can show that there are no ones?"
+     },
+     {
+      "n": 52,
+      "play": "first 2 soft taps, then 5 knocks",
+      "tk": "5 tens, 2 ones",
+      "slip": 25,
+      "sm": "may write in the order heard",
+      "sn": "ask: which sound was the ten? how many of those?"
+     },
+     {
+      "n": 20,
+      "play": "2 knocks, no soft taps",
+      "tk": "2 tens, no ones",
+      "slip": 2,
+      "sm": "may leave out that there are no ones, or may count each knock as one",
+      "sn": "ask: how much is one knock? | then: what can show that there are no ones?"
+     },
+     {
+      "n": 14,
+      "play": "first 4 soft taps, then 1 knock",
+      "tk": "1 ten, 4 ones",
+      "slip": 41,
+      "sm": "may write in the order heard",
+      "sn": "ask: which sound was the ten? how many of those?"
+     }
+    ]
+   },
+   "materials": "paper and pencil for child",
+   "setup": "agree: one knock on the table is ten, one soft tap with a finger is one | child cannot see your hand | for the adult to know, not to read out: {play}",
+   "ask": "play it slowly, once | say: once more, the same | play it again | ask: which number was that? write it down | then child plays a number for you | answer: {n}: {tk}",
+   "watch": [
+    {
+     "see": "writes {n}",
+     "means": "may know what each place is for",
+     "next": "play a new number, with knocks and soft taps mixed"
+    },
+    {
+     "see": "writes {slip}",
+     "means": "{sm}",
+     "next": "{sn}"
+    },
+    {
+     "see": "says how many sounds there were",
+     "means": "may count each knock as one",
+     "next": "play the knocks first, say it along: ten, twenty, and so on; then go on with any soft taps, one by one"
+    },
+    {
+     "see": "says {n}, writes a digit the wrong way round",
+     "means": "common while learning to write | the number is right",
+     "next": "leave it, or show how you write it"
+    },
+    {
+     "see": "says {n}, does not want to write",
+     "means": "the listening part is done",
+     "next": "you write what child tells you: which digit first?"
+    }
+   ],
+   "safety": "not close to an ear"
+  },
+  {
+   "id": "where-is-it-worth-more",
+   "can": "worth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 17,
+      "b": 71,
+      "d": 7,
+      "v": 70,
+      "ans": 71,
+      "other": 17,
+      "more": "any number from 70 to 79"
+     },
+     {
+      "a": 34,
+      "b": 43,
+      "d": 4,
+      "v": 40,
+      "ans": 43,
+      "other": 34,
+      "more": "any number from 40 to 49"
+     },
+     {
+      "a": 25,
+      "b": 52,
+      "d": 5,
+      "v": 50,
+      "ans": 52,
+      "other": 25,
+      "more": "any number from 50 to 59"
+     },
+     {
+      "a": 38,
+      "b": 83,
+      "d": 8,
+      "v": 8,
+      "ans": 38,
+      "other": 83,
+      "more": "any other number that ends in 8, also 8 alone"
+     },
+     {
+      "a": 26,
+      "b": 62,
+      "d": 2,
+      "v": 2,
+      "ans": 62,
+      "other": 26,
+      "more": "any other number that ends in 2, also 2 alone"
+     },
+     {
+      "a": 61,
+      "b": 16,
+      "d": 6,
+      "v": 60,
+      "ans": 61,
+      "other": 16,
+      "more": "any number from 60 to 69"
+     }
+    ]
+   },
+   "materials": "two paper cards: {a} and {b}, a line under each number to show which way up | paper and pencil",
+   "setup": "cards side by side | agree: a long line is ten, a dot is one",
+   "ask": "ask: both numbers have a {d}. In which one is the {d} worth {v}? | then: show it with lines and dots | then: write another number in which the {d} is worth {v} | answer: {ans} | another one: {more}",
+   "watch": [
+    {
+     "see": "picks {ans}, shows it, finds another number",
+     "means": "may know that the place decides the worth",
+     "next": "ask: what is the {d} worth in the other number?"
+    },
+    {
+     "see": "picks {other}",
+     "means": "may have the two places the wrong way round, or be guessing",
+     "next": "read both numbers aloud slowly; draw both"
+    },
+    {
+     "see": "says that it is the same in both",
+     "means": "may see the digit, not its place",
+     "next": "draw both numbers: where did the {d} go?"
+    },
+    {
+     "see": "picks the right one, cannot find another",
+     "means": "making one is harder than choosing",
+     "next": "keep the {d} where it is, change the other digit"
+    }
+   ],
+   "safety": "paper cards: choking risk under 3 or if child mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "many-rods",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tensOnes",
+   "params": {
+    "tens": [
+     2,
+     9
+    ],
+    "ones": [
+     1,
+     9
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "grouping a loose pile, showing which things a digit stands for, more than nine ones, giant steps": "tens-and-ones-place-value",
+  "other ways to make a number from tens and ones": "two-digit-number-composition-1st",
+  "splitting a number anywhere": "decomposing-two-digit-numbers",
+  "comparing two numbers": "comparing-two-digit-numbers",
+  "writing a spoken number on the screen": "no game for this yet; see report"
+ }
+}

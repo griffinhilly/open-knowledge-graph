@@ -1,0 +1,177 @@
+{
+ "title": "Picture graphs",
+ "intro": "Your child is learning that one picture stands for one thing, one answer or one day, and that with the same start line, size and spacing, a longer row means more. A graph can answer how many, which has most and how many more, and tells only what was asked and put on it.",
+ "errors": {
+  "says-the-bigger-number": {
+   "means": "Your child may hear \"how many more\" as \"how many\".",
+   "next": "Lay two rows of real things side by side and pair them. Count only the ones with no partner."
+  },
+  "says-the-smaller-number": {
+   "means": "Your child may count the pairs instead of the ones left over.",
+   "next": "Pair the two rows with a finger, take the pairs away and count what is left."
+  },
+  "one-off-count": {
+   "means": "Your child may understand the question but lose a picture while matching or counting.",
+   "next": "Touch each leftover picture once while counting."
+  }
+ },
+ "tasks": {
+  "real-things-graph": {
+   "title": "A graph of real things",
+   "materials": "{m} {a}, {n} {b}, a very big sheet of paper or several taped together, and a crayon.",
+   "setup": "Draw two columns of six boxes, each about a hand high and a little wider than a spoon, both starting at the same bottom line. Mix the things in one pile.",
+   "say": "\"Put {a} in this column. Put {b} in that one. One in each box. Start at the bottom.\" Then ask, \"How many {a}? How many {b}? Which are there most of? How can you tell without counting?\" The answer: {m} {a}, {n} {b}. The most: {most}.",
+   "watch": [
+    {
+     "see": "Puts one in each box from the bottom up and leaves no box out.",
+     "means": "Your child may see how a graph is built.",
+     "next": "Take one thing away and ask, \"What changes?\""
+    },
+    {
+     "see": "Puts two in one box, or leaves a box empty.",
+     "means": "Your child may be filling the space.",
+     "next": "Ask, \"Does each thing have its own box? Any empty ones between?\""
+    },
+    {
+     "see": "Mixes the two kinds in one column.",
+     "means": "Piling up may be the game.",
+     "next": "Put a picture of the thing under each column."
+    },
+    {
+     "see": "Counts well but does not see from the height which is more.",
+     "means": "Reading the picture is new.",
+     "next": "Lay a pencil across the top of each column."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "everybody-one-picture": {
+   "title": "One picture each",
+   "materials": "Small paper cards of one size, a crayon, a sheet of paper with two columns and a start line, and paper tape or a glue stick.",
+   "setup": "Ask at least five: {who}. The question is, \"Which do you like better, {q}?\"",
+   "say": "Your child asks each one, draws a quick picture of the answer on a card and puts it in its column. Halfway, a toy says, \"I like mine so much. I want two cards!\" Ask, \"What do you tell the toy?\" At the end ask, \"How many did we ask? How many cards are up?\" There should be as many cards as were asked.",
+   "watch": [
+    {
+     "see": "Gives everyone one card and tells the toy why.",
+     "means": "Your child may see that each card stands for one answer.",
+     "next": "Ask, \"What does the graph tell about us?\""
+    },
+    {
+     "see": "Gives the toy a second card.",
+     "means": "It is kind. The graph then tells of someone who is not there.",
+     "next": "Count the cards and count who was asked. Ask, \"Do they match?\""
+    },
+    {
+     "see": "Draws for a long time on one card.",
+     "means": "The drawing matters more just now.",
+     "next": "A dot or one line will do. The drawing can go on later."
+    },
+    {
+     "see": "Wants their own favorite to win.",
+     "means": "This is very natural. A graph shows what people said.",
+     "next": "Ask, \"What did most of them say?\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use child-safe glue, not for eating."
+  },
+  "longer-is-not-more": {
+   "title": "Longer is not more",
+   "materials": "Paper, a crayon and a soft toy.",
+   "setup": "Draw two rows of simple pictures. In the top row draw {m} {a}, spread wide so it is the longer row. In the bottom row draw {n} {b}, close together.",
+   "say": "In the toy's voice: \"The {a} row is longer. So there are more {a}.\" Ask, \"What do you tell the toy?\" Then, \"How could we draw it truly?\" The answer: {ans}. Each picture goes right below one in the other row, same size, same spacing.",
+   "watch": [
+    {
+     "see": "Counts or matches, then draws them in line.",
+     "means": "Your child may see what lining up is for.",
+     "next": "Ask, \"Do the pictures have to be the same size too?\""
+    },
+    {
+     "see": "Agrees with the toy.",
+     "means": "Your child may go by how long the row looks.",
+     "next": "Draw a line from each picture to one in the other row."
+    },
+    {
+     "see": "Counts right but does not know how to mend it.",
+     "means": "The count is safe. The drawing idea is new.",
+     "next": "Draw a grid and put one picture in each box."
+    },
+    {
+     "see": "Says the toy is wrong but gives no reason.",
+     "means": "Your child may have learned that toys in games are wrong.",
+     "next": "Ask, \"How can the toy find out?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "until-they-are-level": {
+   "title": "Make them level",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw a graph about {pair}: two columns side by side with the same start line, one picture right beside another. Put {m} in the tall column and {n} in the short one.",
+   "say": "\"How many more will make them level?\" Your child says first, then draws them. Then cover the new ones and ask, \"How many more were in the tall one?\" The answer: {d}.",
+   "watch": [
+    {
+     "see": "Looks only at the part that sticks out and says {d}.",
+     "means": "Your child may match the columns and count the rest.",
+     "next": "Ask it the other way: \"How many fewer are in the short one?\""
+    },
+    {
+     "see": "Says {m}.",
+     "means": "Your child may hear a question about how many are in the tall one.",
+     "next": "Draw a line across at the top of the short column and count above it."
+    },
+    {
+     "see": "Says {s}.",
+     "means": "Your child may have put both together.",
+     "next": "Say, \"They match up to here. What is left?\""
+    },
+    {
+     "see": "Draws until they are level, then counts the new ones.",
+     "means": "It is a good way to find out.",
+     "next": "Next time ask for a guess before drawing."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "ask-the-graph": {
+   "title": "Ask the graph",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw a graph with one picture for each person: 4 apples in one column and 2 bananas in the other, from the same start line. Say, \"Some people chose a snack for today.\"",
+   "say": "\"I ask. You find it and show me. If it is not there, say: the graph does not tell.\" Then ask, \"{q}\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Shows where the answer is, or rightly says the graph does not tell.",
+     "means": "Your child may see what a graph is for.",
+     "next": "Your child asks the next question."
+    },
+    {
+     "see": "Makes up an answer.",
+     "means": "It is a good story. The graph may not say so.",
+     "next": "Ask, \"Where can you see that?\""
+    },
+    {
+     "see": "Says every time that the graph does not tell.",
+     "means": "The new sentence is fun.",
+     "next": "Ask, \"What can you see here? How many are in this column?\""
+    },
+    {
+     "see": "Tells what they like best.",
+     "means": "The question may bring that to mind.",
+     "next": "Say, \"You like that one. What did these people say?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "how many chose apples?": "How many chose apples?",
+    "who chose bananas?": "Who chose bananas?",
+    "how many were asked altogether?": "How many were asked altogether?",
+    "what will they choose tomorrow?": "What will they choose tomorrow?",
+    "did they get anything to drink?": "Did they get anything to drink?",
+    "how many more chose apples than bananas?": "How many more chose apples than bananas?"
+   }
+  },
+  "how-many-more": {
+   "title": "How many more?",
+   "about": "This checks whether your child can look at a picture graph and tap how many more there are of one thing than of another."
+  }
+ }
+}

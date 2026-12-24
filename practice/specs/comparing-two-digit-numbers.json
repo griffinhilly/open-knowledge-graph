@@ -1,0 +1,423 @@
+{
+ "topic": "comparing-two-digit-numbers",
+ "understand": {
+  "tens": "look at the tens first: more tens is the bigger number, whatever the ones are",
+  "ones": "the ones decide only when the tens are the same",
+  "pieces": "one strip of ten is worth more than nine single ones",
+  "sign": "< and > are open on the side of the bigger number; = says that both sides are the same"
+ },
+ "can": {
+  "build": {
+   "claim": "explain",
+   "does": "builds two numbers and shows which is more"
+  },
+  "arrange": {
+   "claim": "produce",
+   "does": "places two digits to make the bigger and the smaller number"
+  },
+  "judge": {
+   "claim": "recognize",
+   "does": "tells whether a guess is too big or too small"
+  },
+  "enough": {
+   "claim": "explain",
+   "does": "says when one digit is enough to know, and when it is not"
+  },
+  "sign": {
+   "claim": "explain",
+   "does": "reads and mends a line with <, > or ="
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the bigger or the smaller of two written numbers, also when the ones digits mislead"
+  }
+ },
+ "errors": {
+  "goes-by-the-ones": {
+   "looks": "picks the number with the bigger ones digit",
+   "suggests": "may look at the ones and not at the tens, or have missed which word was said",
+   "next": "build both numbers with sticks in bundles of ten, and compare the bundles first"
+  },
+  "same-tens-not-settled": {
+   "looks": "picks the wrong one of two numbers with the same tens",
+   "suggests": "may stop once the tens match, or have missed which word was said",
+   "next": "cover the tens digits and compare what is left"
+  },
+  "mixes-more-and-less": {
+   "looks": "picks the bigger number for less, or the smaller one for more",
+   "suggests": "may have missed which word was said",
+   "next": "say the word again; ask it first about two piles of blocks"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ten-strips-and-ones",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "41",
+      "y": "38",
+      "big": "41",
+      "why": "4 tens beat 3 tens",
+      "bp": "5",
+      "sp": "11",
+      "lure": "8"
+     },
+     {
+      "x": "29",
+      "y": "31",
+      "big": "31",
+      "why": "3 tens beat 2 tens",
+      "bp": "4",
+      "sp": "11",
+      "lure": "9"
+     },
+     {
+      "x": "52",
+      "y": "47",
+      "big": "52",
+      "why": "5 tens beat 4 tens",
+      "bp": "7",
+      "sp": "11",
+      "lure": "7"
+     },
+     {
+      "x": "19",
+      "y": "23",
+      "big": "23",
+      "why": "2 tens beat 1 ten",
+      "bp": "5",
+      "sp": "10",
+      "lure": "9"
+     }
+    ]
+   },
+   "materials": "9 paper strips, each ten squares long, squares marked | 12 single paper squares of the same size | paper and pencil",
+   "setup": "agree: a strip is ten, a small square is one | lay ten squares along a strip once to see",
+   "ask": "write {x} and {y} | child builds both, side by side | ask: which number is more? what makes you think so? how could somebody see it quickly? | answer: {big}; {why}",
+   "watch": [
+    {
+     "see": "compares the strips first",
+     "means": "may know that tens count for more",
+     "next": "ask: could any number of single squares under ten change that?"
+    },
+    {
+     "see": "counts the pieces, chooses the one with more: {sp} against {bp}",
+     "means": "may count each strip as one",
+     "next": "lay single squares along one strip: how many are in here?"
+    },
+    {
+     "see": "chooses the one with the {lure} on the right, points to that digit or names it",
+     "means": "may go by the biggest digit it can see",
+     "next": "ask: which pile does that digit tell about?"
+    },
+    {
+     "see": "counts every square in both",
+     "means": "a sure way",
+     "next": "ask: could you stop after the strips?"
+    }
+   ],
+   "safety": "paper squares: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "two-cards-two-numbers",
+   "can": "arrange",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "3 and 8",
+      "big": "83",
+      "small": "38",
+      "mine": "74"
+     },
+     {
+      "d": "2 and 9",
+      "big": "92",
+      "small": "29",
+      "mine": "57"
+     },
+     {
+      "d": "4 and 6",
+      "big": "64",
+      "small": "46",
+      "mine": "59"
+     },
+     {
+      "d": "1 and 7",
+      "big": "71",
+      "small": "17",
+      "mine": "68"
+     },
+     {
+      "d": "5 and 6",
+      "big": "65",
+      "small": "56",
+      "mine": "58"
+     }
+    ]
+   },
+   "materials": "two cards for child, one digit on each: {d} | one card for you: {mine} | a line under each number to show which way up",
+   "setup": "your card face down | child's two cards side by side, smaller digit on the left",
+   "ask": "say: make the biggest number you can with your two cards | read it aloud, then turn over my card | ask: who has more? how do you know? | then: change your two cards round: who has more now? | answer: {big} is more than {mine}; {small} is less",
+   "watch": [
+    {
+     "see": "puts the bigger digit on the left, says why",
+     "means": "may know that the left place is worth more",
+     "next": "new cards; this time the smaller number wins"
+    },
+    {
+     "see": "leaves the cards as they lay",
+     "means": "may not see that the place matters",
+     "next": "make both numbers, read both, draw lines for the tens"
+    },
+    {
+     "see": "makes {big}, is not sure against {mine}",
+     "means": "comparing two numbers is one more step",
+     "next": "cover the right digits of both: who has more tens?"
+    },
+    {
+     "see": "says both ways are the same number",
+     "means": "sees the same two signs",
+     "next": "build or draw both: a long line for ten, a dot for one"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "too-big-too-small",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "47",
+      "g": "50, 39, 48, 46",
+      "a": "50 is too big, 39 too small, 48 too big, 46 too small",
+      "t": "39"
+     },
+     {
+      "n": "62",
+      "g": "26, 70, 59, 63",
+      "a": "26 is too small, 70 too big, 59 too small, 63 too big",
+      "t": "59"
+     },
+     {
+      "n": "35",
+      "g": "53, 29, 40, 34",
+      "a": "53 is too big, 29 too small, 40 too big, 34 too small",
+      "t": "29"
+     },
+     {
+      "n": "81",
+      "g": "90, 79, 82, 18",
+      "a": "90 is too big, 79 too small, 82 too big, 18 too small",
+      "t": "79"
+     }
+    ]
+   },
+   "materials": "a folded paper with {n}, a line under it to show which way up | paper and pencil for you",
+   "setup": "child holds the paper so that you cannot see it | you act as if you did not know the number",
+   "ask": "say: I will guess your number. Only tell me: too big, too small, or yes | adult writes down and says these guesses, one after the other: {g}, and then {n} | answer: {a} | at the end: which guess was hardest to judge? why?",
+   "watch": [
+    {
+     "see": "is right about each guess",
+     "means": "may compare tens first, then ones",
+     "next": "swap: you hold the number, child guesses"
+    },
+    {
+     "see": "slips on a guess that is only one away",
+     "means": "the tens are the same, so the ones have to be looked at",
+     "next": "lay both numbers one below the other, look at the right digits"
+    },
+    {
+     "see": "says that {t} is too big",
+     "means": "may go by the 9 on the right",
+     "next": "ask: how many tens has your number? and mine?"
+    },
+    {
+     "see": "tells you the number",
+     "means": "a secret is hard to keep",
+     "next": "laugh, go on: is {t} too big or too small?"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "a-scrap-over-a-digit",
+   "can": "enough",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "47",
+      "r": "62",
+      "cover": "the right digit of both cards",
+      "ans": "you can: 6 tens beat 4 tens, whatever is hidden; 62 is bigger"
+     },
+     {
+      "l": "28",
+      "r": "73",
+      "cover": "the left digit of both cards",
+      "ans": "you cannot: the tens are hidden; it is 73"
+     },
+     {
+      "l": "51",
+      "r": "54",
+      "cover": "the right digit of both cards",
+      "ans": "you cannot: both have 5 tens; it is 54"
+     },
+     {
+      "l": "70",
+      "r": "68",
+      "cover": "only the 0 of the first card",
+      "ans": "you can: 7 tens beat 6 tens; 70 is bigger"
+     },
+     {
+      "l": "39",
+      "r": "35",
+      "cover": "only the 9 of the first card",
+      "ans": "you cannot: both have 3 tens; it is 39"
+     }
+    ]
+   },
+   "materials": "two number cards, a line under each to show which way up: {l} and {r} | two scraps of thick paper",
+   "setup": "before child looks, cover {cover} | {l} lies on the left, {r} on the right",
+   "ask": "say: some of it is hidden | ask: can we tell already which number is bigger, or do we have to look? what makes you think so? | then lift the scraps and check | answer: {ans}",
+   "watch": [
+    {
+     "see": "says whether it can be known, and why",
+     "means": "may know that the tens settle it, unless they are the same",
+     "next": "swap: child covers a digit for you"
+    },
+    {
+     "see": "names one of the two and gives no reason",
+     "means": "a guess can be right by luck",
+     "next": "ask: what could be under the scrap? could that change it?"
+    },
+    {
+     "see": "always wants to look",
+     "means": "careful",
+     "next": "ask: what is the biggest digit that could be under there?"
+    },
+    {
+     "see": "compares the digits that can be seen, wherever they stand",
+     "means": "may not think of their places",
+     "next": "put a finger on the tens place of each card"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "toy-and-the-open-sign",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "47 > 52",
+      "read": "forty-seven is more than fifty-two",
+      "ans": "not true: turn the sign, 47 < 52, or change the numbers round, 52 > 47"
+     },
+     {
+      "s": "36 < 63",
+      "read": "thirty-six is less than sixty-three",
+      "ans": "true as it is"
+     },
+     {
+      "s": "58 = 85",
+      "read": "fifty-eight is the same as eighty-five",
+      "ans": "not true: 58 < 85, or 85 > 58"
+     },
+     {
+      "s": "71 < 69",
+      "read": "seventy-one is less than sixty-nine",
+      "ans": "not true: turn the sign, 71 > 69, or change the numbers round, 69 < 71"
+     },
+     {
+      "s": "80 > 79",
+      "read": "eighty is more than seventy-nine",
+      "ans": "true as it is"
+     }
+    ]
+   },
+   "materials": "paper cards for each number and sign in {s}, a line under each number | one spare card with <, which becomes > when it is turned round",
+   "setup": "lay out {s} | say how the sign works: it is open on the side of the bigger number; two level lines say: the same",
+   "ask": "read it aloud together: {read} | say: Toy made this. What do you tell Toy? | if something has to change: how can you mend it? is there another way? | answer: {ans}",
+   "watch": [
+    {
+     "see": "reads it, tells whether it holds, mends it if needed",
+     "means": "may link the sign to the numbers",
+     "next": "child makes one, true or not, for you to check"
+    },
+    {
+     "see": "knows which number is bigger, unsure about the sign",
+     "means": "the numbers are fine | the sign is new",
+     "next": "use words first: is more than, is less than; then find the sign"
+    },
+    {
+     "see": "goes by the digits on the right",
+     "means": "may look at the ones before the tens",
+     "next": "cover the right digits: which has more tens?"
+    },
+    {
+     "see": "says every line is wrong, or every line is right",
+     "means": "may be waiting for the trick",
+     "next": "ask: read it to me; which number has more tens?"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "more-or-less-number",
+   "gen": "numCompare",
+   "params": {
+    "min": 11,
+    "max": 99,
+    "asks": [
+     "more",
+     "less"
+    ]
+   },
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "groups of things, more and fewer": "comparing-quantities-more-less",
+  "drawing 23 and 32, what each digit is worth": "tens-and-ones-place-value",
+  "putting three or more numbers in order": "comparing-and-ordering-numbers-to-20",
+  "how much bigger": "later"
+ }
+}

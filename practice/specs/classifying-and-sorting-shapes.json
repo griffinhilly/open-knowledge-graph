@@ -1,0 +1,353 @@
+{
+ "topic": "classifying-and-sorting-shapes",
+ "understand": {
+  "kind": "shapes of one kind belong together, whatever their size, turn or proportions",
+  "rule": "each group has a rule that everybody can check",
+  "new-group": "a shape that fits no group gets a new group, or the rule is made wider",
+  "nested": "groups can be joined into bigger groups with a new rule"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "finds two shapes of one kind that look different"
+  },
+  "outline": {
+   "claim": "transfer",
+   "does": "sorts the outlines of real things into kinds"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "checks a sorted group: what must go out, what should come in"
+  },
+  "newcomer": {
+   "claim": "explain",
+   "does": "decides where an unusual shape belongs and says why"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "makes fewer, bigger groups and names the new rule"
+  },
+  "rule": {
+   "claim": "recognize",
+   "does": "puts a new piece with the group of its own shape, also when color pulls to the other group"
+  }
+ },
+ "errors": {
+  "follows-the-other-feature": {
+   "looks": "puts the new piece with the group that has more of its color, when the groups go by shape",
+   "suggests": "may be matching the first likeness seen",
+   "next": "one group at a time: what is the same about all of these?"
+  },
+  "rule-not-found": {
+   "looks": "puts the new piece in the wrong group, with nothing there to draw it",
+   "suggests": "may not see yet what each group shares, or may be guessing",
+   "next": "sort paper shapes together first, say the rule aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-of-a-kind",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "triangle",
+      "a": "a wide triangle",
+      "b": "a tall thin triangle, point down",
+      "tell": "three straight sides, three corners"
+     },
+     {
+      "kind": "circle",
+      "a": "a small circle",
+      "b": "a big circle",
+      "tell": "round, the same all the way"
+     },
+     {
+      "kind": "square",
+      "a": "a square",
+      "b": "a square standing on one corner",
+      "tell": "four sides the same length, four square corners"
+     }
+    ]
+   },
+   "materials": "6 big sheets of paper, one shape drawn on each, all in one color: a wide triangle, a tall thin triangle point down, a small circle, a big circle, a square, a square standing on one corner | paper tape",
+   "setup": "sheets taped flat to the floor, mixed up, a step apart",
+   "ask": "say: stand on a {kind} | then: now stand on another {kind}, one that looks different | ask: what makes them both {kind}s? | answer: {a}, {b}; both: {tell}",
+   "watch": [
+    {
+     "see": "finds both, tells something they share",
+     "means": "may go by the kind, not the look",
+     "next": "child calls out the next one for adult"
+    },
+    {
+     "see": "finds one, says there is no other",
+     "means": "may expect all of that kind to look alike",
+     "next": "stand by the other one: count or feel its edge together"
+    },
+    {
+     "see": "goes to a shape of another kind",
+     "means": "the name may be new, or two look alike from there",
+     "next": "say what to look for: {tell}"
+    },
+    {
+     "see": "jumps from sheet to sheet",
+     "means": "movement is the fun part",
+     "next": "call the shapes faster; ask about them at the end"
+    }
+   ],
+   "safety": "tape down all four edges of each sheet so that it cannot slip | clear floor, bare feet or shoes, no socks | crayon: not for a child who mouths things | tape: lift it after"
+  },
+  {
+   "id": "sort-the-outlines",
+   "can": "outline",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "all": "a plastic cup, a round lid, a small box, a book, a triangle folded or cut from thick paper",
+      "ans": "round: cup, lid; four sides: box, book; three sides: the triangle"
+     },
+     {
+      "all": "a plate that does not break, a big oval cut from thick paper, an envelope, a square paper napkin, a triangle cut from thick paper",
+      "ans": "curved all round: plate, oval; four sides: envelope, napkin; three sides: the triangle"
+     },
+     {
+      "all": "a round lid, a plastic cup, a block with a square side, a phone, switched off, a toy car",
+      "ans": "round: lid, cup; four sides: block, phone, often with rounded corners; the car: with the four-sided ones, or a kind of its own"
+     }
+    ]
+   },
+   "materials": "{all} | a sheet of paper for each | crayon",
+   "setup": "child puts each thing on its own sheet, draws round it with help | things go out of sight",
+   "ask": "ask: which outlines are the same kind of shape? put them together | then: what is the same about these? | then bring back the things: which one made which outline? | one way: {ans}",
+   "watch": [
+    {
+     "see": "groups by sides, corners or roundness",
+     "means": "may sort by the shape alone, without the thing",
+     "next": "ask: what else at home would make an outline for this group?"
+    },
+    {
+     "see": "groups by big and small",
+     "means": "a fair sort",
+     "next": "say: that is by size; now by the kind of shape"
+    },
+    {
+     "see": "groups by what the things are for",
+     "means": "remembers the things",
+     "next": "turn the sheets round: look only at the line"
+    },
+    {
+     "see": "wobbly line, hard to tell",
+     "means": "drawing round things is hard",
+     "next": "hold the thing still for child, go over the line together"
+    }
+   ],
+   "safety": "nothing sharp or breakable | cut-outs: adult does the cutting, scissors out of reach | crayon: not for a child who mouths things"
+  },
+  {
+   "id": "check-the-group",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "triangles",
+      "in": "a big triangle, a thin triangle, a triangle with its tip cut straight off",
+      "out": "a circle, a square, a triangle turned point down",
+      "go": "the one with its tip cut off: it has 4 sides",
+      "come": "the one turned point down"
+     },
+     {
+      "name": "circles",
+      "in": "a big circle, a small circle, an oval",
+      "out": "a square, a triangle, a circle with stripes",
+      "go": "the oval: it is longer one way",
+      "come": "the circle with stripes"
+     },
+     {
+      "name": "squares",
+      "in": "a big square, a small square, a long rectangle",
+      "out": "a circle, a triangle, a square standing on one corner",
+      "go": "the long rectangle: its sides are not all the same length",
+      "come": "the square standing on one corner"
+     }
+    ]
+   },
+   "materials": "paper cut-outs: {in}, {out} | two sheets of paper | a soft toy",
+   "setup": "toy has sorted | on sheet one, for {name}: {in} | on sheet two, for all the others: {out}",
+   "ask": "toy says: I put the {name} here and all the others there. I made two slips | ask: which one has to go out? which one has to come in? why? | answer: out: {go}; in: {come}",
+   "watch": [
+    {
+     "see": "finds both, gives a reason",
+     "means": "may test each shape against the rule",
+     "next": "child sorts with one slip, adult finds it"
+    },
+    {
+     "see": "finds the one to go out, not the one to come in",
+     "means": "one that is left out is harder to notice",
+     "next": "go through sheet two, one at a time: what is this one?"
+    },
+    {
+     "see": "says there is nothing wrong",
+     "means": "may go by the general look",
+     "next": "put a plain one next to each: what is different?"
+    },
+    {
+     "see": "wants to sort by another rule",
+     "means": "a good idea of its own",
+     "next": "say: after this one; the toy wants {name}"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "the-newcomer",
+   "can": "newcomer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "new": "an oval",
+      "ans": "a group of its own; or with the circles, if that group is now called curved all round"
+     },
+     {
+      "new": "a shape with five straight sides",
+      "ans": "a group of its own: 5 sides"
+     },
+     {
+      "new": "a half circle",
+      "ans": "a group of its own: one straight side and one curved part"
+     },
+     {
+      "new": "a long thin triangle, point down",
+      "ans": "with the triangles: 3 straight sides"
+     },
+     {
+      "new": "a long rectangle",
+      "ans": "a group of its own; or with the squares, if that group is now called four square corners"
+     }
+    ]
+   },
+   "materials": "paper cut-outs, one color: 2 circles, 2 squares, 2 plain triangles, {new} | 4 sheets of paper",
+   "setup": "three groups on three sheets: circles, squares, triangles | fourth sheet empty, to the side",
+   "ask": "child says the name of each group | hold up {new} | ask: where does this one live? why there? | if child is unsure: does it follow the rule of that group? | the empty sheet may be used | sensible answers: {ans}",
+   "watch": [
+    {
+     "see": "decides, gives a reason others can check",
+     "means": "may use a rule, not only a likeness",
+     "next": "ask: what else could live there?"
+    },
+    {
+     "see": "puts it with the one it looks most like, no reason",
+     "means": "a likeness is a start",
+     "next": "compare the two, side by side: sides, corners, curves"
+    },
+    {
+     "see": "uses the empty sheet for it at once",
+     "means": "right for some shapes | may be for anything odd",
+     "next": "ask: how is it different from each of the other groups?"
+    },
+    {
+     "see": "leaves it out: it does not belong",
+     "means": "sees that it is different",
+     "next": "say: everybody needs a home; what would you call that home?"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "not-enough-boxes",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "two",
+      "eg": "with corners and without; or big and small",
+      "hint": "no corners here; what could all the others share?"
+     },
+     {
+      "k": "three",
+      "eg": "no corners, 3 corners, 4 corners",
+      "hint": "which two groups are most alike?"
+     }
+    ]
+   },
+   "materials": "paper cut-outs, one color, one big and one small of each: circle, triangle, square, long rectangle | {k} boxes or sheets of paper",
+   "setup": "child first sorts them into four groups: circles, triangles, squares, long rectangles | then bring out only {k} boxes",
+   "ask": "say: there are only {k} boxes, and every shape has to go in | ask: how can they go together, so that each box has a rule? | then: what do we call each box? | many answers are right, such as: {eg}",
+   "watch": [
+    {
+     "see": "joins groups, names the new rule",
+     "means": "may see groups inside bigger groups",
+     "next": "one box more, or one fewer: how now?"
+    },
+    {
+     "see": "fills the boxes with no rule",
+     "means": "packing is a job too",
+     "next": "ask: what could I write on this box?"
+    },
+    {
+     "see": "says it cannot be done",
+     "means": "the four groups may feel fixed",
+     "next": "{hint}"
+    },
+    {
+     "see": "starts again with quite another rule",
+     "means": "just as good",
+     "next": "ask: is there a place for every shape?"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "sorted-by-shape",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ruleSort",
+   "params": {
+    "rules": [
+     "shape"
+    ],
+    "pull": 0.7
+   },
+   "items": 8,
+   "note": "both groups always go by shape, never by color | child can do it by matching shape to shape | so it does not show that child can find out a hidden rule"
+  }
+ ],
+ "left_out": {
+  "sorting everyday things, sorting again another way, a rule to guess, two rules at once": "sorting-by-attributes",
+  "one question for every thing, sorting by touch": "sorting-by-single-attribute",
+  "the word square corner, tested": "rectangle-identification",
+  "sorting by color": "some children see colors differently; all shapes on the cards have one color"
+ }
+}

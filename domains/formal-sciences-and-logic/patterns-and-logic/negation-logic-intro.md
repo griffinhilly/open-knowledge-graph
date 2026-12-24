@@ -22,59 +22,79 @@ status: validated
 # Negation (Not)
 
 ## Core Idea
-Negation means flipping a statement's truth value: if a statement is true, its negation is false, and vice versa. "The sky is blue" is true. "The sky is NOT blue" is false. Negation seems simple, but it is one of the most powerful logical operations. It allows you to reason about what is NOT the case, which is often just as informative as knowing what IS the case. Clear negation is also essential for understanding "not" in Carroll diagrams, the region outside Venn diagram circles, and later logical operations.
+The word 'not' turns a sentence over. Grown-ups call this negation. If the first sentence is true, the one with 'not' is false. If the first is false, the one with 'not' is true. 'Snow is cold' is true, so 'snow is not cold' is false. "Not" says only that the first sentence is false. It does not say what is true instead: "not red" leaves all other colors open. With "all", you need only one exception to say "not all".
 
 ## How It's Best Learned
-Start with simple statements and practice forming their negations. "It is raining" → "It is NOT raining." "5 is greater than 3" → "5 is NOT greater than 3." Then practice with trickier cases: what is the negation of "all dogs can swim"? (Not "no dogs can swim," but "not all dogs can swim" — meaning at least one cannot.) Use physical demonstrations: hold up a red block and say "This is red" (true) → "This is NOT red" (false). Discuss double negation: "It is not the case that the sky is NOT blue" means the sky IS blue.
+1. Say a true sentence and put "not" in: the cup is red, the cup is not red. One of the two is true and the other false.
+2. Ask what "not red" leaves open: blue, green, white, clear glass.
+3. "Not" is wider than the opposite. Not full can be half full. Not hot can be lukewarm.
+4. Lay out six spoons, all face up, and say: all the spoons lie face up.
+5. Make the sentence false with the smallest change: turn over one spoon. Now it is "not all".
+6. Go on until not a single one lies face up. That is "none".
+7. Look at rows such as red red blue red. All red? False. Not all red? True. None red? False.
+8. The "not" of "none" is "at least one".
+9. Last, try two nots: it is not true that the cup is not empty. Take them off one at a time. The cup is empty.
+
+Stuck? Ask what you would have to show to prove the sentence wrong. One thing, or all of them?
 
 ## Common Misconceptions
-- Thinking the negation of "all" is "none" — the negation of "all dogs can swim" is "not all dogs can swim" (at least one cannot), NOT "no dogs can swim."
-- Over-negating: "It is not not raining" — double negation returns to the original statement (it IS raining).
-- Confusing the negation of a compound statement: the negation of "A and B" is "not A or not B," not "not A and not B."
-- Thinking negation means the opposite in all senses — the negation of "the ball is red" is "the ball is NOT red," not necessarily "the ball is blue."
+- You say the "not" of "all" is "none". Count how many you must change to make "all" false: one.
+- You think "not full" means empty. Pour half a cup.
+- You think "not red" means blue. Name three other colors.
+- You think "not all" means that most do not. It is true also when only one is different.
+- Not a single one fits, so you call "not all" wrong. In logic it is still true, but "none" tells more, so say "none".
+- You think two nots make it extra strong. Take them off one at a time. In logic they cancel. In many kinds of English two nots count as one: 'I don't know nothing' means 'I know nothing'. That is a rule of that way of speaking, not a mistake.
 
 ## Questions
 
 ```yaml
-- question: "What is the negation of the statement 'It is sunny today'?"
+- question: "The cup is full. Which sentence says exactly that this is false?"
   type: multiple-choice
   options:
-    - "'It is rainy today'"
-    - "'It is not sunny today'"
-    - "'It was sunny yesterday'"
-    - "'It is cloudy today'"
+    - "The cup is empty."
+    - "The cup is not full."
+    - "The cup is not empty."
+    - "The cup is half full."
   answer: 1
-  explanation: "The negation simply adds 'not' to the original statement: 'It is NOT sunny today.' Negation does not specify what the weather IS — it just says it is not sunny. 'It is rainy' is a different statement that could be true or false independently. 'It is cloudy' is also different — it could be cloudy and sunny at the same time. Negation is precise: it denies exactly the original claim and nothing more."
+  explanation: "A cup that is not full may be empty, half full or nearly full. The other sentences say more than that, or something else."
 
-- question: "If 'All cats have tails' is false, then 'No cats have tails' must be true."
+- question: "It is false that all six spoons lie face up. That proves that none of them lies face up."
   type: true-false
   answer: false
-  explanation: "If 'All cats have tails' is false, it means at least one cat does not have a tail. But that does not mean NO cats have tails — most cats do. The negation of 'all' is 'not all' (at least one exception), not 'none' (zero). This is one of the trickiest points in logical negation: 'not all' and 'none' are very different claims."
+  explanation: "One spoon that is turned over is enough to make 'all' false. The other five may still lie face up. 'Not all' and 'none' are two different claims."
 
-- question: "A double negation — 'It is NOT the case that the movie is NOT good' — is equivalent to which simpler statement?"
+- question: "It is not true that the door is not open. What do you know about the door?"
   type: multiple-choice
   options:
-    - "'The movie is bad'"
-    - "'The movie is NOT good'"
-    - "'The movie is good'"
-    - "'The movie might be good'"
+    - "It is closed."
+    - "Nobody knows."
+    - "It is open."
+    - "It is locked."
   answer: 2
-  explanation: "Two negations cancel out. 'NOT not good' = 'good.' This is the principle of double negation: applying 'not' twice returns you to the original statement. Start with 'the movie is good' (a claim). Negate once: 'the movie is NOT good.' Negate again: 'it is NOT the case that the movie is NOT good' — which just means the movie IS good."
+  explanation: "'Not open' is false, so 'open' is true. Take the nots off one at a time."
 
-- question: "Why is the negation of 'all students passed' equal to 'at least one student did not pass' rather than 'no students passed'?"
+- question: "Somebody says: 'All the books on this shelf are thick.' What is the least you must find to show that this is false?"
   type: short-answer
-  answer: "The negation denies the original claim with the minimum necessary change. 'All students passed' says every single one passed — 100%. To make this false, you only need one exception: at least one student who did not pass. That is 'not all students passed.' The claim 'no students passed' is much stronger — it says 0% passed. That is a separate, extreme claim, not the negation of 'all.' Negation asks: what would make the original statement false? For 'all,' the answer is 'at least one exception,' not 'none at all.'"
-  explanation: "This distinction between 'not all' and 'none' is critical in logic and in everyday reasoning. In formal logic, the negation of the universal quantifier (for all) produces the existential quantifier (there exists at least one). Students who grasp this at the concrete level will have a much easier time with quantifier negation later."
+  answer: "One book on the shelf that is not thick. (First agree on what thick means, such as more than 200 pages.)"
+  explanation: "One exception is enough. Then you can say: not all the books are thick. You need not show that none is."
 ```
 
 ## Explainer
 
-You have been working with true and false statements. Now you are going to learn the simplest logical operation: **negation**, which means adding "not" to a statement to flip its truth value.
+"Not" is a small word that turns a sentence over. "A week has seven days" is true, so "a week does not have seven days" is false. "A week has ten days" is false, so "a week does not have ten days" is true. Exactly one of the two is true, never both and never neither.
 
-If a statement is true, its negation is false. If a statement is false, its negation is true. That is the entire rule. "Dogs have four legs" is true. "Dogs do NOT have four legs" is false. "Fish can fly" is false. "Fish canNOT fly" is true. Negation is like a light switch: it flips the truth value from one to the other.
+"Not" tells you little, and that is its strength. "The ball is not red" does not say which color it has.
 
-This sounds simple, and for basic statements it is. But negation gets interesting with tricky statements. What is the negation of "all birds can fly"? Your instinct might be "no birds can fly" — but that is too strong. "All birds can fly" claims that every single bird can fly. To make this false, you only need **one** bird that cannot fly (like a penguin). So the negation is "not all birds can fly" or equivalently "at least one bird cannot fly." The negation of "all" is "not all," not "none."
+Opposites are something else. Full and empty are opposites, but a half-full cup is neither. "Not full" takes in empty, half full and nearly full.
 
-**Double negation** is another important idea. "It is NOT the case that the test was NOT fair" — two negations cancel each other out, leaving "the test WAS fair." This works just like negative numbers in math: negative times negative gives positive. In logic: not-not equals the original.
+Here is the trap: "all". Take "all birds can fly". To show that it is false you need just one bird, a penguin. So the "not" sentence is "not all birds can fly", or "at least one bird cannot fly". "No bird can fly" says far more, and it is false, because a robin can.
 
-You have already seen negation at work without calling it that. In Carroll diagrams, every attribute has a "not" version: "Red" and "Not Red." In Venn diagrams, the area outside a circle represents "not in this group." Negation is the logical tool behind those structures. And when you later study formal logic, negation (symbolized as NOT or ~) will be one of the five basic logical operations. Understanding it clearly now — especially the "not all" vs. "none" distinction — will save you from many reasoning errors later.
+"None" works the other way. The "not" of "none of the lamps is on" is "at least one lamp is on". The "not" of "some pencils are sharp" is "no pencil is sharp".
+
+With numbers, the "not" of "more than 10" is "10 or less", because 10 itself is not more than 10.
+
+Two nots cancel in logic. "It is not true that the door is not open" means the door is open. In daily talk "not bad" often means fairly good, a little less than good. People use two nots to be gentle.
+
+You know "not" already from grids, with red and not red, and from circles, as the outside.
+
+Try it: say an "all" sentence about your room. Let somebody make it false with one move.

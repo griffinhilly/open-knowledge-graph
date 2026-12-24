@@ -1,0 +1,158 @@
+{
+ "title": "How print works",
+ "intro": "Your child is learning that the words a reader says are the printed ones, and that English print runs left to right and then drops to the next line. Gaps show where words stop and start, words are made of letters, and a written word says the same thing wherever you put it.",
+ "errors": {},
+ "tasks": {
+  "be-my-pointer": {
+   "title": "Be my pointer",
+   "materials": "You need {text}.",
+   "setup": "Sit side by side with the print where you can both see it. Keep your own finger away.",
+   "say": "\"I will read. You show me where.\" Ask, \"Where do I start?\" Then, \"Which way do I go?\" At the end of the first line, stop and ask, \"Where now?\" Then read it all, following your child's finger. For you to know: start at the first word on the left, go along to the right, then down to the left end of the next line.",
+   "watch": [
+    {
+     "see": "Points to the first word, moves right and drops to the next line.",
+     "means": "Your child may know the path of print.",
+     "next": "Try another page with the words in a different place."
+    },
+    {
+     "see": "Points to the picture.",
+     "means": "Your child may think the picture is what gets read.",
+     "next": "Say, \"I love that picture. The words I say are here.\" Slide a finger under them."
+    },
+    {
+     "see": "Starts at the right or at the bottom.",
+     "means": "The starting place is still new.",
+     "next": "Lay a scrap of paper beside the first word, then go along together."
+    },
+    {
+     "see": "Goes back along the second line from right to left.",
+     "means": "It is a sensible guess, since the eyes are already there.",
+     "next": "Show the jump: lift your finger and go back to the left."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ]
+  },
+  "touch-each-word": {
+   "title": "One touch per word",
+   "materials": "Paper and a thick pen.",
+   "setup": "Write this in large print with wide gaps between the words: \"{line}.\" Read it once, sliding your finger under it.",
+   "say": "Say it together with your child at an even, slow pace, keeping your hands still. Your child touches one word for each word you say. For you to know: there are {n} words, so {n} touches. The word \"{long}\" gets only one.",
+   "watch": [
+    {
+     "see": "Touches {n} words and finishes as your voices finish.",
+     "means": "Your child may match spoken words to printed ones.",
+     "next": "Try a line in a book with smaller gaps."
+    },
+    {
+     "see": "Touches twice for \"{long}\".",
+     "means": "Your child hears its two beats. This is a careful ear, and very common.",
+     "next": "Put a finger at each end of the word and say, \"This whole word says {long}.\""
+    },
+    {
+     "see": "Slides along without stopping.",
+     "means": "Your child may not be using the gaps yet.",
+     "next": "Cut the line into words, spread them out and read it again."
+    },
+    {
+     "see": "Runs out of words, or has some left, and goes back.",
+     "means": "Your child noticed it did not fit, which is good checking.",
+     "next": "Say, \"Let's try that again, slowly.\""
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ],
+   "safety": "If there is cutting, you do it with the scissors."
+  },
+  "paper-doors": {
+   "title": "Paper sliding doors",
+   "materials": "Two plain pieces of card or paper, and {print}.",
+   "setup": "The two pieces are sliding doors. Lay them over one line of print, then open them to show how they work.",
+   "say": "\"Slide the doors until you see one word.\" Then, \"Now show me just one letter.\" For you to know: a word has a gap on both sides. \"I\" and \"a\" are words with one letter.",
+   "watch": [
+    {
+     "see": "Shows one word, then one letter.",
+     "means": "Your child may know the two apart.",
+     "next": "Ask for the longest word on the line, then the shortest."
+    },
+    {
+     "see": "Shows one letter when asked for a word.",
+     "means": "The two names may be mixed up.",
+     "next": "Find the gaps together. Say that a word goes from gap to gap."
+    },
+    {
+     "see": "Shows two words together.",
+     "means": "Your child may not see the gap yet.",
+     "next": "Use bigger print and press a finger into each gap."
+    },
+    {
+     "see": "Plays with the doors.",
+     "means": "Your child is finding out how they work.",
+     "next": "Play along and say what shows: \"A word. Half a word.\""
+    }
+   ]
+  },
+  "wandering-label": {
+   "title": "The wandering label",
+   "materials": "A slip of paper, a pen, a {one} and a {two}.",
+   "setup": "Write \"{one}\" on the slip. Read it to your child and lay it beside the {one}. Let your child say what it says.",
+   "say": "Slide the slip across to the {two}, as if by accident. Ask, \"What does the paper say now?\" Then ask, \"How do you know?\" For you to know: it still says \"{one}\", because the letters did not change.",
+   "watch": [
+    {
+     "see": "Says \"{one}\".",
+     "means": "Your child may know that print keeps its word. Your child could also be repeating what you read out.",
+     "next": "Slide it to a third thing and ask how your child knows. Then write a new slip that says \"{two}\"."
+    },
+    {
+     "see": "Says \"{two}\".",
+     "means": "Your child goes by what the paper is next to. This is very common before children read.",
+     "next": "Slide it back and forth and read it each time. Say, \"Look, the same letters.\""
+    },
+    {
+     "see": "Says there is no word, or asks you.",
+     "means": "Your child may not be sure that marks say something.",
+     "next": "Write your child's name, read it and carry it around the room. It still says the name."
+    },
+    {
+     "see": "Moves the slip back.",
+     "means": "Your child wants the label to fit, which is good sense.",
+     "next": "Say, \"Yes, it belongs there. What does it say while it is lost?\""
+    }
+   ]
+  },
+  "helper-writer": {
+   "title": "Helper writer",
+   "materials": "Paper and a pen.",
+   "setup": "Ask your child to tell you what to write: {what}. Write it large, in full sentences, on two or more lines.",
+   "say": "Stop after a word, with your pen in the air, and ask, \"Where does the next word go?\" Ask again when a line is full. For you to know: the next word goes just to the right of the last one, with a gap. When the line is full, it goes at the left end, below that line. Read it back with a finger under the words. Then put the writing to use.",
+   "watch": [
+    {
+     "see": "Points just to the right with a gap, or, when the line is full, to the left end below it.",
+     "means": "Your child may know which way print runs.",
+     "next": "Let your child draw a small line for each word before you write it."
+    },
+    {
+     "see": "Points right up against the last letter.",
+     "means": "The gap may not matter to your child yet.",
+     "next": "Write it there, read the squashed words together, then leave a gap."
+    },
+    {
+     "see": "Points somewhere else where there is room, such as the far corner or above.",
+     "means": "Your child may think of paper as a place for drawing, and may not know that print has a path.",
+     "next": "Say what you do as you do it: next to the last word, then down to the start."
+    },
+    {
+     "see": "Tells a long story.",
+     "means": "Your child has a lot to say.",
+     "next": "Write one sentence and say you will keep the rest for the next page."
+    }
+   ]
+  }
+ }
+}

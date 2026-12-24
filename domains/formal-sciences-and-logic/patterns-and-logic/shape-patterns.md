@@ -23,56 +23,81 @@ status: validated
 # Shape Patterns
 
 ## Core Idea
-Shape patterns are sequences where shapes repeat, alternate, or change according to a rule. Like number patterns, shape patterns can repeat a fixed unit (circle-square-circle-square) or grow systematically (each figure adds one more triangle). The key insight is that shapes carry multiple attributes — color, size, number of sides, orientation — and a pattern might vary one attribute while holding others constant. Analyzing shape patterns develops visual reasoning and the ability to separate different dimensions of change.
+A shape pattern is a row of shapes that follows a rule. In some rows the shapes come again and again: circle, square, circle, square. Other rows grow, and each step adds pieces, always in the same kind of place. A shape has a kind, a color, a size and a way it points. Look at one of these at a time. Does it change, or does it stay? What stays belongs to the rule too, so you keep it the same when you go on with the row.
 
 ## How It's Best Learned
-Use pattern blocks and tangrams to build shape sequences physically. Start with repeating shape patterns (two or three shapes cycling), then progress to patterns where a single attribute changes (same shape, changing size; same size, changing color). Include growing shape patterns where each step adds tiles or components in a regular way. Ask students to describe the rule in words and to draw the next 2-3 steps. Use grid paper for patterns that grow spatially.
+1. Draw: large red circle, small red circle, large red circle, small red circle.
+2. Go through a list: kind of shape, color, size, the way it points. What changes? Only the size. What stays?
+3. Change two things together: red circle, blue square, red circle, blue square.
+4. Cut an arrow out of paper and turn it a quarter each time: up, right, down, left. A grown-up cuts it, or you cut it with blunt scissors, sitting down.
+5. Now let a shape grow. Cut equal paper squares, or use squared paper. Make an L with 1, 3 and 5 squares. Small pieces are a choking risk for a child under 3 or one who mouths things.
+6. Build the next one, with the new squares in another color. Where do they go?
+7. Write a number under each step: 1, 3, 5, 7.
+8. Try stairs: 1, 3, 6, 10. Here the number of new ones grows too: 2, 3, 4.
+9. Say the rule: what is there at the start, what is added, and where.
+
+Stuck? Put one step on top of the next. What sticks out is new.
 
 ## Common Misconceptions
-- Focusing on only one attribute when the pattern involves changes in multiple attributes (e.g., both shape and color change in an alternating pattern).
-- Confusing a growing pattern with a repeating one — a growing pattern does not cycle back; it gets bigger each step.
-- Assuming orientation does not matter — a triangle pointing up is different from a triangle pointing down in some patterns.
+- You find one change and stop. Go through kind, color, size and the way it points.
+- You call a triangle on its point another shape. Turn it: it is the same triangle. The way it points can still be part of the rule.
+- You see the same shape each time and say it repeats. Count the pieces: are there more each time?
+- You think every growing shape adds the same number. Write how many are new: stairs add 2, then 3, then 4.
+- Your number is right, so you think the shape is right. Show where the new pieces go.
+- You think three pictures show the only way to go on. Ask for the rule, or say yours.
 
 ## Questions
 
 ```yaml
-- question: "A pattern uses shapes: small red circle, large blue square, small red circle, large blue square. Which attributes are changing in this pattern?"
+- question: "Red circle, blue square, red circle, blue square: all the same size. What changes along the row?"
   type: multiple-choice
   options:
-    - "Only the shape changes"
-    - "Only the color changes"
-    - "Shape, color, and size all change together"
-    - "Nothing changes — they are all the same"
+    - "Only the shape"
+    - "Only the color"
+    - "The shape and the color"
+    - "The size"
   answer: 2
-  explanation: "Three attributes change simultaneously: shape (circle vs. square), color (red vs. blue), and size (small vs. large). All three switch together as the pattern alternates. Recognizing that multiple attributes can be part of the same pattern rule is a key step in analytical thinking."
+  explanation: "Circle and square take turns, and so do red and blue. The size stays the same."
 
-- question: "A pattern starts with 1 square in step 1, 3 squares in step 2, and 5 squares in step 3. Is this a repeating pattern or a growing pattern?"
+- question: "An L grows. Each step makes both arms one square longer: 1, 3, 5 squares. How many squares are in step 5?"
   type: multiple-choice
   options:
-    - "Repeating — because it uses the same shape (squares) each time"
-    - "Growing — because the number of squares increases by 2 each step"
-    - "Neither — it is just counting"
-    - "Both — it repeats and grows"
-  answer: 1
-  explanation: "This is a growing pattern: the number of squares increases by 2 each step (1, 3, 5, 7...). A repeating pattern would cycle through a fixed sequence over and over. Even though the same shape is used, the quantity changes systematically. The rule is 'add 2 more squares each step,' which makes it grow rather than repeat."
+    - "6"
+    - "7"
+    - "9"
+    - "11"
+  answer: 2
+  explanation: "2 new squares each step: 1, 3, 5, 7, 9. Step 5 has 9."
 
-- question: "Shape patterns and number patterns are largely unrelated types of reasoning."
+- question: "Stairs grow by one column each time: 1, 3, 6 blocks. The next stairs have 9 blocks."
   type: true-false
   answer: false
-  explanation: "Shape patterns and number patterns are deeply connected. A growing shape pattern (1 tile, 3 tiles, 5 tiles, 7 tiles) has a number pattern inside it (the sequence 1, 3, 5, 7 with the rule 'add 2'). Every shape pattern can be described with numbers, and many number patterns can be visualized with shapes. The ability to translate between visual and numerical representations is a powerful reasoning skill."
+  explanation: "The new column has 4 blocks: 6 + 4 = 10. The number of new blocks grows as well: 2, 3, 4."
 
-- question: "Why is it important to identify which attributes are changing in a shape pattern and which are staying the same?"
+- question: "Draw a row in which the color changes and the shape stays the same. Then change it so that the shape changes too. Tell the rule of each."
   type: short-answer
-  answer: "Identifying what changes and what stays the same reveals the rule. In a pattern where only the color changes (red-blue-red-blue), the rule is about color alternation. In a pattern where both shape and size change, the rule involves two attributes. If you miss an attribute that is changing, you will describe an incomplete rule and may extend the pattern incorrectly. Separating dimensions of change is also how scientists and mathematicians analyze complex systems — by isolating one variable at a time."
-  explanation: "This skill — separating variables — is foundational. It shows up in science (controlled experiments), mathematics (functions of multiple variables), and logic (analyzing compound statements). Shape patterns give young students a concrete, visual context for practicing this analytical habit."
+  answer: "For example: red star, blue star, red star, blue star: red and blue take turns. Then: red star, blue moon, red star, blue moon: color and shape change together."
+  explanation: "The rule tells what changes, in what order, and what stays the same."
 ```
 
 ## Explainer
 
-You know how to recognize and extend patterns made of repeating units. Now you are going to look specifically at **shape patterns** — patterns where the elements are shapes, and the rules involve visual properties like what shape it is, how big it is, what color it is, or how many sides it has.
+A shape has several traits: its kind, its color, its size and the way it points. To find a rule, look at one trait at a time.
 
-The simplest shape patterns are repeating patterns: circle-square-circle-square, or triangle-triangle-circle-triangle-triangle-circle. These work just like the AB and ABC patterns you learned in kindergarten, but now you can pay attention to more detail. A pattern might alternate between a small red triangle and a large blue square — that means three attributes (shape, color, size) are all changing together. Spotting all the changing attributes is like being a detective: you need to notice everything that is different between one step and the next.
+In "large red circle, small red circle", only the size changes. Two traits can change together, as in "red circle, blue square". Or they can change at a different beat. Let circle and square take turns, and color them red, blue, green, red, blue, green. The red circle comes back at place 7.
 
-**Growing shape patterns** are different from repeating patterns. Instead of cycling through the same unit over and over, each step has more pieces than the one before. Imagine building with square tiles: step 1 has 1 tile, step 2 has 4 tiles arranged in a square, step 3 has 9 tiles in a bigger square. The number of tiles follows a rule (1, 4, 9 — these are square numbers), and the visual arrangement shows you why. Growing patterns connect shapes to numbers: every growing shape pattern has a number pattern hiding inside it.
+A shape can also turn. An arrow goes up, right, down, left: a quarter turn each time. It is still the same arrow.
 
-The power of shape patterns is that they make abstract rules visible. When you see a staircase pattern growing by one block each step, you can literally see the "add 1 each time" rule. When you see an L-shape that gains one tile on each arm per step, you can see the "add 2 each time" rule. This visual-to-numerical translation is a skill that will serve you well in algebra, science, and any field where you need to find structure in visual data.
+Other rows grow, and they do not come back.
+
+- An L takes 1, 3, 5, 7 squares. Each arm gets one more, so it is 2 more each time.
+- Full squares take 1, 4, 9, 16 tiles: 2 by 2, then 3 by 3, then 4 by 4.
+- Stairs take 1, 3, 6, 10 blocks. Each new column is one taller, so 2, then 3, then 4 are new.
+
+Watch out where pieces meet. A row of squares made of sticks takes 4, 7, 10 sticks. Neighbors share a stick, so each new square needs only 3. Tables pushed end to end lose the seats where they meet.
+
+The picture tells why the numbers grow like that. Look where the new pieces go.
+
+With only a few pictures, more than one rule can fit. So say what you add and where.
+
+Try it: build three steps of your own and ask somebody for the fourth. If it comes out otherwise, was your rule clear?

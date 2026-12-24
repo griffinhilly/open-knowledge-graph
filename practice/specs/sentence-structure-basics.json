@@ -1,0 +1,589 @@
+{
+ "topic": "sentence-structure-basics",
+ "understand": {
+  "two": "a full sentence that tells something has a subject (who or what it is about) and a predicate (the verb and what goes with it)",
+  "not-length": "length says nothing: Birds sing is whole; the tall man in the long green coat is not",
+  "command": "in a command such as Stop! the subject is the listener and is not said",
+  "waits": "because it rained has both parts and still waits for more",
+  "cut": "find the verb, ask who or what; the cut falls in front of the predicate",
+  "question": "turn a question into an answer to see its subject",
+  "use": "pieces are fine in talk, on signs and in stories; school writing asks for whole sentences"
+ },
+ "can": {
+  "whole": {
+   "claim": "recognize",
+   "does": "tells a whole sentence from a piece"
+  },
+  "cut": {
+   "claim": "recognize",
+   "does": "finds the place where the subject part ends"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "finds the subject of a question"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "makes a whole sentence out of a piece"
+  },
+  "core": {
+   "claim": "transfer",
+   "does": "shrinks a long sentence to its smallest whole"
+  }
+ },
+ "errors": {
+  "long-means-whole": {
+   "looks": "calls a long piece a sentence",
+   "suggests": "may go by the length",
+   "next": "ask: what does he do? where is the verb for him?"
+  },
+  "short-means-piece": {
+   "looks": "calls a short sentence a piece",
+   "suggests": "may go by the length",
+   "next": "ask: who? does what? both there?"
+  },
+  "forgets-the-listener": {
+   "looks": "calls a command a piece",
+   "suggests": "sees no subject",
+   "next": "ask: who should do it?"
+  },
+  "overlooks-the-waiting-word": {
+   "looks": "calls because it rained a whole sentence",
+   "suggests": "has found subject and verb; because makes it wait",
+   "next": "read it aloud to somebody: what do they ask?"
+  },
+  "cuts-at-the-first-noun": {
+   "looks": "cuts after the first noun",
+   "suggests": "may take the noun and leave its helpers out",
+   "next": "ask: which one? the added words belong to the subject"
+  },
+  "cuts-after-the-verb": {
+   "looks": "takes the verb into the subject part",
+   "suggests": "may think the verb belongs to its doer",
+   "next": "ask: which word tells what is done? the predicate begins there"
+  },
+  "cuts-too-late": {
+   "looks": "cuts somewhere in the predicate",
+   "suggests": "may look for two halves of the same length",
+   "next": "find the verb first"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  },
+  "splits-the-subject-part": {
+   "looks": "cuts inside the subject part, before its noun: my oldest / aunt",
+   "suggests": "may go by the sound or the length, and not see that these words belong together",
+   "next": "ask: who lives there? say the whole answer"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whole-or-piece",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "whole",
+    "groups": {
+     "w": "a whole sentence",
+     "p": "a piece: something is missing"
+    },
+    "items": [
+     {
+      "t": "Birds sing.",
+      "g": "w",
+      "e": {
+       "p": "short-means-piece"
+      }
+     },
+     {
+      "t": "It snowed.",
+      "g": "w",
+      "e": {
+       "p": "short-means-piece"
+      }
+     },
+     {
+      "t": "My feet hurt.",
+      "g": "w",
+      "e": {
+       "p": "short-means-piece"
+      }
+     },
+     {
+      "t": "Stop!",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-listener"
+      },
+      "w": "cmd"
+     },
+     {
+      "t": "Sit here by the big window, please.",
+      "g": "w",
+      "e": {
+       "p": "forgets-the-listener"
+      },
+      "w": "cmd"
+     },
+     {
+      "t": "The girl who won the race cried.",
+      "g": "w"
+     },
+     {
+      "t": "The dog that bit me ran down the road.",
+      "g": "w"
+     },
+     {
+      "t": "My sister and her two best friends sang a song.",
+      "g": "w"
+     },
+     {
+      "t": "Because it rained, we stayed in.",
+      "g": "w",
+      "w": "both"
+     },
+     {
+      "t": "Is Noor at home?",
+      "g": "w",
+      "w": "que"
+     },
+     {
+      "t": "The soup is very hot today.",
+      "g": "w"
+     },
+     {
+      "t": "Late at night a train passed.",
+      "g": "w"
+     },
+     {
+      "t": "The tall man in the long green coat.",
+      "g": "p",
+      "e": {
+       "w": "long-means-whole"
+      },
+      "w": "verb"
+     },
+     {
+      "t": "Ran all the way to the big lake.",
+      "g": "p",
+      "e": {
+       "w": "long-means-whole"
+      },
+      "w": "who"
+     },
+     {
+      "t": "Because the bus was late again.",
+      "g": "p",
+      "e": {
+       "w": "overlooks-the-waiting-word"
+      },
+      "w": "wait"
+     },
+     {
+      "t": "Under the old bridge at night.",
+      "g": "p",
+      "e": {
+       "w": "long-means-whole"
+      },
+      "w": "nob"
+     },
+     {
+      "t": "The girl who won the race.",
+      "g": "p",
+      "e": {
+       "w": "long-means-whole"
+      },
+      "w": "inner"
+     },
+     {
+      "t": "When Grandpa comes home tonight.",
+      "g": "p",
+      "e": {
+       "w": "overlooks-the-waiting-word"
+      },
+      "w": "wait"
+     },
+     {
+      "t": "My sister and her two best friends.",
+      "g": "p",
+      "e": {
+       "w": "long-means-whole"
+      },
+      "w": "verb"
+     },
+     {
+      "t": "Is very hot today.",
+      "g": "p",
+      "w": "who"
+     },
+     {
+      "t": "A loud noise.",
+      "g": "p",
+      "w": "verb"
+     },
+     {
+      "t": "Went home.",
+      "g": "p",
+      "w": "who"
+     },
+     {
+      "t": "If you want some more soup.",
+      "g": "p",
+      "e": {
+       "w": "overlooks-the-waiting-word"
+      },
+      "w": "wait"
+     },
+     {
+      "t": "The dog that bit me.",
+      "g": "p",
+      "e": {
+       "w": "long-means-whole"
+      },
+      "w": "inner"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-to-cut",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "cut",
+    "items": [
+     {
+      "id": "boys",
+      "show": "One of the boys lost a shoe.",
+      "a": "One of the boys / lost a shoe.",
+      "no": {
+       "One / of the boys lost a shoe.": "cuts-at-the-first-noun",
+       "One of the boys lost / a shoe.": "cuts-after-the-verb"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "Fish swim in this lake.",
+      "a": "Fish / swim in this lake.",
+      "no": {
+       "Fish swim / in this lake.": "cuts-after-the-verb",
+       "Fish swim in / this lake.": "cuts-too-late"
+      }
+     },
+     {
+      "id": "bit",
+      "show": "The dog that bit me ran off.",
+      "a": "The dog that bit me / ran off.",
+      "no": {
+       "The dog / that bit me ran off.": "cuts-at-the-first-noun",
+       "The dog that bit / me ran off.": "cuts-after-the-verb"
+      }
+     },
+     {
+      "id": "aunt",
+      "show": "My oldest aunt lives near the sea.",
+      "a": "My oldest aunt / lives near the sea.",
+      "no": {
+       "My oldest / aunt lives near the sea.": "splits-the-subject-part",
+       "My oldest aunt lives / near the sea.": "cuts-after-the-verb"
+      }
+     },
+     {
+      "id": "she",
+      "show": "She gave the tall man a map.",
+      "a": "She / gave the tall man a map.",
+      "no": {
+       "She gave / the tall man a map.": "cuts-after-the-verb",
+       "She gave the tall man / a map.": "cuts-too-late"
+      }
+     },
+     {
+      "id": "coins",
+      "show": "The coins on the table are mine.",
+      "a": "The coins on the table / are mine.",
+      "no": {
+       "The coins / on the table are mine.": "cuts-at-the-first-noun",
+       "The coins on the table are / mine.": "cuts-after-the-verb"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "Rain fell on the dry hills.",
+      "a": "Rain / fell on the dry hills.",
+      "no": {
+       "Rain fell / on the dry hills.": "cuts-after-the-verb",
+       "Rain fell on / the dry hills.": "cuts-too-late"
+      }
+     },
+     {
+      "id": "kofi",
+      "show": "Kofi and his little sister sang.",
+      "a": "Kofi and his little sister / sang.",
+      "no": {
+       "Kofi / and his little sister sang.": "cuts-at-the-first-noun",
+       "Kofi and his little / sister sang.": "splits-the-subject-part"
+      }
+     },
+     {
+      "id": "truck",
+      "show": "That old red truck will not start.",
+      "a": "That old red truck / will not start.",
+      "no": {
+       "That old red / truck will not start.": "splits-the-subject-part",
+       "That old red truck will / not start.": "cuts-after-the-verb"
+      }
+     },
+     {
+      "id": "we",
+      "show": "We eat rice at six.",
+      "a": "We / eat rice at six.",
+      "no": {
+       "We eat / rice at six.": "cuts-after-the-verb",
+       "We eat rice / at six.": "cuts-too-late"
+      }
+     },
+     {
+      "id": "hill",
+      "show": "The top of the hill was white.",
+      "a": "The top of the hill / was white.",
+      "no": {
+       "The top / of the hill was white.": "cuts-at-the-first-noun",
+       "The top of the hill was / white.": "cuts-after-the-verb"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-the-question",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Are the books on the shelf yours?",
+      "s": "The books on the shelf are yours",
+      "ans": "the books on the shelf"
+     },
+     {
+      "q": "Did the dog next door eat the bread?",
+      "s": "The dog next door did eat the bread",
+      "ans": "the dog next door"
+     },
+     {
+      "q": "Can your baby brother walk?",
+      "s": "Your baby brother can walk",
+      "ans": "your baby brother"
+     },
+     {
+      "q": "Has the last bus left the station?",
+      "s": "The last bus has left the station",
+      "ans": "the last bus"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {q}",
+   "ask": "say: this is a question; who or what is it about? | child turns it into an answer: {s} | the subject: {ans} | ask: which word moved?",
+   "watch": [
+    {
+     "see": "turns it and names the subject",
+     "means": "may have a way that works for each question",
+     "next": "child writes a question for you"
+    },
+    {
+     "see": "takes the first word",
+     "means": "in a plain sentence that often works",
+     "next": "ask: is the question about its first word?"
+    },
+    {
+     "see": "takes the noun closest to the end",
+     "means": "the end of a question catches the ear",
+     "next": "turn it into an answer and look again"
+    },
+    {
+     "see": "answers the question",
+     "means": "natural",
+     "next": "use the answer: write it as a whole sentence and look for who or what"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-piece",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "piece": "The huge spider on the ceiling",
+      "gap": "what it does or is like",
+      "ex": "The huge spider on the ceiling waved at us"
+     },
+     {
+      "piece": "Fell into the soup",
+      "gap": "who or what",
+      "ex": "Grandpa's hat fell into the soup"
+     },
+     {
+      "piece": "When the lights went out",
+      "gap": "the other half",
+      "ex": "When the lights went out, somebody giggled"
+     },
+     {
+      "piece": "Behind the door",
+      "gap": "who, and what they do",
+      "ex": "Two hens slept behind the door"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {piece} | say: somebody began and was called away",
+   "ask": "ask: what is missing: who, what happens, or the other half? | answer: {gap} | child mends it in two different ways, one plain and one funny | for example: {ex}",
+   "watch": [
+    {
+     "see": "names what is missing and mends it",
+     "means": "may see the two parts",
+     "next": "child tears a sentence for you to mend"
+    },
+    {
+     "see": "adds words, and it is still a piece",
+     "means": "more words are not enough",
+     "next": "read it aloud and ask: and then?"
+    },
+    {
+     "see": "says it is fine as it is",
+     "means": "in a talk or on a sign it can be",
+     "next": "ask: where have you seen one? then mend it for school"
+    },
+    {
+     "see": "puts it in the middle of a sentence",
+     "means": "a clever way",
+     "next": "ask: where is the verb of the whole?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-smallest-whole",
+   "can": "core",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The three small dogs from next door bark at the mail truck every morning.",
+      "core": "The dogs bark; or: Dogs bark"
+     },
+     {
+      "line": "Late last night the old wooden bridge near our farm fell with a crash.",
+      "core": "The bridge fell"
+     },
+     {
+      "line": "My cousin in Manila sings softly to her plants on Sundays.",
+      "core": "My cousin sings"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line}",
+   "ask": "child crosses out one word or group at a time; what is left must still be a whole sentence | stop when nothing more can go | the smallest: {core} | ask: what did each lost part tell us? | then child stretches it again into another sentence",
+   "watch": [
+    {
+     "see": "gets to the smallest and names its two parts",
+     "means": "may see what holds a sentence up",
+     "next": "try the first line of a book"
+    },
+    {
+     "see": "stops early",
+     "means": "the rest may seem needed",
+     "next": "ask: is it still whole without this part?"
+    },
+    {
+     "see": "crosses out the verb or the subject",
+     "means": "may keep what seems most important",
+     "next": "read what is left aloud: is it whole?"
+    },
+    {
+     "see": "keeps the or a small word",
+     "means": "right: English often needs it there",
+     "next": "ask: how does it sound without it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the single main noun of the subject": "subject-and-predicate plays that game",
+  "the names simple and complete subject": "the idea is in the cutting game, without the names",
+  "pieces in stories and talk": "they are fine there; the game asks about school writing"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Subject_(grammar)",
+  "https://en.wikipedia.org/wiki/Sentence_clause_structure",
+  "https://en.wikipedia.org/wiki/Sentence_(linguistics)"
+ ],
+ "lines": {
+  "whole": "is this a whole sentence in school writing, or a piece of one?",
+  "whole.w": "it names somebody or something and tells what they do or are, and it does not wait for more",
+  "whole.p": "something is missing: who, or what is done, or the other half",
+  "whole.cmd": "in a command everybody knows who should do it: the listener; so nothing is missing",
+  "whole.both": "because it rained waits, and here comes the other half: we stayed in",
+  "whole.que": "turn it into an answer: Noor is at home; both parts are there",
+  "whole.verb": "we know who or what; what do they do, or what happens?",
+  "whole.who": "we know what is done or what it is like; who or what is it about?",
+  "whole.wait": "it has a subject and a verb; its first word makes us wait for the other half",
+  "whole.nob": "it only tells where and when; who? does what?",
+  "whole.inner": "the verb in it only tells which one we mean; what does that one do?",
+  "cut.boys": "where does the subject part end?",
+  "cut.boys.why": "lost is the verb; who lost? one of the boys",
+  "cut.fish": "where does the subject part end?",
+  "cut.fish.why": "swim is the verb; what swims? fish",
+  "cut.bit": "where does the subject part end?",
+  "cut.bit.why": "ran is the main verb; what ran? the dog that bit me",
+  "cut.aunt": "where does the subject part end?",
+  "cut.aunt.why": "lives is the verb; who lives there? my oldest aunt",
+  "cut.she": "where does the subject part end?",
+  "cut.she.why": "gave is the verb; who gave? she",
+  "cut.coins": "where does the subject part end?",
+  "cut.coins.why": "are is the verb; what is mine? the coins on the table",
+  "cut.rain": "where does the subject part end?",
+  "cut.rain.why": "fell is the verb; what fell? rain",
+  "cut.kofi": "where does the subject part end?",
+  "cut.kofi.why": "sang is the verb; who sang? both of them",
+  "cut.truck": "where does the subject part end?",
+  "cut.truck.why": "will start is the verb; what will not start? that old red truck",
+  "cut.we": "where does the subject part end?",
+  "cut.we.why": "eat is the verb; who eats? we",
+  "cut.hill": "where does the subject part end?",
+  "cut.hill.why": "was is the verb; what was white? the top of the hill"
+ }
+}

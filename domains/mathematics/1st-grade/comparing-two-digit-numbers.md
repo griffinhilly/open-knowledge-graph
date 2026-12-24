@@ -29,12 +29,24 @@ status: validated
 Comparing two-digit numbers uses place value: compare tens first; if tens are equal, compare ones. The symbols <, >, and = express relationships between numbers precisely.
 
 ## How It's Best Learned
-Build both numbers with base-ten rods and unit cubes, such as 73 as 7 rods and 3 cubes and 69 as 6 rods and 9 cubes. The learner lines up the rods first and sees that 7 rods is more, even though 9 cubes beats 3 cubes. Then they try a pair with equal tens, like 47 and 43, where only the cubes can settle it.
+Make strips of ten paper squares, and some single squares.
+
+1. Start with different tens. Build 41 and 38, so there are 4 strips against 3. The 8 does not help. 38 has more pieces of paper and is still less, because a strip is ten.
+2. Then try the same tens, 43 and 46. Now the single ones decide.
+3. Put the strips away. Write two numbers, cover the right digit of each and ask, "Can we tell already?"
+4. Play a guessing game. Your child holds a secret number, you guess, and your child says too big or too small.
+5. Last, bring in the signs. < and > are open on the side of the bigger number. Read each line aloud in words, such as "41 is more than 38."
+
+Paper squares, scraps and cards are a choking risk for a child under 3 or one who mouths things.
+
+If your child is stuck, go back to 20 and 30, then 21 and 30. Draw a long line for each ten and a dot for each one.
 
 ## Common Misconceptions
-- The number with the bigger ones digit is bigger, so 69 > 73. (Compare the tens first. 7 tens is more than 6 tens, so 73 > 69.)
-- If two numbers have the same tens digit, they are equal. (When the tens match, the ones decide. 58 is greater than 52.)
-- A digit's value is just the digit itself, so in 67 the 7 is worth more than the 6. (The 6 is in the tens place and stands for 60, which is more than 7.)
+- Goes by the bigger digit on the right and says 69 is more than 73. Cover the right digits and ask, "6 tens or 7 tens?"
+- Counts pieces and says 38, with three strips and eight squares (eleven pieces), is more than 41, with five. Lay ten squares along one strip.
+- Says two numbers with the same tens are the same. Ask your child to look at the ones now: 58 is more than 52.
+- Thinks the 7 in 67 is worth more than the 6. The 6 stands for sixty, so show six strips and seven squares.
+- Knows which number is bigger but turns the sign the wrong way. The numbers are fine. Say it in words first, then find the sign that is open to the bigger one.
 
 ## Questions
 
@@ -67,12 +79,12 @@ Build both numbers with base-ten rods and unit cubes, such as 73 as 7 rods and 3
 - question: "In the number 67, the digit 6 represents a greater value than the digit 7."
   type: true-false
   answer: true
-  explanation: "The digit 6 is in the tens place, meaning it represents 60. The digit 7 is in the ones place, meaning it represents 7. Even though 7 > 6 as raw digits, their place values reverse the comparison: 60 >> 7. This is exactly why we always compare tens first."
+  explanation: "The digit 6 is in the tens place, meaning it represents 60. The digit 7 is in the ones place, meaning it represents 7. Even though 7 > 6 as raw digits, their places decide: 60 > 7. This is exactly why we always compare tens first."
 
 - question: "Explain why the tens digit is compared first when comparing two-digit numbers, rather than looking at both digits at once."
   type: short-answer
   answer: "The tens digit represents groups of ten, so it captures the bulk of each number's value. One group of ten (10) is always larger than any number of ones (at most 9), so whoever has more tens has the larger number — regardless of the ones. The ones digit is a tiebreaker that only matters when both numbers have the same number of tens."
-  explanation: "Understanding this requires seeing digits as place-value quantities, not just symbols. 7 in the tens place means 70; 9 in the ones place means 9. 70 > 9, which is why the tens comparison dominates. Students who compare 'digit by digit' without this understanding often make errors on pairs like 73 vs. 69 or 81 vs. 97."
+  explanation: "Understanding this requires seeing digits as place-value quantities, not just symbols. 7 in the tens place means 70; 9 in the ones place means 9. 70 > 9, which is why the tens comparison dominates. Children who look at the ones first can go wrong on pairs like 73 vs. 69 or 81 vs. 79, where the 9 on the right can mislead."
 ```
 
 ## Explainer

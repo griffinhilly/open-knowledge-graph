@@ -1,0 +1,134 @@
+{
+ "title": "Steps from white to black",
+ "intro": "Your child is learning to make even steps of gray from white to black. The number of steps between two grays tells how strong their contrast is.",
+ "errors": {
+  "takes-dark-for-contrast": {
+   "means": "Your child may think that dark means contrast.",
+   "next": "Count the steps from one to the other."
+  },
+  "misses-the-long-way": {
+   "means": "Your child may have looked at one number only.",
+   "next": "Say, \"Start at the smaller number and count up to the other.\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the two ends and not yet the middle.",
+   "next": "Ask, \"Which two are hardest to tell apart? What is different about them?\""
+  },
+  "misses-the-short-way": {
+   "means": "Your child may have looked at one number only, or guessed.",
+   "next": "Start at the smaller number and count up to the other."
+  }
+ },
+ "tasks": {
+  "how-far-apart": {
+   "title": "How far apart?",
+   "about": "Your child counts the steps between two grays, where 1 is white and 9 is black."
+  },
+  "lightest-to-darkest": {
+   "title": "Lightest to darkest",
+   "about": "Your child puts things in order from the lightest to the darkest."
+  },
+  "nine-steps-by-halving": {
+   "title": "Nine steps, by halves",
+   "materials": "You need a paper strip with nine boxes, a scrap with a small hole and {mat}.",
+   "setup": "Number the boxes 1 to 9. Box 1 stays white.",
+   "say": "Say, \"Do not go from left to right. First do 1 and 9, then 5, a gray just as far from white as from black. Then 3 and 7, in the middle of the gaps, then 2, 4, 6 and 8. Today we use {way}. A tip: {help}.\" Say, \"Slide the hole along the strip. Is each jump about the same? Mend the one that is too small or too big.\" Ask, \"Which two were hardest to tell apart?\"",
+   "watch": [
+    {
+     "see": "Mends a step by comparing both neighbors.",
+     "means": "Your child looks at jumps, not at one gray.",
+     "next": "Ask, \"Could you squeeze in one more step?\""
+    },
+    {
+     "see": "The middle is too dark.",
+     "means": "This is very common, as dark comes quickly.",
+     "next": "Make a new 5 on a scrap and lay it over."
+    },
+    {
+     "see": "All the steps from 6 on look the same.",
+     "means": "The dark end is full.",
+     "next": "Lighten 6 and 7 a little, or start 9 darker."
+    },
+    {
+     "see": "Wants to stop at five.",
+     "means": "Five even steps are a scale too.",
+     "next": "Do 1, 3, 5, 7 and 9 now, and the rest another day."
+    }
+   ],
+   "safety": "Washable, child-safe paint with the AP seal and no warning on the label, not for eating. Brush never in the mouth. No food or drink on the table. Wash hands after. Pencils and pens: point down when walking about. Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "which-one-did-i-take": {
+   "title": "Which one did I take?",
+   "materials": "You need nine gray cards from white to black with numbers on the back, made by your child or cut from printed grays.",
+   "setup": "The cards lie in order, numbers down, touching.",
+   "say": "Your child looks away. You {out}. Ask, \"Is one missing? Where? How do you see it?\" Your child lays a finger on the place, then you turn the cards over to check. Swap, so that your child takes one away for you. Then shuffle all nine and lay them again without looking at the numbers.",
+   "watch": [
+    {
+     "see": "Finds the place by the bigger jump.",
+     "means": "Your child sees jumps, not single grays.",
+     "next": "Next time take one from an end and ask, \"Can you still tell?\""
+    },
+    {
+     "see": "Points somewhere at the dark end.",
+     "means": "Dark steps are hard to tell apart.",
+     "next": "Look from farther away, with better light."
+    },
+    {
+     "see": "Says none is missing.",
+     "means": "The jump is small, or the answer is right because you took none.",
+     "next": "Turn the cards over together."
+    },
+    {
+     "see": "Two cards have the same gray.",
+     "means": "The cards are not even yet.",
+     "next": "Make a new one for one of them."
+    }
+   ],
+   "safety": "Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "high-low-or-all": {
+   "title": "Pale, dark or all",
+   "materials": "You need a value scale, a soft pencil or black and white paint, and two sheets with the same simple picture, such as a house, a tree and a moon.",
+   "setup": "Trace the picture so that both are alike.",
+   "say": "Say, \"Shade the first with {one}, the second with {two}. Hold the scale beside it to check.\" Show both to somebody and ask, \"What time could it be? What is the weather? What do you see first?\" Ask your child, \"Which was harder to do? What could you no longer show?\" Neither one is better.",
+   "watch": [
+    {
+     "see": "Keeps to the steps.",
+     "means": "Your child uses the scale as a tool.",
+     "next": "Ask, \"Which picture that you know looks like that?\""
+    },
+    {
+     "see": "Slips out of the steps.",
+     "means": "The pencil does it by itself.",
+     "next": "Hold the scale beside that place."
+    },
+    {
+     "see": "Says that the pale one is unfinished.",
+     "means": "Your child is used to strong contrast.",
+     "next": "Look from across the room and ask, \"Can you read it?\""
+    },
+    {
+     "see": "The viewer says something quite different.",
+     "means": "People differ.",
+     "next": "Ask what in the picture made them think so."
+    }
+   ],
+   "safety": "Washable, child-safe paint with the AP seal and no warning on the label, not for eating. Brush never in the mouth. No food or drink on the table. Wash hands after. Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "apart": "A scale has nine steps. 1 is white and 9 is black. How strong is the contrast between these two? Tap one. Then tap the check mark.",
+  "apart.far": "Count from one to the other. It is five steps or more.",
+  "apart.near": "Count from one to the other. It is only one or two steps. Two darks or two lights together are quiet.",
+  "kitchen": "Think of all of them in a black-and-white photo. Put them from lightest to darkest. Tap them in order. Then tap the check mark.",
+  "kitchen.why": "Forget the color names. Ask how near to white or to black each one is.",
+  "ground": "Put these from the lightest to the darkest. Tap them in order. Then tap the check mark.",
+  "ground.why": "Water makes sand darker. Snow is nearly white and coal nearly black.",
+  "blue": "All of these are blue. Put them from the lightest to the darkest. Tap them in order. Then tap the check mark.",
+  "blue.why": "The hue, which is the blue itself, stays. Only the value, how light or dark, moves."
+ }
+}

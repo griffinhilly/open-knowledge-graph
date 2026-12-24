@@ -27,21 +27,35 @@ status: draft
 Most stories are built around a problem that needs to be solved. The main character faces a challenge -- getting lost, making a mistake, needing to help a friend -- and the story follows their effort to fix it. The solution is how the problem gets resolved, which usually happens near the end. Understanding problem and solution helps you follow the shape of almost any story.
 
 ## How It's Best Learned
-After reading a story, identify the problem and the solution. Write or draw them side by side. Try several stories and notice that some problems are solved quickly while others take the whole book. Ask: Did the character solve the problem alone, or did they get help?
+Take a short story you know.
+
+1. Ask who it is about and what they want.
+2. Ask what is in the way. That is the problem. Say it in one sentence: "... wants ..., but ..."
+3. Write down each thing they try, and what comes of it.
+4. Find the place where the problem ends or changes. That is the solution.
+5. Ask, "Who or what solved it? Was it good for everybody?"
+6. Think of another way out that would fit these people and this place.
+
+Stuck because there are many troubles? Look for the one that lasts to the end. A small one is over soon.
+
+Stuck because nobody says what is wrong? Look at what they do and how they feel.
+
+Stuck because it is not solved? Say so. Some stories end with the problem still there.
 
 ## Common Misconceptions
-- Thinking every problem has a simple, clean solution; some stories have solutions that are complicated or bittersweet.
-- Believing the problem is always stated clearly on the first page; sometimes you have to read further to understand what the real problem is.
-- Assuming the solution always makes everyone happy; realistic stories sometimes end with partial solutions or trade-offs.
+- You may think the first bad thing is the problem. Ask what lasts through the story.
+- You may think the first thing they try is the solution. Ask if it worked.
+- You may think the problem is always said in words. Look at what they do.
+- You may think the end is good for everybody. Ask about each one in the story.
 
 ## Questions
 
 ```yaml
 - question: "What is a **problem** in a story?"
   type: multiple-choice
-  options: ["A difficult word", "Something that troubles the character and must be solved or overcome", "A page number", "Nothing—problems do not exist in stories"]
+  options: ["The place where the story happens", "Something that stands in the way of what a character wants", "The first thing a character tries", "The way the story ends"]
   answer: 1
-  explanation: "A problem is the challenge or conflict that the character must deal with throughout the story."
+  explanation: "Somebody wants something and something is in the way. Place, tries and ending are other parts of the story."
 
 - question: "Every story must have a problem that is completely solved by the end."
   type: true-false
@@ -50,14 +64,14 @@ After reading a story, identify the problem and the solution. Write or draw them
 
 - question: "What is a **solution**?"
   type: multiple-choice
-  options: ["A difficult math equation", "The way the character solves or overcomes the problem", "A type of book", "An opinion"]
+  options: ["Everything the characters try", "How the problem is ended or settled", "The lesson of the story", "The trouble at the start"]
   answer: 1
-  explanation: "A solution is how the character(s) address and overcome the problem they face."
+  explanation: "A try may fail. The solution is what ends the problem or settles it."
 
-- question: "Sometimes the best solution to a character's problem is luck or magic happening by accident."
+- question: "When a character tries something, that is the solution, even if it does not work."
   type: true-false
   answer: false
-  explanation: "False. In good stories, characters solve problems through their choices, effort, or cleverness—not pure accident."
+  explanation: "A try that fails is only a try. The solution ends the problem. Many stories have one or more tries that fail before the problem is solved, and some problems stay unsolved."
 
 - question: "Describe a problem from a story and how the character solved it. Could there have been another solution?"
   type: short-answer
@@ -68,10 +82,10 @@ After reading a story, identify the problem and the solution. Write or draw them
 
 ## Explainer
 
-Every good story has a **problem**—something that troubles the main character and must be dealt with. Maybe the character is lost and needs to find their way home. Maybe they want something badly and must work for it. Maybe they are in danger or have made a mistake. The problem is what makes the story interesting and keeps you reading because you want to know: Will the character solve this? How will they do it? What will they learn?
+Most stories have a **problem**: somebody wants something, and something is in the way. A few stories only show a day, a place or a feeling. Maybe the character is lost and needs to find their way home. Maybe they want something badly and must work for it. Maybe they are in danger or have made a mistake. The problem is what makes the story interesting and keeps you reading because you want to know: Will the character solve this? How will they do it? What will they learn?
 
 **The solution** is how the character overcomes or solves the problem. The character might use their cleverness, their courage, help from friends, or hard work. In *The Three Little Pigs*, the problem is that a wolf wants to blow down their houses. The solution is that the pigs build a brick house that is strong enough to keep the wolf out. In *Charlotte's Web*, Wilbur's problem is that he is going to be slaughtered. The solution comes through Charlotte's cleverness—she spins messages in her web that save Wilbur's life.
 
-**The best solutions come from the character, not from luck or magic that just happens.** When a character uses what they know, who they are, or what they have learned to solve a problem, the story feels **satisfying and true**. You believe it and respect the character for facing their challenge. If a problem is solved only by magic appearing out of nowhere, the story feels like cheating.
+A problem can be solved in many ways: by the character's own idea, by hard work, by help, by luck or by magic. Fairy tales often use magic. Many readers like it best when the character has a part in it, because then the answer does not come out of nowhere. What do you think? Find a story where luck or magic helped, and say if you liked it.
 
-As you read, ask yourself: What is the character's main problem? How are they trying to solve it? Is it working? What else could they try? Sometimes a character's first solution does not work, and they have to try something else. This is realistic and makes the story more interesting. By the end, you learn not just whether the problem was solved, but what the character learned about themselves in the process of trying to solve it. That is often the real lesson of the story.
+As you read, ask yourself: What is the character's main problem? How are they trying to solve it? Is it working? What else could they try? Sometimes a character's first solution does not work, and they have to try something else. This is realistic and makes the story more interesting. At the end ask, "Is the problem gone? For whom?" Ask too if somebody has changed or learned something. In some stories they do, and in others they do not.

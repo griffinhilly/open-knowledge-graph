@@ -31,12 +31,25 @@ status: validated
 Telling time to the half-hour involves reading a clock when the minute hand points to 6 and the hour hand is halfway between two numbers. Times are expressed as '_____ thirty' or 'half past _____'.
 
 ## How It's Best Learned
-On a paper clock face, the learner shades the half that runs clockwise from the 12 down to the 6. That shaded half is the 30 minutes the minute hand travels by half past. Then play a matching game with three cards per time: an analog clock, a digital time such as 7:30, and the words "half past seven." Include 12:30 in the set.
+Check first that your child reads o'clock times and can set a named half past on a paper clock. Use a paper circle with 1 to 12, a clearly long and a clearly short paper hand.
+
+1. Color the half of the clock from 12 around to 6. The long hand has gone half of the way, 30 minutes.
+2. Go through the day in half hours: 4 o'clock, half past 4, 5 o'clock. You move both hands and your child says the time.
+3. Set a clock with a mistake: long hand on 6 but short hand right on the 9. For half past 9 it belongs halfway between 9 and 10.
+4. Use it. The story starts at half past 7 and the clock shows 7 o'clock. Too early or too late, and by how much? Half an hour.
+5. Match a clock, the time in digits and the words: 7:30, half past seven, seven thirty.
+6. Last, try 12:30, where the short hand is past 12 and not yet at 1, and 6:30, where the hands lie close together.
+
+If your child names the next hour, go back to the o'clock before, move both hands slowly and ask which number the short hand has left. If your child says 6 o'clock, cover the long hand, read the short one, then look at the long one.
+
+Paper hands are not for a child who mouths things. You do the cutting and keep the scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- When the minute hand points to the 6, the hour is 6. (The minute hand shows minutes only. On the 6 it means 30 minutes past whatever hour the short hand shows.)
-- At 12:30 the time is 1:30, because the hour hand is near the 1. (The hour hand has passed the 12 and not reached the 1, so it is still the 12 o'clock hour.)
-- "Half past seven" and "seven thirty" are different times. (They name the same time, written 7:30.)
+- Your child says 6 o'clock because the long hand is on 6. (Cover the long hand and read the short one first.)
+- Your child says 5:30 for 4:30, naming the hour that is coming. (Move back to 4 o'clock and forward again slowly: past 4, not yet 5.)
+- Your child says 1:30 for 12:30. (After 12 comes 1, so this one is harder. The short hand has left the 12 and has not reached the 1.)
+- Your child sets the short hand right on the number at half past. (Look at a real clock at half past: it is halfway.)
+- Your child thinks half past seven and seven thirty are two times. (Say both each time you read one.)
 
 ## Questions
 
@@ -57,7 +70,7 @@ On a paper clock face, the learner shades the half that runs clockwise from the 
     - "Because the minute hand is pointing down instead of up"
     - "Because 30 minutes is exactly half of one full hour, and that half-hour has elapsed since 7 o'clock"
     - "Because the hour hand is closer to 7 than to 8"
-    - "Because clocks count forward, not backward"
+    - "Because the short hand points straight at the 7"
   answer: 1
   explanation: "'Half past seven' means you are halfway through the hour that started at 7:00. Thirty minutes is exactly half of sixty minutes — so at 7:30, exactly half an hour has passed since 7 o'clock. The hour hand reflects this: it has moved precisely halfway between 7 and 8. The name 'half past' describes elapsed time since the last o'clock mark, not time remaining until the next one."
 
@@ -83,6 +96,6 @@ Think of the clock face as a circular track that the minute hand runs around onc
 
 The hour hand tells an interesting story at this moment. Because 30 minutes is exactly half of one full hour, the hour hand has moved exactly halfway between two numbers. If the time is "3 thirty," the hour hand sits exactly between the 3 and the 4 — it has started its slow journey toward 4 o'clock but hasn't arrived yet. This is why we call half-hour times "half past" the hour: the time is halfway past the previous o'clock mark.
 
-When reading a half-hour time, always check the **minute hand** first. If it points to the 6, you know it's "thirty." Then look at the **hour hand**. Since it's between two numbers, name the number it most recently passed — the one behind it in the direction the hand travels. If the hour hand is between 7 and 8 with the minute hand on 6, the time is 7:30, or "half past seven."
+When reading a half-hour time, look at the short **hour hand** first. When it is between two numbers, name the number it has passed, the one behind it. Then look at the long **minute hand**. If it points to the 6, say "thirty." If the hour hand is between 7 and 8 with the minute hand on 6, the time is 7:30, or "half past seven."
 
 A common mistake is naming the number the hour hand is pointing toward rather than the one it just left. Remember: the hour hand shows which hour is currently happening, not which hour is coming next. At 7:30, the clock is still in the 7 o'clock hour — it won't be 8 o'clock until the minute hand completes its full loop back to the 12.

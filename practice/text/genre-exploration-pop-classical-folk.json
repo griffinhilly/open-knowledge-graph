@@ -1,0 +1,158 @@
+{
+ "title": "Kinds of music: pop, classical, folk",
+ "intro": "Your child is learning that a genre is a handy name for music that shares some features, such as how it sounds, how it is passed on and where it is used. Saying what you hear is another thing than saying whether you like it.",
+ "errors": {
+  "taste-as-fact": {
+   "means": "Your child may take a liking for something you can hear. Strong words sound like facts.",
+   "next": "Ask, \"Could somebody else hear the same and like it?\""
+  },
+  "fact-as-taste": {
+   "means": "Your child may take something you can hear for a liking, and may expect every remark on music to be about taste.",
+   "next": "Ask, \"Could you check it by listening again?\""
+  },
+  "kinds-never-mix": {
+   "means": "Your child may want one name only. The names can look like boxes.",
+   "next": "Ask, \"What fits the first name? What fits the other?\""
+  },
+  "old-or-new-decides": {
+   "means": "Your child may go by the age of the piece. Classical can sound like a word for old.",
+   "next": "Ask, \"How was it made and passed on?\""
+  },
+  "one-place-only": {
+   "means": "Your child may tie a kind of music to one country, having met it from there only.",
+   "next": "Listen together to a folk song from a place you do not know yet."
+  },
+  "one-sign-is-enough": {
+   "means": "Your child may decide by one instrument or one feature. A quick rule is handy.",
+   "next": "Look for a second clue together."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  }
+ },
+ "tasks": {
+  "heard-or-liked": {
+   "title": "Heard or liked?",
+   "about": "This checks whether your child can tell what can be heard from what somebody thinks of it."
+  },
+  "which-name-fits": {
+   "title": "Which name fits?",
+   "about": "This checks whether your child can use clues to choose a name, and see mixtures and limits."
+  },
+  "three-pieces-side-by-side": {
+   "title": "Three pieces side by side",
+   "materials": "Music from a library, radio or phone, paper and a pencil.",
+   "setup": "Find three short pieces: one pop, one classical and one folk, the folk one from {place}. Pick them yourself and check the words. Make three columns.",
+   "say": "\"Let's listen to one or two minutes of each. The first time, notice {first}. The second time, notice anything else.\" Write or draw what you hear, one column each. Leave liking out for now. Then ask, \"What do two of them share? What does only one have?\" Last, ask, \"Which would you like to hear again?\" Every answer is fine.",
+   "watch": [
+    {
+     "see": "Writes \"nice\" or \"boring\".",
+     "means": "Your child is saying what it is like for them.",
+     "next": "Ask, \"What in the music makes it so for you?\""
+    },
+    {
+     "see": "Finds something that does not fit the usual picture, such as a soft pop song.",
+     "means": "Your child is listening to this piece, not to the name.",
+     "next": "Say, \"The names have fuzzy edges.\""
+    },
+    {
+     "see": "Wants to stop one piece.",
+     "means": "That is allowed.",
+     "next": "Listen to a shorter bit, or change the piece."
+    },
+    {
+     "see": "Hears less than you hoped.",
+     "means": "Three things at once are a lot.",
+     "next": "Listen for one instrument only."
+    }
+   ],
+   "safety": "Pick the pieces yourself and check the words. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "same-song-new-coat": {
+   "title": "Same song, new coat",
+   "materials": "Your voices, and a table or box to tap.",
+   "setup": "Choose a short song you both know well.",
+   "say": "Sing it as you know it. Then say, \"Now sing it {coat}.\" Before you sing ask, \"What will you change, and what stays the same?\" After ask, \"Which parts made it sound so?\" For example: {how}. Then your child thinks of another coat for it.",
+   "watch": [
+    {
+     "see": "Changes speed, beat or loudness on purpose.",
+     "means": "Your child knows what makes a style sound as it does.",
+     "next": "Ask, \"What if you change only that one thing?\""
+    },
+    {
+     "see": "Changes only the face or the words.",
+     "means": "Your child is acting the style.",
+     "next": "Ask, \"How could I hear it with my eyes closed?\""
+    },
+    {
+     "see": "Does not want to sing.",
+     "means": "Some do not like it.",
+     "next": "Tap or hum, or let your child direct you."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "swap-a-favorite": {
+   "title": "Swap a favorite",
+   "materials": "Music you can both play or sing.",
+   "setup": "This is for {who}. Each brings one piece they love.",
+   "say": "Listen to both, all through. The listener says two things they heard, not whether it is good. The owner answers, \"When do you listen to it? What do you love in it?\" Then swap. At the end ask, \"What did you hear that you had not expected?\"",
+   "watch": [
+    {
+     "see": "Says something they heard.",
+     "means": "Your child can listen to music that is not their own choice.",
+     "next": "Ask, \"What would you ask the owner?\""
+    },
+    {
+     "see": "Says, \"That is awful.\"",
+     "means": "It is honest, and it may hurt.",
+     "next": "Say, \"You need not like it. What do you hear?\""
+    },
+    {
+     "see": "Is shy about their own favorite.",
+     "means": "It can feel private.",
+     "next": "You go first, or leave it for another day."
+    },
+    {
+     "see": "Likes the other piece after all, or still does not.",
+     "means": "Both are fine.",
+     "next": "Leave it there."
+    }
+   ],
+   "safety": "Know the pieces before you play them. Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "heard": "Can you hear this in the music, or is it what somebody thinks of it? Tap one. Then tap the check mark.",
+  "heard.h": "Somebody else could listen again and check it.",
+  "heard.l": "This tells about the listener. Another person may think otherwise, and both are fine.",
+  "heard.r1": "\"Loud and full of drums\" can be checked. \"Too loud for me\" would be a view.",
+  "heard.r2": "Many may agree, and it is still a view. Try to say what in the tune you like.",
+  "heard.r3": "The words \"for me\" show it: somebody else may like it so.",
+  "fit.village": "Which name fits best? Tap one. Then tap the check mark.",
+  "fit.village.why": "It is learned by ear in a community and changes on the way. That is how folk music often lives.",
+  "fit.score": "Which name fits best? Tap one. Then tap the check mark.",
+  "fit.score.why": "A composer's written notes for an orchestra are a good sign of classical music.",
+  "fit.radio": "Which name fits best? Tap one. Then tap the check mark.",
+  "fit.radio.why": "It is recorded for very many listeners, with a beat and a chorus: signs of pop.",
+  "fit.both": "What would you call it? Tap one. Then tap the check mark.",
+  "fit.both.why": "The tune comes from one tradition, the sound from another. Mixing is common.",
+  "fit.school": "Which is true? Tap one. Then tap the check mark.",
+  "fit.school.why": "The way it is written and played counts, not its age.",
+  "fit.violin": "What does this show? Tap one. Then tap the check mark.",
+  "fit.violin.why": "An instrument alone does not decide the kind.",
+  "fit.album": "What does this show? Tap one. Then tap the check mark.",
+  "fit.album.why": "Communities all over the world have songs of their own.",
+  "fit.taste": "What can we say? Tap one. Then tap the check mark.",
+  "fit.taste.why": "Liking is not right or wrong. It may change, or not.",
+  "fit.chorus": "Is it pop? Tap one. Then tap the check mark.",
+  "fit.chorus.why": "One or two signs make it likely, not certain.",
+  "fit.india": "What does this show? Tap one. Then tap the check mark.",
+  "fit.india.why": "Several parts of the world have a classical music of their own."
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "title": "Division as fair sharing",
+ "intro": "Your child is learning to share a known amount among a known number, and to find how many each one gets. Fair means everyone has the same and as many as possible are given out.",
+ "errors": {
+  "takes-away-instead": {
+   "means": "Your child may read the sign as minus, so 20 ÷ 4 gives 16.",
+   "next": "Share 20 things among 4 cups and ask, \"How many in one cup?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the count for each group in a row, then count the groups."
+  },
+  "repeats-a-number": {
+   "means": "Your child may mix up how many share and how many each one gets.",
+   "next": "Ask, \"Is that the friends, or the things for one friend?\""
+  },
+  "counts-what-is-missing": {
+   "means": "Your child may be looking at the next full round instead of what is left.",
+   "next": "Share things out, then hold up what stays in the pile."
+  },
+  "gives-the-share": {
+   "means": "Your child may be answering the other question, how many each one gets.",
+   "next": "Ask, \"Which ones did nobody get?\""
+  },
+  "stops-too-early": {
+   "means": "Your child may stop while there is still enough for one more round.",
+   "next": "Ask, \"Is there enough left for everyone to get one more?\""
+  },
+  "rounds-up": {
+   "means": "Your child may give out the leftovers though they do not go round.",
+   "next": "Multiply the share by the number of friends and ask, \"Is it more than there was?\""
+  },
+  "gives-the-rest": {
+   "means": "Your child may be answering the other question, how many are left.",
+   "next": "Ask, \"How many does one friend hold?\""
+  },
+  "chooses-another-way": {
+   "means": "Your child may go by the numbers or by one word instead of by what happens.",
+   "next": "Draw the story. Ask whether something is added, taken away, repeated or shared."
+  }
+ },
+ "tasks": {
+  "share-it-out": {
+   "title": "Share it out",
+   "about": "This checks whether your child can work out an equal share."
+  },
+  "which-sign-fits": {
+   "title": "Which sign fits",
+   "about": "This checks whether your child can tell sharing from other stories by the sign that fits."
+  },
+  "some-left-over": {
+   "title": "Some left over",
+   "about": "This checks whether your child can find each share, or what is left."
+  },
+  "where-would-you-rather-sit": {
+   "title": "Where would you rather sit?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw two tables. At the first sit {a} children, at the second {b}. Each table gets {n} strawberries, only as a drawing.",
+   "say": "Before any working out, ask, \"At which table does each child get more? Why?\" Then share them out, by drawing or in your head. Answer: at the first table {ea} each, at the second {eb} each, so the {win} table. More children means a smaller share.",
+   "watch": [
+    {
+     "see": "Says the {win} table, because fewer children share.",
+     "means": "Your child may see how the share depends on the number of people.",
+     "next": "Ask, \"How many children would get just one each?\""
+    },
+    {
+     "see": "Says the {lose} table.",
+     "means": "Your child may think that more people means more for each.",
+     "next": "Deal out one round at both tables and ask, \"How much is gone?\""
+    },
+    {
+     "see": "Says the same, because both have {n}.",
+     "means": "That is true about the total. Your child may not be looking at the share.",
+     "next": "Ask, \"How many does one child get here? And there?\""
+    },
+    {
+     "see": "Works out both, then answers.",
+     "means": "That is right, and a sure way.",
+     "next": "Next time, ask for a guess first."
+    }
+   ]
+  },
+  "what-to-do-with-the-rest": {
+   "title": "What to do with the rest",
+   "materials": "Paper and a pencil, or paper scraps to deal out.",
+   "setup": "Say, \"We only pretend: {n} {things} for {p} children.\"",
+   "say": "Ask, \"How many whole ones does each get? How many are left?\" Then ask, \"What could they do with the rest, so that it is fair?\" Answer: {e} each, {r} left over. A fair idea: {idea}.",
+   "watch": [
+    {
+     "see": "Gives everyone the same and has a fair idea for the rest.",
+     "means": "Your child may see that the thing decides what to do.",
+     "next": "Ask, \"What if there was one more? Would it come out?\""
+    },
+    {
+     "see": "Gives the rest to some of them.",
+     "means": "Then it is not equal. Real life does it like that at times.",
+     "next": "Ask, \"Who has more now? Is there a way that is fair?\""
+    },
+    {
+     "see": "Stops while there is enough for one more round.",
+     "means": "Your child may be unsure when to stop.",
+     "next": "Ask, \"Could everyone get one more?\""
+    },
+    {
+     "see": "Wants to cut or break them.",
+     "means": "{cut}",
+     "next": "Ask, \"How much would each get then?\""
+    }
+   ],
+   "values": {
+    "works well here": "That works well here.",
+    "half a pencil is not much use, but fair": "Half a pencil is not much use, but it is fair.",
+    "a cut card spoils the game, but the idea is fair": "A cut card spoils the game, but the idea is fair.",
+    "a book cannot be used in parts, but the idea is fair": "A book cannot be used in parts, but the idea is fair."
+   }
+  },
+  "two-stories-for-one-sum": {
+   "title": "Two stories for one sum",
+   "materials": "Paper and a pencil, if wanted.",
+   "setup": "Write {n} ÷ {d} = {q}.",
+   "say": "\"Tell me a story that goes with this.\" Then ask, \"Can you tell another in which the {d} means something else?\" Answer: sharing, {n} things for {d} people, {q} for each. Packing, {n} things with {d} in each bag, {q} bags.",
+   "watch": [
+    {
+     "see": "Tells a sharing story and says what each number is.",
+     "means": "Your child may link the sum to its meaning.",
+     "next": "Ask, \"What would {d} × {q} tell in your story?\""
+    },
+    {
+     "see": "Tells a packing story first.",
+     "means": "That is just as right. It is another kind of division.",
+     "next": "Ask, \"Is the {d} the people, or the things in a bag?\""
+    },
+    {
+     "see": "Tells a story of taking away.",
+     "means": "Your child may hear division as minus.",
+     "next": "Ask, \"Does everyone get the same in your story?\""
+    },
+    {
+     "see": "Mixes up {d} and {q}.",
+     "means": "It is easy to do. The total still fits.",
+     "next": "Draw it and count the people."
+    }
+   ]
+  }
+ }
+}

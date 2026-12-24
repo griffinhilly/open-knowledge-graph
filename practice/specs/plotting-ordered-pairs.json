@@ -1,0 +1,609 @@
+{
+ "topic": "plotting-ordered-pairs",
+ "understand": {
+  "order": "first number across, second number up; (3, 7) and (7, 3) are different places",
+  "zero": "a 0 leaves the dot on an axis: (5, 0) on the one that goes across, (0, 5) on the one that goes up",
+  "picture": "pairs made by one rule show their pattern as a picture",
+  "name": "one name, one place: two people with the same pairs draw the same picture"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "finds the pair that names a dot"
+  },
+  "axis": {
+   "claim": "recognize",
+   "does": "tells whether a point lies on an axis, and on which"
+  },
+  "corner": {
+   "claim": "transfer",
+   "does": "finds the missing corner of a rectangle from three pairs"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "finds the rule in a table of pairs"
+  },
+  "send": {
+   "claim": "transfer",
+   "does": "sends a picture in numbers"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "predicts and plots points of a rule"
+  }
+ },
+ "errors": {
+  "up-before-across": {
+   "looks": "picks (7, 3) for (3, 7)",
+   "suggests": "may go up first",
+   "next": "say it while a finger moves: across 3, then up 7"
+  },
+  "one-line-off": {
+   "looks": "one line too far or too short",
+   "suggests": "may have started counting at 1, or counted spaces",
+   "next": "start at 0, count the steps"
+  },
+  "mixes-up-the-axes": {
+   "looks": "puts (0, 5) on the axis that goes across",
+   "suggests": "may see the 0 and not ask which number it is",
+   "next": "ask: how far across? how far up?"
+  },
+  "overlooks-the-zero": {
+   "looks": "says neither, although one number is 0",
+   "suggests": "may not treat 0 as a place",
+   "next": "start at (0, 0) and walk the pair with a finger"
+  },
+  "wrong-group": {
+   "looks": "puts a point without a 0 on an axis",
+   "suggests": "may go by a 1 or a 10",
+   "next": "ask: how far across? how far up?"
+  },
+  "does-not-line-up": {
+   "looks": "picks a corner that lines up on one side only",
+   "suggests": "may use one of the two numbers",
+   "next": "draw the three corners, then finish the rectangle"
+  },
+  "uses-one-row-only": {
+   "looks": "takes a rule from a single row",
+   "suggests": "may not check the other rows",
+   "next": "try the rule on every row"
+  },
+  "looks-down-the-column": {
+   "looks": "goes on down the column",
+   "suggests": "may look for a pattern in the answers alone",
+   "next": "ask: what happens from left to right?"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "runs the rule backward",
+   "suggests": "may mix up the two columns",
+   "next": "ask: which number goes in?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may have the rule and slip in the sum",
+   "next": "work it out once more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-dot",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "gridPoint",
+   "params": {
+    "max": 10
+   },
+   "items": 10
+  },
+  {
+   "id": "on-an-axis-or-not",
+   "can": "axis",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "axis",
+    "groups": {
+     "x": "on the x-axis (across)",
+     "y": "on the y-axis (up)",
+     "n": "on neither axis"
+    },
+    "items": [
+     {
+      "t": "(1, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(2, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(3, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(4, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(5, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(6, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(7, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(8, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 1)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 2)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 3)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 4)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 5)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 6)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 7)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 8)",
+      "g": "y",
+      "e": {
+       "x": "mixes-up-the-axes",
+       "n": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(1, 1)",
+      "g": "n",
+      "e": {}
+     },
+     {
+      "t": "(1, 5)",
+      "g": "n",
+      "e": {}
+     },
+     {
+      "t": "(5, 1)",
+      "g": "n",
+      "e": {}
+     },
+     {
+      "t": "(10, 2)",
+      "g": "n",
+      "e": {}
+     },
+     {
+      "t": "(4, 4)",
+      "g": "n",
+      "e": {}
+     },
+     {
+      "t": "(2, 10)",
+      "g": "n",
+      "e": {}
+     },
+     {
+      "t": "(1, 10)",
+      "g": "n",
+      "e": {}
+     },
+     {
+      "t": "(8, 3)",
+      "g": "n",
+      "e": {}
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "the-fourth-corner",
+   "can": "corner",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "corner",
+    "items": [
+     {
+      "id": "r0",
+      "show": "Three corners of a rectangle: (5, 2), (5, 6), (1, 6).",
+      "a": "(1, 2)",
+      "no": {
+       "(2, 1)": "up-before-across",
+       "(5, 3)": "does-not-line-up",
+       "(1, 7)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r1",
+      "show": "Three corners of a rectangle: (2, 1), (6, 4), (2, 4).",
+      "a": "(6, 1)",
+      "no": {
+       "(1, 6)": "up-before-across",
+       "(2, 2)": "does-not-line-up",
+       "(6, 5)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r2",
+      "show": "Three corners of a rectangle: (3, 2), (8, 2), (3, 5).",
+      "a": "(8, 5)",
+      "no": {
+       "(5, 8)": "up-before-across",
+       "(3, 6)": "does-not-line-up",
+       "(8, 3)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r3",
+      "show": "Three corners of a rectangle: (0, 1), (4, 1), (4, 3).",
+      "a": "(0, 3)",
+      "no": {
+       "(3, 0)": "up-before-across",
+       "(4, 4)": "does-not-line-up",
+       "(0, 2)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r4",
+      "show": "Three corners of a rectangle: (5, 3), (5, 9), (2, 9).",
+      "a": "(2, 3)",
+      "no": {
+       "(3, 2)": "up-before-across",
+       "(5, 4)": "does-not-line-up",
+       "(2, 10)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r5",
+      "show": "Three corners of a rectangle: (1, 4), (7, 6), (1, 6).",
+      "a": "(7, 4)",
+      "no": {
+       "(4, 7)": "up-before-across",
+       "(1, 5)": "does-not-line-up",
+       "(7, 7)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r6",
+      "show": "Three corners of a rectangle: (4, 0), (9, 0), (4, 3).",
+      "a": "(9, 3)",
+      "no": {
+       "(3, 9)": "up-before-across",
+       "(4, 4)": "does-not-line-up",
+       "(9, 1)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r7",
+      "show": "Three corners of a rectangle: (3, 1), (4, 1), (4, 8).",
+      "a": "(3, 8)",
+      "no": {
+       "(8, 3)": "up-before-across",
+       "(4, 9)": "does-not-line-up",
+       "(3, 2)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r8",
+      "show": "Three corners of a rectangle: (10, 5), (10, 7), (2, 7).",
+      "a": "(2, 5)",
+      "no": {
+       "(5, 2)": "up-before-across",
+       "(10, 6)": "does-not-line-up",
+       "(2, 8)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r9",
+      "show": "Three corners of a rectangle: (0, 2), (6, 8), (0, 8).",
+      "a": "(6, 2)",
+      "no": {
+       "(2, 6)": "up-before-across",
+       "(0, 3)": "does-not-line-up",
+       "(6, 9)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r10",
+      "show": "Three corners of a rectangle: (1, 3), (9, 3), (1, 5).",
+      "a": "(9, 5)",
+      "no": {
+       "(5, 9)": "up-before-across",
+       "(1, 6)": "does-not-line-up",
+       "(9, 4)": "does-not-line-up"
+      }
+     },
+     {
+      "id": "r11",
+      "show": "Three corners of a rectangle: (5, 2), (7, 2), (7, 9).",
+      "a": "(5, 9)",
+      "no": {
+       "(9, 5)": "up-before-across",
+       "(7, 10)": "does-not-line-up",
+       "(5, 3)": "does-not-line-up"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-rule-in-the-table",
+   "can": "table",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "+",
+     "×"
+    ],
+    "by": [
+     2,
+     6
+    ],
+    "max": 60,
+    "ask": "out"
+   },
+   "items": 8
+  },
+  {
+   "id": "send-a-picture-in-numbers",
+   "can": "send",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a house",
+      "pts": "(2, 1), (6, 1), (6, 4), (4, 7), (2, 4), back to (2, 1)"
+     },
+     {
+      "pic": "a boat",
+      "pts": "(1, 3), (3, 1), (7, 1), (9, 3), back to (1, 3); then (5, 3), (5, 8), (8, 4), (5, 4)"
+     },
+     {
+      "pic": "an arrow",
+      "pts": "(1, 3), (6, 3), (6, 1), (9, 4), (6, 7), (6, 5), (1, 5), back to (1, 3)"
+     },
+     {
+      "pic": "a big letter N",
+      "pts": "(2, 1), (2, 8), (7, 1), (7, 8)"
+     }
+    ]
+   },
+   "materials": "squared paper for both of you | pencil | ruler",
+   "setup": "both draw axes from 0 to 10 and number the lines, not the spaces | sit so that you cannot see each other's sheet",
+   "ask": "read out, one pair at a time: {pts} | your child sets the dots and joins them in order | ask: what is it? | answer: {pic} | then your child draws a picture of straight lines and sends it to you in pairs | lay the two sheets side by side: are they the same?",
+   "watch": [
+    {
+     "see": "goes across for the first number, up for the second, every time",
+     "means": "may use the pair as directions",
+     "next": "ask: what would the picture look like if I swapped every pair?"
+    },
+    {
+     "see": "the picture lies on its side, as in a mirror",
+     "means": "may have gone up first",
+     "next": "find one pair that differs and walk it with a finger"
+    },
+    {
+     "see": "starts from the last dot instead of from 0",
+     "means": "may take the pair for a step, not for a place",
+     "next": "say: every pair starts again at (0, 0)"
+    },
+    {
+     "see": "reads the dots in the wrong order when sending",
+     "means": "reading and setting are two skills",
+     "next": "say it with words: across 3, up 7"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "guess-the-next-dot",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "the second number is 2 more than the first",
+      "pts": "(0, 2), (1, 3), (2, 4), (3, 5)",
+      "far": "6",
+      "ans": "(6, 8)",
+      "look": "a straight line going up"
+     },
+     {
+      "rule": "the second number is twice the first",
+      "pts": "(0, 0), (1, 2), (2, 4), (3, 6)",
+      "far": "5",
+      "ans": "(5, 10)",
+      "look": "a straight line going up, steeper than one square up for each square across"
+     },
+     {
+      "rule": "the two numbers make 10 together",
+      "pts": "(0, 10), (1, 9), (2, 8), (3, 7)",
+      "far": "6",
+      "ans": "(6, 4)",
+      "look": "a straight line going down"
+     },
+     {
+      "rule": "the second number is the first times itself",
+      "pts": "(0, 0), (1, 1), (2, 4)",
+      "far": "3",
+      "ans": "(3, 9)",
+      "look": "a curve that gets steeper"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | ruler",
+   "setup": "draw axes from 0 to 10 | write the rule: {rule}",
+   "ask": "say: make some pairs that keep the rule, and plot them | for example: {pts} | ask: what do you see? | then, without reckoning: where will the dot for {far} be? put a finger there | then work it out and check | answer: {ans}; {look}",
+   "watch": [
+    {
+     "see": "uses the picture to guess and the rule to check",
+     "means": "may see that both show the same thing",
+     "next": "ask: find a dot that does not keep the rule. Where does it lie?"
+    },
+    {
+     "see": "dots do not fit the pattern",
+     "means": "a slip in reckoning or a swapped pair",
+     "next": "ask: which dot looks out of place? check that pair"
+    },
+    {
+     "see": "joins the dots with a wavy line",
+     "means": "may not look for a pattern",
+     "next": "lay a ruler along the dots: one straight line, or an even curve?"
+    },
+    {
+     "see": "expects a straight line for every rule",
+     "means": "a natural guess: many rules give one",
+     "next": "try the first number times itself"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "numbers below 0": "later topic",
+  "what the plane and its axes are": "the lesson before this one"
+ },
+ "sources": [
+  "https://mrbartonmaths.com/?p=5744",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/63581/638893725730570000 (summary only)"
+ ],
+ "lines": {
+  "corner.r0": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r0.why": "each first number comes twice and each second number comes twice; missing: (1, 2)",
+  "corner.r1": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r1.why": "each first number comes twice and each second number comes twice; missing: (6, 1)",
+  "corner.r2": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r2.why": "each first number comes twice and each second number comes twice; missing: (8, 5)",
+  "corner.r3": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r3.why": "each first number comes twice and each second number comes twice; missing: (0, 3)",
+  "corner.r4": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r4.why": "each first number comes twice and each second number comes twice; missing: (2, 3)",
+  "corner.r5": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r5.why": "each first number comes twice and each second number comes twice; missing: (7, 4)",
+  "corner.r6": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r6.why": "each first number comes twice and each second number comes twice; missing: (9, 3)",
+  "corner.r7": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r7.why": "each first number comes twice and each second number comes twice; missing: (3, 8)",
+  "corner.r8": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r8.why": "each first number comes twice and each second number comes twice; missing: (2, 5)",
+  "corner.r9": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r9.why": "each first number comes twice and each second number comes twice; missing: (6, 2)",
+  "corner.r10": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r10.why": "each first number comes twice and each second number comes twice; missing: (9, 5)",
+  "corner.r11": "Where is the fourth corner of the rectangle? Its sides run along the grid lines.",
+  "corner.r11.why": "each first number comes twice and each second number comes twice; missing: (5, 9)",
+  "axis": "Where does this point lie?",
+  "axis.x": "the second number is 0, so you do not go up at all: you stay on the axis that goes across",
+  "axis.y": "the first number is 0, so you do not go across at all: you stay on the axis that goes up",
+  "axis.n": "neither number is 0, so you go across and up, away from both axes"
+ }
+}

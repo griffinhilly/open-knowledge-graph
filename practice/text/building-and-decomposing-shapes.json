@@ -1,0 +1,144 @@
+{
+ "title": "Building shapes and taking them apart",
+ "intro": "Your child is learning that what was joined can be taken apart, and what was cut can be joined again, in the same shape or a new one. Cutting and moving pieces does not make more or less paper.",
+ "errors": {},
+ "tasks": {
+  "where-were-the-lines": {
+   "title": "Where were the lines",
+   "materials": "{pieces}, all cut from 3-inch squares. A sheet of paper and a pencil.",
+   "setup": "Your child builds a shape from the pieces, edge to edge and flat. If your child is stuck, build this: {idea}. Draw around the outside only, then put the pieces under a cloth.",
+   "say": "\"Only the outline is left. Where did the pieces meet? Draw the lines.\" Then your child puts the pieces back on top to look. Ask, \"Could the lines go another way too, with the same pieces?\" {way}. Lines are right if the pieces fit between them, also when that is not how the shape was built.",
+   "watch": [
+    {
+     "see": "Draws lines that the pieces fit.",
+     "means": "Your child may see the parts inside the whole.",
+     "next": "Swap: you build while your child does not look, then your child draws the lines."
+    },
+    {
+     "see": "Draws lines that make other shapes.",
+     "means": "Your child sees parts, but not these ones.",
+     "next": "Show one piece for a moment and ask, \"Where would this one lie?\""
+    },
+    {
+     "see": "Draws lines another way, and the pieces fit.",
+     "means": "That is right as well.",
+     "next": "Ask, \"Which other ways are there?\""
+    },
+    {
+     "see": "Does not know where to begin.",
+     "means": "A bare outline is hard.",
+     "next": "Put one piece back, draw along its edge and go on from there."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things. No cloth over a head or face.",
+   "values": {
+    "if two triangles make a square: yes, the line across that square can go the other way; if not: mostly no, and then no is right": "If two triangles make a square, it is yes, because the line across that square can go the other way. If not, it is mostly no, and then no is right",
+    "mostly no, and then no is right": "The answer is mostly no, and then no is right"
+   }
+  },
+  "sold-out": {
+   "title": "Sold out",
+   "materials": "{big}. Also {pile}, a sheet of paper and a pencil.",
+   "setup": "Draw around the {name} on the paper, then put it away. Put the small pieces in a pile in your shop.",
+   "say": "\"I am sorry, this one is sold out. We only have small ones.\" Ask, \"How many do you need to cover the same place?\" Your child bets first, then buys just that many and lays them out with no gaps and nothing over the line. The answer: {n}.",
+   "watch": [
+    {
+     "see": "Bets close, lays them out, then brings back what is left or buys what is missing.",
+     "means": "Your child may see the small ones inside the big one.",
+     "next": "Ask, \"How many would we need for two of the big ones?\""
+    },
+    {
+     "see": "Asks for all of them.",
+     "means": "Your child may be thinking of the shopping rather than the place.",
+     "next": "Ask, \"Which ones are still in your hand when it is full?\""
+    },
+    {
+     "see": "Needs {n}, but lays them so that they do not fit.",
+     "means": "The number is right, and the place is not yet.",
+     "next": "{hint}"
+    },
+    {
+     "see": "Bets too few.",
+     "means": "This is common, as small pieces cover less than one thinks.",
+     "next": "Lay the first one down and ask, \"How much is still empty?\""
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "start in a corner": "Start in a corner.",
+    "put two long edges together: what do two make?": "Put two long edges together and ask, \"What do two make?\"",
+    "put a small square corner in the big square corner": "Put a small square corner in the big square corner."
+   }
+  },
+  "through-the-gate": {
+   "title": "Through the gate",
+   "materials": "Printer paper to cut {shape}. Also a pencil, another sheet or two to draw around it on, a ruler, 2 thick books, tape and scissors for you.",
+   "setup": "Draw around the shape on the far side, and call that its house. Lay the books flat as a gate, 4 and a half inches apart by the ruler. Put the shape on the near side.",
+   "say": "\"The shape wants to go home through the gate. It stays flat on the table. No rolling, no folding, no lifting.\" Let your child try: it is too wide. Ask, \"Where should I cut, so all the pieces get through and it can be whole again?\" Cut where your child says. Your child slides the pieces through and mends the shape in its house. One way: {cut}.",
+   "watch": [
+    {
+     "see": "Plans a cut and checks the width at the gate first.",
+     "means": "Your child is thinking of the taking apart and the building together.",
+     "next": "Ask, \"How do you know that it will fit?\" If the plan has more than one cut, ask, \"Could one be enough?\" One is enough for each of these shapes."
+    },
+    {
+     "see": "Has a piece that is still too wide.",
+     "means": "That is fine. It can be cut again.",
+     "next": "Hold the piece at the gate, turn it and ask, \"Which way is it narrowest?\""
+    },
+    {
+     "see": "Wants many small pieces.",
+     "means": "It works, and there is more to mend.",
+     "next": "After mending, ask, \"How few would have been enough?\""
+    },
+    {
+     "see": "Gets the pieces through, then cannot rebuild the shape.",
+     "means": "Building again is the hard half.",
+     "next": "Ask, \"Which edges were cut?\" Those go together."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "one cut straight across the middle; corner to corner is not enough: those triangles need one more cut each": "one cut straight across the middle. Corner to corner is not enough, because those triangles need one more cut each",
+    "one cut through the middle; the half circles go through with the straight edge along a book": "one cut through the middle. The half circles go through with the straight edge along a book",
+    "one cut from the square corner to the middle of the long side; the pieces go through with their longest side along a book": "one cut from the square corner to the middle of the long side. The pieces go through with their longest side along a book",
+    "one cut the long way, down the middle: two strips 10 by 4; the short way leaves pieces 5 inches wide, still too wide": "one cut the long way, down the middle, to make two strips 10 by 4. The short way leaves pieces 5 inches wide, still too wide"
+   }
+  },
+  "more-or-the-same": {
+   "title": "More or the same",
+   "materials": "2 paper squares with 6-inch sides in different colors, scissors for you and a soft toy.",
+   "setup": "Your child lays one square on the other: they are just the same size. Cut one square {cut}. Then you or your child lay all the pieces out as {new}, edge to edge with no overlap.",
+   "say": "In a toy voice, say, \"{says}\" Then ask, \"Is Toy right? How can we show Toy?\" Let your child try. The answer: both are the same amount of paper. To show it, put the pieces back on the whole square, and they cover it just so. Play it again on another turn. Now Toy says, \"It is just the same amount.\" Toy is right this time. Ask the same two questions.",
+   "watch": [
+    {
+     "see": "Says it is the same because nothing was added or taken away.",
+     "means": "Your child may be looking past the new shape.",
+     "next": "Do it again and leave one piece out without a word. Ask, \"Is it still the same?\""
+    },
+    {
+     "see": "Agrees with Toy that the new shape is more.",
+     "means": "This is very common. Your child is going by the {look}.",
+     "next": "Lay the pieces back on the whole square and look for any left over or any gap. Then build the new shape again."
+    },
+    {
+     "see": "Says it is the same but cannot say why.",
+     "means": "Your child may know, or may be guessing that Toy is wrong.",
+     "next": "Say, \"Show Toy with your hands.\""
+    },
+    {
+     "see": "Says that it is a different shape now.",
+     "means": "That is true.",
+     "next": "Ask, \"And is there more paper, less, or the same?\""
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "the long one is more! It is longer": "The long one is more. It is longer.",
+    "the triangle is more! It is wider": "The triangle is more. It is wider.",
+    "there are four here and only one there, so four is more!": "There are four here and only one there, so four is more.",
+    "the long line is more! It goes so far": "The long line is more. It goes so far."
+   }
+  }
+ }
+}

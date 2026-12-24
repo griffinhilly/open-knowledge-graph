@@ -1,0 +1,182 @@
+{
+ "title": "Writing numbers 0 to 10",
+ "intro": "Your child is learning to write numbers so that someone else can read how many. Most start at the top, and some face one side. Numbers written back to front are common while learning, and do not mean your child does not know the number.",
+ "errors": {},
+ "tasks": {
+  "whole-arm-numbers": {
+   "title": "Big numbers in the air",
+   "materials": "Nothing, or a dry paintbrush if you use one. Have paper and a crayon for later.",
+   "setup": "Stand, sit or kneel side by side, facing the same way, so left and right are the same for both of you. Use {where}. On a floor or table, the top is the side farthest from you.",
+   "say": "Make a big {n} and say the path: \"{path}.\" Then do it together, then your child alone, saying it if they like. Your child's school may teach a slightly different path. Use that one.",
+   "watch": [
+    {
+     "see": "Starts in the right place and goes the right way.",
+     "means": "Your child may be learning the path.",
+     "next": "Make it smaller, then try with a crayon."
+    },
+    {
+     "see": "Starts at the bottom.",
+     "means": "Your child may be copying the look and not yet the path.",
+     "next": "Touch the starting place together, then go."
+    },
+    {
+     "see": "Goes the other way around.",
+     "means": "Your child may not have a fixed way yet. This is common.",
+     "next": "Move your hand beside your child's, at the same time, slowly."
+    },
+    {
+     "see": "Makes some other big move.",
+     "means": "Moving is the fun part.",
+     "next": "Join in, then do one number at the end."
+    }
+   ],
+   "safety": "Clear a space around your arms. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "start at the top, go down a little, then a big curve round to the right and back to the left; lift; go back to the top, straight across to the right": "start at the top, go down a little, then a big curve around to the right and back to the left. Lift. Go back to the top, straight across to the right",
+    "first the 1: straight down; then the 0, close to it on the right": "first the 1, straight down. Then the 0, close to it on the right",
+    "start at the top, curve to the left, go down and round, back up to the top": "start at the top, curve to the left, go down and around, back up to the top",
+    "start near the top on the left, curve round to the right and in to the middle, then round to the right again and back to the left": "start near the top on the left, curve around to the right and in to the middle, then around to the right again and back to the left",
+    "start at the top, curve down on the left, go round the bottom to the right, then up and in to the left, and close a loop in the lower half": "start at the top, curve down on the left, go around the bottom to the right, then up and in to the left, and close a loop in the lower half",
+    "start at the top, go down, then across to the right; lift; start at the top again, farther to the right, straight down through the line": "start at the top, go down, then across to the right. Lift. Start at the top again, farther to the right, straight down through the line"
+   }
+  },
+  "number-in-your-hand": {
+   "title": "A number in your hand",
+   "materials": "Paper and a crayon.",
+   "setup": "Sit side by side. Your child holds out an open hand with eyes shut or looking away, only if they like the tickle. Or use a tabletop and move your child's finger.",
+   "say": "Draw a slow, big {n} in the hand with one finger, the right way up for your child. \"Which number was that?\" Your child writes it on paper. Then swap, and your child draws one in your hand.",
+   "watch": [
+    {
+     "see": "Names it and writes it.",
+     "means": "Your child may know the number by its path.",
+     "next": "Draw two numbers, one after the other."
+    },
+    {
+     "see": "Names another number with a part in common.",
+     "means": "Feeling a path is hard.",
+     "next": "Do it once more with eyes open."
+    },
+    {
+     "see": "Knows it and writes it back to front.",
+     "means": "Your child knows the number. Which way it faces comes later.",
+     "next": "Show where to start and go on playing."
+    },
+    {
+     "see": "Laughs and pulls the hand away.",
+     "means": "It tickles.",
+     "next": "Use the tabletop, or let your child draw in your hand."
+    }
+   ],
+   "safety": "Stop when your child wants to. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "look-cover-write": {
+   "title": "Look, cover, write",
+   "materials": "Paper, a thick crayon and a sheet to cover with.",
+   "setup": "While your child watches, write a big {n} and say where it starts. Your child goes over it once with a finger.",
+   "say": "Cover it. \"Can you write {n} from memory?\" Uncover and put the two side by side. \"What is the same? Is there anything you want to change?\" Try three times at most.",
+   "watch": [
+    {
+     "see": "Writes one that can be read.",
+     "means": "Your child may hold the shape in mind.",
+     "next": "Try it again tomorrow without a model."
+    },
+    {
+     "see": "Peeks.",
+     "means": "Your child needs one more look.",
+     "next": "That is fine. Look again and cover again."
+    },
+    {
+     "see": "Writes it back to front.",
+     "means": "This is common while learning. It does not show that the number is not known.",
+     "next": "Say where to start and which way to go. Do not cross it out."
+    },
+    {
+     "see": "Makes shaky lines, or leaves a loop open.",
+     "means": "Hands are still learning.",
+     "next": "Use bigger paper or a thicker crayon, or go back to the air."
+    },
+    {
+     "see": "Writes another number, or does not know how to start.",
+     "means": "This one may be new.",
+     "next": "Copy it first with the model in view."
+    },
+    {
+     "see": "Is cross or tired.",
+     "means": "It is enough for today.",
+     "next": "Stop, and count or play."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "toy-wrote-it-back-to-front": {
+   "title": "Toy wrote it backward",
+   "materials": "Two sheets of paper, a thick marker or crayon, and a sock or soft toy to be Toy.",
+   "setup": "Write {n} on sheet A as you usually do, and lay it face down. On sheet B, write it back to front, as in a mirror. Draw a line along the bottom of each sheet, and hold them the right way up for your child.",
+   "say": "Show sheet B. Toy says, \"I wrote {n}!\" Ask, \"Can you help Toy? What should change?\" Your child shows with a finger or writes it. Then turn over sheet A and compare. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Shows which way it should go.",
+     "means": "Your child may have a clear picture of this number.",
+     "next": "Let your child teach Toy how to start it."
+    },
+    {
+     "see": "Says it looks funny and cannot say why.",
+     "means": "Your child sees that something is off.",
+     "next": "Turn over sheet A and follow both with a finger."
+    },
+    {
+     "see": "Says Toy is right.",
+     "means": "Your child may see the same shape either way. This is common while learning.",
+     "next": "Put the two side by side and ask which one is in your books."
+    },
+    {
+     "see": "Turns the sheet upside down.",
+     "means": "It is a good idea to test.",
+     "next": "Look together and ask whether that mended it. {flip}."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "no: it looks more like a 5": "No, it looks more like a 5",
+    "yes: it reads as a 3 now, so your child is right": "Yes, it reads as a 3 now, so your child is right",
+    "no: it looks more like a 2": "No, it looks more like a 2",
+    "no: the flat line is at the bottom now": "No, the flat line is at the bottom now",
+    "no: the loop is at the bottom now": "No, the loop is at the bottom now"
+   }
+  },
+  "write-it-so-they-know": {
+   "title": "Write it so they know",
+   "materials": "{things}, paper and a crayon.",
+   "setup": "Ask who will read it: someone who is not in the room.",
+   "say": "\"Count {what}.\" Then, \"Write the number on {on}.\" Somebody else reads it, or you come in as if new and say what it tells you. Being read matters here. Neatness does not.",
+   "watch": [
+    {
+     "see": "Counts and writes a number that can be read.",
+     "means": "Your child is using a number to tell somebody.",
+     "next": "Make another with a different number."
+    },
+    {
+     "see": "Writes a number that is not the count.",
+     "means": "Your child may have lost the count, or the look of the number.",
+     "next": "Count again, find that number on a card or calendar and copy it."
+    },
+    {
+     "see": "Writes it back to front.",
+     "means": "It can still be read.",
+     "next": "Read it out and thank your child. There is no need to mend it."
+    },
+    {
+     "see": "Draws that many marks.",
+     "means": "That is a real way to write how many.",
+     "next": "Say, \"That tells me too,\" and put the number beside it."
+    },
+    {
+     "see": "Asks how to write it.",
+     "means": "Your child knows that a certain shape is needed.",
+     "next": "Write it on a scrap and let your child copy it."
+    }
+   ],
+   "safety": "Use things too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

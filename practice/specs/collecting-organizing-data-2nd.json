@@ -1,0 +1,411 @@
+{
+ "topic": "collecting-organizing-data-2nd",
+ "understand": {
+  "question": "a clear question with a few fixed answers makes answers that can be counted",
+  "list": "a list keeps every answer in order, but is slow to read",
+  "table": "a table shows how many of each at a glance, and drops who said it and when",
+  "total": "when each person gives one answer, the numbers add up to the number of people",
+  "five": "the fifth mark goes across, so that you can count by fives"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a larger tally chart with four rows, compares rows, finds the total"
+  },
+  "match": {
+   "claim": "recognize",
+   "does": "finds the table that belongs to a list"
+  },
+  "speed": {
+   "claim": "explain",
+   "does": "says what a tally chart does better than a list"
+  },
+  "lost": {
+   "claim": "explain",
+   "does": "says what a table no longer tells"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "makes a question whose answers can be counted, and tries it"
+  }
+ },
+ "errors": {
+  "bundle-as-one": {
+   "looks": "counts a bundle as one mark",
+   "suggests": "may not see the five marks in it",
+   "next": "touch the four and the one across"
+  },
+  "skips-the-crossing-line": {
+   "looks": "counts four for each bundle",
+   "suggests": "may not see the line across as a mark",
+   "next": "touch the four and then the one across: five"
+  },
+  "adds-instead": {
+   "looks": "adds two numbers where that is not asked",
+   "suggests": "may take the numbers and add them",
+   "next": "ask: what happens here? act it out or draw it"
+  },
+  "reads-one-row": {
+   "looks": "gives the larger row only",
+   "suggests": "may stop after reading one row",
+   "next": "read the other row too, then compare"
+  },
+  "one-off": {
+   "looks": "one too few or one too many",
+   "suggests": "may have lost count, or typed the wrong key",
+   "next": "count again, a finger on each"
+  },
+  "leaves-a-row-out": {
+   "looks": "adds all rows but one",
+   "suggests": "may skip a row",
+   "next": "tick each row when it is added"
+  },
+  "reads-the-wrong-row": {
+   "looks": "gives the number of another row",
+   "suggests": "may slip a row up or down on the way across",
+   "next": "put a finger under the row and go across"
+  },
+  "swaps-two-rows": {
+   "looks": "takes the table where two numbers stand in the wrong rows",
+   "suggests": "the total fits, so it looks right",
+   "next": "cross off each word in the list while you count its kind"
+  },
+  "misses-one": {
+   "looks": "takes the table with one answer missing",
+   "suggests": "may have counted, but not checked the total",
+   "next": "count the answers in the list: does the table have as many?"
+  }
+ },
+ "lines": {
+  "list.l1": "Which table goes with this list?",
+  "list.l1.why": "there are 8 answers, so the table must have 8 too; then count one kind after another",
+  "list.l2": "Which table goes with this list?",
+  "list.l2.why": "there are 7 answers, so the table must have 7 too; then count one kind after another",
+  "list.l3": "Which table goes with this list?",
+  "list.l3.why": "there are 9 answers, so the table must have 9 too; then count one kind after another",
+  "list.l4": "Which table goes with this list?",
+  "list.l4.why": "there are 8 answers, so the table must have 8 too; then count one kind after another",
+  "list.l5": "Which table goes with this list?",
+  "list.l5.why": "there are 9 answers, so the table must have 9 too; then count one kind after another",
+  "list.l6": "Which table goes with this list?",
+  "list.l6.why": "there are 7 answers, so the table must have 7 too; then count one kind after another",
+  "list.l7": "Which table goes with this list?",
+  "list.l7.why": "there are 8 answers, so the table must have 8 too; then count one kind after another",
+  "list.l8": "Which table goes with this list?",
+  "list.l8.why": "there are 8 answers, so the table must have 8 too; then count one kind after another",
+  "list.l9": "Which table goes with this list?",
+  "list.l9.why": "there are 9 answers, so the table must have 9 too; then count one kind after another",
+  "list.l10": "Which table goes with this list?",
+  "list.l10.why": "there are 7 answers, so the table must have 7 too; then count one kind after another"
+ },
+ "tasks": [
+  {
+   "id": "four-rows-of-marks",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tallyChart",
+   "params": {
+    "labels": [
+     "cats",
+     "dogs",
+     "birds",
+     "fish",
+     "frogs",
+     "bees",
+     "hens"
+    ],
+    "rows": 4,
+    "max": 19,
+    "asks": [
+     "read",
+     "more",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-list-to-table",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "list",
+    "items": [
+     {
+      "id": "l1",
+      "show": "fall, spring, fall, summer, winter, fall, spring, fall",
+      "a": "fall 4, spring 2, summer 1, winter 1",
+      "no": {
+       "fall 2, spring 3, summer 1, winter 1": "misses-one",
+       "fall 2, spring 4, summer 1, winter 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l2",
+      "show": "pizza, soup, soup, rice, soup, pizza, soup",
+      "a": "pizza 2, soup 4, rice 1",
+      "no": {
+       "pizza 1, soup 4, rice 1": "misses-one",
+       "pizza 4, soup 2, rice 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l3",
+      "show": "cat, dog, dog, fish, cat, dog, dog, cat, dog",
+      "a": "cat 3, dog 5, fish 1",
+      "no": {
+       "cat 4, dog 3, fish 1": "misses-one",
+       "cat 5, dog 3, fish 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l4",
+      "show": "red, blue, green, blue, blue, red, blue, blue",
+      "a": "red 2, blue 5, green 1",
+      "no": {
+       "red 1, blue 5, green 1": "misses-one",
+       "red 5, blue 2, green 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l5",
+      "show": "bus, walk, bike, bus, bus, walk, bus, bus, walk",
+      "a": "bus 5, walk 3, bike 1",
+      "no": {
+       "bus 3, walk 4, bike 1": "misses-one",
+       "bus 3, walk 5, bike 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l6",
+      "show": "apple, pear, plum, pear, pear, apple, pear",
+      "a": "apple 2, pear 4, plum 1",
+      "no": {
+       "apple 1, pear 4, plum 1": "misses-one",
+       "apple 4, pear 2, plum 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l7",
+      "show": "ball, rope, ball, tag, ball, rope, ball, ball",
+      "a": "ball 5, rope 2, tag 1",
+      "no": {
+       "ball 4, rope 2, tag 1": "misses-one",
+       "ball 2, rope 5, tag 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l8",
+      "show": "milk, water, water, juice, water, milk, water, water",
+      "a": "milk 2, water 5, juice 1",
+      "no": {
+       "milk 4, water 2, juice 1": "misses-one",
+       "milk 5, water 2, juice 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l9",
+      "show": "rain, sun, sun, clouds, sun, rain, sun, sun, rain",
+      "a": "rain 3, sun 5, clouds 1",
+      "no": {
+       "rain 4, sun 3, clouds 1": "misses-one",
+       "rain 5, sun 3, clouds 1": "swaps-two-rows"
+      }
+     },
+     {
+      "id": "l10",
+      "show": "drum, flute, drum, piano, drum, flute, drum",
+      "a": "drum 4, flute 2, piano 1",
+      "no": {
+       "drum 4, flute 1, piano 1": "misses-one",
+       "drum 2, flute 4, piano 1": "swaps-two-rows"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "list-against-marks",
+   "can": "speed",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Which season do you like best?",
+      "l": "fall, spring, fall, summer, winter, fall, summer, spring, fall, summer, fall, winter, spring, fall, summer, fall, spring, fall, summer, winter",
+      "a": "fall 8, summer 5, spring 4, winter 3"
+     },
+     {
+      "q": "How did you come today?",
+      "l": "bus, car, walk, bus, bus, bike, car, bus, walk, car, bus, bus, walk, car, bus, bike, car, bus, walk, bus",
+      "a": "bus 9, car 5, walking 4, bike 2"
+     },
+     {
+      "q": "Which snack would you like?",
+      "l": "apple, cheese, nuts, apple, grapes, cheese, apple, apple, nuts, cheese, apple, grapes, cheese, apple, apple, cheese, nuts, apple, cheese, grapes",
+      "a": "apple 8, cheese 6, nuts 3, grapes 3"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | two pencils | a clock with seconds, if you like",
+   "setup": "say: twenty people were asked: {q} | you read out: {l} | about one word every two seconds | you write the words as a list; child makes a mark in the right row for each word, the fifth one across",
+   "ask": "when all is read, ask: which got the most? how many each? | you search in your list, child looks at the marks: who is ready first? | then swap: child writes the list, you make the marks | ask: what can you see in the marks that you cannot see in the list? | do the numbers add up to 20? | answer: {a}",
+   "watch": [
+    {
+     "see": "reads the bundles by fives and is ready first",
+     "means": "may see why people sort answers as they come",
+     "next": "ask: when would a list still be better?"
+    },
+    {
+     "see": "makes all the marks at the end, from memory",
+     "means": "may see the rows as a drawing, not as a tool",
+     "next": "read slower: one word, one mark"
+    },
+    {
+     "see": "the numbers do not add up to 20",
+     "means": "one word was missed or marked twice; it happens to everybody",
+     "next": "ask: how could we find out where? read it again and check"
+    },
+    {
+     "see": "draws five marks side by side",
+     "means": "right number, slower to read",
+     "next": "ask: how could I see at once that this is five?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-got-lost",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Mon: sun, Tue: sun, Wed: rain, Thu: sun, Fri: clouds, Sat: rain, Sun: sun",
+      "t": "sun 4, rain 2, clouds 1",
+      "x": "what was the weather on Thursday?",
+      "y": "how many sunny days were there?"
+     },
+     {
+      "l": "Ana: soup, Ben: rice, Eli: soup, Mia: soup, Leo: pizza, Zoe: rice",
+      "t": "soup 3, rice 2, pizza 1",
+      "x": "what does Mia want?",
+      "y": "which food should there be most of?"
+     },
+     {
+      "l": "page 1: cat, page 2: dog, page 3: cat, page 4: bird, page 5: cat, page 6: dog",
+      "t": "cat 3, dog 2, bird 1",
+      "x": "on which page is the bird?",
+      "y": "which animal is in the book most often?"
+     }
+    ]
+   },
+   "materials": "two pieces of paper",
+   "setup": "write the list on one, and on the other the table: {t} | the list: {l} | show the table only; the list lies face down",
+   "ask": "ask: {y} | then ask: {x} | child sees that the table cannot tell | ask: could you make the list again from the table? | turn the list over | ask: what does the table show better? what did it drop? | answer: the table tells how many; who, when and where are only in the list",
+   "watch": [
+    {
+     "see": "says that the table tells how many, not who or when",
+     "means": "may see that sorting keeps one thing and drops another",
+     "next": "ask: which would you keep if you could keep only one? for what?"
+    },
+    {
+     "see": "makes up an answer to the second question",
+     "means": "may think that a table must know",
+     "next": "ask: which part of the table says so?"
+    },
+    {
+     "see": "says the table is worse, because something is missing",
+     "means": "right that something is missing",
+     "next": "ask: with 200 answers, which one would you rather read?"
+    },
+    {
+     "see": "tries to work the list out from the table",
+     "means": "a good try; many lists have the same table",
+     "next": "ask: could the days or names stand in another order and still give this table?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "open-or-with-choices",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "What do you like to do?",
+      "c": "Which would you rather do: draw, read, build or play outside?"
+     },
+     {
+      "o": "What is your favorite food?",
+      "c": "Which would you like for supper: soup, rice, pasta or something else?"
+     },
+     {
+      "o": "What is a good animal?",
+      "c": "Which animal would you like to watch: a bird, a fish, a horse or none of these?"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write two headings: {o} | {c} | think of five or more people you know, at home, next door or by phone with a grown-up; soft toys can answer too",
+   "ask": "child asks everybody the first question, then the second, and writes or marks each answer | ask: which answers could you put into a table quickly? why? | ask: what did the first question find out that the second did not? | then child makes a question with choices about something else",
+   "watch": [
+    {
+     "see": "the first question brings many different answers, the second only a few",
+     "means": "may see why surveys give choices",
+     "next": "ask: what if somebody likes none of the choices?"
+    },
+    {
+     "see": "likes the first question better, because the answers are more fun",
+     "means": "a good reason; it depends on what you want to know",
+     "next": "ask: how would you tell a friend the result in one sentence?"
+    },
+    {
+     "see": "asks somebody twice, or forgets own answer",
+     "means": "easy with a small group",
+     "next": "ask: how many people? how many marks?"
+    },
+    {
+     "see": "shows people the answer most liked, so that they join in",
+     "means": "then the answers are no longer their own",
+     "next": "ask each one before they hear the others"
+    }
+   ],
+   "safety": "only people you know; no names of others written on something you share"
+  }
+ ],
+ "left_out": {
+  "making a bundle of five": "tally-charts",
+  "an answer that fits no row": "collecting-data-tally-marks",
+  "messy answers, a study without people": "collecting-and-organizing-data-3rd",
+  "drawing the graph": "picture-graphs-read-create-2nd and bar-graphs-simple-data"
+ },
+ "sources": [
+  "https://prek-math-te.stanford.edu/measurement-data/what-children-know-and-need-know-about-data",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/"
+ ]
+}

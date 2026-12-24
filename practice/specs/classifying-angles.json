@@ -1,0 +1,410 @@
+{
+ "topic": "classifying-angles",
+ "understand": {
+  "kinds": "acute: less than 90 degrees; right: 90; obtuse: between 90 and 180; straight: 180",
+  "turn": "an angle tells how far one side is turned from the other, not how long the sides are",
+  "cross": "where two straight lines cross, angles across from each other are equal, and neighbors make a straight angle",
+  "triangle": "a triangle has at most one right or obtuse angle"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names an angle that is close to a right angle too"
+  },
+  "clock": {
+   "claim": "transfer",
+   "does": "pictures the hands at a given time and names the angle"
+  },
+  "cross": {
+   "claim": "explain",
+   "does": "predicts all four angles where two lines cross"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "folds angles from a scrap without corners"
+  },
+  "triangle": {
+   "claim": "explain",
+   "does": "draws triangles to order, or shows that one cannot be"
+  }
+ },
+ "errors": {
+  "misses-the-square-corner": {
+   "looks": "does not see a right angle",
+   "suggests": "may know it only as a letter L",
+   "next": "turn a paper corner until it fits"
+  },
+  "calls-it-square": {
+   "looks": "calls another angle a right angle",
+   "suggests": "may go by a rough look (some of these angles come close to a right angle), or may be guessing",
+   "next": "hold a paper corner in it"
+  },
+  "mixes-the-two-names": {
+   "looks": "mixes up acute, obtuse and straight",
+   "suggests": "may know the difference, not yet the words",
+   "next": "hold a paper corner in it: narrower is acute, wider is obtuse, no bend is straight"
+  },
+  "takes-straight-for-obtuse": {
+   "looks": "calls a straight angle obtuse",
+   "suggests": "may take it for a very wide obtuse angle",
+   "next": "lay a ruler along both sides: is there any bend?"
+  },
+  "wrong-group": {
+   "looks": "gives the other size",
+   "suggests": "may not have pictured the hands",
+   "next": "draw the clock and count the numbers between the hands"
+  },
+  "forgets-the-short-hand-moves": {
+   "looks": "goes wrong at half past or a quarter past",
+   "suggests": "may leave the short hand on the full hour, which would make a right angle here",
+   "next": "draw it: the short hand moves on from the number as the minutes pass; at half past it stands halfway to the next one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "close-to-a-right-angle",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleKind",
+   "params": {
+    "gap": 12,
+    "straight": true
+   },
+   "items": 8
+  },
+  {
+   "id": "hands-of-the-clock",
+   "can": "clock",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "clock",
+    "groups": {
+     "less": "less than a right angle",
+     "more": "more than a right angle"
+    },
+    "items": [
+     {
+      "t": "1:00",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "2:00",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "10:00",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "11:00",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "4:30",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "5:30",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "7:30",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "8:30",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "2:15",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "3:30",
+      "g": "less",
+      "e": {
+       "more": "forgets-the-short-hand-moves"
+      }
+     },
+     {
+      "t": "4:00",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "5:00",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "7:00",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "8:00",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "1:30",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "2:30",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "10:30",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "11:30",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "9:30",
+      "g": "more",
+      "e": {
+       "less": "forgets-the-short-hand-moves"
+      }
+     },
+     {
+      "t": "7:15",
+      "g": "more",
+      "e": {}
+     },
+     {
+      "t": "12:15",
+      "g": "less",
+      "e": {
+       "more": "forgets-the-short-hand-moves"
+      }
+     },
+     {
+      "t": "6:45",
+      "g": "less",
+      "e": {
+       "more": "forgets-the-short-hand-moves"
+      }
+     },
+     {
+      "t": "6:15",
+      "g": "more",
+      "e": {
+       "less": "forgets-the-short-hand-moves"
+      }
+     },
+     {
+      "t": "12:45",
+      "g": "more",
+      "e": {
+       "less": "forgets-the-short-hand-moves"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-pencils-cross",
+   "can": "cross",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "how": "so that one of the four angles is acute",
+      "ans": "two acute and two obtuse; equal ones lie across from each other"
+     },
+     {
+      "how": "so that one of the four angles is a right angle",
+      "ans": "all four are right angles"
+     },
+     {
+      "how": "so that one of the four angles is obtuse",
+      "ans": "two obtuse and two acute; equal ones lie across from each other"
+     }
+    ]
+   },
+   "materials": "two pencils or straws | paper | a second sheet with a square corner",
+   "setup": "lay the pencils across each other in the middle, {how} | cover the other three angles with a hand",
+   "ask": "say: you see one angle. What are the other three? | ask: why must it be so? | then take the hand away and test with the paper corner | answer: {ans} | then: can you lay them so that exactly one is a right angle? (no)",
+   "watch": [
+    {
+     "see": "sees that two neighbors make a straight line together",
+     "means": "may work angles out, not only look",
+     "next": "ask: if one is 70 degrees, how much are the others? (110, 70, 110)"
+    },
+    {
+     "see": "guesses right, no reason",
+     "means": "may be luck",
+     "next": "lay one pencil along the edge of the paper and turn the other slowly"
+    },
+    {
+     "see": "thinks that the longer pencil ends make a larger angle",
+     "means": "may go by the length of the sides",
+     "next": "pull one pencil along, without turning it: did the angle change?"
+    },
+    {
+     "see": "mixes up the words acute and obtuse",
+     "means": "knows the angles, not yet the words",
+     "next": "say: less than the paper corner, more than the paper corner"
+    }
+   ],
+   "safety": "pencil points away from faces"
+  },
+  {
+   "id": "fold-it-from-a-scrap",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "a right angle",
+      "how": "fold anywhere: the fold is a straight angle; fold again so that the first fold lies on itself: a right angle",
+      "test": "it fits the corner of a book"
+     },
+     {
+      "goal": "an angle half as large as a right angle",
+      "how": "make a right angle by two folds, then fold its two sides together",
+      "test": "open the last fold: two of them side by side fill a right angle; it is acute, 45 degrees"
+     },
+     {
+      "goal": "an angle one and a half times as large as a right angle",
+      "how": "make a right angle by two folds and fold its two sides together; now open the last two folds: along the straight edge lie 4 small angles; fold one outer one back behind the others, and 3 are left",
+      "test": "a right angle and half of one fill it; it is obtuse, 135 degrees"
+     }
+    ]
+   },
+   "materials": "a scrap of paper with a torn, wavy edge and no straight side",
+   "setup": "say: no ruler, no corners, only folding",
+   "ask": "say: make {goal} | give time, any way is allowed | ask: how can you be sure? | one way: {how} | test: {test}",
+   "watch": [
+    {
+     "see": "uses the first fold as a straight angle and halves it",
+     "means": "may see how the kinds are related",
+     "next": "ask: which other angles can you fold from here?"
+    },
+    {
+     "see": "folds twice, but the first fold does not lie on itself",
+     "means": "the angle comes out crooked",
+     "next": "ask: is the first fold line exactly on top of itself?"
+    },
+    {
+     "see": "thinks that a larger scrap gives a larger angle",
+     "means": "may go by size and not by opening",
+     "next": "fold a tiny scrap the same way and lay one on the other"
+    },
+    {
+     "see": "is stuck at the start",
+     "means": "no edge to begin with is odd",
+     "next": "say: make one fold, anywhere, and look at the line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "triangle-to-order",
+   "can": "triangle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "order": "a triangle with one obtuse angle",
+      "ans": "it can be done; the other two are then acute"
+     },
+     {
+      "order": "a triangle with two right angles",
+      "ans": "it cannot be done: the two sides run side by side and never meet"
+     },
+     {
+      "order": "a triangle with one right angle and two equal sides",
+      "ans": "it can be done: half of a square, cut corner to corner"
+     },
+     {
+      "order": "a triangle with two obtuse angles",
+      "ans": "it cannot be done: the two sides lean away from each other and never meet"
+     },
+     {
+      "order": "a triangle with three acute angles",
+      "ans": "it can be done: for example with three equal sides"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler | a sheet with a square corner",
+   "setup": "say: some of these orders cannot be filled",
+   "ask": "say: draw {order}. If you think there is none, show me why | test the angles with the paper corner | answer: {ans}",
+   "watch": [
+    {
+     "see": "draws it, or shows where the sides fail to meet",
+     "means": "may reason from the angles",
+     "next": "ask: what is the most right or obtuse angles a triangle can have? (one)"
+    },
+    {
+     "see": "says it cannot be done after one try",
+     "means": "may be right, may have stopped too soon",
+     "next": "ask: what goes wrong? show me"
+    },
+    {
+     "see": "draws a shape that does not close, or has four sides",
+     "means": "may look at one part of the order only",
+     "next": "count the sides; run a finger all the way round"
+    },
+    {
+     "see": "draws it lying on another side",
+     "means": "just as right",
+     "next": "go on"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which angle opens wider; long and short sides; degrees put together": "right-angles-and-classification",
+  "measuring with a protractor": "later topic"
+ },
+ "sources": [
+  "https://cpalms.org/PreviewStandard/Preview/15372 (summary only)",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/geometry/types-of-angles"
+ ],
+ "lines": {
+  "clock": "Picture a clock with hands. How big is the angle between the hands, the smaller way round?",
+  "clock.less": "from one number to the next is 30 degrees, so three numbers make a right angle; here the hands are less than three numbers apart",
+  "clock.more": "from one number to the next is 30 degrees, so three numbers make a right angle; here the hands are more than three numbers apart"
+ }
+}

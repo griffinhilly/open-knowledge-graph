@@ -1,0 +1,320 @@
+{
+ "topic": "arrays",
+ "understand": {
+  "line-up": "in an array every row has the same number and the things line up in columns",
+  "choose": "one number of things can often be laid in several arrays",
+  "thin": "every number makes one long row; some, such as 7, make no other array than that row, lying or standing",
+  "words": "rows go across, columns go up and down"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "types how many there are in rows"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "tells rows that make an array from rows that do not"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "finds all the arrays for a number, knows when there are no more"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "mends an array with a wrong row in two ways"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "describes an array so that someone who cannot see it can draw it"
+  }
+ },
+ "errors": {
+  "counts-the-groups": {
+   "looks": "gives the number of plates or rows, 6 for 6 plates of 2",
+   "suggests": "may count the groups and not the dots",
+   "next": "touch one group: how many dots in here? how many in all of them?"
+  },
+  "counts-one-group": {
+   "looks": "gives the number in one row or group",
+   "suggests": "may stop after the first one",
+   "next": "point to each row or group in turn: does this one count too?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may be a slip in counting",
+   "next": "work it out a second way and compare"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 5 is 8",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 5 dots in each: is that 8 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "mostly-equal": {
+   "looks": "says yes though one row is different",
+   "suggests": "may accept it when most rows are the same",
+   "next": "read every number aloud: are they all the same?"
+  },
+  "goes-by-the-total": {
+   "looks": "says yes though the rows differ",
+   "suggests": "may take any sum for an array",
+   "next": "draw a row of dots for each number, all from the same left edge"
+  },
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then try one with drawn dots"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-in-the-rows",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     2,
+     5
+    ],
+    "each": [
+     2,
+     6
+    ],
+    "as": [
+     "rows"
+    ],
+    "plain": true
+   },
+   "items": 8
+  },
+  {
+   "id": "array-or-not",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "array",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "fresh": "equalSum"
+   },
+   "items": 10
+  },
+  {
+   "id": "all-the-arrays",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "a": "1 row of 12, 2 rows of 6, 3 rows of 4, 4 rows of 3, 6 rows of 2, 12 rows of 1",
+      "no": "5 rows",
+      "rest": "2 in each row and 2 left over"
+     },
+     {
+      "n": 7,
+      "a": "only 1 row of 7 and 7 rows of 1",
+      "no": "2 rows",
+      "rest": "3 in each row and 1 left over"
+     },
+     {
+      "n": 9,
+      "a": "1 row of 9, 3 rows of 3, 9 rows of 1",
+      "no": "2 rows",
+      "rest": "4 in each row and 1 left over"
+     },
+     {
+      "n": 10,
+      "a": "1 row of 10, 2 rows of 5, 5 rows of 2, 10 rows of 1",
+      "no": "3 rows",
+      "rest": "3 in each row and 1 left over"
+     },
+     {
+      "n": 16,
+      "a": "1 row of 16, 2 rows of 8, 4 rows of 4, 8 rows of 2, 16 rows of 1",
+      "no": "3 rows",
+      "rest": "5 in each row and 1 left over"
+     }
+    ]
+   },
+   "materials": "{n} small things of one kind, such as buttons or paper squares | paper and pencil",
+   "setup": "put the {n} things in a pile",
+   "ask": "say: lay all of them in rows, the same number in each row, everything lined up | write down what you found, then look for another way | ask: how do you know that you have them all? | then: why does it not work with {no}? | answer: {a} | with {no}: {rest}",
+   "watch": [
+    {
+     "see": "tries 1 row, 2 rows, 3 rows and so on",
+     "means": "may have a plan that finds them all",
+     "next": "ask: when can you stop trying?"
+    },
+    {
+     "see": "leaves some over, or makes one short row",
+     "means": "may not hold on to: the same in every row",
+     "next": "ask: is every row full? what could you change?"
+    },
+    {
+     "see": "says that a turned one is the same as before",
+     "means": "fair | turned round, one becomes the other",
+     "next": "agree whether turned ones count"
+    },
+    {
+     "see": "does not think of one long row",
+     "means": "may think that an array needs more than one row",
+     "next": "ask: is one row the same in every row, too?"
+    }
+   ],
+   "safety": "small things such as buttons or dry beans: choking risk for a child under 3 or one who mouths things | count them out and back in"
+  },
+  {
+   "id": "one-row-is-wrong",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "4, 4, 3 and 4",
+      "m1": "add 1 to the third row: 16 dots",
+      "m2": "take 1 from each of the others: 12 dots"
+     },
+     {
+      "p": "5, 4 and 5",
+      "m1": "add 1 to the second row: 15 dots",
+      "m2": "take 1 from the first and the third row: 12 dots"
+     },
+     {
+      "p": "3, 3 and 4",
+      "m1": "take 1 from the third row: 9 dots",
+      "m2": "add 1 to the first and the second row: 12 dots"
+     },
+     {
+      "p": "6, 5 and 5",
+      "m1": "take 1 from the first row: 15 dots",
+      "m2": "add 1 to the second and the third row: 18 dots"
+     }
+    ]
+   },
+   "materials": "paper | pencil | eraser",
+   "setup": "draw rows of {p} dots, one under another, all starting at the same left edge",
+   "ask": "ask: is this an array? how can you see it? | then: change as few dots as you can to make it one | ask: is there another way? how many dots are there now? | answer: no, one row does not match | {m1} | or {m2}",
+   "watch": [
+    {
+     "see": "looks down the columns, finds the one that is not full or sticks out",
+     "means": "may see rows and columns together",
+     "next": "ask: which way needs the fewest changes?"
+    },
+    {
+     "see": "says yes, because it looks like a rectangle",
+     "means": "may go by the outline",
+     "next": "say: count each row aloud"
+    },
+    {
+     "see": "rubs out the whole row that is wrong",
+     "means": "right too: the rows that are left make an array | it takes more dots",
+     "next": "ask: how many dots did you change? can you do it with just one?"
+    },
+    {
+     "see": "makes every row equal, then counts all dots one by one",
+     "means": "right | the total can come from the rows",
+     "next": "ask: how many in one row? how many rows?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-what-i-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "with more than 10 and fewer than 20 things",
+      "key": "any such array, for example 3 rows of 4, which are 12",
+      "q": "how many are there in all?",
+      "en": "how many rows, and how many in each row"
+     },
+     {
+      "w": "with more columns than rows",
+      "key": "any such array, for example 2 rows of 5; turned on its side it is 5 rows of 2",
+      "q": "what would it be, turned on its side?",
+      "en": "how many rows, and how many in each row"
+     },
+     {
+      "w": "with one thing missing at a corner",
+      "key": "for example 3 rows of 4 without a corner: 11, and the full one has 12; with one missing it is not an array any more",
+      "q": "how many are there, and how many would the full one have?",
+      "en": "how many rows, how many in each full row, and which corner is empty"
+     }
+    ]
+   },
+   "materials": "20 small things for your child, such as buttons or paper squares | paper and pencil for you | a book to stand between you",
+   "setup": "your child builds an array {w}, behind the book",
+   "ask": "say: tell me how to draw yours; I do just what you say and no more | draw it, then take the book away and compare | then ask: {q} | answer: {key} | what is enough to say: {en}",
+   "watch": [
+    {
+     "see": "tells the rows and how many are in each",
+     "means": "may know what makes an array",
+     "next": "swap: you build, your child draws"
+    },
+    {
+     "see": "gives two numbers only, such as 3 and 4",
+     "means": "may not see that you need to know which is which",
+     "next": "draw a row of 3 and a row of 4, and compare"
+    },
+    {
+     "see": "says only how many there are in all",
+     "means": "may not see that many arrays have that total",
+     "next": "ask: how many should go in the first row?"
+    },
+    {
+     "see": "mixes up the words row and column",
+     "means": "two words that are easy to swap",
+     "next": "slide a hand across: row; then down: column"
+    }
+   ],
+   "safety": "small things such as buttons or dry beans: choking risk for a child under 3 or one who mouths things | count them out and back in"
+  }
+ ],
+ "left_out": {
+  "turning an array and counting again": "arrays-2nd-grade, commutative-property-multiplication-3rd",
+  "arrays around the house": "arrays-2nd-grade",
+  "the × sign": "multiplication-introduction-equal-groups"
+ },
+ "sources": [
+  "https://opus.lib.uts.edu.au/bitstream/10453/7444/1/2006005229.pdf (opened for the twin page)",
+  "https://par.nsf.gov/servlets/purl/10134270",
+  "https://emis.univie.ac.at/proceedings/PME28/RR/RR018_Outhred.pdf (summary only)"
+ ],
+ "lines": {
+  "array": "Each number tells how many dots are in one row. Do these rows, just as they are, make an array?",
+  "array.yes": "every row has the same number, so the dots line up in columns too",
+  "array.no": "the rows do not all have the same number, so some columns have a gap"
+ }
+}

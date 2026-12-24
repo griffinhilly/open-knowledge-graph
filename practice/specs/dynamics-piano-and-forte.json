@@ -1,0 +1,497 @@
+{
+ "topic": "dynamics-piano-and-forte",
+ "understand": {
+  "what": "dynamics = how loud or soft music is; signs under the notes tell the players",
+  "order": "from very soft to very loud: pp, p, mp, mf, f, ff; the signs compare: they are not fixed amounts of sound",
+  "lasts": "a sign holds until the next sign",
+  "only": "a sign for loudness says nothing about speed or about high and low",
+  "piano": "the instrument has its name from piano (soft) and forte (loud): touch decides how loud it sounds; on a harpsichord touch changes it very little",
+  "why": "going from soft to loud and back can tell a story"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "knows what the signs mean"
+  },
+  "scale": {
+   "claim": "recognize",
+   "does": "puts signs in order from soft to loud"
+  },
+  "use": {
+   "claim": "explain",
+   "does": "tells what a sign asks for, and what it does not"
+  },
+  "sing": {
+   "claim": "produce",
+   "does": "sings or speaks a line so that another person can tell the sign"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses signs for a small story and says why"
+  }
+ },
+ "errors": {
+  "as-loud-as-possible": {
+   "looks": "takes forte for as loud as you can",
+   "suggests": "loud may feel like all or nothing",
+   "next": "sing one line loud, then ask: could you still go a little louder?"
+  },
+  "letter-or-instrument": {
+   "looks": "takes piano for the instrument",
+   "suggests": "the word has two meanings",
+   "next": "read the sentence again: is it a thing, or a way to play?"
+  },
+  "loudness-is-speed-or-height": {
+   "looks": "changes the speed or the notes with the loudness",
+   "suggests": "loud, fast and high often come together",
+   "next": "sing fast and soft, then slow and loud"
+  },
+  "sign-lasts-one-note": {
+   "looks": "drops the sign after one note",
+   "suggests": "may read it like a word over one note",
+   "next": "go along the line with a finger until the next sign"
+  },
+  "turns-the-signs-round": {
+   "looks": "takes soft for loud",
+   "suggests": "the letters may not stick yet",
+   "next": "p as in a whispered \"psst\", f as in a full voice"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: which one comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three in the wrong order",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time and ask: which of these comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-sign-says",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "sign",
+    "pairs": [
+     {
+      "q": "very soft",
+      "a": "pp",
+      "near": [
+       "p",
+       "mp"
+      ]
+     },
+     {
+      "q": "soft",
+      "a": "p",
+      "near": [
+       "pp",
+       "mp"
+      ]
+     },
+     {
+      "q": "medium soft",
+      "a": "mp",
+      "near": [
+       "mf",
+       "p"
+      ]
+     },
+     {
+      "q": "medium loud",
+      "a": "mf",
+      "near": [
+       "mp",
+       "f"
+      ]
+     },
+     {
+      "q": "loud",
+      "a": "f",
+      "near": [
+       "ff",
+       "mf"
+      ]
+     },
+     {
+      "q": "very loud",
+      "a": "ff",
+      "near": [
+       "f",
+       "mf"
+      ]
+     },
+     {
+      "q": "growing louder bit by bit",
+      "a": "crescendo",
+      "near": [
+       "diminuendo"
+      ]
+     },
+     {
+      "q": "growing softer bit by bit",
+      "a": "diminuendo",
+      "near": [
+       "crescendo"
+      ]
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "soft-to-loud",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "signs",
+      "steps": [
+       "pp",
+       "p",
+       "mp",
+       "mf",
+       "f",
+       "ff"
+      ]
+     },
+     {
+      "id": "down",
+      "steps": [
+       "ff",
+       "f",
+       "mf",
+       "mp",
+       "p",
+       "pp"
+      ]
+     },
+     {
+      "id": "names",
+      "steps": [
+       "pianissimo",
+       "piano",
+       "mezzo-forte",
+       "forte",
+       "fortissimo"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-ask",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "asks",
+    "items": [
+     {
+      "id": "crackle",
+      "show": "The sign says f. Ada bangs the keys as hard as she can.",
+      "a": "a loud sound, with some to spare",
+      "no": {
+       "the loudest sound she can make": "as-loud-as-possible",
+       "a fast start with high notes": "loudness-is-speed-or-height"
+      }
+     },
+     {
+      "id": "bar5",
+      "show": "There is a p at the start. The next sign, an f, comes at bar 9.",
+      "a": "soft, the p still holds",
+      "no": {
+       "any way the player likes": "sign-lasts-one-note",
+       "loud, because an f is coming": "turns-the-signs-round"
+      }
+     },
+     {
+      "id": "lesson",
+      "show": "Ben learns the trumpet. His teacher points at a p under the notes and says: “Piano, please!”",
+      "a": "a softer sound",
+      "no": {
+       "a piano instead of the trumpet": "letter-or-instrument",
+       "a slower tune": "loudness-is-speed-or-height"
+      }
+     },
+     {
+      "id": "choir",
+      "show": "Sixty people sing a line marked p.",
+      "a": "each one sings softly",
+      "no": {
+       "all of them sing out loudly": "turns-the-signs-round",
+       "all of them sing slowly": "loudness-is-speed-or-height"
+      }
+     },
+     {
+      "id": "only",
+      "show": "A line marked p comes again, now marked f. Mia sings it louder, and also higher and faster.",
+      "a": "the loudness, nothing else",
+      "no": {
+       "the loudness and the speed": "loudness-is-speed-or-height",
+       "the loudness and the notes": "loudness-is-speed-or-height"
+      }
+     },
+     {
+      "id": "mfmp",
+      "show": "First the sign is mf. Later it is mp.",
+      "a": "it gets a little softer",
+      "no": {
+       "it gets a little louder": "turns-the-signs-round",
+       "it gets a little faster": "loudness-is-speed-or-height"
+      }
+     },
+     {
+      "id": "echo",
+      "show": "The same line comes twice. The first time it is marked f, the second time p.",
+      "a": "like an echo",
+      "no": {
+       "like somebody coming nearer": "turns-the-signs-round",
+       "like somebody running away": "loudness-is-speed-or-height"
+      }
+     },
+     {
+      "id": "name",
+      "show": "Press a harpsichord key gently or hard: the sound stays nearly the same. On the piano, invented about 1700, it does not.",
+      "a": "Touch could change its sound.",
+      "no": {
+       "Its keys were soft to touch.": "letter-or-instrument",
+       "It could only play very loudly.": "as-loud-as-possible"
+      }
+     },
+     {
+      "id": "whisper",
+      "show": "A singer has the sign pp. The people in the last row must still understand her.",
+      "a": "sings very softly, with clear words",
+      "no": {
+       "sings loudly, since the hall is big": "turns-the-signs-round",
+       "sings the words more quickly": "loudness-is-speed-or-height"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "secret-sign",
+   "can": "sing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "one line of a song you both know",
+      "counting from one to eight",
+      "one sentence, such as: the bus is late again",
+      "a tune on la"
+     ]
+    }
+   },
+   "materials": "four slips of paper: p, mp, mf, f | pencil",
+   "setup": "write the signs on the slips, face down | say together what each one means | you will use {what}",
+   "ask": "child draws a slip in secret and shows that sign with {what} | you say which sign it was, then look | swap | then two slips, one after the other: say both in order | same speed, same notes, only the loudness changes",
+   "watch": [
+    {
+     "see": "p and f are easy to tell, mp and mf are not",
+     "means": "usual: they are close together",
+     "next": "do the two one after the other, then ask which was softer"
+    },
+    {
+     "see": "gets faster or higher when loud",
+     "means": "loud and fast may go together for now",
+     "next": "clap an even beat while child does it again"
+    },
+    {
+     "see": "p turns into a whisper with no tune",
+     "means": "soft and voiceless are mixed",
+     "next": "sing it once as if somebody were asleep next door"
+    },
+    {
+     "see": "f turns into shouting",
+     "means": "loud may mean all you have",
+     "next": "say: loud, but you could still go louder"
+    },
+    {
+     "see": "you guess wrong",
+     "means": "may be your ears, not the singing",
+     "next": "say what you heard; that is how players learn from each other"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "signs-for-a-story",
+   "can": "choose",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "a storm comes nearer / it is right above the house / it moves off",
+      "one": "p with a crescendo, ff, then a diminuendo to p"
+     },
+     {
+      "story": "a cat creeps up / a cup falls / the cat hides under the bed",
+      "one": "pp, f, pp"
+     },
+     {
+      "story": "a parade far away / it passes your door / it turns the corner",
+      "one": "p, f, mp"
+     },
+     {
+      "story": "somebody hums at work / the phone rings / they go on humming",
+      "one": "mp, f, mp"
+     }
+    ]
+   },
+   "materials": "paper and pencil | things to tap, or your voices",
+   "setup": "write the story in three parts, side by side: {story}",
+   "ask": "child writes a sign under each part, any of pp, p, mp, mf, f, ff | adds a crescendo or a diminuendo if wanted | you two play or sing it with no words, only sounds | ask: why did you choose this one here? | then change one sign and play it again: what is the story now? | no choice is wrong; for example: {one}",
+   "watch": [
+    {
+     "see": "gives a reason from the story",
+     "means": "uses loud and soft to tell something",
+     "next": "ask: what would a listener hear who does not know the story?"
+    },
+    {
+     "see": "takes f everywhere",
+     "means": "loud can be the most fun",
+     "next": "ask: what makes a loud part feel loud?"
+    },
+    {
+     "see": "starts loud where you would start soft",
+     "means": "a different idea, just as good",
+     "next": "play both ways"
+    },
+    {
+     "see": "sign and playing do not match",
+     "means": "may be hard to do two things at once",
+     "next": "one of you points at the sign, the other plays"
+    }
+   ],
+   "safety": "tap, do not bang; nothing loud close to an ear"
+  },
+  {
+   "id": "teach-the-mix-up",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wrong": "The p means that the piano player starts here.",
+      "right": "p is short for piano, which means soft; it can stand under notes for any instrument"
+     },
+     {
+      "wrong": "Forte means as loud as you can.",
+      "right": "forte is loud, fortissimo is louder; there is room left"
+     },
+     {
+      "wrong": "When it says p, you have to slow down.",
+      "right": "p is only about loudness; a soft tune can be fast"
+     },
+     {
+      "wrong": "The sign counts for one note only.",
+      "right": "it holds until the next sign"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody tells you: {wrong}",
+   "ask": "child explains what is not right, and shows it with the voice | one way: {right} | ask: how could they remember it?",
+   "watch": [
+    {
+     "see": "explains with an example",
+     "means": "may own the idea",
+     "next": "ask: and what does mf mean, then?"
+    },
+    {
+     "see": "says only: that is wrong",
+     "means": "knows it, but has no words yet",
+     "next": "ask: what would you sing to show it?"
+    },
+    {
+     "see": "agrees with the claim",
+     "means": "it is a common mix-up",
+     "next": "sing a line both ways and compare"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "two sounds, which is louder": "loud-and-quiet has it",
+  "how loud in numbers": "a phone or tablet cannot measure it well enough for a mark",
+  "which way of playing is nicer": "taste"
+ },
+ "sources": [
+  "https://www.metmuseum.org/en/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731 (summary only)",
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+ ],
+ "lines": {
+  "sign": "which sign fits?",
+  "sign.why": "from soft to loud the signs run pp, p, mp, mf, f, ff; crescendo and diminuendo tell of a change bit by bit",
+  "sign.flip": "what does this sign tell the players?",
+  "signs": "tap the softest first, then the next, then the loudest",
+  "signs.why": "from soft to loud: pp, p, mp, mf, f, ff",
+  "down": "tap the loudest first, then the next, then the softest",
+  "down.why": "from loud to soft: ff, f, mf, mp, p, pp",
+  "names": "tap the softest first, then the next, then the loudest",
+  "names.why": "pianissimo is very soft, piano soft, mezzo-forte medium loud, forte loud, fortissimo very loud",
+  "asks.crackle": "what does f ask for?",
+  "asks.crackle.why": "f means loud; ff is louder still, so f is not the limit",
+  "asks.bar5": "how should bar 5 sound?",
+  "asks.bar5.why": "a sign holds until the next one",
+  "asks.lesson": "what does the teacher want?",
+  "asks.lesson.why": "here piano is the sign for soft; a trumpet can play softly too",
+  "asks.choir": "what does the p tell them?",
+  "asks.choir.why": "p asks everybody for a soft voice; the number of singers stays the same",
+  "asks.only": "what did the f ask her to change?",
+  "asks.only.why": "dynamics are about loud and soft; speed and notes have their own signs",
+  "asks.mfmp": "what should happen?",
+  "asks.mfmp.why": "mf is medium loud, mp is medium soft",
+  "asks.echo": "what may it sound like?",
+  "asks.echo.why": "loud, then the same line softly: an echo comes back softer",
+  "asks.name": "why was the new instrument named after soft and loud?",
+  "asks.name.why": "a piano hammer hits the string gently or hard, just as the finger does; the maker of the first one was Bartolomeo Cristofori",
+  "asks.whisper": "what does she do?",
+  "asks.whisper.why": "very soft is not the same as unclear"
+ }
+}

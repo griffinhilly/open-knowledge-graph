@@ -1,0 +1,170 @@
+{
+ "title": "Two-part repeating patterns",
+ "intro": "Your child is learning that a pattern can change at every step and still follow a rule, when two things repeat together in the same order. Knowing that pair tells what comes next, and the same pattern can be made with things, sounds or moves.",
+ "errors": {
+  "repeats-the-last": {
+   "means": "Your child may be starting again from the thing they saw last.",
+   "next": "Say the row aloud and leave a pause for the next word."
+  },
+  "stops-alternating": {
+   "means": "Your child may be thinking only one step ahead.",
+   "next": "Add one thing at a time, and say the whole row each time."
+  },
+  "more-of-the-last": {
+   "means": "Your child may be thinking of a line of the same thing.",
+   "next": "Tap out the row with two different sounds."
+  }
+ },
+ "tasks": {
+  "next-two": {
+   "title": "What comes next",
+   "about": "This checks whether your child can pick what comes next in a two-part pattern, even when the row stops halfway through a pair."
+  },
+  "keep-it-going": {
+   "title": "Keep it going",
+   "materials": "You need {need}. You also need 2 of another kind: {extra}.",
+   "setup": "Make a row of {n} on the floor, taking turns: {a}, {b}, {a}, {b} and so on. Mix the rest in one pile beside it. For you to know: after the {a} comes the {b}, and after the {b} comes the {a}.",
+   "say": "Point along the row and say it aloud together. \"Can you keep it going?\" Let your child go on as long as they like.",
+   "watch": [
+    {
+     "see": "Takes turns for four or more.",
+     "means": "Your child may have the rule.",
+     "next": "Start a new row that begins with the {b}."
+    },
+    {
+     "see": "Puts all of one kind together, or all in the same position.",
+     "means": "This may be sorting, which is a different good idea.",
+     "next": "Build one pair at a time, saying both names."
+    },
+    {
+     "see": "Adds one right, then anything.",
+     "means": "Your child may be looking only at the last thing.",
+     "next": "Say the whole row from the start before each new one."
+    },
+    {
+     "see": "Uses the {extra}.",
+     "means": "It may be decorating, or the rule may not be in use yet.",
+     "next": "Ask your child to say the row aloud, and listen for what does not fit."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "6 spoons, 6 forks": "6 spoons and 6 forks",
+    "6 big socks, 6 small socks": "6 big socks and 6 small socks",
+    "6 paper circles, 6 paper squares": "6 paper circles and 6 paper squares",
+    "12 blocks all alike, each longer than it is wide and thick enough to stand": "12 blocks, all alike, each longer than it is wide and thick enough to stand",
+    "spoon": "spoons",
+    "paper triangle": "paper triangles",
+    "cup": "cups",
+    "shoe": "shoes"
+   }
+  },
+  "which-row-can-you-tell": {
+   "title": "Which row tells",
+   "materials": "You need {need}.",
+   "setup": "Sit side by side, both on the same side of the rows. Make two rows of six. Put the repeating row {where}, from left to right: {a}, {b}, {a}, {b}, {a}, {b}. Jumble the other one: {a}, {a}, {b}, {a}, {b}, {b}.",
+   "say": "\"In which row can you tell what comes next?\" Then point past the right-hand end of that row and ask, \"What comes next there? How do you know?\"",
+   "watch": [
+    {
+     "see": "Picks the repeating row, says \"{a}\" and tells how it goes.",
+     "means": "Your child may know that the rule makes the next one certain.",
+     "next": "Let your child make a new row for you to guess."
+    },
+    {
+     "see": "Picks the repeating row but says \"{b}.\"",
+     "means": "The pattern may be clear and the place in it lost. \"{b}\" is right if your child is adding at the left-hand end.",
+     "next": "Say the row aloud together and let your child say the next word."
+    },
+    {
+     "see": "Picks the jumbled row and gives a reason.",
+     "means": "Your child may have made up a rule, so listen to it.",
+     "next": "Test it together: does that rule work from the start of the row?"
+    },
+    {
+     "see": "Says neither, because things keep changing.",
+     "means": "To your child, a pattern may have to stay the same.",
+     "next": "Chant both rows and hear which one is easy to chant."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "nearer the child": "nearer your child",
+    "farther from the child": "farther from your child",
+    "8 spoons, 8 forks": "8 spoons and 8 forks",
+    "8 big socks, 8 small socks": "8 big socks and 8 small socks",
+    "8 paper circles, 8 paper squares": "8 paper circles and 8 paper squares",
+    "16 blocks all alike, each longer than it is wide and thick enough to stand": "16 blocks, all alike, each longer than it is wide and thick enough to stand"
+   }
+  },
+  "say-it-with-moves": {
+   "title": "Say it with moves",
+   "materials": "You need a cloth, and {need}.",
+   "setup": "Make a row of six: {a}, {b}, {a}, {b}, {a}, {b}. Do not show the moves in order yourself.",
+   "say": "\"This row is a pattern. Now we have {moves}. Can you make the same pattern with those?\" Then ask, \"How is it like the row?\"",
+   "watch": [
+    {
+     "see": "Takes turns with the two moves, several times.",
+     "means": "Your child may see the pattern apart from the things.",
+     "next": "Let your child pick two new moves."
+    },
+    {
+     "see": "Does one move over and over.",
+     "means": "Two moves may be hard to hold in mind.",
+     "next": "Agree on one move for each thing, and point along the row."
+    },
+    {
+     "see": "Does all of one move, then all of the other.",
+     "means": "Your child may be sorting the moves.",
+     "next": "Do one pair, stop, then do the pair again."
+    },
+    {
+     "see": "Takes turns only while you point.",
+     "means": "Your child may be following one thing at a time, which is a step on the way.",
+     "next": "Cover the row with the cloth and try again."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Clear the floor for moving.",
+   "values": {
+    "3 spoons, 3 forks": "3 spoons and 3 forks",
+    "3 big socks, 3 small socks": "3 big socks and 3 small socks",
+    "3 paper circles, 3 paper squares": "3 paper circles and 3 paper squares",
+    "6 blocks all alike, each longer than it is wide and thick enough to stand": "6 blocks, all alike, each longer than it is wide and thick enough to stand"
+   }
+  },
+  "find-the-part-that-repeats": {
+   "title": "Find the repeating part",
+   "materials": "You need {need}. Keep two aside for later.",
+   "setup": "Make a row of six: {a}, {b}, {a}, {b}, {a}, {b}. For you to know: the part that repeats is {a} then {b}, three times.",
+   "say": "\"Move the row apart into small groups. Keep the order. Make every group just the same.\" Then ask, \"What is in each group? How many times does it repeat?\"",
+   "watch": [
+    {
+     "see": "Makes three groups, each with {a} then {b}.",
+     "means": "Your child may see the part that repeats.",
+     "next": "Build a longer row by adding one more group from the two you kept aside."
+    },
+    {
+     "see": "Puts all of one kind in one group.",
+     "means": "\"The same\" may sound like \"the same kind.\"",
+     "next": "Make the first group yourself and ask for another just like it."
+    },
+    {
+     "see": "Moves out single things.",
+     "means": "Your child may be seeing one step at a time. This is normal, and grouping is the hardest step.",
+     "next": "Chant the row with a pause after every two."
+    },
+    {
+     "see": "Makes groups that differ.",
+     "means": "Your child may not be checking one group against another.",
+     "next": "Put two groups side by side and compare."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "4 spoons, 4 forks": "4 spoons and 4 forks",
+    "4 big socks, 4 small socks": "4 big socks and 4 small socks",
+    "4 paper circles, 4 paper squares": "4 paper circles and 4 paper squares",
+    "8 blocks all alike, each longer than it is wide and thick enough to stand": "8 blocks, all alike, each longer than it is wide and thick enough to stand"
+   }
+  }
+ }
+}

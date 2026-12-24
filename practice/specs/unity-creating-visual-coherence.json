@@ -1,0 +1,404 @@
+{
+ "topic": "unity-creating-visual-coherence",
+ "understand": {
+  "what": "unity: the parts look as if they belong together",
+  "how": "something comes back in all of them: a color, a shape, the way they are made, the same frame; or they lie in one order",
+  "variety": "too much alike can be dull, too much different falls apart; how much is right is a matter of plan and taste",
+  "more": "the same things can belong together for different reasons"
+ },
+ "can": {
+  "tie": {
+   "claim": "recognize",
+   "does": "finds what ties a set together"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "ties odd things together with one change to each"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "finds two reasons why things belong together"
+  },
+  "dose": {
+   "claim": "transfer",
+   "does": "changes how much is alike and tests it on people"
+  }
+ },
+ "errors": {
+  "misses-the-shared-color": {
+   "looks": "overlooks the color that comes back",
+   "suggests": "may look at the things themselves",
+   "next": "ask: which crayon would you need for all of them?"
+  },
+  "misses-the-shared-shape": {
+   "looks": "overlooks the shape that comes back",
+   "suggests": "may look at what the things are for",
+   "next": "trace each one in the air"
+  },
+  "misses-the-shared-making": {
+   "looks": "overlooks how they were made",
+   "suggests": "may look at what is shown and not how",
+   "next": "ask: which tool or stuff was used each time?"
+  }
+ },
+ "lines": {
+  "tie": "what makes these things look like one set?",
+  "tie.color": "their shapes differ, and so does what they are made of, but one color comes back in each",
+  "tie.shape": "colors and uses differ, but one shape comes back in each",
+  "tie.make": "the things differ in color and shape, but all are made in one way"
+ },
+ "tasks": [
+  {
+   "id": "what-ties-them-together",
+   "can": "tie",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tie",
+    "groups": {
+     "color": "One color",
+     "shape": "One shape",
+     "make": "One way of making"
+    },
+    "items": [
+     {
+      "t": "A blue cup, a blue boat, a blue shoe",
+      "g": "color",
+      "e": {
+       "shape": "misses-the-shared-color",
+       "make": "misses-the-shared-color"
+      }
+     },
+     {
+      "t": "A yellow key, a yellow duck, a yellow bus",
+      "g": "color",
+      "e": {
+       "shape": "misses-the-shared-color",
+       "make": "misses-the-shared-color"
+      }
+     },
+     {
+      "t": "A cat, a hat and a door, all green",
+      "g": "color",
+      "e": {
+       "shape": "misses-the-shared-color",
+       "make": "misses-the-shared-color"
+      }
+     },
+     {
+      "t": "A red book, a red kite, a red sock",
+      "g": "color",
+      "e": {
+       "shape": "misses-the-shared-color",
+       "make": "misses-the-shared-color"
+      }
+     },
+     {
+      "t": "Black boots, a black crow, a black piano",
+      "g": "color",
+      "e": {
+       "shape": "misses-the-shared-color",
+       "make": "misses-the-shared-color"
+      }
+     },
+     {
+      "t": "A house, a snail and a spoon, all painted pink",
+      "g": "color",
+      "e": {
+       "shape": "misses-the-shared-color",
+       "make": "misses-the-shared-color"
+      }
+     },
+     {
+      "t": "A gray stone, a gray whale, a gray coat",
+      "g": "color",
+      "e": {
+       "shape": "misses-the-shared-color",
+       "make": "misses-the-shared-color"
+      }
+     },
+     {
+      "t": "A coin, a plate, a wheel",
+      "g": "shape",
+      "e": {
+       "color": "misses-the-shared-shape",
+       "make": "misses-the-shared-shape"
+      }
+     },
+     {
+      "t": "A red ball, a green pea, a blue marble",
+      "g": "shape",
+      "e": {
+       "color": "misses-the-shared-shape",
+       "make": "misses-the-shared-shape"
+      }
+     },
+     {
+      "t": "A brick, a book, a shoe box",
+      "g": "shape",
+      "e": {
+       "color": "misses-the-shared-shape",
+       "make": "misses-the-shared-shape"
+      }
+     },
+     {
+      "t": "A pizza slice, a party hat, a sail",
+      "g": "shape",
+      "e": {
+       "color": "misses-the-shared-shape",
+       "make": "misses-the-shared-shape"
+      }
+     },
+     {
+      "t": "A brown egg, a green olive, a purple grape",
+      "g": "shape",
+      "e": {
+       "color": "misses-the-shared-shape",
+       "make": "misses-the-shared-shape"
+      }
+     },
+     {
+      "t": "A yellow star, a silver sea star, a brown star cookie",
+      "g": "shape",
+      "e": {
+       "color": "misses-the-shared-shape",
+       "make": "misses-the-shared-shape"
+      }
+     },
+     {
+      "t": "A clock face, a pie, a button",
+      "g": "shape",
+      "e": {
+       "color": "misses-the-shared-shape",
+       "make": "misses-the-shared-shape"
+      }
+     },
+     {
+      "t": "A cat, a house and a tree, all cut from newspaper",
+      "g": "make",
+      "e": {
+       "color": "misses-the-shared-making",
+       "shape": "misses-the-shared-making"
+      }
+     },
+     {
+      "t": "A bird, a ship and a face, all drawn in one thick line",
+      "g": "make",
+      "e": {
+       "color": "misses-the-shared-making",
+       "shape": "misses-the-shared-making"
+      }
+     },
+     {
+      "t": "A fish, a flower and a car, each sewn from scraps",
+      "g": "make",
+      "e": {
+       "color": "misses-the-shared-making",
+       "shape": "misses-the-shared-making"
+      }
+     },
+     {
+      "t": "A king, a cow and a cup, all shaped in clay",
+      "g": "make",
+      "e": {
+       "color": "misses-the-shared-making",
+       "shape": "misses-the-shared-making"
+      }
+     },
+     {
+      "t": "A bus, a moon and a pear, all made of tiny dots",
+      "g": "make",
+      "e": {
+       "color": "misses-the-shared-making",
+       "shape": "misses-the-shared-making"
+      }
+     },
+     {
+      "t": "A dog, a chair and a cloud, all bent from wire",
+      "g": "make",
+      "e": {
+       "color": "misses-the-shared-making",
+       "shape": "misses-the-shared-making"
+      }
+     },
+     {
+      "t": "A snake, a tower and a star, all built of craft sticks",
+      "g": "make",
+      "e": {
+       "color": "misses-the-shared-making",
+       "shape": "misses-the-shared-making"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "make-them-a-family",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tie": "one color that comes back in each",
+      "ex": "a red stripe on every one"
+     },
+     {
+      "tie": "one shape that comes back in each",
+      "ex": "a triangle hidden in every one"
+     },
+     {
+      "tie": "one kind of edge",
+      "ex": "the same thick outline, or torn edges for all"
+     }
+    ]
+   },
+   "materials": "four pictures that have nothing to do with each other, cut from ads or drawn: such as a truck, a fish, a teapot, a cloud | crayons, scraps, scissors, a glue stick",
+   "setup": "lay the four on one sheet; ask somebody: do they belong together?",
+   "ask": "say: tie them together with {tie}. add or change only one thing on each | an idea if needed: {ex} | ask the same person and a new one: now? why? | ask your child: did they find the tie? | then take the tie off one of them, by covering it: what happens? | that one can be the surprise in the picture",
+   "watch": [
+    {
+     "see": "the tie is small and still works",
+     "means": "unity needs only a thread",
+     "next": "ask: how small can it get?"
+    },
+    {
+     "see": "tells a story that ties them",
+     "means": "also a tie, in words",
+     "next": "ask: and could someone see it who does not hear the story?"
+    },
+    {
+     "see": "colors them all over",
+     "means": "then they are nearly the same",
+     "next": "ask: what makes each one still special?"
+    },
+    {
+     "see": "the viewer sees another tie",
+     "means": "a good find",
+     "next": "ask: did you put it there, or was it chance?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | glue stick or white school glue with the AP seal, not for eating | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "and-this-one-too",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "three": "a wooden spoon, a pencil, a clothespin",
+      "one": "all of wood",
+      "two": "all long and thin"
+     },
+     {
+      "three": "a plastic plate, a jar lid, a roll of tape",
+      "one": "all round",
+      "two": "you can roll them all"
+     },
+     {
+      "three": "a white sock, a white paper cup, a sheet of paper",
+      "one": "all white",
+      "two": "all light enough to lift with two fingers"
+     }
+    ]
+   },
+   "materials": "{three} | the rest of the room",
+   "setup": "lay {three} side by side",
+   "ask": "ask: why could these three be a set? | then: bring a fourth one that belongs | say: now a second reason, quite different from the first | one way: {one}; another: {two} | with the new reason: does the fourth one still belong, or must it go? | then your child lays a set of three for you with a secret reason | any reason that fits all of them is right",
+   "watch": [
+    {
+     "see": "finds two reasons, and changes the fourth",
+     "means": "sees that ties can differ",
+     "next": "ask: which tie can you see from the door?"
+    },
+    {
+     "see": "names a use, not a look",
+     "means": "a tie too, but not for the eye",
+     "next": "ask: and what could a stranger see?"
+    },
+    {
+     "see": "the reason fits only two of the three",
+     "means": "stopped too soon",
+     "next": "ask: does the third one have it too?"
+    },
+    {
+     "see": "brings a thing that is just the same",
+     "means": "the safest way",
+     "next": "say: now one that is as different as can be, and still belongs"
+    }
+   ],
+   "safety": "nothing sharp, hot or made of glass | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "how-much-the-same",
+   "can": "dose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "piece": "leaves"
+     },
+     {
+      "piece": "houses"
+     },
+     {
+      "piece": "fish"
+     }
+    ]
+   },
+   "materials": "three sheets of one size | paper in several colors | scissors | a glue stick",
+   "setup": "nine {piece} for each sheet",
+   "ask": "sheet one: nine {piece}, all just alike | sheet two: nine that differ in everything: size, color, way up | sheet three: something that all nine share, and one or two surprises | hang them up; ask three people: which one would you look at longest? which one looks like a set? | write down the answers | squeeze your eyes nearly shut: which one still holds together? | ask: what did your people say, and what do you say? there is no right amount",
+   "watch": [
+    {
+     "see": "sheet three has a tie and a surprise",
+     "means": "works with both",
+     "next": "ask: what if there were three surprises?"
+    },
+    {
+     "see": "people like different sheets",
+     "means": "people differ",
+     "next": "ask them what they liked about it"
+    },
+    {
+     "see": "sheet two looks good all the same",
+     "means": "there may be a hidden tie",
+     "next": "look for it: the size of the paper, the hand that cut?"
+    },
+    {
+     "see": "gets tired of cutting",
+     "means": "twenty-seven are many",
+     "next": "cut several layers at once, or take five for each sheet"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | glue stick or white school glue with the AP seal, not for eating | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "the right amount of unity": "plan and taste",
+  "colors that go together": "color-relationships",
+  "the piece that comes back": "pattern-organization-through-repetition"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design"
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "title": "Skip counting and times",
+ "intro": "Your child is learning that the number of skips × the size of a skip gives the last number said, and that a known fact is a place to start from.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be counting the starting number, or losing track of the skips.",
+   "next": "Put up one finger for each skip."
+  },
+  "adds-instead": {
+   "means": "Your child may be adding the two numbers in sight, so 3 × 5 gives 8.",
+   "next": "Draw 3 rows with 5 dots in each and ask, \"Is that 8 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may be losing track of the groups while counting on.",
+   "next": "Write the total so far after each group, then count the groups."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not link both numbers of the multiplication with the count yet.",
+   "next": "Ask, \"How big is each skip? How many numbers were said?\""
+  }
+ },
+ "tasks": {
+  "count-and-fact": {
+   "title": "Count and times",
+   "about": "This checks whether your child can link a count in skips to its multiplication."
+  },
+  "times-five": {
+   "title": "Times five",
+   "about": "This checks whether your child can work out products with 5."
+  },
+  "start-in-the-middle": {
+   "title": "Start in the middle",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {f}. Under it write {w} = ?",
+   "say": "\"You know the first one. Use it to get the second, without counting from the start.\" Ask, \"How many skips more or fewer is it?\" Answer: {a}. {how}.",
+   "watch": [
+    {
+     "see": "Goes on or back by whole skips.",
+     "means": "Your child may see each step as one more group.",
+     "next": "Ask, \"Which other fact could you start from?\""
+    },
+    {
+     "see": "Says {bad}.",
+     "means": "Your child {bm}.",
+     "next": "Draw the groups and ask, \"What does one more or one fewer group change?\""
+    },
+    {
+     "see": "Counts from the beginning.",
+     "means": "That is right, but longer.",
+     "next": "Cover the first part of the count and say, \"We are already here.\""
+    },
+    {
+     "see": "Knows it at once.",
+     "means": "That is good.",
+     "next": "Ask, \"How would you explain it to someone who forgot it?\""
+    }
+   ],
+   "values": {
+    "two more fives: 30, 35": "two more fives: 30, 35",
+    "two more twos: 22, 24": "two more twos: 22, 24",
+    "one five less: 45": "one five less: 45",
+    "three more tens: 60, 70, 80": "three more tens: 60, 70, 80",
+    "three more twos: 12, 14, 16": "three more twos: 12, 14, 16",
+    "adds 2 to the 25, not two fives": "may be adding 2 to the 25, not two fives",
+    "adds one two, or only the 2 from 12": "may be adding one two, or only the 2 from 12",
+    "takes 1 away, not one five": "may be taking 1 away, not one five",
+    "adds 3 to the 50, not three tens": "may be adding 3 to the 50, not three tens",
+    "adds 3 to the 10, not three twos": "may be adding 3 to the 10, not three twos"
+   }
+  },
+  "count-it-twice": {
+   "title": "Count it twice",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {r} rows with {c} dots in each, neatly under one another.",
+   "say": "\"Count the dots by rows, in skips. Then count them again by columns, in skips.\" Ask, \"How many skips each time? How big was each skip? Why is the total the same? Which way was easier for you?\" Answer: by rows {x}; by columns {y}; the same {t} dots both times.",
+   "watch": [
+    {
+     "see": "Says they are the same dots, only counted another way.",
+     "means": "Your child may see why the order does not change the total.",
+     "next": "Ask, \"Which count would you choose for 9 rows of 2?\""
+    },
+    {
+     "see": "Gets two different totals.",
+     "means": "It may be a slip in one of the counts.",
+     "next": "Write the number at the end of each row, then under each column."
+    },
+    {
+     "see": "Counts by ones down the columns.",
+     "means": "Your child may not have that count ready.",
+     "next": "Say the number for one column, then add the next one."
+    },
+    {
+     "see": "Says that one way must give more.",
+     "means": "Your child may be going by the size of the skip.",
+     "next": "Ask, \"Did any dot come or go?\""
+    }
+   ]
+  },
+  "can-that-be": {
+   "title": "Can that be?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {c}.",
+   "say": "Ask, \"Can that be right? What can you tell from the last digit, before you work it out?\" Then ask, \"How can you be sure?\" Answer: {a}. About the last digit: {t}.",
+   "watch": [
+    {
+     "see": "Looks at the last digit, then counts to be sure.",
+     "means": "Your child may know what the pattern can show and what it cannot.",
+     "next": "Ask, \"Can you write one that looks right and is not?\""
+    },
+    {
+     "see": "Works it out straight away.",
+     "means": "That is right.",
+     "next": "Ask, \"Could you see something without working it out?\""
+    },
+    {
+     "see": "Trusts the last digit alone.",
+     "means": "A last digit that fits is not enough.",
+     "next": "Ask, \"Which other answers end like that?\""
+    },
+    {
+     "see": "Says yes or no, with no reason.",
+     "means": "It may be a guess.",
+     "next": "Say the count together and listen to how each number ends."
+    }
+   ],
+   "values": {
+    "cannot be: a count by 5s ends in 5 or 0; it is 35": "it cannot be, because a count by 5s ends in 5 or 0. It is 35",
+    "cannot be: a count by 2s from 2 has even numbers only; it is 18": "it cannot be, because a count by 2s from 2 has even numbers only. It is 18",
+    "cannot be: a count by 10s from 10 ends in 0; it is 60": "it cannot be, because a count by 10s from 10 ends in 0. It is 60",
+    "the last digit would fit, but it is not right: it is 40": "the last digit would fit, but it is not right. It is 40",
+    "right": "it is right"
+   }
+  }
+ },
+ "lines": {
+  "count": "Which multiplication goes with this count? Tap one. Then tap the check mark.",
+  "count.flip": "Which count goes with this multiplication? Tap one. Then tap the check mark.",
+  "count.why": "Count how many numbers were said: that is the number of skips. The first number tells the size of a skip."
+ }
+}

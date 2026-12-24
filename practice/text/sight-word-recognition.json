@@ -1,0 +1,200 @@
+{
+ "title": "Knowing words at a glance",
+ "intro": "A word is known by sight when it comes at once, without sounding out. It gets there when your child reads it a number of times and looks at all its letters, alone and in sentences, and how many times differs from child to child.",
+ "errors": {},
+ "tasks": {
+  "one-small-word": {
+   "title": "One small word",
+   "materials": "You need {need}. You also need two paper slips with big, clear writing, one sentence on each. 1. \"{one}\" 2. \"{two}\"",
+   "setup": "Tell your child any word they do not know yet. Lay the things ready. Do not read the sentences aloud.",
+   "say": "\"Here is a job for you. It is on the paper.\" Your child reads the first slip and does it, then the second. Ask, \"What was different this time? Which word did that?\" Done right, it goes like this: first {a1}, then {a2}. Then your child gives you one of the two to read, and checks what you do.",
+   "watch": [
+    {
+     "see": "Does both and points to what changed.",
+     "means": "Your child may be reading the small words as well as the big ones.",
+     "next": "Write a new pair together."
+    },
+    {
+     "see": "Does the same thing twice.",
+     "means": "Your child may have read the big words and guessed the rest.",
+     "next": "Put the two slips one above the other and ask, \"Which word is not the same?\""
+    },
+    {
+     "see": "Sounds out some words, then does it.",
+     "means": "That is reading.",
+     "next": "Read it again together. Some words may come more quickly."
+    },
+    {
+     "see": "Reads it, then waits.",
+     "means": "Your child may be busy with the letters, not yet with the sense.",
+     "next": "Ask your child to read it once more, then ask, \"So what do we do?\""
+    },
+    {
+     "see": "Asks you for a word.",
+     "means": "Asking is a good way to go on.",
+     "next": "Tell it, and let your child read the sentence from the start."
+    }
+   ],
+   "safety": "Make the slips too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Hop on a clear floor, not in socks.",
+   "values": {
+    "a plastic cup and a bed; say: make it true": "a plastic cup and a bed. For this pair, also say, \"Make it true\""
+   }
+  },
+  "toy-reads-it-nearly-right": {
+   "title": "Toy reads nearly right",
+   "materials": "A soft toy, and paper with this sentence written big and clear: \"{text}\"",
+   "setup": "Sit so that you both see the paper. Nobody reads it aloud first. Point to any word your child does not know yet and tell it.",
+   "say": "\"Toy wants to read too. Keep your eyes on the words.\" Toy reads, with a finger moving along: \"{toy}\" Ask, \"Is that what it says? Show me the place.\" The answer: {ans} After a wrong word, say, \"It made sense, didn't it? Only the letters could tell us.\" Now and then Toy reads it right, and your child has to notice that too. Then say, \"Yes, that is what it says.\"",
+   "watch": [
+    {
+     "see": "Points to the word and reads it right.",
+     "means": "Your child may be checking the letters against what they hear.",
+     "next": "Let your child be Toy, and you catch the mistake."
+    },
+    {
+     "see": "Says it is wrong, but cannot find where.",
+     "means": "Your child heard that something was off.",
+     "next": "Toy reads again, slowly, with a finger under each word."
+    },
+    {
+     "see": "Says it is right when Toy read a wrong word.",
+     "means": "The sentence did make sense, so the change is easy to miss.",
+     "next": "Say, \"Put your finger under this word. What are its letters?\""
+    },
+    {
+     "see": "Says it is wrong each time, even when Toy is right.",
+     "means": "Your child may be guessing, or likes to catch Toy.",
+     "next": "Ask, \"Which word? Show me.\""
+    },
+    {
+     "see": "Wants to read it alone.",
+     "means": "That is fine.",
+     "next": "Let Toy listen."
+    }
+   ],
+   "safety": "Make any slips too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "it says was, not is": "the paper says \"was\" where Toy said \"is\".",
+    "it says the, not a": "the paper says \"the\" where Toy said \"a\".",
+    "it says my, not a": "the paper says \"my\" where Toy said \"a\".",
+    "it says She, not He; he hides inside she": "the paper says \"She\" where Toy said \"He\". The word \"he\" hides inside \"she\".",
+    "it says to, not from": "the paper says \"to\" where Toy said \"from\"."
+   }
+  },
+  "same-page-another-day": {
+   "title": "Same page, another day",
+   "materials": "A sheet of paper folded into a little book, with these sentences: \"{text}\" Also crayons.",
+   "setup": "Spend a few minutes on three or four days. Tell your child any words they cannot sound out yet.",
+   "say": "On day one, read it together slowly and talk about it: \"{talk}\" Your child draws the picture. On the next days, your child reads it to you, to a toy or to someone else, with no clock. On the last day, ask for one sentence out of its place, and for this word on its own: \"{word}\".",
+   "watch": [
+    {
+     "see": "More words come at once than on day one.",
+     "means": "These words may be on the way to being known by sight.",
+     "next": "Look for one of them in another book."
+    },
+    {
+     "see": "Says it with eyes off the page.",
+     "means": "Your child may know it by heart, which is nice, and is not yet reading.",
+     "next": "Ask for the last sentence first, with a finger under the words."
+    },
+    {
+     "see": "Still sounds out the same words.",
+     "means": "Your child needs more meetings with them.",
+     "next": "Look at one of them closely, all its letters, then write it."
+    },
+    {
+     "see": "Reads fast and skips words.",
+     "means": "Speed is not the aim.",
+     "next": "Say, \"I like to hear every word. Read it to the toy, who has never heard it.\""
+    },
+    {
+     "see": "Does not want it again.",
+     "means": "This one has had enough use.",
+     "next": "Make a new little book about something your child likes."
+    }
+   ],
+   "safety": "Make any slips too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "what would you say to the dog?": "What would you say to the dog?",
+    "what will you do with the bug?": "What will you do with the bug?",
+    "what might the cat be thinking?": "What might the cat be thinking?",
+    "what would you get at the shop?": "What would you get at the shop?"
+   }
+  },
+  "sentence-from-slips": {
+   "title": "Sentences from slips",
+   "materials": "Paper slips with one word on each, in small letters (only I is always a capital): {slips}.",
+   "setup": "Mix the words face up and read them together first. Capital letters and periods do not matter today.",
+   "say": "\"Can you make a sentence out of some of these? You need not use them all.\" Your child lays it and reads it aloud, with a finger under each word. Then say, \"Now change one word, or swap two, so that it says something else.\" Some that work: {some}. Silly ones are fine if your child can read them.",
+   "watch": [
+    {
+     "see": "Lays one and reads what is there.",
+     "means": "Your child may know these words and what they do in a sentence.",
+     "next": "One of you closes your eyes while the other changes a word. Then ask, \"What is new?\""
+    },
+    {
+     "see": "Lays it in the wrong order and says it in the right one.",
+     "means": "Your child knows what it should say.",
+     "next": "Read it with a finger, just as it lies. Laugh, then fix it."
+    },
+    {
+     "see": "Lays words in a row without a sentence.",
+     "means": "Your child knows the words one by one.",
+     "next": "Say a short sentence and let your child find the words."
+    },
+    {
+     "see": "Needs a word that is not there.",
+     "means": "Your child has something to say.",
+     "next": "Write a new slip."
+    },
+    {
+     "see": "Mixes up two words.",
+     "means": "The two words may look alike.",
+     "next": "Put them side by side and ask, \"Where are they different?\""
+    }
+   ],
+   "safety": "Make the slips too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "words-across-the-room": {
+   "title": "Words across the room",
+   "materials": "Paper slips, two of each word: {words}. Write each one differently, such as thin, thick, in capital letters if your child knows them, or in another person's hand. You also need tape.",
+   "setup": "Use only words you have looked at together before. Tape each slip flat all around, on a clear floor, a small step apart. You can also lay them along a table, for a finger or a toy car to go along.",
+   "say": "\"This is the way to {place}. Each word lets you pass when you have read it.\" Your child goes from one to the next and reads each aloud, with all the time they need. On the way back, your child chooses the way. These are easy to mix up here: {twins}.",
+   "watch": [
+    {
+     "see": "Reads each one, whoever wrote it.",
+     "means": "Your child may know the letters of the word and not only its look.",
+     "next": "Use one of them in a note today."
+    },
+    {
+     "see": "Mixes up {twins}.",
+     "means": "The words share letters.",
+     "next": "Lay them side by side. {help}"
+    },
+    {
+     "see": "Knows it in one writing and not in another.",
+     "means": "A new look makes it new again.",
+     "next": "Find the same letters in both, one by one."
+    },
+    {
+     "see": "Rushes across and says any word.",
+     "means": "Moving is more fun just now.",
+     "next": "Let your child go across once for fun, then read just three."
+    },
+    {
+     "see": "Sounds one out.",
+     "means": "Sounding out is a good way to get past.",
+     "next": "Say, \"Yes,\" and go on."
+    }
+   ],
+   "safety": "Tape the slips flat, go in bare feet and do not run. Make the slips too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "start at the left: which letter is first?": "Ask, \"Start at the left. Which letter is first?\"",
+    "what stands in front of the letters h and e?": "Ask, \"What stands in front of the letters h and e?\"",
+    "say each letter from the left, then the word": "Say each letter from the left, then the word.",
+    "look at the letter in the middle": "Say, \"Look at the letter in the middle.\"",
+    "look at the first letter: small m has humps at the top, small w is open at the top": "Say, \"Look at the first letter. A small m has humps at the top, and a small w is open at the top.\""
+   }
+  }
+ }
+}

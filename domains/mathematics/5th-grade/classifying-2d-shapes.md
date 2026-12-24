@@ -31,12 +31,22 @@ status: validated
 Two-dimensional shapes can be classified into a hierarchy based on their properties: number of sides, angle types, side lengths, and parallelism. Polygons are closed figures with straight sides; they include triangles (3 sides), quadrilaterals (4), pentagons (5), hexagons (6), and so on. Within each category, shapes are further classified: quadrilaterals include parallelograms, rectangles, rhombuses, squares, and trapezoids. Understanding that categories nest (a square is a rectangle, which is a parallelogram, which is a quadrilateral) is a key logical insight. Classification develops precise mathematical reasoning and vocabulary.
 
 ## How It's Best Learned
-Sort shapes using Venn diagrams and hierarchical charts. Emphasize that classification is based on properties, not appearance. Use "always, sometimes, never" questions: "A rectangle is always/sometimes/never a square." Have students draw shapes that meet given property constraints. Compare regular polygons (all sides and angles equal) with irregular ones.
+1. Write the rules on paper slips. Every slip is about four-sided shapes. Parallelogram: two pairs of parallel sides. Rectangle: four right angles. Rhombus: four equal sides. Square: four right angles and four equal sides.
+2. Take a square of paper and check it against each rule, one at a time. It passes all four.
+3. Lay the slips as a family tree. Put quadrilateral on top and parallelogram below it. Then put rectangle and rhombus side by side, with square under both.
+4. Read each line upward, for example: every square is a rectangle. Then read it downward. Is every rectangle a square? Draw one that is not.
+5. Sort sentences into always, sometimes and never. For each sometimes, draw one shape that fits and one that does not.
+6. Try to draw a rectangle that is not a square, and then a square that is not a rhombus. One of these cannot be done. Why?
+
+Check yourself: which rule did you use? If your answer is how it looks, check again.
+
+If you are stuck, use only square and rectangle, and ask only one question: does it have four right angles?
 
 ## Common Misconceptions
-- Thinking that a square is not a rectangle (not understanding hierarchical classification).
-- Relying on visual appearance rather than properties (a rotated square looks like a "diamond" but is still a square).
-- Thinking regular and irregular versions of the same polygon are different types of shapes entirely.
+- You think a square is not a rectangle. It is: a rectangle needs four right angles, and a square has them. Many people get this wrong, including students training to be teachers.
+- You think it works both ways, so every rectangle is a square. Only rectangles with four equal sides are squares.
+- You think a square standing on its corner is a diamond and no longer a square. Turning changes no side and no angle. Diamond is an everyday word.
+- You think a hexagon must look like a honeycomb cell. Any closed shape with six straight sides is a hexagon. When all its sides and all its angles are equal, it is called regular.
 
 ## Questions
 
@@ -55,7 +65,7 @@ Sort shapes using Venn diagrams and hierarchical charts. Emphasize that classifi
   type: multiple-choice
   options:
     - "As a diamond — its orientation has changed its shape category"
-    - "Still as a square (and therefore also a rectangle and rhombus) — rotation does not change a shape's properties"
+    - "Still as a square, and so also a rectangle and a rhombus"
     - "As a rhombus only — the right angles are no longer visible when it's tilted"
     - "As an irregular quadrilateral — it no longer looks like a typical square"
   answer: 1
@@ -74,14 +84,14 @@ Sort shapes using Venn diagrams and hierarchical charts. Emphasize that classifi
 - question: "Explain what it means to say shape categories 'nest,' using squares and rectangles as a concrete example."
   type: short-answer
   answer: "Nesting means that narrower categories are completely contained within broader ones. Every square is a rectangle (because squares have four right angles, which is all a rectangle requires), and every rectangle is a parallelogram, and every parallelogram is a quadrilateral. A square is simultaneously all four. Any property true of all rectangles is also true of all squares — being a square is just being a more constrained rectangle."
-  explanation: "The nesting structure is not arbitrary — it reflects which properties imply which others. Having four right angles is the requirement for 'rectangle'; having four equal sides is an additional requirement for 'rhombus'; satisfying both simultaneously gives you a 'square.' This is why the Venn diagram / hierarchy approach is so useful: once you place a shape at the right level, you automatically inherit all properties from every broader category above it."
+  explanation: "The nesting structure is not arbitrary — it reflects which properties imply which others. Having four right angles is the requirement for 'rectangle'; having four equal sides is the requirement for 'rhombus'; satisfying both simultaneously gives you a 'square.' This is why the Venn diagram / hierarchy approach is so useful: once you place a shape at the right level, you automatically inherit all properties from every broader category above it."
 ```
 
 ## Explainer
 
 You already know how to classify angles (right, acute, obtuse) and recognize parallel and perpendicular lines. Shape classification applies those tools to build a **hierarchy** — a nested system of categories where each level adds a constraint. A shape belongs to a category not because it "looks like" a classic example, but because it has the required properties.
 
-Start with **polygons**: closed figures made entirely of straight sides. Polygons are named by side count — triangle (3), quadrilateral (4), pentagon (5), hexagon (6), and so on. Within the quadrilaterals, you can add constraints to get subcategories. A **parallelogram** has two pairs of parallel sides. A **rectangle** is a parallelogram with four right angles. A **rhombus** is a parallelogram with four equal sides. A **square** is a parallelogram with four right angles *and* four equal sides — making it both a rectangle and a rhombus simultaneously. A **trapezoid** has exactly one pair of parallel sides and does not fit inside the parallelogram branch.
+Start with **polygons**: closed figures made entirely of straight sides. Polygons are named by side count — triangle (3), quadrilateral (4), pentagon (5), hexagon (6), and so on. Within the quadrilaterals, you can add constraints to get subcategories. A **parallelogram** has two pairs of parallel sides. A **rectangle** is a parallelogram with four right angles. A **rhombus** is a parallelogram with four equal sides. A **square** is a parallelogram with four right angles *and* four equal sides — making it both a rectangle and a rhombus simultaneously. A **trapezoid** has a pair of parallel sides. Books differ: some say exactly one pair, and then no parallelogram is a trapezoid. Others say at least one pair, and then every parallelogram is one. Use the definition in your own book.
 
 The crucial insight is that these categories **nest**: every square is a rectangle (it has four right angles), every rectangle is a parallelogram (it has two pairs of parallel sides), every parallelogram is a quadrilateral (it has four sides). This means a true statement about all parallelograms is automatically true about all rectangles and all squares. The hierarchy is not arbitrary — it reflects which properties imply which other properties.
 

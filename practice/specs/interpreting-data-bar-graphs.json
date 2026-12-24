@@ -1,0 +1,525 @@
+{
+ "topic": "interpreting-data-bar-graphs",
+ "understand": {
+  "scale": "find out first what one step at the side is worth",
+  "base": "bars can be compared by eye only when the side starts at 0 with even steps",
+  "says": "some sentences are shown by the graph, some are shown to be wrong, about others it says nothing",
+  "next": "a next bar can be guessed only when there is a reason for a pattern"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads and compares bars with steps of 5, 10, 20 and 50"
+  },
+  "judge": {
+   "claim": "recognize",
+   "does": "tells what a graph shows, what it shows to be wrong, and what it leaves open"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "explains how a cut-off axis misleads"
+  },
+  "guess": {
+   "claim": "transfer",
+   "does": "decides whether the next bar can be guessed"
+  },
+  "story": {
+   "claim": "explain",
+   "does": "matches a story to bars that have no names"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts lines, not what they are worth",
+   "suggests": "may take each line for 1",
+   "next": "say what the first line above 0 is worth, then count up by that"
+  },
+  "one-line-off": {
+   "looks": "one line too high or too low",
+   "suggests": "may slip while going across from the top of the bar",
+   "next": "lay a ruler from the top of the bar to the numbers"
+  },
+  "adds-instead": {
+   "looks": "adds when asked how many more",
+   "suggests": "may follow the word more",
+   "next": "ask: how far is it from the top of one bar to the top of the other?"
+  },
+  "reads-one-bar": {
+   "looks": "gives the taller bar",
+   "suggests": "may stop after the first number",
+   "next": "ask: and the other one?"
+  },
+  "takes-unknown-for-false": {
+   "looks": "calls it false though the graph says nothing about it",
+   "suggests": "may think that what is not shown is wrong",
+   "next": "ask: which bar would prove it wrong?"
+  },
+  "reads-more-into-it": {
+   "looks": "calls it true because it sounds likely",
+   "suggests": "may use what they know or like, not the bars",
+   "next": "ask: which bar shows that?"
+  },
+  "compares-wrongly": {
+   "looks": "takes a true sentence for false, or the other way round",
+   "suggests": "may slip in the sum",
+   "next": "write down the numbers and work it out"
+  },
+  "does-not-work-it-out": {
+   "looks": "says that the graph does not tell, though it can be worked out",
+   "suggests": "may expect to find the answer printed",
+   "next": "ask: could you find out with a sum?"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may lose track of which bar is asked for",
+   "next": "put a finger on the name first, then go from there to the end of the bar"
+  }
+ },
+ "tasks": [
+  {
+   "id": "bars-with-large-steps",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "ants",
+     "bees",
+     "wasps",
+     "moths",
+     "flies",
+     "snails"
+    ],
+    "scale": [
+     5,
+     10,
+     20,
+     50
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "shown-wrong-or-open",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "graph-says",
+    "groups": {
+     "true": "true",
+     "false": "false",
+     "open": "the graph does not tell"
+    },
+    "items": [
+     {
+      "t": "Red 40, blue 25. Red has 15 more.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Cats 30, dogs 60. Dogs have twice as many.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Mon 20, Tue 35, Wed 20. Two days are the same.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Tea 45, milk 55. Together that is 100.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Bus 70, car 90. Fewer than 100 chose cars.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A 15, B 30, C 10. B beats A and C together.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Pens 80, pencils 50. Pencils have 30 fewer.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Sun 12, rain 18. More than half were rainy.",
+      "g": "true",
+      "e": {
+       "false": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Red 40, blue 25. Blue has 15 more.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Cats 30, dogs 45. Dogs have twice as many.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Tea 45, milk 35. Together that is 90.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "A 15, B 30, C 20. B beats A and C together.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Bus 70, car 90. Cars have 10 more.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Mon 20, Tue 35, Wed 25. Two days are the same.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Pens 80, pencils 50. More than half chose pencils.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Sun 12, rain 18. Six more days were sunny.",
+      "g": "false",
+      "e": {
+       "true": "compares-wrongly",
+       "open": "does-not-work-it-out"
+      }
+     },
+     {
+      "t": "Red 40, blue 25. Red is the nicer color.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      }
+     },
+     {
+      "t": "Cats 30, dogs 45. Dogs will win next year.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      }
+     },
+     {
+      "t": "Tea 45, milk 35. Tea is better for you.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      }
+     },
+     {
+      "t": "Bus 70, car 90. The bus costs too much.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      }
+     },
+     {
+      "t": "City A 15, city B 30. City C has 45.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      },
+      "w": "no-bar"
+     },
+     {
+      "t": "Pens 80, pencils 50. Pens write better.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      }
+     },
+     {
+      "t": "Mon 20, Tue 35. The shop was open longer on Tuesday.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      }
+     },
+     {
+      "t": "Sun 12, rain 18. People stayed at home.",
+      "g": "open",
+      "e": {
+       "false": "takes-unknown-for-false",
+       "true": "reads-more-into-it"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-side-does-not-start-at-zero",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "shop A 48, shop B 56",
+      "s": 40,
+      "k": 4,
+      "t": "twice",
+      "d": 8
+     },
+     {
+      "n": "team A 95, team B 105",
+      "s": 90,
+      "k": 5,
+      "t": "three times",
+      "d": 10
+     },
+     {
+      "n": "first week 62, second week 64",
+      "s": 60,
+      "k": 1,
+      "t": "twice",
+      "d": 2
+     },
+     {
+      "n": "town A 210, town B 240",
+      "s": 200,
+      "k": 10,
+      "t": "four times",
+      "d": 30
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw two bars: {n} | the numbers at the side begin at {s}, not at 0, and go up in steps of {k}",
+   "ask": "ask at once: how many times as high does the second bar look? | then: what do the numbers say? why does it look so different? | your child draws it again with a side that starts at 0 | answer: it looks {t} as high, but it is only {d} more | then: who might like the first graph better? why?",
+   "watch": [
+    {
+     "see": "says that the bottom part is cut off",
+     "means": "may know what to check before comparing bars",
+     "next": "look for such a graph in an ad or in the news together"
+    },
+    {
+     "see": "trusts the picture",
+     "means": "that is what the cut does to nearly everyone",
+     "next": "ask: how much of each bar is missing below the paper?"
+    },
+    {
+     "see": "says that the first graph lies",
+     "means": "the numbers on it are right; the look misleads",
+     "next": "ask: what is true on it? what would you write beside it as a warning?"
+    },
+    {
+     "see": "says that the second graph is boring, the bars look alike",
+     "means": "that is just what the numbers say",
+     "next": "ask: when is a small difference worth showing? how could one show it honestly?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-you-guess-the-next-bar",
+   "can": "guess",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "trees in city A 20, city B 40, city C 60",
+      "q": "The next bar is city D:",
+      "a": "nobody can say; cities do not follow one another, and the steps are chance"
+     },
+     {
+      "b": "height of a bean plant: week one 4 inches, week two 8, week three 12",
+      "q": "The next bar is week four:",
+      "a": "a careful guess is about 16, since plants grow bit by bit; it could stop or break, so it is not sure"
+     },
+     {
+      "b": "votes for red 5, blue 10, green 15",
+      "q": "The next bar is yellow:",
+      "a": "nobody can say; the colors could stand in any order"
+     },
+     {
+      "b": "hours of daylight in a northern town: January 9, February 10, March 12",
+      "q": "The next bar is April:",
+      "a": "more than 12, since days get longer until June; about 13 is a good guess"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw the bars: {b}",
+   "ask": "ask: {q} can you say how high it will be? how sure are you? why? | answer: {a}",
+   "watch": [
+    {
+     "see": "asks whether there is a reason for the pattern",
+     "means": "may see that a pattern in the picture is not enough",
+     "next": "ask: what else would you need to know?"
+    },
+    {
+     "see": "goes on with the steps, whatever the bars are about",
+     "means": "may think that every graph has a pattern to be found",
+     "next": "change places: swap the first two bars; is it still a graph? what about the pattern now?"
+    },
+    {
+     "see": "says: it is not on the graph, so nobody can know",
+     "means": "safe, but sometimes a good guess is possible",
+     "next": "ask: would you be surprised by 1000?"
+    },
+    {
+     "see": "gives a rough guess and says so",
+     "means": "a good way to talk about what comes next",
+     "next": "ask: between which two numbers do you expect it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-bar-is-which",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "10, 40, 20, 30",
+      "c": "oak has half as many as elm; birch has the fewest; the rest is pine",
+      "a": "birch 10, elm 40, oak 20, pine 30"
+     },
+     {
+      "b": "35, 15, 5, 20",
+      "c": "the bus has as many as bicycle and walking together; walking has 10 more than the train; the train has the fewest",
+      "a": "bus 35, walking 15, train 5, bicycle 20"
+     },
+     {
+      "b": "25, 30, 10, 5",
+      "c": "tea has three times as many as milk; milk has fewer than juice, but more than water",
+      "a": "juice 25, tea 30, milk 10, water 5"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw four bars without names, with a side from 0 to 40 in steps of 10: {b} | give the clues one at a time: {c}",
+   "ask": "ask: which bar is which? which clue helped most? | answer: {a} | then your child draws four bars and makes up clues for you",
+   "watch": [
+    {
+     "see": "uses each clue to rule something out",
+     "means": "may reason from the heights and not only read them",
+     "next": "ask: could you do without one of the clues?"
+    },
+    {
+     "see": "guesses after the first clue",
+     "means": "more than one bar may still fit",
+     "next": "ask: which bars could it still be?"
+    },
+    {
+     "see": "works out sums or halves with the numbers",
+     "means": "right",
+     "next": "ask: could you have seen that without the numbers, by the heights alone?"
+    },
+    {
+     "see": "own clues fit two bars",
+     "means": "happens to everyone who makes puzzles",
+     "next": "solve it aloud, so that your child hears where it gets stuck"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "single steps, how to build a bar graph": "bar-graphs-simple-data",
+  "word problems with two steps": "data-analysis-word-problems-3rd"
+ },
+ "sources": [
+  "https://fpce.uc.pt/iase-web/documents/papers/icots3/BOOK1/A2-5.pdf",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/"
+ ],
+ "lines": {
+  "graph-says": "The first part tells what the bars show. What about the last sentence?",
+  "graph-says.true": "the numbers show it: read, compare or add, and it comes out right",
+  "graph-says.false": "the numbers show that it is wrong: read, compare or add, and it comes out differently",
+  "graph-says.open": "the bars tell how many; they do not tell why, what is better, or what comes next",
+  "graph-says.no-bar": "there is no bar for city C; nothing says that the cities go up by the same step"
+ }
+}

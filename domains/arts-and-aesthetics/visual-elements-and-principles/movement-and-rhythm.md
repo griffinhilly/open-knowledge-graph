@@ -28,57 +28,76 @@ status: validated
 Movement, as a design principle, refers to the path the viewer's eye travels through a composition. Artists create movement through directional lines, a sequence of related shapes, value gradients, and gestural marks. Rhythm is the visual equivalent of musical rhythm: a regular or varied repetition of elements that creates a sense of pulse and flow. Regular rhythm repeats elements at even intervals (predictable, stable); irregular rhythm varies the intervals (dynamic, lively); alternating rhythm repeats two or more elements in sequence.
 
 ## How It's Best Learned
-Trace the eye path on a printed reproduction of a master painting with a pencil. Compare your traced path to the artist's known compositional intentions. Then design a simple abstract composition with a deliberate, controlled eye path.
+1. Start with rhythm. Lay eight spoons with even gaps and clap them. The gaps are silence.
+2. Now let two things take turns. Then change the gaps. Clap both and name them: regular, alternating, irregular.
+3. Look at a picture for ten slow breaths. Show with a finger where your eye went. Ask two others and compare.
+4. Expect the same places in different orders. Studies find that too.
+5. Make a picture in which nothing moves, and lead an eye through it with steps in size, color or direction.
+6. Test it on somebody who has not seen it. Change one thing and test again.
+
+If you are stuck, use one strong dark shape as a goal and three smaller ones on the way to it.
+
+Trace or mark only on a printed copy. Never draw or lean on a real artwork or a library book.
 
 ## Common Misconceptions
-- Movement means depicting motion (running figures, blurry strokes) — compositional movement is about eye-path, not physical motion.
-- Rhythm always requires identical repeated elements — rhythm can be achieved through similar-but-varied shapes with consistent spacing.
+- Movement means things that move. A picture of stones can lead your eye. A picture of runners can do so too, but their running is another question.
+- Everybody's eye takes the way the artist planned. People look at many of the same places, but not in the same order.
+- Rhythm needs things that are all alike. They can be alike in one way and differ in another.
+- The gaps do not count. They are half of the rhythm, so clap it.
 
 ## Questions
 
 ```yaml
-- question: "An artist wants to create 'movement' in a still-life painting of fruit sitting motionless on a table. Which approach best demonstrates the design principle of movement?"
+- question: "A painting shows fruit that lies still on a table. How can it have \"movement\" in the art sense?"
   type: multiple-choice
   options:
-    - "Painting the fruit with blurry edges to suggest shaking or vibration"
-    - "Depicting the fruit mid-fall off the table"
-    - "Arranging shapes, values, and lines so the viewer's eye travels from one fruit to the next in a deliberate path"
-    - "Adding motion lines radiating outward from each piece of fruit"
+    - "The fruit has blurry edges, as if it shakes."
+    - "One apple is falling off the table."
+    - "The shapes lead your eye from one fruit to the next."
+    - "Small motion lines are drawn around each fruit."
   answer: 2
-  explanation: "Design movement is about engineering the viewer's eye path through the composition — not about depicting physically moving subjects. A still-life can have strong movement if shapes, values, and directional lines guide the eye deliberately from one area to another. Options A and B confuse compositional movement with depicted physical motion, which is the most common misconception."
+  explanation: "In art, movement is the path of your eye. Nothing in the picture has to move. Shaking, falling and motion lines show things that move, which is something else."
 
-- question: "What distinguishes regular rhythm from irregular rhythm in a visual composition?"
+- question: "What makes a rhythm regular and not irregular?"
   type: multiple-choice
   options:
-    - "Regular rhythm uses only one color; irregular rhythm uses many colors"
-    - "Regular rhythm repeats elements at equal intervals, creating a steady pulse; irregular rhythm varies the intervals or elements, creating dynamic energy"
-    - "Regular rhythm depicts physically repeating subjects; irregular rhythm depicts random subjects"
-    - "Regular rhythm requires the exact same element each time; irregular allows any variation whatsoever"
+    - "It has only one color."
+    - "The same thing comes back with equal gaps."
+    - "It shows things that move, such as wheels."
+    - "It has many small things in it."
   answer: 1
-  explanation: "The distinction is about interval and consistency. Regular rhythm (like fence posts or columns) creates a predictable, stable pulse through equal spacing. Irregular rhythm varies the spacing and/or elements, producing a livelier, more unpredictable energy. Neither type requires depicting motion — both are created through arrangement of visual elements."
+  explanation: "A regular rhythm has the same thing with equal gaps, like fence posts. In an irregular one the gaps or the things change, like trees in a wood. Color, number and moving things do not decide it."
 
-- question: "In visual art and design, 'movement' refers primarily to the depiction of physically moving subjects, such as running figures or blurred brushstrokes."
+- question: "In art, \"movement\" always means that the picture shows something moving, such as a runner."
   type: true-false
   answer: false
-  explanation: "This is the central misconception. Compositional movement is about the path the viewer's eye travels through a work — a purely perceptual phenomenon engineered by the arrangement of lines, shapes, values, and colors. A painting of motionless objects can have powerful movement; a painting of sprinting figures can feel static if the composition gives the eye nowhere to go."
+  explanation: "The word also means the path your eye takes through the picture. A picture of stones can have it. A picture of runners can have both."
 
-- question: "Visual rhythm can be created through similar-but-varied elements placed at uneven intervals, and does not require identical repetition."
+- question: "A row can have rhythm even if its pieces are not all alike and its gaps are not all equal."
   type: true-false
   answer: true
-  explanation: "Rhythm requires repetition, but not uniformity. A series of shapes that share a family resemblance — similar color, similar weight — but vary in size or spacing still creates rhythm. Irregular rhythm is a recognized category that deliberately varies elements and intervals to create a dynamic rather than mechanical pulse."
+  explanation: "Something must come back, such as one color or one kind of shape. The pieces may differ in size and the gaps may change. That is called irregular rhythm."
 
-- question: "Explain how rhythm and movement work together in a composition, and what happens if you have directional movement but no rhythm to sustain it."
+- question: "How can things that come back help to lead your eye through a picture?"
   type: short-answer
-  answer: "Movement (directional pull from lines, shapes, and values) initiates the eye's journey through a composition. Rhythm provides a series of visual landing points — repeated elements that carry the eye forward step by step. Without rhythm, a strong directional element like a diagonal line launches the eye in a direction but gives it nothing to land on, so the eye stalls or wanders rather than traveling the full intended path."
-  explanation: "Think of movement as pointing an arrow and rhythm as placing stepping stones. The arrow tells the eye which way to go; the stones give it places to travel through. Together they create a sustained, purposeful visual experience. A composition can fail with strong movement but weak rhythm — the eye enters, moves briefly, then loses direction."
+  answer: "They give the eye places to go on to, one after the other, like stepping stones. A line or a row can show which way."
+  explanation: "One arrow says which way to go. A row of stones gives the eye something to land on. It does not work the same way for everybody, so test it on people."
 ```
 
 ## Explainer
 
-From your study of line in art, you know that lines carry inherent directional energy — a diagonal line implies motion, a horizontal line implies rest. From emphasis and focal point, you know how to create areas that attract the viewer's attention. **Movement and rhythm** connect these ideas into a temporal experience: they determine the *path* and *pace* at which the viewer's eye travels through your composition.
+In music, rhythm is made of sounds and silences. In a picture, it is made of things and gaps. In both, something comes back again and again.
 
-**Movement** is not about depicting things that are physically moving. It is about engineering a visual journey. Every element in a composition creates a directional pull — lines point somewhere, shapes aim in a direction, value gradients draw the eye from light to dark or dark to light. When these pulls are arranged deliberately, they form a **visual path**: the eye enters the composition at one point (usually the area of highest contrast or most prominent element), travels along implied lines and connected shapes, and arrives at a destination. A well-designed visual path ensures the viewer sees the composition in the order you intended, experiencing the narrative or emotional arc you built into the arrangement.
+In a **regular rhythm** you get the same thing every time, and all the gaps are equal. Think of fence posts that are all alike and equally far apart.
 
-**Rhythm** is the engine that sustains movement. Just as musical rhythm is created by the repetition of beats at intervals, visual rhythm is created by the repetition of elements — shapes, colors, marks, or spaces — at intervals across the composition. **Regular rhythm** repeats elements at equal intervals, creating a steady, predictable pulse that feels stable and orderly (think of the columns of a Greek temple or evenly spaced fence posts). **Irregular rhythm** varies the intervals or the elements themselves, creating a more dynamic, unpredictable energy (think of a Jackson Pollock painting or a rocky coastline). **Alternating rhythm** cycles between two or more distinct elements (ABABAB), creating a more complex pattern that the eye follows with anticipation.
+In an **alternating rhythm** two or more things take turns, always in the same order, with equal gaps. A string of beads can go red, blue, red, blue. Three things can take turns too: circle, square, triangle, circle, square, triangle.
 
-The practical connection between movement and rhythm is that rhythm *sustains* the movement that directional elements *initiate*. A strong diagonal line might launch the eye into the composition, but without rhythmic elements to carry it forward — a sequence of progressively smaller shapes, a chain of similar colors stepping across the surface — the eye will stall or wander randomly. Think of the difference between a single arrow pointing right and a series of stepping stones leading across a stream. The arrow gives direction; the stones give the eye something to land on at each step. The most engaging compositions combine clear directional movement with varied rhythm, creating a visual experience that feels both purposeful and alive.
+In an **irregular rhythm** the gaps are not equal, or the things change. Trees in a wood are like this, and so are pebbles on a beach. To find out which rhythm you have, look at the gaps first, then at the things.
+
+**Movement** is another word with a special meaning in art. It is the path your eye takes through a picture. Lines, edges, shapes and colors can lead your eye.
+
+Picture a drawing where a row of stones gets smaller toward a hut. Nothing moves, but many eyes go along the stones. You can lead an eye with steps in size. You can also use one strong color among gray, or long pieces that point the same way.
+
+Rhythm and movement help each other. Things that come back, one after the other, give the eye places to go on to.
+
+An artist can invite your eye, but cannot steer it. Researchers followed the eyes of people who looked at paintings of landscapes. People mostly looked at the places the artist meant them to see. They did not always look at them in the order the artist meant.

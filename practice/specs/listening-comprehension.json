@@ -1,0 +1,487 @@
+{
+ "topic": "listening-comprehension",
+ "understand": {
+  "meaning": "listening = building a picture of what is said, not only hearing the words",
+  "this-story": "the answer comes from this story, not from what usually happens",
+  "between": "some things are not said, but clues let a listener work them out",
+  "order": "the order things are told is not always the order they happen"
+ },
+ "can": {
+  "do": {
+   "claim": "produce",
+   "does": "does what was asked, though everyday sense cannot supply it"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives a reason that only this story could give"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "acts out before and after in the order things happen"
+  },
+  "clues": {
+   "claim": "explain",
+   "does": "works out something the story did not say, points to the clue"
+  },
+  "facts": {
+   "claim": "recognize",
+   "does": "hears a tiny story, picks the thing it was about"
+  }
+ },
+ "errors": {
+  "habit-answer": {
+   "looks": "picks what is usual, such as a spoon for eating soup, though the story said something else",
+   "suggests": "may be answering from everyday life, not from this story",
+   "next": "tell a silly story about your child's own things; ask what was strange in it"
+  },
+  "other-in-story": {
+   "looks": "picks something that was in the story, but in another part",
+   "suggests": "may have kept the words and mixed up what each thing did",
+   "next": "act the story out with real things, one sentence at a time"
+  }
+ },
+ "lines": {
+  "soup": "Bear had some soup. His cup was on the floor. He ate the soup with a shell. What did Bear eat his soup with?",
+  "soup.why": "in this story Bear used a shell, though people often use a spoon",
+  "rain": "Cow walked home in the rain. She held a big leaf over her head. A snail was sitting on it. What did Cow hold over her head?",
+  "rain.why": "in this story it was a leaf; the snail only sat on it",
+  "pond": "Frog wanted to cross the pond. He sat in a hat, and he paddled with a spoon. What did Frog sit in?",
+  "pond.why": "in this story Frog sat in a hat; the spoon was for paddling",
+  "nap": "Cat was tired. A dog was asleep in her bed. So Cat went to sleep in a drum. Where did Cat sleep?",
+  "nap.why": "the dog was in the bed, so Cat slept in the drum",
+  "egg": "A bird laid an egg in a shoe. The shoe was under a chair. What was the egg in?",
+  "egg.why": "in this story the egg was in the shoe; the chair was above it",
+  "race": "Cow and Snail had a race. Cow lay down for a nap. A bird watched. Snail got there first. Who won the race?",
+  "race.why": "Cow took a nap, so Snail got there first",
+  "lunch": "Bee was hungry. She sat down on a cup. She ate a bit of banana. What did Bee eat?",
+  "lunch.why": "in this story Bee ate banana; she only sat on the cup",
+  "new-house": "Snail wanted a new house. She looked in a shoe. It was too big. She moved into a cup. What did Snail move into?",
+  "new-house.why": "In this story Snail moved into a cup. The shoe was too big.",
+  "loud-noise": "Dog wanted to make a loud noise. He put on a hat. He banged on a chair. What did Dog bang on?",
+  "loud-noise.why": "In this story Dog banged on a chair. People often bang on a drum.",
+  "snack": "Snail was hungry. She climbed over a shoe. She ate a flower. What did Snail eat?",
+  "snack.why": "In this story Snail ate a flower. She only climbed over the shoe.",
+  "bird-nap": "Bird was tired. She took off her hat. She went to sleep in a bed. Where did Bird sleep?",
+  "bird-nap.why": "In this story Bird slept in a bed. She took off her hat first.",
+  "who-flew": "Bird sat down to rest. Cow flew up over a tree. Snail watched. Who flew?",
+  "who-flew.why": "In this story Cow flew. Bird was resting, and Snail only watched.",
+  "open-box": "Bear wanted to open a box. He put down his banana. He opened the box with a spoon. What did Bear open the box with?",
+  "open-box.why": "In this story Bear used a spoon. He put the banana down first."
+ },
+ "tasks": [
+  {
+   "id": "odd-orders",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "a spoon, a shoe and a pillow",
+      "say": "Put the spoon in the shoe, then sit on the pillow.",
+      "n": "two"
+     },
+     {
+      "need": "a sock, a book and an empty cup",
+      "say": "Put the sock on the book, then turn the cup upside down.",
+      "n": "two"
+     },
+     {
+      "need": "a hat, a box and a spoon",
+      "say": "Put the hat in the box, then tap the floor with the spoon, then touch your nose.",
+      "n": "three"
+     },
+     {
+      "need": "a shoe, a towel and a book",
+      "say": "Put the shoe on the towel, then open the book, then clap once.",
+      "n": "three"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "{need} within reach of child | tell child: this is a silly game, listen to the very end | adult keeps hands and eyes still",
+   "ask": "say it once, in your usual voice: {say} | {n} things to do | then wait",
+   "watch": [
+    {
+     "see": "does all of it, in that order",
+     "means": "may be holding the whole message in mind",
+     "next": "your child gives you a silly order"
+    },
+    {
+     "see": "does only the last part",
+     "means": "may have kept the last thing heard | common with long messages",
+     "next": "leave out one part, build up again"
+    },
+    {
+     "see": "uses the right things, puts one in another place",
+     "means": "may have kept the things and lost the small words, such as in and on",
+     "next": "one part only; do it slowly together, say the small word clearly"
+    },
+    {
+     "see": "starts before you finish",
+     "means": "may be keen, not lost",
+     "next": "say: wait for go; say go at the end"
+    },
+    {
+     "see": "asks you to say it again",
+     "means": "good listening: knows a part is missing",
+     "next": "say it again just the same"
+    }
+   ],
+   "safety": "cup plastic and empty | nothing small enough to swallow"
+  },
+  {
+   "id": "not-the-usual-reason",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Ben took an umbrella to the apple trees. The sun was shining. He opened the umbrella, turned it upside down and filled it with apples.",
+      "q": "Why did Ben take the umbrella?",
+      "a": "to carry the apples",
+      "habit": "it was raining"
+     },
+     {
+      "story": "Mia wore her rain boots at breakfast. It was dry outside. A mouse was asleep in her slippers, and Mia did not want to wake it.",
+      "q": "Why did Mia wear her boots?",
+      "a": "a mouse was asleep in her slippers",
+      "habit": "there were puddles"
+     },
+     {
+      "story": "Grandpa went to sleep in the empty bathtub. He was clean and dry. The cat was in his bed, with five new kittens.",
+      "q": "Why did Grandpa sleep in the bathtub?",
+      "a": "the cat and her kittens were in his bed",
+      "habit": "he wanted a wash"
+     },
+     {
+      "story": "Omar ran down the street. He was not late. A goat had his hat and was running away with it.",
+      "q": "Why did Omar run?",
+      "a": "to get his hat back from the goat",
+      "habit": "he was late"
+     }
+    ]
+   },
+   "materials": "none | if child has few words: toys or cups to act it out",
+   "setup": "sit close | tell it once, slowly, without leaning on the reason: {story}",
+   "ask": "ask: {q} | wait about ten seconds | then: how do you know? | answer: {a}",
+   "watch": [
+    {
+     "see": "gives the reason from the story",
+     "means": "may be using what this story said",
+     "next": "ask what might happen next; anything that fits the story is good"
+    },
+    {
+     "see": "gives the usual reason, such as: {habit}",
+     "means": "may be answering from everyday life, not the story | common",
+     "next": "say: that is often why; listen for what this story says; then tell it again"
+    },
+    {
+     "see": "tells another part of the story",
+     "means": "may remember it, and not have joined the two parts",
+     "next": "tell only the last two sentences, ask again"
+    },
+    {
+     "see": "shows it with hands or toys, few words",
+     "means": "may have understood | words are a separate skill",
+     "next": "say the reason aloud for them while they show it"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there; another day, adult does one turn first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-happens-first",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Before Toy jumps, Toy turns around.",
+      "order": "turns around, then jumps",
+      "heard": "jumps, then turns around"
+     },
+     {
+      "line": "Toy claps after Toy sits down.",
+      "order": "sits down, then claps",
+      "heard": "claps, then sits down"
+     },
+     {
+      "line": "Before Toy waves, Toy lies down.",
+      "order": "lies down, then waves",
+      "heard": "waves, then lies down"
+     },
+     {
+      "line": "Toy hops after Toy bows.",
+      "order": "bows, then hops",
+      "heard": "hops, then bows"
+     }
+    ]
+   },
+   "materials": "a soft toy, called Toy here",
+   "setup": "start with an easy one, told in order: First Toy waves, then Toy sits | do it together | after that, mix easy ones in with the hard one, so that turning it round every time does not work",
+   "ask": "say once: {line} | ask child to make Toy do it | answer: Toy {order}",
+   "watch": [
+    {
+     "see": "makes Toy do it in the right order",
+     "means": "may be using the words before and after",
+     "next": "let your child tell Toy, or you, what to do with before or after"
+    },
+    {
+     "see": "does it in the order heard: Toy {heard}",
+     "means": "may take the first thing heard as the first thing done | very common",
+     "next": "say: which one has to be done already? then say it again with first and then"
+    },
+    {
+     "see": "does only one of the two",
+     "means": "may be a lot to hold in mind",
+     "next": "do the two moves by name first, then say the whole line"
+    },
+    {
+     "see": "does both at once, or plays on with Toy",
+     "means": "may have caught the moves, not the order word",
+     "next": "one easy one told in order, then stop"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "it-did-not-say",
+   "can": "clues",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Nan shook the drops off her hat. She left her boots by the door and put her wet umbrella in the bathtub.",
+      "q": "What was it like outside?",
+      "a": "it was raining",
+      "clues": "drops on the hat, a wet umbrella"
+     },
+     {
+      "story": "Leo stood behind the door. He held his breath and tried not to laugh. Somebody called: ready or not, here I come!",
+      "q": "What was Leo playing?",
+      "a": "hide-and-seek",
+      "clues": "behind the door, keeping quiet, the call"
+     },
+     {
+      "story": "Ada stood on her toes and stretched. Her fingers just touched the shelf. The book was above that. She went to get Dad.",
+      "q": "Why did Ada get Dad?",
+      "a": "she could not reach the book",
+      "clues": "on her toes, fingers only at the shelf, the book higher up"
+     },
+     {
+      "story": "The lights went down. Everybody stopped talking. The curtain opened, and a man in a lion suit roared.",
+      "q": "Where was this?",
+      "a": "at a show or a theater",
+      "clues": "the lights, the curtain, the lion suit"
+     }
+    ]
+   },
+   "materials": "none | good for a walk or a wait",
+   "setup": "say: this story leaves something out; see if you can work it out | tell it slowly: {story}",
+   "ask": "ask: {q} | then: which words told you? | about right: {a} | clues: {clues} | another answer is fine if it fits all the clues",
+   "watch": [
+    {
+     "see": "works it out, tells a clue",
+     "means": "may be joining the clues",
+     "next": "your child gives you clues for something you have to work out"
+    },
+    {
+     "see": "works it out, cannot say how",
+     "means": "knowing often comes before explaining",
+     "next": "say: I heard one clue; tell it, ask for another"
+    },
+    {
+     "see": "says only words from the story",
+     "means": "heard it well | may not yet go past what was said",
+     "next": "say: if you saw that, what would you think?"
+    },
+    {
+     "see": "gives an answer that does not fit",
+     "means": "may be using one clue only",
+     "next": "say the story again; stop after each clue: does it still fit?"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there; another day, adult does one turn first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tiny-stories",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "params": {
+    "sets": [
+     {
+      "id": "soup",
+      "yes": [
+       "shell"
+      ],
+      "no": {
+       "spoon": "habit-answer",
+       "cup": "other-in-story"
+      }
+     },
+     {
+      "id": "rain",
+      "yes": [
+       "leaf"
+      ],
+      "no": {
+       "umbrella": "habit-answer",
+       "snail": "other-in-story"
+      }
+     },
+     {
+      "id": "pond",
+      "yes": [
+       "hat"
+      ],
+      "no": {
+       "leaf": "habit-answer",
+       "spoon": "other-in-story"
+      }
+     },
+     {
+      "id": "nap",
+      "yes": [
+       "drum"
+      ],
+      "no": {
+       "bed": "habit-answer",
+       "dog": "other-in-story"
+      }
+     },
+     {
+      "id": "egg",
+      "yes": [
+       "shoe"
+      ],
+      "no": {
+       "tree": "habit-answer",
+       "chair": "other-in-story"
+      }
+     },
+     {
+      "id": "race",
+      "yes": [
+       "snail"
+      ],
+      "no": {
+       "cow": "habit-answer",
+       "bird": "other-in-story"
+      }
+     },
+     {
+      "id": "lunch",
+      "yes": [
+       "banana"
+      ],
+      "no": {
+       "flower": "habit-answer",
+       "cup": "other-in-story"
+      }
+     },
+     {
+      "id": "new-house",
+      "yes": [
+       "cup"
+      ],
+      "no": {
+       "shell": "habit-answer",
+       "shoe": "other-in-story"
+      }
+     },
+     {
+      "id": "loud-noise",
+      "yes": [
+       "chair"
+      ],
+      "no": {
+       "drum": "habit-answer",
+       "hat": "other-in-story"
+      }
+     },
+     {
+      "id": "snack",
+      "yes": [
+       "flower"
+      ],
+      "no": {
+       "leaf": "habit-answer",
+       "shoe": "other-in-story"
+      }
+     },
+     {
+      "id": "bird-nap",
+      "yes": [
+       "bed"
+      ],
+      "no": {
+       "tree": "habit-answer",
+       "hat": "other-in-story"
+      }
+     },
+     {
+      "id": "who-flew",
+      "yes": [
+       "cow"
+      ],
+      "no": {
+       "bird": "habit-answer",
+       "snail": "other-in-story"
+      }
+     },
+     {
+      "id": "open-box",
+      "yes": [
+       "spoon"
+      ],
+      "no": {
+       "key": "habit-answer",
+       "banana": "other-in-story"
+      }
+     }
+    ]
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "a mark for a guess about what comes next": "many right answers",
+  "making up questions about a story, telling what was told from what was not": "asking-questions-about-stories",
+  "telling a whole story back": "retelling-a-story",
+  "position words one by one": "positional-words",
+  "questions anyone could answer without hearing the story": "they test everyday knowledge, not listening"
+ }
+}

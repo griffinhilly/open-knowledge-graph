@@ -1,0 +1,338 @@
+{
+ "topic": "sound-stories",
+ "understand": {
+  "what": "a sound story tells something with sounds, with few words or none",
+  "code": "a sound can stand for anything, if those who play agree on it | it need not sound like the real thing",
+  "many": "two listeners can hear two different stories in the same sounds; both are fine",
+  "order": "the order of the sounds helps to tell what happened"
+ },
+ "can": {
+  "code": {
+   "claim": "recognize",
+   "does": "knows which toy a sound stands for, once agreed"
+  },
+  "listen": {
+   "claim": "produce",
+   "does": "tells what the sounds might be about"
+  },
+  "stand": {
+   "claim": "transfer",
+   "does": "lets one sound be different things in different stories"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a short story out of sounds"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "tells a new story when the same sounds come in another order"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "this-sound-means-bear",
+   "can": "code",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a bear",
+      "sa": "slow, heavy pats on the box",
+      "b": "a mouse",
+      "sb": "quick, light taps with two fingertips"
+     },
+     {
+      "a": "a snake",
+      "sa": "a long \"sss\"",
+      "b": "a frog",
+      "sb": "two clicks of the tongue"
+     },
+     {
+      "a": "the rain",
+      "sa": "all fingertips pattering on the box",
+      "b": "the sun",
+      "sb": "one long, soft hum"
+     },
+     {
+      "a": "a giant",
+      "sa": "two slow, low \"boom, boom\"",
+      "b": "a bird",
+      "sb": "two high, short \"peep, peep\""
+     }
+    ]
+   },
+   "materials": "a cardboard box | two toys or two scribbled pictures, for {a} and {b}",
+   "setup": "put the two in front of child | agree: {a} is {sa}; {b} is {sb} | try each twice, moving the toy or picture along",
+   "ask": "say: now no words; when you hear one, make it move | make one of the two sounds, hands behind the box or out of sight if you can | about six turns, mixed | then child makes the sounds and you move the right one",
+   "watch": [
+    {
+     "see": "moves the one that was agreed",
+     "means": "links a sound to a someone",
+     "next": "tell a three-sentence story and leave out the names: only their sounds"
+    },
+    {
+     "see": "moves both, or always the same one",
+     "means": "may be enjoying the moving, or the link is new",
+     "next": "go back: say the name with the sound, three times each"
+    },
+    {
+     "see": "says: that is not how a bear sounds",
+     "means": "has an own idea of it",
+     "next": "ask: what shall it be? use child's sound from now on"
+    },
+    {
+     "see": "makes the sound too",
+     "means": "trying it out helps",
+     "next": "let child play it and you move the toy"
+    }
+   ],
+   "safety": "soft sounds, not near ears"
+  },
+  {
+   "id": "what-happened-in-there",
+   "can": "listen",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sounds": "slow steps with your hands on the floor, three knocks, a long creaky \"eeee\"",
+      "mine": "someone came to visit"
+     },
+     {
+      "sounds": "a soft snore, a loud \"ding, ding\", quick steps with your hands on the floor",
+      "mine": "someone woke up late and ran"
+     },
+     {
+      "sounds": "one finger tap, then two, then all fingers pattering, then a long \"shhh\"",
+      "mine": "it began to rain, and then the wind blew it away"
+     },
+     {
+      "sounds": "crunch some paper, a big gulp, a happy hum",
+      "mine": "someone had a picnic"
+     }
+    ]
+   },
+   "materials": "your mouth and hands | a floor or table | a sheet of paper",
+   "setup": "child sits with their back to you, or with eyes closed if they like | practise once",
+   "ask": "say: here is a story with no words | make: {sounds} | leave a little silence after each | do it all twice | ask: what do you think happened? | listen to all of it | then: I was thinking that {mine}; and yours is a story too",
+   "watch": [
+    {
+     "see": "tells a story",
+     "means": "makes meaning out of sounds",
+     "next": "ask: and what came next? make that sound"
+    },
+    {
+     "see": "names the sounds only: knocking, steps",
+     "means": "hears each one | joining them up is the next step",
+     "next": "ask: who was knocking?"
+    },
+    {
+     "see": "tells something quite different from yours",
+     "means": "hears own story",
+     "next": "do the sounds again and listen for child's story"
+    },
+    {
+     "see": "says: I do not know",
+     "means": "no picture came",
+     "next": "give a start: it was night, and somebody ..."
+    },
+    {
+     "see": "turns round to look",
+     "means": "wants to see how you do it",
+     "next": "show it; then child does one for you"
+    }
+   ],
+   "safety": "child may open eyes or turn round at any time"
+  },
+  {
+   "id": "one-sound-many-things",
+   "can": "stand",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sound": "fingertips pattering on a table",
+      "could": "rain, a mouse running, someone typing"
+     },
+     {
+      "sound": "paper crumpled slowly",
+      "could": "steps in snow, a fire, someone opening a present"
+     },
+     {
+      "sound": "a slow knock on a box",
+      "could": "a giant walking, a clock, someone at the door"
+     },
+     {
+      "sound": "a long \"shhh\"",
+      "could": "the wind, waves, someone who wants quiet"
+     }
+    ]
+   },
+   "materials": "what the sound needs: a table, paper or a box",
+   "setup": "make the sound together: {sound}",
+   "ask": "say: in a story, this could be somebody or something; what is it? | tell one sentence of that story with the sound | then: now a different story; it is the same sound, but what is it now? | see how many you can find | some ideas, if stuck: {could}",
+   "watch": [
+    {
+     "see": "finds two or more",
+     "means": "knows that a sound can stand for many things",
+     "next": "one of you makes it, the other says which story we are in"
+    },
+    {
+     "see": "stays with the first idea",
+     "means": "it fits well for child",
+     "next": "tell a sentence yourself with another idea; ask for one more"
+    },
+    {
+     "see": "gives something that does not sound like it, such as a flower growing",
+     "means": "anything can stand for anything in a story",
+     "next": "use it; try it in a sentence"
+    },
+    {
+     "see": "changes the sound to fit",
+     "means": "listens closely",
+     "next": "say what changed: now it is slower"
+    }
+   ],
+   "safety": "soft sounds, not near ears"
+  },
+  {
+   "id": "my-story-in-sounds",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "idea": [
+      "a raindrop that falls a long way",
+      "someone looking for a lost shoe",
+      "a night when nobody could sleep",
+      "your last trip to the store or the park"
+     ],
+     "use": [
+      "only your mouths and hands",
+      "a box, a sheet of paper and a wooden spoon",
+      "whatever is safe and close by"
+     ]
+    }
+   },
+   "materials": "for the sounds: {use}",
+   "setup": "sit on the floor | choose the idea or let child bring one: {idea}",
+   "ask": "ask: what do we hear first? | child finds a sound | then: and then? | then: how does it end? | three sounds are enough | play them in a row with no words | play it once more for someone, or record it on a phone and listen",
+   "watch": [
+    {
+     "see": "finds a sound for each part",
+     "means": "thinks of a story as sounds in a row",
+     "next": "ask: can it be told again so we both know it is the same story?"
+    },
+    {
+     "see": "tells it in words",
+     "means": "words come more easily",
+     "next": "say: good; now which sound goes with that bit? | words and sounds together are fine too"
+    },
+    {
+     "see": "plays all the sounds at once",
+     "means": "likes the noise",
+     "next": "say: that can be the storm; what comes before it?"
+    },
+    {
+     "see": "plays it differently the second time",
+     "means": "a new story, or the first is forgotten",
+     "next": "no matter; ask which one to keep"
+    },
+    {
+     "see": "finds no sound",
+     "means": "may need a start",
+     "next": "make two sounds and let child choose"
+    }
+   ],
+   "safety": "no glass, sharp or small things | sounds soft, not near ears"
+  },
+  {
+   "id": "new-order-new-story",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a shoe for steps",
+      "two": "a cup for a splash",
+      "three": "a soft toy for a laugh",
+      "first": "someone walked, fell into a puddle and laughed",
+      "again": "someone laughed first, then walked and fell into a puddle"
+     },
+     {
+      "one": "a cushion for a snore",
+      "two": "a book for a door that creaks",
+      "three": "a spoon for slurping soup",
+      "first": "someone slept, went to the kitchen and ate soup",
+      "again": "someone ate soup, fell asleep and then the door opened"
+     },
+     {
+      "one": "a box for knocking",
+      "two": "a sock for a sad sniff",
+      "three": "a block for a happy \"oh!\"",
+      "first": "someone knocked, was sad that nobody came, and then the door opened: oh!",
+      "again": "someone was glad to get there, knocked, and was sad because nobody opened"
+     }
+    ]
+   },
+   "materials": "{one} | {two} | {three}",
+   "setup": "lay the three in a row, left to right as child sees it | each stands for a sound you make with your mouth or hands | try each sound",
+   "ask": "touch them in order and make the sounds | ask: what happened? | one idea: {first} | then say: now this one comes first, and move the last thing to the front | make the sounds in the new order | ask: and what happens in this story? | one idea: {again} | any story that goes with the new order is right",
+   "watch": [
+    {
+     "see": "tells a story that has changed with the order",
+     "means": "sees that the order tells something",
+     "next": "child puts them in an order of own and you tell it"
+    },
+    {
+     "see": "tells the same story again",
+     "means": "the first story is strong",
+     "next": "touch the first thing: what is happening right at the start?"
+    },
+    {
+     "see": "tells about one sound only",
+     "means": "one thing at a time | fine",
+     "next": "ask: and before that?"
+    },
+    {
+     "see": "moves the things and makes sounds",
+     "means": "is making own story",
+     "next": "listen; tell it back in words"
+    }
+   ],
+   "safety": "nothing small enough to swallow"
+  }
+ ],
+ "left_out": {
+  "adding sounds to a story you tell, or to one moment": "environmental-sounds and musical-moods have them",
+  "singing for a story person": "stories-with-songs has it",
+  "guessing which thing made a sound": "environmental-sounds has it",
+  "one right set of sounds": "there is none",
+  "screen task": "needs good recordings, and what a sound could be has no key"
+ }
+}

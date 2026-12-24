@@ -1,0 +1,164 @@
+{
+ "title": "Word order in English",
+ "intro": "Your child is learning that a plain English sentence that tells something goes subject, verb, object. The place of a word tells who does it.",
+ "errors": {
+  "goes-by-what-is-likely": {
+   "means": "Your child may be going by what happens in life, not by the words.",
+   "next": "Read it slowly together and draw it."
+  },
+  "first-named-is-the-doer": {
+   "means": "Taking the first name works in most sentences, but not with was chased by.",
+   "next": "Ask, for example, \"Who does the chasing here?\""
+  },
+  "last-named-is-the-doer": {
+   "means": "Your child may be guessing, or may hold on to the last word heard.",
+   "next": "Ask, \"Who does it?\" Act it out."
+  },
+  "both": {
+   "means": "Your child may not trust the sentence to tell.",
+   "next": "Act it out with two toys."
+  },
+  "swaps-doer-and-receiver": {
+   "means": "Your child may be going by which noun seems to matter.",
+   "next": "Ask, \"Who does it? Who or what is it done to?\""
+  },
+  "first-word-is-the-subject": {
+   "means": "Your child may be taking whatever comes first.",
+   "next": "Ask, \"Who does it?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  }
+ },
+ "tasks": {
+  "who-does-it": {
+   "title": "Who does it?",
+   "about": "This checks whether your child can find out from the sentence who does it, also when the story is silly or turned around."
+  },
+  "which-job": {
+   "title": "Which job?",
+   "about": "This checks whether your child can tell subject, verb, object and extra words apart."
+  },
+  "build-all-you-can": {
+   "title": "Build all you can",
+   "materials": "Paper, a pencil and scissors with round tips.",
+   "setup": "Write each word on its own slip: {words}.",
+   "say": "Say, \"Make as many sentences as you can. Use every slip each time and read each one aloud.\" Two of them: {ex}. Ask, \"Which two tell opposite stories? Where can {x} stand? Where does it sound wrong?\"",
+   "watch": [
+    {
+     "see": "Swaps the animals and tells how the story changes.",
+     "means": "Your child may see that the place tells who does it.",
+     "next": "Ask, \"How does a reader know who does it?\""
+    },
+    {
+     "see": "Moves only {x}.",
+     "means": "Your child may know that it can stand in more than one place.",
+     "next": "Ask, \"What happens if the two animals trade places?\""
+    },
+    {
+     "see": "Puts {x} between the verb and the next noun.",
+     "means": "Many languages do this. English mostly does not.",
+     "next": "Read it aloud and try the word at the end."
+    },
+    {
+     "see": "Makes a question, or a line as in a poem.",
+     "means": "That is good English too, with another order.",
+     "next": "Ask, \"How does the voice change?\""
+    }
+   ],
+   "safety": "Sit down to cut with the scissors.",
+   "values": {
+    "Yesterday the dog chased the cat; The cat chased the dog yesterday": "\"Yesterday the dog chased the cat\" and \"The cat chased the dog yesterday\"",
+    "Today a snake saw the frog; The frog saw a snake today": "\"Today a snake saw the frog\" and \"The frog saw a snake today\"",
+    "My horse often follows your goat; Your goat follows my horse often": "\"My horse often follows your goat\" and \"Your goat follows my horse often\""
+   }
+  },
+  "does-the-swap-matter": {
+   "title": "Does the swap matter?",
+   "materials": "Two toys or two spoons to act with.",
+   "setup": "Say the first sentence, then the second: \"{a}\" and \"{b}\"",
+   "say": "Say, \"Act both with the two toys.\" Ask, \"Is it the same event or another one?\" Answer: {ans}. Then ask, \"Which other verbs are like that?\"",
+   "watch": [
+    {
+     "see": "Acts it and gives a reason.",
+     "means": "Your child may see that the verb decides how much a swap matters.",
+     "next": "Collect two lists: swap matters, and swap hardly matters."
+    },
+    {
+     "see": "Says a swap always changes everything.",
+     "means": "That is true for most verbs.",
+     "next": "Try met, or sat beside."
+    },
+    {
+     "see": "Says it is the same, for a verb where it is not.",
+     "means": "Your child may be thinking of the two together, not of who does it.",
+     "next": "Ask, \"Who does it? Who gets it?\""
+    },
+    {
+     "see": "Says that two sentences with met are not quite the same.",
+     "means": "That is a fine ear: the one named first can seem to matter more.",
+     "next": "Ask what the difference is."
+    }
+   ]
+  },
+  "order-of-another-language": {
+   "title": "Another word order",
+   "materials": "You need nothing.",
+   "setup": "You will try out how {lang} orders a sentence.",
+   "say": "Say, \"{lang} puts the verb {where}. A plain sentence in that order, with English words, sounds like this: {ex}.\" Have your child say three sentences in that order while you act them out. Then you say one and your child acts it. Ask, \"Was it hard to follow? Why does it work for people who grew up with it?\" If somebody in the family speaks another language, ask how that language says \"The dog eats the bread.\"",
+   "watch": [
+    {
+     "see": "Keeps to the order and laughs.",
+     "means": "Your child may feel that order is a habit of a language.",
+     "next": "Ask, \"How do you know who does it?\""
+    },
+    {
+     "see": "Says that order is wrong.",
+     "means": "It is odd in English, and right in that language.",
+     "next": "Say that to those speakers, English puts the verb in an odd place."
+    },
+    {
+     "see": "Knows a language with that order.",
+     "means": "Your child knows more than the book.",
+     "next": "Let your child teach you one sentence."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who.mouse": "Who runs after somebody? Tap one. Then tap the check mark.",
+  "who.mouse2": "Who runs after somebody? Tap one. Then tap the check mark.",
+  "who.goat": "Who pulls? Tap one. Then tap the check mark.",
+  "who.ines": "Who gives help? Tap one. Then tap the check mark.",
+  "who.tunde": "Who gives help? Tap one. Then tap the check mark.",
+  "who.baby": "Who carries? Tap one. Then tap the check mark.",
+  "who.giant": "Who carries? Tap one. Then tap the check mark.",
+  "who.sheep": "Who gives the other a fright? Tap one. Then tap the check mark.",
+  "who.mei": "Who gives the other a fright? Tap one. Then tap the check mark.",
+  "who.whale": "What pulls? Tap one. Then tap the check mark.",
+  "who.boat": "What pulls? Tap one. Then tap the check mark.",
+  "who.nurse": "Who says thank you? Tap one. Then tap the check mark.",
+  "who.mouse.why": "The mouse stands before chased. The sentence decides, also when it is silly.",
+  "who.mouse2.why": "Was chased by turns the order around. The one after by does the chasing.",
+  "who.goat.why": "The goat stands before pulled. Down the road only tells where.",
+  "who.ines.why": "After was helped by comes the one who gives the help.",
+  "who.tunde.why": "Tunde stands before helped. Ines gets the help.",
+  "who.baby.why": "The baby stands before carried. In a tale it can be so.",
+  "who.giant.why": "After was carried by comes the one who carries.",
+  "who.sheep.why": "The sheep stands before scared. The dog gets the fright.",
+  "who.whale.why": "After was pulled by comes the one that pulls.",
+  "who.boat.why": "The boat stands before pulled.",
+  "who.mei.why": "Mei stands before frightened: Mei frightened the bear. The bear is named first to make it strong.",
+  "who.nurse.why": "The boy stands before thanked: the boy thanked the nurse.",
+  "job": "What job does the word in capitals do in this sentence? Tap one. Then tap the check mark.",
+  "job.s": "It tells who or what does it. The plain order puts it before the verb.",
+  "job.v": "It tells what is done. It stands after the subject.",
+  "job.o": "Ask what or whom after the verb. This word stands after the verb.",
+  "job.x": "It tells when, where, how or how often. Take it away and the rest still stands.",
+  "who.each": "Who gives help? Tap one. Then tap the check mark.",
+  "who.each.why": "Each other: Mei helped Tunde, and Tunde helped Mei.",
+  "who.pull": "Who pulls? Tap one. Then tap the check mark.",
+  "who.pull.why": "The goat and the dog stand together before pulled. Both pull the cart."
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "topic": "skip-counting-patterns-3rd",
+ "understand": {
+  "table": "the count by 6s, starting at 6, is the list of answers for 6: the seventh number is 7 sixes",
+  "any-size": "any number can be counted in skips, not only 2, 5 and 10",
+  "start": "only a count that starts from 0 gives the multiples; from 2 by 4s gives others",
+  "chart": "the patterns on a hundreds chart come from the 10 in each row"
+ },
+ "can": {
+  "rule": {
+   "claim": "produce",
+   "does": "finds the missing number in a row with steps of 3 to 9"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "links the place in the count with the number there, both ways"
+  },
+  "land": {
+   "claim": "recognize",
+   "does": "tells whether a count will land on a number"
+  },
+  "off": {
+   "claim": "explain",
+   "does": "finds a count that went one step too far or too short"
+  },
+  "chart": {
+   "claim": "explain",
+   "does": "predicts a pattern on the hundreds chart and gives a reason"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may have dropped the jump and gone back to ones",
+   "next": "ask: how much is it from each number to the next? add that again"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types the size of the jump, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "uses-one-row-only": {
+   "looks": "adds what fits the row above it, though the machine multiplies",
+   "suggests": "may check a rule on one row only",
+   "next": "try the rule on every row"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "uses the rule backward, or forward when it should go back",
+   "suggests": "may find the rule, then lose which side is missing",
+   "next": "ask: is the gap before the machine or after it?"
+  },
+  "looks-down-the-column": {
+   "looks": "goes on from the number above",
+   "suggests": "may look down one column, not across",
+   "next": "cover all rows but one: what happened from left to right?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may be a slip in counting",
+   "next": "work it out a second way and compare"
+  },
+  "wrong-group": {
+   "looks": "says that the count lands there though it does not, or the other way round",
+   "suggests": "may be guessing, or may have slipped in a long count",
+   "next": "count aloud together by that number, until you reach it or pass it"
+  },
+  "goes-by-the-last-digit": {
+   "looks": "says yes because the number ends in the digit of the count, such as 13 for 3s",
+   "suggests": "may carry over what works for 5s and 10s",
+   "next": "count aloud by that number and listen: 3, 6, 9, 12, 15"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steps-of-three-to-nine",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add"
+    ],
+    "step": [
+     3,
+     9
+    ],
+    "max": 90,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "place-in-the-count",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "×"
+    ],
+    "by": [
+     3,
+     9
+    ],
+    "max": 90,
+    "ask": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "will-it-land-there",
+   "can": "land",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "land",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "by 3s: 18",
+      "g": "yes",
+      "w": "by3to18"
+     },
+     {
+      "t": "by 3s: 33",
+      "g": "yes",
+      "w": "by3to33"
+     },
+     {
+      "t": "by 4s: 40",
+      "g": "yes",
+      "w": "by4to40"
+     },
+     {
+      "t": "by 4s: 16",
+      "g": "yes",
+      "w": "by4to16"
+     },
+     {
+      "t": "by 6s: 30",
+      "g": "yes",
+      "w": "by6to30"
+     },
+     {
+      "t": "by 6s: 36",
+      "g": "yes",
+      "w": "by6to36"
+     },
+     {
+      "t": "by 7s: 35",
+      "g": "yes",
+      "w": "by7to35"
+     },
+     {
+      "t": "by 7s: 49",
+      "g": "yes",
+      "w": "by7to49"
+     },
+     {
+      "t": "by 8s: 16",
+      "g": "yes",
+      "w": "by8to16"
+     },
+     {
+      "t": "by 8s: 56",
+      "g": "yes",
+      "w": "by8to56"
+     },
+     {
+      "t": "by 9s: 63",
+      "g": "yes",
+      "w": "by9to63"
+     },
+     {
+      "t": "by 9s: 18",
+      "g": "yes",
+      "w": "by9to18"
+     },
+     {
+      "t": "by 3s: 13",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      },
+      "w": "by3to13"
+     },
+     {
+      "t": "by 3s: 20",
+      "g": "no",
+      "w": "by3to20"
+     },
+     {
+      "t": "by 4s: 14",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      },
+      "w": "by4to14"
+     },
+     {
+      "t": "by 4s: 30",
+      "g": "no",
+      "w": "by4to30"
+     },
+     {
+      "t": "by 6s: 16",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      },
+      "w": "by6to16"
+     },
+     {
+      "t": "by 6s: 33",
+      "g": "no",
+      "w": "by6to33"
+     },
+     {
+      "t": "by 7s: 27",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      },
+      "w": "by7to27"
+     },
+     {
+      "t": "by 7s: 40",
+      "g": "no",
+      "w": "by7to40"
+     },
+     {
+      "t": "by 8s: 18",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      },
+      "w": "by8to18"
+     },
+     {
+      "t": "by 8s: 50",
+      "g": "no",
+      "w": "by8to50"
+     },
+     {
+      "t": "by 9s: 19",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      },
+      "w": "by9to19"
+     },
+     {
+      "t": "by 9s: 56",
+      "g": "no",
+      "w": "by9to56"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "one-skip-too-many",
+   "can": "off",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": 7,
+      "s": 6,
+      "said": "6, 12, 18, 24, 30, 36, 42, 48",
+      "a": "one too many: that is eight numbers; 7 sixes are 42",
+      "n": 42
+     },
+     {
+      "k": 6,
+      "s": 4,
+      "said": "4, 8, 12, 16, 20, 24",
+      "a": "right: six numbers, 24",
+      "n": 24
+     },
+     {
+      "k": 5,
+      "s": 7,
+      "said": "7, 14, 21, 28",
+      "a": "one too few: that is four numbers; 5 sevens are 35",
+      "n": 35
+     },
+     {
+      "k": 8,
+      "s": 3,
+      "said": "3, 6, 9, 12, 15, 18, 21, 24, 27",
+      "a": "one too many: that is nine numbers; 8 threes are 24",
+      "n": 24
+     },
+     {
+      "k": 6,
+      "s": 9,
+      "said": "9, 18, 27, 36, 45, 54",
+      "a": "right: six numbers, 54",
+      "n": 54
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {k} skips of {s} | under it: {said}",
+   "ask": "say: someone counted this to find {k} × {s} and took the last number | ask: is it the right one? how can you check without counting all over? | then: how do people get one too many? | answer: {a} | many say the first number, then go on {k} more times",
+   "watch": [
+    {
+     "see": "counts how many numbers are in the row",
+     "means": "may link the place in the row with the number of groups",
+     "next": "ask: what would the next one tell?"
+    },
+    {
+     "see": "only checks that each step is right",
+     "means": "each step can be right and the number of skips still wrong",
+     "next": "ask: how many skips were there?"
+    },
+    {
+     "see": "knows {n} by heart and compares",
+     "means": "a good check",
+     "next": "ask: what did the other person do, or how would you explain it?"
+    },
+    {
+     "see": "reads {k} × {s} as {s} skips of {k}",
+     "means": "fine | the total is the same, the row looks different",
+     "next": "ask: what would that count look like?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "stripes-on-the-chart",
+   "can": "chart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 3,
+      "a": "slanted lines: a row down and one place back each time; each row starts one place earlier, or two later",
+      "why": "one row down is 10 more, one place back is 1 less: 9 more, three skips of 3",
+      "st": "one row down and one place back"
+     },
+     {
+      "s": 5,
+      "a": "two columns that go straight down, the fifth and the last",
+      "why": "one row down is 10 more, and 10 is two skips of 5",
+      "st": "one row down"
+     },
+     {
+      "s": 9,
+      "a": "one slanted line: a row down and one place back each time, 9 to 81; then 90 at the end of the same row, and 99",
+      "why": "9 more is 10 more and 1 less",
+      "st": "one row down and one place back"
+     },
+     {
+      "s": 2,
+      "a": "every second column, straight down",
+      "why": "one row down is 10 more, and 10 is five skips of 2",
+      "st": "one row down"
+     },
+     {
+      "s": 11,
+      "a": "one slanted line: a row down and one place on each time, 11 to 99",
+      "why": "11 more is 10 more and 1 more",
+      "st": "one row down and one place on"
+     }
+    ]
+   },
+   "materials": "a hundreds chart: 1 to 100 in rows of ten, drawn by hand or printed | crayon",
+   "setup": "your child colors the count by {s}, starting at {s}, up to 40, then stops",
+   "ask": "ask: what will it look like further down? show it with a finger | then color on to 100 and compare | ask: why does it look like that? | answer: {a} | reason: {why}",
+   "watch": [
+    {
+     "see": "says where it goes next and why",
+     "means": "may use the ten in each row",
+     "next": "ask: how would it look with rows of nine?"
+    },
+    {
+     "see": "sees the pattern, has no reason",
+     "means": "may need to look at one step",
+     "next": "ask: how much more is the number {st}? how many skips is that?"
+    },
+    {
+     "see": "misses a number, so the pattern breaks",
+     "means": "the picture shows the slip",
+     "next": "ask: does this one fit? count there again"
+    },
+    {
+     "see": "goes on coloring by the look and does not count",
+     "means": "a pattern can help and can fool",
+     "next": "check two of them by counting"
+    }
+   ],
+   "safety": "crayon bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "×2, ×5, ×10": "skip-counting-as-multiplication",
+  "rows with other rules": "arithmetic-patterns-sequences-3rd",
+  "the order in 4 × 3": "a custom: this page writes the number of skips first, like its sister pages; others write the size of the skip first"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2004%20Annual%20Conference%20Proceedings/RP222004%20Ell%20Irwin%20McNaughton.pdf",
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf"
+ ],
+ "lines": {
+  "land": "Count from 0 by the first number. Will you land on the other number?",
+  "land.by3to18": "6 skips of 3 make 18",
+  "land.by3to33": "11 skips of 3 make 33",
+  "land.by4to40": "10 skips of 4 make 40",
+  "land.by4to16": "4 skips of 4 make 16",
+  "land.by6to30": "5 skips of 6 make 30",
+  "land.by6to36": "6 skips of 6 make 36",
+  "land.by7to35": "5 skips of 7 make 35",
+  "land.by7to49": "7 skips of 7 make 49",
+  "land.by8to16": "2 skips of 8 make 16",
+  "land.by8to56": "7 skips of 8 make 56",
+  "land.by9to63": "7 skips of 9 make 63",
+  "land.by9to18": "2 skips of 9 make 18",
+  "land.by3to13": "4 skips of 3 make 12, 5 make 15; the count jumps over 13",
+  "land.by3to20": "6 skips of 3 make 18, 7 make 21; the count jumps over 20",
+  "land.by4to14": "3 skips of 4 make 12, 4 make 16; the count jumps over 14",
+  "land.by4to30": "7 skips of 4 make 28, 8 make 32; the count jumps over 30",
+  "land.by6to16": "2 skips of 6 make 12, 3 make 18; the count jumps over 16",
+  "land.by6to33": "5 skips of 6 make 30, 6 make 36; the count jumps over 33",
+  "land.by7to27": "3 skips of 7 make 21, 4 make 28; the count jumps over 27",
+  "land.by7to40": "5 skips of 7 make 35, 6 make 42; the count jumps over 40",
+  "land.by8to18": "2 skips of 8 make 16, 3 make 24; the count jumps over 18",
+  "land.by8to50": "6 skips of 8 make 48, 7 make 56; the count jumps over 50",
+  "land.by9to19": "2 skips of 9 make 18, 3 make 27; the count jumps over 19",
+  "land.by9to56": "6 skips of 9 make 54, 7 make 63; the count jumps over 56"
+ }
+}

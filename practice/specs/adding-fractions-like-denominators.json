@@ -1,0 +1,593 @@
+{
+ "topic": "adding-fractions-like-denominators",
+ "understand": {
+  "unit": "the bottom number names the kind of part; 2 fifths and 1 fifth are 3 fifths",
+  "stays": "putting parts together does not change their size, so the bottom number stays",
+  "over": "a sum can be 1 or more",
+  "sense": "1/2 + 1/2 cannot be 2/4, for that is only one half",
+  "form": "4/8 is a right answer; 1/2 is the same amount in fewer parts"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds two fractions with the same bottom number"
+  },
+  "size": {
+   "claim": "recognize",
+   "does": "tells whether a sum is below, at or above 1"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "finds the simplest name of a sum"
+  },
+  "bar": {
+   "claim": "explain",
+   "does": "explains why the bottom numbers are not added"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "judges whether an answer can be right"
+  },
+  "race": {
+   "claim": "transfer",
+   "does": "adds fractions to land exactly on 2"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing",
+   "next": "work this one out together on paper"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or worked too fast",
+   "next": "say the reason for each group aloud, then try again"
+  },
+  "adds-the-bottoms-too": {
+   "looks": "writes 3/10 for 2/5 + 1/5",
+   "suggests": "may add tops and bottoms like whole numbers; in a US test of fourth graders 39 in 100 chose such an answer",
+   "next": "say it in words: 2 fifths and 1 fifth"
+  },
+  "other-sum": {
+   "looks": "takes away instead",
+   "suggests": "may have missed the sign",
+   "next": "read the sign aloud"
+  },
+  "keeps-the-sum-below-one": {
+   "looks": "calls a sum of 1 or more less than 1",
+   "suggests": "may add the bottoms too, or think that fractions stay below 1",
+   "next": "ask: how many parts make one whole? how many have we got?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks an amount that is close, or the one that comes from adding the bottoms",
+   "suggests": "may add the bottoms, or slip in the last step",
+   "next": "write the sum first with the same bottom, then change its name"
+  }
+ },
+ "tasks": [
+  {
+   "id": "add-the-parts",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracSum",
+   "params": {
+    "ops": [
+     "+"
+    ],
+    "max": 12
+   },
+   "items": 8
+  },
+  {
+   "id": "below-at-or-above-one",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "less": "less than 1",
+     "one": "exactly 1",
+     "more": "more than 1"
+    },
+    "items": [
+     {
+      "t": "1/5 + 3/5",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "2/8 + 5/8",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "3/10 + 4/10",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "1/3 + 1/3",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "5/12 + 4/12",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "2/5 + 2/5",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "3/6 + 1/6",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "4/9 + 4/9",
+      "g": "less",
+      "e": {}
+     },
+     {
+      "t": "1/4 + 3/4",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "2/5 + 3/5",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "5/8 + 3/8",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "1/3 + 2/3",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "4/6 + 2/6",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "7/10 + 3/10",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "5/12 + 7/12",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "1/2 + 1/2",
+      "g": "one",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "3/4 + 2/4",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "4/5 + 3/5",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "5/8 + 5/8",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "2/3 + 2/3",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "5/6 + 3/6",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "9/10 + 4/10",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "8/12 + 5/12",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     },
+     {
+      "t": "3/4 + 3/4",
+      "g": "more",
+      "e": {
+       "less": "keeps-the-sum-below-one"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "the-simplest-name",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "simple",
+    "pairs": [
+     {
+      "q": "3/4 + 3/4",
+      "a": "1 1/2",
+      "near": [
+       "3/4",
+       "1 1/4",
+       "1 3/8"
+      ]
+     },
+     {
+      "q": "1/4 + 2/4",
+      "a": "3/4",
+      "near": [
+       "1/2",
+       "2/3"
+      ]
+     },
+     {
+      "q": "1/8 + 3/8",
+      "a": "1/2",
+      "near": [
+       "3/4",
+       "2/3"
+      ]
+     },
+     {
+      "q": "5/8 + 5/8",
+      "a": "1 1/4",
+      "near": [
+       "1 1/2",
+       "1 3/8"
+      ]
+     },
+     {
+      "q": "5/8 + 6/8",
+      "a": "1 3/8",
+      "near": [
+       "1 1/2",
+       "1 1/4"
+      ]
+     },
+     {
+      "q": "2/3 + 2/3",
+      "a": "1 1/3",
+      "near": [
+       "2/3",
+       "1 1/2",
+       "1 1/4"
+      ]
+     },
+     {
+      "q": "1/3 + 1/3",
+      "a": "2/3",
+      "near": [
+       "1/3",
+       "3/4",
+       "1/2"
+      ]
+     },
+     {
+      "q": "1/6 + 1/6",
+      "a": "1/3",
+      "near": [
+       "1/2"
+      ]
+     },
+     {
+      "q": "4/6 + 3/6",
+      "a": "1 1/6",
+      "near": [
+       "1 1/4",
+       "1 3/8"
+      ]
+     },
+     {
+      "q": "3/5 + 3/5",
+      "a": "1 1/5",
+      "near": [
+       "3/5",
+       "1 1/4",
+       "1 3/8"
+      ]
+     },
+     {
+      "q": "1/5 + 3/5",
+      "a": "4/5",
+      "near": [
+       "3/4",
+       "2/3"
+      ]
+     },
+     {
+      "q": "4/5 + 4/5",
+      "a": "1 3/5",
+      "near": [
+       "4/5",
+       "1 1/2",
+       "1 3/8"
+      ]
+     },
+     {
+      "q": "4/10 + 2/10",
+      "a": "3/5",
+      "near": [
+       "3/4",
+       "1/2"
+      ]
+     },
+     {
+      "q": "9/10 + 4/10",
+      "a": "1 3/10",
+      "near": [
+       "1 1/2",
+       "1 1/4"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-bar-or-two",
+   "can": "bar",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2",
+      "b": "1",
+      "d": "5",
+      "s": "3",
+      "dd": "10",
+      "w": "fifth"
+     },
+     {
+      "a": "3",
+      "b": "2",
+      "d": "8",
+      "s": "5",
+      "dd": "16",
+      "w": "eighth"
+     },
+     {
+      "a": "2",
+      "b": "3",
+      "d": "6",
+      "s": "5",
+      "dd": "12",
+      "w": "sixth"
+     },
+     {
+      "a": "2",
+      "b": "1",
+      "d": "4",
+      "s": "3",
+      "dd": "8",
+      "w": "fourth"
+     }
+    ]
+   },
+   "materials": "three paper bars the same size, each cut by lines into {d} equal parts | pencil or crayon",
+   "setup": "color {a} parts of the first bar and {b} of the second | leave the third one white",
+   "ask": "say: somebody counted {s} colored parts and {dd} parts in all, and wrote {a}/{d} + {b}/{d} = {s}/{dd} | ask: where does the {dd} come from? is it the right answer? | then: color the third bar so that it holds as much as both together | answer: {s}/{d} of one bar; one {w} stays one {w} | {s}/{dd} is the colored part of two bars together, which is another question",
+   "watch": [
+    {
+     "see": "says that the parts kept their size, so the name stays",
+     "means": "may see the bottom number as the kind of part",
+     "next": "ask: 2 inches and 1 inch, how many inches? what is the same here?"
+    },
+    {
+     "see": "agrees with {s}/{dd}",
+     "means": "the picture with two bars leads there; this is the best-known slip",
+     "next": "move all the colored parts into the third bar and look"
+    },
+    {
+     "see": "says add the tops, keep the bottom, and no more",
+     "means": "knows the rule, the reason is open",
+     "next": "ask: why does the bottom stay?"
+    },
+    {
+     "see": "says {s}/{dd} is right if both bars are the whole",
+     "means": "a sharp remark, and true",
+     "next": "ask: and what if one bar is the whole?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "can-that-be-right",
+   "can": "sense",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sum": "1/2 + 1/2 = 2/4",
+      "ans": "no: 2/4 is only one half, and two halves make 1"
+     },
+     {
+      "sum": "3/4 + 3/4 = 6/8",
+      "ans": "no: 6/8 is the same as 3/4, as if nothing had been added; the sum is 6/4, or 1 1/2"
+     },
+     {
+      "sum": "2/5 + 3/5 = 1",
+      "ans": "yes: 5 fifths are one whole"
+     },
+     {
+      "sum": "1/8 + 3/8 = 4/8",
+      "ans": "yes; 1/2 is the same amount with a simpler name"
+     },
+     {
+      "sum": "5/6 + 4/6 = 9/12",
+      "ans": "no: 9/12 is less than 1, but 5/6 and 4/6 are each more than one half; the sum is 9/6, or 1 1/2"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down: {sum}",
+   "ask": "ask: can that be right? do not work it out at once: is the answer about the right size? | then: show me how you know | answer: {ans}",
+   "watch": [
+    {
+     "see": "looks first at how big the parts are, near a half or near 1",
+     "means": "may treat the fractions as amounts",
+     "next": "ask your child to write one that is wrong but looks right"
+    },
+    {
+     "see": "works it out again and compares",
+     "means": "sound",
+     "next": "ask: could you have seen it without working it out?"
+    },
+    {
+     "see": "calls a right answer wrong because it could be made simpler",
+     "means": "may think that only the simplest name is right",
+     "next": "draw both names: do they differ in amount?"
+    },
+    {
+     "see": "has no idea how big the answer should be",
+     "means": "may work with the numbers only",
+     "next": "draw the first fraction, then add the second one to it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "land-on-two",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "fourths",
+      "d": "4",
+      "n": "8"
+     },
+     {
+      "w": "sixths",
+      "d": "6",
+      "n": "12"
+     },
+     {
+      "w": "eighths",
+      "d": "8",
+      "n": "16"
+     }
+    ]
+   },
+   "materials": "a die | paper and pencil",
+   "setup": "one number line for each player, from 0 to 2, with a mark at every one of the {w}",
+   "ask": "say: roll, and go that many {w} along the line. Before you move, say where you will land | write the sum each time, for example 3/{d} + 2/{d} | who lands exactly on 2 wins; if the roll is too large, you wait | ask along the way: how much is still missing? | good to know: 2 is {n}/{d}",
+   "watch": [
+    {
+     "see": "tells the place before moving, also past 1",
+     "means": "may add without counting every step",
+     "next": "ask for the other name of the place, such as 1 and some {w}"
+    },
+    {
+     "see": "counts step by step",
+     "means": "right, and a good start",
+     "next": "ask: could you jump to 1 first?"
+    },
+    {
+     "see": "says the count only, for example five",
+     "means": "may lose the kind of part",
+     "next": "ask: five what?"
+    },
+    {
+     "see": "writes a larger bottom number in the sum",
+     "means": "may add the bottoms too",
+     "next": "look at the line: did the steps change their size?"
+    }
+   ],
+   "safety": "die: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "parts of different size, such as 1/2 + 1/3": "later topic",
+  "changing 7/4 to 1 3/4 for its own sake": "mixed-numbers-and-improper-fractions"
+ },
+ "sources": [
+  "https://sites.temple.edu/cognitionlearning/files/2021/08/Tian-et-al-2021.pdf",
+  "https://nfer.ac.uk/assessments/what-are-the-common-mistakes-when-adding-fractions (summary only)",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+ ],
+ "lines": {
+  "size": "How big is the sum?",
+  "size.less": "the parts put together do not fill one whole",
+  "size.one": "as many parts as the bottom number: exactly one whole",
+  "size.more": "more parts than fill one whole",
+  "simple": "Which one is the same amount as the sum?",
+  "simple.why": "add the tops, keep the bottom; if that fills a whole, take it out; if the parts can be joined into larger ones, do that"
+ }
+}

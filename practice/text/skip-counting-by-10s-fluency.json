@@ -1,0 +1,158 @@
+{
+ "title": "Counting by tens, smoothly",
+ "intro": "In a count by tens, each step adds one ten (60 is 6 tens). After 90 come 100 and 110, and counting from 7 goes 17, 27, 37. Fluent means right and without stopping to work it out; speed alone does not show understanding.",
+ "errors": {
+  "skipped-one": {
+   "means": "Your child may have jumped twice.",
+   "next": "Add one more ten of real things and say the new total."
+  },
+  "said-the-last-word": {
+   "means": "Your child may be repeating the number instead of going on.",
+   "next": "Take turns: you say one number and your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Lay out one more group for each number you say."
+  },
+  "started-again": {
+   "means": "Your child may only know the count from the start.",
+   "next": "Say the count together up to the stopping place."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Use a shorter count, with real groups."
+  },
+  "back-to-ones": {
+   "means": "Your child may have gone back to counting by ones.",
+   "next": "Add a whole group at once and ask for the new total."
+  }
+ },
+ "tasks": {
+  "steady-beat": {
+   "title": "Tens on the beat",
+   "materials": "Nothing to gather.",
+   "setup": "Keep a slow, steady beat together: {beat}.",
+   "say": "\"Count by tens, going {way}, from {from} to {to}.\" One number on each beat. Keep the beat and leave the numbers to your child. The answer: {count}.",
+   "watch": [
+    {
+     "see": "Stays with the beat and gets the numbers right.",
+     "means": "This stretch may come easily.",
+     "next": "Try a new start, the other direction, or go past 100."
+    },
+    {
+     "see": "Is right but pauses to work out some numbers.",
+     "means": "Your child may know how and not yet be smooth, which is fine.",
+     "next": "Use a slower beat and a shorter stretch, a little each day."
+    },
+    {
+     "see": "Stumbles near 100, or says a made-up word or 200.",
+     "means": "The step between 90, 100 and 110 may be new.",
+     "next": "Show that ten tens make 100. Practice only 80, 90, 100, 110."
+    },
+    {
+     "see": "Goes to ones, such as 40, 41.",
+     "means": "Your child may have lost the size of the step.",
+     "next": "Flash ten fingers for each number said."
+    }
+   ],
+   "safety": "If you march, clear the floor space.",
+   "values": {
+    "pat knees": "pat your knees",
+    "march on the spot": "march in place"
+   }
+  },
+  "finger-tens": {
+   "title": "Flash ten fingers",
+   "materials": "Just your hands.",
+   "setup": "Sit facing each other.",
+   "say": "Open all ten fingers, {k} times, pausing in between. Say, \"Count my fingers by tens.\" Ask, \"How many fingers was that?\" and \"How many tens?\" The answer: {total} fingers, {k} tens.",
+   "watch": [
+    {
+     "see": "Says {total}, then {k} tens.",
+     "means": "Your child may know both the total and the tens inside it.",
+     "next": "Flash one more time and ask for the new total."
+    },
+    {
+     "see": "Says {total} but is not sure how many tens.",
+     "means": "The count may be a chant so far.",
+     "next": "Count the flashes, \"One ten, two tens,\" then \"10, 20.\""
+    },
+    {
+     "see": "Says {k} for the number of fingers.",
+     "means": "Your child may count each flash as one.",
+     "next": "Look at one flash and ask how many fingers are in it."
+    },
+    {
+     "see": "Loses track of the flashes.",
+     "means": "Watching and counting together is a lot.",
+     "next": "Go slower, or lay down a sheet of paper for each ten."
+    }
+   ]
+  },
+  "make-the-number": {
+   "title": "Build the number",
+   "materials": "Your hands, paper and pencil, or floor space.",
+   "setup": "Agree that {how} is worth ten.",
+   "say": "\"How many of those will make {total}?\" Your child says first, then does it, counting by tens. The answer is {k}.",
+   "watch": [
+    {
+     "see": "Says {k} first, then shows it.",
+     "means": "Your child may know that {total} is {k} tens.",
+     "next": "Ask for a number ten less, then ten more."
+    },
+    {
+     "see": "Counts by tens to find out and gets {k}.",
+     "means": "Your child is working it out, which is a good way.",
+     "next": "Ask a nearby number next."
+    },
+    {
+     "see": "Says {total}, or keeps going far past {k}.",
+     "means": "The idea that each one is worth ten may not be firm.",
+     "next": "Start with 20: one ten, another ten."
+    },
+    {
+     "see": "Stops at a different place.",
+     "means": "Your child may have lost count while moving.",
+     "next": "You do the action and let your child do the counting."
+    }
+   ],
+   "safety": "If you take steps, clear the floor space."
+  },
+  "odd-starts": {
+   "title": "Start anywhere",
+   "materials": "Paper and pencil.",
+   "setup": "Say and write {start}.",
+   "say": "\"Keep adding ten. What are the next three?\" Your child says them and either of you writes. Ask, \"What changes? What stays the same?\" The answer: {rest}; the last digit stays {same}.",
+   "watch": [
+    {
+     "see": "Goes on with {rest} and says the last digit stays.",
+     "means": "Your child may see that adding ten adds no ones.",
+     "next": "Cover the paper and give a new start."
+    },
+    {
+     "see": "Jumps to a number ending in 0.",
+     "means": "Your child may know the count only from ten.",
+     "next": "Show the start with lines for tens and dots for ones, then draw one more line."
+    },
+    {
+     "see": "Adds one each time.",
+     "means": "The count may have slipped back to ones.",
+     "next": "Add ten fingers at once and ask for the new total."
+    },
+    {
+     "see": "Gives the right numbers but cannot say what stays.",
+     "means": "Your child may use the pattern before being able to tell it.",
+     "next": "Underline the last digits and look down the list."
+    }
+   ]
+  },
+  "next-ten": {
+   "title": "The next ten",
+   "about": "This checks whether your child can pick the next number when counting by tens."
+  },
+  "past-one-hundred": {
+   "title": "Tens past 100",
+   "about": "Can your child pick the next ten around and beyond 100?"
+  }
+ }
+}

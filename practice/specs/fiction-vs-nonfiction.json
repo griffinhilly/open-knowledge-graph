@@ -1,0 +1,505 @@
+{
+ "topic": "fiction-vs-nonfiction",
+ "understand": {
+  "two": "fiction is made up by the writer; nonfiction is meant to tell what is true",
+  "real": "fiction can feel real: people like us, a real city, a real war; if the people or what they do are made up, it is fiction",
+  "look": "photos, drawings, headings or a story shape do not decide it: a true book can have drawings and tell a story, and a made-up diary can have maps",
+  "inside": "true things stand inside fiction too; check them somewhere else before you use them",
+  "wrong": "nonfiction can have mistakes or be out of date; it is still nonfiction, and you check in a second place",
+  "mix": "some books mix, such as a true book with a made-up guide; say which parts are which"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells fiction from nonfiction by what is made up, not by looks"
+  },
+  "fact": {
+   "claim": "recognize",
+   "does": "finds the true thing inside a made-up story"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes about one thing in both ways"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "answers a claim that goes by looks"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "checks a true book against another source"
+  }
+ },
+ "errors": {
+  "goes-by-pictures": {
+   "looks": "decides by drawings, photos or maps",
+   "suggests": "may have learned that drawings mean made up and photos mean true",
+   "next": "ask: is anybody or anything in it made up?"
+  },
+  "could-happen-means-true": {
+   "looks": "calls a made-up story nonfiction because it could happen, or has a real place",
+   "suggests": "may take fiction to mean magic",
+   "next": "ask: did this person really live, or did a writer think them up?"
+  },
+  "story-means-fiction": {
+   "looks": "calls a true book fiction because it tells a story or is exciting",
+   "suggests": "may think that true books only list facts",
+   "next": "ask: did it really happen?"
+  },
+  "takes-the-story-for-fact": {
+   "looks": "takes something the story made up for a fact",
+   "suggests": "may not be keeping the two apart inside one text",
+   "next": "ask: could we check that in a book about real animals or places?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "f": "fiction",
+     "n": "nonfiction"
+    },
+    "items": [
+     {
+      "t": "A penguin learns to dance and joins a show.",
+      "g": "f"
+     },
+     {
+      "t": "The writer thought up a girl who changes schools.",
+      "g": "f",
+      "e": {
+       "n": "could-happen-means-true"
+      }
+     },
+     {
+      "t": "A boy who never lived sails with a real captain.",
+      "g": "f",
+      "e": {
+       "n": "could-happen-means-true"
+      }
+     },
+     {
+      "t": "A novel: two sisters lose their dog in Chicago.",
+      "g": "f",
+      "e": {
+       "n": "could-happen-means-true"
+      }
+     },
+     {
+      "t": "A detective’s diary, with maps. The writer invented the detective.",
+      "g": "f",
+      "e": {
+       "n": "goes-by-pictures"
+      }
+     },
+     {
+      "t": "The writer dreamed up a farm family in 1890.",
+      "g": "f",
+      "e": {
+       "n": "could-happen-means-true"
+      }
+     },
+     {
+      "t": "A toy bear flies to the moon, with photos.",
+      "g": "f",
+      "e": {
+       "n": "goes-by-pictures"
+      }
+     },
+     {
+      "t": "How bees make honey, with funny drawings.",
+      "g": "n",
+      "e": {
+       "f": "goes-by-pictures"
+      }
+     },
+     {
+      "t": "A bridge builder’s life, told like a story, from her letters.",
+      "g": "n",
+      "e": {
+       "f": "story-means-fiction"
+      }
+     },
+     {
+      "t": "How to fix a flat bike tire.",
+      "g": "n"
+     },
+     {
+      "t": "A ship’s cook lived 200 years ago. This is his diary.",
+      "g": "n",
+      "e": {
+       "f": "story-means-fiction"
+      }
+     },
+     {
+      "t": "Dogs that saved people. The writer talked to the people.",
+      "g": "n",
+      "e": {
+       "f": "story-means-fiction"
+      }
+     },
+     {
+      "t": "Where volcanoes are, with painted maps.",
+      "g": "n",
+      "e": {
+       "f": "goes-by-pictures"
+      }
+     },
+     {
+      "t": "One day in 1912, told by people who were there.",
+      "g": "n",
+      "e": {
+       "f": "story-means-fiction"
+      }
+     },
+     {
+      "t": "The writer followed a girl through her first school year.",
+      "g": "n",
+      "e": {
+       "f": "story-means-fiction"
+      }
+     },
+     {
+      "t": "Two rabbits open a bakery, told as a newspaper.",
+      "g": "f",
+      "e": {
+       "n": "goes-by-pictures"
+      }
+     },
+     {
+      "t": "A real queen solves a crime that never happened.",
+      "g": "f",
+      "e": {
+       "n": "could-happen-means-true"
+      }
+     },
+     {
+      "t": "Twins move to a farm. The writer made up both of them.",
+      "g": "f",
+      "e": {
+       "n": "could-happen-means-true"
+      }
+     },
+     {
+      "t": "A climber tells how she herself got lost, with drawings.",
+      "g": "n",
+      "e": {
+       "f": "story-means-fiction"
+      }
+     },
+     {
+      "t": "What sharks eat, written in rhyme.",
+      "g": "n",
+      "e": {
+       "f": "goes-by-pictures"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "true-inside-the-story",
+   "can": "fact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "inside",
+    "items": [
+     {
+      "id": "owl",
+      "show": "Olga the owl hated mice. “Too chewy,” she said. An owl cannot roll its eyes, so she turned her whole head to glare at them.",
+      "a": "Owls turn their heads to look around.",
+      "no": {
+       "Owls do not like to eat mice at all.": "takes-the-story-for-fact",
+       "Owls tell each other what they think.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "Captain Bea sat in her ship on the moon and ate lunch. There is no air to breathe outside, so she stayed in. A moon cow watched her.",
+      "a": "The moon has no air to breathe.",
+      "no": {
+       "A cow can live on the moon.": "takes-the-story-for-fact",
+       "Captain Bea ate her lunch on the moon.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "bees",
+      "show": "The queen bee wrote a letter to the king of the wasps. “We make honey,” she wrote. “What do you make? Trouble!”",
+      "a": "Honeybees make honey.",
+      "no": {
+       "Bees write letters.": "takes-the-story-for-fact",
+       "Wasps obey a king.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "camel",
+      "show": "Sam the camel said that he kept water in his hump. His aunt laughed. “It is fat, silly,” she said.",
+      "a": "A camel’s hump holds fat.",
+      "no": {
+       "A camel’s hump holds water.": "takes-the-story-for-fact",
+       "Camels tell each other jokes.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "volcano",
+      "show": "The dragon slept in the volcano. Red lava, which is melted rock, ran past his bed and kept his feet warm.",
+      "a": "Lava is rock that has melted.",
+      "no": {
+       "Dragons keep lava warm.": "takes-the-story-for-fact",
+       "Dragons live inside volcanoes.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "octopus",
+      "show": "An octopus has eight arms. Otto used seven of his to knit and one to hold his tea.",
+      "a": "An octopus has eight arms.",
+      "no": {
+       "An octopus can knit a scarf.": "takes-the-story-for-fact",
+       "An octopus likes to drink tea.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "penguin",
+      "show": "Pip the penguin took a boat north to see a polar bear. “We never meet in the wild,” said the bear. “I live in the north. You do not.”",
+      "a": "Polar bears live in the north.",
+      "no": {
+       "Penguins go to see polar bears.": "takes-the-story-for-fact",
+       "Polar bears can talk to penguins.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "The Ice Queen had a ship made of ice. It floated well until the summer came.",
+      "a": "Ice floats on water.",
+      "no": {
+       "Queens sail on ice ships.": "takes-the-story-for-fact",
+       "A queen rules all ice.": "takes-the-story-for-fact"
+      }
+     },
+     {
+      "id": "train",
+      "show": "Rosa hid on the steam train to see the sea. The driver found her by the coal. “Shovel!” he said. “The fire needs coal.”",
+      "a": "Steam trains burned coal.",
+      "no": {
+       "Children drove steam trains.": "takes-the-story-for-fact",
+       "All steam trains went to the sea.": "takes-the-story-for-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ways-to-tell",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "rain",
+      "a cat",
+      "bread",
+      "the moon",
+      "a bus"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "fold the paper in two | one side: made up | other side: true",
+   "ask": "child writes or tells three sentences about {thing} that are made up, and three that are true | then you read one at a time, mixed, and the other says which side it came from | ask: how do you know that the true ones are true? choose one and check it in a book or with somebody who knows",
+   "watch": [
+    {
+     "see": "says how they know, or goes to check",
+     "means": "may see that true means it can be checked",
+     "next": "write one more true sentence that surprises people"
+    },
+    {
+     "see": "writes a made-up side that could happen",
+     "means": "a good made-up story need not have magic",
+     "next": "ask: how would a reader find out that it is made up?"
+    },
+    {
+     "see": "puts a wrong fact on the true side",
+     "means": "meant to be true and mistaken; that happens in real books too",
+     "next": "check it together and mend it"
+    },
+    {
+     "see": "writes: I like cats",
+     "means": "true about the writer, and a feeling, not a fact about cats",
+     "next": "ask: what could we find out about every cat?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "they-went-by-the-looks",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "This book has photos, so it is nonfiction.",
+      "key": "not enough: a made-up story can have photos, and a true book can have drawings",
+      "test": "ask whether the people and what they do are made up"
+     },
+     {
+      "claim": "Nothing magic happens, so it is a true story.",
+      "key": "not enough: many made-up stories could happen; the writer still thought them up",
+      "test": "look on the back or in the front for words such as novel or a true story"
+     },
+     {
+      "claim": "It is about a real person, so everything in it is true.",
+      "key": "not enough: a writer may make up talks and scenes around a real person",
+      "test": "look for a note by the writer that says what is made up"
+     },
+     {
+      "claim": "It is about things long ago, so it is fiction.",
+      "key": "not so: books about what really happened long ago are nonfiction",
+      "test": "ask how the writer knows: letters, old papers, photos, things that were found"
+     },
+     {
+      "claim": "It says \"a novel\" on the cover, so it is fiction.",
+      "key": "that is a good reason: a novel is a long made-up story",
+      "test": "read the back cover and see if it fits"
+     }
+    ]
+   },
+   "materials": "a few books, newspapers or magazines if you have them",
+   "setup": "say: somebody told me: {claim}",
+   "ask": "ask: is that a good reason? what would you ask them? | one view: {key} | a way to check: {test} | then child tries the better test on one thing you have here",
+   "watch": [
+    {
+     "see": "asks what is made up",
+     "means": "may have the test that works",
+     "next": "try it on a comic, a recipe and an ad"
+    },
+    {
+     "see": "says: it depends, with a reason",
+     "means": "often the best answer",
+     "next": "ask: on what?"
+    },
+    {
+     "see": "agrees with a claim that does not hold",
+     "means": "the clue often works, so it looks like a rule",
+     "next": "look for one book that breaks it; one of the claims is right, they are mixed"
+    },
+    {
+     "see": "cannot tell for a book",
+     "means": "some books mix; readers disagree about them",
+     "next": "write down what is made up in it and what is not"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-the-true-book-right",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "An old book about space says: nine planets go around the sun.",
+      "real": "today astronomers count eight; in 2006 they changed what counts as a planet, and Pluto no longer does"
+     },
+     {
+      "says": "A book about animals says: bats are blind.",
+      "real": "bats can see; many also find their way in the dark by the echoes of their calls"
+     },
+     {
+      "says": "A page about the body says: each taste has its own part of the tongue.",
+      "real": "all parts of the tongue that taste can pick up sweet, salty, sour and bitter; the old map was a mistake"
+     }
+    ]
+   },
+   "materials": "a library book, or a trusted site with an adult beside child",
+   "setup": "say: this comes from a nonfiction book. {says}",
+   "ask": "ask: it is in a nonfiction book; so is it right? how could you check? | look it up together in two places | what we know now: {real} | ask: does the mistake make the book fiction? | no: it is meant to be true, and it is wrong or old | ask: what would you look at first in a book to see if it may be out of date?",
+   "watch": [
+    {
+     "see": "wants a second source, or looks for the year",
+     "means": "may see that true books need checking too",
+     "next": "try it with a fact child believes"
+    },
+    {
+     "see": "says it is fiction because it is wrong",
+     "means": "may take fiction to mean false",
+     "next": "ask: did the writer make it up as a story, or mean it as true?"
+    },
+    {
+     "see": "says: books are always right",
+     "means": "has trusted them for good reasons",
+     "next": "show the year the book was printed"
+    },
+    {
+     "see": "finds two sources that disagree",
+     "means": "that is what real checking looks like",
+     "next": "ask: which one is newer? which one says how it knows?"
+    }
+   ],
+   "safety": "online only with an adult beside child"
+  }
+ ],
+ "left_out": {
+  "could this happen": "real-vs-make-believe covers it",
+  "books that mix both": "on a card and in the lesson, not in a game"
+ },
+ "sources": [
+  "https://ohiostate.pressbooks.pub/curiosity-complexity/chapter/road-bumps/ (summary only)",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "kind": "is this book fiction or nonfiction?",
+  "kind.f": "somebody or something in it is made up, so it is fiction, even if it could happen, or has a real place in it",
+  "kind.n": "it is meant to tell what is true, so it is nonfiction, whether it has photos, drawings or a story to it",
+  "inside.owl": "the story is made up. but which of these is true in the real world?",
+  "inside.owl.why": "an owl’s eyes sit fixed in its head, so it turns the head; talking and hating mice are made up",
+  "inside.moon": "the story is made up. but which of these is true in the real world?",
+  "inside.moon.why": "there is no air to breathe on the moon; Bea and the cow are made up",
+  "inside.bees": "the story is made up. but which of these is true in the real world?",
+  "inside.bees.why": "honeybees do make honey; bees do not write, and wasps have no king",
+  "inside.camel": "the story is made up. but which of these is true in the real world?",
+  "inside.camel.why": "the hump is a store of fat; many people think it is water, and Sam did too",
+  "inside.volcano": "the story is made up. but which of these is true in the real world?",
+  "inside.volcano.why": "lava is rock so hot that it has melted; dragons are made up",
+  "inside.octopus": "the story is made up. but which of these is true in the real world?",
+  "inside.octopus.why": "an octopus does have eight arms; the knitting and the tea are made up",
+  "inside.penguin": "the story is made up. but which of these is true in the real world?",
+  "inside.penguin.why": "wild polar bears live in the far north, and wild penguins do not; the trip and the talk are made up",
+  "inside.ice": "the story is made up. but which of these is true in the real world?",
+  "inside.ice.why": "ice does float on water; the queen and her ship are made up",
+  "inside.train": "the story is made up. but which of these is true in the real world?",
+  "inside.train.why": "coal was a common fuel for steam trains; Rosa and her trip are made up"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "topic": "holding-a-book",
+ "understand": {
+  "way-up": "a book has a top and a bottom | pictures and words are the right way up when it is held right",
+  "front": "a book has a front cover, a back cover and pages between | the story begins at the front",
+  "one-by-one": "one page at a time, so no part is missed",
+  "care": "pages can bend and tear | turn from the edge, gently",
+  "other-ways": "English books open with the spine on the left | some languages, such as Arabic and Hebrew, use books that open the other way"
+ },
+ "can": {
+  "ready": {"claim":"produce","does":"turns a book the right way up and front cover facing, then opens it"},
+  "turn": {"claim":"produce","does":"turns pages one at a time, in order, without tearing"},
+  "fix": {"claim":"explain","does":"sees what is wrong with how a book is used, puts it right, says or shows why"},
+  "new-book": {"claim":"transfer","does":"finds the front and the first page in a different kind of book"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id":"hand-it-over","can":"ready","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"how": "upside down, front cover facing child", "answer": "turns it the right way up", "slip": "turns it until the picture looks right, but starts at the back", "slip_means": "may use the pictures to find the way up | front may be new"},
+     {"how": "back cover facing child, right way up", "answer": "turns it over to the front", "slip": "turns it over to the front, but opens it somewhere in the middle", "slip_means": "may know the front, not yet that the story starts there | many pages may also have lifted at once"},
+     {"how": "upside down and back cover facing child", "answer": "turns it over and the right way up", "slip": "turns it until the picture looks right, but starts at the back", "slip_means": "may use the pictures to find the way up | front may be new"}]},
+   "materials": "a picture book with a clear picture on the front",
+   "setup": "hold the book out {how} | say nothing about it",
+   "ask": "ask child to get the book ready to read | answer: child {answer}, then opens it from the front",
+   "watch": [
+    {"see": "puts it right and opens at the front", "means": "may know how a book starts", "next": "use a book child has never seen"},
+    {"see": "opens it as it was handed over", "means": "may not have noticed, may not know yet which side is the front, or may just want to begin", "next": "begin reading, stop, say: this looks odd; what can we do?"},
+    {"see": "{slip}", "means": "{slip_means}", "next": "put a finger on the front cover: the story starts here"},
+    {"see": "turns the book round and round", "means": "trying it out", "next": "look for a face or animal in a picture; which way is its head?"}],
+   "safety": ""},
+  {"id":"page-turner","can":"turn","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"book": "a board book with thick pages", "tip": "let child push a page over from its edge", "stuck": "hold the other pages back so that only one is free", "tear": "show a slow push from the edge; mend a loose page together with tape"},
+     {"book": "a picture book with paper pages", "tip": "lift the top corner a little so child can slide a finger under", "stuck": "fan the pages apart a little at the corner, or try a board book", "tear": "mend it together with tape; practice on an old catalog"},
+     {"book": "a big book or catalog with thin pages", "tip": "show one slow turn from the top corner", "stuck": "try a book with thicker pages", "tear": "mend it together with tape; use a book with thicker pages for now"}]},
+   "materials": "{book}",
+   "setup": "sit side by side | book flat on a table, the floor or both laps",
+   "ask": "say: you are the page turner | read or talk about each page, then say: ready | if needed: {tip}",
+   "watch": [
+    {"see": "turns one page each time", "means": "controls the page and keeps the order", "next": "let child decide when to turn"},
+    {"see": "turns several pages at once", "means": "pages may stick, or hands are still learning | may also be in a hurry", "next": "go back together: what did we miss? | {stuck}"},
+    {"see": "turns back to an earlier page", "means": "may like that page, or may not know which way to go", "next": "enjoy it; then show the side where new pages wait"},
+    {"see": "pulls at the page or it tears", "means": "needs a gentler grip, not a telling-off", "next": "{tear}"},
+    {"see": "turns before you finish", "means": "wants to know what comes", "next": "say less on each page"}],
+   "safety": ""},
+  {"id":"puppet-mix-up","can":"fix","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"mistake": "holds the book upside down", "fix": "turn it the right way up, or the pictures are on their heads", "try": "read a page upside down together, look at what goes wrong"},
+     {"mistake": "starts at the last page", "fix": "start at the front, or the end comes first", "try": "start at the last page together, look at what goes wrong"},
+     {"mistake": "turns a whole bunch of pages at once", "fix": "one page at a time, or part of the story is missed", "try": "turn a bunch of pages together, look at what goes wrong"},
+     {"mistake": "pulls hard at the middle of a page", "fix": "turn gently from the edge, or the page may tear", "try": "only pretend with the book; pull hard on a piece of scrap paper instead, look at what happens"}]},
+   "materials": "a sock or soft toy as a puppet | a picture book child knows",
+   "setup": "sit side by side | puppet pretends to read, and {mistake} | do not really tear a page",
+   "ask": "puppet says: something is not right; can you help me? | let child show | ask: what happens if I do it my way? | answer: {fix}",
+   "watch": [
+    {"see": "puts it right and says or shows why", "means": "may know what the rule is for", "next": "puppet makes a new mistake"},
+    {"see": "puts it right, gives no reason", "means": "children can often do the right thing before they can say why", "next": "{try}"},
+    {"see": "laughs and lets the puppet go on", "means": "may enjoy the joke, or may not see the mix-up", "next": "puppet says: I cannot follow my story!"},
+    {"see": "fixes something else", "means": "has noticed another thing", "next": "thank child; then show the mix-up again, slower"}],
+   "safety": ""},
+  {"id":"new-kind-of-book","can":"new-book","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots": {}, "rows": [
+     {"thing": "a notepad that opens upward", "answer": "cover on top, pages lift up", "like_means": "a sensible first try", "like_next": "ask: does that work here? what else could we try?"},
+     {"thing": "a grown-up book with few or no pictures", "answer": "front has the title, print the right way up, pages turn from the right-hand edge", "like_means": "right, this one works like a picture book", "like_next": "ask: what is the same as your picture books? what is different?"},
+     {"thing": "a very small book", "answer": "same as a big one: front first, one page at a time", "like_means": "right, this one works like a picture book", "like_next": "ask: what is the same as your picture books? what is different?"},
+     {"thing": "a folded leaflet", "answer": "find the front, then unfold it one part at a time", "like_means": "a sensible first try", "like_next": "ask: does that work here? what else could we try?"}]},
+   "materials": "{thing}",
+   "setup": "lay {thing} on the floor, back facing up",
+   "ask": "ask: how does this one work? where does it begin? | let child explore first | answer: {answer} | if English is not the language of the book, it may open the other way",
+   "watch": [
+    {"see": "finds the front, then opens it", "means": "uses what is known on a new thing", "next": "look for more things with pages at home or a library; how does each open?"},
+    {"see": "treats it just like a picture book", "means": "{like_means}", "next": "{like_next}"},
+    {"see": "asks you", "means": "asking is a good way to find out", "next": "look for clues together: big title, first picture, which way up the print is"},
+    {"see": "uses it as a toy", "means": "may not see it as a kind of book", "next": "open it slowly yourself, find one interesting thing inside"}],
+   "safety": ""}
+ ],
+ "left_out": {
+  "any screen task": "a screen cannot show whether hands can hold, open and turn",
+  "where the words are and which way print runs": "print-concepts covers it",
+  "title and author": "cover-title-author covers it",
+  "the words front and back as a test": "a child can do it without knowing the words; ask for the action"
+ }
+}

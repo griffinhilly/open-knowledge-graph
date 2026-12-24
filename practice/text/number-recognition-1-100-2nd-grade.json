@@ -1,0 +1,144 @@
+{
+ "title": "Reading and writing numbers to 100",
+ "intro": "Your child is learning to read, write and compare numbers to 100. The left digit counts tens and the right one counts ones, so turned round it is another number.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may read the ones first, or see the two names as one.",
+   "next": "Cover the right digit and ask, \"How many tens?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not read these names yet, or may be guessing.",
+   "next": "Read the names aloud together."
+  },
+  "writes-what-it-hears": {
+   "means": "Your child may be writing forty and then seven in full.",
+   "next": "Lay 40 and 7 on two slips. Put the 7 on top of the 0."
+  },
+  "drops-the-empty-place": {
+   "means": "Your child may not see that an empty place needs a 0.",
+   "next": "Draw two boxes, tens and ones. Ask, \"What goes into the empty one?\""
+  },
+  "mixes-teen-and-ten": {
+   "means": "Your child may hear -teen and -ty alike, as in 17 and 70.",
+   "next": "Say both slowly and ask, \"Which one has seven tens?\""
+  },
+  "turns-two-digits-round": {
+   "means": "This may be a slip, or your child may write the ones first.",
+   "next": "Read aloud what is written and ask, \"Is it what you heard?\""
+  },
+  "sign-the-other-way": {
+   "means": "Your child may mix up the signs, or compare the ones first.",
+   "next": "Ask first, \"Which number has more tens?\" The wide end goes there."
+  },
+  "calls-them-equal": {
+   "means": "Your child may be guessing, or see the same digits in another order.",
+   "next": "Say how many tens each one has."
+  },
+  "misses-equal": {
+   "means": "Your child may expect a difference.",
+   "next": "Read both numbers aloud."
+  }
+ },
+ "tasks": {
+  "find-its-name": {
+   "title": "Find its name",
+   "about": "This checks whether your child can read a two-digit number and find its name."
+  },
+  "write-what-you-hear": {
+   "title": "Write what you hear",
+   "about": "This checks whether your child can write a spoken number."
+  },
+  "which-is-more": {
+   "title": "Which is more?",
+   "about": "This checks whether your child can compare numbers, also with the same digits."
+  },
+  "tell-it-over-the-phone": {
+   "title": "Tell it by phone",
+   "materials": "Paper and pencil for each of you. Two number cards, {a} and {b}, with a line under 6 and 9 to show which way up.",
+   "setup": "Sit back to back, as on the phone.",
+   "say": "Your child lays the two cards into a number and tells you which one. You write what you hear. Show it and ask, \"Is it the same?\" Then the two cards change places. Ask, \"Which of the two is larger? Why, when the digits are the same?\" {hi}, {hn}, is larger than {lo}, {ln}: {bt} tens against {at}.",
+   "watch": [
+    {
+     "see": "Says both names right and points to the tens.",
+     "means": "Your child may be linking the digits, the name and the size.",
+     "next": "Ask, \"Can you make a number between the two?\""
+    },
+    {
+     "see": "Says only the digits, one after the other.",
+     "means": "That works on a phone. It does not show the name.",
+     "next": "Ask, \"How would you say it as one number?\""
+    },
+    {
+     "see": "Calls {lo} {hn}.",
+     "means": "Your child may be turning the digits round.",
+     "next": "Ask, \"Which digit is on the left?\" It tells the tens."
+    },
+    {
+     "see": "Says {hi} is larger, with no reason.",
+     "means": "That is right so far.",
+     "next": "Lay it out as tens and ones with strips and dots."
+    }
+   ]
+  },
+  "where-does-it-live": {
+   "title": "Where does it live?",
+   "materials": "A strip of paper as long as your arm, and a pencil.",
+   "setup": "Write 0 at one end and 100 at the other, no other numbers. Fold the strip in half once and open it: the line is 50.",
+   "say": "Write {n} on a slip without saying it. Ask, \"Read this number. Where on the strip does it belong? How do you know?\" Your child makes a mark, then marks {sw} too. Ask, \"Why are they in different places, with the same digits?\" {n} lies between {lo} and {hi}, nearer to {r}. It is {half} of the way.",
+   "watch": [
+    {
+     "see": "Uses 50 and the tens to find the place.",
+     "means": "Your child may know how large the number is, not only its name.",
+     "next": "Ask, \"What number would you put halfway between 0 and 50?\""
+    },
+    {
+     "see": "Puts {n} and {sw} close together.",
+     "means": "Your child may be looking at the digits and not at their places.",
+     "next": "Ask, \"How many tens has each one?\""
+    },
+    {
+     "see": "Counts little steps from 0 by ones.",
+     "means": "That is right but slow, and the steps often drift.",
+     "next": "Ask, \"Can you start from 50?\""
+    },
+    {
+     "see": "Reads it as {sw}.",
+     "means": "Your child may be reading the ones first.",
+     "next": "Cover the right digit and ask, \"How many tens?\" Then uncover it."
+    }
+   ]
+  },
+  "how-many-or-which-one": {
+   "title": "How many or which one?",
+   "materials": "Nothing. Later, anything with numbers on it, at home or in the street.",
+   "setup": "Write or say these two: {x}, and {y}.",
+   "say": "Ask, \"In which of the two does the number tell how many? What does it tell in the other?\" Answer: {w}. Then say, \"Find three more numbers with two digits. Does each tell how many, how much, or which one?\"",
+   "watch": [
+    {
+     "see": "Says what each number is for.",
+     "means": "Your child may know that numbers do different jobs.",
+     "next": "Ask, \"Would it make sense to add up two bus numbers?\""
+    },
+    {
+     "see": "Says that both tell how many.",
+     "means": "Your child may take each written number for an amount.",
+     "next": "Ask, \"If there were a number 100 there, would there be 100 of them?\""
+    },
+    {
+     "see": "Reads a found number digit by digit.",
+     "means": "Your child may still be learning to read tens and ones together.",
+     "next": "Ask, \"What is the number of tens called?\""
+    },
+    {
+     "see": "Finds a price, a time or an age.",
+     "means": "These are good finds. They tell how much or how long.",
+     "next": "Ask, \"How much of what?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "name": "Read the number. What is it called? Tap one. Then tap the check mark.",
+  "name.why": "The left digit tells the tens, the right digit the ones. 13 to 19 say the ones first."
+ }
+}

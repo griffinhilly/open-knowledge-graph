@@ -1,0 +1,108 @@
+{
+ "title": "Linking verbs",
+ "intro": "Your child is learning that a linking verb joins the subject to a word that tells what it is or what it is like.",
+ "errors": {
+  "takes-the-subject": {
+   "means": "Your child may be answering who or what the sentence is about.",
+   "next": "Ask, \"And what is it like, or what is it?\""
+  },
+  "takes-the-verb": {
+   "means": "Your child has found the link, but the question asks what it joins to.",
+   "next": "Ask, for example, \"The milk went ... what?\""
+  },
+  "takes-when-or-where": {
+   "means": "Your child may be taking any last word.",
+   "next": "Ask, \"Does it tell what the subject is like?\""
+  },
+  "link-taken-for-doing": {
+   "means": "Your child may know words such as turn and grow as things one does.",
+   "next": "Put in was: \"The sky was gray.\""
+  },
+  "doing-taken-for-link": {
+   "means": "Your child may have a list of linking verbs in mind.",
+   "next": "Put in was and ask, \"Leo was the page?\""
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the test yet.",
+   "next": "Say the test for each word in turn."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  }
+ },
+ "tasks": {
+  "what-is-it-like": {
+   "title": "What is it like?",
+   "about": "This checks whether your child can find the word that a linking verb joins to the subject."
+  },
+  "link-or-not": {
+   "title": "Link or not?",
+   "about": "This checks whether your child can tell a link from another use of the same verb."
+  },
+  "one-ending-two-pictures": {
+   "title": "One ending, two pictures",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both sentences: {a} {b}",
+   "say": "Say, \"Draw or act both, but do not tell me which is which. I will guess.\" The difference: {d}. Then ask, \"Which word made the change? Which one tells about the {n}?\"",
+   "watch": [
+    {
+     "see": "Makes two clearly different pictures.",
+     "means": "Your child may see that one word tells about the subject and the other about the doing.",
+     "next": "Ask for a pair of your child's own."
+    },
+    {
+     "see": "Draws the same picture twice.",
+     "means": "The words look so alike that this is common.",
+     "next": "Put in was and ask, \"Does it still say the same?\""
+    },
+    {
+     "see": "Laughs at one of them.",
+     "means": "Your child has very likely seen the difference.",
+     "next": "Ask, \"What is funny about it?\""
+    },
+    {
+     "see": "Says that at home you use the one for the other.",
+     "means": "Many people do when they talk.",
+     "next": "Say that people understand it, and school writing keeps the two apart."
+    }
+   ]
+  },
+  "is-seems-became-stayed": {
+   "title": "Change the link",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {line} Under it write: {links}.",
+   "say": "Say, \"Put each verb in place of is, one at a time.\" Each time ask, \"What do we know now? How sure is the speaker? Was it always so?\" For example: {ex}. Then ask, \"Which one would you use to begin a story, and why?\"",
+   "watch": [
+    {
+     "see": "Tells how two of them differ.",
+     "means": "Your child may see that each link says something of its own.",
+     "next": "Look for seems or became in a book."
+    },
+    {
+     "see": "Says they all mean is.",
+     "means": "That is true in part, since they all join the same two things.",
+     "next": "Ask, \"Which one says it may not be so?\""
+    },
+    {
+     "see": "Finds that one does not fit.",
+     "means": "Your child may well be right.",
+     "next": "Ask what would have to change."
+    },
+    {
+     "see": "Uses another verb, such as remained or looked.",
+     "means": "That is good, if it joins the two.",
+     "next": "Put it on the list."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "find": "The verb is a link. Which word tells what the subject is, or what it is like? Tap one. Then tap the check mark.",
+  "find.why": "The linking verb works like an equals sign. Ask: what is the subject, or what is it like?",
+  "link": "What does the verb in capitals do here? Tap one. Then tap the check mark.",
+  "link.l": "Put in is or was. The sentence still tells what the subject is, or what it is like.",
+  "link.n": "Nothing here tells what the subject is or is like. Put in is or was, and the sentence turns silly or breaks.",
+  "link.deer": "The deer came into sight. At the gate tells where, not what the deer is like."
+ }
+}

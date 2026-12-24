@@ -1,0 +1,116 @@
+{
+ "title": "Ways to add in your head",
+ "intro": "Your child is learning that one sum can be worked out in several ways, and all give the same answer. Some numbers make one way shorter than another, and a sum your child knows can help with one they do not.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "Lay it out with blocks. Name the first pile, then touch only the others while your child counts on."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Put out both piles and move a finger around all of them. Ask, \"How many in all?\""
+  }
+ },
+ "tasks": {
+  "another-way-to-get-there": {
+   "title": "Another way there",
+   "materials": "Nothing, or blocks or paper if wanted.",
+   "setup": "Any quiet moment will do.",
+   "say": "\"{a} and {b}. How many? How did you do it?\" Say the way back in your own words and ask, \"Is that what you did?\" Then ask, \"Could someone else do it another way?\" If your child has no other way, show one: {w1}. Or: {w2}. Ask, \"Did it come to the same?\" The answer is {t}.",
+   "watch": [
+    {
+     "see": "Finds a second way and tells both.",
+     "means": "Your child may see that many roads lead to one answer.",
+     "next": "Ask, \"Which one do you like for these numbers?\""
+    },
+    {
+     "see": "Says, \"I just know it.\"",
+     "means": "Your child may know it by heart. That is right.",
+     "next": "Ask, \"How would you show it to someone who does not know?\""
+    },
+    {
+     "see": "Has one way only.",
+     "means": "One way is enough to be right.",
+     "next": "Show one of the others with blocks and say, \"This is my way.\""
+    },
+    {
+     "see": "Gets two different answers.",
+     "means": "One of the two ways has a slip.",
+     "next": "Lay it out with blocks and go through both ways slowly."
+    },
+    {
+     "see": "Counts all from one.",
+     "means": "It is right, and a sure way.",
+     "next": "Do your way next to it and compare the ends."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "i-do-just-what-you-say": {
+   "title": "I do what you say",
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards.",
+   "setup": "Put piles of {a} and {b} in front of you, not in front of your child. Your child only talks.",
+   "say": "\"I forgot how to add. Tell me what to do, but do not tell me the answer.\" Do just what your child says and no more, and stop when your child stops. At the end ask, \"So how many is it? Did I do what you meant?\" The answer is {t}. Any way that gets there is right.",
+   "watch": [
+    {
+     "see": "Gives steps that you can follow.",
+     "means": "Your child may be able to look at their own way from outside.",
+     "next": "Next time leave out the blocks and say, \"Tell me what to think.\""
+    },
+    {
+     "see": "Says, \"Count them.\"",
+     "means": "It is a good start and a right way.",
+     "next": "Start with the pile of {b}, stop there and ask, \"What now?\""
+    },
+    {
+     "see": "Says the answer.",
+     "means": "Your child may have the answer and not the way.",
+     "next": "Say, \"How would I find it if you were not here?\""
+    },
+    {
+     "see": "Takes the blocks and shows you.",
+     "means": "Showing is telling too.",
+     "next": "Do it after your child, and say out loud what was done."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "sums-i-know-help-the-others": {
+   "title": "Sums that help",
+   "materials": "Four slips of paper and a pencil. If your child wants them, 18 large blocks, or other large things that are all alike, such as spoons or playing cards.",
+   "setup": "Write one sum on each slip: {list}. Read them out.",
+   "say": "\"Make two piles: sums that you just know, and sums that you have to work out.\" Your child then picks one to work out. Ask, \"Is there one in the other pile that could help? How?\" If all the slips are in one pile, that is fine too. Ask which two slips belong together. One pair that helps: {ex}. Other pairs are possible.",
+   "watch": [
+    {
+     "see": "Puts two slips together and tells what changes.",
+     "means": "Your child may use a known sum to find a new one.",
+     "next": "Let your child write a new slip that belongs with one of them."
+    },
+    {
+     "see": "Works each one out alone.",
+     "means": "It is right. Your child does not need the help yet.",
+     "next": "Lay two slips side by side and ask, \"What is the same? What is different?\""
+    },
+    {
+     "see": "Says they know them all.",
+     "means": "That may be so.",
+     "next": "Ask which two belong together, and why."
+    },
+    {
+     "see": "Knows none of them yet.",
+     "means": "The sums may be new.",
+     "next": "Work out one with blocks, then change one block and ask again."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use the pencil sitting down."
+  },
+  "mixed-sums-any-way": {
+   "title": "Mixed sums",
+   "about": "Your child picks the total in a mix of doubles, neighbor numbers and sums past ten."
+  }
+ }
+}

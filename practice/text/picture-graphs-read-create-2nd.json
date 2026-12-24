@@ -1,0 +1,116 @@
+{
+ "title": "Picture graphs with keys",
+ "intro": "Your child is learning to use a key, where one picture stands for more than one thing. Pictures are what count, not how large or how far apart they are drawn.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be passing over the key, giving only one row, or counting one picture too many or too few.",
+   "next": "Ring the extra pictures and write under each what it is worth."
+  },
+  "fits-only-some": {
+   "means": "Your child may be checking only the first number.",
+   "next": "Try the key on each number in turn. Ask, \"Does it come out even?\""
+  },
+  "wrong-group": {
+   "means": "This may be a guess, or a slip in counting by twos, threes or fives.",
+   "next": "Count aloud by that key. Ask, \"Do you land on the number?\""
+  },
+  "counts-the-pictures": {
+   "means": "Your child may not be looking at what one star is worth.",
+   "next": "Point to the key and ask, \"How many does one star stand for?\""
+  },
+  "adds-instead": {
+   "means": "Your child may hear two numbers and add them.",
+   "next": "Ask, \"Which row is longer, and by how much?\""
+  },
+  "reads-one-row": {
+   "means": "Your child may be stopping after reading one row.",
+   "next": "Read the other row too, then compare."
+  },
+  "one-picture-off": {
+   "means": "Your child may have lost count.",
+   "next": "Count the stars again, with a finger on each."
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be losing the row on the way.",
+   "next": "Lay a ruler under the row that is asked for."
+  }
+ },
+ "tasks": {
+  "how-many-more-with-a-key": {
+   "title": "How many more?",
+   "about": "This checks whether your child can find how many more when a picture is worth 2, 3, 4, 5 or 10."
+  },
+  "which-key-fits": {
+   "title": "Which key fits?",
+   "about": "This checks whether your child can pick a key that needs no cut pictures."
+  },
+  "try-two-keys": {
+   "title": "Try two keys",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the numbers down: {d}.",
+   "say": "Ask, \"Which numbers could one picture stand for, so that no picture has to be cut?\" Some that work: {k}. Your child draws the graph with two of them, each with its key. Ask, \"Which one would you hang on the wall? Why?\" With the largest of these keys the rows have {n} pictures.",
+   "watch": [
+    {
+     "see": "Finds keys by counting in steps, or by sharing out.",
+     "means": "Your child may see that the key must fit every number.",
+     "next": "Ask, \"Which key would you take if one row had 60?\""
+    },
+    {
+     "see": "Takes 1.",
+     "means": "That always works, but the rows are long.",
+     "next": "Ask, \"How many pictures is that altogether? Could you save some?\""
+    },
+    {
+     "see": "Takes a key that fits only one of the numbers.",
+     "means": "Your child may have tested one number.",
+     "next": "Try it together on the smallest number."
+    },
+    {
+     "see": "Likes the graph with more pictures better.",
+     "means": "That is a matter of taste, since both show the same.",
+     "next": "Ask, \"Which one is quicker to read?\" Time it."
+    }
+   ]
+  },
+  "big-pictures-small-pictures": {
+   "title": "Big pictures, small pictures",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw two rows from one start line. In the top row draw {a} large {x}, spread out so that it is the longer row. In the bottom row draw {b} small {y}, close together. Write the key: one picture is {k} animals.",
+   "say": "Say, \"A friend sees the long row and says there are more {x}. What do you tell the friend? How many more or fewer are there really? How should the graph be drawn?\" Answer: {t}. With the same size and spacing, the longer row really has more.",
+   "watch": [
+    {
+     "see": "Uses the count and the key, and says how to draw it fairly.",
+     "means": "Your child may know what counts on a picture graph.",
+     "next": "Ask, \"Large animals, small pictures: is that allowed?\" It is. A picture need not show the size."
+    },
+    {
+     "see": "Says that the {x} have more because they are bigger.",
+     "means": "Your child may be mixing up the size of the animal with how many there are.",
+     "next": "Ask, \"Does the key say anything about size?\""
+    },
+    {
+     "see": "Gives the difference in pictures only.",
+     "means": "Your child may be forgetting the key at the end.",
+     "next": "Ask, \"Each of these extra pictures is how many animals?\""
+    },
+    {
+     "see": "Says that the graph is wrong.",
+     "means": "It can be read, but it misleads.",
+     "next": "Ask, \"What is right on it, and what tricks the eye?\""
+    }
+   ]
+  },
+  "what-is-a-star-worth": {
+   "title": "What is a star worth?",
+   "about": "This checks whether your child can read rows of stars with a key and find how many more."
+  }
+ },
+ "lines": {
+  "more-votes": "How many more votes did red get than blue? Tap one. Then tap the check mark.",
+  "more-votes.why": "Count how many more pictures red has. Then count each one for what the key says.",
+  "which-key": "One picture stands for 2, 3 or 5 things. Which key draws all three numbers with whole pictures? Tap one. Then tap the check mark.",
+  "which-key.two": "All three are even numbers. 3 and 5 leave something over in at least one of them.",
+  "which-key.three": "All three are in the count by threes. 2 and 5 leave something over in at least one of them.",
+  "which-key.five": "All three end in 5 or 0. 2 and 3 leave something over in at least one of them."
+ }
+}

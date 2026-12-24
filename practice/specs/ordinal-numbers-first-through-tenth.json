@@ -1,0 +1,444 @@
+{
+ "topic": "ordinal-numbers-first-through-tenth",
+ "understand": {
+  "place": "third tells which one in a line; three tells how many",
+  "front": "a place needs a starting end: change the end and the places change",
+  "words": "first, second, third and fifth do not sound like one, two, three and five; most others add a sound at the end",
+  "last": "last is the one at the end, whatever the length of the line"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds the first, the last and another place in a line with a clear front"
+  },
+  "which": {
+   "claim": "explain",
+   "does": "gives one thing for third and three things for three"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says the place words in order"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "uses place words to give orders and to put a mistake right"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells someone where a thing is by its place and the end to start from"
+  },
+  "pass": {
+   "claim": "explain",
+   "does": "works out the new places when one passes another"
+  }
+ },
+ "errors": {
+  "starts-at-the-wrong-end": {
+   "looks": "picks the one in that place from the other end",
+   "suggests": "may count from the left every time, or not see the flag as the front",
+   "next": "line up toys, put a flag at one end, walk along from the flag; then move the flag"
+  },
+  "one-place-off": {
+   "looks": "picks the one just before or just after",
+   "suggests": "may have skipped one or counted one twice, or started counting after the first",
+   "next": "touch each one and say: first, second, third"
+  },
+  "place-not-known": {
+   "looks": "picks one further off",
+   "suggests": "may not know this place word yet, or may be guessing",
+   "next": "use first, second and last only, with three toys"
+  }
+ },
+ "tasks": [
+  {
+   "id": "waiting-for-the-bus",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "end": [
+      "left",
+      "right"
+     ]
+    },
+    "rows": [
+     {
+      "len": "5",
+      "nth": "second",
+      "wrong": "the fourth one"
+     },
+     {
+      "len": "5",
+      "nth": "fourth",
+      "wrong": "the second one"
+     },
+     {
+      "len": "6",
+      "nth": "second",
+      "wrong": "the fifth one"
+     },
+     {
+      "len": "6",
+      "nth": "fifth",
+      "wrong": "the second one"
+     },
+     {
+      "len": "7",
+      "nth": "third",
+      "wrong": "the fifth one"
+     }
+    ]
+   },
+   "materials": "{len} toys, or socks and spoons as people | a box as the bus",
+   "setup": "toys in a line, a little apart, bus at the {end} end as child sees it | first in line = nearest the bus",
+   "ask": "ask: who is first in line for the bus? who is last? | then: who is {nth}? | ask in mixed order on another day | answer for {nth}: count from the bus",
+   "watch": [
+    {
+     "see": "touches the right one each time",
+     "means": "may know that places start at the bus",
+     "next": "drive the bus to the other end: who is first now?"
+    },
+    {
+     "see": "for {nth}, touches {wrong}",
+     "means": "may have started from the back",
+     "next": "say: the bus is here; touch the first one, then go on"
+    },
+    {
+     "see": "gives {nth} to one next to the right one",
+     "means": "may have lost the place while counting, or a word may be new",
+     "next": "say the words together, one touch each"
+    },
+    {
+     "see": "puts them on the bus, all of them",
+     "means": "the ride is the fun part",
+     "next": "let them get on one by one: who gets on first? next?"
+    }
+   ],
+   "safety": "things too big to swallow"
+  },
+  {
+   "id": "third-or-three",
+   "can": "which",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "ord": "third",
+      "num": "three",
+      "a": "the third one",
+      "b": "three of them"
+     },
+     {
+      "ord": "second",
+      "num": "two",
+      "a": "two of them",
+      "b": "the second one"
+     },
+     {
+      "ord": "fourth",
+      "num": "four",
+      "a": "the fourth one",
+      "b": "four of them"
+     },
+     {
+      "ord": "fifth",
+      "num": "five",
+      "a": "five of them",
+      "b": "the fifth one"
+     }
+    ]
+   },
+   "materials": "8 {things} | a cup to mark the front",
+   "setup": "{things} in a row, cup at one end: the front",
+   "ask": "say: the cup is the front | ask: give me {a} | put back what was moved | ask: give me {b} | then: what is different? | answer: {ord} is one, counted from the cup; {num} means {num} of them, any ones",
+   "watch": [
+    {
+     "see": "one for {ord}, a group for {num}",
+     "means": "may hear the two words as different questions",
+     "next": "child asks, adult does it, and gets one wrong"
+    },
+    {
+     "see": "gives {num} things for {ord}",
+     "means": "may hear {ord} as {num} | common",
+     "next": "touch from the cup, saying first and so on; stop at {ord}: only this one"
+    },
+    {
+     "see": "gives one thing both times",
+     "means": "may hear {num} as {ord}, or stay with one kind of question",
+     "next": "say: {num} of them; hold out both hands"
+    },
+    {
+     "see": "gives one thing for {ord}, from the wrong end",
+     "means": "the idea may be there | the start is not",
+     "next": "move the cup along: this is first"
+    }
+   ],
+   "safety": "small objects | choking risk for a child under 3 or one who mouths things | use big blocks, socks or spoons"
+  },
+  {
+   "id": "parade",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "5",
+      "start": "child starts",
+      "words": "first, second, third, fourth, fifth"
+     },
+     {
+      "n": "7",
+      "start": "adult calls the first two, child goes on",
+      "words": "third, fourth, fifth, sixth, seventh"
+     },
+     {
+      "n": "10",
+      "start": "adult calls the first five, child goes on",
+      "words": "sixth, seventh, eighth, ninth, tenth"
+     },
+     {
+      "n": "10",
+      "start": "child starts, adult joins in only when child waits for help",
+      "words": "first, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth"
+     }
+    ]
+   },
+   "materials": "{n} toys or socks",
+   "setup": "{n} toys wait at one side | clear strip of floor for the parade",
+   "ask": "toys march past one at a time | child calls out the place of each as it passes | {start} | right: {words}",
+   "watch": [
+    {
+     "see": "says the place words in order",
+     "means": "may have the words ready",
+     "next": "ask in the middle: who comes next? what place?"
+    },
+    {
+     "see": "says counting words, such as one, two, three",
+     "means": "counting words come first for many",
+     "next": "say: the one in front is first; next is ..."
+    },
+    {
+     "see": "makes up a word, such as threeth or fiveth",
+     "means": "has heard how the words are built | not careless",
+     "next": "say the usual word, march on"
+    },
+    {
+     "see": "stops partway",
+     "means": "the later words may be new",
+     "next": "say the last two words again together, then the next"
+    }
+   ],
+   "safety": "clear floor | things too big to swallow"
+  },
+  {
+   "id": "boss-of-the-train",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "second one",
+      "y": "third one"
+     },
+     {
+      "x": "third one",
+      "y": "fourth one"
+     },
+     {
+      "x": "first one",
+      "y": "second one"
+     },
+     {
+      "x": "first one",
+      "y": "last one"
+     }
+    ]
+   },
+   "materials": "5 toys or blocks, all different | a sheet of paper as the engine",
+   "setup": "engine on the floor, things in a pile | first = right behind the engine",
+   "ask": "child is the boss, says who goes first, second, third, fourth, fifth | adult builds just what is said | when it is built, adult says: oops, the train shook! and lets the {x} and the {y} change places, in full view | ask: what place is each one in now? | then: tell me how to put it right",
+   "watch": [
+    {
+     "see": "gives orders with place words, puts the slip right with them",
+     "means": "may use the words to steer somebody else",
+     "next": "adult shakes up two that are not neighbors, child looks away"
+    },
+    {
+     "see": "says this one, then that one",
+     "means": "knows the order wanted | the words can come later",
+     "next": "adult asks each time: is that the second one?"
+    },
+    {
+     "see": "moves them back without saying anything",
+     "means": "sees the slip | shows it by doing",
+     "next": "say what child did: now it is second again"
+    },
+    {
+     "see": "says the old places",
+     "means": "may think a toy keeps its place word",
+     "next": "point from the engine: first, second ... who is here now?"
+    }
+   ],
+   "safety": "things too big to swallow | the paper can slip: tape it down"
+  },
+  {
+   "id": "under-which-one",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "len": [
+      "6",
+      "8",
+      "10"
+     ],
+     "eyes": [
+      "adult shuts eyes",
+      "adult turns round",
+      "adult waits outside the door"
+     ]
+    }
+   },
+   "materials": "{len} sheets of paper, all alike | one flat thing to hide, such as a drawn star",
+   "setup": "sheets in a row across the floor | {eyes} while child hides the star under one sheet",
+   "ask": "say: tell me where it is, with words only, no pointing | adult does just what is said | if child does not say which end to start from, adult picks one end and starts there | if it is the wrong sheet, ask: why did I land in the wrong place? what else do I need to know? | if it is right by luck: how could I know which end to start from? | right: a place word and the end to start from",
+   "watch": [
+    {
+     "see": "says a place word and the end",
+     "means": "may know that a place needs a start",
+     "next": "swap: adult hides, tells a place and an end"
+    },
+    {
+     "see": "says a place word only",
+     "means": "may think there is one front that everybody knows | common",
+     "next": "ask: from which end?"
+    },
+    {
+     "see": "says over there, or points",
+     "means": "showing is quicker than telling",
+     "next": "shut your eyes: I can only hear you"
+    },
+    {
+     "see": "says a number, such as number four",
+     "means": "a clear way too",
+     "next": "say: the fourth one, counted from where?"
+    }
+   ],
+   "safety": "papers slip: no running or stepping on them"
+  },
+  {
+   "id": "one-passes-another",
+   "can": "pass",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "from": "second",
+      "to": "first"
+     },
+     {
+      "from": "third",
+      "to": "second"
+     },
+     {
+      "from": "fourth",
+      "to": "third"
+     },
+     {
+      "from": "fifth",
+      "to": "fourth"
+     }
+    ]
+   },
+   "materials": "5 toys | a line on the floor as the finish",
+   "setup": "toys in a line running to the finish, not there yet | first = nearest the finish | say the places together once",
+   "ask": "say: the one in {from} place runs faster and passes just one | ask, before anything moves: what place is it in now? and the one it passed? | then move it and look | answer: {to} now; the one it passed is {from}",
+   "watch": [
+    {
+     "see": "says {to}, and {from} for the other",
+     "means": "may see that both places change",
+     "next": "it passes one more, if there is one: what place now?"
+    },
+    {
+     "see": "says {from} again",
+     "means": "may think the place belongs to the toy",
+     "next": "move it slowly, say the places again from the finish"
+    },
+    {
+     "see": "says a later place",
+     "means": "bigger number may sound like further ahead | common",
+     "next": "ask: how many are in front of it now?"
+    },
+    {
+     "see": "cares only who wins",
+     "means": "racing is the fun part",
+     "next": "let them finish; call out the places as they come in"
+    }
+   ],
+   "safety": "things too big to swallow | clear floor"
+  },
+  {
+   "id": "from-the-flag",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "ordinalPick",
+   "params": {
+    "things": [
+     "bear",
+     "hat",
+     "cup",
+     "star",
+     "moon",
+     "apple",
+     "fish",
+     "shoe"
+    ],
+    "count": 5
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "dates and page numbers": "reading numbers is another skill",
+  "eleventh and later": "later",
+  "first, next, last in a story or a job": "sequencing-events-in-order",
+  "the one in the middle of a line": "it is the same place from both ends, so it hides a wrong start"
+ }
+}

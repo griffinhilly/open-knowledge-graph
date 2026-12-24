@@ -1,0 +1,130 @@
+{
+ "title": "Kinds of angles",
+ "intro": "Your child is learning to name angles by how far one side is turned from the other: acute, right, obtuse or straight. The length of the sides does not matter.",
+ "errors": {
+  "misses-the-square-corner": {
+   "means": "Your child may know a right angle only as a letter L.",
+   "next": "Turn a paper corner until it fits."
+  },
+  "calls-it-square": {
+   "means": "Your child may be going by a rough look (some of these angles come close to a right angle), or may be guessing.",
+   "next": "Hold a paper corner in it."
+  },
+  "mixes-the-two-names": {
+   "means": "Your child may know the difference but not yet the words.",
+   "next": "Hold a paper corner in it. Narrower is acute, wider is obtuse, and no bend is straight."
+  },
+  "takes-straight-for-obtuse": {
+   "means": "Your child may take a straight angle for a very wide obtuse angle.",
+   "next": "Lay a ruler along both sides and ask, \"Is there any bend?\""
+  },
+  "wrong-group": {
+   "means": "Your child may not have pictured the hands.",
+   "next": "Draw the clock and count the numbers between the hands."
+  },
+  "forgets-the-short-hand-moves": {
+   "means": "Your child may be leaving the short hand on the full hour, which would make a right angle here.",
+   "next": "Draw it: the short hand moves on from the number as the minutes pass. At half past it stands halfway to the next one."
+  }
+ },
+ "tasks": {
+  "close-to-a-right-angle": {
+   "title": "Close to a right angle",
+   "about": "This checks whether your child can name an angle that is close to a right angle too."
+  },
+  "hands-of-the-clock": {
+   "title": "Hands of the clock",
+   "about": "This checks whether your child can picture the hands at a given time and judge the angle."
+  },
+  "two-pencils-cross": {
+   "title": "Two pencils cross",
+   "materials": "Two pencils or straws, paper, and a second sheet with a square corner.",
+   "setup": "Lay the pencils across each other in the middle, {how}. Cover the other three angles with your hand.",
+   "say": "Say, \"You see one angle. What are the other three? Why must it be so?\" Then take your hand away and test with the paper corner. Answer: {ans}. Then ask, \"Can you lay them so that exactly one is a right angle?\" (No.)",
+   "watch": [
+    {
+     "see": "Sees that two neighbors make a straight line together.",
+     "means": "Your child may be working angles out as well as looking.",
+     "next": "Ask, \"If one is 70 degrees, how much are the others?\" (110, 70, 110.)"
+    },
+    {
+     "see": "Guesses right, with no reason.",
+     "means": "It may be luck.",
+     "next": "Lay one pencil along the edge of the paper and turn the other slowly."
+    },
+    {
+     "see": "Thinks the longer pencil ends make a larger angle.",
+     "means": "Your child may be going by the length of the sides.",
+     "next": "Pull one pencil along without turning it and ask, \"Did the angle change?\""
+    },
+    {
+     "see": "Mixes up the words acute and obtuse.",
+     "means": "Your child knows the angles but not yet the words.",
+     "next": "Say: less than the paper corner, or more than the paper corner."
+    }
+   ],
+   "safety": "Keep pencil points away from faces."
+  },
+  "fold-it-from-a-scrap": {
+   "title": "Fold it from a scrap",
+   "materials": "A scrap of paper with a torn, wavy edge and no straight side.",
+   "setup": "Say, \"No ruler and no corners, only folding.\"",
+   "say": "Say, \"Make {goal}.\" Give time, and allow any way. Ask, \"How can you be sure?\" One way: {how}. Test: {test}.",
+   "watch": [
+    {
+     "see": "Uses the first fold as a straight angle and halves it.",
+     "means": "Your child may see how the kinds are related.",
+     "next": "Ask, \"Which other angles can you fold from here?\""
+    },
+    {
+     "see": "Folds twice, but the first fold does not lie on itself.",
+     "means": "The angle comes out crooked.",
+     "next": "Ask, \"Is the first fold line exactly on top of itself?\""
+    },
+    {
+     "see": "Thinks a larger scrap gives a larger angle.",
+     "means": "Your child may be going by size and not by opening.",
+     "next": "Fold a tiny scrap the same way and lay one on the other."
+    },
+    {
+     "see": "Is stuck at the start.",
+     "means": "Having no edge to begin with is odd.",
+     "next": "Say, \"Make one fold, anywhere, and look at the line.\""
+    }
+   ]
+  },
+  "triangle-to-order": {
+   "title": "Triangle to order",
+   "materials": "Paper, pencil, ruler, and a sheet with a square corner.",
+   "setup": "Say, \"Some of these orders cannot be filled.\"",
+   "say": "Say, \"Draw {order}. If you think there is none, show me why.\" Test the angles with the paper corner. Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Draws it, or shows where the sides fail to meet.",
+     "means": "Your child may be reasoning from the angles.",
+     "next": "Ask, \"What is the most right or obtuse angles a triangle can have?\" (One.)"
+    },
+    {
+     "see": "Says it cannot be done after one try.",
+     "means": "Your child may be right, or may have stopped too soon.",
+     "next": "Ask, \"What goes wrong? Show me.\""
+    },
+    {
+     "see": "Draws a shape that does not close, or has four sides.",
+     "means": "Your child may be looking at one part of the order only.",
+     "next": "Count the sides and run a finger all the way round."
+    },
+    {
+     "see": "Draws it lying on another side.",
+     "means": "That is just as right.",
+     "next": "Go on."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "clock": "Picture a clock with hands. How big is the smaller angle between them? Tap one. Then tap the check mark.",
+  "clock.less": "One number to the next is 30 degrees. Three numbers make a right angle. Here the hands are less than three numbers apart.",
+  "clock.more": "One number to the next is 30 degrees. Three numbers make a right angle. Here the hands are more than three numbers apart."
+ }
+}

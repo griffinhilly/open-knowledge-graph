@@ -1,0 +1,594 @@
+{
+ "topic": "english-word-order-svo",
+ "understand": {
+  "order": "in a plain English sentence that tells something: subject, verb, object: the dog buried a bone",
+  "why": "nouns do not change their shape in English, so the place tells who does it and who it is done to",
+  "swap": "swap the two nouns and the story turns around: the hen chased the fox",
+  "extra": "words for when, where and how stand around the three; mostly not between verb and object",
+  "other": "questions, was chased by, and lines such as down the hill ran a goat go another way",
+  "world": "many languages put the verb last (Japanese, Turkish) or first (Irish, Welsh); no order is better"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "finds out from the sentence who does it, also when the story is silly or turned around"
+  },
+  "jobs": {
+   "claim": "recognize",
+   "does": "tells subject, verb, object and extra words apart"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds different sentences from the same words"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "tells when swapping two nouns changes the story"
+  },
+  "others": {
+   "claim": "transfer",
+   "does": "tries the order of another language"
+  }
+ },
+ "errors": {
+  "goes-by-what-is-likely": {
+   "looks": "says the giant carried the baby",
+   "suggests": "may go by what happens in life, not by the words",
+   "next": "read it slowly and draw it"
+  },
+  "first-named-is-the-doer": {
+   "looks": "takes the first name for the one who does it",
+   "suggests": "works in most sentences, not with was chased by",
+   "next": "ask: who does the chasing here?"
+  },
+  "last-named-is-the-doer": {
+   "looks": "takes the last name for the one who does it",
+   "suggests": "may be guessing, or may hold on to the last word heard",
+   "next": "ask: who does it? act it out"
+  },
+  "both": {
+   "looks": "says that both do it",
+   "suggests": "may not trust the sentence to tell",
+   "next": "act it out with two toys"
+  },
+  "swaps-doer-and-receiver": {
+   "looks": "calls the object the subject, or the other way around",
+   "suggests": "may go by which noun seems to matter",
+   "next": "ask: who does it? who or what is it done to?"
+  },
+  "first-word-is-the-subject": {
+   "looks": "calls a word for when or how the subject",
+   "suggests": "may take whatever comes first",
+   "next": "ask: who does it?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-does-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "mouse",
+      "show": "The mouse chased the cat.",
+      "a": "the mouse",
+      "no": {
+       "the cat": "goes-by-what-is-likely",
+       "both": "both"
+      }
+     },
+     {
+      "id": "mouse2",
+      "show": "The cat was chased by the mouse.",
+      "a": "the mouse",
+      "no": {
+       "the cat": "first-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "goat",
+      "show": "Down the road the goat pulled the farmer.",
+      "a": "the goat",
+      "no": {
+       "the farmer": "goes-by-what-is-likely",
+       "both": "both"
+      }
+     },
+     {
+      "id": "ines",
+      "show": "Tunde was helped by Ines.",
+      "a": "Ines",
+      "no": {
+       "Tunde": "first-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "tunde",
+      "show": "Tunde helped Ines.",
+      "a": "Tunde",
+      "no": {
+       "Ines": "last-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "baby",
+      "show": "The baby carried the giant.",
+      "a": "the baby",
+      "no": {
+       "the giant": "goes-by-what-is-likely",
+       "both": "both"
+      }
+     },
+     {
+      "id": "giant",
+      "show": "The giant was carried by the baby.",
+      "a": "the baby",
+      "no": {
+       "the giant": "first-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "sheep",
+      "show": "With a loud cry the sheep scared the dog.",
+      "a": "the sheep",
+      "no": {
+       "the dog": "goes-by-what-is-likely",
+       "both": "both"
+      }
+     },
+     {
+      "id": "whale",
+      "show": "The boat was pulled by the whale.",
+      "a": "the whale",
+      "no": {
+       "the boat": "first-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "The boat pulled the whale.",
+      "a": "the boat",
+      "no": {
+       "the whale": "last-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "mei",
+      "show": "It was the bear that Mei frightened.",
+      "a": "Mei",
+      "no": {
+       "the bear": "first-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "nurse",
+      "show": "The nurse that the boy thanked went home.",
+      "a": "the boy",
+      "no": {
+       "the nurse": "first-named-is-the-doer",
+       "both": "both"
+      }
+     },
+     {
+      "id": "each",
+      "show": "Mei and Tunde helped each other.",
+      "a": "both",
+      "no": {
+       "Mei": "first-named-is-the-doer",
+       "Tunde": "last-named-is-the-doer"
+      }
+     },
+     {
+      "id": "pull",
+      "show": "The goat and the dog pulled the cart.",
+      "a": "both",
+      "no": {
+       "the goat": "first-named-is-the-doer",
+       "the dog": "last-named-is-the-doer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-job",
+   "can": "jobs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "s": "subject: who or what does it",
+     "v": "verb: what is done",
+     "o": "object: who or what it is done to",
+     "x": "extra: when, where or how"
+    },
+    "items": [
+     {
+      "t": "The DOG buried a bone.",
+      "g": "s",
+      "e": {
+       "o": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "Yesterday the BOYS fixed a kite.",
+      "g": "s",
+      "e": {
+       "o": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "Quickly my AUNT shut the gate.",
+      "g": "s",
+      "e": {
+       "o": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "The BONE hit the dog.",
+      "g": "s",
+      "e": {
+       "o": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "Now the WIND moves the leaves.",
+      "g": "s",
+      "e": {
+       "o": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "Often RAVI bakes bread.",
+      "g": "s",
+      "e": {
+       "o": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "The dog BURIED a bone.",
+      "g": "v"
+     },
+     {
+      "t": "Yesterday the boys FIXED a kite.",
+      "g": "v"
+     },
+     {
+      "t": "Our teacher PLAYS the drum.",
+      "g": "v"
+     },
+     {
+      "t": "Today Rosa PAINTED the fence.",
+      "g": "v"
+     },
+     {
+      "t": "The wind MOVES the leaves.",
+      "g": "v"
+     },
+     {
+      "t": "Slowly the cook OPENED the oven.",
+      "g": "v"
+     },
+     {
+      "t": "The dog buried a BONE.",
+      "g": "o",
+      "e": {
+       "s": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "Today Rosa painted the FENCE.",
+      "g": "o",
+      "e": {
+       "s": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "The mouse chased the CAT.",
+      "g": "o",
+      "e": {
+       "s": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "We met LEO at the station.",
+      "g": "o",
+      "e": {
+       "s": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "My uncle washes the CAR here.",
+      "g": "o",
+      "e": {
+       "s": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "She threw the BALL high.",
+      "g": "o",
+      "e": {
+       "s": "swaps-doer-and-receiver"
+      }
+     },
+     {
+      "t": "TODAY Rosa painted the fence.",
+      "g": "x",
+      "e": {
+       "s": "first-word-is-the-subject"
+      }
+     },
+     {
+      "t": "SLOWLY the cook opened the oven.",
+      "g": "x",
+      "e": {
+       "s": "first-word-is-the-subject"
+      }
+     },
+     {
+      "t": "YESTERDAY the boys fixed a kite.",
+      "g": "x",
+      "e": {
+       "s": "first-word-is-the-subject"
+      }
+     },
+     {
+      "t": "My uncle washes the car HERE.",
+      "g": "x"
+     },
+     {
+      "t": "We ate lunch OUTSIDE.",
+      "g": "x"
+     },
+     {
+      "t": "Ravi OFTEN bakes bread.",
+      "g": "x"
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-all-you-can",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "the, the, dog, cat, chased, yesterday",
+      "ex": "Yesterday the dog chased the cat; The cat chased the dog yesterday",
+      "x": "yesterday"
+     },
+     {
+      "words": "a, the, snake, frog, saw, today",
+      "ex": "Today a snake saw the frog; The frog saw a snake today",
+      "x": "today"
+     },
+     {
+      "words": "my, your, horse, goat, follows, often",
+      "ex": "My horse often follows your goat; Your goat follows my horse often",
+      "x": "often"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors with round tips",
+   "setup": "write each word on a slip: {words}",
+   "ask": "child makes as many sentences as possible, uses every slip each time and reads each one aloud | two of them: {ex} | ask: which two tell opposite stories? where can {x} stand? where does it sound wrong?",
+   "watch": [
+    {
+     "see": "swaps the animals and tells how the story changes",
+     "means": "may see that the place tells who does it",
+     "next": "ask: how does a reader know who does it?"
+    },
+    {
+     "see": "moves only {x}",
+     "means": "may know that it can stand in more than one place",
+     "next": "ask: what happens if the two animals trade places?"
+    },
+    {
+     "see": "puts {x} between the verb and the next noun",
+     "means": "many languages do this; English mostly does not",
+     "next": "read it aloud and try it at the end"
+    },
+    {
+     "see": "makes a question or a line as in a poem",
+     "means": "good English too, with another order",
+     "next": "ask: how does the voice change?"
+    }
+   ],
+   "safety": "scissors: sit down to cut"
+  },
+  {
+   "id": "does-the-swap-matter",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The hen chased the fox.",
+      "b": "The fox chased the hen.",
+      "ans": "another event: now the fox runs after the hen"
+     },
+     {
+      "a": "Ada met Ben.",
+      "b": "Ben met Ada.",
+      "ans": "the same event: if one meets the other, both meet"
+     },
+     {
+      "a": "The boy paid the baker.",
+      "b": "The baker paid the boy.",
+      "ans": "another event: the money goes the other way"
+     },
+     {
+      "a": "The red car stands beside the bus.",
+      "b": "The bus stands beside the red car.",
+      "ans": "the same: if one is beside the other, both are"
+     }
+    ]
+   },
+   "materials": "two toys or two spoons to act with",
+   "setup": "say: {a} | then: {b}",
+   "ask": "child acts both with the two toys | ask: is it the same event or another one? | answer: {ans} | ask: which other verbs are like that?",
+   "watch": [
+    {
+     "see": "acts it and gives a reason",
+     "means": "may see that the verb decides how much a swap matters",
+     "next": "collect two lists: swap matters, swap hardly matters"
+    },
+    {
+     "see": "says a swap always changes everything",
+     "means": "true for most verbs",
+     "next": "try met, or sat beside"
+    },
+    {
+     "see": "says it is the same, for a verb where it is not",
+     "means": "may think of the two together, not of who does it",
+     "next": "ask: who does it? who gets it?"
+    },
+    {
+     "see": "says met is not quite the same",
+     "means": "a fine ear: the one named first can seem to matter more",
+     "next": "ask what the difference is"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "order-of-another-language",
+   "can": "others",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lang": "Japanese",
+      "where": "at the end",
+      "ex": "the dog the bread eats"
+     },
+     {
+      "lang": "Turkish",
+      "where": "at the end",
+      "ex": "my sister the door opened"
+     },
+     {
+      "lang": "Irish",
+      "where": "at the beginning",
+      "ex": "eats the dog the bread"
+     },
+     {
+      "lang": "Welsh",
+      "where": "at the beginning",
+      "ex": "opened my sister the door"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: {lang} puts the verb {where} | a plain sentence in that order, with English words, sounds like this: {ex}",
+   "ask": "child says three sentences to you in that order and you act them out | then you say one and child acts it | ask: was it hard to follow? why does it work for people who grew up with it? | if somebody in the family speaks another language: ask how that language says the dog eats the bread",
+   "watch": [
+    {
+     "see": "keeps to the order and laughs",
+     "means": "may feel that order is a habit of a language",
+     "next": "ask: how do you know who does it?"
+    },
+    {
+     "see": "says that order is wrong",
+     "means": "it is odd in English, and right in that language",
+     "next": "say: to those speakers, English puts the verb in an odd place"
+    },
+    {
+     "see": "knows a language with that order",
+     "means": "knows more than the book",
+     "next": "let child teach you one sentence"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the history of endings in English": "one line in the lesson",
+  "I gave him a book": "two objects belong to direct-and-indirect-objects"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Subject%E2%80%93verb%E2%80%93object_word_order",
+  "https://en.wikipedia.org/wiki/Subject_(grammar)",
+  "https://wals.info/chapter/81",
+  "https://wals.info/chapter/83",
+  "https://en.wikipedia.org/wiki/Welsh_syntax",
+  "https://en.wikipedia.org/wiki/Turkish_grammar"
+ ],
+ "lines": {
+  "who.mouse": "who runs after somebody?",
+  "who.mouse.why": "the mouse stands before chased; the sentence decides, also when it is silly",
+  "who.mouse2": "who runs after somebody?",
+  "who.mouse2.why": "was chased by turns the order around; the one after by does the chasing",
+  "who.goat": "who pulls?",
+  "who.goat.why": "the goat stands before pulled; down the road only tells where",
+  "who.ines": "who gives help?",
+  "who.ines.why": "after was helped by comes the one who gives the help",
+  "who.tunde": "who gives help?",
+  "who.tunde.why": "Tunde stands before helped; Ines gets the help",
+  "who.baby": "who carries?",
+  "who.baby.why": "the baby stands before carried; in a tale it can be so",
+  "who.giant": "who carries?",
+  "who.giant.why": "after was carried by comes the one who carries",
+  "who.sheep": "who gives the other a fright?",
+  "who.sheep.why": "the sheep stands before scared; the dog gets the fright",
+  "who.whale": "what pulls?",
+  "who.whale.why": "after was pulled by comes the one that pulls",
+  "who.boat": "what pulls?",
+  "who.boat.why": "the boat stands before pulled",
+  "who.mei": "who gives the other a fright?",
+  "who.mei.why": "Mei stands before frightened: Mei frightened the bear; the bear is named first to make it strong",
+  "who.nurse": "who says thank you?",
+  "who.nurse.why": "the boy stands before thanked: the boy thanked the nurse",
+  "job": "what job does the word in capitals do in this sentence?",
+  "job.s": "it tells who or what does it; the plain order puts it before the verb",
+  "job.v": "it tells what is done; it stands after the subject",
+  "job.o": "ask what or whom after the verb; it stands after the verb",
+  "job.x": "it tells when, where, how or how often; take it away and the rest still stands",
+  "who.each": "who gives help?",
+  "who.each.why": "each other: Mei helped Tunde, and Tunde helped Mei",
+  "who.pull": "who pulls?",
+  "who.pull.why": "the goat and the dog stand together before pulled; both pull the cart"
+ }
+}

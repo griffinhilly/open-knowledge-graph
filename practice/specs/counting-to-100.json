@@ -1,0 +1,474 @@
+{
+ "topic": "counting-to-100",
+ "understand": {
+  "again": "one to nine come round again after every tens word",
+  "join": "after a number that ends in nine comes the next tens word",
+  "order": "the tens words come in the order of one to nine: twenty, thirty, forty ... ninety, then one hundred",
+  "tens": "one hundred is ten tens"
+ },
+ "can": {
+  "join": {
+   "claim": "produce",
+   "does": "goes on counting past a number that ends in nine"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "hears where a count goes wrong and puts it right"
+  },
+  "strips": {
+   "claim": "explain",
+   "does": "puts rows of ten in order and tells what is on a missing row"
+  },
+  "hundred": {
+   "claim": "transfer",
+   "does": "counts a hundred moves and marks every ten"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "counts backward past a tens number"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks the number that comes next, or is missing"
+  }
+ },
+ "errors": {
+  "skipped-one": {
+   "looks": "picks the number after the next one",
+   "suggests": "may have jumped ahead",
+   "next": "say the three numbers again, slowly, then the next"
+  },
+  "said-the-last-word": {
+   "looks": "picks the number just heard",
+   "suggests": "may repeat the last word, not go on",
+   "next": "say: that one is done; what comes after it?"
+  },
+  "went-back": {
+   "looks": "picks a number already said",
+   "suggests": "may have lost the direction",
+   "next": "count together from five numbers before"
+  },
+  "started-again": {
+   "looks": "picks one",
+   "suggests": "may feel that counting begins again at one",
+   "next": "give a longer run-up before the stop"
+  },
+  "far-off": {
+   "looks": "picks a number further on",
+   "suggests": "may be guessing",
+   "next": "go back to numbers that child counts easily"
+  },
+  "skips-the-gap": {
+   "looks": "picks the number just before the row begins or just after it ends",
+   "suggests": "may go on from one end of the row, not look at the gap",
+   "next": "touch each number, say hm at the gap"
+  },
+  "repeats-a-neighbor": {
+   "looks": "picks a number that is already beside the gap",
+   "suggests": "may take a number that looks right there",
+   "next": "read the row aloud: is that one there already?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "over-the-nine",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "doing": [
+      "walking along",
+      "patting your knees",
+      "going down the hall"
+     ]
+    },
+    "rows": [
+     {
+      "said": "twenty-seven, twenty-eight, twenty-nine",
+      "next": "thirty",
+      "rest": "thirty, thirty-one, thirty-two",
+      "made": "twenty-ten",
+      "tens": "ten, twenty, thirty"
+     },
+     {
+      "said": "thirty-seven, thirty-eight, thirty-nine",
+      "next": "forty",
+      "rest": "forty, forty-one, forty-two",
+      "made": "thirty-ten",
+      "tens": "ten, twenty, thirty, forty"
+     },
+     {
+      "said": "forty-seven, forty-eight, forty-nine",
+      "next": "fifty",
+      "rest": "fifty, fifty-one, fifty-two",
+      "made": "forty-ten",
+      "tens": "ten, twenty, thirty, forty, fifty"
+     },
+     {
+      "said": "fifty-seven, fifty-eight, fifty-nine",
+      "next": "sixty",
+      "rest": "sixty, sixty-one, sixty-two",
+      "made": "fifty-ten",
+      "tens": "ten, twenty, thirty, forty, fifty, sixty"
+     },
+     {
+      "said": "sixty-seven, sixty-eight, sixty-nine",
+      "next": "seventy",
+      "rest": "seventy, seventy-one, seventy-two",
+      "made": "sixty-ten",
+      "tens": "ten, twenty, thirty, forty, fifty, sixty, seventy"
+     },
+     {
+      "said": "seventy-seven, seventy-eight, seventy-nine",
+      "next": "eighty",
+      "rest": "eighty, eighty-one, eighty-two",
+      "made": "seventy-ten",
+      "tens": "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty"
+     },
+     {
+      "said": "eighty-seven, eighty-eight, eighty-nine",
+      "next": "ninety",
+      "rest": "ninety, ninety-one, ninety-two",
+      "made": "eighty-ten",
+      "tens": "ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{doing} together, slowly",
+   "ask": "adult says: {said} | stops and waits | child goes on with three more | answer: {rest}",
+   "watch": [
+    {
+     "see": "goes on with {rest}",
+     "means": "may hear how one tens word gives way to the next",
+     "next": "stop at another number that ends in nine"
+    },
+    {
+     "see": "says {made}",
+     "means": "a clever idea: the pattern goes on, the new word is missing",
+     "next": "say: we call that {next}; let child go on from there"
+    },
+    {
+     "see": "says another tens word",
+     "means": "knows that a new one is due | the order of the tens words may be shaky",
+     "next": "say the tens words together: {tens}"
+    },
+    {
+     "see": "goes back to one, or to an earlier number",
+     "means": "may lose the place at the join",
+     "next": "start again five numbers before, say the first few together"
+    },
+    {
+     "see": "stops and says nothing",
+     "means": "may know that something changes here",
+     "next": "whisper {next}, then go on together"
+    }
+   ],
+   "safety": "walking: clear, dry floor"
+  },
+  {
+   "id": "toy-loses-the-way",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "fifty-seven, fifty-eight, fifty-nine, fifty-ten",
+      "fix": "after fifty-nine comes sixty"
+     },
+     {
+      "said": "thirty-eight, thirty-nine, fifty, fifty-one",
+      "fix": "after thirty-nine comes forty; the toy missed all the forties"
+     },
+     {
+      "said": "sixty-eight, sixty-nine, seventy, eighty, ninety",
+      "fix": "after seventy comes seventy-one; the toy began to count by tens"
+     },
+     {
+      "said": "thirty-eight, thirty-nine, fourteen, forty-one",
+      "fix": "after thirty-nine comes forty; fourteen sounds a little like it and comes much earlier"
+     },
+     {
+      "said": "forty-four, forty-five, forty-seven, forty-eight",
+      "fix": "forty-six is missing"
+     },
+     {
+      "said": "seventy-eight, seventy-nine, seventy, seventy-one",
+      "fix": "after seventy-nine comes eighty; the toy went round the seventies again"
+     }
+    ]
+   },
+   "materials": "a soft toy or sock puppet",
+   "setup": "toy is learning to count to 100 | it slips once",
+   "ask": "toy says, slowly, all in the same voice: {said} | ask: where did the toy lose the way? what should it say? | answer: {fix}",
+   "watch": [
+    {
+     "see": "finds the place, gives the right number",
+     "means": "may hear the pattern, not only sing it",
+     "next": "child slips on purpose, adult finds it"
+    },
+    {
+     "see": "hears that something is wrong, cannot say what",
+     "means": "ears are ahead of words",
+     "next": "say it again, child raises a hand at the slip"
+    },
+    {
+     "see": "hears nothing wrong",
+     "means": "long number words are hard to hold in mind",
+     "next": "say only the two numbers at the slip: does this come after that?"
+    },
+    {
+     "see": "counts it all again from a number child knows",
+     "means": "a good way to check",
+     "next": "ask: could you start nearer to the slip?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "missing-strip",
+   "can": "strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "have": "21 to 30, 31 to 40, 51 to 60",
+      "miss": "41 to 50"
+     },
+     {
+      "have": "31 to 40, 51 to 60, 61 to 70",
+      "miss": "41 to 50"
+     },
+     {
+      "have": "51 to 60, 71 to 80, 81 to 90",
+      "miss": "61 to 70"
+     },
+     {
+      "have": "61 to 70, 71 to 80, 91 to 100",
+      "miss": "81 to 90"
+     },
+     {
+      "have": "11 to 20, 21 to 30, 41 to 50",
+      "miss": "31 to 40"
+     }
+    ]
+   },
+   "materials": "three long paper strips, ten numbers on each: {have}",
+   "setup": "strips mixed up | one strip of ten is missing between two of them; do not say which",
+   "ask": "ask child to put the strips in order, one below the other, first numbers on top | then: one strip has got lost. Where does it go? what is written on it? | answer: {miss}",
+   "watch": [
+    {
+     "see": "uses the first or last numbers to find the order",
+     "means": "may see that the rows follow each other",
+     "next": "ask: which number stands right above the last one on the lost strip?"
+    },
+    {
+     "see": "closes the gap, says nothing is missing",
+     "means": "may order well without asking what comes next",
+     "next": "read the last number of one strip and the first of the next, one after the other"
+    },
+    {
+     "see": "knows the first missing number only",
+     "means": "a good start | the rest is the same count again",
+     "next": "say it aloud together, one finger for each number"
+    },
+    {
+     "see": "cannot read some numbers",
+     "means": "reading numbers is another skill than counting",
+     "next": "adult reads the strips aloud, child tells the order"
+    }
+   ],
+   "safety": "paper strips: not for a child who mouths things"
+  },
+  {
+   "id": "a-sock-for-every-ten",
+   "can": "hundred",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "soft claps",
+      "tiny steps on the spot",
+      "pats on the knees",
+      "lines drawn on a big sheet"
+     ]
+    },
+    "rows": [
+     {
+      "who": "your child counts, you put down the socks",
+      "job": "your child says stop when a sock is due"
+     },
+     {
+      "who": "you count, your child puts down the socks",
+      "job": "your child listens for each tens word"
+     }
+    ]
+   },
+   "materials": "12 socks | for drawing: paper and crayon",
+   "setup": "socks in a pile | {who}",
+   "ask": "say: we will do one hundred {move}, one number for each. A sock goes down at ten, twenty, and at every tens number | ask first: how many socks will be down at one hundred? | {job} | then count the socks | answer: 10 socks; two are left in the pile",
+   "watch": [
+    {
+     "see": "a sock at every tens number, ten at the end",
+     "means": "may hear one hundred as ten tens",
+     "next": "ask: which sock is number sixty?"
+    },
+    {
+     "see": "guesses a big number of socks",
+     "means": "one hundred sounds like a lot | a guess is there to be tested",
+     "next": "count the socks by tens: ten, twenty, ..."
+    },
+    {
+     "see": "loses the count",
+     "means": "a hundred is long",
+     "next": "count the socks by tens: that is where you were; go on from there"
+    },
+    {
+     "see": "has had enough before one hundred",
+     "means": "a fine place to stop",
+     "next": "say the last tens number; go on from there later"
+    }
+   ],
+   "safety": "steps: clear, dry floor | crayon: not for a child who mouths things"
+  },
+  {
+   "id": "back-over-the-ten",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "said": "twenty-three, twenty-two, twenty-one",
+      "rest": "twenty, nineteen, eighteen",
+      "ten": "twenty",
+      "low": "ten",
+      "nine": "nineteen"
+     },
+     {
+      "said": "thirty-three, thirty-two, thirty-one",
+      "rest": "thirty, twenty-nine, twenty-eight",
+      "ten": "thirty",
+      "low": "twenty",
+      "nine": "twenty-nine"
+     },
+     {
+      "said": "forty-three, forty-two, forty-one",
+      "rest": "forty, thirty-nine, thirty-eight",
+      "ten": "forty",
+      "low": "thirty",
+      "nine": "thirty-nine"
+     },
+     {
+      "said": "sixty-three, sixty-two, sixty-one",
+      "rest": "sixty, fifty-nine, fifty-eight",
+      "ten": "sixty",
+      "low": "fifty",
+      "nine": "fifty-nine"
+     },
+     {
+      "said": "seventy-three, seventy-two, seventy-one",
+      "rest": "seventy, sixty-nine, sixty-eight",
+      "ten": "seventy",
+      "low": "sixty",
+      "nine": "sixty-nine"
+     },
+     {
+      "said": "ninety-three, ninety-two, ninety-one",
+      "rest": "ninety, eighty-nine, eighty-eight",
+      "ten": "ninety",
+      "low": "eighty",
+      "nine": "eighty-nine"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit or walk side by side | say first: we are counting backward, like a rocket",
+   "ask": "adult says: {said} | stops and waits | child goes on with three more | answer: {rest}",
+   "watch": [
+    {
+     "see": "goes on with {rest}",
+     "means": "may know the count well enough to go both ways",
+     "next": "start from another number and stop just before the tens word"
+    },
+    {
+     "see": "says {ten}, then {low}",
+     "means": "may go back by tens from there",
+     "next": "count up first: {nine}, {ten}; now the other way"
+    },
+    {
+     "see": "starts to count upward",
+     "means": "the usual way is strong",
+     "next": "walk backward, one step for each number"
+    },
+    {
+     "see": "counts up in a whisper to find each one",
+     "means": "a way that works",
+     "next": "fewer numbers: stop after two"
+    }
+   ],
+   "safety": "walking backward: clear, dry floor, adult beside child"
+  },
+  {
+   "id": "next-number-to-100",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextNumber",
+   "params": {
+    "min": 20,
+    "max": 98,
+    "run": 3
+   },
+   "items": 6
+  },
+  {
+   "id": "gap-to-100",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "gapNumber",
+   "params": {
+    "step": 1,
+    "min": 20,
+    "max": 100
+   },
+   "items": 10,
+   "note": "the row is shown in written numbers, so child must also read them | a child who counts well may miss here only for that reason | then use the cards by voice"
+  }
+ ],
+ "left_out": {
+  "counting by tens on its own": "skip-counting-by-10s-fluency",
+  "the words eleven to twenty": "counting-sequence-to-twenty",
+  "thirteen against thirty, seen as dots": "counting-to-20",
+  "bundles of ten and what each digit stands for": "tens-and-ones-place-value",
+  "a screen game that stops only at 29, 39, 49": "no game for this yet",
+  "reading and writing numbers to 100": "number-recognition-1-100"
+ }
+}

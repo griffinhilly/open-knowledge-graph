@@ -1,0 +1,174 @@
+{
+ "title": "Story sums: draw it and check it",
+ "intro": "Words such as more, left, fewer or altogether do not tell which sum to do, and the whole story does. A drawing can show what is looked for, and some stories cannot be worked out or hold a number you do not need.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may go by one word and not by the story.",
+   "next": "Play the story with blocks and ask, \"What do we not know yet?\""
+  },
+  "other-way-round": {
+   "means": "Your child may not have followed what happens in the story, or may just have picked a sum.",
+   "next": "Tell the story again slowly. Ask, \"Do we want all of them, only a part, or how many more or fewer one has?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may not have caught the question.",
+   "next": "Ask only the question again, and let your child say it back."
+  },
+  "one-off": {
+   "means": "Your child may have the right sum and a slip in counting.",
+   "next": "Count it again with blocks, touching each one once."
+  }
+ },
+ "tasks": {
+  "draw-it-first": {
+   "title": "Draw it first",
+   "materials": "Paper and a crayon.",
+   "setup": "Sit side by side. Say, \"We draw before we work anything out.\"",
+   "say": "Tell this slowly, twice: \"{story}\" Your child draws it with dots, bars or a quick picture. Ask, \"Where in your picture is the number we want?\" Then ask, \"How can we find it?\" A drawing that fits is {pic}. The answer is {t}, from {sum}. Take care, because {word} may sound like {seems} here, and that does not fit.",
+   "watch": [
+    {
+     "see": "The drawing fits the story, and your child finds {t}.",
+     "means": "Your child may see how the numbers belong together.",
+     "next": "Tell it again with other numbers and ask, \"Does the drawing still fit?\""
+    },
+    {
+     "see": "Says {w}.",
+     "means": "Your child may have followed one word, or just picked a sum.",
+     "next": "Go back to the drawing and ask, \"Where is {w}? Can that be?\""
+    },
+    {
+     "see": "Draws a lovely picture that does not show the numbers.",
+     "means": "It shows the people or things, and not how many.",
+     "next": "Say, \"Now quickly, with dots only.\""
+    },
+    {
+     "see": "Draws only the two numbers side by side.",
+     "means": "{sm}",
+     "next": "{sn}"
+    },
+    {
+     "see": "Finds {t} before drawing.",
+     "means": "Your child may have it in their head.",
+     "next": "Say, \"Draw it for a friend who does not believe you.\""
+    },
+    {
+     "see": "Counts on from one number to the other, or tries numbers out.",
+     "means": "This is a right way too.",
+     "next": "Ask, \"Which sum says what you just did?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a long bar of 13, a piece of 6 marked off; the rest is the question": "a long bar of 13 with a piece of 6 marked off, where the rest is the question",
+    "two bars, one of 12 and one of 9, starting at the same edge; the piece that sticks out is the question": "two bars, one of 12 and one of 9, that start at the same edge, where the piece that sticks out is the question",
+    "a piece of 5 and a piece of 7 end to end; the whole bar is the question": "a piece of 5 and a piece of 7 end to end, where the whole bar is the question",
+    "more": "\"more\"",
+    "fewer": "\"fewer\"",
+    "altogether": "\"altogether\"",
+    "gives away, and the word left,": "\"gives away\", and the word \"left\",",
+    "a bar of 9 for Leo, a longer one for Zoe that sticks out by 4; the whole bar of Zoe is the question": "a bar of 9 for Leo and a longer one for Zoe that sticks out by 4, where the whole of Zoe's bar is the question",
+    "a bar of 14, a piece of 6 marked off; the rest is the question": "a bar of 14 with a piece of 6 marked off, where the rest is the question",
+    "a bar of 11 for Zoe, a shorter one for Leo; Zoe sticks out by 3; the whole bar of Leo is the question": "a bar of 11 for Zoe and a shorter one for Leo, with Zoe sticking out by 3, where the whole of Leo's bar is the question",
+    "may not know yet how they belong together": "Your child may not know yet how they belong together.",
+    "fits here: this story has two groups to compare": "This fits here, because this story has two groups to compare.",
+    "read one sentence at a time: which is all of them? which is a part? or does one have more than the other?": "Read one sentence at a time and ask, \"Which is all of them? Which is a part? Or does one have more than the other?\"",
+    "ask: they start at the same edge; which piece sticks out?": "Ask, \"They start at the same edge. Which piece sticks out?\""
+   }
+  },
+  "a-story-for-this-sum": {
+   "title": "Make up a story",
+   "materials": "14 large blocks, paper and a crayon.",
+   "setup": "Write {sum} on paper and read it out loud.",
+   "say": "Say, \"Tell me a story with a question. This sum should answer it.\" Play with the blocks exactly what is said, no more and no less. Ask, \"Did it come out right?\" Then try the hard one. Say, \"Tell another story. Do not use these words: {ban}.\" The sum makes {t}. One story that fits is: \"{ex}\"",
+   "watch": [
+    {
+     "see": "Tells a story with a question, and the sum fits.",
+     "means": "Your child may be able to turn a sum into something that happens.",
+     "next": "Ask, \"Can you tell one where two children compare?\""
+    },
+    {
+     "see": "Tells a story without a question.",
+     "means": "It is a story, but not yet a problem.",
+     "next": "Ask, \"What could we want to know now?\""
+    },
+    {
+     "see": "Puts the answer in the story, or only tells the sum.",
+     "means": "Inventing the middle is hard.",
+     "next": "Say, \"{t} is our secret. How could we ask for it?\""
+    },
+    {
+     "see": "Tells a story that fits the other sum, adding for taking away or the other way around.",
+     "means": "Your child may have the numbers but not what happens.",
+     "next": "Play it with the blocks and look at the number that comes out."
+    },
+    {
+     "see": "Cannot do without the words you ruled out.",
+     "means": "These words are handy.",
+     "next": "Let your child use them, and try the hard one another day."
+    },
+    {
+     "see": "Tells something wild with dragons.",
+     "means": "That is just right if the sum fits.",
+     "next": "Play it exactly as told."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "can-we-work-it-out": {
+   "title": "The broken story",
+   "materials": "Paper and a crayon for a drawing, if you want one.",
+   "setup": "Say, \"Some of my stories are broken. Something is missing, or there is too much.\" Then say, \"Some are fine.\"",
+   "say": "Tell this slowly, twice: \"{story}\" Ask, \"Can we work that out? How do you know?\" Then ask, \"{ok}\" The answer is {v}.",
+   "watch": [
+    {
+     "see": "Says yes or no as it should be, with a reason.",
+     "means": "Your child may look at the story before reaching for a sum.",
+     "next": "Let your child tell you a broken story."
+    },
+    {
+     "see": "Says {tr}.",
+     "means": "Your child may have used the numbers without asking if they fit, so {trw}.",
+     "next": "Say the question again and ask, \"Which sentence tells us about that?\""
+    },
+    {
+     "see": "Says that it is a silly story.",
+     "means": "Your child may have seen that something is wrong.",
+     "next": "Ask, \"What makes it silly?\""
+    },
+    {
+     "see": "Says yes or no and has no reason.",
+     "means": "Your child may be guessing. There are only two answers.",
+     "next": "Ask, \"Can you show me with a drawing?\""
+    },
+    {
+     "see": "Makes up the missing number.",
+     "means": "This is a good way to mend a story. If the story lacks nothing, tell it again.",
+     "next": "Ask, \"Did I say that, or did you?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "no: nothing in the story tells the age": "no, because nothing in the story tells the age",
+    "no: we do not know how many Ana gives away": "no, because we do not know how many Ana gives away",
+    "yes: 11 birds; the cats are not needed": "yes, 11 birds, and the cats are not needed",
+    "yes: 8 blocks; the age is not needed": "yes, 8 blocks, and the age is not needed",
+    "no: we do not know how many more; only that it is over 7": "no, because we do not know how many more, only that it is over 7",
+    "yes: 7 children": "yes, 7 children",
+    "what would the story have to tell us?": "What would the story have to tell us?",
+    "which number is missing? choose one; now it can be worked out": "Which number is missing? Can you choose one, so we can work it out?",
+    "which number did we not need?": "Which number did we not need?",
+    "what could it be? what can it not be?": "What could it be? What can it not be?",
+    "how did you know that everything was there?": "How did you know that everything was there?",
+    "8 and 5 added": "8 and 5 were added",
+    "the only number in the story": "the only number in the story was repeated",
+    "all three numbers added": "all three numbers were added",
+    "both 4 and 6 taken from 12": "both 4 and 6 were taken from 12",
+    "10 and 3 added": "10 and 3 were added"
+   }
+  },
+  "hear-a-story-pick-the-number": {
+   "title": "Hear a story",
+   "about": "This checks whether your child can hear a short story and pick the missing number. A wrong answer does not tell whether the words or the sum caused the trouble."
+  }
+ }
+}

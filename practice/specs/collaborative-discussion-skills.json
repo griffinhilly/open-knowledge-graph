@@ -1,0 +1,505 @@
+{
+ "topic": "collaborative-discussion-skills",
+ "understand": {
+  "what": "in a discussion people think together about one thing: what one says uses what another said",
+  "moves": "four useful moves: add to an idea, ask what was meant, disagree and say why, sum up",
+  "words": "I agree at the start does not make a reply fit; listen to what comes after",
+  "dis": "disagreeing with an idea and giving a reason helps; going against a person does not",
+  "change": "you may change your mind, and you may keep it; say what made the difference",
+  "listen": "people show that they listen in different ways; looking at the speaker is one, and not everybody can or wants to; what shows it best is a reply that fits"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "tells what a reply does with the idea before it"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks a fair summary, or what would help a group now"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "keeps a talk going by using what the other said"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds where a talk goes wrong and mends it"
+  },
+  "weigh": {
+   "claim": "transfer",
+   "does": "argues for the other side, then says what they think now and why"
+  }
+ },
+ "errors": {
+  "agree-word": {
+   "looks": "takes a reply for one that adds, because it starts with yes or I agree",
+   "suggests": "may listen to the first words only",
+   "next": "ask: what does the rest have to do with the wolf?"
+  },
+  "question-as-attack": {
+   "looks": "takes an honest question for disagreeing",
+   "suggests": "may hear every question as doubt",
+   "next": "ask: does it say she is wrong, or does it want to know more?"
+  },
+  "disagree-is-off-topic": {
+   "looks": "takes a reply that disagrees for one that starts something new",
+   "suggests": "may think that a good reply must agree",
+   "next": "ask: is it still about the wolf?"
+  },
+  "one-voice-only": {
+   "looks": "takes what one person said for the summary of all",
+   "suggests": "may remember the last or the loudest one",
+   "next": "ask: would the others say, yes, that is what we talked about?"
+  },
+  "adds-own-idea": {
+   "looks": "picks something nobody said",
+   "suggests": "may be mixing own ideas into the summary",
+   "next": "ask: who said that?"
+  },
+  "talks-past-it": {
+   "looks": "picks something that does not help the group with its trouble",
+   "suggests": "may be thinking of the topic, not of the talk",
+   "next": "ask: what is going wrong here?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-reply-do",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "reply",
+    "groups": {
+     "a": "adds to her idea",
+     "q": "asks her to say more",
+     "d": "disagrees with a reason",
+     "n": "starts something else"
+    },
+    "items": [
+     {
+      "t": "“Yes, and he even changed his voice.”",
+      "g": "a"
+     },
+     {
+      "t": "“He also waited until it was dark.”",
+      "g": "a"
+     },
+     {
+      "t": "“That fits the part where he makes a plan.”",
+      "g": "a"
+     },
+     {
+      "t": "“Right, and the goats never guessed it.”",
+      "g": "a"
+     },
+     {
+      "t": "“And he found out where they lived, too.”",
+      "g": "a"
+     },
+     {
+      "t": "“What do you mean by clever?”",
+      "g": "q",
+      "e": {
+       "d": "question-as-attack"
+      }
+     },
+     {
+      "t": "“Do you mean at the start, or all the time?”",
+      "g": "q",
+      "e": {
+       "d": "question-as-attack"
+      }
+     },
+     {
+      "t": "“Which part made you think so?”",
+      "g": "q",
+      "e": {
+       "d": "question-as-attack"
+      }
+     },
+     {
+      "t": "“Can you say that in another way?”",
+      "g": "q",
+      "e": {
+       "d": "question-as-attack"
+      }
+     },
+     {
+      "t": "“Do you mean clever, or just hungry?”",
+      "g": "q",
+      "e": {
+       "d": "question-as-attack"
+      }
+     },
+     {
+      "t": "“I see it differently, because he was caught.”",
+      "g": "d",
+      "e": {
+       "n": "disagree-is-off-topic"
+      }
+     },
+     {
+      "t": "“No, his trick failed in the end.”",
+      "g": "d",
+      "e": {
+       "n": "disagree-is-off-topic"
+      }
+     },
+     {
+      "t": "“I think the smallest goat was. She fooled him.”",
+      "g": "d",
+      "e": {
+       "n": "disagree-is-off-topic"
+      }
+     },
+     {
+      "t": "“A clever wolf would not have fallen asleep there.”",
+      "g": "d",
+      "e": {
+       "n": "disagree-is-off-topic"
+      }
+     },
+     {
+      "t": "“I am not sure. He fell for an old trick.”",
+      "g": "d",
+      "e": {
+       "n": "disagree-is-off-topic"
+      }
+     },
+     {
+      "t": "“Yes, and my uncle has a goat.”",
+      "g": "n",
+      "e": {
+       "a": "agree-word"
+      }
+     },
+     {
+      "t": "“I agree. Is it time for lunch?”",
+      "g": "n",
+      "e": {
+       "a": "agree-word"
+      }
+     },
+     {
+      "t": "“I like books with maps.”",
+      "g": "n"
+     },
+     {
+      "t": "“Good idea. Mine is about the pictures.”",
+      "g": "n",
+      "e": {
+       "a": "agree-word"
+      }
+     },
+     {
+      "t": "“Our house has a green door.”",
+      "g": "n"
+     },
+     {
+      "t": "“Which book shall we read next?”",
+      "g": "n"
+     },
+     {
+      "t": "“Do you like my new shoes?”",
+      "g": "n"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "now",
+    "items": [
+     {
+      "id": "park",
+      "show": "Ola: “The park needs more shade.” Ben: “Yes, and more benches.” Kit: “But not on the grass, because we play there.”",
+      "a": "Shade and benches, but not on the grass.",
+      "no": {
+       "The grass must be kept free for all our games.": "one-voice-only",
+       "The park should have a pool.": "adds-own-idea"
+      }
+     },
+     {
+      "id": "robot",
+      "show": "Ana: “The robot was kind. It gave away its battery.” Lee: “I think it was only told to.” Ana: “Nobody told it. Look at page nine.” Lee: “Oh. Then I agree.”",
+      "a": "Lee changed his mind for a reason.",
+      "no": {
+       "Ana and Lee still do not agree at the end.": "one-voice-only",
+       "Lee gave up because Ana was loud.": "adds-own-idea"
+      }
+     },
+     {
+      "id": "pet",
+      "show": "Sam: “A class pet would be fun.” Ivy: “Who feeds it on weekends?” Sam: “We could take turns.” Ivy: “Then I like it.”",
+      "a": "A pet is fine if they take turns.",
+      "no": {
+       "A class pet would be a lot of fun.": "one-voice-only",
+       "They will get a hamster.": "adds-own-idea"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "Jo: “I would live on the moon.” Al: “I would not. You could never go outside without a suit.” Jo: “I would still go, to see Earth.”",
+      "a": "They disagree, and each gives a reason.",
+      "no": {
+       "They both want to live on the moon one day.": "adds-own-idea",
+       "Going without a suit is not possible.": "one-voice-only"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "Mia: “The ending was unfair.” Tom: “It was not!” Mia: “It was!” Tom: “Was not!”",
+      "a": "Asking what each means by unfair.",
+      "no": {
+       "Saying it again, only louder this time.": "talks-past-it",
+       "Asking who reads the best.": "talks-past-it"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "Four children plan a play. Rosa and Dan have talked for ten minutes. Eli has opened his mouth twice and closed it again.",
+      "a": "Asking Eli what he wanted to say.",
+      "no": {
+       "Letting Rosa and Dan plan all of it.": "talks-past-it",
+       "Telling Eli to speak up.": "talks-past-it"
+      }
+     },
+     {
+      "id": "away",
+      "show": "The group is to choose a game for the party. They began with games. Now they talk about shoes.",
+      "a": "“Which games did we have so far?”",
+      "no": {
+       "“My shoes are the newest ones here.”": "talks-past-it",
+       "“Let us just stop talking.”": "talks-past-it"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Nia says: “Let us build it from wood.” Raj says: “I have a new idea: we take wood!”",
+      "a": "Raj did not hear Nia’s idea.",
+      "no": {
+       "Raj does not agree with Nia’s idea.": "adds-own-idea",
+       "Wood is a bad idea.": "adds-own-idea"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "use-what-they-said",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "q": [
+      "Should every street have one day a week without cars?",
+      "Would you rather live on an island or on a mountain?",
+      "Should a library let people bring their dogs?",
+      "Is it better to read the book before the film?",
+      "Which animal would make the best neighbor?"
+     ]
+    }
+   },
+   "materials": "about ten spoons or strips of paper",
+   "setup": "the question: {q} | two or more people | nobody has to agree",
+   "ask": "the first one says what they think and why | from then on each one must first use something the other just said: I want to add ...; what do you mean by ...; I see it differently, because ... | each time a reply uses what was said, lay a spoon on the chain | after five spoons stop: child sums up what was said, also where you do not agree",
+   "watch": [
+    {
+     "see": "takes up your point, for it or against it",
+     "means": "may be listening in order to answer you",
+     "next": "try it with a third person"
+    },
+    {
+     "see": "waits and then says own next point",
+     "means": "usual, also with grown-ups",
+     "next": "ask: what did I say just before? use a bit of it"
+    },
+    {
+     "see": "agrees with everything",
+     "means": "may want to be nice",
+     "next": "say: now find one thing that does not convince you"
+    },
+    {
+     "see": "looks away or moves while you speak, and then uses what you said",
+     "means": "was listening; people do it in different ways",
+     "next": "nothing to mend"
+    },
+    {
+     "see": "the summary holds only one side",
+     "means": "the own side is easier to remember",
+     "next": "ask: and what would I say we talked about?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-talk",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "talk": "A: We could plant beans. B: Beans are boring. You are boring. A: Fine, then nothing.",
+      "wrong": "B goes against the person, and gives no reason about beans",
+      "fix": "B says: I would like something that grows faster, because I hate waiting. What about cress?"
+     },
+     {
+      "talk": "A: I think the bear was lonely. B: I think the house was pretty. C: I think it was a long book.",
+      "wrong": "three thoughts side by side; nobody takes up what was said",
+      "fix": "B says: lonely? yes, he sets the table for two"
+     },
+     {
+      "talk": "A: The boat is unsafe. B: No, it is not! A: Yes, it is! B: No!",
+      "wrong": "both repeat, and nobody asks or gives a reason",
+      "fix": "B asks: what makes you think it is unsafe? then they look at it together"
+     },
+     {
+      "talk": "A: Let us start with ... B: I know! C: No, me! B: So, my idea ...",
+      "wrong": "A is cut off, and nobody hears the idea",
+      "fix": "C says: wait, A was not finished; what did you want to start with?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read it with different voices, or let child read a part: {talk}",
+   "ask": "ask: where does it go wrong? | one view: {wrong} | then: change one line so that the talk gets better. go on from there together | one way: {fix}",
+   "watch": [
+    {
+     "see": "changes one line and the talk goes on",
+     "means": "may see what a reply can do",
+     "next": "child writes a bad talk for you to mend"
+    },
+    {
+     "see": "says who is bad",
+     "means": "may look at the people first",
+     "next": "ask: which sentence made it hard?"
+    },
+    {
+     "see": "mends it so that everybody agrees",
+     "means": "one way; not the only one",
+     "next": "ask: can they disagree and still get on?"
+    },
+    {
+     "see": "mends another line than the one shown here",
+     "means": "fine if the talk gets better",
+     "next": "play it with that line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "swap-sides",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "A town should turn off its street lights at midnight.",
+      "p": "saves power, darker sky, animals that need the night",
+      "c": "people walk home late, feeling safe, seeing holes in the road"
+     },
+     {
+      "claim": "Everybody should learn to cook.",
+      "p": "you can look after yourself, it can cost less, it is good to share",
+      "c": "some people do not like it, others can do it for them, there is little time"
+     },
+     {
+      "claim": "Museums should be free.",
+      "p": "everybody can come, also people with little money",
+      "c": "someone must pay for the guards and the building; tickets help"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the claim: {claim} | child writes down in one line what they think now | then you toss a coin for who speaks for and who speaks against",
+   "ask": "talk for a few minutes; each gives reasons for their side and answers the other’s best one | if stuck, for: {p} | against: {c} | then swap sides and go on | last, child looks at the first line and writes: now I think ... because ... ; or I still think ... though ...",
+   "watch": [
+    {
+     "see": "names a reason of the other side that made them think",
+     "means": "may be weighing reasons",
+     "next": "ask: what would you have to know to be surer?"
+    },
+    {
+     "see": "keeps the same view and says why",
+     "means": "just as good as changing it",
+     "next": "ask: which reason against it was the strongest?"
+    },
+    {
+     "see": "cannot speak for a side they do not like",
+     "means": "it is hard to do",
+     "next": "say: tell me what somebody who thinks so would say"
+    },
+    {
+     "see": "it turns into a quarrel",
+     "means": "may matter a lot to them",
+     "next": "stop, name what you both agree on, take a lighter claim"
+    }
+   ],
+   "safety": "the coin is a choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "eye contact as a sign of listening": "differs between people and cultures",
+  "a score for how often one talks": "much talk is not better talk"
+ },
+ "sources": [
+  "https://www.edutopia.org/article/what-productive-talk-looks-elementary-grades",
+  "https://iris.peabody.vanderbilt.edu/module/beh1/cresource/q1/p03/",
+  "https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/english/literacy/speakinglistening/Pages/teachingpracaccountable.aspx (summary only)"
+ ],
+ "lines": {
+  "reply": "Maya said: “The wolf was the cleverest one in the story.” what does this reply do?",
+  "reply.a": "it takes up what Maya said and adds something that fits it",
+  "reply.q": "it asks Maya to make clear what she meant, or why she thinks so",
+  "reply.d": "it goes against her idea and says why; that is about the idea, not about Maya",
+  "reply.n": "nothing in it takes up Maya’s idea; it starts something of its own",
+  "now.park": "which sentence sums up what they said?",
+  "now.park.why": "it holds something from each of the three",
+  "now.robot": "what happened here?",
+  "now.robot.why": "Ana showed a place in the book, and Lee said, then I agree",
+  "now.pet": "which sentence sums it up?",
+  "now.pet.why": "both agree in the end, and the turns are what they agree on; nobody named an animal",
+  "now.moon": "which sentence sums it up?",
+  "now.moon.why": "Jo would go and Al would not; a summary may say that people do not agree",
+  "now.fair": "what would help most now?",
+  "now.fair.why": "they repeat themselves; nobody has said yet what unfair means here",
+  "now.quiet": "what would help most now?",
+  "now.quiet.why": "he tried twice to speak and got no chance; an open question gives him one, and he may still say no",
+  "now.away": "what would help most now?",
+  "now.away.why": "the question leads back to what they have to decide",
+  "now.same": "what probably went wrong?",
+  "now.same.why": "he says the same thing as if it were new; so he may not have been listening"
+ }
+}

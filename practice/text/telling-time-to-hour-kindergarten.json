@@ -1,0 +1,181 @@
+{
+ "title": "Telling the hour on a clock",
+ "intro": "Your child is learning that 1 to 12 stand in a ring and that the short hand alone names the hour. Hours belong to things in the day, and each hour comes twice in one day and night.",
+ "errors": {},
+ "tasks": {
+  "numbers-in-the-ring": {
+   "title": "Numbers in the ring",
+   "materials": "A big paper circle, about 20 inches or 50 cm across, or a ring drawn on taped sheets, and {cards}, each as big as your child's hand.",
+   "setup": "Sit side by side, so that 12 is at the top for your child too. {ready}.",
+   "say": "\"{q}\" Then start at 1 and say them around together. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Goes around in counting order to find it.",
+     "means": "Your child may use the count to read the ring.",
+     "next": "Cover one number and ask, \"Which one is hiding?\""
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Is unsure about 10, 11 or 12.",
+     "means": "Numbers with two signs may be newer.",
+     "next": "Say those three together, pointing, then try again."
+    },
+    {
+     "see": "Looks at a real clock to check.",
+     "means": "It is a good way to be sure.",
+     "next": "Find 12 on the real clock and ask, \"Where is it always?\""
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things. Tape the cards down if anyone walks on them.",
+   "values": {
+    "12 at the top, 6 at the bottom, 3 at the right, 9 at the left | the other cards mixed beside the circle": "put 12 at the top of the circle, 6 at the bottom, 3 at the right side and 9 at the left side. Mix the other cards beside the circle",
+    "all 12 in place, but 4 and 5 have changed places": "put all 12 in place around the circle, but with 4 and 5 in each other's places",
+    "all 12 in place, but 8 and 10 have changed places": "put all 12 in place around the circle, but with 8 and 10 in each other's places",
+    "all in place, but 11 is missing: it lies beside the circle with a spare 13": "put the numbers in place around the circle, but leave out 11. Lay it beside the circle with a spare 13",
+    "where do the others go?": "Where do the others go?",
+    "two numbers have changed places; which? can you mend it?": "Two numbers have changed places. Which? Can you mend it?",
+    "which of these two belongs in the empty place?": "Which of these two belongs in the empty place?",
+    "1 and 2 come after 12; 4 and 5 after 3; 7 and 8 after 6; 10 and 11 after 9": "1 and 2 come after 12, 4 and 5 after 3, 7 and 8 after 6, and 10 and 11 after 9",
+    "11; there is no 13 on this clock": "11, and there is no 13 on this clock",
+    "goes round the other way": "Goes around the other way.",
+    "finds nothing wrong": "Finds nothing wrong.",
+    "chooses 13": "Chooses 13.",
+    "the order may be known, the direction not": "Your child may know the order and not the direction.",
+    "may be looking at the ring as a whole": "Your child may be looking at the ring as a whole.",
+    "may take the biggest number": "Your child may take the biggest number.",
+    "touch 12, then trace the way the hands go: to the right from the top": "Touch 12, then trace the way the hands go, to the right from the top.",
+    "start at 1, touch and say each one": "Start at 1, and touch and say each one.",
+    "say the numbers from 9 on: nine, ten, ...": "Say the numbers from 9 on: nine, ten and so on."
+   }
+  },
+  "short-hand-walks-on": {
+   "title": "The short hand walks",
+   "materials": "A paper plate or paper circle with 1 to 12, and one short paper hand.",
+   "setup": "Put the short hand on {h}. There is no long hand today.",
+   "say": "\"What hour does the short hand say?\" Then, \"Walk it on to the next number and say the hour. Keep going.\" Stop after four moves, and keep quiet while your child makes them. The answer: {h} o'clock, then {list}.",
+   "watch": [
+    {
+     "see": "Says each hour as the hand moves, past twelve too.",
+     "means": "Your child may read the short hand and know how the ring goes on.",
+     "next": "Start at another hour with eyes on the clock only."
+    },
+    {
+     "see": "Says thirteen after twelve.",
+     "means": "It is right in counting. This clock starts again at one.",
+     "next": "Look at the ring and ask, \"What stands next to 12?\""
+    },
+    {
+     "see": "Stops at twelve.",
+     "means": "Your child may think the clock is finished.",
+     "next": "Ask, \"Does a real clock stop there?\" Move the hand on."
+    },
+    {
+     "see": "Reads another number.",
+     "means": "The sign may be new, or the hand sits between two.",
+     "next": "Set the tip right on the number and say it together."
+    }
+   ],
+   "safety": "A paper hand is not for a child who mouths things."
+  },
+  "clocks-of-my-day": {
+   "title": "Clocks of my day",
+   "materials": "Three paper circles with 1 to 12, a crayon, and a real clock with hands or a clock app with hands.",
+   "setup": "Pick one day. At {when}, look at the real clock together and say the hour it is nearest to.",
+   "say": "Each time say, \"Draw the short hand on a new circle, and a small picture of what is happening.\" Write nothing yourself. At bedtime mix the three. \"Which came first today? What were we doing? What hour does the short hand say?\" The right order is how the day really went.",
+   "watch": [
+    {
+     "see": "Puts them in the order of the day and tells what happened.",
+     "means": "Your child may link the clock with the day.",
+     "next": "Show them to someone who was out and ask, \"What was I doing at this hour?\""
+    },
+    {
+     "see": "Puts them by number, small to big.",
+     "means": "It is a sensible idea. After 12 the clock starts at 1 again.",
+     "next": "Ask, \"Which happened just after we got up?\""
+    },
+    {
+     "see": "Remembers the pictures and not the hours.",
+     "means": "The day comes first, the clock later.",
+     "next": "Read one short hand together each time."
+    },
+    {
+     "see": "Draws the hand between two numbers.",
+     "means": "Your child may have drawn just what the clock showed.",
+     "next": "Say \"nearly\" or \"a little after\" with the hour."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. No climbing to reach a clock."
+  },
+  "same-hour-twice": {
+   "title": "The same hour twice",
+   "materials": "A paper plate or paper circle with 1 to 12, a short paper hand and a long paper hand.",
+   "setup": "Set the clock to {h} o'clock: the short hand on {h} and the long hand on 12.",
+   "say": "\"What are we doing when it is {h} o'clock {one}?\" Then, \"And {h} o'clock {two}?\" Then, \"Will the clock look different?\" Your own home decides what is right. The clock looks just the same both times.",
+   "watch": [
+    {
+     "see": "Tells two different things, and says the clock looks the same.",
+     "means": "Your child may know that each hour comes twice.",
+     "next": "Ask, \"How could we tell which one it is?\" Look outside, or ask someone."
+    },
+    {
+     "see": "Tells one thing only.",
+     "means": "Your child may know the hour from one part of the day.",
+     "next": "Tell about the other one yourself: \"At that time you are ...\""
+    },
+    {
+     "see": "Thinks the clock must look different.",
+     "means": "This is sensible, since the two times feel so different.",
+     "next": "Set it again for the second time and ask, \"What moved?\""
+    },
+    {
+     "see": "Talks about today and forgets the clock.",
+     "means": "The day is worth telling.",
+     "next": "Listen, then hold up the clock again."
+    }
+   ],
+   "safety": "Paper hands are not for a child who mouths things."
+  },
+  "too-early-for-the-shop": {
+   "title": "Is the shop open",
+   "materials": "Two paper clocks, each with 1 to 12 and a short and a long paper hand laid on top, with no pins or fasteners, and a few things to sell.",
+   "setup": "Lay the clocks flat, side by side. Clock one belongs to the shop: it opens at {open} o'clock. Clock two shows the time now, {now} o'clock. Put both long hands on 12. The shop is open until evening, and it is {part}.",
+   "say": "Be the customer and stand outside. \"What should I do, come in or wait? How do you know from the clocks?\" The answer: {ans}. Then ask your child, \"{then}\"",
+   "watch": [
+    {
+     "see": "Compares the two short hands and gives a reason.",
+     "means": "Your child may use the clock to tell early from late.",
+     "next": "Ask, \"How many hours do I have to wait?\" or \"How long have you been open?\""
+    },
+    {
+     "see": "Says they are the same, because the long hands match.",
+     "means": "Your child may be looking at the long hands.",
+     "next": "Cover both long hands and read the short ones."
+    },
+    {
+     "see": "Lets the customer in, or not, without a look at the clocks.",
+     "means": "Playing shop is the fun part. With two answers to pick from, it may be a guess.",
+     "next": "Buy something, then ask what the clocks say."
+    },
+    {
+     "see": "Goes by which number is bigger.",
+     "means": "This works here, since both are on the same side of 12.",
+     "next": "Walk the short hand from one hour to the other."
+    }
+   ],
+   "safety": "Use things to sell that are too big to swallow. Paper hands are not for a child who mouths things. No pins or paper fasteners: they are small and sharp, and a choking risk.",
+   "values": {
+    "wait: 8 comes before 9; one more hour": "wait, because 8 comes before 9, so there is one more hour",
+    "come in: 9 o'clock has gone by": "come in, because 9 o'clock has gone by",
+    "wait: 8 comes before 10; two more hours": "wait, because 8 comes before 10, so there are two more hours",
+    "come in: 2 o'clock has gone by": "come in, because 2 o'clock has gone by",
+    "wait: 1 comes before 3; two more hours": "wait, because 1 comes before 3, so there are two more hours",
+    "move clock two on until the customer can come in": "Can you move clock two on until I can come in?",
+    "move clock two back to a time when the customer would have to wait": "Can you move clock two back to a time when I would have to wait?"
+   }
+  }
+ }
+}

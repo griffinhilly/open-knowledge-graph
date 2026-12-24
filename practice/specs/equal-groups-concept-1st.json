@@ -1,0 +1,348 @@
+{
+ "topic": "equal-groups-concept-1st",
+ "understand": {
+  "three-ways": "picture, words and sum tell the same thing: 3 groups of 2 | 2 + 2 + 2",
+  "jobs": "the number in each group is the one you write again and again; the number of groups tells how often",
+  "same-total": "3 groups of 4 and 4 groups of 3 have the same total, but are different groups",
+  "many-ways": "one amount can often be put into equal groups in several ways"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "finds the total of a few equal groups in a picture"
+  },
+  "link": {
+   "claim": "recognize",
+   "does": "links groups in words to the sum that fits"
+  },
+  "judge": {
+   "claim": "recognize",
+   "does": "tells whether a sum shows equal groups"
+  },
+  "ways": {
+   "claim": "produce",
+   "does": "finds all the equal groups an amount can make"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells why a sum with the right total does not fit the picture"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells someone enough to build the groups unseen"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the number of plates and the number on one plate, so 3 plates of 6 is 9; with small numbers this can also be a miscount by one",
+   "suggests": "may add plates and dots, or may have miscounted",
+   "next": "draw 3 circles with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the count for each group in a row, then count the groups"
+  },
+  "counts-the-groups": { "looks": "gives the number of plates or rows, 6 for 6 plates of 2", "suggests": "may count the groups and not the dots", "next": "touch one group: how many dots in here? how many in all of them?" },
+    "counts-one-group": {
+   "looks": "gives the number in one group",
+   "suggests": "may stop after the first group",
+   "next": "point to each group in turn: does this one count too?"
+  },
+  "one-off": {
+   "looks": "one dot too many or too few",
+   "suggests": "may have missed a dot or counted one twice",
+   "next": "count each plate aloud, write its number beside it, then add"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks 4 + 4 + 4 for 4 groups of 3, or a sum with one group too many or too few",
+   "suggests": "may mix up how many groups with how many in each, or miscount the groups",
+   "next": "draw the circles first, then the dots; write the dots of each circle"
+  },
+  "mostly-equal": {
+   "looks": "says equal though one number is different",
+   "suggests": "may accept it when most of the numbers are the same",
+   "next": "read every number aloud: are they all the same?"
+  },
+  "goes-by-the-total": {
+   "looks": "says equal though the numbers differ, such as 3 + 7",
+   "suggests": "may look at the total, or take any sum for equal groups",
+   "next": "draw a circle with dots for each number"
+  },
+  "wrong-group": {
+   "looks": "sorts a sum into the wrong group",
+   "suggests": "may be a slip, or a guess between two",
+   "next": "draw a circle with dots for each number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "dots-on-plates",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     2,
+     4
+    ],
+    "each": [
+     2,
+     5
+    ],
+    "as": [
+     "plates"
+    ],
+    "plain": true
+   },
+   "items": 8
+  },
+  {
+   "id": "which-sum-fits",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "fits",
+    "flip": true,
+    "fresh": "groupSum",
+    "words": "{g} groups of {s}",
+    "max": 5
+   },
+   "items": 8
+  },
+  {
+   "id": "equal-or-not",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "equal",
+    "groups": {
+     "yes": "equal groups",
+     "no": "not equal groups"
+    },
+    "fresh": "equalSum"
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-ways",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "large blocks",
+      "spoons",
+      "socks"
+     ]
+    },
+    "rows": [
+     {
+      "n": 12,
+      "ways": "1 group of 12 (just 12, nothing to add); 2 groups of 6; 3 groups of 4; 4 groups of 3; 6 groups of 2; 12 groups of 1"
+     },
+     {
+      "n": 8,
+      "ways": "1 group of 8 (just 8, nothing to add); 2 groups of 4; 4 groups of 2; 8 groups of 1"
+     },
+     {
+      "n": 9,
+      "ways": "1 group of 9 (just 9, nothing to add); 3 groups of 3; 9 groups of 1"
+     },
+     {
+      "n": 10,
+      "ways": "1 group of 10 (just 10, nothing to add); 2 groups of 5; 5 groups of 2; 10 groups of 1"
+     },
+     {
+      "n": 7,
+      "ways": "1 group of 7 (just 7, nothing to add); 7 groups of 1: no other way"
+     }
+    ]
+   },
+   "materials": "{n} {things} | paper and pencil",
+   "setup": "all {n} {things} in one pile",
+   "ask": "say: put all of them into equal groups, none left over | write the sum that goes with it | then: which other ways can you find? how do you know when you have them all? | answer: {ways}",
+   "watch": [
+    {
+     "see": "says the groups in words and writes a sum that fits",
+     "means": "may link things, words and sum",
+     "next": "ask: which two of your ways use the same two numbers, changed round?"
+    },
+    {
+     "see": "has some left over, or one group smaller",
+     "means": "may accept nearly equal",
+     "next": "say how many are in each group, one after the other: are they all the same?"
+    },
+    {
+     "see": "makes one big group, or groups of one",
+     "means": "right: these count too",
+     "next": "ask: is there any other way? if not, how can you be sure?"
+    },
+    {
+     "see": "writes the number of groups over and over, not the number in each",
+     "means": "may mix up the two numbers",
+     "next": "point to one group: how many here? write that once for each group"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things | use large blocks, spoons or socks"
+  },
+  {
+   "id": "the-sum-that-does-not-fit",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 4,
+      "n": 3,
+      "t": 12,
+      "bad": "4 + 4 + 4",
+      "good": "3 + 3 + 3 + 3"
+     },
+     {
+      "g": 2,
+      "n": 5,
+      "t": 10,
+      "bad": "2 + 2 + 2 + 2 + 2",
+      "good": "5 + 5"
+     },
+     {
+      "g": 3,
+      "n": 2,
+      "t": 6,
+      "bad": "3 + 3",
+      "good": "2 + 2 + 2"
+     },
+     {
+      "g": 5,
+      "n": 2,
+      "t": 10,
+      "bad": "5 + 5",
+      "good": "2 + 2 + 2 + 2 + 2"
+     },
+     {
+      "g": 2,
+      "n": 4,
+      "t": 8,
+      "bad": "2 + 2 + 2 + 2",
+      "good": "4 + 4"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you draw {g} circles with {n} dots in each | under it you write {bad} = {t}",
+   "ask": "say: a child wrote this sum for the picture | ask: is the total right? does the sum fit the groups? what would you write? | then: draw the groups that do fit the first sum | answer: total {t} is right | {good} fits the {g} circles | {bad} fits {n} circles with {g} dots in each",
+   "watch": [
+    {
+     "see": "writes {good}, tells what each number stands for",
+     "means": "may keep the two numbers apart",
+     "next": "child makes a sum that does not fit, you mend it"
+    },
+    {
+     "see": "says the sum is fine because the total is {t}",
+     "means": "true about the total | may not look at the groups yet",
+     "next": "ring one circle: how many dots are in it? where is that number in the sum?"
+    },
+    {
+     "see": "takes one dot from every circle to make a group of {g}",
+     "means": "a clever way to see {bad} in the same dots",
+     "next": "say so; then ask what one circle shows"
+    },
+    {
+     "see": "says the total is wrong",
+     "means": "may have miscounted",
+     "next": "count the dots together, then go back to the sum"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-enough-to-know",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "msg": "there are 12 dots altogether",
+      "need": "how many circles, or how many dots in each; one of the two is enough"
+     },
+     {
+      "msg": "there are 3 circles",
+      "need": "how many dots in each, or how many altogether"
+     },
+     {
+      "msg": "there are 4 dots in each circle",
+      "need": "how many circles, or how many dots altogether"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | two pencils | a book to stand up as a screen",
+   "setup": "you and your child sit so that neither sees the other one's paper",
+   "ask": "child draws equal groups, up to five circles with up to five dots in each, and tells you in words; you draw only what you hear; compare | then you say: my circles all have the same number of dots; {msg} | ask: can you draw it now? what else do you need to know? | answer: {need}",
+   "watch": [
+    {
+     "see": "tells both numbers, asks for the missing one",
+     "means": "may know that two numbers describe equal groups",
+     "next": "ask: which two facts did you need?"
+    },
+    {
+     "see": "tells only the total or only one number",
+     "means": "a start | you cannot draw it from that",
+     "next": "draw a different picture that fits what was said, and show it"
+    },
+    {
+     "see": "starts to draw at once from your message",
+     "means": "may fill in the missing number by guessing",
+     "next": "show yours: both fit the words, why are they different?"
+    },
+    {
+     "see": "asks for one fact after another until it is clear",
+     "means": "a good way",
+     "next": "ask: could you do it with fewer questions?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "plates of things to compare, moving things until equal, a hunt for groups": "equal-groups",
+  "larger totals and counting in jumps": "equal-groups-2nd-grade",
+  "the sign ×": "multiplication-introduction-equal-groups"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/features/introducing-multiplicative-thinking/"
+ ],
+ "lines": {
+  "fits": "Which one goes with it? (groups in words, or a sum)",
+  "fits.flip": "Which groups does this sum show?",
+  "fits.why": "the number in each group is written once for every group",
+  "equal": "Each number in the sum is one group. Are the groups equal?",
+  "equal.yes": "every number in the sum is the same, so every group is the same size",
+  "equal.no": "at least one number is different, so the groups are not all the same size"
+ }
+}

@@ -1,0 +1,691 @@
+{
+ "topic": "line-plots",
+ "understand": {
+  "x": "one X for each thing that was measured",
+  "line": "the numbers stand on a line with even steps, also where nothing was measured",
+  "two": "along the line: how long; up the stack: how many",
+  "shape": "the plot shows where results crowd together, how far they spread, and which stand alone",
+  "other": "a line plot shows many things measured once; a line graph shows one thing over time"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a point on a number line with fractions, also past 1"
+  },
+  "ask": {
+   "claim": "recognize",
+   "does": "answers questions about how many and how long from a described plot"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "picks the graph that fits the data"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "measures to a quarter inch and makes a line plot"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong with a line plot"
+  }
+ },
+ "errors": {
+  "counts-the-marks": {
+   "looks": "counts marks, not steps",
+   "suggests": "may start with 1 at the zero mark",
+   "next": "hop with a finger: one hop is one part"
+  },
+  "takes-the-whole-line-as-one": {
+   "looks": "cuts the whole line into parts, not each unit",
+   "suggests": "may overlook the 1",
+   "next": "find 1 first: how many parts are there from 0 to 1?"
+  },
+  "starts-again-at-the-whole": {
+   "looks": "counts only the parts past 1",
+   "suggests": "right about the rest; the whole was dropped",
+   "next": "say it with the whole: one and three fourths; as fourths that is seven"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts from the right",
+   "suggests": "may start at the nearer end",
+   "next": "put a finger on 0"
+  },
+  "gives-the-count-only": {
+   "looks": "gives the number of steps",
+   "suggests": "may forget the size of a step",
+   "next": "ask: steps of what size?"
+  },
+  "counts-the-places": {
+   "looks": "counts places on the line, not X",
+   "suggests": "may take a stack for one thing",
+   "next": "touch each X once"
+  },
+  "gives-the-highest-stack": {
+   "looks": "gives the highest stack only",
+   "suggests": "may stop at what stands out",
+   "next": "go along the whole line with a finger"
+  },
+  "gives-the-count": {
+   "looks": "gives how many when asked how long",
+   "suggests": "may mix up the line and the stack",
+   "next": "ask: is that in inches, or in pencils?"
+  },
+  "takes-the-longest": {
+   "looks": "takes the largest number on the line",
+   "suggests": "may read most as longest",
+   "next": "find the highest stack, then read down to the line"
+  },
+  "counts-the-limit-too": {
+   "looks": "counts those that are just at the limit",
+   "suggests": "longer than is easily heard as at least",
+   "next": "ask: is a 4 inch strip longer than 4 inches? is it shorter?"
+  },
+  "one-step-off": {
+   "looks": "one mark off",
+   "suggests": "may slip along the line",
+   "next": "read each mark aloud, the empty ones too"
+  },
+  "skips-empty-places": {
+   "looks": "wants to drop a place with no X",
+   "suggests": "may think that empty means not needed",
+   "next": "cut the line there and push it together: does it still measure?"
+  },
+  "reads-more-into-it": {
+   "looks": "tells something that the plot does not show",
+   "suggests": "may fill the gap with a guess",
+   "next": "ask: which X says that?"
+  },
+  "one-x-for-each-length": {
+   "looks": "makes one X for a length, however often it comes",
+   "suggests": "may take the X for the number",
+   "next": "lay the real things above the line"
+  },
+  "takes-one-only": {
+   "looks": "gives one day for all of them",
+   "suggests": "may read the line and not the stack",
+   "next": "add one amount for each X"
+  },
+  "adds-instead": {
+   "looks": "adds when asked how many more",
+   "suggests": "may follow the word more",
+   "next": "pair the X of both stacks"
+  },
+  "thinks-it-is-a-line-graph": {
+   "looks": "sees change over time where there is none",
+   "suggests": "the two names are nearly the same",
+   "next": "ask: is it one thing at many times, or many things?"
+  },
+  "mixes-names-and-amounts": {
+   "looks": "mixes up kinds of things with amounts",
+   "suggests": "may look only at how many were asked",
+   "next": "ask: is one answer a word or a number?"
+  },
+  "misses-the-time": {
+   "looks": "overlooks that one thing was measured again and again",
+   "suggests": "may see only the numbers",
+   "next": "ask: how many plants, lakes or cups are there?"
+  },
+  "one-mark-off": {
+   "looks": "takes the stack beside the right one",
+   "suggests": "may misread the small marks",
+   "next": "name each mark aloud from the last whole number on"
+  },
+  "reads-the-number-below": {
+   "looks": "gives the number on the line",
+   "suggests": "may mix up the length and how many there are",
+   "next": "ask: is that how long, or how many?"
+  },
+  "counts-every-cross": {
+   "looks": "counts all the marks",
+   "suggests": "may miss that only one length was asked",
+   "next": "cover the other stacks"
+  },
+  "counts-the-mark-itself": {
+   "looks": "counts the stack at the number too",
+   "suggests": "may take \"longer than\" as \"as long or longer\"",
+   "next": "ask: is this one longer than that, or just as long?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "counts the shorter ones",
+   "suggests": "may mix up longer and shorter on the line",
+   "next": "which way do the numbers grow?"
+  },
+  "counts-the-marks-on-the-line": {
+   "looks": "counts the small lines",
+   "suggests": "may count places where nothing was measured",
+   "next": "what does an empty place tell you?"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may have lost count",
+   "next": "count again, a finger on each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-point",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracLine",
+   "params": {
+    "parts": [
+     3,
+     8
+    ],
+    "whole": 2
+   },
+   "items": 8
+  },
+  {
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "id": "count-the-crosses",
+   "gen": "linePlot",
+   "params": {
+    "per": 4,
+    "from": [
+     1,
+     8
+    ],
+    "wholes": 3,
+    "asks": [
+     "count",
+     "longer",
+     "all"
+    ]
+   }
+  },
+  {
+   "id": "how-long-or-how-many",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plot-talk",
+    "items": [
+     {
+      "id": "how-many",
+      "show": "Pencils, in inches. 4: one X. 4 1/4: three X. 4 1/2: none. 4 3/4: two X. 5: one X.",
+      "a": "7",
+      "no": {
+       "5": "counts-the-places",
+       "3": "gives-the-highest-stack"
+      }
+     },
+     {
+      "id": "common",
+      "show": "Pencils, in inches. 4: one X. 4 1/4: three X. 4 1/2: none. 4 3/4: two X. 5: one X.",
+      "a": "4 1/4 inches",
+      "no": {
+       "3 inches": "gives-the-count",
+       "5 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "Pencils, in inches. 4: one X. 4 1/4: three X. 4 1/2: none. 4 3/4: two X. 5: one X.",
+      "a": "3",
+      "no": {
+       "6": "counts-the-limit-too",
+       "4": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "spread",
+      "show": "Pencils, in inches. 4: one X. 4 1/4: three X. 4 1/2: none. 4 3/4: two X. 5: one X.",
+      "a": "1 inch",
+      "no": {
+       "5 inches": "takes-the-longest",
+       "1 1/4 inches": "one-step-off"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "Pencils, in inches. 4: one X. 4 1/4: three X. 4 1/2: none. 4 3/4: two X. 5: one X.",
+      "a": "no pencil has that length",
+      "no": {
+       "4 1/2 should not be on the line": "skips-empty-places",
+       "one pencil was forgotten": "reads-more-into-it"
+      }
+     },
+     {
+      "id": "new",
+      "show": "Pencils, in inches. 4: one X. 4 1/4: three X. 4 1/2: none. 4 3/4: two X. 5: one X.",
+      "a": "on top of the two there",
+      "no": {
+       "on the line at 5": "one-step-off",
+       "nowhere, that length is there already": "one-x-for-each-length"
+      }
+     },
+     {
+      "id": "rain-days",
+      "show": "Rain on wet days, in inches. 1/4: three X. 1/2: four X. 3/4: one X.",
+      "a": "8",
+      "no": {
+       "3": "counts-the-places",
+       "4": "gives-the-highest-stack"
+      }
+     },
+     {
+      "id": "rain-quarter",
+      "show": "Rain on wet days, in inches. 1/4: three X. 1/2: four X. 3/4: one X.",
+      "a": "3/4 inch",
+      "no": {
+       "3 inches": "gives-the-count",
+       "1/4 inch": "takes-one-only"
+      }
+     },
+     {
+      "id": "rain-half",
+      "show": "Rain on wet days, in inches. 1/4: three X. 1/2: four X. 3/4: one X.",
+      "a": "2 inches",
+      "no": {
+       "4 inches": "gives-the-count",
+       "1/2 inch": "takes-one-only"
+      }
+     },
+     {
+      "id": "strips-more",
+      "show": "Paper strips, in inches. 3: two X. 3 1/2: five X. 4: three X.",
+      "a": "2",
+      "no": {
+       "8": "adds-instead",
+       "5": "gives-the-highest-stack"
+      }
+     },
+     {
+      "id": "strips-short",
+      "show": "Paper strips, in inches. 3: two X. 3 1/2: five X. 4: three X.",
+      "a": "7",
+      "no": {
+       "5": "gives-the-highest-stack",
+       "10": "counts-the-limit-too"
+      }
+     },
+     {
+      "id": "joined",
+      "show": "Paper strips, in inches. 3: two X. 3 1/2: five X. 4: three X.",
+      "a": "nothing here",
+      "no": {
+       "how the strips grew": "thinks-it-is-a-line-graph",
+       "that all strips are equal": "reads-more-into-it"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-graph-fits",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "best-graph",
+    "groups": {
+     "plot": "line plot",
+     "bar": "bar graph",
+     "line": "line graph"
+    },
+    "items": [
+     {
+      "t": "the lengths of 12 pencils",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "how many peas are in each of 20 pods",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the lengths of 15 fallen leaves",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "how many seeds are in each of 15 apples",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the weights of 9 potatoes",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "how many letters each of 20 words has",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "how far each of 16 paper planes flew",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "how many eggs are in each of 11 nests",
+      "g": "plot",
+      "e": {
+       "line": "thinks-it-is-a-line-graph",
+       "bar": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the favorite fruits of 20 people",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the colors of 30 parked cars",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the kinds of birds seen in a park",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "how 25 people came to the library",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the instruments in a band",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the kinds of trees on a street",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "which season 40 people like best",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the shapes of the signs on a road",
+      "g": "bar",
+      "e": {
+       "plot": "mixes-names-and-amounts",
+       "line": "mixes-names-and-amounts"
+      }
+     },
+     {
+      "t": "the temperature outside, every hour of one day",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     },
+     {
+      "t": "the height of one bean plant, every week",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     },
+     {
+      "t": "the water level of one lake, every month",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     },
+     {
+      "t": "how warm a cup of tea is, every minute",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     },
+     {
+      "t": "the depth of snow in one yard, every morning",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     },
+     {
+      "t": "the length of one candle as it burns",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     },
+     {
+      "t": "the weight of one puppy, every month",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     },
+     {
+      "t": "how full one rain barrel is, every day",
+      "g": "line",
+      "e": {
+       "plot": "misses-the-time",
+       "bar": "misses-the-time"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-good-is-your-eye",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "scrap paper",
+      "s": "your child tears ten strips, each as close to 4 inches long as the eye can judge"
+     },
+     {
+      "m": "a second sheet of paper",
+      "s": "your child draws ten lines, each as close to 3 inches as the eye can judge, and covers each one before the next"
+     },
+     {
+      "m": "a sheet with a dot on the left side",
+      "s": "your child puts a finger on the dot, closes the eyes and makes a mark 5 inches away; ten times, sitting down; you write a number beside each mark"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler with quarter inches | {m}",
+   "setup": "{s} | no ruler while making them",
+   "ask": "your child measures each one to the nearest quarter inch and writes it down | then draws a number line with a mark at every quarter inch, and puts one X for each | ask: where do the X crowd? is your eye a bit too long, or a bit too short? which one stands alone? | right: ten X, even steps, an empty mark where nothing was measured",
+   "watch": [
+    {
+     "see": "uses the plot to say something about the ten together",
+     "means": "may read the shape, not only single X",
+     "next": "do ten more after seeing the plot: does the crowd move?"
+    },
+    {
+     "see": "marks only the lengths that came up",
+     "means": "then the steps are uneven",
+     "next": "ask: how far is it from this mark to the next? and from that one?"
+    },
+    {
+     "see": "is unhappy that few are exact",
+     "means": "hardly anyone is; the spread is the interesting part",
+     "next": "you make ten too; compare the two plots"
+    },
+    {
+     "see": "a length lies between two marks",
+     "means": "then the nearest mark counts",
+     "next": "ask: which one is it nearer to? halfway: agree on one rule and keep it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-this-plot",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2, 2 1/4, 2 1/4, 2 3/4, 3",
+      "p": "marks for 2, 2 1/4, 2 3/4 and 3, all the same distance apart; X: 1, 2, 1, 1",
+      "a": "2 1/2 is missing on the line; an empty mark keeps the steps even"
+     },
+     {
+      "d": "1, 1 1/2, 1 1/2, 1 1/2, 2",
+      "p": "marks for 1, 1 1/2 and 2, evenly spaced; one X above each",
+      "a": "1 1/2 comes three times and needs three X"
+     },
+     {
+      "d": "3, 3 1/4, 3 1/4, 3 1/2, 4",
+      "p": "marks at every quarter from 3 to 4; the right number of X; a line joins the tops of the stacks",
+      "a": "the line does not belong there: these are different things, not one thing over time"
+     },
+     {
+      "d": "5, 5, 5 1/2, 5 1/2, 5 1/2, 6",
+      "p": "marks for 5, 5 1/2 and 6, evenly spaced; two small X far apart above 5, three small X close together above 5 1/2, one X above 6, so that the stack above 5 looks as high as the next one",
+      "a": "all numbers are there, but X need the same size and the same spacing, or the stacks cannot be compared"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "write down: {d}, in inches | draw this line plot for it: {p}",
+   "ask": "say: somebody made a plot of these numbers | ask: is everything right? what would you change? | your child mends it | answer: {a}",
+   "watch": [
+    {
+     "see": "checks the plot against the list, one number at a time",
+     "means": "a sure way",
+     "next": "ask: how many X must there be? how do you know before looking?"
+    },
+    {
+     "see": "finds that the picture looks odd, not why",
+     "means": "the eye has noticed something",
+     "next": "ask: does every step along the line have the same size? is there an X for every number?"
+    },
+    {
+     "see": "says that only the X matter",
+     "means": "may not see what the line is for",
+     "next": "ask: how far apart are 2 and 2 1/4? and on this line?"
+    },
+    {
+     "see": "mends something else, such as a missing title",
+     "means": "right too",
+     "next": "then go on looking"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "bar graphs": "interpreting-data-bar-graphs",
+  "fractions on a line, first steps": "intro-to-fractions-4th-grade"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/line-plot",
+  "https://srri.umass.edu/sites/srri/files/Lenses%20ESM%202014/index.pdf (summary only)"
+ ],
+ "lines": {
+  "best-graph": "Which kind of graph fits best?",
+  "best-graph.plot": "many things were each measured or counted once; every result gets one X above its number",
+  "best-graph.bar": "the answers are names of groups; every name gets a bar",
+  "best-graph.line": "one thing was measured again and again; the line shows how it went up and down over time",
+  "plot-talk.how-many": "How many pencils were measured?",
+  "plot-talk.how-many.why": "one X for each pencil: 1 + 3 + 2 + 1 = 7",
+  "plot-talk.common": "Which length is the most common?",
+  "plot-talk.common.why": "the highest stack stands above 4 1/4; the 3 says how many pencils have that length",
+  "plot-talk.longer": "How many pencils are longer than 4 1/4 inches?",
+  "plot-talk.longer.why": "two at 4 3/4 and one at 5; those at 4 1/4 are not longer than 4 1/4",
+  "plot-talk.spread": "How much longer is the longest pencil than the shortest?",
+  "plot-talk.spread.why": "5 − 4 = 1",
+  "plot-talk.empty": "Why is there nothing above 4 1/2?",
+  "plot-talk.empty.why": "the place stays on the line, so that the steps stay even",
+  "plot-talk.new": "One more pencil is 4 3/4 inches long. Where does its X go?",
+  "plot-talk.new.why": "every pencil gets its own X, also when the length has come before",
+  "plot-talk.rain-days": "How many wet days were there?",
+  "plot-talk.rain-days.why": "3 + 4 + 1 = 8",
+  "plot-talk.rain-quarter": "How much rain fell on the three 1/4 inch days together?",
+  "plot-talk.rain-quarter.why": "1/4 + 1/4 + 1/4 = 3/4",
+  "plot-talk.rain-half": "How much rain fell on the four 1/2 inch days together?",
+  "plot-talk.rain-half.why": "four halves are 2",
+  "plot-talk.strips-more": "How many more strips are 3 1/2 inches long than 4 inches long?",
+  "plot-talk.strips-more.why": "5 X and 3 X: 5 − 3 = 2; the question is about how many strips, not how long",
+  "plot-talk.strips-short": "How many strips are shorter than 4 inches?",
+  "plot-talk.strips-short.why": "2 + 5 = 7; those at 4 are not shorter than 4",
+  "plot-talk.joined": "Someone draws a line from stack to stack. What does the line show?",
+  "plot-talk.joined.why": "ten strips were each measured once; nothing went up or down over time"
+ }
+}

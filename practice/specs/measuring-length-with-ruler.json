@@ -1,0 +1,254 @@
+{
+ "topic": "measuring-length-with-ruler",
+ "understand": {
+  "spaces": "a ruler counts spaces: the number at a mark tells how many spaces lie between it and 0",
+  "zero": "0 is where the counting begins; on many rulers it is not the edge of the wood or plastic",
+  "edge": "with the edge of the ruler in place of the 0, the number read is too small, because the bit before 0 is not counted",
+  "one": "starting at 1 makes the number read one too big",
+  "any": "a bar that does not start at 0 can still be measured: count the spaces from start to end"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a length that starts at 0"
+  },
+  "shift": {
+   "claim": "transfer",
+   "does": "finds a length that does not start at 0"
+  },
+  "number": {
+   "claim": "explain",
+   "does": "puts the numbers on an unmarked ruler and says where 0 belongs"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "says whether a slip makes the number too big or too small"
+  }
+ },
+ "errors": {
+  "reads-only-the-end": {
+   "looks": "types the number where the bar ends, though it does not start at 0",
+   "suggests": "may read one end only",
+   "next": "ask: where does it start? count the steps from there"
+  },
+  "counts-the-marks": {
+   "looks": "one too many",
+   "suggests": "may count the marks, with the first mark as one",
+   "next": "slide a finger from mark to mark: one step, two steps"
+  },
+  "one-off": {
+   "looks": "one too few",
+   "suggests": "may have lost a step, or typed the wrong key",
+   "next": "count again, one hop for each space"
+  }
+ },
+ "lines": {},
+ "tasks": [
+  {
+   "id": "from-zero",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ruler",
+   "params": {
+    "long": [
+     2,
+     11
+    ],
+    "start": [
+     0,
+     0
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "not-from-zero",
+   "can": "shift",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "ruler",
+   "params": {
+    "long": [
+     2,
+     7
+    ],
+    "start": [
+     1,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-ruler-without-numbers",
+   "can": "number",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "a finger's width of blank paper before the first mark",
+      "zero": "at the first mark, not at the edge of the paper"
+     },
+     {
+      "first": "the first mark exactly at the edge of the paper",
+      "zero": "at the edge, because the first mark is there"
+     }
+    ]
+   },
+   "materials": "a stiff paper strip | a real ruler, kept back | a crayon and a teaspoon to measure",
+   "setup": "you draw 9 marks on the strip, one inch apart, or 2 centimeters apart if you have no inch ruler, with {first} | no numbers",
+   "ask": "say: this ruler has lost its numbers; please put them back | ask: where does 0 go? what does the 1 tell us? | then measure the crayon and the teaspoon with it | inch marks: check with the real ruler; 2-centimeter marks: check by laying out paper pieces as long as one space | answer: 0 goes {zero}; 1 goes one space farther",
+   "watch": [
+    {
+     "see": "writes 0 at the first mark and says that 1 means one space",
+     "means": "may understand what a ruler counts",
+     "next": "ask: what if I cut the ruler off at the 3?"
+    },
+    {
+     "see": "writes 1 at the first mark",
+     "means": "counts the marks, as one counts things; very common",
+     "next": "put a finger in the first space: how many spaces have we passed at this mark?"
+    },
+    {
+     "see": "writes the numbers in the spaces",
+     "means": "also makes sense: it names the first space, the second space",
+     "next": "ask: which number do I read when the crayon ends here?"
+    },
+    {
+     "see": "writes 0 at the edge though the first mark is farther in",
+     "means": "has seen that measuring starts at the end",
+     "next": "compare the first space with the others: are they alike?"
+    }
+   ],
+   "safety": "blunt scissors if you cut | points of pencils away from faces | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-front-is-covered",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3",
+      "n": "4",
+      "e": "7"
+     },
+     {
+      "s": "2",
+      "n": "5",
+      "e": "7"
+     },
+     {
+      "s": "5",
+      "n": "3",
+      "e": "8"
+     }
+    ]
+   },
+   "materials": "a ruler with inches | a paper bar cut {n} inches long | a piece of paper to cover part of the ruler",
+   "setup": "cover the ruler up to just before the {s}, so that {s} is the first mark in sight | child does not see the bar being cut | the bar lies from {s} to {e}; nobody moves it",
+   "ask": "say: the front of this ruler broke off | ask: how long is the bar? how do you know? | then: how could you check without the ruler moving? | then take the cover off and measure from 0 | answer: {n} inches",
+   "watch": [
+    {
+     "see": "counts the spaces, or takes {s} away from {e}",
+     "means": "both ways are right",
+     "next": "ask: where would the bar end if it started at 1?"
+    },
+    {
+     "see": "says {e}",
+     "means": "reads only the end; many children in fourth grade do this too",
+     "next": "ask: would it be that long if it started at 0? lay a finger at the start"
+    },
+    {
+     "see": "says one more than {n}",
+     "means": "may count the marks",
+     "next": "hop along the spaces with a finger and count the hops"
+    },
+    {
+     "see": "says it cannot be done",
+     "means": "a fair thought: the usual rule is to start at 0",
+     "next": "ask: how many inches are there from here to here?"
+    }
+   ],
+   "safety": "no broken or sharp-edged ruler: only cover a whole one"
+  },
+  {
+   "id": "too-much-or-too-little",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slip": "put the end of the pencil at the 1, not at the 0, and read the other end",
+      "eff": "one inch too much; the space from 0 to 1 was counted, but the pencil was not there"
+     },
+     {
+      "slip": "let a bit of the pencil stick out before the 0, and read the other end",
+      "eff": "too little; the bit before the 0 was not counted"
+     },
+     {
+      "slip": "count every inch mark aloud, not the small marks, with the 0 mark as one",
+      "eff": "too much; there is one more mark than there are spaces"
+     },
+     {
+      "slip": "put the 0 in the right place, and lay the pencil along the ruler with the point first",
+      "eff": "right; it does not matter which end of the pencil comes first"
+     }
+    ]
+   },
+   "materials": "a pencil | a ruler with inches",
+   "setup": "you measure the pencil and say a number, in this way: {slip}",
+   "ask": "ask: is my number right, too big or too small? how can you tell? | child then measures it the right way and compares | answer: {eff}",
+   "watch": [
+    {
+     "see": "says which way it is off before measuring again, or that it is right when only the point came first",
+     "means": "may understand what the numbers count",
+     "next": "ask: could you mend my number without moving the pencil?"
+    },
+    {
+     "see": "says it is wrong, but not which way",
+     "means": "sees the slip",
+     "next": "ask: did I count a bit where there was no pencil, or did I leave a bit out?"
+    },
+    {
+     "see": "says all is well when it is not",
+     "means": "may look at the number only",
+     "next": "lay a finger on the 0: is the pencil there?"
+    },
+    {
+     "see": "finds a fault where there is none",
+     "means": "expects a trick; in one version nothing is wrong",
+     "next": "say: show me with the ruler"
+    }
+   ],
+   "safety": "points of pencils away from faces"
+  }
+ ],
+ "left_out": {
+  "inches and centimeters side by side": "measuring-length-with-ruler-2nd-grade"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf",
+  "https://www.open.edu/openlearn/mod/oucontent/view.php?id=83403&section=1.1"
+ ]
+}

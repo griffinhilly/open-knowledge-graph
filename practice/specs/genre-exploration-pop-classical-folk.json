@@ -1,0 +1,511 @@
+{
+ "topic": "genre-exploration-pop-classical-folk",
+ "understand": {
+  "what": "a genre is a handy name for music that shares some features: how it sounds, how it is passed on, where it is used",
+  "pop": "pop: made for many listeners, mostly recorded songs, often with a steady strong beat and a chorus",
+  "classical": "classical, in this page: music in a tradition from Europe, mostly written down note by note by a composer; from hundreds of years ago until today; other places have their own classical music, such as India",
+  "folk": "folk: songs and dances of a community, often learned by ear, so they change a little; many places have their own; some have a known writer",
+  "mix": "the names overlap; one piece can fit two or none",
+  "taste": "liking is not right or wrong; saying what you hear is another thing than saying whether you like it"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "tells what can be heard from what somebody thinks of it"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "uses clues to choose a name, and sees mixtures and limits"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "listens to three pieces and describes them side by side"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "sings one song in several styles"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "swaps favorites without judging"
+  }
+ },
+ "errors": {
+  "taste-as-fact": {
+   "looks": "takes a liking for something you can hear",
+   "suggests": "strong words sound like facts",
+   "next": "ask: could somebody else hear the same and like it?"
+  },
+  "fact-as-taste": {
+   "looks": "takes something you can hear for a liking",
+   "suggests": "may expect every remark on music to be about taste",
+   "next": "ask: could you check it by listening again?"
+  },
+  "kinds-never-mix": {
+   "looks": "wants one name only",
+   "suggests": "the names look like boxes",
+   "next": "ask: what fits the first name? what fits the other?"
+  },
+  "old-or-new-decides": {
+   "looks": "goes by the age of the piece",
+   "suggests": "classical sounds like a word for old",
+   "next": "ask: how was it made and passed on?"
+  },
+  "one-place-only": {
+   "looks": "ties a kind of music to one country",
+   "suggests": "may have met it from there only",
+   "next": "listen to a folk song from a place you do not know yet"
+  },
+  "one-sign-is-enough": {
+   "looks": "decides by one instrument or one feature",
+   "suggests": "a quick rule is handy",
+   "next": "look for a second clue"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "heard-or-liked",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "heard",
+    "groups": {
+     "h": "you can hear it",
+     "l": "what somebody thinks"
+    },
+    "items": [
+     {
+      "t": "The drums play all the way through.",
+      "g": "h"
+     },
+     {
+      "t": "The chorus comes three times.",
+      "g": "h"
+     },
+     {
+      "t": "A violin has the tune, with nobody else.",
+      "g": "h"
+     },
+     {
+      "t": "It starts softly and grows louder.",
+      "g": "h"
+     },
+     {
+      "t": "Two people sing together.",
+      "g": "h"
+     },
+     {
+      "t": "It gets faster near the end.",
+      "g": "h"
+     },
+     {
+      "t": "There are no words.",
+      "g": "h"
+     },
+     {
+      "t": "The same four notes come again and again.",
+      "g": "h"
+     },
+     {
+      "t": "It is loud, with many drums.",
+      "g": "h",
+      "e": {
+       "l": "fact-as-taste"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The singer holds the last note for a long time.",
+      "g": "h"
+     },
+     {
+      "t": "It stops suddenly in the middle.",
+      "g": "h",
+      "e": {
+       "l": "fact-as-taste"
+      }
+     },
+     {
+      "t": "It is the best song ever made.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     },
+     {
+      "t": "That piece is boring.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The tune is beautiful.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "It is too loud for me.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Real music sounds like this.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     },
+     {
+      "t": "Nobody should listen to that.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     },
+     {
+      "t": "I could play it all day long.",
+      "g": "l"
+     },
+     {
+      "t": "It is much better than pop.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     },
+     {
+      "t": "That song is for babies.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     },
+     {
+      "t": "The ending is silly.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     },
+     {
+      "t": "This is what good singing is.",
+      "g": "l",
+      "e": {
+       "h": "taste-as-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-name-fits",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "village",
+      "show": "Nobody knows who made this song. Parents taught it to children, and each village sings it a little differently.",
+      "a": "folk music",
+      "no": {
+       "classical music": "old-or-new-decides",
+       "pop music": "one-sign-is-enough"
+      }
+     },
+     {
+      "id": "score",
+      "show": "A composer wrote down every note for seventy players. Orchestras still play it from those pages.",
+      "a": "classical music",
+      "no": {
+       "folk music": "old-or-new-decides",
+       "pop music": "one-sign-is-enough"
+      }
+     },
+     {
+      "id": "radio",
+      "show": "A new song with a strong beat and a chorus is made in a studio. Millions of people stream it this month.",
+      "a": "pop music",
+      "no": {
+       "folk music": "one-sign-is-enough",
+       "classical music": "one-sign-is-enough"
+      }
+     },
+     {
+      "id": "both",
+      "show": "A singer takes an old song of her grandmother’s village. She adds a drum machine and records it for the radio.",
+      "a": "a mix of folk and pop",
+      "no": {
+       "only pop, since it is new": "old-or-new-decides",
+       "only folk, since the tune is old": "kinds-never-mix"
+      }
+     },
+     {
+      "id": "school",
+      "show": "Last year a composer wrote a piece for a string orchestra. The players read it from printed notes.",
+      "a": "Classical music is still being made.",
+      "no": {
+       "It is too new to be classical.": "old-or-new-decides",
+       "New music must be pop.": "old-or-new-decides"
+      }
+     },
+     {
+      "id": "violin",
+      "show": "On Friday a violin plays for dancers at a village feast. On Sunday the same violin plays in an orchestra.",
+      "a": "One instrument, more than one kind of music.",
+      "no": {
+       "A violin always means classical music.": "one-sign-is-enough",
+       "The dancers have the wrong instrument.": "one-sign-is-enough"
+      }
+     },
+     {
+      "id": "album",
+      "show": "One album holds folk songs from Ireland, Mali, Peru and Japan.",
+      "a": "Folk music comes from many places.",
+      "no": {
+       "Only one of them can be real folk music.": "one-place-only",
+       "Folk music comes from one country.": "one-place-only"
+      }
+     },
+     {
+      "id": "taste",
+      "show": "Ana loves pop and finds string quartets dull. Raj loves string quartets and finds pop dull.",
+      "a": "Each likes something else.",
+      "no": {
+       "Raj has the better taste.": "taste-as-fact",
+       "Ana will like them when she is older.": "taste-as-fact"
+      }
+     },
+     {
+      "id": "chorus",
+      "show": "You hear a song with a verse, a chorus and a strong beat. You know nothing else about it.",
+      "a": "maybe; folk songs can have these too",
+      "no": {
+       "yes; only pop has a chorus": "one-sign-is-enough",
+       "no; pop has no chorus": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "india",
+      "show": "In India musicians study for years with a teacher and play by strict old rules. They call it classical music.",
+      "a": "There is more than one classical music.",
+      "no": {
+       "Classical music comes only from Europe.": "one-place-only",
+       "They use the wrong word for it.": "one-place-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-pieces-side-by-side",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "which instruments and voices there are",
+      "what comes back again",
+      "how the beat feels: strong, gentle or none"
+     ],
+     "place": [
+      "where you live",
+      "a place you have never been",
+      "a place somebody you know comes from"
+     ]
+    }
+   },
+   "materials": "music from a library, radio or phone | paper and pencil",
+   "setup": "an adult finds three short pieces: one pop, one classical, one folk, the folk one from {place} | make three columns",
+   "ask": "listen to one or two minutes of each | the first time notice {first}, the second time anything else | write or draw what you hear, one column each | leave liking out for now | then ask: what do two of them share? what does only one have? | last: which would you like to hear again? every answer is fine",
+   "watch": [
+    {
+     "see": "writes: nice, boring",
+     "means": "says what it is like for them",
+     "next": "ask: what in the music makes it so for you?"
+    },
+    {
+     "see": "finds something that does not fit the usual picture, such as a soft pop song",
+     "means": "listens to this piece, not to the name",
+     "next": "say: the names have fuzzy edges"
+    },
+    {
+     "see": "wants to stop one piece",
+     "means": "allowed",
+     "next": "listen to a shorter bit, or change the piece"
+    },
+    {
+     "see": "hears less than you hoped",
+     "means": "three things at once are a lot",
+     "next": "listen for one instrument only"
+    }
+   ],
+   "safety": "an adult picks the pieces and checks the words | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "same-song-new-coat",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "coat": "as a lullaby",
+      "how": "slow, soft, with a rocking beat"
+     },
+     {
+      "coat": "as a march for a parade",
+      "how": "an even strong beat, short clear notes"
+     },
+     {
+      "coat": "as a song for the radio with a big beat",
+      "how": "tap a beat all through, and sing the catchiest line again and again"
+     },
+     {
+      "coat": "as a tiny orchestra with no words",
+      "how": "one hums the tune, the other hums long low notes under it"
+     }
+    ]
+   },
+   "materials": "your voices | a table or box to tap",
+   "setup": "choose a short song you both know well",
+   "ask": "sing it as you know it | now sing it {coat} | ask before: what will you change, and what stays the same? | after: which parts made it sound so? | for example: {how} | then child thinks of another coat for it",
+   "watch": [
+    {
+     "see": "changes speed, beat or loudness on purpose",
+     "means": "knows what makes a style sound as it does",
+     "next": "ask: what if you change only that one thing?"
+    },
+    {
+     "see": "changes only the face or the words",
+     "means": "acts the style",
+     "next": "ask: how could I hear it with my eyes closed?"
+    },
+    {
+     "see": "does not want to sing",
+     "means": "some do not like it",
+     "next": "tap or hum, or let child direct you"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "swap-a-favorite",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "the two of you",
+      "a friend and your child",
+      "an older relative or neighbor and your child"
+     ]
+    }
+   },
+   "materials": "music you can both play or sing",
+   "setup": "for {who} | each brings one piece they love",
+   "ask": "listen to both, all through | the listener says two things they heard, not whether it is good | the owner tells: when do you listen to it? what do you love in it? | then swap | ask at the end: what did you hear that you had not expected?",
+   "watch": [
+    {
+     "see": "says something they heard",
+     "means": "can listen to music that is not their own choice",
+     "next": "ask: what would you ask the owner?"
+    },
+    {
+     "see": "says: that is awful",
+     "means": "honest, and it may hurt",
+     "next": "say: you need not like it; what do you hear?"
+    },
+    {
+     "see": "is shy about own favorite",
+     "means": "it can feel private",
+     "next": "you go first, or leave it for another day"
+    },
+    {
+     "see": "likes it after all, or still does not",
+     "means": "both fine",
+     "next": "leave it there"
+    }
+   ],
+   "safety": "an adult knows the pieces | sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "which kind is best": "taste",
+  "guess the genre of a recording on the page": "the page has no recordings yet, and many pieces fit two names",
+  "names of stars and bands": "they change quickly"
+ },
+ "sources": [
+  "https://ich.unesco.org/en/RL/mariachi-string-music-song-and-trumpet-00575",
+  "https://darbar.org/new-to-indian-classical-music",
+  "https://en.wikipedia.org/wiki/Griot (summary only)",
+  "https://EN.wikipedia.com/wiki/Folk_song (summary only)"
+ ],
+ "lines": {
+  "heard": "can you hear this in the music, or is it what somebody thinks of it?",
+  "heard.h": "somebody else could listen again and check it",
+  "heard.l": "this tells about the listener; another person may think otherwise, and both are fine",
+  "heard.r1": "loud and full of drums can be checked; too loud for me would be a view",
+  "heard.r2": "many may agree, and it is still a view; try to say what in the tune you like",
+  "heard.r3": "the words for me show it: somebody else may like it so",
+  "fit.village": "which name fits best?",
+  "fit.village.why": "learned by ear in a community, and changing on the way: that is how folk music often lives",
+  "fit.score": "which name fits best?",
+  "fit.score.why": "a composer’s written notes for an orchestra are a good sign of classical music",
+  "fit.radio": "which name fits best?",
+  "fit.radio.why": "recorded for very many listeners, with beat and chorus: signs of pop",
+  "fit.both": "what would you call it?",
+  "fit.both.why": "the tune comes from one tradition, the sound from another; mixing is common",
+  "fit.school": "which is true?",
+  "fit.school.why": "the way it is written and played counts, not its age",
+  "fit.violin": "what does this show?",
+  "fit.violin.why": "an instrument alone does not decide the kind",
+  "fit.album": "what does this show?",
+  "fit.album.why": "communities all over the world have songs of their own",
+  "fit.taste": "what can we say?",
+  "fit.taste.why": "liking is not right or wrong; it may change, or not",
+  "fit.chorus": "is it pop?",
+  "fit.chorus.why": "one or two signs make it likely, not certain",
+  "fit.india": "what does this show?",
+  "fit.india.why": "several parts of the world have a classical music of their own"
+ }
+}

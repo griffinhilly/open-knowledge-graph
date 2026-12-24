@@ -24,10 +24,17 @@ status: validated
 # Patterns in Addition and Multiplication
 
 ## Core Idea
-Patterns appear in multiplication tables (e.g., 5s always end in 5 or 0; 9s have digits that sum to 9). Recognizing patterns helps with fluency and mental math. Number sequences (e.g., 2, 4, 6, 8...) show the structure of addition and multiplication.
+Patterns appear in multiplication tables (e.g., 5s always end in 5 or 0; in the 9s the digits sum to 9 or to another multiple of 9). Recognizing patterns helps with fluency and mental math. Number sequences (e.g., 2, 4, 6, 8...) show the structure of addition and multiplication.
 
 ## How It's Best Learned
-Have learners color the multiples of 5 on a hundreds chart, then the multiples of 9, and describe where each set lands. For each pattern, ask why it happens. Two jumps of 5 make 10, so the ones digit repeats every second jump: 5, 0, 5, 0. Adding 9 is adding 10 and taking away 1, so from 18 to 27 the tens digit goes up one and the ones digit goes down one.
+1. On a chart from 1 to 100, color the 5 times table. It fills two columns. Two jumps of 5 make 10, so the last digits take turns: 5, 0, 5, 0.
+2. Color the 9 times table up to 81 in another color. Say what you see: each time one row down and one place to the left.
+3. Find the reason. Draw 4 rows of ten dots and cross out one dot in each row: 40 − 4 = 36 = 9 × 4.
+4. In an adding table, take four boxes in a square. Add corner to corner both ways. The totals are the same.
+5. Test a sentence: an odd number times an odd number is odd. Try 3 × 5 and 7 × 9, then look for a reason.
+6. One example that does not fit is enough to break a rule. Many that fit do not prove it. A sum can fit too and still be wrong: 5 × 17 = 95 ends in 5, but 5 × 17 is 85. If the pattern fits, multiply to be sure.
+
+If you are stuck, write the first ten numbers of the table under one another. Look only at the last digits, then only at the tens.
 
 ## Common Misconceptions
 - The digits of a multiple of 9 always add up to exactly 9. (They add up to 9 or a multiple of 9: for 99, 9 + 9 = 18.)
@@ -53,7 +60,7 @@ Have learners color the multiples of 5 on a hundreds chart, then the multiples o
     - "It's a coincidence that happens to be true for small numbers but breaks down for large ones"
     - "Multiples of 5 end in 5 or 0 because of a rule someone invented to make the pattern easier"
     - "Multiplying by 5 is repeated addition of 5, and adding 5 makes the ones digit cycle: 5, 0, 5, 0..."
-    - "Only odd multiples of 5 end in 5; even multiples end in 0"
+    - "Because 5 is an odd number, and all odd numbers have multiples ending in 0 or 5"
   answer: 2
   explanation: "Multiples of 5 are 5, 10, 15, 20, 25... — you're adding 5 each time. Starting from 5: ones digit is 5. Add 5 → ones digit is 0. Add 5 → ones digit is 5 again. The ones digit alternates between 5 and 0 forever, because adding 5 to a number ending in 5 always gives a number ending in 0, and vice versa. This is a consequence of how base-10 arithmetic works, not a coincidence."
 
@@ -79,6 +86,6 @@ A **pattern** in mathematics is a rule that repeats or grows in a predictable wa
 
 The multiplication table is full of patterns worth noticing. The **5s pattern** is one of the most obvious: every multiple of 5 ends in either 0 or 5. 5, 10, 15, 20, 25 — the ones digit just alternates between 5 and 0. Once you see this, you can quickly check whether a number could be a multiple of 5. The **9s pattern** is more surprising: add the digits of any multiple of 9, and they always sum to 9 (or to a multiple of 9). 18 → 1 + 8 = 9. 27 → 2 + 7 = 9. 36 → 3 + 6 = 9. This makes the 9-times table one of the easiest to verify.
 
-The **even numbers** — 2, 4, 6, 8, 10, 12... — are the multiples of 2, and they always end in 0, 2, 4, 6, or 8. The pattern of skip-counting by 2 is the same as the 2-times table. Every time you count by a number, you're producing that number's multiples in order.
+The **even numbers** — 2, 4, 6, 8, 10, 12... — are the multiples of 2, and they always end in 0, 2, 4, 6, or 8. The pattern of skip-counting by 2 is the same as the 2-times table. An even number times any whole number is even, so 4 × 17 cannot be 67. A whole number times 10 ends in 0 and keeps its other digits in front: 10 × 37 is 370, not 307. Every time you count by a number, you're producing that number's multiples in order.
 
 Why do these patterns exist? Because multiplication is repeated addition — and when you add the same amount over and over, the results must follow a regular pattern. The ones digit cycles because of how our base-ten number system works: once a column fills up to 10, it starts over. Noticing these patterns doesn't just help you memorize facts — it helps you understand why the facts are true, which makes them much harder to forget.

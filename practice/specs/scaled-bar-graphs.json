@@ -1,0 +1,500 @@
+{
+ "topic": "scaled-bar-graphs",
+ "understand": {
+  "step": "first find what one step at the side is worth, then go up by it",
+  "even": "the steps must be even, start at 0 and leave no number out",
+  "choose": "choose a step so that the tallest bar fits and the graph is still easy to read",
+  "between": "a bar that ends between two lines stands for a number between them; without more lines you can only say about how many",
+  "ask": "how many more asks for the difference, how many in all asks for the sum"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads bars in steps of 2, 5 and 10"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "finds the smallest step with which the largest number fits"
+  },
+  "ladder": {
+   "claim": "explain",
+   "does": "finds what is wrong with the numbers at the side"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes counts of its own into a bar graph with a chosen step"
+  },
+  "between": {
+   "claim": "transfer",
+   "does": "says what a bar between two lines can and cannot tell"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts lines, not what they are worth",
+   "suggests": "may take each line for 1",
+   "next": "say what the first line above 0 is worth, then count up by that"
+  },
+  "leaves-a-bar-out": {
+   "looks": "adds all bars but one",
+   "suggests": "may skip a bar",
+   "next": "tick each bar when it is added"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may slip to the next bar",
+   "next": "put a finger on the name and go straight up"
+  },
+  "one-line-off": {
+   "looks": "one line too high or too low",
+   "suggests": "may slip while going across from the top of the bar",
+   "next": "lay a ruler from the top of the bar to the numbers"
+  },
+  "step-is-too-small": {
+   "looks": "takes a step with which the tallest bar does not fit",
+   "suggests": "may not have counted up all ten lines",
+   "next": "count up ten steps: do you get there?"
+  },
+  "step-is-larger-than-needed": {
+   "looks": "takes a step that fits, but a smaller one fits too",
+   "suggests": "may take the first that works",
+   "next": "try the next smaller step: does it still fit?"
+  }
+ },
+ "lines": {
+  "step": "The paper has ten lines above 0. What is the smallest step that fits?",
+  "step.two": "ten steps of 2 reach 20: that is enough",
+  "step.five": "ten steps of 2 reach only 20; ten steps of 5 reach 50",
+  "step.ten": "ten steps of 5 reach only 50; ten steps of 10 reach 100"
+ },
+ "tasks": [
+  {
+   "id": "bars-in-steps",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "ants",
+     "bees",
+     "wasps",
+     "moths",
+     "flies",
+     "snails"
+    ],
+    "tall": [
+     2,
+     9
+    ],
+    "scale": [
+     2,
+     5,
+     10
+    ],
+    "asks": [
+     "read",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-step-fits",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "step",
+    "groups": {
+     "two": "2",
+     "five": "5",
+     "ten": "10"
+    },
+    "items": [
+     {
+      "t": "The largest number is 9.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 12.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 14.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 15.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 17.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 18.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 20.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 11.",
+      "g": "two",
+      "e": {
+       "five": "step-is-larger-than-needed",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 22.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 25.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 28.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 30.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 35.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 41.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 46.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 50.",
+      "g": "five",
+      "e": {
+       "two": "step-is-too-small",
+       "ten": "step-is-larger-than-needed"
+      }
+     },
+     {
+      "t": "The largest number is 52.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     },
+     {
+      "t": "The largest number is 55.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     },
+     {
+      "t": "The largest number is 60.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     },
+     {
+      "t": "The largest number is 64.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     },
+     {
+      "t": "The largest number is 75.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     },
+     {
+      "t": "The largest number is 80.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     },
+     {
+      "t": "The largest number is 90.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     },
+     {
+      "t": "The largest number is 100.",
+      "g": "ten",
+      "e": {
+       "two": "step-is-too-small",
+       "five": "step-is-too-small"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-the-side-right",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "0, 5, 10, 20, 25, all the same distance apart",
+      "a": "15 is missing, so all bars above 10 are wrong"
+     },
+     {
+      "s": "0, 2, 4, 6, 8, 10, 12, with a large gap between 4 and 6",
+      "a": "the numbers are right, the distances are not; the steps must be even"
+     },
+     {
+      "s": "8, 10, 17, each beside the top of its bar, nothing else",
+      "a": "these are only the numbers of the three bars; there is no step to go by, and no 0; bars drawn by eye may be wrong"
+     },
+     {
+      "s": "0, 10, 20, 30, 40, all the same distance apart",
+      "a": "nothing is wrong"
+     },
+     {
+      "s": "0, 1, 2, 3 and so on to 40, squeezed together",
+      "a": "right, but hard to read; writing only 5, 10, 15 and so on is easier"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw the side line of a bar graph with these numbers, from the bottom up: {s}",
+   "ask": "say: somebody began a bar graph | ask: can we use this side? what would you change, and why? | child draws the side again if it needs it | then child draws a bar for 10 on it | answer: {a}",
+   "watch": [
+    {
+     "see": "counts up the steps and says what each is worth",
+     "means": "reads the side as a number line",
+     "next": "ask: where would 12 be?"
+    },
+    {
+     "see": "looks at the numbers, not at the distances",
+     "means": "may think the order is enough",
+     "next": "measure from one number to the next with a paper strip"
+    },
+    {
+     "see": "finds a fault where there is none",
+     "means": "one version is right",
+     "next": "ask: is each step worth the same? is each one as long?"
+    },
+    {
+     "see": "wants to write every number",
+     "means": "this works, but gets crowded",
+     "next": "ask: what could we leave out and still know where 7 is?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "half-a-minute-counts",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "write the letter a; tap the table with one finger; draw small circles; say your own first name"
+     },
+     {
+      "t": "write the number 1; clap softly; draw stars; touch your nose and then the table"
+     },
+     {
+      "t": "make dots on paper; open and close one hand; draw crosses; count softly from 1, as far as you get"
+     }
+    ]
+   },
+   "materials": "a clock or timer that shows seconds | squared paper, or paper with ten lines | pencil",
+   "setup": "four things to do, half a minute each: {t} | one does, the other counts or keeps the time",
+   "ask": "write the four numbers in a table | ask: what is the largest? which step fits on ten lines: 2, 5, 10 or 20? | child writes the step at the side, from 0, and draws the bars | ask: which bars end between two lines? what do you do with them? | then: how many more is the most than the fewest? how many in all?",
+   "watch": [
+    {
+     "see": "chooses the step by the largest number",
+     "means": "plans before drawing",
+     "next": "ask: what would the graph look like with a step twice as large?"
+    },
+    {
+     "see": "starts drawing with steps of 1 and runs out of paper",
+     "means": "now the reason for a step is clear",
+     "next": "ask: how much must each line be worth so that it fits?"
+    },
+    {
+     "see": "all bars end on a line, though the numbers do not",
+     "means": "may round to the nearest line",
+     "next": "ask: is 23 the same as 25? where would 23 end?"
+    },
+    {
+     "see": "adds when asked how many more, or the other way round",
+     "means": "the words are close",
+     "next": "point: the bit that sticks out, or both bars together?"
+    }
+   ],
+   "safety": "sitting down; stop when a hand gets tired; softly, not close to an ear"
+  },
+  {
+   "id": "between-two-lines",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lo": 20,
+      "hi": 25,
+      "h": "about halfway",
+      "a": "22 or 23, not more exactly than that; people come in whole numbers"
+     },
+     {
+      "lo": 30,
+      "hi": 40,
+      "h": "halfway",
+      "a": "35, or very near it"
+     },
+     {
+      "lo": 10,
+      "hi": 20,
+      "h": "just below the line for 20",
+      "a": "18 or 19"
+     },
+     {
+      "lo": 50,
+      "hi": 60,
+      "h": "just above the line for 50",
+      "a": "51 or 52"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw a side with even steps and the numbers {lo} and {hi} on two lines next to each other | draw a bar that ends {h}: the number of people who came to a picnic",
+   "ask": "ask: how many people came? can you say it exactly? | say: a friend says {lo}, another one says {hi}; what do you think? | ask: what would you change in the graph if people had to know the exact number? | answer: {a}; writing the number on the bar, or a smaller step, tells it exactly",
+   "watch": [
+    {
+     "see": "says a number between the two and that it is not exact",
+     "means": "reads the space, not only the lines",
+     "next": "ask: which numbers are surely wrong?"
+    },
+    {
+     "see": "takes one of the two numbers on the lines",
+     "means": "may think a bar must end on a line",
+     "next": "ask: does it touch that line?"
+    },
+    {
+     "see": "counts lines and adds 1 for the bit",
+     "means": "may take a step for one",
+     "next": "ask: how much is the whole step worth? and half of it?"
+    },
+    {
+     "see": "says that nobody can know",
+     "means": "right about the exact number",
+     "next": "ask: could it be 100? so what do we know?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "steps of 50 and more, a side that does not start at 0": "interpreting-data-bar-graphs",
+  "steps with no number written": "bar-graphs-3rd",
+  "single steps": "bar-graphs-simple-data"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Patterns/Assessment/Approaches-to-assessment/Analysis-of-student-work/Bar-charts",
+  "https://www.fpce.uc.pt/iase-web/documents/papers/sat2015/IASE2015%20Satellite%2025_GUIMARES.pdf",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/"
+ ]
+}

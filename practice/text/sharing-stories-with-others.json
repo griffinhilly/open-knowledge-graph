@@ -1,0 +1,172 @@
+{
+ "title": "Sharing stories",
+ "intro": "Your child is learning that sharing a story takes a teller and a listener, and that the listener may not know what the teller knows. Part of a story is enough, and either one can say not now.",
+ "errors": {},
+ "tasks": {
+  "can-you-see-it": {
+   "title": "Can they see it?",
+   "materials": "A picture book your child knows, and a listener: {who}.",
+   "setup": "Give your child the book. The listener sits {where}.",
+   "say": "\"Show them the pictures and tell a little about each one.\" No reading is needed. After a page or two, if it helps, ask, \"Can they see it from there?\" The picture should face the listener.",
+   "watch": [
+    {
+     "see": "Turns the book around to the listener, or moves closer.",
+     "means": "Your child may be thinking of what the other can see.",
+     "next": "Ask which page the listener should look at longest."
+    },
+    {
+     "see": "Looks at the book alone and tells it well.",
+     "means": "The telling is there. Your child may forget that the listener sees only the back.",
+     "next": "Sit where the listener sits and look back at the book together."
+    },
+    {
+     "see": "Turns it around, then turns it back to see it too.",
+     "means": "Your child needs to see it to tell it.",
+     "next": "Sit side by side, so both can see."
+    },
+    {
+     "see": "Turns the pages fast and says little.",
+     "means": "Your child may like showing more than telling.",
+     "next": "Ask which page they want to stop at."
+    },
+    {
+     "see": "Wants to keep the book to themself.",
+     "means": "Your child may not want to share this one now.",
+     "next": "Try another book, or another day."
+    }
+   ]
+  },
+  "your-part-my-part": {
+   "title": "Your part, my part",
+   "materials": "Someone to listen, or a row of toys.",
+   "setup": "Practice once, just the two of you. Your child's part is {part}, each time it comes.",
+   "say": "Tell it together to the listener: \"{story}\" Stop and look at your child when the part comes. Afterward ask, \"Do you want to swap parts?\"",
+   "watch": [
+    {
+     "see": "Comes in with the part.",
+     "means": "Your child is sharing the telling.",
+     "next": "Next time give your child a bigger part."
+    },
+    {
+     "see": "Comes in early, late or all the time.",
+     "means": "Your child is having fun with it.",
+     "next": "Nod when it is time."
+    },
+    {
+     "see": "Whispers it, or says it only to you.",
+     "means": "Your child may be shy in front of others and is still taking part.",
+     "next": "Keep the listeners to toys for now."
+    },
+    {
+     "see": "Goes quiet when the listener comes.",
+     "means": "Being watched can be a lot.",
+     "next": "Do the part with your child, and do not coax."
+    },
+    {
+     "see": "Takes over the story.",
+     "means": "Your child may be ready to tell.",
+     "next": "Be the one who does the part."
+    }
+   ],
+   "values": {
+    "saying: not yet!": "saying \"not yet\"",
+    "A girl baked bread. Is it ready? said the duck. Not yet! Is it ready? said the pig. Not yet! Then the bread was ready, and the duck and the pig were asleep.": "A girl baked bread. 'Is it ready?' said the duck. Not yet! 'Is it ready?' said the pig. Not yet! Then the bread was ready, and the duck and the pig were asleep."
+   }
+  },
+  "your-listener-is-lost": {
+   "title": "Your listener is lost",
+   "materials": "You need nothing, or a book your child has just finished.",
+   "setup": "Ask first, \"Do you want to tell me one?\" Your child picks a story you do not know well, or a thing that happened.",
+   "say": "Listen without helping. Once, in a pause, ask a real question: \"{q}\" Then let your child go on.",
+   "watch": [
+    {
+     "see": "Answers, then goes on with the story.",
+     "means": "Your child may be thinking of what you know and do not know.",
+     "next": "Thank your child and say, \"Now I can see it.\""
+    },
+    {
+     "see": "Answers, then loses the thread.",
+     "means": "Stopping and starting again is hard.",
+     "next": "Say back the last thing they told."
+    },
+    {
+     "see": "Says the same words again.",
+     "means": "Your child may not see what you are missing.",
+     "next": "Ask the same thing with two answers to choose from, such as \"The dog or the boy?\" or \"Inside or outside?\""
+    },
+    {
+     "see": "Says \"I do not know.\"",
+     "means": "Your child may never have heard that part. It is a fair answer.",
+     "next": "Say, \"That is fine. What happened then?\""
+    },
+    {
+     "see": "Is cross at being stopped.",
+     "means": "Your child may want to tell it straight through.",
+     "next": "Listen to the end and ask then."
+    }
+   ]
+  },
+  "have-you-got-one": {
+   "title": "Have you got a story?",
+   "materials": "Someone your child knows well: {who}.",
+   "setup": "Tell them first that a question is coming, and that a short story of three or four sentences is best. Stay near.",
+   "say": "Your child asks them, \"{q}\" and listens. Later ask your child, \"What did they tell you?\" If they had no story, that is an answer too.",
+   "watch": [
+    {
+     "see": "Asks, listens and tells you a bit of it.",
+     "means": "A story has traveled from one person to the next.",
+     "next": "Ask who else would like to hear it."
+    },
+    {
+     "see": "Asks, then talks about their own story.",
+     "means": "Ideas jump from one to the other.",
+     "next": "Say, \"Tell them yours next, when theirs is done.\""
+    },
+    {
+     "see": "Asks you to do the asking.",
+     "means": "Your child may be shy.",
+     "next": "Ask it together, or let your child nod you on."
+    },
+    {
+     "see": "Listens and tells you only that it was funny.",
+     "means": "Your child may have kept the feeling more than what happened.",
+     "next": "Ask the teller for the best bit again."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "Not today is fine.",
+     "next": "Tell your child a small story of your own."
+    }
+   ]
+  },
+  "a-note-for-the-next-one": {
+   "title": "A note for the next reader",
+   "materials": "A book you own, a strip of paper and crayons.",
+   "setup": "This is a note for the next person who picks up the book: {next}. Draw on the paper only, never in the book.",
+   "say": "\"What could you draw so they know what is in it?\" An idea: {what}. Your child may say words for you to write. Tuck the note inside the cover.",
+   "watch": [
+    {
+     "see": "Draws something from the book.",
+     "means": "Your child is telling the next reader what to look for.",
+     "next": "Read it out to them when they find it."
+    },
+    {
+     "see": "Draws something else.",
+     "means": "The drawing may be the fun part.",
+     "next": "Ask, \"Where shall we put it?\""
+    },
+    {
+     "see": "Wants to tell how it ends.",
+     "means": "The ending may be the best bit.",
+     "next": "Ask, \"Should they know it now, or find out?\""
+    },
+    {
+     "see": "Wants the book kept and not passed on.",
+     "means": "It may be a treasured one.",
+     "next": "Choose another book for this."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

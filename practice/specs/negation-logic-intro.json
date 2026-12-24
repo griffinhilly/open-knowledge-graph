@@ -1,0 +1,642 @@
+{
+ "topic": "negation-logic-intro",
+ "understand": {
+  "flip": "the not sentence is true exactly when the first one is false",
+  "open": "not red leaves every other color open",
+  "all": "one exception is enough to make an all sentence false; that is not all, and it is less than none",
+  "some": "the not of none is at least one",
+  "twice": "two nots bring back the first claim, though people often mean it more softly"
+ },
+ "can": {
+  "say": {
+   "claim": "recognize",
+   "does": "finds the sentence that says exactly not"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells all, not all and none apart"
+  },
+  "break": {
+   "claim": "produce",
+   "does": "makes an all sentence false with one change"
+  },
+  "open": {
+   "claim": "explain",
+   "does": "says what a not sentence leaves open"
+  },
+  "twice": {
+   "claim": "transfer",
+   "does": "follows a sentence with two nots"
+  }
+ },
+ "errors": {
+  "opposite-for-not": {
+   "looks": "takes the opposite for the not",
+   "suggests": "may think that there are only two ends",
+   "next": "ask: could it be something in between? then not is wider than the opposite"
+  },
+  "none-for-not-all": {
+   "looks": "takes none for not all",
+   "suggests": "may think that all must turn into its other end",
+   "next": "ask: how many do you have to change to make all false? one"
+  },
+  "says-more-than-not": {
+   "looks": "picks a sentence that names something new",
+   "suggests": "may want to say what is there instead",
+   "next": "ask: does the first sentence tell us that? if not, leave it out"
+  },
+  "keeps-the-claim": {
+   "looks": "picks a sentence that can be true together with the first",
+   "suggests": "may not test the two against each other",
+   "next": "ask: can both be true at once? then it is not the not"
+  },
+  "not-all-with-all": {
+   "looks": "says not all is true though every one fits",
+   "suggests": "may listen to all and miss not",
+   "next": "ask: where is the one that does not fit?"
+  },
+  "all-with-most": {
+   "looks": "says all is true though one does not fit",
+   "suggests": "may take all for most",
+   "next": "check them one by one"
+  },
+  "none-with-some": {
+   "looks": "says none is true though one fits, or that some do though none does",
+   "suggests": "may take none for few",
+   "next": "look for a single one; is there one?"
+  },
+  "not-all-sounds-like-none": {
+   "looks": "says not all is false though some fit and some do not",
+   "suggests": "may hear not all as none",
+   "next": "say it in other words: at least one is different"
+  },
+  "does-not-see-none": {
+   "looks": "misses that none is true",
+   "suggests": "may have lost the word none",
+   "next": "count how many fit: zero is what none says"
+  }
+ },
+ "tasks": [
+  {
+   "id": "say-exactly-not",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "exact-not",
+    "items": [
+     {
+      "id": "cup",
+      "show": "The cup is full.",
+      "a": "The cup is not full.",
+      "no": {
+       "The cup is empty.": "opposite-for-not",
+       "The cup is not empty.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "The ball is red.",
+      "a": "The ball is not red.",
+      "no": {
+       "The ball is blue.": "says-more-than-not",
+       "There is no ball.": "says-more-than-not"
+      }
+     },
+     {
+      "id": "swim",
+      "show": "All the children in the group can swim.",
+      "a": "At least one cannot swim.",
+      "no": {
+       "None of them can swim.": "none-for-not-all",
+       "At least one can swim.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "doors",
+      "show": "All the doors are locked.",
+      "a": "Not all the doors are locked.",
+      "no": {
+       "Not all the doors are open.": "keeps-the-claim",
+       "None of the doors is locked.": "none-for-not-all"
+      }
+     },
+     {
+      "id": "none",
+      "show": "None of the lamps is on.",
+      "a": "At least one lamp is on.",
+      "no": {
+       "All the lamps are on.": "opposite-for-not",
+       "Not all the lamps are on.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "The water is hot.",
+      "a": "The water is not hot.",
+      "no": {
+       "The water is cold.": "opposite-for-not",
+       "The water is not cold.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "monday",
+      "show": "Today is Monday.",
+      "a": "Today is some other day.",
+      "no": {
+       "Today is Tuesday.": "says-more-than-not",
+       "Today is not Sunday.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "more",
+      "show": "This number is more than 10.",
+      "a": "It is 10 or less.",
+      "no": {
+       "It is less than 10.": "opposite-for-not",
+       "It is not more than 20.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "some",
+      "show": "At least one pencil is sharp.",
+      "a": "No pencil is sharp.",
+      "no": {
+       "At least one pencil is not sharp.": "keeps-the-claim",
+       "Not all the pencils are sharp.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "first",
+      "show": "Ana came first in the race.",
+      "a": "Ana did not come first.",
+      "no": {
+       "Ana came last.": "opposite-for-not",
+       "Ana was not last.": "keeps-the-claim"
+      }
+     },
+     {
+      "id": "every",
+      "show": "Every box has a lid.",
+      "a": "One box or more has no lid.",
+      "no": {
+       "No box has a lid.": "none-for-not-all",
+       "Every lid has a box.": "says-more-than-not"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "all-not-all-or-none",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "five",
+    "groups": {
+     "true": "true",
+     "false": "false"
+    },
+    "items": [
+     {
+      "t": "red red blue red red. Not all are red.",
+      "g": "true",
+      "e": {
+       "false": "not-all-sounds-like-none"
+      },
+      "w": "nas"
+     },
+     {
+      "t": "8, 6, 4, 7, 2. Not all are even.",
+      "g": "true",
+      "e": {
+       "false": "not-all-sounds-like-none"
+      },
+      "w": "nas"
+     },
+     {
+      "t": "cat dog cat cat cat. Not all are cats.",
+      "g": "true",
+      "e": {
+       "false": "not-all-sounds-like-none"
+      },
+      "w": "nas"
+     },
+     {
+      "t": "big big small small big. Not all are big.",
+      "g": "true",
+      "e": {
+       "false": "not-all-sounds-like-none"
+      },
+      "w": "nas"
+     },
+     {
+      "t": "red blue blue green blue. None is yellow.",
+      "g": "true",
+      "e": {
+       "false": "does-not-see-none"
+      },
+      "w": "no0"
+     },
+     {
+      "t": "3, 5, 7, 9, 1. None is even.",
+      "g": "true",
+      "e": {
+       "false": "does-not-see-none"
+      },
+      "w": "no0"
+     },
+     {
+      "t": "dog dog bird dog bird. None is a cat.",
+      "g": "true",
+      "e": {
+       "false": "does-not-see-none"
+      },
+      "w": "no0"
+     },
+     {
+      "t": "blue blue blue blue. All are blue.",
+      "g": "true",
+      "e": {
+       "false": "all-with-most"
+      },
+      "w": "all"
+     },
+     {
+      "t": "2, 4, 6, 8. All are even.",
+      "g": "true",
+      "e": {
+       "false": "all-with-most"
+      },
+      "w": "all"
+     },
+     {
+      "t": "cat cat cat cat. All are cats.",
+      "g": "true",
+      "e": {
+       "false": "all-with-most"
+      },
+      "w": "all"
+     },
+     {
+      "t": "red blue blue blue blue. At least one is red.",
+      "g": "true",
+      "e": {
+       "false": "none-with-some"
+      },
+      "w": "one"
+     },
+     {
+      "t": "1, 3, 4, 5, 7. At least one is even.",
+      "g": "true",
+      "e": {
+       "false": "none-with-some"
+      },
+      "w": "one"
+     },
+     {
+      "t": "blue blue blue blue. Not all are blue.",
+      "g": "false",
+      "e": {
+       "true": "not-all-with-all"
+      },
+      "w": "nal"
+     },
+     {
+      "t": "2, 8, 6, 4. Not all are even.",
+      "g": "false",
+      "e": {
+       "true": "not-all-with-all"
+      },
+      "w": "nal"
+     },
+     {
+      "t": "dog dog dog dog. Not all are dogs.",
+      "g": "false",
+      "e": {
+       "true": "not-all-with-all"
+      },
+      "w": "nal"
+     },
+     {
+      "t": "red red blue red red. All are red.",
+      "g": "false",
+      "e": {
+       "true": "all-with-most"
+      },
+      "w": "alm"
+     },
+     {
+      "t": "8, 6, 4, 7, 2. All are even.",
+      "g": "false",
+      "e": {
+       "true": "all-with-most"
+      },
+      "w": "alm"
+     },
+     {
+      "t": "cat cat dog cat cat. All are cats.",
+      "g": "false",
+      "e": {
+       "true": "all-with-most"
+      },
+      "w": "alm"
+     },
+     {
+      "t": "red blue red red blue. None is blue.",
+      "g": "false",
+      "e": {
+       "true": "none-with-some"
+      },
+      "w": "nos"
+     },
+     {
+      "t": "3, 5, 7, 8, 1. None is even.",
+      "g": "false",
+      "e": {
+       "true": "none-with-some"
+      },
+      "w": "nos"
+     },
+     {
+      "t": "dog dog cat dog dog. None is a cat.",
+      "g": "false",
+      "e": {
+       "true": "none-with-some"
+      },
+      "w": "nos"
+     },
+     {
+      "t": "red blue blue red. At least one is green.",
+      "g": "false",
+      "e": {
+       "true": "none-with-some"
+      },
+      "w": "zer"
+     },
+     {
+      "t": "1, 3, 5, 7. At least one is even.",
+      "g": "false",
+      "e": {
+       "true": "none-with-some"
+      },
+      "w": "zer"
+     },
+     {
+      "t": "big big big big. At least one is small.",
+      "g": "false",
+      "e": {
+       "true": "none-with-some"
+      },
+      "w": "zer"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "make-it-false",
+   "can": "break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "six spoons",
+      "s": "All the spoons lie face up.",
+      "c": "turning one spoon over"
+     },
+     {
+      "m": "six books",
+      "s": "All the books are closed.",
+      "c": "opening one book"
+     },
+     {
+      "m": "six slips of paper with a star drawn on each, and a pencil",
+      "s": "Every slip has exactly one star.",
+      "c": "drawing a second star on one slip"
+     },
+     {
+      "m": "six socks",
+      "s": "All the socks lie flat.",
+      "c": "rolling up one sock"
+     }
+    ]
+   },
+   "materials": "{m}",
+   "setup": "lay them out so that the sentence is true: {s}",
+   "ask": "say the sentence | say: make it false, and change as little as you can | answer: one change is enough: {c} | then say: now make this true: not a single one is as the sentence says | ask: how many did you have to change this time? | answer: all six, with the one from before | ask: what is the difference between not all and none?",
+   "watch": [
+    {
+     "see": "changes one and stops",
+     "means": "may see that one exception is enough",
+     "next": "ask: how would you say it now? not all; at least one is different"
+    },
+    {
+     "see": "changes all of them",
+     "means": "the sentence is false then too, with more work than needed",
+     "next": "put one back: is it still false? go on until it is true again"
+    },
+    {
+     "see": "asks if not all is still right when none is left",
+     "means": "a sharp question: in logic yes, since there is an exception; in daily talk people then say none",
+     "next": "say: say the one that tells more"
+    },
+    {
+     "see": "says some are, some are not",
+     "means": "right for the first change",
+     "next": "ask: and does all still hold?"
+    }
+   ],
+   "safety": "slips of paper: away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-is-left-open",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "It is not red.",
+      "o": "any other color, or no color, as with clear glass",
+      "w": "blue"
+     },
+     {
+      "s": "It is not Monday.",
+      "o": "six other days",
+      "w": "Tuesday"
+     },
+     {
+      "s": "The soup is not hot.",
+      "o": "warm, lukewarm, cool, cold or frozen",
+      "w": "cold"
+     },
+     {
+      "s": "The animal in the picture is not a dog.",
+      "o": "a cat, a bee, a whale, any other animal",
+      "w": "a cat"
+     },
+     {
+      "s": "The number of eggs is not more than 5.",
+      "o": "5 itself, 4, 3, 2, 1 or none",
+      "w": "less than 5"
+     }
+    ]
+   },
+   "materials": "nothing, or paper and a pencil",
+   "setup": "say one sentence: {s}",
+   "ask": "ask: what could it be? how many different things can you find? | then say: somebody hears this and says: so it is {w}. what do you answer? | what is open: {o}",
+   "watch": [
+    {
+     "see": "finds many that are quite different",
+     "means": "may see how wide not is",
+     "next": "swap: your child says a not sentence, and you ask questions until you know"
+    },
+    {
+     "see": "names one opposite and stops",
+     "means": "may hear not as the other end",
+     "next": "ask: could it be something in between, or something else again?"
+    },
+    {
+     "see": "says that a not sentence tells nothing",
+     "means": "it tells a little: one thing is ruled out",
+     "next": "play it: you think of a number from 1 to 10; each question rules some out"
+    },
+    {
+     "see": "names the thing itself",
+     "means": "may have lost the not",
+     "next": "say it once more, with weight on not"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-nots",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a plastic cup and some dry cloths",
+      "s": "It is not true that the cup is not empty.",
+      "a": "the cup is empty: take the cloths out",
+      "d": "the cup is empty",
+      "b": "with the cloths in the cup"
+     },
+     {
+      "m": "a book",
+      "s": "It is not true that the book is not open.",
+      "a": "the book is open: open it",
+      "d": "the book is open",
+      "b": "with the book closed"
+     },
+     {
+      "m": "a spoon and a table",
+      "s": "It is not true that the spoon is not on the table.",
+      "a": "the spoon is on the table: put it there",
+      "d": "the spoon is on the table",
+      "b": "with the spoon on a chair or in your hand"
+     },
+     {
+      "m": "a hat",
+      "s": "It is not true that nobody wears a hat.",
+      "a": "at least one of you wears it",
+      "d": "somebody wears a hat",
+      "b": "with nobody wearing the hat"
+     }
+    ]
+   },
+   "materials": "{m}",
+   "setup": "begin {b}, so that something has to be done",
+   "ask": "say slowly: {s} | say: make it so | answer: {a} | ask: how could one say it with no not at all? | one way: {d} | then your child makes one for you",
+   "watch": [
+    {
+     "see": "takes the nots off one at a time",
+     "means": "a sound way",
+     "next": "ask: what happens with three nots?"
+    },
+    {
+     "see": "does the opposite",
+     "means": "may have dropped one of the two",
+     "next": "say only the inner part first; then: and that is not true"
+    },
+    {
+     "see": "says that nobody talks like that",
+     "means": "people do, in softer form: not bad, not impossible; there the two often do not cancel fully",
+     "next": "ask: is not bad the same as good?"
+    },
+    {
+     "see": "gets tangled",
+     "means": "two nots are hard for grown-ups too",
+     "next": "write the sentence, and cover the first part with a hand"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the not boxes of a grid": "carroll-diagrams",
+  "what a statement is": "true-and-false-statements"
+ },
+ "sources": [
+  "https://math.vt.edu/proofs-project/Instructional_Modules/Module_3.html",
+  "https://sites.ualberta.ca/~jsylvest/books/EF/section-pred-logic-manip-quant-statements.html (summary only)"
+ ],
+ "lines": {
+  "exact-not.cup": "Which sentence says exactly that this is false?",
+  "exact-not.cup.why": "a half-full cup is not full and not empty; full and not empty can both be true",
+  "exact-not.ball": "Which sentence says exactly that this is false?",
+  "exact-not.ball.why": "not red leaves every other color open",
+  "exact-not.swim": "Which sentence says exactly that this is false?",
+  "exact-not.swim.why": "one who cannot swim is enough to make all false; \"at least one can swim\" is true as well when all can",
+  "exact-not.doors": "Which sentence says exactly that this is false?",
+  "exact-not.doors.why": "one door that is not locked is enough; and not all open can be true while all are locked",
+  "exact-not.none": "Which sentence says exactly that this is false?",
+  "exact-not.none.why": "one lamp that is on is enough to make none false",
+  "exact-not.hot": "Which sentence says exactly that this is false?",
+  "exact-not.hot.why": "lukewarm water is not hot and not cold",
+  "exact-not.monday": "Which sentence says exactly that this is false?",
+  "exact-not.monday.why": "some other day leaves six days open; Tuesday is only one of them",
+  "exact-not.more": "Which sentence says exactly that this is false?",
+  "exact-not.more.why": "10 itself is not more than 10, so it must be let in",
+  "exact-not.some": "Which sentence says exactly that this is false?",
+  "exact-not.some.why": "a sharp pencil and a blunt one can lie side by side; only \"no pencil is sharp\" makes \"at least one\" false",
+  "exact-not.first": "Which sentence says exactly that this is false?",
+  "exact-not.first.why": "she may have come second or third",
+  "exact-not.every": "Which sentence says exactly that this is false?",
+  "exact-not.every.why": "a single box without a lid is enough",
+  "five": "Look at the row. Is the sentence about it true or false?",
+  "five.true": "it fits the row",
+  "five.false": "it does not fit the row",
+  "five.nas": "at least one does not fit, and that is all that not all says",
+  "five.no0": "not a single one fits",
+  "five.all": "every one fits",
+  "five.one": "one is enough for at least one",
+  "five.nal": "every one fits, so there is no exception",
+  "five.alm": "one that does not fit is enough to make all false",
+  "five.nos": "there is one, so none is false",
+  "five.zer": "not a single one fits"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "title": "The make-ten strategy",
+ "intro": "Your child is learning that once a piece has filled the ten, only the rest gets added, so 8 and 5 is as many as 10 and 3. Either number can be broken to make the ten. Counting all, counting on, using ten or a known sum are all right if they give the right number.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "Lay it out with blocks. Name the first pile, then touch only the others while your child counts on."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Put out both piles and move a finger around all of them. Ask, \"How many in all?\""
+  }
+ },
+ "tasks": {
+  "toy-has-too-many": {
+   "title": "Help Toy make ten",
+   "materials": "A soft toy, and {t} large blocks, or other large things that are all alike, such as spoons or playing cards. Keep them back at first.",
+   "setup": "Call the toy Toy. Toy is going to tell how it added {a} and {b}.",
+   "say": "Speak as Toy: \"{says}!\" Then ask, \"What do you tell Toy? What happened?\" Show it with the blocks. The answer is {t}. {slip}.",
+   "watch": [
+    {
+     "see": "Tells what Toy did, and not only that it is wrong.",
+     "means": "Your child may follow what happens to each piece.",
+     "next": "Let your child tell a make-ten story with a slip in it for you to fix."
+    },
+    {
+     "see": "Works out {t} another way, but cannot say what Toy did.",
+     "means": "It is right. Your child has the number, and not yet the slip.",
+     "next": "Lay out {a} and {b}. Do just what Toy said, stop after the ten, and ask, \"What is still here?\""
+    },
+    {
+     "see": "Agrees with Toy.",
+     "means": "Your child may trust Toy, or have lost the story.",
+     "next": "Count the blocks together, then hear Toy again."
+    },
+    {
+     "see": "Wants the blocks at once.",
+     "means": "Things feel surer than words.",
+     "next": "Bring them out and act out each thing Toy says."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "break-the-other-one": {
+   "title": "The ten mat",
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards. Also a sheet of paper as the ten mat.",
+   "setup": "Make a pile of {a} and a pile of {b}. Your child counts each one.",
+   "say": "\"The mat likes to have just ten.\" Your child puts the pile of {a} on the mat and fills it to ten from the other pile. Ask, \"How many on the mat? How many beside it?\" Put the piles back as they were. \"Now the pile of {b} goes on the mat first.\" Before anything moves, ask, \"How many will be beside the mat this time? Why?\" Then do it. Both times {r} are beside the mat, and there are {t} altogether.",
+   "watch": [
+    {
+     "see": "Says {r} before moving anything, and tells why.",
+     "means": "Your child may know that the total has not changed.",
+     "next": "Ask, \"Which way did you like better?\" Both are right."
+    },
+    {
+     "see": "Expects a different number the second time.",
+     "means": "Your child may think that the way you share them out changes how many there are.",
+     "next": "Do it, count them all and compare. Then try two other piles."
+    },
+    {
+     "see": "Takes {g} again for the second pile.",
+     "means": "Your child may be repeating what worked before.",
+     "next": "Ask, \"How many are on the mat now? How many until ten?\""
+    },
+    {
+     "see": "Counts to find out.",
+     "means": "It is right. Your child is still finding out that it comes to the same.",
+     "next": "Ask, \"Did any block come in or go out?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "ten-and-how-many": {
+   "title": "Ten and how many?",
+   "materials": "Blocks, or paper and a pencil, if your child wants them.",
+   "setup": "Say one first: \"9 and 5 is just as many as 10 and 4.\"",
+   "say": "\"I have {a} and {b}. You have ten and some more, and you have just as many as I do. Ten and how many?\" Then ask, \"How did you work it out?\" The answer is ten and {r}. Both are {t}.",
+   "watch": [
+    {
+     "see": "Says {r}, and tells about filling up to ten.",
+     "means": "Your child may see the same amount in two shapes.",
+     "next": "Let your child give you one to turn into ten and some more."
+    },
+    {
+     "see": "Finds {t} first, then says {r}.",
+     "means": "It is right, and another good road.",
+     "next": "Ask, \"Could you find the {r} without knowing the {t}?\""
+    },
+    {
+     "see": "Says {b}.",
+     "means": "Your child may change one number and keep the other.",
+     "next": "Lay out {a} and {b}, fill the ten and ask, \"What is left over?\""
+    },
+    {
+     "see": "Says {t}.",
+     "means": "Your child may be telling the whole amount.",
+     "next": "Say, \"Ten of them are here already. How many more?\""
+    },
+    {
+     "see": "Says nothing for a while.",
+     "means": "Your child may be working it out.",
+     "next": "Use no clock and do not hurry. Thinking time is not a mistake."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use a pencil sitting down."
+  },
+  "sums-past-ten-again": {
+   "title": "Sums past ten",
+   "about": "Your child picks the total of two numbers that together go past ten."
+  }
+ }
+}

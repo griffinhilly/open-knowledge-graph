@@ -1,0 +1,571 @@
+{
+ "topic": "mixed-numbers-and-improper-fractions",
+ "understand": {
+  "two": "7/4 and 1 3/4 are two names for one number",
+  "whole": "as many parts as the bottom number make 1: 4/4, 3/3",
+  "plus": "1 3/4 means 1 and 3/4 more, not 1 times 3/4",
+  "fine": "an improper fraction is as good a number as any; only its name sounds bad",
+  "divide": "how many wholes fit gives the whole number, what is left gives the new top"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a fraction off a number line that goes past 1"
+  },
+  "match": {
+   "claim": "recognize",
+   "does": "joins the two names of a number"
+  },
+  "near": {
+   "claim": "recognize",
+   "does": "tells between which whole numbers a fraction lies"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "draws and names a length with a ruler"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds and mends a slip in changing one form to the other"
+  }
+ },
+ "errors": {
+  "counts-the-marks": {
+   "looks": "bottom number one too large",
+   "suggests": "may count the marks and not the steps, 0 included",
+   "next": "hop from mark to mark with a finger, count the hops"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts back from the far end",
+   "suggests": "may start at the nearer end",
+   "next": "ask: where does the line begin?"
+  },
+  "gives-the-count-only": {
+   "looks": "types a whole number",
+   "suggests": "may count the steps and forget their size",
+   "next": "ask: how many steps make 1?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing",
+   "next": "work this one out together on paper"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or worked too fast",
+   "next": "say the reason for each group aloud, then try again"
+  },
+  "takes-the-whole-line-as-one": {
+   "looks": "counts all the steps on the line as the bottom number",
+   "suggests": "may take the whole line for 1",
+   "next": "ask: where is 1? count the steps up to there"
+  },
+  "starts-again-at-the-whole": {
+   "looks": "writes 1/4 for 5/4",
+   "suggests": "may start counting again at 1",
+   "next": "ask: is the dot before 1 or after it?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks 3 2/5 for 13/5, or another number with the same bottom",
+   "suggests": "may swap the wholes and the rest, or slip in dividing",
+   "next": "go back: wholes times the bottom, plus the top"
+  }
+ },
+ "tasks": [
+  {
+   "id": "past-one-on-the-line",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracLine",
+   "params": {
+    "parts": [
+     2,
+     5
+    ],
+    "whole": 3
+   },
+   "items": 8
+  },
+  {
+   "id": "two-names-for-one-number",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "names",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "7/4",
+      "a": "1 3/4",
+      "near": [
+       "1 1/4",
+       "2 1/4",
+       "2 3/4"
+      ]
+     },
+     {
+      "q": "5/4",
+      "a": "1 1/4",
+      "near": [
+       "1 3/4",
+       "2 1/4",
+       "2 3/4"
+      ]
+     },
+     {
+      "q": "9/4",
+      "a": "2 1/4",
+      "near": [
+       "1 3/4",
+       "1 1/4",
+       "2 3/4"
+      ]
+     },
+     {
+      "q": "11/4",
+      "a": "2 3/4",
+      "near": [
+       "1 3/4",
+       "1 1/4",
+       "2 1/4"
+      ]
+     },
+     {
+      "q": "11/3",
+      "a": "3 2/3",
+      "near": [
+       "2 2/3",
+       "3 1/3",
+       "1 2/3",
+       "2 1/3"
+      ]
+     },
+     {
+      "q": "8/3",
+      "a": "2 2/3",
+      "near": [
+       "3 2/3",
+       "3 1/3",
+       "1 2/3",
+       "2 1/3"
+      ]
+     },
+     {
+      "q": "10/3",
+      "a": "3 1/3",
+      "near": [
+       "3 2/3",
+       "2 2/3",
+       "1 2/3",
+       "2 1/3"
+      ]
+     },
+     {
+      "q": "5/3",
+      "a": "1 2/3",
+      "near": [
+       "3 2/3",
+       "2 2/3",
+       "3 1/3",
+       "2 1/3"
+      ]
+     },
+     {
+      "q": "7/3",
+      "a": "2 1/3",
+      "near": [
+       "3 2/3",
+       "2 2/3",
+       "3 1/3",
+       "1 2/3"
+      ]
+     },
+     {
+      "q": "7/2",
+      "a": "3 1/2",
+      "near": [
+       "2 1/2",
+       "4 1/2"
+      ]
+     },
+     {
+      "q": "5/2",
+      "a": "2 1/2",
+      "near": [
+       "3 1/2",
+       "4 1/2"
+      ]
+     },
+     {
+      "q": "9/2",
+      "a": "4 1/2",
+      "near": [
+       "3 1/2",
+       "2 1/2"
+      ]
+     },
+     {
+      "q": "12/5",
+      "a": "2 2/5",
+      "near": [
+       "2 3/5",
+       "3 2/5",
+       "2 1/5"
+      ]
+     },
+     {
+      "q": "13/5",
+      "a": "2 3/5",
+      "near": [
+       "2 2/5",
+       "3 2/5",
+       "2 1/5"
+      ]
+     },
+     {
+      "q": "17/5",
+      "a": "3 2/5",
+      "near": [
+       "2 2/5",
+       "2 3/5",
+       "2 1/5"
+      ]
+     },
+     {
+      "q": "11/5",
+      "a": "2 1/5",
+      "near": [
+       "2 2/5",
+       "2 3/5",
+       "3 2/5"
+      ]
+     },
+     {
+      "q": "13/6",
+      "a": "2 1/6",
+      "near": [
+       "2 5/6",
+       "1 5/6"
+      ]
+     },
+     {
+      "q": "17/6",
+      "a": "2 5/6",
+      "near": [
+       "2 1/6",
+       "1 5/6"
+      ]
+     },
+     {
+      "q": "11/6",
+      "a": "1 5/6",
+      "near": [
+       "2 1/6",
+       "2 5/6"
+      ]
+     },
+     {
+      "q": "19/8",
+      "a": "2 3/8",
+      "near": [
+       "1 3/8",
+       "3 1/8"
+      ]
+     },
+     {
+      "q": "11/8",
+      "a": "1 3/8",
+      "near": [
+       "2 3/8",
+       "3 1/8"
+      ]
+     },
+     {
+      "q": "25/8",
+      "a": "3 1/8",
+      "near": [
+       "2 3/8",
+       "1 3/8"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "between-which-numbers",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "between",
+    "groups": {
+     "a": "between 1 and 2",
+     "b": "between 2 and 3",
+     "c": "between 3 and 4"
+    },
+    "items": [
+     {
+      "t": "7/4",
+      "g": "a"
+     },
+     {
+      "t": "5/3",
+      "g": "a"
+     },
+     {
+      "t": "9/5",
+      "g": "a"
+     },
+     {
+      "t": "23/12",
+      "g": "a"
+     },
+     {
+      "t": "11/8",
+      "g": "a"
+     },
+     {
+      "t": "13/7",
+      "g": "a"
+     },
+     {
+      "t": "19/10",
+      "g": "a"
+     },
+     {
+      "t": "15/8",
+      "g": "a"
+     },
+     {
+      "t": "5/2",
+      "g": "b"
+     },
+     {
+      "t": "9/4",
+      "g": "b"
+     },
+     {
+      "t": "8/3",
+      "g": "b"
+     },
+     {
+      "t": "14/5",
+      "g": "b"
+     },
+     {
+      "t": "17/6",
+      "g": "b"
+     },
+     {
+      "t": "23/10",
+      "g": "b"
+     },
+     {
+      "t": "19/8",
+      "g": "b"
+     },
+     {
+      "t": "29/12",
+      "g": "b"
+     },
+     {
+      "t": "7/2",
+      "g": "c"
+     },
+     {
+      "t": "10/3",
+      "g": "c"
+     },
+     {
+      "t": "11/3",
+      "g": "c"
+     },
+     {
+      "t": "13/4",
+      "g": "c"
+     },
+     {
+      "t": "15/4",
+      "g": "c"
+     },
+     {
+      "t": "17/5",
+      "g": "c"
+     },
+     {
+      "t": "19/6",
+      "g": "c"
+     },
+     {
+      "t": "31/10",
+      "g": "c"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "draw-it-as-long-as-that",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "7/4",
+      "m": "1 3/4",
+      "p": "fourth",
+      "k": "7"
+     },
+     {
+      "f": "9/4",
+      "m": "2 1/4",
+      "p": "fourth",
+      "k": "9"
+     },
+     {
+      "f": "5/2",
+      "m": "2 1/2",
+      "p": "half",
+      "k": "5"
+     },
+     {
+      "f": "13/4",
+      "m": "3 1/4",
+      "p": "fourth",
+      "k": "13"
+     },
+     {
+      "f": "11/8",
+      "m": "1 3/8",
+      "p": "eighth",
+      "k": "11"
+     }
+    ]
+   },
+   "materials": "a ruler with inches | paper | pencil",
+   "setup": "find on the ruler which marks show one {p} of an inch",
+   "ask": "say: draw a line {f} inches long | ask: how did you find the end? | then: how would a carpenter say that length? | answer: {m} inches, {k} steps of one {p} from 0 | then your child draws a line, and you name it both ways",
+   "watch": [
+    {
+     "see": "goes to the whole inches first, then the rest",
+     "means": "may see the wholes inside the fraction",
+     "next": "ask: which form was easier to draw? why?"
+    },
+    {
+     "see": "counts {k} small steps from 0",
+     "means": "right, and it shows what the top number means",
+     "next": "ask: did you pass any whole inches? how many?"
+    },
+    {
+     "see": "draws less than one inch",
+     "means": "may think that a fraction is always less than 1",
+     "next": "ask: how many parts make one inch? how many have we got?"
+    },
+    {
+     "see": "counts the wrong kind of mark",
+     "means": "rulers have many small marks",
+     "next": "count together how many of these steps fill one inch"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-slip",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "11 ÷ 3 is 3, 2 left over, so 11/3 is 2 3/3",
+      "ans": "not right: the 3 wholes go in front, the 2 left over go on top: 3 2/3"
+     },
+     {
+      "says": "1 3/4 means 1 times 3/4, so it is just 3/4",
+      "ans": "not right: it means 1 and 3/4 more, which is 7/4"
+     },
+     {
+      "says": "2 5/8 is 10/8, because 2 times 5 is 10",
+      "ans": "not right: 2 wholes are 16 eighths, and 5 more make 21/8"
+     },
+     {
+      "says": "6/4, 1 2/4 and 1 1/2 are all the same number",
+      "ans": "right: 4 fourths make 1, and 2 fourths are one half"
+     },
+     {
+      "says": "7/7 is less than 1, because it is a fraction",
+      "ans": "not right: 7 sevenths are all the parts, exactly 1"
+     },
+     {
+      "says": "12/4 has no mixed number, because nothing is left over",
+      "ans": "right: 12/4 is just 3"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write it down as if somebody handed it in",
+   "ask": "say: somebody wrote: {says} | ask: is it right? show it with a drawing or on a number line | if not: what would you write? | answer: {ans}",
+   "watch": [
+    {
+     "see": "checks by going back the other way",
+     "means": "has a way to be sure alone",
+     "next": "ask your child to hide a slip for you to find"
+    },
+    {
+     "see": "finds it wrong, cannot say why",
+     "means": "may remember a rule without its reason",
+     "next": "draw the wholes and cut them into parts"
+    },
+    {
+     "see": "agrees with a wrong one, or calls a right one wrong",
+     "means": "these are the usual slips",
+     "next": "draw it or find it on a number line, then ask: about how much is it? more than 1, more than 2?"
+    },
+    {
+     "see": "gives an equal form you did not expect, such as 1 7/4 for 2 3/4",
+     "means": "right in amount, only not finished",
+     "next": "ask: is there another whole hidden in it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fractions below 1; building the whole": "intro-to-fractions-4th-grade",
+  "adding to more than 1": "adding-fractions-like-denominators"
+ },
+ "sources": [
+  "https://sites.temple.edu/cognitionlearning/files/2021/08/Tian-et-al-2021.pdf",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/63473/638893132827600000 (summary only)"
+ ],
+ "lines": {
+  "names": "What is another name for this number?",
+  "names.why": "see how many wholes fit into it; what is left goes on top",
+  "names.flip": "What is another name for this number?",
+  "between": "Between which whole numbers is it?",
+  "between.a": "the parts make one whole, but not two",
+  "between.b": "the parts make two wholes, but not three",
+  "between.c": "the parts make three wholes, but not four"
+ }
+}

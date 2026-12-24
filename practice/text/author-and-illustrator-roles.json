@@ -1,0 +1,154 @@
+{
+ "title": "Author and illustrator",
+ "intro": "Your child is learning that the author writes the words and the illustrator makes the pictures. Pictures can add things, show a feeling or even say the opposite.",
+ "errors": {
+  "illustrator-only-copies": {
+   "means": "Your child may think that the illustrator only draws what the author orders.",
+   "next": "Ask, \"Do the words say it? If not, who put it there?\""
+  },
+  "pictures-make-the-story": {
+   "means": "Your child may think of the book as its pictures.",
+   "next": "Ask, \"Could we know this if somebody read it aloud with the pictures covered?\""
+  },
+  "told-by-the-other-one": {
+   "means": "Your child may have joined words and picture into one, as good readers do.",
+   "next": "Read the words again, then look at the drawing. Ask which of the two tells it."
+  },
+  "not-on-the-page": {
+   "means": "Your child may be guessing how the story goes on.",
+   "next": "Ask, \"Where on the page is it?\""
+  },
+  "trusts-the-words-only": {
+   "means": "Your child may not expect the words and the picture to disagree.",
+   "next": "Ask, \"What would somebody say who sees only the picture?\""
+  },
+  "wrong-group": {
+   "means": "The two groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "whose-job": {
+   "title": "Whose job",
+   "about": "Your child sorts choices about a book into the author's job and the illustrator's job."
+  },
+  "words-or-picture": {
+   "title": "Words or picture",
+   "about": "Your child finds what only the words or only the picture tells."
+  },
+  "what-the-words-leave-open": {
+   "title": "What would you draw",
+   "materials": "Paper and pencils.",
+   "setup": "Write this line on two sheets, one for each of you: {line}",
+   "say": "\"You are the illustrator. I am the author, and I won't say how it looks.\" You both draw the line without peeking. Put the pictures side by side. \"What had to be there because the words say it?\" (Here: {must}.) \"What did you decide yourself?\" (Open here: {free}.) \"What did your picture add to the story?\"",
+   "watch": [
+    {
+     "see": "Names something they decided and why.",
+     "means": "Your child may see that an illustrator tells part of the story.",
+     "next": "Draw the same line again with another feeling."
+    },
+    {
+     "see": "Asks you how it should look.",
+     "means": "Your child may think the author gives the orders.",
+     "next": "Say, \"The words are all you get. Many illustrators work like that.\""
+    },
+    {
+     "see": "Leaves out something the words say.",
+     "means": "Your child may have been busy with an idea of their own.",
+     "next": "Read the line again together and look for it in the picture."
+    },
+    {
+     "see": "Says, \"I cannot draw.\"",
+     "means": "Drawing well is not the point here.",
+     "next": "Use stick figures, or let your child tell what would be in the picture."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "who-made-this-book": {
+   "title": "Who made this book",
+   "materials": "You need {kind}, from home or a library. Also paper and a pencil.",
+   "setup": "Make a list with three columns: book, words by, pictures by. Your child is the detective.",
+   "say": "\"Look on the cover, the title page and the page with small print. Fill in the list.\" Helpful words are by, written by, illustrated by, pictures by, photographs by and translated by. Then ask, \"Where was it easy? Where was a name hidden or missing? What does it mean if there is only one name?\"",
+   "watch": [
+    {
+     "see": "Looks inside when the cover has only one name.",
+     "means": "Your child may know that the cover does not always tell all.",
+     "next": "Look for who translated the words or took the photographs."
+    },
+    {
+     "see": "Says one name means this person did both.",
+     "means": "That is often so. The illustrator may also be named only in small print, or there are no pictures.",
+     "next": "Ask, \"How can we check?\""
+    },
+    {
+     "see": "Finds no name for the pictures.",
+     "means": "Some books do not say it clearly.",
+     "next": "Write \"not told\". That is a true answer."
+    },
+    {
+     "see": "Takes the publisher for the author.",
+     "means": "The publisher prints and sells the book.",
+     "next": "Ask, \"Who thought of the words?\""
+    }
+   ]
+  },
+  "answer-the-claim": {
+   "title": "Is that right",
+   "materials": "One or two picture books.",
+   "setup": "Some of these claims are right and some are wrong. Have the books close by.",
+   "say": "\"Somebody told me this: {claim} Are they right? What would you say to them? Show me something in these books about it.\" One way to check is to {test}. One view is that {view}.",
+   "watch": [
+    {
+     "see": "Shows a page as proof.",
+     "means": "Your child may be checking a claim and not only giving an opinion.",
+     "next": "Have your child make up a wrong claim for you to answer."
+    },
+    {
+     "see": "Agrees at once.",
+     "means": "Your child may believe that every claim here is right. They are mixed.",
+     "next": "Do the check together, then ask again."
+    },
+    {
+     "see": "Has a different view and argues it well.",
+     "means": "Books are made in many ways.",
+     "next": "Ask, \"Which book shows that?\""
+    },
+    {
+     "see": "Answers without a reason.",
+     "means": "Your child may know it and not have the words yet.",
+     "next": "Ask, \"What in this book makes you say that?\""
+    }
+   ],
+   "values": {
+    "not so: the author writes the words, and the illustrator thinks up how it looks; often the two do not even meet while the book is made": "the author writes the words and the illustrator thinks up how it looks, and often the two never meet while the book is made",
+    "that is right; many picture books are made like that": "this is right, and many picture books are made like that",
+    "not so: an author needs words; somebody else can make the pictures, and many books have none": "an author needs words, somebody else can make the pictures, and many books have none",
+    "not so: they can tell things that the words leave out": "pictures can tell things that the words leave out"
+   }
+  }
+ },
+ "lines": {
+  "job": "A picture book can have two makers. Whose job is this? Tap one. Then tap the check mark.",
+  "job.au": "This is about the words or what happens. That is the writing.",
+  "job.il": "This is about what we see on the page. That is picture making.",
+  "page.bus": "What does only the picture tell? Tap one. Then tap the check mark.",
+  "page.bus.why": "The words say nothing about the weather. The rain is only in the picture.",
+  "page.chair": "What does the picture add? Tap one. Then tap the check mark.",
+  "page.chair.why": "Lu says one thing, but the picture shows another. Hiding with wide eyes looks like fear.",
+  "page.letter": "What do only the words tell? Tap one. Then tap the check mark.",
+  "page.letter.why": "The picture cannot show who wrote the letter. The words say it was his sister.",
+  "page.fox": "What do we learn from the picture? Tap one. Then tap the check mark.",
+  "page.fox.why": "The words say nobody, but the girl is looking at the fox. Words and pictures can disagree on purpose.",
+  "page.boat": "What do only the words tell? Tap one. Then tap the check mark.",
+  "page.boat.why": "A picture of a finished boat cannot show that it took all summer.",
+  "page.garden": "What makes this page funny? Tap one. Then tap the check mark.",
+  "page.garden.why": "He says tidy, and we see weeds. The words and the picture do not match.",
+  "page.wind": "What do only the words tell? Tap one. Then tap the check mark.",
+  "page.wind.why": "You cannot hear a picture. The words say that the wind sang.",
+  "page.gift": "What does only the picture tell? Tap one. Then tap the check mark.",
+  "page.gift.why": "The holes and the nose are only in the picture. The words just say a gift.",
+  "page.table": "What does only the picture tell? Tap one. Then tap the check mark.",
+  "page.table.why": "Everybody could mean many people. Only the picture shows three plates."
+ }
+}

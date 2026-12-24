@@ -1,0 +1,126 @@
+{
+ "title": "Words for talking about music",
+ "intro": "Your child is learning words such as tempo, dynamics, pitch and timbre, so that people who make music together know what to change. Plain words are fine too.",
+ "errors": {
+  "tempo-or-dynamics": {
+   "means": "Your child may be mixing speed and loudness. They often change together.",
+   "next": "Clap slow and loud, then fast and soft, and name each."
+  },
+  "tempo-or-rhythm": {
+   "means": "Your child may be mixing the speed with the pattern of long and short. Both are about time.",
+   "next": "Clap one pattern slowly, then quickly. The rhythm stays."
+  },
+  "timbre-or-dynamics": {
+   "means": "Your child may take the color of a sound for its loudness. Bright sounds can seem loud.",
+   "next": "Let two people say \"hello\" equally softly and ask, \"Who was it?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three together, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-word": {
+   "title": "Which word?",
+   "about": "This checks whether your child knows what each word means."
+  },
+  "what-is-the-remark-about": {
+   "title": "What is the remark about?",
+   "about": "This checks whether your child can hear which side of the music a remark is about."
+  },
+  "your-word-is-my-order": {
+   "title": "Your word is my order",
+   "materials": "Your voices, or a pot and a spoon.",
+   "setup": "You hum {tune} again and again. Your child is the leader and may only talk, not sing or show.",
+   "say": "\"Give me orders with these words: {words}.\" Do exactly what was said, and no more. If the order is not clear, do something else that also fits. Your child then says it more exactly. After three orders, swap.",
+   "watch": [
+    {
+     "see": "Gives orders with only one meaning.",
+     "means": "The words work.",
+     "next": "Ask for two changes in one order."
+    },
+    {
+     "see": "Says \"faster\" for louder.",
+     "means": "Speed and loudness are mixed.",
+     "next": "Do exactly that, faster, and let your child find out."
+    },
+    {
+     "see": "Shows it instead.",
+     "means": "Your child knows it, and the word is missing.",
+     "next": "Offer the word, then your child gives the order again."
+    },
+    {
+     "see": "Uses plain words, such as \"slower\".",
+     "means": "That is clear and right.",
+     "next": "Say, \"Yes. Musicians call that the tempo.\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "say-it-so-they-know": {
+   "title": "Say it so they know",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"In a rehearsal somebody says: '{vague}' The others look at each other.\"",
+   "say": "Ask, \"What could they mean? Find two things.\" Your child says it anew so that the players know what to do, for example: \"{clear}\" Try it with a song.",
+   "watch": [
+    {
+     "see": "Finds a clear order.",
+     "means": "Your child knows what players need.",
+     "next": "Ask, \"Is there another meaning?\""
+    },
+    {
+     "see": "Adds a hard word that does not fit.",
+     "means": "The term is still new.",
+     "next": "Ask, \"What would the drummer do now?\""
+    },
+    {
+     "see": "Says it well with no term.",
+     "means": "Being clear is what counts.",
+     "next": "Offer the short word as well."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "guess-my-song": {
+   "title": "Guess my song",
+   "materials": "Songs that you both know.",
+   "setup": "Your child thinks of a song and does not say its name, its words or who sings it.",
+   "say": "\"Describe it with at least {n} of these: tempo, dynamics, rhythm, melody, timbre, form, beat.\" You may ask questions with the same words. Guess. Then you describe one. Ask, \"Which clue helped most?\"",
+   "watch": [
+    {
+     "see": "Gives clues you could hear.",
+     "means": "Your child is describing the music.",
+     "next": "Allow one clue fewer next time."
+    },
+    {
+     "see": "Says, \"It is a nice one.\"",
+     "means": "That tells the liking.",
+     "next": "Ask, \"What would I hear?\""
+    },
+    {
+     "see": "Gives clues you cannot guess it from.",
+     "means": "Many songs share a tempo and a beat.",
+     "next": "Ask for the rhythm of the first line, clapped."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "term": "Which word fits? Tap one. Then tap the check mark.",
+  "term.why": "Each word names one side of the music.",
+  "term.flip": "What does this word mean? Tap one. Then tap the check mark.",
+  "talk": "Somebody says this while playing. What is it about? Tap one. Then tap the check mark.",
+  "talk.t": "It is about how fast or slow the beat goes.",
+  "talk.d": "It is about how loud or soft it is.",
+  "talk.r": "It is about which notes are long and which are short.",
+  "talk.c": "It is about the color of the sound, not its strength."
+ }
+}

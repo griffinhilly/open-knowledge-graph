@@ -20,54 +20,66 @@ status: draft
 # Dialogue and What Characters Say
 
 ## Core Idea
-Dialogue is the words that characters say to each other in a story. In books, dialogue usually appears inside quotation marks. Paying attention to what characters say tells you a lot about who they are -- a kind character speaks differently from a mean one, and a scared character sounds different from a brave one. Dialogue also moves the story forward as characters make plans, argue, and share information.
+Dialogue is the words that characters say to each other in a story. In books, dialogue usually appears inside quotation marks. What people say, and how they say it, can show what they want and how they feel. They do not always say what they mean, so look at what they do, too. Dialogue also moves the story forward as characters make plans, argue, and share information.
 
 ## How It's Best Learned
-Find the quotation marks in a story and read the dialogue out loud using different voices for different characters. Ask: What does this line tell you about the character? Try rewriting a scene where the character says something completely different and see how it changes the story.
+Take a page where two people talk. A comic is fine.
+
+1. Find the quotation marks. The words between them are spoken.
+2. For each line find who speaks. Look for said, asked or called and a name. With no name, the two usually take turns.
+3. Read it aloud with somebody, one speaker each. The words outside the marks are for the one who tells the story.
+4. Choose one line and ask how it sounds. Which words make you think so?
+5. Look at what the person does at the same time. Do the words fit?
+6. Ask what is different in the story after this talk.
+
+If you do not know who speaks, go back to the last name and count the turns. If a line can be read in two ways, say it both ways and see which fits the scene. With no book, listen to two people in a film or a story.
 
 ## Common Misconceptions
-- Thinking quotation marks are just decoration; they signal that a character is speaking.
-- Believing the narrator and the characters are the same voice; the narrator tells the story, but dialogue is the characters talking.
-- Assuming characters always say exactly what they mean; sometimes characters lie, exaggerate, or hold back in dialogue, just like real people.
+- You may take the name inside the marks for the speaker. In “Sit down, Max,” said Nora, look for the name beside said.
+- You may think the one who tells the story says everything. Use the marks to see where somebody else begins to speak.
+- You may think people in stories always mean what they say. Put the words beside what they do.
+- Talk may seem to be only filling. Ask what has changed after it.
+- Some books use other signs for speech: single marks, « », a dash, or a balloon in a comic.
 
 ## Questions
 
 ```yaml
-- question: "What does **dialogue** mean in a story?"
+- question: "What is dialogue?"
   type: multiple-choice
-  options: ["The author's own words", "What characters say to each other", "A description of a place", "The ending of the story"]
-  answer: 1
-  explanation: "Dialogue is the words characters speak to each other. It is marked with quotation marks."
+  options: ["What the teller says about a place", "What a person in a story thinks", "What the reader says about a book", "What people in a story say to each other"]
+  answer: 3
+  explanation: "Dialogue is talk. In English books it stands between quotation marks."
 
-- question: "You can tell a lot about a character's personality and feelings from what they say."
+- question: "“Sit down, Max,” said Nora. Who is speaking?"
+  type: multiple-choice
+  options: ["Max", "Both of them", "Nora", "The one who tells the story"]
+  answer: 2
+  explanation: "Said goes with Nora. Max is the one she speaks to."
+
+- question: "“It does not hurt,” said Ravi. He bit his lip, and his eyes were wet. What is most likely true?"
+  type: multiple-choice
+  options: ["It does not hurt him at all", "It hurts, and he hides it", "He is telling a joke", "He is asking for a drink"]
+  answer: 1
+  explanation: "What he does goes against what he says. Put the two together."
+
+- question: "When no name is given, two people who talk usually take turns, line by line."
   type: true-false
   answer: true
-  explanation: "True. The way characters speak, the words they choose, and what they talk about reveal who they are."
+  explanation: "If you lose track, go back to the last name and count. Many books start a new line for each speaker."
 
-- question: "What does dialogue help you understand in a story?"
-  type: multiple-choice
-  options: ["What food characters eat", "How characters feel, what they want, and how they relate to others", "Only sad emotions", "Nothing—it is just filler"]
-  answer: 1
-  explanation: "Dialogue shows us how characters think, feel, and interact with each other."
-
-- question: "All characters in a story speak in the same way."
-  type: true-false
-  answer: false
-  explanation: "False. Different characters speak differently. A smart character might use fancy words, while a silly character might make jokes."
-
-- question: "Write a dialogue between two characters. Make sure their different personalities show through how they speak."
+- question: "Write a short talk between two people. One is in a hurry and the other is not. Do not say which is which."
   type: short-answer
-  answer: "Example: Wise character: 'Perhaps we should think before we act.' Silly character: 'Nah, let's just jump in and see what happens!' Shows wisdom vs. recklessness."
-  explanation: "Strong responses show characters sounding different and their personalities coming through in their words."
+  answer: "Example: “Do you have it or not?” “Let me see. I had it on Monday. Or was it Tuesday?” “The train leaves in two minutes!” “Trains. My uncle once drove one.”"
+  explanation: "A good answer lets the reader hear the difference: short and pushing against slow and wandering."
 
 ```
 
 ## Explainer
 
-**Dialogue** is the words characters speak to each other in a story. You recognize it by the quotation marks around the words: "Hello!" says one character. "How are you?" replies another. Dialogue brings characters to life because you hear their voices—the way they speak tells you something about who they are.
+**Dialogue** is what people in a story say to each other. In English books it stands between quotation marks. Look for said, asked or called. The name beside it is the speaker. In “Sit down, Max,” said Nora, Nora speaks and Max is spoken to. Often the names stop, and the two take turns: “Is it far?” asked Mo. “Two hours,” said Fay. “Is there any food?” “Apples.” The words outside the marks belong to the one who tells the story.
 
-Different characters speak differently. A tough character might use short, direct sentences. A nervous character might use many words and ask lots of questions. A funny character makes jokes. A wise character speaks thoughtfully. When you read dialogue carefully, you learn about **each character's personality without the author having to describe it**. They show you through their words.
+The words, the length and the stops give a line its sound. Somebody bossy may say, “Stand here. Hold this. Not like that.” Somebody shy may say, “It is … I only … never mind.” Somebody curious asks question after question. One line does not tell you all about a person. A brave one can sound shy today.
 
-Dialogue also shows **how characters relate to each other**. If two friends are talking, they might be warm and teasing. If a character is talking to someone they are scared of, they might speak quietly and carefully. A character arguing with someone might raise their voice (the author might write THIS in ALL CAPS or with an exclamation mark!). The dialogue tells you what is happening between the characters.
+People do not always say what they mean. Ana says “Fine” and shuts the door so hard that the cups ring. Look at both. Some hint, as with “It is very warm in here” and a look at the window. Some joke, some make things bigger, and some get around a question. Talk also moves a story: “The bridge is out. We take the forest road.”
 
-As you read, pay attention to dialogue. Ask yourself: What does this character sound like? Are they kind, mean, funny, or shy? How do I know? What does this conversation tell me about what the characters want or feel? Reading dialogue like this makes stories come alive. You are not just seeing words on a page; you are hearing characters talk and imagine their faces, their tone of voice, and their emotions. This is what makes you care about characters and what happens to them.
+As you read, ask: Who is speaking? How does it sound? Do the words fit what they do? What is different now? Read a talk aloud with somebody, one speaker each. If you both hear it in another way, show each other the words.

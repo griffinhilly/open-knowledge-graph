@@ -1,0 +1,148 @@
+{
+ "title": "Verbs: what happens and how things are",
+ "intro": "Your child is learning that some verbs tell that something happens or is done, and others tell how things are.",
+ "errors": {
+  "inside-means-state": {
+   "means": "Your child may think that only what one can see happens.",
+   "next": "Ask, \"Was there a moment when it happened?\""
+  },
+  "verb-means-doing": {
+   "means": "Your child may have learned that a verb is a doing word.",
+   "next": "Ask, \"What are you doing?\" Then try \"I am owning a boat.\" It sounds odd."
+  },
+  "one-verb-one-kind": {
+   "means": "Your child may be going by the word.",
+   "next": "Ask, for example, \"What does it mean here: eat, or own?\""
+  },
+  "other-meaning": {
+   "means": "Your child knows that meaning, but here the sentence says something else.",
+   "next": "Put your child's words in place of the verb and read it."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  },
+  "beyond-the-verb": {
+   "means": "Your child may be thinking of the scene and not of the verb.",
+   "next": "Ask, \"Which word in the sentence tells you that?\""
+  }
+ },
+ "tasks": {
+  "happens-or-is-so": {
+   "title": "Happens or is so?",
+   "about": "This checks whether your child can tell what happens from how things are."
+  },
+  "what-does-it-mean-here": {
+   "title": "What does it mean?",
+   "about": "This checks whether your child can see which meaning a verb has in a sentence."
+  },
+  "can-a-camera-film-it": {
+   "title": "The silent film",
+   "materials": "Paper for a list.",
+   "setup": "Pick this word: {w}.",
+   "say": "Say, \"We make a silent film. The word is {w}. Act it, or tell me what the camera would show.\" Ask, \"Does something happen, or is it how things are? Can the camera see it?\" The answer: {ans}. Then have your child find a word for each of three lists: happens and is seen, happens unseen, and is just so.",
+   "watch": [
+    {
+     "see": "Puts decide with things that happen unseen.",
+     "means": "Your child may see that happening and being seen are two things.",
+     "next": "Ask for another, such as solve, invent or notice."
+    },
+    {
+     "see": "Says you can film know.",
+     "means": "You film a face or a nod, which is a sign of it.",
+     "next": "Ask, \"Is the knowing gone when the face is still?\""
+    },
+    {
+     "see": "Says decide is no real verb.",
+     "means": "Your child may hold that a verb is something one does with the body.",
+     "next": "Say it about yesterday: \"She decided.\" Verbs change with time."
+    },
+    {
+     "see": "Puts one on two lists.",
+     "means": "That may be right. Think and have go on both.",
+     "next": "Ask for the two sentences."
+    }
+   ]
+  },
+  "what-are-you-doing": {
+   "title": "What are you doing?",
+   "materials": "You need nothing.",
+   "setup": "You will ask the question, and your child will judge two answers.",
+   "say": "Say, \"I ask: what are you doing? You answer: {a} Then: {b}\" Ask, \"Which answer sounds odd in school English? Why?\" The answer: {ans}. Then have your child make one more good answer and one odd one.",
+   "watch": [
+    {
+     "see": "Says why one is odd: it is not something one does.",
+     "means": "Your child may feel the line between the two kinds.",
+     "next": "Ask for a verb where both work, such as think or have."
+    },
+    {
+     "see": "Hears nothing odd.",
+     "means": "In India and some other places people use the -ing form more often with such verbs. That is no lack of thinking.",
+     "next": "Say that most school books write \"I know\"."
+    },
+    {
+     "see": "Knows people who say \"I am loving it\".",
+     "means": "It is heard a lot, and it makes a feeling sound like something going on now.",
+     "next": "Ask, \"How is it different from I love it?\""
+    },
+    {
+     "see": "Says the odd one is wrong.",
+     "means": "It is odd here, and usual in other places.",
+     "next": "Ask, \"How would you write it in a school text?\""
+    }
+   ]
+  },
+  "still-picture-then-go": {
+   "title": "Still, then go",
+   "materials": "Paper and a pencil, and a picture from a book if you like.",
+   "setup": "You will begin with a still picture.",
+   "say": "Say, \"Picture this: {scene}. Write two sentences in which nothing happens: what is there, what somebody wants, knows or is like.\" Then say, \"Now write two sentences in which something happens.\" Have your child read it aloud and stop between the two parts. Ask, \"What did the first two do for the story?\"",
+   "watch": [
+    {
+     "see": "Writes a still part and a moving part.",
+     "means": "Your child may be using the two kinds on purpose.",
+     "next": "Look at the first page of a book and ask which comes first."
+    },
+    {
+     "see": "Has something happen at once.",
+     "means": "Many good stories do.",
+     "next": "Ask, \"What does the reader need to know about the place?\""
+    },
+    {
+     "see": "Only describes.",
+     "means": "That is a picture in words.",
+     "next": "Say, \"Now add a sound. What happens?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What does the verb in capitals tell? Tap one. Then tap the check mark.",
+  "kind.a": "You could ask, \"What happened?\" or \"What do they do?\"",
+  "kind.s": "Nothing happens. It tells how things are: what somebody knows, wants, likes, has or is like.",
+  "mean.lunch": "What does have mean here? Tap one. Then tap the check mark.",
+  "mean.lunch.why": "They eat lunch: something is done.",
+  "mean.goat": "What does have mean here? Tap one. Then tap the check mark.",
+  "mean.goat.why": "The goats belong to them. That is how things are.",
+  "mean.scale": "What does the grocer do? Tap one. Then tap the check mark.",
+  "mean.scale.why": "Somebody does something here.",
+  "mean.pound": "What does weighs tell? Tap one. Then tap the check mark.",
+  "mean.pound.why": "The melon does nothing. It is that heavy.",
+  "mean.think": "What does it say about Ines? Tap one. Then tap the check mark.",
+  "mean.think.why": "Something goes on in her head right now.",
+  "mean.opinion": "What does it say about Ines? Tap one. Then tap the check mark.",
+  "mean.opinion.why": "It tells what she believes, also when she is asleep.",
+  "mean.smells": "What does it say about the dog? Tap one. Then tap the check mark.",
+  "mean.smells.why": "The dog does something with the shoe.",
+  "mean.bath": "What does it say about the dog? Tap one. Then tap the check mark.",
+  "mean.bath.why": "The dog does nothing. That is how it is.",
+  "mean.looks": "What does it say about Dad? Tap one. Then tap the check mark.",
+  "mean.looks.why": "He does something.",
+  "mean.tired": "What does it say about Dad? Tap one. Then tap the check mark.",
+  "mean.tired.why": "It tells what he is like, not what he does.",
+  "mean.sees": "What does Kofi do? Tap one. Then tap the check mark.",
+  "mean.sees.why": "Here see means to visit. Something is done.",
+  "mean.point": "What does see mean here? Tap one. Then tap the check mark.",
+  "mean.point.why": "No eyes are needed. It tells what is clear to me."
+ }
+}

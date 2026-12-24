@@ -23,21 +23,35 @@ status: draft
 Dynamics are the louds and softs of music. Musicians use Italian terms: piano (p) means soft, forte (f) means loud, mezzo-piano (mp) means medium-soft, and mezzo-forte (mf) means medium-loud. These markings appear in written music to tell performers how loud or soft to play.
 
 ## How It's Best Learned
-Practice playing or singing a phrase at different dynamic levels: piano, mezzo-forte, forte. Write the dynamic symbols on cards and hold them up while the class plays, changing volume in real time. Listen to recordings and identify where the dynamics change.
+1. Take one line of a song. Sing it softly, then loudly, and keep the speed and the notes the same.
+2. Learn two signs first: p is soft and f is loud. Then add mp and mf in between, and then pp and ff at the ends.
+3. Write p, mp, mf and f on slips. Draw one in secret, sing the line that way and let somebody guess.
+4. Sing two signs in a row. Then grow from p to f bit by bit, which is a crescendo. Go back down for a diminuendo.
+5. Look at printed music from a library or online. Find a sign and follow it to the next one, because it holds until then.
+6. Listen to a piece and raise your hand when it grows louder.
+
+Loud means a full voice, not a shout. Keep loud sound away from ears.
+
+If you are stuck between mp and mf, do them one straight after the other and ask which was softer. If you speed up when you get loud, clap an even beat along.
 
 ## Common Misconceptions
-- Confusing piano the dynamic marking with piano the instrument; the instrument was named "pianoforte" because it could play both soft and loud.
-- Thinking forte means as loud as possible; forte is loud but controlled, with fortissimo (ff) being even louder.
-- Believing dynamics stay the same throughout a piece; most music changes dynamics frequently for expression.
+- You may think p means the instrument. Read the word in its sentence. The piano was named after soft and loud because touch changes its sound.
+- You may think f is as loud as you can go. Sing f, then find one step louder. That is ff.
+- You may think soft means slow, and loud means fast or high. Try a fast, soft line.
+- You may think a sign counts for one note. Follow it to the next sign.
 
 ## Questions
 
 ```yaml
-- question: "What does the musical term 'piano' mean?"
+- question: "A trumpet player sees a p under the notes. What should the player do?"
   type: multiple-choice
-  options: ["Fast", "Slow", "Soft", "Loud"]
+  options:
+    - "Stop and let the piano play"
+    - "Play more slowly"
+    - "Play softly"
+    - "Play higher notes"
   answer: 2
-  explanation: "In music, piano (p) means soft. It is an Italian word used as a dynamic marking, not to be confused with the piano instrument."
+  explanation: "The letter p is short for piano, the Italian word for soft. As a sign it has nothing to do with the instrument or with speed."
 
 - question: "Forte means as loud as you can possibly play."
   type: true-false
@@ -47,7 +61,7 @@ Practice playing or singing a phrase at different dynamic levels: piano, mezzo-f
 - question: "The piano instrument was named pianoforte because it could play both soft and loud."
   type: true-false
   answer: true
-  explanation: "The full name of the piano is pianoforte, which combines the Italian words for soft (piano) and loud (forte), because the instrument could do both."
+  explanation: "About 1700, Bartolomeo Cristofori in Florence built the instrument. An early name was a harpsichord with soft and loud (piano e forte). Pianoforte is an older, longer name, and piano is short for it."
 
 - question: "What does mezzo-forte (mf) mean?"
   type: short-answer
@@ -65,8 +79,8 @@ Practice playing or singing a phrase at different dynamic levels: piano, mezzo-f
 
 **Dynamics** are the louds and softs of music. They are one of the most important ways musicians make music expressive and interesting. Imagine if someone told you a whole story in the exact same volume of voice the entire time. It would get boring quickly. Music works the same way. Changing from loud to soft and back again keeps listeners engaged.
 
-Musicians use Italian words to describe dynamics because many musical traditions started in Italy. The two most basic dynamic markings are **piano**, which means soft, and **forte**, which means loud. These are written in sheet music as the letters **p** and **f**. When you see a small p under the notes, you play softly. When you see an f, you play loudly.
+In the 1600s many new kinds of music, such as opera, sonata and concerto, came from Italy, and Italian musicians worked all over Europe. So their words spread. Other languages are used too, more since the 1800s. The two basic signs are piano (p) for soft and forte (f) for loud. A sign stands under the notes and holds until the next sign. Many kinds of music have no such signs, and players learn loud and soft by ear.
 
-There are also levels in between. **Mezzo-piano (mp)** means medium-soft, and **mezzo-forte (mf)** means medium-loud. The word "mezzo" means medium or half. So dynamics give musicians at least four levels of volume to work with: soft, medium-soft, medium-loud, and loud. There are even more extreme levels like **pianissimo (pp)** for very soft and **fortissimo (ff)** for very loud.
+There are levels in between. Mezzo-piano (mp) is medium soft and mezzo-forte (mf) is medium loud; mezzo means half or medium. Pianissimo (pp) is very soft and fortissimo (ff) is very loud. From soft to loud the order is pp, p, mp, mf, f, ff. Growing louder bit by bit is a crescendo, and growing softer bit by bit is a diminuendo, also called decrescendo. The signs compare with each other. A soft trumpet can still be louder than a loud lute.
 
-Here is a fun fact: the instrument we call a **piano** got its name from these dynamic markings. Its full name is **pianoforte**, meaning "soft-loud," because when it was invented, it was special that one instrument could play both softly and loudly. Older keyboard instruments like the harpsichord could not change their volume much at all. So next time someone mentions piano, think about whether they mean the instrument or the dynamic marking.
+The instrument is called piano, short for pianoforte. Its name comes from the same Italian words: piano, soft, and forte, loud. It was special that a player could make it softer or louder by touch. On a harpsichord that is hardly possible. So piano can mean the instrument or the word for soft.

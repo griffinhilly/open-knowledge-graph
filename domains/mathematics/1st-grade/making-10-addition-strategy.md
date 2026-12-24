@@ -29,11 +29,23 @@ status: validated
 Making 10 is a powerful strategy where students decompose one addend to help make a complete group of 10, which is then easier to add to. For example, to solve 8 + 5, students think: 8 + 2 = 10, then 10 + 3 = 13. This strategy bridges to place value and makes mental math more efficient.
 
 ## How It's Best Learned
-Use ten-frames with counters to physically show how to decompose and regroup. Start with numbers close to 10, then extend to larger addends. Use consistent language: 'I need ___ more to make 10.'
+First check the number to ten. Draw two rows of five boxes on paper. Put 8 blocks in the boxes and ask, "How many boxes are empty?" Try other numbers too.
+
+Next, put 8 blocks in the boxes and 5 beside them. Your child finds the total in any way. Then fill the empty boxes from the 5: 2 go in, 3 stay outside, and ten and 3 is 13. Do the same with 9 and 4, 9 and 6, and 7 and 5. Numbers near ten come first, since few blocks move.
+
+After that, ask for a guess before anything moves: "How many will stay outside?" Later, use fingers or heads instead, and let your child tell how.
+
+Every way that gives the right number is right. Counting all from one only takes more counting.
+
+If your child is stuck on what is missing to ten, go back to the frame and ask only about the empty boxes. If ten and 3 is the hard part, count on from the full ten, and practice ten and some more by itself.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks.
 
 ## Common Misconceptions
-- Students might try to force 'making 10' for every problem rather than using the most efficient strategy.
-- Difficulty decomposing numbers flexibly to reach 10.
+- Adds the whole second number after the ten is full: "8 and 2 is 10, and 5 more is 15." Ask, "How many of the 5 are still outside?"
+- Stops at ten: "8 and 2 is 10, so it is 10." Ask, "What about the ones beside the frame?"
+- Does not know how many are missing to ten. Look at the empty boxes on the frame together.
+- Uses another way for sums like 6 and 6 or 9 and 2. Let it be. Making ten is one good way, and another may be shorter for your child.
 
 ## Questions
 
@@ -41,22 +53,22 @@ Use ten-frames with counters to physically show how to decompose and regroup. St
 - question: "A student wants to solve 8 + 6 using the making-10 strategy. Which decomposition is correct?"
   type: multiple-choice
   options:
-    - "Split the 8 into 4 + 4, then add 4 + 6 = 10, then add 4 more"
+    - "Split the 6 into 3 + 3, then say 8 + 3 = 10, then add 3 more to get 13"
     - "Split the 6 into 2 + 4, then add 8 + 2 = 10, then add 4 more to get 14"
     - "Add 8 + 6 directly by counting up from 8 six times"
     - "Split both numbers in half: 4 + 3 = 7, then double it"
   answer: 1
-  explanation: "The making-10 strategy asks: what does 8 need to reach 10? It needs 2. So you take 2 from the 6, leaving 4. Now 8 + 2 = 10, and 10 + 4 = 14. Option A splits the wrong addend — you want to fill the addend closest to 10, not split it. Option C works but misses the efficiency of using 10 as a bridge."
+  explanation: "The making-10 strategy asks: what does 8 need to reach 10? It needs 2. So you take 2 from the 6, leaving 4. Now 8 + 2 = 10, and 10 + 4 = 14. The first option goes wrong at 8 + 3, which is 11 and not 10. Counting on six from 8 gives 14, and so does doubling 3 + 4. Both are right sums, but neither stops at 10. Splitting the 8 can make a ten too: 6 needs 4, so 8 = 4 + 4, and 10 + 4 = 14."
 
 - question: "Why is 10 a special 'bridge' number in the making-10 strategy?"
   type: multiple-choice
   options:
     - "Because 10 is the largest number students know at this stage"
-    - "Because adding any number to 10 is easy — you just write the digit after 10"
+    - "Because ten and a number from 1 to 9 is easy to name: 10 and 3 more is 13"
     - "Because 10 is always the middle of any addition problem"
     - "Because 10 is even, making it easier to split"
   answer: 1
-  explanation: "Our number system is built in groups of ten, so 10 + any single digit is immediately readable as a teen number (10 + 3 = 13, 10 + 7 = 17). This makes 10 an ideal stepping stone — once you hit 10, the remaining addition is trivial. This is not true of most other numbers, which is exactly why making-10 is worth learning as a specific strategy."
+  explanation: "Our number system is built in groups of ten, so 10 + any single digit is immediately readable as a teen number (10 + 3 = 13, 10 + 7 = 17). This makes 10 an ideal stepping stone — once you hit 10, the remaining addition is often easier, though the names eleven and twelve still have to be learned. This is not true of most other numbers, which is exactly why making-10 is worth learning as a specific strategy."
 
 - question: "To use the making-10 strategy for 9 + 5, you split the 5 into 1 and 4, add 9 + 1 = 10, then add 10 + 4 = 14."
   type: true-false
@@ -70,8 +82,8 @@ Use ten-frames with counters to physically show how to decompose and regroup. St
 
 - question: "Why does passing through 10 make addition easier, rather than just adding the two numbers directly?"
   type: short-answer
-  answer: "Because adding any number to 10 is simple in our base-10 system — you just extend to a teen number. By decomposing one addend to fill up to 10 first, you replace a harder addition with two easy ones: filling to 10, then adding what's left."
-  explanation: "The making-10 strategy works because it leverages the structure of our number system. Ten is a natural resting point where arithmetic becomes trivial. The cost is one decomposition step, but the benefit is that both remaining additions (getting to 10, then adding the rest) are much simpler. This also builds number sense — it teaches students that numbers can be broken apart and recombined without changing their total."
+  answer: "Because adding a number from 1 to 9 to 10 is simple in our base-10 system: you get a teen number, 11 to 19. By decomposing one addend to fill up to 10 first, you replace a harder addition with two easy ones: filling to 10, then adding what's left."
+  explanation: "The making-10 strategy works because it leverages the structure of our number system. Ten is a natural resting point where arithmetic often becomes easier. The cost is one decomposition step, but the benefit is that both remaining additions (getting to 10, then adding the rest) are much simpler. This also builds number sense — it teaches students that numbers can be broken apart and recombined without changing their total."
 ```
 
 ## Explainer

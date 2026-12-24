@@ -1,0 +1,180 @@
+{
+ "title": "Adding two-digit numbers",
+ "intro": "Your child is learning that strips go with strips and squares with squares, so two easy sums make the big one. When the numbers are written one under the other, ones stand under ones.",
+ "errors": {
+  "one-ten-off": {
+   "means": "Your child may have slipped while counting the rods.",
+   "next": "Count the rods again by tens, touching each one."
+  },
+  "loses-the-ones": {
+   "means": "Your child may have stopped after the rods.",
+   "next": "Ask what the single blocks still add."
+  },
+  "adds-all-the-digits": {
+   "means": "Your child may count rods and single blocks alike as ones.",
+   "next": "Lay ten single blocks beside a rod, and count the rods by tens."
+  },
+  "swaps-the-digits": {
+   "means": "Your child may not yet be sure which place is for the tens.",
+   "next": "Build the picked number too, and compare."
+  }
+ },
+ "tasks": {
+  "your-pile-and-mine": {
+   "title": "Your pile and mine",
+   "materials": "Paper strips, each ten squares long with the squares marked, and single paper squares of the same size. For {a} you need {pa}. For {b} you need {pb}.",
+   "setup": "Your child builds {a} and you build {b}. Keep the two piles apart.",
+   "say": "\"If we put them together, how many strips will there be? How many squares? So which number is it?\" Let your child say it first. Then push the piles together and check. The answer is {t} strips and {o} squares, which is {s}.",
+   "watch": [
+    {
+     "see": "Tells the strips and the squares, and says {s}.",
+     "means": "Your child may add tens to tens and ones to ones.",
+     "next": "Do the next one with the piles behind a book."
+    },
+    {
+     "see": "Says {c}.",
+     "means": "Your child may count every piece as one.",
+     "next": "Ask, \"How many squares are on one strip?\""
+    },
+    {
+     "see": "Says {r}.",
+     "means": "Your child may tell the squares as tens.",
+     "next": "Ask, \"Which are the tens, the strips or the squares? Say those first.\""
+    },
+    {
+     "see": "Counts all from one, or counts on.",
+     "means": "It is right, and slow.",
+     "next": "Ask, \"Could you count the strips by tens first?\""
+    }
+   ],
+   "safety": "Paper squares are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "it-slipped-over": {
+   "title": "It slipped over",
+   "materials": "You need {who}, paper and a pencil.",
+   "setup": "Write {a}. Under it write {b} in the wrong place, right under the {t}. The toy adds and writes {x}.",
+   "say": "Make the toy say, \"{a} and {b} make {x}.\" Ask, \"Can that be right? What happened?\" Then let your child write it so that it works. The answer: {a} and {b} make {s}. The {b} is ones, so it belongs under the {o}.",
+   "watch": [
+    {
+     "see": "Moves the {b} under the {o}, and tells why.",
+     "means": "Your child may know what each place is for.",
+     "next": "Have your child write one with a slip for you to find."
+    },
+    {
+     "see": "Says that {x} is too much, but not why.",
+     "means": "Your child may have a good feel for how big it should be.",
+     "next": "Draw {a} with lines and dots. Ask, \"What do you draw for {b}?\""
+    },
+    {
+     "see": "Finds nothing wrong.",
+     "means": "Your child may look at the digits and not at their places.",
+     "next": "Say, \"Start at {a} and count on {b}. Where do you land?\""
+    },
+    {
+     "see": "Says {s} without looking at the paper.",
+     "means": "It is right. The head was quicker.",
+     "next": "Ask, \"So what did the toy do?\""
+    }
+   ]
+  },
+  "will-there-be-a-new-ten": {
+   "title": "Will there be a new ten",
+   "materials": "Three pieces of paper with one sum on each: {p}, {q} and {r}.",
+   "setup": "Lay the sums face up. Tell your child that they do not have to work them out.",
+   "say": "\"In one of these the single ones make ten or more, so there will be a new ten. In the others there is none. Which one is it? Where do you have to look?\" The answer is {yes}. The ones: {why}.",
+   "watch": [
+    {
+     "see": "Looks only at the ones, and finds {yes}.",
+     "means": "Your child may know what decides it.",
+     "next": "Have your child write a sum with a new ten, and one without."
+    },
+    {
+     "see": "Works out all three.",
+     "means": "It is a sure way, with more work.",
+     "next": "Ask, \"Which part told you that there is a new ten?\""
+    },
+    {
+     "see": "Picks the sum with the biggest numbers.",
+     "means": "Your child may go by size.",
+     "next": "Cover the left digits and ask, \"What do the ones make?\""
+    },
+    {
+     "see": "Points to the left digits when asked where to look.",
+     "means": "Your child may mix up the two places.",
+     "next": "Draw the ones as dots and ask, \"Can you ring ten of them?\""
+    }
+   ]
+  },
+  "the-ones-change-places": {
+   "title": "The ones change places",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {a} + {b}, and below it {c} + {d}. Do not write any answers yet.",
+   "say": "Before adding, ask, \"Which one makes more, or is it the same? Why do you think so?\" Then work out both. Ask, \"What is the same in the two sums?\" Both make {s}. In both, the tens make {t} and the ones make {o}. Only the ones have changed places.",
+   "watch": [
+    {
+     "see": "Says they are the same, and tells that the tens and the ones are still there.",
+     "means": "Your child may see a sum as tens and ones.",
+     "next": "Ask, \"Can you write one more sum with the same total?\""
+    },
+    {
+     "see": "Picks the one with the bigger-looking number.",
+     "means": "Your child may compare one number and not both.",
+     "next": "Draw both sums with lines and dots, side by side."
+    },
+    {
+     "see": "Works out both, and is surprised.",
+     "means": "This is the best moment.",
+     "next": "Ask, \"What has moved? What has not?\""
+    },
+    {
+     "see": "Gets two different totals.",
+     "means": "A slip in one of them is likely.",
+     "next": "Add the tens again, then the ones, in both."
+    }
+   ]
+  },
+  "two-days-of-reading": {
+   "title": "Add it from a story",
+   "materials": "Nothing is needed. Keep paper and a pencil within reach.",
+   "setup": "Tell this slowly: {st}.",
+   "say": "Ask, \"{q}\" Your child may do it in the head, draw or write. Then ask, \"How did you do it?\" The answer is {s}. One way: the tens make {t} and the ones make {o}.",
+   "watch": [
+    {
+     "see": "Tells {s} and how.",
+     "means": "Your child may choose a way that fits.",
+     "next": "Have your child tell you a story with two numbers."
+    },
+    {
+     "see": "Says {t}, and stops.",
+     "means": "Your child may have added the tens and lost the ones.",
+     "next": "Ask, \"What about the single ones?\""
+    },
+    {
+     "see": "Starts at {a}, adds the tens of {b}, then its ones.",
+     "means": "This is a very good way.",
+     "next": "Ask, \"Does it work the other way around too?\""
+    },
+    {
+     "see": "Forgets one of the numbers.",
+     "means": "That is memory, not adding.",
+     "next": "Write down both numbers and tell it once more."
+    },
+    {
+     "see": "Does not know what to do with the numbers.",
+     "means": "The story may be the hard part.",
+     "next": "Act it out with small numbers: 3, then 2 more."
+    }
+   ],
+   "values": {
+    "how many pages are read now?": "How many pages are read now?",
+    "how many people are on it now?": "How many people are on it now?",
+    "how many steps is that?": "How many steps is that?",
+    "how many bulbs are there?": "How many bulbs are there?"
+   }
+  },
+  "rods-and-blocks-together": {
+   "title": "Rods and blocks together",
+   "about": "This checks whether your child can pick the total of two numbers shown in rods of ten and single blocks."
+  }
+ }
+}

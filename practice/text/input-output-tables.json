@@ -1,0 +1,129 @@
+{
+ "title": "Input and output tables",
+ "intro": "Your child is learning that one rule works for every row, from the number in to the number out. One row can fit many rules, so each rule has to be tested on the others.",
+ "errors": {
+  "looks-down-the-column": {
+   "means": "Your child may be looking down one column instead of across from in to out.",
+   "next": "Cover all rows but one and ask, \"What happened from left to right?\""
+  },
+  "runs-it-the-wrong-way": {
+   "means": "Your child may find the rule, then lose track of which side is missing.",
+   "next": "Ask, \"Is the gap before the machine or after it?\""
+  },
+  "uses-one-row-only": {
+   "means": "Your child may check a rule on one row only, and add though the machine multiplies.",
+   "next": "Try the rule on every row."
+  },
+  "stops-after-one-step": {
+   "means": "Your child may find the first step and stop there.",
+   "next": "Try it on a full row and ask, \"Is the number that comes out right?\""
+  },
+  "one-off": {
+   "means": "Your child may know the rule and slip in the sum.",
+   "next": "Say the sum again, slowly, from left to right."
+  }
+ },
+ "tasks": {
+  "what-comes-out": {
+   "title": "What comes out?",
+   "about": "This checks whether your child can use a rule to find the number that comes out."
+  },
+  "out-or-in": {
+   "title": "Out or in",
+   "about": "This checks whether your child can find the number that comes out or went in."
+  },
+  "two-steps": {
+   "title": "Two steps",
+   "about": "This checks whether your child can find what comes out when the rule has two steps."
+  },
+  "you-are-the-machine": {
+   "title": "You are the machine",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a table with two columns, in and out. Your child thinks of a secret rule: {kind}.",
+   "say": "\"I give you a number, you do your rule and tell me what comes out.\" Start with numbers up to 10, or larger ones if the rule takes away. Write each pair in the table. Say aloud what you think the rule is, which number you will try next and why. Then swap. Ask, \"How sure are you? Which number could show that your guess is wrong?\"",
+   "watch": [
+    {
+     "see": "Tries a number on purpose to test a guess.",
+     "means": "Your child may know that a rule has to stand up to every row.",
+     "next": "Ask, \"Try a large number, such as 100. What do you expect?\""
+    },
+    {
+     "see": "Names a rule after one pair.",
+     "means": "It fits so far.",
+     "next": "Ask, \"What else could it be? Try one more number.\""
+    },
+    {
+     "see": "Looks only at how the out numbers go up.",
+     "means": "Your child sees a pattern down the column.",
+     "next": "Ask for a number far away, such as 20."
+    },
+    {
+     "see": "Makes a slip as the machine.",
+     "means": "That is easy when it goes fast.",
+     "next": "Let your child check each row before you go on."
+    },
+    {
+     "see": "Changes the rule on the way.",
+     "means": "It is more fun, but then nobody can find it.",
+     "next": "Say, \"A machine always does the same.\""
+    }
+   ]
+  },
+  "one-row-is-not-enough": {
+   "title": "One row is not enough",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {i} → {o}.",
+   "say": "Say, \"A machine turned {i} into {o}.\" Ask, \"Which rules could it have? Find at least three.\" Then add another row, {i2} → {o2}, and ask, \"Which of your rules are still possible?\" Answer for the first row, for example: {ex}. With the second row: {fit}.",
+   "watch": [
+    {
+     "see": "Finds several rules and tests each on the second row.",
+     "means": "Your child may know that a rule must fit every row.",
+     "next": "Ask, \"Can you make a third row that fits?\""
+    },
+    {
+     "see": "Finds one rule and looks for no more.",
+     "means": "Your child may think that there is only one.",
+     "next": "Ask, \"Could it also be done with times? With plus? In two steps?\""
+    },
+    {
+     "see": "Keeps a rule that fails on the second row.",
+     "means": "Your child may check the first row only.",
+     "next": "Ask, \"Put {i2} into your rule. What comes out?\""
+    },
+    {
+     "see": "Finds a rule that is not in the answer.",
+     "means": "If it turns {i} into {o}, it is right for the first row. It stays only if it also turns {i2} into {o2}.",
+     "next": "Ask, \"How did you find it?\""
+    }
+   ]
+  },
+  "a-start-and-so-much-more-each-time": {
+   "title": "A start, then more each time",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this story: {story}.",
+   "say": "\"Make a table for 1, 2 and 3 {u}.\" Ask, \"What about 10 {u}? What is the rule?\" Then go backward: \"How many {u} give {T} in the table?\" Answer: {o1}, {o2}, {o3}. For 10: {o10}. Rule: {rule}. {T} means {back} {u}.",
+   "watch": [
+    {
+     "see": "Adds the start once, whatever the number of {u}.",
+     "means": "Your child may see both parts of the rule.",
+     "next": "Ask, \"What would the table say for 0 {u}?\""
+    },
+    {
+     "see": "Says {wrong10} for 10.",
+     "means": "Your child may take ten times the first answer, start and all.",
+     "next": "Ask, \"How often is the start counted, once or ten times?\""
+    },
+    {
+     "see": "Goes on step by step up to 10.",
+     "means": "It is right. The rule saves work for large numbers.",
+     "next": "Ask, \"And for 100 {u}?\""
+    },
+    {
+     "see": "Is stuck on the way back.",
+     "means": "Undoing is harder.",
+     "next": "Ask, \"Take the start away first. What is left for the {u}?\""
+    }
+   ]
+  }
+ }
+}

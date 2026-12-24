@@ -1,0 +1,352 @@
+{
+ "topic": "the-seven-design-principles",
+ "understand": {
+  "what": "principles are ways to put a picture together; the page names seven: balance, contrast, emphasis, movement, pattern, rhythm, unity",
+  "lists": "other books name other ones, such as proportion or variety; the list is a tool",
+  "change": "you can see a principle at work when one change makes the difference",
+  "choose": "nobody needs all of them; two or three can carry a picture, and one can get in the way of another",
+  "near": "pattern: a piece (the motif) comes back again and again; rhythm: how the gaps go, like a beat; contrast: a difference; emphasis: the one place that is seen first"
+ },
+ "can": {
+  "change": {
+   "claim": "recognize",
+   "does": "names what a change has brought"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "makes a picture led by two chosen principles"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses principles on a table, a shelf or a page"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "argues with proof for the one that does most"
+  }
+ },
+ "errors": {
+  "mixes-balance-and-unity": {
+   "looks": "mixes up level and belonging together",
+   "suggests": "may use one word for: it looks good",
+   "next": "ask: is it about left and right, or about one family?"
+  },
+  "mixes-contrast-and-emphasis": {
+   "looks": "mixes up a difference and the main place",
+   "suggests": "the two often come together",
+   "next": "ask: is one thing seen first now, or are two sorts of things clearer to tell apart?"
+  },
+  "mixes-pattern-and-rhythm": {
+   "looks": "mixes up the piece and the beat",
+   "suggests": "the two often come together",
+   "next": "clap the row: do the gaps change?"
+  },
+  "mixes-movement-and-rhythm": {
+   "looks": "mixes up a way for the eye and a beat",
+   "suggests": "both speak of moving",
+   "next": "ask: does it lead somewhere?"
+  },
+  "far-off": {
+   "looks": "takes a principle that has little to do with it",
+   "suggests": "may not know the word yet",
+   "next": "say in your own words what is different now"
+  }
+ },
+ "lines": {
+  "ch.size": "what does this one photo have now?",
+  "ch.size.why": "one place is seen before the others now",
+  "ch.colors": "what has grown?",
+  "ch.colors.why": "the parts look like one family now",
+  "ch.border": "what has the edge got?",
+  "ch.border.why": "two things come back again and again in the same order",
+  "ch.shift": "what does this help most?",
+  "ch.shift.why": "she wants left and right to weigh about the same",
+  "ch.drums": "you could clap it. what does the row have?",
+  "ch.drums.why": "gaps in a row work like the beat in music",
+  "ch.ground": "what has grown between letters and wall?",
+  "ch.ground.why": "light and dark are far apart now",
+  "ch.steps": "what do they give the eye?",
+  "ch.steps.why": "they lead the eye along a way",
+  "ch.spot": "what does the lamp have?",
+  "ch.spot.why": "the eye goes there before it goes anywhere else",
+  "ch.frame": "what has grown?",
+  "ch.frame.why": "the same frame makes one set of the four",
+  "ch.all": "what is it missing?",
+  "ch.all.why": "the principles are tools; you take the ones that help your plan"
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-change-bring",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ch",
+    "items": [
+     {
+      "id": "size",
+      "show": "Ten small photos lay on a page, all one size. She makes one of them five times bigger.",
+      "a": "Emphasis",
+      "no": {
+       "Pattern": "far-off",
+       "Unity": "far-off"
+      }
+     },
+     {
+      "id": "colors",
+      "show": "A poster had nine colors that did not go together. Now only three are left, and they come back in every part.",
+      "a": "Unity",
+      "no": {
+       "Contrast": "far-off",
+       "Movement": "far-off"
+      }
+     },
+     {
+      "id": "border",
+      "show": "He draws fish, shell, fish, shell all along the edge of the page.",
+      "a": "A pattern",
+      "no": {
+       "Emphasis": "far-off",
+       "Balance": "far-off"
+      }
+     },
+     {
+      "id": "shift",
+      "show": "All the heavy things sat on the left. She moves one of them to the right side.",
+      "a": "Balance",
+      "no": {
+       "Contrast": "far-off",
+       "Unity": "mixes-balance-and-unity"
+      }
+     },
+     {
+      "id": "drums",
+      "show": "Drums stand in a row. The gaps are long, short, short, long, short, short.",
+      "a": "Rhythm",
+      "no": {
+       "Emphasis": "far-off",
+       "Movement": "mixes-movement-and-rhythm"
+      }
+     },
+     {
+      "id": "ground",
+      "show": "Pale letters stood on a pale wall. Now the wall is dark blue.",
+      "a": "Contrast",
+      "no": {
+       "Emphasis": "mixes-contrast-and-emphasis",
+       "Rhythm": "far-off"
+      }
+     },
+     {
+      "id": "steps",
+      "show": "Painted footprints now lead from the corner of the page to a small door.",
+      "a": "Movement",
+      "no": {
+       "Balance": "far-off",
+       "Contrast": "far-off"
+      }
+     },
+     {
+      "id": "spot",
+      "show": "Everything on the page is gray and quiet. Only one lamp is yellow.",
+      "a": "Emphasis",
+      "no": {
+       "Rhythm": "far-off",
+       "Movement": "far-off"
+      }
+     },
+     {
+      "id": "frame",
+      "show": "Four different drawings hang on a wall. He puts them all in the same kind of wooden frame.",
+      "a": "Unity",
+      "no": {
+       "Movement": "far-off",
+       "Rhythm": "far-off"
+      }
+     },
+     {
+      "id": "all",
+      "show": "A poster is good to read and has contrast and emphasis, but no pattern.",
+      "a": "Nothing it needs",
+      "no": {
+       "A pattern: all seven must be there": "far-off",
+       "Two more principles at the least": "far-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-dials-up",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "up": "contrast and movement",
+      "down": "pattern",
+      "for": "a race"
+     },
+     {
+      "up": "unity and rhythm",
+      "down": "contrast",
+      "for": "an evening by a lake"
+     },
+     {
+      "up": "emphasis and balance",
+      "down": "movement",
+      "for": "one small thing that matters to you"
+     }
+    ]
+   },
+   "materials": "paper | crayons or colored scraps",
+   "setup": "think of seven dials, as on a music box: each can be turned up or down",
+   "ask": "say: make a picture of {for} | turn up {up}, turn down {down} | before you begin: how will one see that? say it in one sentence | halfway: hold it at arm's length: are the two dials up? | show it to somebody and read out all seven words: which two are loud? | ask: did one of them get in the way of the other?",
+   "watch": [
+    {
+     "see": "has a plan before starting and checks it",
+     "means": "uses the words as tools",
+     "next": "ask: what if you turned one more dial down?"
+    },
+    {
+     "see": "the viewer hears other dials",
+     "means": "a finding, not a failure",
+     "next": "ask: where did you see that?"
+    },
+    {
+     "see": "wants all seven at full power",
+     "means": "thinks more is better",
+     "next": "try it on a small scrap: what is seen first?"
+    },
+    {
+     "see": "asks what movement was again",
+     "means": "the words are many",
+     "next": "say: something that leads the eye"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "set-the-table-by-a-word",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "plastic cups, spoons and napkins on a table",
+      "p1": "balance",
+      "p2": "emphasis"
+     },
+     {
+      "place": "one shelf with ten things on it",
+      "p1": "rhythm",
+      "p2": "unity"
+     },
+     {
+      "place": "socks and mittens on a bed",
+      "p1": "pattern",
+      "p2": "movement"
+     }
+    ]
+   },
+   "materials": "{place}, with only the things that are there",
+   "setup": "nothing breakable, nothing hot; clear a space first",
+   "ask": "your child arranges {place} by one secret word: {p1} or {p2} | you say what you see before you guess: things that come back? one main thing? a way that leads somewhere? | you guess | then the other word, with the same things | ask: what did you move? | ask: which way would be handy every day? is it the same as the one that looks best?",
+   "watch": [
+    {
+     "see": "only a few things moved, and the word is clear",
+     "means": "sees what does the work",
+     "next": "ask: could a third word be done too?"
+    },
+    {
+     "see": "you guess a different word",
+     "means": "the two often come together",
+     "next": "ask: what should I have looked at?"
+    },
+    {
+     "see": "makes it neat both times",
+     "means": "neat is a word of its own",
+     "next": "ask: what does neat have more of: pattern or unity?"
+    },
+    {
+     "see": "the handy way is another one",
+     "means": "good thinking",
+     "next": "ask: when does looking good matter more?"
+    }
+   ],
+   "safety": "nothing sharp and nothing that can break | nothing on the floor where people walk"
+  },
+  {
+   "id": "which-one-does-the-most",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "the cover of a favorite book"
+     },
+     {
+      "pic": "a poster or a sign that you can see"
+     },
+     {
+      "pic": "a picture from a calendar, or one of a famous painting in a library book"
+     }
+    ]
+   },
+   "materials": "{pic} | the seven words on slips",
+   "setup": "lay the slips face up",
+   "ask": "each of you secretly takes one word: this one does the most work in {pic} | then turn by turn: say it, point to the proof in the picture, and say what would happen without it | the other may ask: where do you see that? | you may change your mind | ask at the end: could both be right? which word has nothing to do here at all? | this time your child begins, next time you",
+   "watch": [
+    {
+     "see": "points and says what would be lost",
+     "means": "argues from the picture",
+     "next": "ask: which is the best proof against your word?"
+    },
+    {
+     "see": "says only that it looks nice",
+     "means": "has not looked for a cause yet",
+     "next": "ask: what would you cover up to spoil it?"
+    },
+    {
+     "see": "takes your word",
+     "means": "wants to be right",
+     "next": "next time write the words down before talking"
+    },
+    {
+     "see": "changes sides",
+     "means": "open to reasons",
+     "next": "ask: what convinced you?"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "made of or put together": "visual-fundamentals-elements-and-principles",
+  "clues for the seven words": "visual-fundamentals-elements-and-principles",
+  "how many there are": "lists differ"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design"
+ ]
+}

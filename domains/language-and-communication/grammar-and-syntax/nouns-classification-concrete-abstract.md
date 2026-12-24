@@ -18,59 +18,82 @@ status: validated
 # Nouns: Concrete and Abstract
 
 ## Core Idea
-Nouns can be classified into two main categories: concrete nouns (that can be perceived through the senses, like 'dog' or 'apple') and abstract nouns (that represent ideas or concepts you cannot touch, like 'happiness' or 'justice'). Recognizing the difference helps you understand what a noun represents and how to write about it more effectively.
+A concrete noun names something you can see, hear, touch, smell or taste: a boot, thunder, smoke. An abstract noun names an idea, a feeling, a quality or a time: luck, anger, kindness. Some nouns can be either, depending on the sentence: the brass key, or the key to playing well. A few are hard to place, and then a good reason counts. So to sort a noun, look at what it names in that sentence: a thing your senses can reach, or something you only think of or feel inside.
 
 ## How It's Best Learned
-Create two lists: one of things you can touch, see, smell, taste, or hear (concrete nouns) and another of feelings, ideas, or qualities (abstract nouns). Look for examples in texts you read.
+Collect ten nouns from a story. For each one, ask: could I see, hear, touch, smell or taste it?
+
+Look out for thunder, wind and smoke. You cannot hold them, and they are concrete.
+
+Read the whole sentence. The brass key is concrete, but the key to playing well is an idea.
+
+Now take an idea such as courage. Tell what one would see or hear: shaking hands, a step forward.
+
+Argue about hard ones, such as music, a dream or a hole.
+
+If you are stuck, ask what a camera or a microphone could catch. Then ask: is that the thing itself, or a sign of it?
 
 ## Common Misconceptions
-- All abstract nouns are difficult or uncommon; everyday words like 'love', 'time', and 'responsibility' are abstract nouns.
+- You test by touch only. Use every sense, so thunder and smoke are concrete.
+- You think abstract means not real. Love and time are real enough.
+- You think abstract words are rare or hard. Luck, fun and idea are abstract.
+- You take the sign for the thing. A red face can be seen, but anger cannot.
+- You learned that a noun is a person, place or thing, and wonder about luck. Nouns name ideas, feelings and times too.
+- You give a word one label. Check the sentence each time.
 
 ## Questions
 
 ```yaml
-- question: "A student argues that 'love' is a concrete noun because love feels very real and powerful. What is wrong with this reasoning?"
+- question: "Somebody says: anger is a concrete noun, because you can see it in a red face. What do you see?"
   type: multiple-choice
   options:
-    - "Love is not a noun — it is primarily a verb"
-    - "'Real' and 'concrete' are different things. A noun is concrete only if it can be perceived through the five senses, not merely because it is emotionally vivid or powerful"
-    - "Love is abstract only in formal writing; in everyday speech it counts as concrete"
-    - "All feelings are technically concrete because they are experienced in the body"
+    - "the anger itself, in a color"
+    - "only a sign of the anger"
+    - "nothing at all, just a face"
+    - "an idea of what a face is"
   answer: 1
-  explanation: "The student has confused 'real' with 'concrete.' Abstract nouns name things that are absolutely real — grief, freedom, and justice are as real as any rock or table — but they cannot be perceived through the senses. You cannot see love itself, touch courage itself, or smell justice. The concrete/abstract distinction is not about intensity or reality; it is specifically about sensory perceivability. Love is abstract because no amount of looking, listening, or touching puts you in direct sensory contact with love as a standalone thing."
+  explanation: "You can see the red face, so face is concrete. Anger is the feeling behind it."
 
-- question: "Which of the following is an abstract noun?"
+- question: "Which one is an abstract noun?"
   type: multiple-choice
   options:
-    - "mountain"
-    - "melody"
-    - "anger"
-    - "pencil"
+    - "thunder"
+    - "smoke"
+    - "luck"
+    - "salt"
   answer: 2
-  explanation: "Anger is an abstract noun — it names an internal emotional state that cannot be directly perceived through the senses. You can see the physical effects of anger (a flushed face, a clenched fist), but you cannot perceive anger itself. Mountain and pencil are concrete (physically present and touchable). Melody is a common borderline case — sound is a sense, so a melody can be heard — making anger the clearest example of an abstract noun in this list."
+  explanation: "You hear thunder, see and smell smoke, and taste salt. No sense reaches luck."
 
-- question: "You can photograph a concrete noun in isolation, but you cannot photograph an abstract noun in isolation — only its effects or expressions."
+- question: "Thunder is a concrete noun, although you cannot hold it."
   type: true-false
   answer: true
-  explanation: "True. This is a useful practical test. You can photograph an apple, a cathedral, or a thunderstorm — each is directly perceivable. But you cannot photograph 'freedom' itself, only a person acting freely. You cannot photograph 'grief,' only a grieving face. The photograph test works because cameras capture sensory data — light reflected from physical things — and abstract nouns don't exist in that sensory-physical domain."
+  explanation: "You can hear it, and one sense is enough."
 
-- question: "Abstract nouns are typically rare, complex, or academic words — common everyday words like 'love' and 'time' are concrete because everyone understands them."
+- question: "Time and fun are too common to be abstract nouns."
   type: true-false
   answer: false
-  explanation: "False. Many of the most everyday, familiar words in the language are abstract nouns: love, time, fun, hope, luck, responsibility, beauty, peace. Abstract simply means not perceivable by the senses — it has nothing to do with rarity or difficulty. In fact, abstract nouns often name the concepts humans care about most, which is why they appear so frequently in ordinary speech."
+  explanation: "How often we say a word has nothing to do with it. No sense reaches time or fun."
 
-- question: "Explain why 'courage' is an abstract noun even though we can observe courageous behavior. What does the concrete/abstract distinction actually track?"
+- question: "We can see somebody act bravely. Why is courage still an abstract noun?"
   type: short-answer
-  answer: "Courage itself cannot be seen, touched, heard, tasted, or smelled — it is a concept we apply to behavior, not a thing we perceive directly. The concrete/abstract distinction tracks sensory perceivability: concrete nouns name things you can make sensory contact with; abstract nouns name ideas, qualities, and concepts that exist in thought and experience but not as standalone sensory objects."
-  explanation: "We can perceive a soldier walking into gunfire (concrete actions and objects), but 'courage' is the abstract interpretation we place on that behavior. The noun names the concept, not the observable event. This is why abstract nouns often require concrete examples to become meaningful — 'courage' only communicates clearly when accompanied by a specific courageous act. The distinction matters in writing because it tells you when you need to anchor an abstract claim with concrete evidence."
+  answer: "We see what the person does. Courage is the name for the quality behind it, and no sense reaches that."
+  explanation: "A camera films shaking hands and a step forward. The word courage is what we think when we see it."
 ```
 
 ## Explainer
 
-You already know that nouns are words that name things — people, places, objects, and ideas. The **concrete/abstract** distinction builds directly on that foundation: it asks what *kind of thing* the noun names. **Concrete nouns** name things that exist in the physical world, things you can perceive with at least one of your five senses. You can see a mountain, hear thunder, taste sugar, touch velvet, and smell bread baking. These nouns point to something real and sensory.
+Nouns name people, places and things. They also name ideas, feelings and times. A rule that says a noun is a person, place or thing leaves out luck, Monday and anger.
 
-**Abstract nouns**, by contrast, name things that exist only in thought, feeling, or concept. Freedom cannot be touched. Justice has no weight or texture. Grief is real and powerful — but you cannot photograph grief itself, only the face of a grieving person. Abstract nouns name what we think about, feel, believe in, and discuss: democracy, identity, courage, truth, time, beauty. Many of the most important nouns in language are abstract, because the most important things humans deal with — values, emotions, ideas — exist beyond the physical.
+A noun is concrete if at least one of your senses can reach the thing: a boot, thunder, smoke, salt, a whisper. You do not need to be able to hold it.
 
-A practical test: can you put "the" in front of it and picture it in your mind as a standalone thing? "The table" — you can picture it clearly. "The courage" — harder; you tend to picture a person being courageous, not courage by itself. A related test: could you photograph this thing in isolation? You can photograph an apple (concrete) but not an idea or a feeling (abstract). Neither test is perfect, but they build reliable intuition for the vast majority of cases.
+A noun is abstract if no sense can reach it: luck, trust, courage, time, justice. These are still real. Abstract does not mean strange or rare: time and love are words you use every day.
 
-The distinction matters in writing because the two types of nouns serve different purposes. Concrete nouns create vivid, specific imagery; they ground the reader in sensory experience. Abstract nouns let you discuss ideas and values that operate beyond the physical world. Strong writers know how to use both together: instead of writing only "the soldier showed great courage," they anchor the abstract noun with concrete detail — "the soldier walked into gunfire without flinching." The abstract noun names the concept; the concrete detail makes it tangible and credible. Recognizing which kind of noun you're using helps you calibrate how specific and vivid your language is.
+You can often see the signs. You see a red face or hear a slammed door. Anger is the name for what is behind them.
+
+Try the camera test. A camera can film a clock, but not time itself. The test is a good help, but it is not perfect. You cannot film a smell, and a smell is concrete.
+
+The sentence decides. In we hung your art on the wall, you can see the art. In art matters to people, art is an idea.
+
+Some nouns are hard to place, such as music or a dream. Even people who study language do not agree on all of them.
+
+This helps your writing too. She was brave tells the reader. Her hands shook and she took the microphone shows the reader. Good writers use both.

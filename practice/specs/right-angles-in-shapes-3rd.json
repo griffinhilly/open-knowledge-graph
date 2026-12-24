@@ -1,0 +1,285 @@
+{
+ "topic": "right-angles-in-shapes-3rd",
+ "understand": {
+  "test": "each corner is tested by itself, with a square corner of paper",
+  "number": "the number of right angles helps to name a shape: a rectangle has four",
+  "limits": "a triangle has at most one; a four-sided shape with three has four",
+  "turn": "turning a shape changes none of its angles"
+ },
+ "can": {
+  "how-many": {
+   "claim": "produce",
+   "does": "counts the right angles in a drawn, turned shape"
+  },
+  "follow": {
+   "claim": "recognize",
+   "does": "uses four right angles to find the rectangle; it may be a square"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a shape with a given number of right angles, or finds that there is none"
+  },
+  "marks": {
+   "claim": "explain",
+   "does": "finds and mends wrong right-angle marks"
+  },
+  "builder": {
+   "claim": "transfer",
+   "does": "tests real things for square corners in two ways"
+  }
+ },
+ "errors": {
+  "counts-every-corner": {
+   "looks": "gives the number of all corners",
+   "suggests": "may take every corner for a right angle",
+   "next": "test each corner with a paper corner, mark the ones that fit"
+  },
+  "counts-the-others": {
+   "looks": "gives the number of corners that are not right angles",
+   "suggests": "may have counted the corners that are not right angles, or be one off",
+   "next": "mark each corner that fits the paper corner, then count the marks"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may miss a turned one, or take a close one",
+   "next": "go round once more with the paper corner, mark each"
+  },
+  "mixes-two-names": {
+   "looks": "taps another four-sided shape with a name of its own",
+   "suggests": "may mix up two names, or two rules",
+   "next": "say the rule aloud, check sides and corners one by one"
+  },
+  "goes-by-the-look": {
+   "looks": "taps a shape that only looks a little like it",
+   "suggests": "may go by the look",
+   "next": "hold a paper corner in its corners, compare its sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-right-angles",
+   "can": "how-many",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rightAngles",
+   "params": {
+    "max": 4
+   },
+   "items": 8
+  },
+  {
+   "id": "four-right-angles",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadPick",
+   "params": {
+    "names": [
+     "rectangle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "exactly-that-many",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sides": "3",
+      "n": "one right angle",
+      "ans": "can be done: a right triangle, thin or wide",
+      "no": "it can be done",
+      "non": "start with the paper corner: draw along both its edges, then join the ends"
+     },
+     {
+      "sides": "3",
+      "n": "two right angles",
+      "ans": "cannot be done: two of its sides would run beside each other and never meet",
+      "no": "right: they never meet",
+      "non": "ask: what happens if I make the sides longer? still never"
+     },
+     {
+      "sides": "4",
+      "n": "two right angles",
+      "ans": "can be done: a rectangle with one end cut off at a slant",
+      "no": "it can be done",
+      "non": "start with two square corners at the ends of one side, then close it with a slanting line"
+     },
+     {
+      "sides": "4",
+      "n": "three right angles",
+      "ans": "cannot be done: when three are right angles, the fourth is one too",
+      "no": "right: the fourth comes by itself",
+      "non": "ask: so what do you need to test, to be sure of a rectangle?"
+     },
+     {
+      "sides": "5",
+      "n": "three right angles",
+      "ans": "can be done: a square with one corner snipped off",
+      "no": "it can be done",
+      "non": "draw a square, then cut off one corner with a line"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler | a paper corner",
+   "setup": "nothing drawn yet",
+   "ask": "say: draw a shape with {sides} straight sides and exactly {n} | if you think it cannot be done, show me why | test each corner with the paper corner | answer: {ans}",
+   "watch": [
+    {
+     "see": "uses the paper corner to draw as well as to test",
+     "means": "may plan with right angles",
+     "next": "ask for another one that looks quite different"
+    },
+    {
+     "see": "says it cannot be done, after trying",
+     "means": "{no}",
+     "next": "{non}"
+    },
+    {
+     "see": "makes more or fewer than asked, does not notice",
+     "means": "may not test each corner",
+     "next": "go round with the paper corner, mark each right one with a small square"
+    },
+    {
+     "see": "draws a rectangle first and changes it",
+     "means": "a good way",
+     "next": "ask: which corners change when you move one side?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-put-the-marks",
+   "can": "marks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "drawn": "a leaning shape with four sides and no square corner, a small square in each corner",
+      "ans": "no mark is right",
+      "claim": "Somebody put these in without testing"
+     },
+     {
+      "drawn": "a triangle with one right angle, and put one small square in the right angle and one in another corner",
+      "ans": "one is right; a triangle cannot have two",
+      "claim": "Somebody put these in without testing"
+     },
+     {
+      "drawn": "a rectangle standing on one corner, no marks",
+      "ans": "four are missing",
+      "claim": "Somebody has marked this shape and says that it is finished"
+     },
+     {
+      "drawn": "a square with one corner cut off, small squares in all five corners",
+      "ans": "three are right; the two beside the cut are too wide",
+      "claim": "Somebody put these in without testing"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a paper corner",
+   "setup": "draw {drawn}",
+   "ask": "say: a small square in a corner means: this is a right angle. {claim} | ask: which ones are right? which are missing? | child tests, crosses out, adds | answer: {ans}",
+   "watch": [
+    {
+     "see": "tests every corner, also the unmarked ones",
+     "means": "may trust the test and not the marks",
+     "next": "ask your child to draw one for you to mend"
+    },
+    {
+     "see": "checks only the marked corners",
+     "means": "missing marks are easy to forget",
+     "next": "ask: is there one that nobody marked?"
+    },
+    {
+     "see": "goes by the look, right for the plain ones",
+     "means": "works until a corner is close",
+     "next": "lay the paper corner in"
+    },
+    {
+     "see": "finds that your own drawing is a little off",
+     "means": "good testing",
+     "next": "say what it was meant to be, and draw it again with the paper corner"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-builders-test",
+   "can": "builder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a sheet of paper"
+     },
+     {
+      "thing": "a table top"
+     },
+     {
+      "thing": "a book cover"
+     },
+     {
+      "thing": "a picture frame that is not hanging"
+     },
+     {
+      "thing": "a large box, seen from above"
+     }
+    ]
+   },
+   "materials": "a paper corner | a long strip of paper or a tape measure | {thing}",
+   "setup": "choose one with sharp corners",
+   "ask": "ask: are all corners of {thing} right angles? test them with the paper corner | then show the builder's way: sides across from each other must be the same length; then measure from corner to corner across the middle, both ways: if those two are the same as well, all four corners are square | ask: do both tests agree? | answer: go by your measuring; a tiny difference is only the measuring",
+   "watch": [
+    {
+     "see": "measures, then says what it means for the corners",
+     "means": "may join two tests to one idea",
+     "next": "ask: which test is better for something very large? why?"
+    },
+    {
+     "see": "measures the sides only",
+     "means": "equal sides across do not settle it",
+     "next": "ask: could it lean and keep the same sides?"
+    },
+    {
+     "see": "the two lengths across are clearly different",
+     "means": "then it is not a true rectangle, or the strip slipped",
+     "next": "measure once more, then test the corners again"
+    },
+    {
+     "see": "is sure from the look",
+     "means": "people who build check all the same",
+     "next": "ask: would you see one inch on a wall?"
+    }
+   ],
+   "safety": "stay on the floor: no climbing on tables or chairs"
+  }
+ ],
+ "left_out": {
+  "naming acute and obtuse angles": "right-angles-and-classification",
+  "trapezoid": "two definitions: shapes are described, not named"
+ },
+ "sources": [
+  "https://csapps.norfolk.gov.uk/csshared/ecourier2/getfile.asp?id=46757"
+ ]
+}

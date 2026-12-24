@@ -1,0 +1,446 @@
+{
+ "topic": "data-analysis-word-problems-3rd",
+ "understand": {
+  "ask": "the question tells which numbers are needed; many are left over",
+  "story": "ask what happens in the story; a single word such as more can mislead",
+  "two": "some questions need two steps: put together, then compare",
+  "back": "check: does the answer fit the graph?"
+ },
+ "can": {
+  "graph": {
+   "claim": "produce",
+   "does": "reads bars with lines worth 2 or 5, then compares or adds"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "picks the sum that fits a story, also when a word points the other way"
+  },
+  "steps": {
+   "claim": "produce",
+   "does": "answers questions about a table that need one or two steps"
+  },
+  "invent": {
+   "claim": "explain",
+   "does": "makes up a question for a given answer"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses votes to work out what is needed"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts lines, not what they are worth",
+   "suggests": "may take each line for 1",
+   "next": "read the first number above 0 at the side"
+  },
+  "adds-instead": {
+   "looks": "adds when asked to compare",
+   "suggests": "may follow the word more, or add because there are two numbers",
+   "next": "ask: how many would the smaller one need to catch up?"
+  },
+  "reads-one-bar": {
+   "looks": "gives the taller bar",
+   "suggests": "may stop after the first number",
+   "next": "ask: and the other bar?"
+  },
+  "leaves-a-bar-out": {
+   "looks": "one bar is missing from the total",
+   "suggests": "may lose track",
+   "next": "tick each bar as you add it"
+  },
+  "follows-the-word": {
+   "looks": "goes by a word such as more or away",
+   "suggests": "may use word rules",
+   "next": "act the story out with 5 and 2: more at the end, or fewer?"
+  },
+  "chooses-another-way": {
+   "looks": "picks a sum that does not fit the story",
+   "suggests": "may be a guess, or may go by the size of the numbers",
+   "next": "tell the story again without numbers: what happens?"
+  },
+  "stops-after-one-step": {
+   "looks": "gives the number from the middle of the way",
+   "suggests": "may forget the question after the first sum",
+   "next": "read the question again: is that what was asked?"
+  },
+  "adds-everything": {
+   "looks": "uses every number in sight",
+   "suggests": "may think that all numbers must be used",
+   "next": "cross out the rows that the question does not name"
+  },
+  "uses-the-wrong-row": {
+   "looks": "takes a number that was not asked for",
+   "suggests": "may lose track of the names",
+   "next": "underline the names in the question, then the same names in the table"
+  },
+  "counts-the-rows": {
+   "looks": "gives the number of rows",
+   "suggests": "may mix up rows with days",
+   "next": "ask: how many days does the first row stand for?"
+  },
+  "forgets-the-change": {
+   "looks": "answers for the time before the change",
+   "suggests": "may pass over the second sentence",
+   "next": "write the new numbers down first"
+  },
+  "takes-away-instead": {
+   "looks": "takes away for more than",
+   "suggests": "may have learned that more means take away",
+   "next": "ask: are there more plums or more apples?"
+  },
+  "gives-the-difference": {
+   "looks": "takes away for how many times",
+   "suggests": "may read times as more",
+   "next": "lay the small amount beside the large one again and again: how often?"
+  },
+  "leaves-a-row-out": {
+   "looks": "one row is missing from the total",
+   "suggests": "may lose track while adding",
+   "next": "tick each row as it is added"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may lose track of which bar is asked for",
+   "next": "put a finger on the name first, then go from there to the end of the bar"
+  }
+ },
+ "tasks": [
+  {
+   "id": "bars-worth-two-or-five",
+   "can": "graph",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "soccer",
+     "tennis",
+     "chess",
+     "judo",
+     "golf",
+     "hockey"
+    ],
+    "scale": [
+     2,
+     5
+    ],
+    "tall": [
+     2,
+     7
+    ],
+    "asks": [
+     "more",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-sum-fits",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "+",
+     "−"
+    ],
+    "small": [
+     3,
+     12
+    ],
+    "max": 60
+   },
+   "items": 8
+  },
+  {
+   "id": "one-step-or-two",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "two-steps",
+    "items": [
+     {
+      "id": "loaves",
+      "show": "Loaves baked: Monday 12, Tuesday 8, Wednesday 15, Thursday 6.",
+      "a": "5",
+      "no": {
+       "35": "adds-instead",
+       "3": "uses-the-wrong-row"
+      }
+     },
+     {
+      "id": "books",
+      "show": "Books read: Ana 14, Ben 9, Eli 6.",
+      "a": "5",
+      "no": {
+       "23": "adds-instead",
+       "3": "uses-the-wrong-row"
+      }
+     },
+     {
+      "id": "not-soccer",
+      "show": "Soccer 18, tennis 7, chess 12, swimming 9.",
+      "a": "28",
+      "no": {
+       "18": "uses-the-wrong-row",
+       "19": "leaves-a-row-out"
+      }
+     },
+     {
+      "id": "two-pairs",
+      "show": "Soccer 18, tennis 7, chess 12, swimming 9.",
+      "a": "4",
+      "no": {
+       "25": "stops-after-one-step",
+       "46": "adds-everything"
+      }
+     },
+     {
+      "id": "trees",
+      "show": "Trees planted: March 30, April 45, May 25.",
+      "a": "15",
+      "no": {
+       "75": "adds-instead",
+       "5": "uses-the-wrong-row"
+      }
+     },
+     {
+      "id": "days",
+      "show": "Sunny days 11, cloudy days 13, rainy days 6.",
+      "a": "30",
+      "no": {
+       "3": "counts-the-rows",
+       "13": "uses-the-wrong-row"
+      }
+     },
+     {
+      "id": "ten-more",
+      "show": "Votes: red 16, green 4. Then ten more people vote, all for green.",
+      "a": "2",
+      "no": {
+       "12": "forgets-the-change",
+       "14": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "goal",
+      "show": "Pages read: Monday 20, Tuesday 35, Wednesday 15. The book has 100 pages.",
+      "a": "30",
+      "no": {
+       "70": "stops-after-one-step",
+       "170": "adds-everything"
+      }
+     },
+     {
+      "id": "plums",
+      "show": "Apples 9, pears 15. There are 4 more plums than apples.",
+      "a": "13",
+      "no": {
+       "5": "takes-away-instead",
+       "9": "uses-the-wrong-row"
+      }
+     },
+     {
+      "id": "balls",
+      "show": "Kites 7, balls 21.",
+      "a": "3",
+      "no": {
+       "14": "gives-the-difference",
+       "28": "adds-instead"
+      }
+     },
+     {
+      "id": "goals",
+      "show": "Goals in a year: team A 12, team B 17, team C 9.",
+      "a": "8",
+      "no": {
+       "5": "uses-the-wrong-row",
+       "26": "adds-instead"
+      }
+     },
+     {
+      "id": "halves",
+      "show": "Bus 24, walk 12, bicycle 8. Then half of the walkers change to bicycles.",
+      "a": "14",
+      "no": {
+       "8": "forgets-the-change",
+       "12": "uses-the-wrong-row"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "here-is-the-answer",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "soccer 18, tennis 7, chess 12, swimming 9",
+      "n": 11,
+      "q": "how many more chose soccer than tennis?"
+     },
+     {
+      "d": "soccer 18, tennis 7, chess 12, swimming 9",
+      "n": 46,
+      "q": "how many people voted?"
+     },
+     {
+      "d": "rye 20, wheat 35, corn 15, oat 10 loaves",
+      "n": 5,
+      "q": "how many more wheat loaves are there than rye and oat together?"
+     },
+     {
+      "d": "rye 20, wheat 35, corn 15, oat 10 loaves",
+      "n": 55,
+      "q": "how many loaves are rye or wheat?"
+     },
+     {
+      "d": "pages read: Monday 14, Tuesday 6, Wednesday 11, Thursday 9",
+      "n": 4,
+      "q": "how many more pages on Tuesday and Thursday together than on Wednesday?"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write down: {d} | say: the answer is {n}",
+   "ask": "ask: what could the question be? use the numbers on the paper | then: can you find a second question with the same answer, or one with two steps? | one that works: {q} | others may work too: work them out together",
+   "watch": [
+    {
+     "see": "makes a question that fits, and shows the sum",
+     "means": "may see how question, data and sum belong together",
+     "next": "your child gives you an answer; you look for the question"
+    },
+    {
+     "see": "gives only a sum, such as one minus the other",
+     "means": "the arithmetic is found, the story not yet",
+     "next": "ask: what would somebody want to know, to do that sum?"
+    },
+    {
+     "see": "tries numbers at random",
+     "means": "a fair start",
+     "next": "ask: is {n} larger than the largest number here? then something was added; if not, something may have been taken away"
+    },
+    {
+     "see": "makes a question with another answer",
+     "means": "a good question for later",
+     "next": "work it out, then ask: what would you change to get {n}?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "get-it-ready-for-everyone",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "chess 10, card game 14 | chess needs 2 players for each board, a card game needs 4 for each pack",
+      "q": "how many boards and how many packs do we need?",
+      "a": "5 boards; 4 packs, since three packs are enough for only 12",
+      "z": "chess",
+      "c": "6 boards"
+     },
+     {
+      "d": "tomato soup 11, pea soup 6 | one pot is enough for 4 people",
+      "q": "how many pots of each soup?",
+      "a": "3 pots of tomato, 2 of pea",
+      "z": "tomato soup",
+      "c": "4 pots of tomato: 13 people"
+     },
+     {
+      "d": "red paper 9, blue paper 16 | one pack holds 5 sheets, each person needs one sheet",
+      "q": "how many packs of each color?",
+      "a": "2 red packs, 4 blue packs",
+      "z": "red paper",
+      "c": "3 red packs: 11 sheets"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "pretend: people voted; each one gets what they voted for | {d}",
+   "ask": "ask: {q} | which numbers did you need? | answer: {a} | then: what changes if two more people come and both choose {z}? answer: {c}",
+   "watch": [
+    {
+     "see": "works out each kind by itself, then puts them together",
+     "means": "may see that kinds cannot be mixed here",
+     "next": "ask: how much is left over of each?"
+    },
+    {
+     "see": "adds all votes first, then divides",
+     "means": "may miss that kinds are kept apart",
+     "next": "ask: can a group that wants one thing use what is left of the other?"
+    },
+    {
+     "see": "rounds down",
+     "means": "may forget the last few people",
+     "next": "ask: who gets nothing then?"
+    },
+    {
+     "see": "draws it",
+     "means": "right",
+     "next": "ask: which part of your drawing shows the part that is not full?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading larger scales": "interpreting-data-bar-graphs",
+  "what a graph cannot tell": "interpreting-data-bar-graphs"
+ },
+ "sources": [
+  "https://hechingerreport.org/why-schools-are-teaching-math-word-problems-all-wrong/",
+  "https://fpce.uc.pt/iase-web/documents/papers/icots3/BOOK1/A2-5.pdf"
+ ],
+ "lines": {
+  "two-steps.loaves": "How many more on Monday and Tuesday together than on Wednesday?",
+  "two-steps.loaves.why": "12 + 8 = 20, then 20 − 15 = 5; Thursday is not needed",
+  "two-steps.books": "How many more must Ben read to have as many as Ana?",
+  "two-steps.books.why": "14 − 9 = 5; more in the question does not mean add",
+  "two-steps.not-soccer": "How many people did not choose soccer?",
+  "two-steps.not-soccer.why": "7 + 12 + 9 = 28; or all 46 take away 18",
+  "two-steps.two-pairs": "How many more chose soccer or tennis than chess or swimming?",
+  "two-steps.two-pairs.why": "18 + 7 = 25 and 12 + 9 = 21; 25 − 21 = 4",
+  "two-steps.trees": "How many more were planted in April than in March?",
+  "two-steps.trees.why": "45 − 30 = 15; May is not needed",
+  "two-steps.days": "How many days does the table cover?",
+  "two-steps.days.why": "11 + 13 + 6 = 30",
+  "two-steps.ten-more": "How many more votes has red now?",
+  "two-steps.ten-more.why": "green has 4 + 10 = 14 now; 16 − 14 = 2",
+  "two-steps.goal": "How many pages are left?",
+  "two-steps.goal.why": "20 + 35 + 15 = 70; 100 − 70 = 30",
+  "two-steps.plums": "How many plums are there?",
+  "two-steps.plums.why": "plums are 4 more than the 9 apples: 9 + 4 = 13; here more does mean add",
+  "two-steps.balls": "How many times as many balls as kites are there?",
+  "two-steps.balls.why": "3 × 7 = 21; how many times is not how many more",
+  "two-steps.goals": "What is the difference between the most and the fewest?",
+  "two-steps.goals.why": "17 − 9 = 8",
+  "two-steps.halves": "How many ride bicycles now?",
+  "two-steps.halves.why": "half of 12 is 6; 8 + 6 = 14"
+ }
+}

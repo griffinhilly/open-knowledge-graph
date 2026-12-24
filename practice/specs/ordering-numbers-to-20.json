@@ -1,0 +1,343 @@
+{
+ "topic": "ordering-numbers-to-20",
+ "understand": {
+  "left": "one way that always works: find the smallest, lay it down, then find the smallest of what is left",
+  "all": "a new number has to fit both neighbors: more than the one before it, less than the one after it",
+  "both": "the same row read from the other end is greatest to least",
+  "ten": "any number from 10 to 20 is more than any one-digit number, whatever its first digit"
+ },
+ "can": {
+  "sort": {
+   "claim": "produce",
+   "does": "puts four loose numbers in order, least first"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds the place of a late number in a row that is already in order"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "finds the one card that spoils the order and moves it"
+  },
+  "boss": {
+   "claim": "transfer",
+   "does": "gives the order greatest first, in words, and turns it round"
+  },
+  "down": {
+   "claim": "recognize",
+   "does": "finds the number missing from a row that counts down"
+  }
+ },
+ "errors": {
+  "skips-the-gap": {
+   "looks": "picks the number that would come after the end of the row",
+   "suggests": "may be going on from the end, and not looking at the gap",
+   "next": "read the row aloud together, clap once for the gap"
+  },
+  "repeats-a-neighbor": {
+   "looks": "picks a number that is already in the row, beside the gap",
+   "suggests": "may be reading the row and not yet saying what is missing",
+   "next": "put a finger on the number before the gap and say what comes then"
+  },
+  "far-off": {
+   "looks": "picks the number that would stand before the start of the row",
+   "suggests": "may be guessing, or going the wrong way along the row",
+   "next": "a shorter row on paper, three numbers and one gap"
+  }
+ },
+ "tasks": [
+  {
+   "id": "smallest-one-left",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "14, 6, 19 and 10",
+      "ord": "6, 10, 14, 19",
+      "slip": "puts 10 before 6"
+     },
+     {
+      "mix": "12, 5, 20 and 9",
+      "ord": "5, 9, 12, 20",
+      "slip": "puts 12 before 5"
+     },
+     {
+      "mix": "16, 2, 13 and 7",
+      "ord": "2, 7, 13, 16",
+      "slip": "puts 13 before 2"
+     },
+     {
+      "mix": "18, 11, 4 and 15",
+      "ord": "4, 11, 15, 18",
+      "slip": "puts 11 before 4"
+     }
+    ]
+   },
+   "materials": "four number cards, a line under each number to show which way up: {mix}",
+   "setup": "cards mixed in front of child | a free strip of floor or table for the row",
+   "ask": "say: least first, greatest last | ask: which is the smallest one here? how do you know? | child lays it at the start of the row | then: which is the smallest one left? | go on until none is left | answer: {ord}",
+   "watch": [
+    {
+     "see": "finds the smallest one left each time, says why",
+     "means": "may have a way that works for any set",
+     "next": "five cards, and you say nothing"
+    },
+    {
+     "see": "{slip}",
+     "means": "may go by the first digit",
+     "next": "ask: which of these two have we passed by the time we get to ten?"
+    },
+    {
+     "see": "starts with the greatest and works down",
+     "means": "the same order from the other end",
+     "next": "say: that works too; now read it to me least first"
+    },
+    {
+     "see": "puts the cards in order two by two, but the row goes down between one pair and the next",
+     "means": "may look at two cards only",
+     "next": "read the row together from the start: does it go up at every step?"
+    },
+    {
+     "see": "counts from one and takes a card when its number comes",
+     "means": "a sure way",
+     "next": "ask: which one could you have placed without counting?"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-comes-late",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "3, 8, 12, 17",
+      "late": "10",
+      "place": "between 8 and 12"
+     },
+     {
+      "line": "5, 9, 14, 18",
+      "late": "16",
+      "place": "between 14 and 18"
+     },
+     {
+      "line": "4, 7, 11, 19",
+      "late": "2",
+      "place": "at the start, before 4"
+     },
+     {
+      "line": "6, 10, 13, 15",
+      "late": "20",
+      "place": "at the end, after 15"
+     },
+     {
+      "line": "2, 9, 11, 16",
+      "late": "12",
+      "place": "between 11 and 16"
+     }
+    ]
+   },
+   "materials": "five number cards, a line under each number to show which way up: {line}, and {late}",
+   "setup": "lay these in a row with small spaces between, least at child's left: {line} | keep {late} in your hand",
+   "ask": "say: these are in order, and one comes late | show {late} | ask: where does it go? what tells you so? | child makes room and puts it in | then: name another number that could stand in the same place | answer: {place}",
+   "watch": [
+    {
+     "see": "puts it right and names what is on both sides, or that nothing is on one side",
+     "means": "may check a number against its neighbors",
+     "next": "two late cards at once"
+    },
+    {
+     "see": "puts it beside a number that is close, on the wrong side",
+     "means": "may know about where, not which side",
+     "next": "ask: is {late} more or less than this one? so on which side?"
+    },
+    {
+     "see": "lays it at the end without looking",
+     "means": "the end is the easy place; for some sets it happens to be right",
+     "next": "read the row aloud with it in: does it go up at every step?"
+    },
+    {
+     "see": "takes the whole row up and starts again",
+     "means": "works, but the order was already there",
+     "next": "say: leave these where they are; walk your card along the row"
+    },
+    {
+     "see": "cannot name another number for that place",
+     "means": "a harder question",
+     "next": "take {late} out, point to its place | ask: what must a number here be more than, or less than?"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-card-that-spoils-it",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shown": "3, 15, 6, 9, 18",
+      "bad": "15",
+      "to": "between 9 and 18"
+     },
+     {
+      "shown": "7, 10, 14, 5, 20",
+      "bad": "5",
+      "to": "to the start, before 7"
+     },
+     {
+      "shown": "2, 17, 8, 11, 13",
+      "bad": "17",
+      "to": "to the end, after 13"
+     },
+     {
+      "shown": "6, 9, 4, 12, 16",
+      "bad": "4",
+      "to": "to the start, before 6"
+     },
+     {
+      "shown": "1, 5, 18, 10, 14",
+      "bad": "18",
+      "to": "to the end, after 14"
+     }
+    ]
+   },
+   "materials": "five number cards, a line under each number to show which way up: {shown}",
+   "setup": "before child looks, lay them just so, from child's left to right: {shown}",
+   "ask": "say: Toy wanted least to greatest; one card is in the wrong place, the other four are fine | ask: which one? where should it go? you may move only one card | then: how did you find it? | answer: move {bad} {to}",
+   "watch": [
+    {
+     "see": "moves {bad} to its place, checks the row",
+     "means": "may look at the whole row, not only at two cards",
+     "next": "child sets up a row like this for you"
+    },
+    {
+     "see": "stops where the row goes down, but blames the card beside {bad}",
+     "means": "has found the spot; two cards meet there",
+     "next": "say: take that one out and read what is left; does it go up now?"
+    },
+    {
+     "see": "moves {bad}, but not to its place",
+     "means": "knows that it does not belong; finding its place is one more step",
+     "next": "walk the card along the row, stop where the card before it is smaller and the card after it is bigger; at an end only one side counts"
+    },
+    {
+     "see": "moves many cards",
+     "means": "ends in order, which is good",
+     "next": "lay it again: can it be done with one move?"
+    },
+    {
+     "see": "says that the row is fine",
+     "means": "may check only the first and the last",
+     "next": "read it aloud together, voice up when the number goes up"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "greatest-first-by-phone",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "13, 4, 18 and 9",
+      "ord": "18, 13, 9, 4",
+      "up": "4, 9, 13, 18"
+     },
+     {
+      "mix": "20, 11, 6 and 15",
+      "ord": "20, 15, 11, 6",
+      "up": "6, 11, 15, 20"
+     },
+     {
+      "mix": "7, 16, 10 and 3",
+      "ord": "16, 10, 7, 3",
+      "up": "3, 7, 10, 16"
+     },
+     {
+      "mix": "14, 19, 8 and 12",
+      "ord": "19, 14, 12, 8",
+      "up": "8, 12, 14, 19"
+     }
+    ]
+   },
+   "materials": "the numbers {mix} on four cards for you and written once more, mixed, on one sheet for child; a line under each number to show which way up",
+   "setup": "sit back to back | child has the sheet, you have the cards",
+   "ask": "say: we are on the phone; I want them greatest first; tell me which card to put down first, and then which | adult lays just what is said, left to right, and does not help | turn round and look together | then: now I need least first; what is the quickest way? | answer: {ord}; least first is the same row read from the other end: {up}",
+   "watch": [
+    {
+     "see": "calls them greatest first, then reads the row backward",
+     "means": "may know that one row holds both orders",
+     "next": "five numbers"
+    },
+    {
+     "see": "calls them least first",
+     "means": "a true order, but not the one that was asked for; the words may be the hard part",
+     "next": "say: greatest means the most; which is the most here?"
+    },
+    {
+     "see": "calls them as they stand on the sheet",
+     "means": "may be reading, not ordering",
+     "next": "ask before each one: is any other number greater?"
+    },
+    {
+     "see": "leaves one out or calls one twice",
+     "means": "keeping track is hard without cards",
+     "next": "cross out each number once it is called"
+    },
+    {
+     "see": "starts again from nothing for least first",
+     "means": "works, and is a longer way",
+     "next": "ask: what do you see if you read my row from the other end?"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "gap-counting-down",
+   "can": "down",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "gapNumber",
+   "params": {
+    "step": 1,
+    "min": 1,
+    "max": 20,
+    "back": true
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "counting rows and next-door numbers": "ordering-numbers-to-20-kindergarten",
+  "comparing in words, numbers between two others, equal numbers": "comparing-and-ordering-numbers-to-20",
+  "numbers past 20": "ordering-two-digit-numbers",
+  "placing cards at their spot on a line from 0 to 20": "ordering-numbers-1-to-20, a later topic that says nearly the same as this one",
+  "a screen game that puts loose numbers in order": "no such game yet"
+ }
+}

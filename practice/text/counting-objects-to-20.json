@@ -1,0 +1,153 @@
+{
+ "title": "Counting things up to 20",
+ "intro": "Your child is learning to give each object one number word, without missing or repeating any, and that the last word says how many there are. The total stays the same whatever order they count in and however the things are laid out.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have skipped an object.",
+   "next": "Have them move each object aside as they count it."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have counted an object twice or skipped a number word.",
+   "next": "Line the objects up and start at one end."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or may not yet be matching each word to an object.",
+   "next": "Use a smaller set and touch each object."
+  },
+  "gave-all": {
+   "means": "Your child may not yet stop at the number asked for.",
+   "next": "Count aloud together and stop at that number."
+  },
+  "small-number-loose": {
+   "means": "This small number may not be exact for your child yet.",
+   "next": "Show one, then two, of the same thing and name each group."
+  },
+  "off-by-one": {
+   "means": "Your child may have lost track while counting out.",
+   "next": "Count the finished set again together."
+  },
+  "gave-a-handful": {
+   "means": "The number may not have an exact meaning for your child yet.",
+   "next": "Go down to a smaller number."
+  }
+ },
+ "tasks": {
+  "count-to-5": {
+   "title": "Count up to 5",
+   "about": "This checks whether your child can count up to 5 dots and then pick the group with that many after the dots are covered."
+  },
+  "count-6-to-10": {
+   "title": "Count 6 to 10",
+   "about": "Here there are 6 to 10 dots. After they are covered, can your child pick the number they hear?"
+  },
+  "count-11-to-20": {
+   "title": "Count 11 to 20",
+   "about": "Here 11 to 20 dots are set in rows or a ring. Your child counts them, they are covered, and your child picks the number they hear."
+  },
+  "give-screen": {
+   "title": "Put some in",
+   "about": "Can your child take the number asked for from a bigger pile and stop there?"
+  },
+  "give-real": {
+   "title": "Feed the bowl",
+   "materials": "About 12 {things}, a bowl and a soft toy.",
+   "setup": "Make a pile of {things} in front of your child. Set the bowl beside the toy.",
+   "say": "\"Put {n} {things} in the bowl for the toy.\" When your child finishes, ask, \"Is that {n}?\" Then ask, \"How could we check?\"",
+   "watch": [
+    {
+     "see": "Counts them out and stops at {n}.",
+     "means": "Your child may be secure with this number. One try cannot show it.",
+     "next": "Try the same number another day, then one more."
+    },
+    {
+     "see": "Grabs a handful.",
+     "means": "The number {n} may not have an exact meaning yet.",
+     "next": "Ask for one fewer. Show a group of that size and name the number."
+    },
+    {
+     "see": "Counts past {n}.",
+     "means": "Your child knows the number words and does not yet stop.",
+     "next": "Whisper \"{n}\" together, count up to it and stop."
+    },
+    {
+     "see": "Puts out {n} but cannot say whether it is {n}.",
+     "means": "The last word counted may not be linked to the set yet.",
+     "next": "Count the set, cover it with a cloth and ask how many."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "same-after-moving": {
+   "title": "Move them around",
+   "materials": "You need {n} {things}.",
+   "setup": "Have your child count {n} {things}. While they watch, move the {things} into {shape}.",
+   "say": "\"How many {things} are there altogether now?\" After the answer, right or wrong, ask, \"How do you know?\"",
+   "watch": [
+    {
+     "see": "Says {n} at once.",
+     "means": "Your child may know that moving things does not change how many there are.",
+     "next": "Add one while your child watches and ask again."
+    },
+    {
+     "see": "Counts again and gets {n}.",
+     "means": "Your child is still finding this out, which is normal.",
+     "next": "Move them again and ask for a guess before counting."
+    },
+    {
+     "see": "Says a different number.",
+     "means": "The new layout may change the amount for your child, or it may be a counting slip.",
+     "next": "Use fewer things. Move them back to the first layout and compare."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "count-other-way": {
+   "title": "Start at the other end",
+   "materials": "You need {n} {things}.",
+   "setup": "Set the {things} in a row. Have your child count them from one end.",
+   "say": "\"What if you start at the other end? How many will there be?\" Then, \"Count and see.\"",
+   "watch": [
+    {
+     "see": "Says {n} before counting.",
+     "means": "Your child may know that order does not change the total.",
+     "next": "Start in the middle and ask again."
+    },
+    {
+     "see": "Has to count to find out.",
+     "means": "Your child is still finding this out, which is normal.",
+     "next": "Try with four things."
+    },
+    {
+     "see": "Expects a different number.",
+     "means": "To your child, the order may matter.",
+     "next": "Count both ways together and compare."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "messy-count": {
+   "title": "Count the jumble",
+   "materials": "You need {n} {things}.",
+   "setup": "Scatter the {things} on {place}. Keep them out of rows.",
+   "say": "\"Count all the {things}. Say the numbers out loud.\" Keep your hands back and do not point.",
+   "watch": [
+    {
+     "see": "Moves or lines up the ones already counted.",
+     "means": "Your child has a plan for keeping track.",
+     "next": "Try more than {n}, or things that cannot be moved."
+    },
+    {
+     "see": "Counts one twice or misses one.",
+     "means": "Your child may be losing track.",
+     "next": "Show how to slide each one aside, then try again."
+    },
+    {
+     "see": "Waves a finger while saying numbers.",
+     "means": "The words may not be matched to the things yet.",
+     "next": "Use three things only and touch each one."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  }
+ }
+}

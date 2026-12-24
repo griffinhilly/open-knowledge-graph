@@ -1,0 +1,547 @@
+{
+ "topic": "pattern-organization-through-repetition",
+ "understand": {
+  "motif": "the piece that comes back is the motif",
+  "two": "regular: same piece, same gap, so you can foretell it; irregular: the same kind of piece with changes; both count as pattern in art, though some people use the word only for the regular kind",
+  "order": "repeating in rows and groups puts many things in order: easier to count, to find and to see what is missing",
+  "words": "one break in a regular pattern is easy to see"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells regular, irregular and no repeat apart"
+  },
+  "unit": {
+   "claim": "explain",
+   "does": "finds the motif and foretells what comes"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "makes a regular and an irregular pattern from one motif"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "puts things in order by a pattern and shows that it helps"
+  }
+ },
+ "errors": {
+  "misses-the-changes": {
+   "looks": "says exact though something changes",
+   "suggests": "may see only what comes back",
+   "next": "compare the first one and the third one, side by side"
+  },
+  "misses-what-comes-back": {
+   "looks": "says nothing comes back",
+   "suggests": "may need an exact copy to call it a repeat",
+   "next": "ask: what kind of thing do you see again and again?"
+  },
+  "sees-a-repeat-everywhere": {
+   "looks": "sees a repeat where there is none",
+   "suggests": "may take side by side for a pattern",
+   "next": "ask: which one comes back?"
+  },
+  "cuts-the-piece-short": {
+   "looks": "takes too small a piece",
+   "suggests": "may stop at the first change",
+   "next": "lay copies of your piece side by side: do you get the whole row?"
+  },
+  "takes-too-much": {
+   "looks": "takes a piece that is too long or wrong",
+   "suggests": "may not have found where it begins again",
+   "next": "find the first thing again, then the one after it"
+  },
+  "repeats-the-last-one": {
+   "looks": "goes on with the last thing",
+   "suggests": "may look only at the end of the row",
+   "next": "say the row aloud from the beginning"
+  },
+  "looks-for-a-change": {
+   "looks": "says something changes though it comes back exactly",
+   "suggests": "may take two different things in the piece for a change, or may have guessed",
+   "next": "find the whole piece, then compare it with the next one: what is different?"
+  }
+ },
+ "lines": {
+  "rule": "does something come back here? is it exactly the same each time?",
+  "rule.exact": "the same piece comes back with the same gap; you could tell someone on the phone how to go on",
+  "rule.loose": "one kind of piece comes back, but its size, color, turn or gap changes",
+  "rule.none": "nothing comes back; each thing is there only once",
+  "motif.lls": "what is the smallest piece that makes the whole row?",
+  "motif.lls.why": "lay leaf, leaf, star three times and you have the row",
+  "motif.sm": "what is the smallest piece that makes the whole row?",
+  "motif.sm.why": "lay sun, moon four times and you have the row",
+  "motif.ffb": "what is the smallest piece that makes the whole row?",
+  "motif.ffb.why": "it begins again only after both boats",
+  "motif.next1": "what comes next?",
+  "motif.next1.why": "the piece is dot, dash, dash; one dash is still missing",
+  "motif.next2": "what comes next?",
+  "motif.next2.why": "the piece red, blue, blue is complete; so it begins again",
+  "motif.next3": "what comes next?",
+  "motif.next3.why": "the piece is ring, ring, cross; the cross is still missing",
+  "motif.wrong": "a crab has been left out once. which place should have the crab?",
+  "motif.wrong.why": "count: every second place has a crab: 2, 4, 6, 8; in place 6 there is a shell",
+  "motif.ten": "what is in place 10?",
+  "motif.ten.why": "every even place has down, and 10 is even",
+  "motif.square": "which color are you on?",
+  "motif.square.why": "each step changes the color; two steps bring you back to black",
+  "motif.three": "how many things are in the smallest piece?",
+  "motif.three.why": "after plum, pear, fig it begins again"
+ },
+ "tasks": [
+  {
+   "id": "exact-loose-or-none",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "rule",
+    "groups": {
+     "exact": "It comes back exactly",
+     "loose": "It comes back with changes",
+     "none": "Nothing comes back"
+    },
+    "items": [
+     {
+      "t": "Black square, white square, on and on",
+      "g": "exact",
+      "e": {
+       "loose": "looks-for-a-change",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "Wallpaper with one rose every hand's width",
+      "g": "exact",
+      "e": {
+       "loose": "looks-for-a-change",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "A fence of equal boards with equal gaps",
+      "g": "exact",
+      "e": {
+       "loose": "looks-for-a-change",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "Bathroom tiles, all alike, in straight rows",
+      "g": "exact",
+      "e": {
+       "loose": "looks-for-a-change",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "A ribbon: star, moon, star, moon to the end",
+      "g": "exact",
+      "e": {
+       "loose": "looks-for-a-change",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "A stamp pressed down every two inches",
+      "g": "exact",
+      "e": {
+       "loose": "looks-for-a-change",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "The hollows of an egg box",
+      "g": "exact",
+      "e": {
+       "loose": "looks-for-a-change",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "Waves on the sea, high ones and low ones",
+      "g": "loose",
+      "e": {
+       "exact": "misses-the-changes",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "A meadow full of daisies, here close, there far apart",
+      "g": "loose",
+      "e": {
+       "exact": "misses-the-changes",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "Stripes of one blue, some wide, some thin",
+      "g": "loose",
+      "e": {
+       "exact": "misses-the-changes",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "A stone wall with stones of all sizes",
+      "g": "loose",
+      "e": {
+       "exact": "misses-the-changes",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "One leaf stamp, turned another way each time",
+      "g": "loose",
+      "e": {
+       "exact": "misses-the-changes",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "Raindrops on a window pane",
+      "g": "loose",
+      "e": {
+       "exact": "misses-the-changes",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "The spots of a leopard",
+      "g": "loose",
+      "e": {
+       "exact": "misses-the-changes",
+       "none": "misses-what-comes-back"
+      }
+     },
+     {
+      "t": "A cat, a kettle and a cloud",
+      "g": "none",
+      "e": {
+       "exact": "sees-a-repeat-everywhere",
+       "loose": "sees-a-repeat-everywhere"
+      }
+     },
+     {
+      "t": "One big tree on an empty hill",
+      "g": "none",
+      "e": {
+       "exact": "sees-a-repeat-everywhere",
+       "loose": "sees-a-repeat-everywhere"
+      }
+     },
+     {
+      "t": "A portrait of one old man",
+      "g": "none",
+      "e": {
+       "exact": "sees-a-repeat-everywhere",
+       "loose": "sees-a-repeat-everywhere"
+      }
+     },
+     {
+      "t": "A table with one plate, one cup, one spoon",
+      "g": "none",
+      "e": {
+       "exact": "sees-a-repeat-everywhere",
+       "loose": "sees-a-repeat-everywhere"
+      }
+     },
+     {
+      "t": "A key, a feather, a sock and a pear",
+      "g": "none",
+      "e": {
+       "exact": "sees-a-repeat-everywhere",
+       "loose": "sees-a-repeat-everywhere"
+      }
+     },
+     {
+      "t": "One ship on a calm sea",
+      "g": "none",
+      "e": {
+       "exact": "sees-a-repeat-everywhere",
+       "loose": "sees-a-repeat-everywhere"
+      }
+     },
+     {
+      "t": "A map with one lake, one road and one town",
+      "g": "none",
+      "e": {
+       "exact": "sees-a-repeat-everywhere",
+       "loose": "sees-a-repeat-everywhere"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-motif",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "motif",
+    "items": [
+     {
+      "id": "lls",
+      "show": "leaf, leaf, star, leaf, leaf, star, leaf, leaf, star",
+      "a": "leaf, leaf, star",
+      "no": {
+       "leaf, star": "cuts-the-piece-short",
+       "leaf, leaf, star, leaf": "takes-too-much"
+      }
+     },
+     {
+      "id": "sm",
+      "show": "sun, moon, sun, moon, sun, moon, sun, moon",
+      "a": "sun, moon",
+      "no": {
+       "sun": "cuts-the-piece-short",
+       "sun, moon, sun": "takes-too-much"
+      }
+     },
+     {
+      "id": "ffb",
+      "show": "fish, fish, boat, boat, fish, fish, boat, boat",
+      "a": "fish, fish, boat, boat",
+      "no": {
+       "fish, boat": "cuts-the-piece-short",
+       "fish, fish, boat": "cuts-the-piece-short"
+      }
+     },
+     {
+      "id": "next1",
+      "show": "dot, dash, dash, dot, dash, dash, dot, dash",
+      "a": "dash",
+      "no": {
+       "dot": "cuts-the-piece-short",
+       "star": "takes-too-much"
+      }
+     },
+     {
+      "id": "next2",
+      "show": "red, blue, blue, red, blue, blue, red, blue, blue",
+      "a": "red",
+      "no": {
+       "blue": "repeats-the-last-one",
+       "green": "takes-too-much"
+      }
+     },
+     {
+      "id": "next3",
+      "show": "ring, ring, cross, ring, ring, cross, ring, ring",
+      "a": "cross",
+      "no": {
+       "ring": "repeats-the-last-one",
+       "square": "takes-too-much"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "shell, crab, shell, crab, shell, shell, shell, crab",
+      "a": "The sixth",
+      "no": {
+       "The fifth": "takes-too-much",
+       "The eighth": "repeats-the-last-one"
+      }
+     },
+     {
+      "id": "ten",
+      "show": "up, down, up, down, and so on, always in turn",
+      "a": "down",
+      "no": {
+       "up": "repeats-the-last-one",
+       "neither": "takes-too-much"
+      }
+     },
+     {
+      "id": "square",
+      "show": "A checkerboard. You stand on a black square and go one step sideways, then one step forward.",
+      "a": "Black",
+      "no": {
+       "White": "cuts-the-piece-short",
+       "It may be either": "takes-too-much"
+      }
+     },
+     {
+      "id": "three",
+      "show": "plum, pear, fig, plum, pear, fig, plum, pear, fig",
+      "a": "3",
+      "no": {
+       "2": "cuts-the-piece-short",
+       "9": "takes-too-much"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "strict-and-then-loose",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "motif": "a leaf cut from cardboard, to trace",
+      "change": "its size"
+     },
+     {
+      "motif": "a cork or a big bottle cap, as a stamp",
+      "change": "the gap"
+     },
+     {
+      "motif": "a simple fish cut from cardboard, to trace",
+      "change": "the way it is turned"
+     }
+    ]
+   },
+   "materials": "{motif} | two sheets | washable paint or a pencil | a ruler",
+   "setup": "use the same piece on both sheets",
+   "ask": "first sheet: by a strict rule, same gap, same way up, in straight rows | second sheet: the same piece again and again, but {change} is different each time | hang both up | ask somebody: on which sheet could you tell what comes next? | cover one spot on each with a hand: can they say what is under it? | ask your child: which was harder to make? where would you use each one? | any answer is right",
+   "watch": [
+    {
+     "see": "the second sheet still looks like one family",
+     "means": "the same piece holds it together",
+     "next": "ask: what else could change before it falls apart?"
+    },
+    {
+     "see": "the gaps on the first sheet slip",
+     "means": "the hand gets tired",
+     "next": "draw light lines with the ruler first"
+    },
+    {
+     "see": "says that the second is not a pattern",
+     "means": "some people use the word that way",
+     "next": "say: call it a loose repeat; what still comes back?"
+    },
+    {
+     "see": "cover test works on both",
+     "means": "the loose one was nearly strict",
+     "next": "make the changes bigger"
+    }
+   ],
+   "safety": "washable, child-safe paint with the AP seal and no warning on the label, not for eating | brush never in the mouth | no food or drink on the table | wash hands after | scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "heap-or-rows",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "18",
+      "rows": "three rows of six"
+     },
+     {
+      "n": "20",
+      "rows": "four rows of five"
+     },
+     {
+      "n": "24",
+      "rows": "four rows of six"
+     }
+    ]
+   },
+   "materials": "{n} buttons, pasta pieces or bits of paper | a cloth to cover them",
+   "setup": "the viewer looks away; spread the {n} in a loose heap",
+   "ask": "uncover the heap for as long as one breath: how many? write down the guess | then your child lays the same {n} in {rows} and does the same with the viewer | do not say that it is the same number | ask: which guess was closer? why? | then take one away from the heap, and one from the middle of the rows: where is it noticed? | ask: where at home are things in rows for that reason? (egg box, calendar, drawers)",
+   "watch": [
+    {
+     "see": "says that rows let you count by groups",
+     "means": "sees what order is good for",
+     "next": "ask: which other way of laying them would help?"
+    },
+    {
+     "see": "the guess for the heap was closer",
+     "means": "luck, or a good eye",
+     "next": "ask two more people"
+    },
+    {
+     "see": "the viewer knows the number by now",
+     "means": "the trick is out",
+     "next": "change the number secretly by one or two"
+    },
+    {
+     "see": "lays rows of different lengths",
+     "means": "not a regular pattern yet",
+     "next": "ask: could you count them fast now?"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them back in"
+  },
+  {
+   "id": "tell-the-rule-by-phone",
+   "can": "unit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a striped or checked piece of clothing"
+     },
+     {
+      "thing": "a floor of tiles or a wall of bricks"
+     },
+     {
+      "thing": "a border your child draws first: at least three things in the piece"
+     }
+    ]
+   },
+   "materials": "{thing} | paper and a pencil for each of you",
+   "setup": "sit back to back; only your child sees {thing}",
+   "ask": "your child tells you in words how to draw a part of it: which piece, which gap, which way up, how the next row begins | you draw exactly what you hear | compare | ask: which word was missing? | tell it again, shorter this time: can one sentence do it? | ask: could you tell a heap of leaves in one sentence too? why not?",
+   "watch": [
+    {
+     "see": "names the piece first and then the rule",
+     "means": "thinks in motif and rule",
+     "next": "ask: how many words did you save?"
+    },
+    {
+     "see": "tells one thing after the other to the end",
+     "means": "has not used the repeat yet",
+     "next": "ask: when does it begin again?"
+    },
+    {
+     "see": "the second row goes wrong",
+     "means": "the start of the row was not told",
+     "next": "ask: does it begin under the first one, or half a step over?"
+    },
+    {
+     "see": "the drawing fits",
+     "means": "the rule was complete",
+     "next": "swap: now you tell"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "slide, turn and flip": "pattern-and-repetition",
+  "one break stands out": "pattern-and-repetition has the card break-it-once",
+  "which kind is more beautiful": "an opinion"
+ },
+ "sources": [
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://en.wikipedia.org/wiki/Islamic_geometric_patterns"
+ ]
+}

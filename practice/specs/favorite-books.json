@@ -1,0 +1,301 @@
+{
+ "topic": "favorite-books",
+ "understand": {
+  "again": "wanting the same story again is fine at any age",
+  "know-it": "hearing it again can help you know its words and what comes",
+  "many": "you can have one favorite, many or none yet",
+  "change": "favorites can change | your favorite can differ from mine",
+  "told": "a story someone tells can be a favorite too"
+ },
+ "can": {
+  "join": {
+   "claim": "produce",
+   "does": "says the repeating line of a story heard before"
+  },
+  "catch": {
+   "claim": "explain",
+   "does": "notices when a well-known story is told wrong and puts it right"
+  },
+  "recommend": {
+   "claim": "explain",
+   "does": "tells someone what a book is about so they can decide to hear it"
+  },
+  "match": {
+   "claim": "transfer",
+   "does": "chooses a book for a purpose or a person"
+  },
+  "show": {
+   "claim": "produce",
+   "does": "shows a part they like, if they want to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "tell-it-again",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A pea rolled off a plate. \"No soup for me!\" it said. It rolled past the cat, and the cat put out a paw. \"No soup for me!\"",
+      "line": "No soup for me!"
+     },
+     {
+      "story": "A big gray goose sat down in the barn door. The cow mooed at her. The farmer called her. The goose said, \"I was here first.\"",
+      "line": "I was here first."
+     },
+     {
+      "story": "A little snail set off to see the moon. \"Slow and slow and on I go.\" He climbed a hill. The moon was still far off. \"Slow and slow and on I go.\"",
+      "line": "Slow and slow and on I go."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell the same short story on three days: {story}",
+   "ask": "day one: just tell it | day two: tell it again | day three: stop before the last line and wait | the line: {line}",
+   "watch": [
+    {
+     "see": "says the line, or most of it",
+     "means": "the story may be becoming one they know",
+     "next": "let child tell the whole story"
+    },
+    {
+     "see": "does it with body or face",
+     "means": "joining in without words",
+     "next": "do it together; say the line as you move"
+    },
+    {
+     "see": "changes the line",
+     "means": "may be playing with it",
+     "next": "use the new line next time"
+    },
+    {
+     "see": "waits for you",
+     "means": "three times may be too few, or listening is nicer",
+     "next": "you say it; try again after a few more tellings"
+    },
+    {
+     "see": "does not want this story",
+     "means": "not a favorite, and that is fine",
+     "next": "choose another one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "that-is-not-it",
+   "can": "catch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "change": [
+      "the name of someone in the story",
+      "what someone eats, finds or wears",
+      "a line that comes again and again",
+      "what an animal says"
+     ]
+    }
+   },
+   "materials": "a book or told story child knows very well",
+   "setup": "read as usual | in one place, change {change} | keep a straight face, read on",
+   "ask": "wait for child to notice | if not, stop: hmm, was that right? how does it go? | right = the way it goes in the book",
+   "watch": [
+    {
+     "see": "stops you and says the right words",
+     "means": "may know the story very well",
+     "next": "child reads it wrong for you to catch"
+    },
+    {
+     "see": "laughs or looks up, says nothing",
+     "means": "may have noticed",
+     "next": "ask: how does it go?"
+    },
+    {
+     "see": "does not notice",
+     "means": "may be listening to the voice or looking at the picture",
+     "next": "make a change nobody could miss, such as a teapot in place of the main character"
+    },
+    {
+     "see": "is cross about it",
+     "means": "the right words matter to them",
+     "next": "say sorry, read it the real way; skip this game"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tell-a-friend",
+   "can": "recommend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "listener": [
+      "a soft toy",
+      "someone in the family",
+      "a friend on the phone"
+     ]
+    }
+   },
+   "materials": "a book child likes, closed | {listener}",
+   "setup": "the listener is {listener}, who has not heard this book",
+   "ask": "ask child to say what it is about, so {listener} can choose if they want to hear it | then: what is a good bit? | keep the ending secret if child can",
+   "watch": [
+    {
+     "see": "says who or what it is about, and a good bit",
+     "means": "may be able to pick out what matters",
+     "next": "ask: who else would like it? why them?"
+    },
+    {
+     "see": "says only \"it is good\"",
+     "means": "a real opinion | the listener needs more",
+     "next": "{listener} asks: who is in it?"
+    },
+    {
+     "see": "tells the whole story",
+     "means": "knows it well | choosing a part is harder",
+     "next": "ask for only the start"
+    },
+    {
+     "see": "shows the pictures instead",
+     "means": "the book does the telling",
+     "next": "ask about one picture: what is happening?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-book-for",
+   "can": "match",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "need": [
+      "for a day when we want to laugh",
+      "for a slow, sleepy time",
+      "for finding out about something real",
+      "for a person who is feeling sick",
+      "for someone who has only a minute"
+     ]
+    }
+   },
+   "materials": "about five books child knows, from home or the library | a told story can count",
+   "setup": "spread them out so every cover shows",
+   "ask": "ask: which one is good {need}? | then: what makes it good for that? | any choice is fine; listen for the reason",
+   "watch": [
+    {
+     "see": "picks one and tells about something in it",
+     "means": "matching what is in a book to a need",
+     "next": "ask for one for the opposite"
+    },
+    {
+     "see": "picks the usual favorite every time",
+     "means": "it may be good for everything",
+     "next": "read it; ask again another day"
+    },
+    {
+     "see": "picks by the cover",
+     "means": "covers are made for that",
+     "next": "look inside together and see if it fits"
+    },
+    {
+     "see": "says \"none of them\"",
+     "means": "may know what is missing",
+     "next": "talk about what to look for at the library"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "show-me-the-bit",
+   "can": "show",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bit": "a page you like",
+      "then": "read that page together",
+      "found": "read it the way your child likes it",
+      "none": "your child may like all of it, or tastes may have changed",
+      "try": "ask if your child wants the whole book or another one"
+     },
+     {
+      "bit": "a page that is funny",
+      "then": "read that page together",
+      "found": "read it the way your child likes it",
+      "none": "this book may not be a funny one",
+      "try": "ask for a page your child likes"
+     },
+     {
+      "bit": "a page you like to look at for a long time",
+      "then": "look at that page together",
+      "found": "look for as long as your child likes",
+      "none": "your child may like to keep the story moving",
+      "try": "turn the pages together and stop where your child stops"
+     },
+     {
+      "bit": "a page you would skip",
+      "then": "look at it or pass over it, as your child likes",
+      "found": "skip that page next time, if your child wants to",
+      "none": "your child may want every page",
+      "try": "read the whole book"
+     }
+    ]
+   },
+   "materials": "any book child asks for often",
+   "setup": "hand child the book | adult goes first and shows own choice of {bit}",
+   "ask": "say: show me {bit} | no reason needed | then {then}",
+   "watch": [
+    {
+     "see": "goes to a page",
+     "means": "may know where things are in the book",
+     "next": "{found}"
+    },
+    {
+     "see": "looks and looks",
+     "means": "looking may be the pleasure",
+     "next": "sit and look too"
+    },
+    {
+     "see": "wants the whole book from the start",
+     "means": "the whole of it is the good part",
+     "next": "read it"
+    },
+    {
+     "see": "says there is none",
+     "means": "{none}",
+     "next": "{try}"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "liking cannot be marked, and the books differ in every home",
+  "why a book is a favorite, as a test": "taste is never judged; many children cannot say why",
+  "finding something new in a known book": "being-read-to covers it",
+  "picking a new book": "choosing-books covers it"
+ }
+}

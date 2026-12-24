@@ -1,0 +1,415 @@
+{
+ "topic": "2d-shapes-attributes-2nd",
+ "understand": {
+  "attributes": "sides, vertices and angles can be counted and tested",
+  "must-may": "some things must be true of a kind of shape; others only happen to be true of the one you see",
+  "many-groups": "one shape fits every group whose rule it meets",
+  "same-number": "a closed shape with straight sides has as many vertices as sides"
+ },
+ "can": {
+  "must": {
+   "claim": "recognize",
+   "does": "finds the shape that keeps the rule for a name, turned or special"
+  },
+  "clue": {
+   "claim": "recognize",
+   "does": "finds all shapes that fit a clue about sides or corners"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "joins a number of sides to the name"
+  },
+  "loops": {
+   "claim": "explain",
+   "does": "puts a shape where two rules meet"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "finds the rule somebody sorted by, and makes a rule"
+  }
+ },
+ "errors": {
+  "ignores-the-clue": {
+   "looks": "taps a shape that does not fit",
+   "suggests": "may go by the look",
+   "next": "say the clue aloud for each shape"
+  },
+  "missed-a-plain-one": {
+   "looks": "misses an ordinary one",
+   "suggests": "may have gone too fast",
+   "next": "look at each shape once more"
+  },
+  "usual-look-only": {
+   "looks": "goes by the usual picture: flat at the bottom, equal sides",
+   "suggests": "may think that the picture in the book is the rule",
+   "next": "draw an odd one that still keeps the rule"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a name that is close",
+   "suggests": "may mix up two names or two numbers",
+   "next": "count again on a drawing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing, or may not know the word yet",
+   "next": "read it again together, draw it, then choose"
+  },
+  "mixes-two-names": {
+   "looks": "taps another four-sided shape with a name of its own",
+   "suggests": "may mix up two names, or two rules",
+   "next": "say the rule aloud, check sides and corners one by one"
+  },
+  "goes-by-the-look": {
+   "looks": "taps a shape that only looks a little like it",
+   "suggests": "may go by the look",
+   "next": "hold a paper corner in its corners, compare its sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "tap-what-fits",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "shapeClue",
+   "params": {
+    "clues": [
+     "corners4",
+     "equal"
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "which-name-fits-the-count",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "sides",
+    "pairs": [
+     {
+      "q": "one vertex fewer than a square",
+      "a": "triangle",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "half as many sides as a hexagon",
+      "a": "triangle",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "the fewest sides a straight-sided shape can have",
+      "a": "triangle",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "three vertices and no more",
+      "a": "triangle",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "as many vertices as a rectangle",
+      "a": "quadrilateral",
+      "near": [
+       "triangle",
+       "pentagon"
+      ]
+     },
+     {
+      "q": "one side more than a triangle",
+      "a": "quadrilateral",
+      "near": [
+       "triangle",
+       "pentagon"
+      ]
+     },
+     {
+      "q": "one vertex fewer than a pentagon",
+      "a": "quadrilateral",
+      "near": [
+       "triangle",
+       "pentagon"
+      ]
+     },
+     {
+      "q": "any closed shape with four straight sides",
+      "a": "quadrilateral",
+      "near": [
+       "triangle",
+       "pentagon"
+      ]
+     },
+     {
+      "q": "one side more than a square",
+      "a": "pentagon",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "one vertex fewer than a hexagon",
+      "a": "pentagon",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "two sides more than a triangle",
+      "a": "pentagon",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "any closed shape with five straight sides",
+      "a": "pentagon",
+      "near": [
+       "quadrilateral",
+       "hexagon"
+      ]
+     },
+     {
+      "q": "twice as many sides as a triangle",
+      "a": "hexagon",
+      "near": [
+       "pentagon",
+       "triangle"
+      ]
+     },
+     {
+      "q": "two vertices more than a square",
+      "a": "hexagon",
+      "near": [
+       "pentagon",
+       "triangle"
+      ]
+     },
+     {
+      "q": "one side more than a pentagon",
+      "a": "hexagon",
+      "near": [
+       "pentagon",
+       "triangle"
+      ]
+     },
+     {
+      "q": "any closed shape with six straight sides",
+      "a": "hexagon",
+      "near": [
+       "pentagon",
+       "triangle"
+      ]
+     },
+     {
+      "q": "perfectly round",
+      "a": "circle",
+      "near": [
+       "hexagon",
+       "triangle"
+      ]
+     },
+     {
+      "q": "one curved line, no vertices",
+      "a": "circle",
+      "near": [
+       "hexagon",
+       "triangle"
+      ]
+     },
+     {
+      "q": "no straight side, the same width every way",
+      "a": "circle",
+      "near": [
+       "hexagon",
+       "triangle"
+      ]
+     },
+     {
+      "q": "you can draw it round a can",
+      "a": "circle",
+      "near": [
+       "hexagon",
+       "triangle"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "find-it-by-its-rule",
+   "can": "must",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "quadPick",
+   "params": {
+    "names": [
+     "rectangle",
+     "square"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-two-rules-meet",
+   "can": "loops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "4 vertices",
+      "b": "a right angle",
+      "both": "square, long rectangle",
+      "onlya": "the leaning shape",
+      "onlyb": "the triangle with a square corner",
+      "out": "the triangle with equal sides, the circle",
+      "more": "a rectangle with one end cut off at a slant"
+     },
+     {
+      "a": "all sides the same length",
+      "b": "4 vertices",
+      "both": "square, leaning shape",
+      "onlya": "the triangle with equal sides",
+      "onlyb": "the long rectangle",
+      "out": "the triangle with a square corner, the circle: it has no straight sides to compare",
+      "more": "another leaning shape with four equal sides, thinner or wider"
+     },
+     {
+      "a": "a right angle",
+      "b": "all sides the same length",
+      "both": "square",
+      "onlya": "long rectangle, triangle with a square corner",
+      "onlyb": "the leaning shape, the triangle with equal sides",
+      "out": "the circle: no angle and no straight side",
+      "more": "a house: a square with an equal-sided triangle on top, five equal sides and two right angles; another square counts too"
+     }
+    ]
+   },
+   "materials": "six paper shapes: a square, a long rectangle, a leaning shape with four equal sides, a triangle with all sides equal, a triangle with a square corner and three different sides, a circle | a big sheet with two large circles that overlap | pencil",
+   "setup": "write in one circle: {a}; in the other: {b} | shapes in a pile",
+   "ask": "child puts each shape where it belongs: in one circle, where they overlap, or outside | ask each time: how do you know? | answer: overlap: {both}; only {a}: {onlya}; only {b}: {onlyb}; outside: {out}",
+   "watch": [
+    {
+     "see": "tests both rules for each shape",
+     "means": "may see that a shape can fit two groups",
+     "next": "ask: draw another shape that belongs in the overlap | for example {more}"
+    },
+    {
+     "see": "puts a shape in one circle and stops",
+     "means": "may think that a shape has one place only",
+     "next": "ask: does it fit the other rule as well?"
+    },
+    {
+     "see": "leaves out the turned or leaning shape, or puts it by its look",
+     "means": "may go by the look",
+     "next": "count its sides, test a corner with a paper corner, compare two sides"
+    },
+    {
+     "see": "thinks every shape must go inside a circle",
+     "means": "a natural thought",
+     "next": "say: outside is a place too"
+    }
+   ],
+   "safety": "small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-is-my-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ins": "square, long rectangle, triangle with a square corner",
+      "outs": "leaning shape, triangle with equal sides, circle",
+      "rule": "has a right angle"
+     },
+     {
+      "ins": "square, leaning shape, triangle with equal sides",
+      "outs": "long rectangle, triangle with a square corner, circle",
+      "rule": "has straight sides, all the same length"
+     },
+     {
+      "ins": "square, long rectangle, leaning shape",
+      "outs": "both triangles, circle",
+      "rule": "has 4 sides"
+     },
+     {
+      "ins": "both triangles",
+      "outs": "square, long rectangle, leaning shape, circle",
+      "rule": "has 3 sides"
+     }
+    ]
+   },
+   "materials": "six paper shapes: a square, a long rectangle, a leaning shape with four equal sides, a triangle with all sides equal, a triangle with a square corner and three different sides, a circle",
+   "setup": "sort without telling the rule | here: {ins} | there: {outs}",
+   "ask": "ask: what is my rule? how could you test it? | if stuck, lay one shape from each pile side by side: what has one that the other has not? | answer: {rule} | then your child sorts by a secret rule, and you guess",
+   "watch": [
+    {
+     "see": "names a rule that fits every shape in both piles",
+     "means": "may compare attributes, not looks",
+     "next": "ask: which new shape would go here?"
+    },
+    {
+     "see": "finds another rule that fits too",
+     "means": "right as well",
+     "next": "check it on each shape, then say yours"
+    },
+    {
+     "see": "gives a rule that fits this pile and also one from the other",
+     "means": "looks at one pile only",
+     "next": "hold up the one that breaks it: would this belong here too?"
+    },
+    {
+     "see": "own rule is about color, size or what it looks like",
+     "means": "a rule too, if anyone can check it",
+     "next": "ask for one more, about sides or angles"
+    }
+   ],
+   "safety": "small paper pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "straight or curved edges": "2d-shapes-attributes",
+  "counting right angles": "right-angles-in-shapes-3rd"
+ },
+ "sources": [
+  "https://csapps.norfolk.gov.uk/csshared/ecourier2/getfile.asp?id=46757"
+ ],
+ "lines": {
+  "sides": "Which shape is it?",
+  "sides.why": "count the sides: triangle 3, quadrilateral 4, pentagon 5, hexagon 6; a circle has no straight side"
+ }
+}

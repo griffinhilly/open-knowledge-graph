@@ -1,0 +1,420 @@
+{
+ "topic": "cardinality-principle",
+ "understand": {
+  "last": "if each thing got one number word, the last word tells how many there are in all",
+  "all": "that number belongs to the whole group, not to the last thing touched",
+  "one": "the same group has only one right number, whoever counts it",
+  "change": "the number changes when something comes or goes, not when things are moved or covered"
+ },
+ "can": {
+  "say": {
+   "claim": "recognize",
+   "does": "ends a count and tells how many it was"
+  },
+  "send": {
+   "claim": "transfer",
+   "does": "carries a number to somebody who cannot see the things"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "hears a count end, puts out that many"
+  },
+  "settle": {
+   "claim": "explain",
+   "does": "settles it when two counts of the same things do not agree"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "tells which changes alter the number"
+  },
+  "screen": {
+   "claim": "recognize",
+   "does": "counts dots, then picks how many after they are covered"
+  }
+ },
+ "errors": {
+  "missed-one": {
+   "looks": "answer one too few",
+   "suggests": "may have missed one while counting",
+   "next": "smaller group; touch each one"
+  },
+  "counted-one-twice": {
+   "looks": "answer one too many",
+   "suggests": "may have counted one twice",
+   "next": "put things in a line, start at one end"
+  },
+  "far-off": {
+   "looks": "answer off by two or more",
+   "suggests": "may be guessing, or not have kept the last number in mind",
+   "next": "fewer things; say the last number once more, a little louder, then ask how many"
+  },
+  "gave-all": {
+   "looks": "hands over the whole pile",
+   "suggests": "may not stop at the number",
+   "next": "count out together, stop at the number, close the lid"
+  },
+  "small-number-loose": {
+   "looks": "wrong amount when asked for 2 or 3",
+   "suggests": "may not have this small number exact yet",
+   "next": "show one, then two, of the same thing; name each group"
+  },
+  "off-by-one": {
+   "looks": "one too many or too few put out",
+   "suggests": "may have lost track while counting out",
+   "next": "count the finished group again together"
+  },
+  "gave-a-handful": {
+   "looks": "puts out an amount that does not fit",
+   "suggests": "the number may not mean an exact amount yet",
+   "next": "go down to a smaller number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-steps-was-that",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "from the bed to the door",
+      "from one wall to the other",
+      "along the hall"
+     ],
+     "kind": [
+      "big steps",
+      "sideways steps"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "try it first: it should take your child no more than ten steps, or start nearer",
+   "ask": "ask child to go {way} in {kind}, counting them aloud | at the end: how many steps was that? show me with your fingers | right: the last number child said",
+   "watch": [
+    {
+     "see": "says the last number again, holds up that many fingers",
+     "means": "may know that the last number tells about all the steps",
+     "next": "ask for a bet: how many the other kind of step? then try"
+    },
+    {
+     "see": "goes back and walks it again to find out",
+     "means": "may hear: how many? as: count again",
+     "next": "say: listen for the number you stop on; it tells us"
+    },
+    {
+     "see": "says another number, or: a lot",
+     "means": "the last number may not be an answer yet",
+     "next": "go three steps only; stop, say three together"
+    },
+    {
+     "see": "steps and words are out of time",
+     "means": "keeping them together is another skill",
+     "next": "one word as each foot lands, slowly"
+    },
+    {
+     "see": "right number, other fingers",
+     "means": "showing a number on fingers is a skill too",
+     "next": "put the fingers up one by one together"
+    }
+   ],
+   "safety": "clear, dry floor, non-slip feet"
+  },
+  {
+   "id": "tell-me-through-the-door",
+   "can": "send",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "things": [
+      "large blocks",
+      "socks",
+      "spoons"
+     ]
+    }
+   },
+   "materials": "{n} {things} | about twelve things of any kind for you, too big to swallow",
+   "setup": "{n} {things} spread on the floor in one place | you sit where you cannot see them, in the next room or with your back turned, with your own pile",
+   "ask": "ask child to go and find out how many there are, then come and tell you | adult puts out just as many as told, no more | carry yours over, put one beside each: does every one have a partner? | answer: {n}",
+   "watch": [
+    {
+     "see": "comes back and says one number, {n}",
+     "means": "may know that one number tells about the whole group",
+     "next": "swap: you count, child puts them out"
+    },
+    {
+     "see": "says the whole count: one, two, three ...",
+     "means": "all the words are there | the last one is enough",
+     "next": "ask: which of these numbers shall I use?"
+    },
+    {
+     "see": "comes back without a number, or says: a lot",
+     "means": "the number may have got lost on the way",
+     "next": "send child again: say it all the way back to me"
+    },
+    {
+     "see": "the number is one or two off",
+     "means": "may have missed one or counted one twice",
+     "next": "find the one without a partner; count again, moving each one aside"
+    },
+    {
+     "see": "brings the {things} along",
+     "means": "a sure way to show how many",
+     "next": "say: this time they stay there; bring me only the number"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks, socks or spoons | clear floor between the two places"
+  },
+  {
+   "id": "behind-the-book",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "how": [
+      "count them aloud, touching each one",
+      "count them in a whisper, and say only the last number aloud"
+     ]
+    }
+   },
+   "materials": "{n} large blocks for you | ten large blocks for your child | a big book that can stand open like a wall",
+   "setup": "your blocks behind the book, where child cannot see them | child keeps hands in the lap until you have finished",
+   "ask": "adult has to {how} | then ask child to put out as many as you have | take the book away, put the two groups side by side | answer: {n}",
+   "watch": [
+    {
+     "see": "puts out {n} and stops",
+     "means": "may take the last number for the whole group",
+     "next": "swap: child counts behind the book, you put out"
+    },
+    {
+     "see": "puts out a handful, or all ten",
+     "means": "the number may not say just how many yet",
+     "next": "use only two blocks behind the book"
+    },
+    {
+     "see": "is one off",
+     "means": "may have lost the count while putting out",
+     "next": "count what is there together, then mend it"
+    },
+    {
+     "see": "asks you to count again",
+     "means": "the number may have slipped away while waiting",
+     "next": "a good question: count again"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "two-toys-two-numbers",
+   "can": "settle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "5",
+      "first": "5",
+      "second": "6",
+      "slip": "the one who said 6 counted one block twice"
+     },
+     {
+      "n": "6",
+      "first": "5",
+      "second": "6",
+      "slip": "the one who said 5 left a block out"
+     },
+     {
+      "n": "7",
+      "first": "8",
+      "second": "7",
+      "slip": "the one who said 8 counted one block twice"
+     },
+     {
+      "n": "8",
+      "first": "8",
+      "second": "7",
+      "slip": "the one who said 7 left a block out"
+     },
+     {
+      "n": "9",
+      "first": "10",
+      "second": "9",
+      "slip": "the one who said 10 counted one block twice"
+     }
+    ]
+   },
+   "materials": "{n} large blocks | two soft toys",
+   "setup": "blocks in a loose group | nobody adds any or takes any away",
+   "ask": "first toy says: there are {first}! | second toy says: no, there are {second}! | ask: they looked at the same blocks. What do you tell them? how can we find out? | answer: {n}; {slip}",
+   "watch": [
+    {
+     "see": "counts, tells the toys which number is right",
+     "means": "may know that one group has one right number",
+     "next": "ask: how could the other toy have got its number?"
+    },
+    {
+     "see": "thinks both are right",
+     "means": "may feel that everyone has a number of their own",
+     "next": "count together twice, slowly: do we get the same each time?"
+    },
+    {
+     "see": "chooses a toy and does not count",
+     "means": "may go by the dearer toy, or the bigger number",
+     "next": "ask: how could you show the other toy?"
+    },
+    {
+     "see": "counts and gets a third number",
+     "means": "may be a slip",
+     "next": "move each block aside as it gets its number"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "did-the-number-change",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6",
+      "act": "push them all close together",
+      "ans": "6; they only moved"
+     },
+     {
+      "n": "5",
+      "act": "swap one block for a spoon",
+      "ans": "5; one went and one came"
+     },
+     {
+      "n": "7",
+      "act": "take one away and put it behind your back",
+      "ans": "6; one is gone"
+     },
+     {
+      "n": "6",
+      "act": "lay the cloth over two of them",
+      "ans": "6; two are hidden and still there"
+     },
+     {
+      "n": "8",
+      "act": "put one more block with them",
+      "ans": "9; one came"
+     },
+     {
+      "n": "7",
+      "act": "turn each one over",
+      "ans": "7; nothing came or went"
+     }
+    ]
+   },
+   "materials": "{n} large blocks | one more block | a spoon | a small cloth",
+   "setup": "child counts the blocks and says how many",
+   "ask": "while child watches, {act} | ask: how many are in our group now? tell me before you count. How do you know? | then count and see | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells it without counting, and says why",
+     "means": "may know what changes a number and what does not",
+     "next": "swap: child makes a change, you have to tell"
+    },
+    {
+     "see": "tells it without counting, gives no reason",
+     "means": "the idea may be there before the words",
+     "next": "ask: did anything come? did anything go?"
+    },
+    {
+     "see": "has to count again",
+     "means": "a sure way | still finding out",
+     "next": "ask for a guess first, then count"
+    },
+    {
+     "see": "gives a number that does not fit",
+     "means": "may go by how it looks now, or have lost track",
+     "next": "undo it, count, do it once more slowly"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | cloth: nothing over a face"
+  },
+  {
+   "id": "count-then-choose",
+   "can": "screen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "howMany",
+   "params": {
+    "min": 4,
+    "max": 8,
+    "layouts": [
+     "line",
+     "scatter"
+    ],
+    "answerAs": "spoken"
+   },
+   "items": 6
+  },
+  {
+   "id": "put-out-two-to-seven",
+   "can": "make",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "giveN",
+   "params": {
+    "min": 2,
+    "max": 7,
+    "things": [
+     "shell",
+     "star",
+     "block"
+    ]
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "one word for each thing": "one-to-one-counting-correspondence",
+  "counting to five and a toy that names the wrong last number": "counting-to-five",
+  "starting the count at the other end": "counting-objects-to-20",
+  "written numbers": "matching-numerals-to-quantities",
+  "asking which one is the fifth": "ordinal-numbers-first-through-tenth"
+ }
+}

@@ -1,0 +1,451 @@
+{
+ "topic": "inner-vs-outer-planets",
+ "understand": {
+  "two": "two families: four small rocky planets near the sun, four giants far out",
+  "differ": "they differ in size, ground, moons, rings, cold, and length of year",
+  "why": "near the young sun it was too warm for ice; farther out ice was plentiful, so big planets could grow",
+  "data": "a table of numbers shows the families without anybody telling you"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "sorts facts into the two families of planets"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the two families and uses data on a new planet"
+  },
+  "cards": {
+   "claim": "explain",
+   "does": "finds the two families from numbers alone"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "uses the reason for the two families in a story"
+  }
+ },
+ "errors": {
+  "swaps-the-families": {
+   "looks": "puts it in the other family",
+   "suggests": "inner and outer are easy to swap",
+   "next": "ask: inner means nearer to what?"
+  },
+  "giants-have-ground": {
+   "looks": "thinks one could stand on a giant planet",
+   "suggests": "every place we know has ground",
+   "next": "ask: what is Jupiter made of? could you stand on a cloud?"
+  },
+  "far-means-small": {
+   "looks": "thinks far planets are small or light",
+   "suggests": "far things look small",
+   "next": "look at the table: which four are widest?"
+  },
+  "one-reason-fits-all": {
+   "looks": "gives a reason that does not explain the difference",
+   "suggests": "it sounds like science",
+   "next": "ask: does that reason change with the distance from the sun?"
+  }
+ },
+ "lines": {
+  "planet-family": "which family of planets is this true of?",
+  "planet-family.inn": "the inner planets, Mercury, Venus, Earth and Mars, are small, rocky and close to the sun",
+  "planet-family.out": "the outer planets, Jupiter, Saturn, Uranus and Neptune, are giants of gas and ice, far from the sun",
+  "planet-family.r4": "Earth has one moon and Mars has two; Mercury and Venus have none",
+  "planet-family.r6": "they are close to the sun, so the way round is short; a year on Mars is not quite two of ours",
+  "planet-family.r7": "robots drive on Mars; a giant has no ground to drive on",
+  "planet-family.r10": "Venus is the hottest, under a thick blanket of air",
+  "planet-family.r13": "Saturn's are bright; the others are thin and dark",
+  "planet-family.r15": "the farther out, the longer the way round and the slower the planet",
+  "planet-family.r18": "Saturn is lighter than water for its size",
+  "planet-family.r20": "Jupiter weighs more than all the other planets together",
+  "planet-why.new": "which of ours is it most like?",
+  "planet-why.new.why": "very wide and light for its size means mostly gas",
+  "planet-why.ice": "why could the far ones grow so big?",
+  "planet-why.ice.why": "with ice added to rock there was far more to build with; big cores then pulled in gas",
+  "planet-why.land": "what is wrong?",
+  "planet-why.land.why": "you would sink through thicker and thicker gas",
+  "planet-why.float": "what does that tell about it?",
+  "planet-why.float.why": "hydrogen and helium are the lightest gases",
+  "planet-why.year": "why does Neptune take so long?",
+  "planet-why.year.why": "far from the sun the pull is weaker and the circle is huge",
+  "planet-why.moons": "what helps a planet to hold many moons?",
+  "planet-why.moons.why": "the more stuff in a planet, the stronger it pulls",
+  "planet-why.pluto": "does it fit one of the two families?",
+  "planet-why.pluto.why": "Pluto shares its path with many other icy bodies",
+  "planet-why.probe": "what happens to it on the way down?",
+  "planet-why.probe.why": "the gas above presses more and more; there is no landing place",
+  "planet-why.hot": "what makes the difference?",
+  "planet-why.hot.why": "distance is not all: air matters too"
+ },
+ "tasks": [
+  {
+   "id": "which-family",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "planet-family",
+    "groups": {
+     "inn": "the four inner planets",
+     "out": "the four outer planets"
+    },
+    "items": [
+     {
+      "t": "They have hard ground.",
+      "g": "inn",
+      "e": {
+       "out": "giants-have-ground"
+      }
+     },
+     {
+      "t": "They are made mostly of rock and metal.",
+      "g": "inn",
+      "e": {
+       "out": "swaps-the-families"
+      }
+     },
+     {
+      "t": "The largest of them is the Earth.",
+      "g": "inn",
+      "e": {
+       "out": "far-means-small"
+      }
+     },
+     {
+      "t": "Together they have only three moons.",
+      "g": "inn",
+      "e": {
+       "out": "swaps-the-families"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "None of them has rings.",
+      "g": "inn",
+      "e": {
+       "out": "swaps-the-families"
+      }
+     },
+     {
+      "t": "A year on each takes less than two Earth years.",
+      "g": "inn",
+      "e": {
+       "out": "swaps-the-families"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Robots have landed and rolled about on one of them.",
+      "g": "inn",
+      "e": {
+       "out": "giants-have-ground"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "They lie on the sun's side of the asteroid belt.",
+      "g": "inn",
+      "e": {
+       "out": "swaps-the-families"
+      }
+     },
+     {
+      "t": "You would find volcanoes of rock and craters there.",
+      "g": "inn",
+      "e": {
+       "out": "giants-have-ground"
+      }
+     },
+     {
+      "t": "The hottest planet belongs to them.",
+      "g": "inn",
+      "e": {
+       "out": "swaps-the-families"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "They have no ground to stand on.",
+      "g": "out",
+      "e": {
+       "inn": "giants-have-ground"
+      }
+     },
+     {
+      "t": "Each of them is at least three times as wide as the Earth.",
+      "g": "out",
+      "e": {
+       "inn": "far-means-small"
+      }
+     },
+     {
+      "t": "Every one of them has rings.",
+      "g": "out",
+      "e": {
+       "inn": "swaps-the-families"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "They have hundreds of moons between them.",
+      "g": "out",
+      "e": {
+       "inn": "swaps-the-families"
+      }
+     },
+     {
+      "t": "A year there lasts more than ten Earth years.",
+      "g": "out",
+      "e": {
+       "inn": "swaps-the-families"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "They are made mostly of gas, or of gas and ices.",
+      "g": "out",
+      "e": {
+       "inn": "swaps-the-families"
+      }
+     },
+     {
+      "t": "Sunlight is weak there, and the clouds are icy cold.",
+      "g": "out",
+      "e": {
+       "inn": "swaps-the-families"
+      }
+     },
+     {
+      "t": "The lightest planet for its size is one of them.",
+      "g": "out",
+      "e": {
+       "inn": "far-means-small"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The fastest flight yet to the nearest of them took over a year.",
+      "g": "out",
+      "e": {
+       "inn": "swaps-the-families"
+      }
+     },
+     {
+      "t": "The planet with the most weight of all belongs to them.",
+      "g": "out",
+      "e": {
+       "inn": "far-means-small"
+      },
+      "w": "r20"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-two-families",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "planet-why",
+    "items": [
+     {
+      "id": "new",
+      "show": "A planet round another star is 15 times as wide as the Earth and very light for its size.",
+      "a": "Jupiter or Saturn",
+      "no": {
+       "Earth or Venus": "far-means-small",
+       "Mercury or Mars": "swaps-the-families"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "When the planets formed, it was hot near the sun and freezing far out.",
+      "a": "Ice lay there too, not only rock.",
+      "no": {
+       "They had more time to grow.": "one-reason-fits-all",
+       "The sun pushed them up like balloons.": "one-reason-fits-all"
+      }
+     },
+     {
+      "id": "land",
+      "show": "A film shows astronauts walking on Saturn.",
+      "a": "There is no ground to walk on.",
+      "no": {
+       "Saturn is too small for people.": "far-means-small",
+       "Only its rings are too slippery.": "giants-have-ground"
+      }
+     },
+     {
+      "id": "float",
+      "show": "Saturn weighs less than the same amount of water.",
+      "a": "It is mostly made of light gas.",
+      "no": {
+       "It is a small planet, like Mars.": "far-means-small",
+       "It is hollow, like a ball.": "giants-have-ground"
+      }
+     },
+     {
+      "id": "year",
+      "show": "Mercury goes round the sun in 88 days, Neptune in 165 years.",
+      "a": "Its path is longer, and it moves slower.",
+      "no": {
+       "It is so big that it is lazy.": "one-reason-fits-all",
+       "Winter stops it, as it is so cold.": "one-reason-fits-all"
+      }
+     },
+     {
+      "id": "moons",
+      "show": "Jupiter has far more moons than Mars.",
+      "a": "A strong pull, as big planets have",
+      "no": {
+       "A hard ground for them to stand on": "giants-have-ground",
+       "Being close to the warm sun": "swaps-the-families"
+      }
+     },
+     {
+      "id": "pluto",
+      "show": "Pluto is far out, but smaller than our moon, and made of ice and rock.",
+      "a": "Neither; it is a dwarf planet.",
+      "no": {
+       "The inner ones, as it is small": "swaps-the-families",
+       "Giants, as it is far out": "far-means-small"
+      }
+     },
+     {
+      "id": "probe",
+      "show": "A probe sinks into Jupiter's clouds.",
+      "a": "It is crushed by thicker and hotter gas.",
+      "no": {
+       "It lands softly on a wide plain.": "giants-have-ground",
+       "It falls out again on the far side.": "giants-have-ground"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "Venus is farther from the sun than Mercury, and it is hotter.",
+      "a": "Its thick air holds the warmth.",
+      "no": {
+       "It is much bigger than the giants.": "far-means-small",
+       "Its rings are turned to the sun.": "swaps-the-families"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "secret-planet-cards",
+   "can": "cards",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "sort them into two piles that make sense to you",
+      "q": "what is your rule? is there a card that nearly fits the other pile?"
+     },
+     {
+      "way": "lay them in a row by width, then in a row by length of the year",
+      "q": "where is the big jump in each row? is it at the same place?"
+     },
+     {
+      "way": "turn one card face down and let me guess from my questions",
+      "q": "which question split the planets best? (for example: has it hard ground?)"
+     }
+    ]
+   },
+   "materials": "eight cards or scraps of paper | pencil",
+   "setup": "copy one line on each card, without the name: A 4,900 km wide, year 88 days, hard ground, 0 moons | B 12,100 km, 225 days, hard ground, 0 moons | C 12,800 km, 365 days, hard ground, 1 moon | D 6,800 km, 687 days, hard ground, 2 moons | E 140,000 km, 12 years, no ground, over 90 moons | F 120,000 km, 29 years, no ground, over 200 moons | G 51,000 km, 84 years, no ground, over 25 moons | H 50,000 km, 165 years, no ground, over 10 moons | names for you: A Mercury, B Venus, C Earth, D Mars, E Jupiter, F Saturn, G Uranus, H Neptune | mix them",
+   "ask": "say: these are the planets, but nobody tells you which is which | {way} | ask: {q} | a usual answer: four small ones with hard ground, few moons and short years; four giants without ground, with many moons and long years | then name them together | ask: does everything fit? which numbers may change when better telescopes come? | the moons: new ones are found nearly every year",
+   "watch": [
+    {
+     "see": "gives a rule and tests it on every card",
+     "means": "works like a scientist",
+     "next": "ask: where would you put a planet 30,000 km wide with no ground?"
+    },
+    {
+     "see": "sorts by one number only, such as moons",
+     "means": "that works here too",
+     "next": "ask: would another number give the same piles?"
+    },
+    {
+     "see": "is lost in the big numbers",
+     "means": "such long numbers are hard to picture",
+     "next": "cover all but the width: only small or big, compared with C"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-a-planet",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "near": "close to a hot young star",
+      "ans": "only rock and metal stay solid there; there is little of it, so the planet stays small, with hard ground"
+     },
+     {
+      "near": "far out, where it is freezing",
+      "ans": "rock, metal and lots of ice; it grows big, pulls strongly and wraps itself in gas; many moons"
+     },
+     {
+      "near": "just at the border where ice begins",
+      "ans": "nobody can be sure; in our own system there are asteroids inside the border and Jupiter outside it"
+     }
+    ]
+   },
+   "materials": "paper and colored pencils",
+   "setup": "say: long ago a cloud of gas, dust and ice turned round a young star | you are the planet builder",
+   "ask": "say: your building place is {near} | ask: what stuff do you find there? what has melted or turned to gas? | draw the planet that you get: size, ground or none, moons, rings, name | ask: why did it turn out like that? | a fair answer: {ans} | then ask: could people visit it? what would they need?",
+   "watch": [
+    {
+     "see": "links cold, ice and size",
+     "means": "has the reason for the two families",
+     "next": "ask: scientists have found giants very close to other stars. what may have happened? (they may have moved inward)"
+    },
+    {
+     "see": "draws a lovely planet with no reason",
+     "means": "the fun part came first",
+     "next": "ask: what is it made of, and how did that get there?"
+    },
+    {
+     "see": "puts ice beside the hot star",
+     "means": "easy to forget",
+     "next": "ask: what does an ice cube do beside a stove?"
+    }
+   ],
+   "safety": "marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "order and names of the planets": "covered by planets-in-our-solar-system",
+  "exact number of moons": "grows nearly every year; the game never asks for it",
+  "a scale model with a basketball": "the twin draws sizes beside Earth"
+ },
+ "sources": [
+  "https://science.nasa.gov/solar-system/planets/",
+  "https://science.nasa.gov/saturn/moons",
+  "https://science.nasa.gov/saturn/facts/",
+  "https://science.nasa.gov/solar-system/asteroids/facts/",
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+ ]
+}

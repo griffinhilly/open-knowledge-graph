@@ -1,0 +1,373 @@
+{
+ "topic": "time-to-hour-practice",
+ "understand": {
+  "check": "two looks: is the long hand on 12? then the short hand names the hour",
+  "twelve": "at 12 o'clock both hands point to 12, and it is still read from the short hand",
+  "numbers": "the numbers on the clock tell the time, not which way up the clock hangs",
+  "use": "reading several clocks lets you choose what comes next"
+ },
+ "can": {
+  "shape": {
+   "claim": "produce",
+   "does": "finds the o'clock at which the two hands make a given shape"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells clocks that show an exact hour from clocks just before or after it"
+  },
+  "turned": {
+   "claim": "explain",
+   "does": "reads a clock that has been turned, and tells why the time stays the same"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads five clocks to find the next bus and how long to wait"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the clock that shows a spoken hour"
+  }
+ },
+ "errors": {
+  "swaps-the-hands": {
+   "looks": "picks the clock with short hand on 12 and long hand on the hour",
+   "suggests": "may take the long hand for the one that names the hour",
+   "next": "lay a long and a short paper hand side by side; say which one names the hour"
+  },
+  "one-hour-off": {
+   "looks": "picks the clock one hour before or after",
+   "suggests": "may have looked quickly, or misread a number",
+   "next": "trace the short hand out to its number, say the number aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "exact-just-after-nearly",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 2,
+      "k": 3,
+      "j": 7
+     },
+     {
+      "h": 4,
+      "k": 5,
+      "j": 9
+     },
+     {
+      "h": 5,
+      "k": 6,
+      "j": 1
+     },
+     {
+      "h": 7,
+      "k": 8,
+      "j": 3
+     },
+     {
+      "h": 8,
+      "k": 9,
+      "j": 11
+     },
+     {
+      "h": 10,
+      "k": 11,
+      "j": 6
+     }
+    ]
+   },
+   "materials": "four clocks drawn on paper, each with 1 to 12 | pencil | a paper clock with a long and a short paper hand, if you have one",
+   "setup": "adult draws a long and a short hand on each | one: short hand on {h}, long hand on 12 | one: short hand on {j}, long hand on 12 | one: short hand a little past {h}, long hand on 3 | one: short hand nearly at {k}, long hand on 10 | lay them down mixed up",
+   "ask": "say: some of these show exactly something o'clock, some do not. Find the ones that do | then: what time do they show? | then, for the other two: has {h} o'clock just gone by, or is {k} o'clock coming soon? | answer: exact: {h} o'clock and {j} o'clock | long hand on 3: {h} o'clock has gone by; long hand on 10: soon {k} o'clock",
+   "watch": [
+    {
+     "see": "looks at the long hand first, then reads the short one",
+     "means": "may use the two looks as a habit",
+     "next": "child draws one exact clock and one that is not, for you to sort"
+    },
+    {
+     "see": "takes all four as exact hours",
+     "means": "may look at the short hand only",
+     "next": "cover the short hands: which long hands are right at the top?"
+    },
+    {
+     "see": "says 12 o'clock for both exact ones",
+     "means": "may read the long hand",
+     "next": "cover the long hands: what do the short ones say?"
+    },
+    {
+     "see": "finds the exact ones, not sure about the others",
+     "means": "sorting is the main thing here",
+     "next": "move the hands of a paper clock from {h} to {k}, stop at both places"
+    }
+   ],
+   "safety": "paper hands: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "what-shape-do-the-hands-make",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "one straight line from the top to the bottom",
+      "ans": "6 o'clock, the only one",
+      "odd": "says 12 o'clock",
+      "oddm": "may name the hour from the long hand",
+      "oddn": "ask: which hand names the hour? where is it?"
+     },
+     {
+      "shape": "just one hand to see, because one lies on top of the other",
+      "ans": "12 o'clock, the only one",
+      "odd": "says that the clock is broken or a hand is missing",
+      "oddm": "may expect to see two hands",
+      "oddn": "lift the top hand: what is under it?"
+     },
+     {
+      "shape": "a square corner, like the corner of a book",
+      "ans": "3 o'clock, and also 9 o'clock",
+      "odd": "finds one, is sure there is no other",
+      "oddm": "may look at one side of the clock only",
+      "oddn": "ask: could the corner be on the other side too?"
+     },
+     {
+      "shape": "the thinnest slice that can be made, with both hands still to be seen",
+      "ans": "1 o'clock, and also 11 o'clock",
+      "odd": "finds one, is sure there is no other",
+      "oddm": "may look at one side of the clock only",
+      "oddn": "ask: could the slice be on the other side too?"
+     }
+    ]
+   },
+   "materials": "paper plate or paper circle with 1 to 12 | a clearly long hand and a clearly short hand cut from paper",
+   "setup": "both hands lie beside the clock | rule: the long hand has to stay on 12, only the short hand may move from number to number | short hand no wider than the long one; at 12 the long one goes on top and hides the short one",
+   "ask": "ask: can you make an o'clock where the hands look like this: {shape}? | then: what time is it? is there another one? | answer: {ans}",
+   "watch": [
+    {
+     "see": "makes the shape and names the hour from the short hand",
+     "means": "may know what each hand does",
+     "next": "child makes an o'clock and tells you its shape; you name the time"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "makes the shape with the long hand away from 12",
+     "means": "the shape is right, the rule got lost",
+     "next": "ask: where must the long hand be for an o'clock?"
+    },
+    {
+     "see": "tries one number after the other",
+     "means": "a good way to find out",
+     "next": "ask: what changes each time the short hand moves on?"
+    }
+   ],
+   "safety": "paper hands: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "which-bus-is-next",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "now": 3,
+      "nx": 5,
+      "wait": "two hours"
+     },
+     {
+      "now": 4,
+      "nx": 5,
+      "wait": "one hour"
+     },
+     {
+      "now": 6,
+      "nx": 8,
+      "wait": "two hours"
+     },
+     {
+      "now": 7,
+      "nx": 8,
+      "wait": "one hour"
+     },
+     {
+      "now": 9,
+      "nx": 11,
+      "wait": "two hours"
+     },
+     {
+      "now": 10,
+      "nx": 11,
+      "wait": "one hour"
+     }
+    ]
+   },
+   "materials": "five clocks drawn on paper, each with 1 to 12 | a toy | one more sheet of paper | pencil",
+   "setup": "adult draws the hands, long hand on 12 on all of them | four are the bus times of this afternoon and evening, in a row: short hand on 2, on 5, on 8, on 11 | the fifth is the time now: short hand on {now} | do not say the times",
+   "ask": "say: Toy is at the bus stop. This clock shows the time now, those show when a bus comes | ask: which bus will be the next one for Toy? how long is the wait? | answer: it is {now} o'clock, so the bus at {nx} o'clock; {wait}",
+   "watch": [
+    {
+     "see": "reads the clocks, picks {nx} and tells the wait",
+     "means": "may use the clock to decide something",
+     "next": "child draws a new clock for the time now, some time before 11; you look for the bus"
+    },
+    {
+     "see": "picks {nx}, does not know how long",
+     "means": "how long is one more step",
+     "next": "walk a finger around the clock from {now} to {nx}, count the moves"
+    },
+    {
+     "see": "picks another bus",
+     "means": "may have misread a clock, or gone by the first in the row",
+     "next": "read all five clocks aloud together; which bus times are later than now?"
+    },
+    {
+     "see": "says 12 o'clock for the clocks",
+     "means": "may read the long hand",
+     "next": "cover the long hands, read again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-clock-that-hangs-wrong",
+   "can": "turned",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "side": "right",
+      "h": 1,
+      "p": 4
+     },
+     {
+      "side": "right",
+      "h": 2,
+      "p": 5
+     },
+     {
+      "side": "right",
+      "h": 4,
+      "p": 7
+     },
+     {
+      "side": "right",
+      "h": 5,
+      "p": 8
+     },
+     {
+      "side": "bottom",
+      "h": 2,
+      "p": 8
+     },
+     {
+      "side": "bottom",
+      "h": 3,
+      "p": 9
+     },
+     {
+      "side": "bottom",
+      "h": 4,
+      "p": 10
+     },
+     {
+      "side": "bottom",
+      "h": 8,
+      "p": 2
+     },
+     {
+      "side": "left",
+      "h": 4,
+      "p": 1
+     },
+     {
+      "side": "left",
+      "h": 5,
+      "p": 2
+     },
+     {
+      "side": "left",
+      "h": 7,
+      "p": 4
+     },
+     {
+      "side": "left",
+      "h": 8,
+      "p": 5
+     }
+    ]
+   },
+   "materials": "paper plate or paper circle with 1 to 12 | a clearly long hand and a clearly short hand cut from paper | a line under the 6 and under the 9, to show which way up they go",
+   "setup": "out of sight: set {h} o'clock, short hand on {h}, long hand on 12 | stick both hands down with a bit of tape, no pins, since loose hands slide | then turn the whole clock, hands and all, so that the 12 is at the {side} as child sees it; sit side by side",
+   "ask": "say: somebody hung this clock up wrong | ask: can we still tell the time? what time is it? | then turn it until 12 is at the top | ask: did the time change? why not? | answer: {h} o'clock both times; the hands still point to the same numbers",
+   "watch": [
+    {
+     "see": "says {h} o'clock, by the numbers or by turning the clock in the head",
+     "means": "may know that the numbers tell the time",
+     "next": "turn it another way and ask again"
+    },
+    {
+     "see": "says {p} o'clock",
+     "means": "may go by the place where the short hand points, as on a clock that hangs right",
+     "next": "ask: which number is at the end of the short hand?"
+    },
+    {
+     "see": "turns the clock or the own head first",
+     "means": "a clever way",
+     "next": "ask: did the hands move when you turned it?"
+    },
+    {
+     "see": "says that nobody can tell",
+     "means": "a turned clock can look all new",
+     "next": "find the 12 together; is the long hand on it?"
+    }
+   ],
+   "safety": "paper hands: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "find-the-clock",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "clockHour",
+   "params": {
+    "as": "pick"
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "one hand first, matching number cards, clocks around the house": "telling-time-to-hour",
+  "setting a named hour, how both hands move in an hour": "telling-time-to-hour-1st",
+  "clocks without numbers, a missing hand": "telling-time-to-the-hour",
+  "the ring of numbers, early and late": "telling-time-to-hour-kindergarten",
+  "12 o'clock on the screen": "both hands overlap, hard to see"
+ }
+}

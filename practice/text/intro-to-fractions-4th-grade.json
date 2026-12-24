@@ -1,0 +1,178 @@
+{
+ "title": "Fractions as numbers",
+ "intro": "Your child is learning that a fraction is one number with its own place on the number line. The bottom number names the size of the part and the top number counts the parts. A fraction can be 1 or more, 3 things shared by 4 give 3/4 each, and the same fraction of a larger whole is more.",
+ "errors": {
+  "compares-the-two-parts": {
+   "means": "Your child may be setting colored parts against white parts.",
+   "next": "Count all the parts: that is the bottom number."
+  },
+  "counts-the-white-parts": {
+   "means": "Your child may not see which parts are meant.",
+   "next": "Touch the colored ones and count."
+  },
+  "upside-down": {
+   "means": "Your child may be mixing up the two places.",
+   "next": "Ask, \"Is it more or less than one whole?\""
+  },
+  "counts-the-marks": {
+   "means": "Your child may be counting 0 as one.",
+   "next": "Hop from mark to mark with a finger and count the hops."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "Your child may be starting at the nearer end.",
+   "next": "Ask, \"Where does the line begin?\""
+  },
+  "gives-the-count-only": {
+   "means": "Your child may be counting the steps and forgetting their size.",
+   "next": "Ask, \"How large is each step? How many steps make 1?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may put the larger number at the bottom, or on top, from habit.",
+   "next": "Ask, \"Does each one get more than one, or less?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Draw the things and cut each one for all the people."
+  },
+  "takes-the-whole-line-as-one": {
+   "means": "Your child may be taking the whole line for 1.",
+   "next": "Ask, \"Where is 1?\" Count the steps up to there."
+  },
+  "starts-again-at-the-whole": {
+   "means": "Your child may be starting to count again at 1.",
+   "next": "Ask, \"Is the dot before 1 or after it?\""
+  }
+ },
+ "tasks": {
+  "write-the-fraction": {
+   "title": "Write the fraction",
+   "about": "This checks whether your child can write the fraction for a shaded part."
+  },
+  "where-is-the-dot": {
+   "title": "Where is the dot",
+   "about": "This checks whether your child can read a fraction off a number line from 0 to 2."
+  },
+  "fair-shares": {
+   "title": "Fair shares",
+   "about": "This checks whether your child can join a fair share to its fraction."
+  },
+  "a-line-to-two": {
+   "title": "A line to two",
+   "materials": "A sheet of paper, turned the long way, a ruler with centimeters and a pencil.",
+   "setup": "Draw a line 24 cm long. Write 0 at the left end, 1 in the middle at 12 cm and 2 at the right end.",
+   "say": "\"Put these three on the line: {a}, {b}, {c}.\" Your child may fold, measure or reckon. Then ask, \"Which is the greatest? Which is closest to 1?\" The answer, measured from 0: {ans}. Closest to 1: {near}.",
+   "watch": [
+    {
+     "see": "Cuts the piece from 0 to 1 into equal parts, then counts on, past 1 if need be.",
+     "means": "Your child may see a fraction as a place on the line.",
+     "next": "Ask, \"Which fraction would sit just at 2?\""
+    },
+    {
+     "see": "Squeezes all of them between 0 and 1.",
+     "means": "Your child may think that a fraction is always less than 1.",
+     "next": "Ask, \"How many parts make 1? How many have we got?\""
+    },
+    {
+     "see": "Divides the whole line up to 2 into the parts.",
+     "means": "Your child may be taking the line for the whole.",
+     "next": "Ask, \"Where is 1?\" Cut only the piece from 0 to 1."
+    },
+    {
+     "see": "Gets the order right with places a little off.",
+     "means": "The idea is there and the hand slipped.",
+     "next": "Measure one of them together."
+    }
+   ],
+   "values": {
+    "1/2 at 6 cm, 6/6 at 12 cm, the same place as 1, 5/3 at 20 cm": "1/2 at 6 cm, 6/6 at 12 cm (the same place as 1) and 5/3 at 20 cm",
+    "1/3 at 4 cm, 3/2 at 18 cm, 7/4 at 21 cm": "1/3 at 4 cm, 3/2 at 18 cm and 7/4 at 21 cm",
+    "2/4 at 6 cm, 5/6 at 10 cm, 4/3 at 16 cm": "2/4 at 6 cm, 5/6 at 10 cm and 4/3 at 16 cm"
+   }
+  },
+  "draw-the-whole": {
+   "title": "Draw the whole strip",
+   "materials": "Paper, a pencil, a ruler and scissors.",
+   "setup": "Cut a paper strip {len} inches long and 1 inch wide.",
+   "say": "\"This strip is {f} of a whole strip. Draw the whole one, just as wide. How did you find it?\" The answer: the whole is {whole} inches long, and {how}.",
+   "watch": [
+    {
+     "see": "Splits the strip into {top} equal parts, then takes {bottom} of them.",
+     "means": "Your child may see the fraction as a number of equal parts.",
+     "next": "Ask, \"How long would half of the whole be?\""
+    },
+    {
+     "see": "{slip}",
+     "means": "{slipm}",
+     "next": "{slipn}"
+    },
+    {
+     "see": "Works out the length and draws nothing.",
+     "means": "That is just as good.",
+     "next": "Ask to see one part of it on the strip."
+    },
+    {
+     "see": "Thinks the whole must always be longer than the strip, or guesses a length.",
+     "means": "Your child may not be using both numbers yet.",
+     "next": "Ask, \"How many equal parts are in this strip?\" Mark them first."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Paper strips are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "each fourth is 2 inches": "each fourth is 2 inches",
+    "each third is 3 inches": "each third is 3 inches",
+    "each third is 2 inches; the whole is shorter than the strip": "each third is 2 inches, so the whole is shorter than the strip",
+    "each fifth is 2 inches": "each fifth is 2 inches",
+    "cuts the strip into 4 parts": "Cuts the strip into 4 parts.",
+    "cuts the strip into 3 parts": "Cuts the strip into 3 parts.",
+    "cuts the strip into 5 parts": "Cuts the strip into 5 parts.",
+    "draws something longer than the strip": "Draws something longer than the strip.",
+    "may read the 4 as the parts of the strip in hand": "Your child may read the 4 as the parts of the strip in hand.",
+    "may read the 3 as the parts of the strip in hand": "Your child may read the 3 as the parts of the strip in hand.",
+    "may read the 5 as the parts of the strip in hand": "Your child may read the 5 as the parts of the strip in hand.",
+    "may think that a fraction is always less than the whole": "Your child may think that a fraction is always less than the whole.",
+    "ask: is this strip the whole, or 3 parts of it?": "Ask, \"Is this strip the whole, or 3 parts of it?\"",
+    "ask: is this strip the whole, or 2 parts of it?": "Ask, \"Is this strip the whole, or 2 parts of it?\"",
+    "ask: how many thirds make a whole? how many has this strip?": "Ask, \"How many thirds make a whole? How many has this strip?\""
+   }
+  },
+  "would-you-believe-it": {
+   "title": "Would you believe it",
+   "materials": "Paper and a pencil.",
+   "setup": "Read it out as if you had heard it somewhere.",
+   "say": "\"Somebody told me: {says}. Do you believe it? Draw something that shows it.\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Draws it and uses the drawing to answer.",
+     "means": "Your child may have a reason as well as a rule.",
+     "next": "Ask, \"Can you make up one that sounds right and is not?\""
+    },
+    {
+     "see": "Gives the right answer with no reason.",
+     "means": "It could be luck.",
+     "next": "Ask, \"What would you draw for somebody who does not believe you?\""
+    },
+    {
+     "see": "Works with the two numbers apart from each other.",
+     "means": "Your child may see two numbers instead of one amount.",
+     "next": "Ask, \"About how much is it: near 0, near 1 or more?\""
+    },
+    {
+     "see": "Gives a right reason you did not think of.",
+     "means": "That is good.",
+     "next": "Write it down beside the drawing."
+    }
+   ],
+   "values": {
+    "no: 5 equal parts in all, 3 colored, 2 white": "no. There are 5 equal parts in all, 3 colored and 2 white",
+    "only if both pizzas are the same size; half of a larger one is more": "only if both pizzas are the same size, because half of a larger one is more",
+    "no: take the parts from two wholes; 7 fourths are one whole and 3 fourths": "no. Take the parts from two wholes: 7 fourths are one whole and 3 fourths",
+    "yes: cut each pie into 4 equal parts, each person takes one part from every pie": "yes. Cut each pie into 4 equal parts, and each person takes one part from every pie",
+    "no: the parts are half as large and there are twice as many; it is the same amount": "no. The parts are half as large and there are twice as many, so it is the same amount"
+   }
+  }
+ },
+ "lines": {
+  "share": "How much does each person get? Tap one. Then tap the check mark.",
+  "share.why": "The things are shared out. Things go on top, and people go at the bottom."
+ }
+}

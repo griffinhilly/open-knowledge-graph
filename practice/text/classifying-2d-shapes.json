@@ -1,0 +1,159 @@
+{
+ "title": "Kinds of flat shapes",
+ "intro": "Your child is learning that a shape belongs to a kind because of its properties and not its looks. Kinds lie inside each other: every square is a rectangle, but not every rectangle is a square.",
+ "errors": {
+  "wrong-group": {
+   "means": "Your child may be guessing, or may have tried one example only.",
+   "next": "Draw two examples as different as you can."
+  },
+  "square-is-no-rectangle": {
+   "means": "Your child may think of the kinds as separate boxes.",
+   "next": "Read the rule for the second shape in the sentence, and check it on the first, point by point."
+  },
+  "reads-it-backward": {
+   "means": "Your child may be turning the sentence around.",
+   "next": "Take the first shape in the sentence and ask, \"Can you draw one that is not the second?\""
+  },
+  "usual-look-only": {
+   "means": "Your child may take the example in the book for the rule.",
+   "next": "Draw one that looks odd and follows the rule."
+  },
+  "mixes-two-names": {
+   "means": "Your child may mix up two names, or two rules.",
+   "next": "Say the rule aloud and check sides and corners one by one."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may be going by the look.",
+   "next": "Hold a paper corner in the shape's corners and compare its sides."
+  }
+ },
+ "tasks": {
+  "pick-what-the-name-allows": {
+   "title": "Which shape may it be",
+   "about": "This checks whether your child can find a shape for a name, even when a more special shape is the only one that fits."
+  },
+  "always-sometimes-never": {
+   "title": "Always, sometimes, never",
+   "about": "This checks whether your child can tell when a statement about shapes is true."
+  },
+  "build-the-family-tree": {
+   "title": "Build the family tree",
+   "materials": "Paper slips with these words: {names}. A large sheet and a pencil.",
+   "setup": "Mix up the slips.",
+   "say": "\"Lay each kind above the kinds that belong to it, and draw the lines.\" Ask your child to read each line as \"Every ... is a ...\" Then ask, \"Read one the other way around. Is that true too?\" The tree: {tree}. The sentences: {say}.",
+   "watch": [
+    {
+     "see": "Reads every line upward and says that downward it is only sometimes true.",
+     "means": "Your child may understand how kinds lie inside each other.",
+     "next": "Ask, \"Where would a triangle with three equal sides go?\" The answer: {where}."
+    },
+    {
+     "see": "Puts square and rectangle side by side.",
+     "means": "Your child may think of them as separate kinds.",
+     "next": "Read the rule for a rectangle and test a square with it."
+    },
+    {
+     "see": "Puts rectangle under square.",
+     "means": "Your child may have turned the sentence around.",
+     "next": "Ask, \"Is every rectangle a square? Draw one that is not.\""
+    },
+    {
+     "see": "Gets the order right but gives no reason.",
+     "means": "Your child may remember a chart.",
+     "next": "Ask, \"What must be added to get from this kind to the next?\""
+    }
+   ],
+   "values": {
+    "quadrilateral at the top; under it parallelogram; under that rectangle and rhombus side by side; square under both": "quadrilateral at the top, parallelogram under it, then rectangle and rhombus side by side, with square under both",
+    "one line from top to bottom in this order": "one line from top to bottom in the order polygon, quadrilateral, parallelogram, rectangle, square",
+    "polygon at the top; under it triangle and quadrilateral side by side; under quadrilateral rectangle; under rectangle square": "polygon at the top, triangle and quadrilateral side by side under it, then rectangle under quadrilateral and square under rectangle",
+    "nowhere on this tree, since it has three sides. It needs a new slip on top: polygon": "nowhere on this tree, since it has three sides. It needs a new slip on top, polygon"
+   }
+  },
+  "draw-it-if-it-can-be": {
+   "title": "Draw it if possible",
+   "materials": "Squared paper, a ruler and a card with a square corner.",
+   "setup": "Show no shape.",
+   "say": "\"Draw {order}. If you think there is none, tell me why.\" The answer: {ans}. Then your child gives you an order, possible or not.",
+   "watch": [
+    {
+     "see": "Works from the properties and tests the drawing.",
+     "means": "Your child may be using the rules instead of a picture in mind.",
+     "next": "Ask, \"Could you change one word of the order, so that the answer changes?\""
+    },
+    {
+     "see": "Says that there is none.",
+     "means": "{no}",
+     "next": "{non}"
+    },
+    {
+     "see": "Draws the usual shape without checking.",
+     "means": "Your child may be going by the name.",
+     "next": "Go through the order word by word with the drawing."
+    },
+    {
+     "see": "Makes a drawing that is a little crooked.",
+     "means": "The idea counts more than the hand.",
+     "next": "Ask, \"What should this corner be?\""
+    }
+   ],
+   "values": {
+    "there is one: a leaning rhombus": "there is one, a leaning rhombus",
+    "there are many: one side longer than the side it meets": "there are many, with one side longer than the side it meets",
+    "there is none: a square has four equal sides, and that makes it a rhombus": "there is none. A square has four equal sides, and that makes it a rhombus",
+    "there is none: four right angles make the sides across from each other parallel": "there is none. Four right angles make the sides across from each other parallel",
+    "there are many, such as a thick letter L: six sides, five of its corners are square inside": "there are many, such as a thick letter L, which has six sides and five square corners inside",
+    "there is one kind: half of a square, cut corner to corner": "there is one kind, half of a square cut corner to corner",
+    "there is one, so there is still a way to find": "There is one, so there is still a way to find.",
+    "your child is right": "Your child is right.",
+    "think of a square made of four sticks: what happens if you push it sideways?": "Say, \"Think of a square made of four sticks. What happens if you push it sideways?\"",
+    "ask: must all four sides be equal? what does the rule for a rectangle say?": "Ask, \"Must all four sides be equal? What does the rule for a rectangle say?\"",
+    "ask for the reason: which rule of the square makes it a rhombus?": "Ask for the reason: \"Which rule of the square makes it a rhombus?\"",
+    "ask for the reason: what do four right angles do to the sides across from each other?": "Ask for the reason: \"What do four right angles do to the sides across from each other?\"",
+    "start with one square corner, then add four more sides": "Start with one square corner, then add four more sides.",
+    "start with the paper corner: mark the same length along both its edges, then join the ends": "Start with the paper corner: mark the same length along both its edges, then join the ends."
+   }
+  },
+  "talk-somebody-round": {
+   "title": "Talk me around",
+   "materials": "Paper and a pencil.",
+   "setup": "Play somebody who is very sure.",
+   "say": "Say, \"{says}. Am I right?\" Do not give in at once. Ask, \"But why?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Gives the rule and checks it on the shape.",
+     "means": "Your child may be arguing from properties.",
+     "next": "Change places: your child claims something false and you argue."
+    },
+    {
+     "see": "Says the teacher or the book says so.",
+     "means": "Your child may be right without a reason.",
+     "next": "Ask, \"How would you show it to someone without a book?\""
+    },
+    {
+     "see": "Gives in to you.",
+     "means": "You are the grown-up, so that is hard.",
+     "next": "Say, \"Never mind who says it. What does the rule say?\""
+    },
+    {
+     "see": "Shows it with a drawing or a sheet of paper.",
+     "means": "That is as good as words.",
+     "next": "Ask for one sentence to go with it."
+    }
+   ],
+   "values": {
+    "not right: a rectangle needs four right angles, nothing is said about long and short; a square has them": "not right. A rectangle needs four right angles, and nothing is said about long and short. A square has them",
+    "not right: sides and angles stay the same; diamond only tells how it stands": "not right. Sides and angles stay the same, and diamond only tells how it stands",
+    "not right: a square also needs right angles; a rhombus may lean": "not right. A square also needs right angles, and a rhombus may lean",
+    "right: every square is a rectangle, so it has whatever all rectangles have": "right. Every square is a rectangle, so it has whatever all rectangles have"
+   }
+  }
+ },
+ "lines": {
+  "asn": "Is it true always, sometimes or never? Tap one. Then tap the check mark.",
+  "asn.always": "Every shape of the first kind follows the rule the sentence names.",
+  "asn.sometimes": "Some shapes of the first kind are like that, and some are not.",
+  "asn.never": "No shape of the first kind can be or have what it says.",
+  "asn.circle": "A polygon has only straight sides. A circle has no straight sides."
+ }
+}

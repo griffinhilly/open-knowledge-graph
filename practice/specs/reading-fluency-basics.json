@@ -1,0 +1,378 @@
+{
+ "topic": "reading-fluency-basics",
+ "understand": {
+  "parts": "smooth reading is three things together: the right words, a natural pace, and a voice that fits the meaning",
+  "why": "when words come easily, more attention is left for what the text says",
+  "how": "read aloud often, with somebody who helps; read some pages three or four times, each time for a new reason, and read many new pages too",
+  "pause": "pause at commas and periods, and between groups of words that belong together",
+  "notfast": "fast is not the aim; many good readers slow down when a text is hard",
+  "always": "it changes with the text: a good reader of stories may be slow in a page about machines"
+ },
+ "can": {
+  "group": {
+   "claim": "recognize",
+   "does": "sees which words belong together"
+  },
+  "voice": {
+   "claim": "recognize",
+   "does": "chooses a voice that fits the meaning"
+  },
+  "again": {
+   "claim": "produce",
+   "does": "reads a short text several times, each time for a reason"
+  },
+  "coach": {
+   "claim": "explain",
+   "does": "tells a reader what would make the reading easier to follow"
+  }
+ },
+ "errors": {
+  "misses-a-broken-phrase": {
+   "looks": "says a chopped sentence is fine",
+   "suggests": "may look at the words and not at where the lines stand",
+   "next": "read it aloud both ways and ask which one you would say to a friend"
+  },
+  "any-pause-is-wrong": {
+   "looks": "says a sentence with good pauses is chopped",
+   "suggests": "may think that good reading has no pauses",
+   "next": "read a long sentence with no pause at all and hear how it runs out of air"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a voice that does not fit the words",
+   "suggests": "may not have worked out what is happening, or may be tapping fast",
+   "next": "ask what has happened to the person who is speaking"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pauses-that-fit",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "pauses",
+    "groups": {
+     "good": "the pauses fit",
+     "bad": "the pauses chop it up"
+    },
+    "items": [
+     {
+      "t": "The small dog / ran after / the ball.",
+      "g": "good",
+      "e": {
+       "bad": "any-pause-is-wrong"
+      }
+     },
+     {
+      "t": "My big sister / fixed the bike / in the yard.",
+      "g": "good",
+      "e": {
+       "bad": "any-pause-is-wrong"
+      }
+     },
+     {
+      "t": "After lunch / we walked / to the park.",
+      "g": "good",
+      "e": {
+       "bad": "any-pause-is-wrong"
+      }
+     },
+     {
+      "t": "The old train / rolled slowly / into town.",
+      "g": "good",
+      "e": {
+       "bad": "any-pause-is-wrong"
+      }
+     },
+     {
+      "t": "A gray cat / slept / on the warm roof.",
+      "g": "good",
+      "e": {
+       "bad": "any-pause-is-wrong"
+      }
+     },
+     {
+      "t": "We saw / a bright star / over the lake.",
+      "g": "good",
+      "e": {
+       "bad": "any-pause-is-wrong"
+      }
+     },
+     {
+      "t": "The tall man / sold us / two red apples.",
+      "g": "good",
+      "e": {
+       "bad": "any-pause-is-wrong"
+      }
+     },
+     {
+      "t": "The small / dog ran after the / ball.",
+      "g": "bad",
+      "e": {
+       "good": "misses-a-broken-phrase"
+      }
+     },
+     {
+      "t": "My big / sister fixed the / bike in the yard.",
+      "g": "bad",
+      "e": {
+       "good": "misses-a-broken-phrase"
+      }
+     },
+     {
+      "t": "After / lunch we walked to / the park.",
+      "g": "bad",
+      "e": {
+       "good": "misses-a-broken-phrase"
+      }
+     },
+     {
+      "t": "The / old train rolled slowly into / town.",
+      "g": "bad",
+      "e": {
+       "good": "misses-a-broken-phrase"
+      }
+     },
+     {
+      "t": "A gray / cat slept on the / warm roof.",
+      "g": "bad",
+      "e": {
+       "good": "misses-a-broken-phrase"
+      }
+     },
+     {
+      "t": "We saw a / bright star over / the lake.",
+      "g": "bad",
+      "e": {
+       "good": "misses-a-broken-phrase"
+      }
+     },
+     {
+      "t": "The tall / man sold us two / red apples.",
+      "g": "bad",
+      "e": {
+       "good": "misses-a-broken-phrase"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pick-the-voice",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "voice",
+    "pairs": [
+     {
+      "q": "My kite is gone. I miss it so much.",
+      "a": "sadly",
+      "near": [
+       "in a frightened voice"
+      ]
+     },
+     {
+      "q": "Give that back this minute!",
+      "a": "angrily",
+      "near": [
+       "begging"
+      ]
+     },
+     {
+      "q": "We won! We really won!",
+      "a": "joyfully",
+      "near": [
+       "angrily"
+      ]
+     },
+     {
+      "q": "Help! Something cold just touched my neck!",
+      "a": "in a frightened voice",
+      "near": [
+       "angrily"
+      ]
+     },
+     {
+      "q": "I can hardly keep my eyes open.",
+      "a": "sleepily",
+      "near": [
+       "sadly"
+      ]
+     },
+     {
+      "q": "How can this clock run backward? That is odd.",
+      "a": "in a puzzled voice",
+      "near": [
+       "sleepily"
+      ]
+     },
+     {
+      "q": "Please, please, may I have one more turn?",
+      "a": "begging",
+      "near": [
+       "in a puzzled voice"
+      ]
+     },
+     {
+      "q": "I am a robot. I do not have feelings.",
+      "a": "flat, like a machine",
+      "near": [
+       "sadly"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-it-three-times",
+   "can": "again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Every night the baker left one bun on the wall. Every morning it was gone. \"Birds,\" said his wife. \"Mice,\" said his son. Then snow fell, and beside the wall they saw the prints of two very small boots.",
+      "q": "Who may have taken the buns?",
+      "a": "somebody small who wears boots; the text does not say who"
+     },
+     {
+      "text": "The elevator stopped between two floors. Nobody spoke. Then an old man opened his bag, took out a pack of cards and sat down on the floor. \"We may be here a while,\" he said. \"Who wants to play?\"",
+      "q": "How do you think the old man felt?",
+      "a": "calm, or ready to make the best of it; he sat down and began a game"
+     },
+     {
+      "text": "Snails carry their homes on their backs. When the air is dry, a snail can pull itself inside and close the door with slime. The slime dries hard. When rain comes, the snail wakes up and moves on.",
+      "q": "Why does the snail close its shell?",
+      "a": "so that it does not dry out; the text says it does this when the air is dry"
+     },
+     {
+      "text": "Ida had never rowed a boat. The oars splashed and bumped. The boat went round and round. \"Pull with both arms,\" called her uncle from the shore. She did, and the boat went straight at last.",
+      "q": "Why did the boat go round at first?",
+      "a": "she did not pull evenly with both arms"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a screen",
+   "setup": "write or type the text large: {text} | first look together for hard words and read those alone",
+   "ask": "child reads it aloud three times, with a new reason each time | 1: get every word | 2: find the answer: {q} | 3: read it to a listener so that they can see it happen | answer to 2: {a} | no clock, no score | you may take a turn between, so child can hear it | a word said with the accent or in the way your family speaks is right, not a mistake",
+   "watch": [
+    {
+     "see": "the third time sounds more like talking",
+     "means": "reading it again may have freed attention for the meaning",
+     "next": "next time choose a new text; both help"
+    },
+    {
+     "see": "reads very fast and drops words",
+     "means": "may think fast is the aim",
+     "next": "say: I could not follow. read it to somebody who has never heard it"
+    },
+    {
+     "see": "stops at the same word each time",
+     "means": "that word is not known yet",
+     "next": "read it alone, part by part, then the whole sentence"
+    },
+    {
+     "see": "reads word by word",
+     "means": "is still working on the words; that is a stage",
+     "next": "read one sentence first yourself, child reads it right after you"
+    },
+    {
+     "see": "does not want to read it again",
+     "means": "the reason may feel empty, or it is too hard or too easy",
+     "next": "change the reason: a radio voice, a phone message; or take another text"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "coach-the-reader",
+   "can": "coach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "style": "very fast, with no stop anywhere",
+      "fix": "stop at each period, so that a listener can take it in"
+     },
+     {
+      "style": "one word at a time, with a gap after each word",
+      "fix": "say the words that belong together in one go, such as Dad's hat"
+     },
+     {
+      "style": "in one flat voice, also for the question",
+      "fix": "let the voice show the question and the surprise"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write this for both of you to see: Is that a goose on the roof? It is! It has Dad's hat, and it will not give it back.",
+   "ask": "read it aloud badly on purpose: {style} | say: you are my coach. what should I change? | do exactly what child says | then child reads it the way it should sound | one good tip: {fix} | ask: did I get the words right the first time? | yes; right words alone are not the whole of it",
+   "watch": [
+    {
+     "see": "names the thing to change and shows it",
+     "means": "may hear what makes reading easy to follow",
+     "next": "child records or hears own reading and is own coach"
+    },
+    {
+     "see": "says only: read better",
+     "means": "hears that something is off",
+     "next": "read it well, then badly: what changed?"
+    },
+    {
+     "see": "says it was fine, because all the words were right",
+     "means": "has a point about the words",
+     "next": "ask: what did the goose do? was that easy to hear?"
+    },
+    {
+     "see": "makes own voice very loud or very funny",
+     "means": "is playing with it; good",
+     "next": "ask for one that a stranger could follow"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "counting words in a minute": "it teaches hurry; the grown-up can hear progress without it",
+  "commas and other marks as rules": "a mark is a hint for the voice, not a count of seconds",
+  "reading along with a recording": "fine at home; needs no card"
+ },
+ "sources": [
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/wwc_foundationalreading_070516.pdf",
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf",
+  "https://www.nichd.nih.gov/publications/pubs/Documents/PRFbooklet.pdf",
+  "https://doi.org/10.1207/s15548430jlr3804_1 (abstract only)"
+ ],
+ "lines": {
+  "pauses": "read the sentence to yourself and stop for a moment at each line. do the pauses fit, or do they chop the sentence up?",
+  "pauses.good": "each pause comes between groups of words that belong together",
+  "pauses.bad": "a pause falls inside a group of words that belong together, such as a pause between the and ball",
+  "voice": "read the words to yourself. how would you say them aloud?",
+  "voice.why": "think what is happening to the person who speaks; the voice should show it"
+ }
+}

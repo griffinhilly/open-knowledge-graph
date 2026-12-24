@@ -26,10 +26,24 @@ status: validated
 Children recognize the hour hand on an analog clock and tell time to the hour (e.g., 3:00, 7:00). Telling time helps children understand daily routines and schedules.
 
 ## How It's Best Learned
-Use a large demonstration clock. Point to the hour hand and say the time together. Set the hour hand to different positions and practice reading the time. Connect to daily activities ("When the hour hand points to 12, it's time for lunch").
+Start when your child can read the numbers 1 to 12. You need a paper plate or paper circle, a short paper hand and, later, a long one.
+
+1. Put the numbers in the ring: 12 at the top, 6 at the bottom, 3 on the right side, 9 on the left, then the others.
+2. Use the short hand alone. Point it at a number and say the hour. Walk it around: eleven, twelve, then one again.
+3. At breakfast, lunch and supper look at a clock together and draw the short hand on a circle. Put the three in order at bedtime.
+4. Add the long hand at 12 for exactly on the hour. The short hand still tells which hour.
+5. Show that 7 in the morning and 7 in the evening look the same on the clock.
+
+Use the hours of your own home, since they differ from family to family. If your child is stuck, take the long hand off. If a number is not known, practice the ring without hands.
+
+Paper hands and paper cards are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use no pins or paper fasteners on the clock: they are small and sharp, and a choking risk. Tape cards down if anyone walks on them. No climbing to reach a clock.
 
 ## Common Misconceptions
-Confusing the hour and minute hands. Reading the number the hour hand is pointing to exactly rather than between two numbers at 30 minutes. Not understanding the hour repeats every 12 hours.
+- Reads the long hand and says 12. Take it off, read the short hand, then put it back.
+- Says thirteen after twelve. It is right in counting; on the clock it goes on with one.
+- Thinks each hour comes once a day. Set 7 o'clock and talk about the morning and the evening.
+- Thinks the clock shows an exact hour whenever the short hand is near a number. Check together whether the long hand is at 12.
+- Links one hour with one event only, such as 12 with lunch. On some days it differs; look at the clock and see.
 
 ## Questions
 
@@ -74,8 +88,8 @@ Confusing the hour and minute hands. Reading the number the hour hand is pointin
 
 A clock has two hands, and right now you are learning about the **hour hand** — the short one. When the hour hand points directly at a number, the time is that number o'clock: 3:00, 7:00, 11:00. At exactly o'clock, the other hand — the **minute hand** (the long one) — points straight up to the 12. So reading o'clock means checking two things: the short hand points at a number, and the long hand points up. Both tell you it's exactly on the hour.
 
-The numbers on a clock face go from 1 to 12. The hour hand moves slowly all the way around — so slowly you cannot see it move — and it takes 12 hours to complete one full circle. During a school day, the hour hand might travel from 8 to 9 to 10 to 11 to 12 and onward. Connecting clock positions to familiar daily events makes the clock meaningful: when the short hand points to 8, school might start; when it points to 12, it may be lunchtime. You're using the counting-to-10 skills you already have — the clock face shows the same numerals 1 through 12 — and matching a numeral to where the short hand is pointing.
+The numbers on a clock face go from 1 to 12. The hour hand moves slowly all the way around — so slowly you cannot see it move — and it takes 12 hours to complete one full circle. During a school day, the hour hand might travel from 8 to 9 to 10 to 11 to 12 and onward. Connecting clock positions to familiar daily events makes the clock meaningful: when the short hand points to 8, school might start; when it points to 12, it may be lunchtime. You use the numbers you know from counting to 10, and two more: 11 and 12. You match a number to where the short hand is pointing. After 12 the hours start again at 1, so each hour comes twice in a day and a night.
 
 The most important thing to get right is telling the two hands apart. A useful trick: the **hour** hand is the **short** hand ("hour" is the shorter word; "minute" is longer). At exactly 3:00, the short hand points at 3 and the long hand points straight up at 12. If you see the long hand pointing anywhere other than 12, the time is not exactly on the hour — that's for a later lesson. For now, whenever you see the long hand straight up, just name the number the short hand is pointing to and say "o'clock."
 
-Clock-reading is a skill built in steps. This lesson covers hours — the coarsest level. Later you will learn half-hours (when the minute hand points to 6), then five-minute intervals, and eventually exact minutes. Each step adds precision. For now, practice on a demonstration clock by setting the short hand to different numbers and naming the time. The more you connect clock positions to real moments in your day — wake up, breakfast, arrival at school, dismissal, bedtime — the more the clock becomes a tool you understand rather than a symbol you memorize.
+Clock-reading is a skill built in steps. This lesson covers hours — the coarsest level. Later you will learn half-hours (when the minute hand points to 6), then five-minute intervals, and eventually exact minutes. Each step adds precision. For now, practice on a paper plate clock by setting a short paper hand to different numbers and naming the time. The more you connect clock positions to real moments in your day — wake up, breakfast, arrival at school, dismissal, bedtime — the more the clock becomes a tool you understand rather than a symbol you memorize.

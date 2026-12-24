@@ -1,0 +1,263 @@
+{
+ "topic": "fact-family-relationships",
+ "understand": {
+  "one": "the facts of a family are one relationship: two parts and their whole",
+  "any": "it holds for any numbers, also for ones too big to work out and for ones nobody has told",
+  "change": "if one part grows by one and the other stays, the whole grows by one"
+ },
+ "can": {
+  "big": {
+   "claim": "transfer",
+   "does": "reads a take-away answer off an adding sum with big numbers"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "says which numbers of a family change when one part grows"
+  },
+  "secret": {
+   "claim": "explain",
+   "does": "tells the facts of a family without any numbers"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "too-big-to-work-out",
+   "can": "big",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 27,
+      "b": 15,
+      "n": 42
+     },
+     {
+      "a": 36,
+      "b": 18,
+      "n": 54
+     },
+     {
+      "a": 48,
+      "b": 25,
+      "n": 73
+     },
+     {
+      "a": 19,
+      "b": 64,
+      "n": 83
+     },
+     {
+      "a": 56,
+      "b": 37,
+      "n": 93
+     }
+    ]
+   },
+   "materials": "paper, crayon",
+   "setup": "write in big numbers: {a} + {b} = {n} | read it aloud for your child, point to each number as you say it",
+   "ask": "say: a friend worked this out with a calculator, and it is right. We do not have to work out anything | point to each number on the paper when you name it | ask: what is {n} take away {b}? | then: {n} take away {a}? | then: {b} and {a}? | after each: how do you know? | answers: {a}, then {b}, then {n}",
+   "watch": [
+    {
+     "see": "reads the answers off the sum",
+     "means": "may know that the parts and the whole stay together, whatever their size",
+     "next": "child writes a big one for you with a calculator"
+    },
+    {
+     "see": "names the right number, but cannot say how, or says: it is the one that is left",
+     "means": "may pick the number you did not name",
+     "next": "ask: what are {n} and {a} together? does the paper tell us? (it does not)"
+    },
+    {
+     "see": "says it is too hard, or begins to work it out",
+     "means": "big numbers can look like big work",
+     "next": "write 5 + 3 = 8; ask for 8 take away 3; then go back to the big one"
+    },
+    {
+     "see": "answers with the number that was taken away",
+     "means": "may have picked one of the parts",
+     "next": "cover that number on the paper: which part is still there?"
+    },
+    {
+     "see": "answers right, but reads the number in another way, such as digit by digit",
+     "means": "the idea may be there; the number word is another matter",
+     "next": "point to the number and say its name"
+    },
+    {
+     "see": "gets the first one and not the second",
+     "means": "may have found it by chance, or lost track",
+     "next": "lay a finger on the number that goes; what stays?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "one-more-moves-in",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 6,
+      "b": 3,
+      "n": 9,
+      "a1": 7,
+      "n1": 10,
+      "m": 10
+     },
+     {
+      "a": 2,
+      "b": 5,
+      "n": 7,
+      "a1": 3,
+      "n1": 8,
+      "m": 8
+     },
+     {
+      "a": 5,
+      "b": 3,
+      "n": 8,
+      "a1": 6,
+      "n1": 9,
+      "m": 9
+     },
+     {
+      "a": 3,
+      "b": 6,
+      "n": 9,
+      "a1": 4,
+      "n1": 10,
+      "m": 10
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "n": 8,
+      "a1": 7,
+      "n1": 9,
+      "m": 9
+     },
+     {
+      "a": 2,
+      "b": 6,
+      "n": 8,
+      "a1": 3,
+      "n1": 9,
+      "m": 9
+     }
+    ]
+   },
+   "materials": "{m} large blocks | three paper slips | crayon | three spoons",
+   "setup": "lay out {a} blocks and {b} blocks | write {a}, {b} and {n} on the slips | {a} and {b} lie by their blocks, {n} above both | a line under 6 and under 9 shows which way up they go",
+   "ask": "child checks that the slips are right | hold up one more block | say: this one is going to join the group of {a}. Which slips will be wrong then? | child lays a spoon on each slip that will have to change | then add the block and count | answer: {a} becomes {a1} and {n} becomes {n1}; {b} stays | then: say a take-away for the new blocks | {n1} − {a1} = {b} or {n1} − {b} = {a1}",
+   "watch": [
+    {
+     "see": "marks {a} and {n}, not {b}",
+     "means": "may see how a part and the whole go together",
+     "next": "ask: and if this block moves over to the other group? the whole stays then"
+    },
+    {
+     "see": "marks only {a}",
+     "means": "may look only at the place where something happens",
+     "next": "sweep a hand round all blocks: and how many altogether?"
+    },
+    {
+     "see": "marks all three",
+     "means": "may feel that any change changes everything",
+     "next": "add the block; count the group of {b}"
+    },
+    {
+     "see": "counts it all again before saying anything",
+     "means": "a sure way",
+     "next": "ask for the spoons first next time, then count"
+    },
+    {
+     "see": "marks the right ones, says an old take-away",
+     "means": "the new numbers are not in the sentence yet",
+     "next": "change the slips first, then read them"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "pictures-that-hide-numbers",
+   "can": "secret",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "circle",
+      "y": "square",
+      "z": "star"
+     },
+     {
+      "x": "sun",
+      "y": "moon",
+      "z": "cloud"
+     },
+     {
+      "x": "fish",
+      "y": "cat",
+      "z": "house"
+     },
+     {
+      "x": "heart",
+      "y": "leaf",
+      "z": "boat"
+     }
+    ]
+   },
+   "materials": "paper, crayon",
+   "setup": "draw a {x}, a plus sign, a {y}, an equals sign and a {z}",
+   "ask": "say: a number hides behind each picture. Nobody tells us which. We only know: {x} and {y} make {z} | ask: what is {z} take away {y}? what else must be true? | answer: {x}; also {z} take away {x} is {y}, and {y} and {x} make {z}",
+   "watch": [
+    {
+     "see": "says it with the pictures, without any number",
+     "means": "may see how parts and whole go together, whatever the numbers are",
+     "next": "child draws a picture sum for you"
+    },
+    {
+     "see": "makes up numbers and tries them",
+     "means": "a very good way to find out",
+     "next": "ask: does it still work with other numbers?"
+    },
+    {
+     "see": "says that nobody can know",
+     "means": "right about the numbers",
+     "next": "say: true; can we still say what is there when the {y} goes away?"
+    },
+    {
+     "see": "says {x} take away {z}",
+     "means": "may have the order mixed up",
+     "next": "ask: which one is made of the two others?"
+    },
+    {
+     "see": "would rather draw",
+     "means": "drawing is fun",
+     "next": "draw together, ask again another day"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "a screen game": "the number game is on the four neighbouring pages; it would show nothing new here",
+  "saying the facts of a small family, doubles, a fact that does not belong": "fact-families",
+  "merge": "this page says the same as fact-families; the three cards are its hardest level and could move there"
+ }
+}

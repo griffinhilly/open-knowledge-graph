@@ -1,0 +1,159 @@
+{
+ "title": "Going on with a pattern",
+ "intro": "Your child is learning that a row goes on by a rule, and that the rule and a start give the whole row. The rule can also be run backward, by undoing the step.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may not be looking for a rule yet.",
+   "next": "Write the step between each pair of numbers."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have turned plus and minus around.",
+   "next": "Ask, \"Does the row get larger or smaller? And which way are we going now?\""
+  },
+  "adds-the-first-step-again": {
+   "means": "Your child may be checking only the first step.",
+   "next": "Compare the second step with the first."
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"Right, that is the step. Now take it.\""
+  },
+  "slips-at-one-step": {
+   "means": "Your child may have made a slip in the check.",
+   "next": "Say the rule at each step and point."
+  },
+  "picks-the-first-that-looks-odd": {
+   "means": "Your child may be looking for what stands out instead of going step by step.",
+   "next": "Begin at the start. Stop at the first step that breaks the rule."
+  },
+  "goes-on-forward": {
+   "means": "Your child may read \"before\" as \"next\".",
+   "next": "Point to the empty place left of the row."
+  },
+  "repeats-the-last": {
+   "means": "Your child may be looking only at the last thing.",
+   "next": "Read the row aloud from the start with a beat."
+  },
+  "leaves-one-out": {
+   "means": "Your child may think that each kind comes once.",
+   "next": "Say the part aloud with a beat for each: red, red, blue."
+  },
+  "starts-the-part-again": {
+   "means": "Your child may think that every row stops after a whole part.",
+   "next": "Mark each whole part. Ask, \"What is left over at the end?\""
+  }
+ },
+ "tasks": {
+  "past-a-ten": {
+   "title": "The missing number",
+   "about": "This checks whether your child can find a missing number, also past a ten or a hundred."
+  },
+  "first-wrong-step": {
+   "title": "The first wrong step",
+   "about": "This checks whether your child can find the first wrong step in a longer row."
+  },
+  "before-and-in-the-middle": {
+   "title": "Before and in between",
+   "about": "This checks whether your child can go backward, and go on from the middle of a part."
+  },
+  "the-row-on-the-phone": {
+   "title": "The row on the phone",
+   "materials": "You need paper and a pencil.",
+   "setup": "Sit back to back. Give your child this row on a slip, and keep an empty sheet: {r}.",
+   "say": "Say, \"Do not read out the row. Tell me only how to make it: the start, the rule, and where to stop.\" Write exactly what was said, no more. Then compare. One way to say it: {a}.",
+   "watch": [
+    {
+     "see": "Tells the start, the rule and the end.",
+     "means": "Your child may see what a rule can do and what it cannot do alone.",
+     "next": "Ask, \"How would you tell somebody the row of a hundred places?\""
+    },
+    {
+     "see": "Forgets the start.",
+     "means": "The rule alone fits many rows.",
+     "next": "Begin somewhere else, keep to the rule, and show your row. Ask, \"What was missing?\""
+    },
+    {
+     "see": "Forgets where to stop.",
+     "means": "A rule goes on without end.",
+     "next": "Go on writing until your child stops you."
+    },
+    {
+     "see": "Reads the row out bit by bit.",
+     "means": "Your child may not have looked for the rule yet.",
+     "next": "Ask, \"How could you say it so short that it would also do for a hundred places?\""
+    }
+   ]
+  },
+  "two-ways-on": {
+   "title": "Two ways to go on",
+   "materials": "You need paper, and crayons or a pencil.",
+   "setup": "Draw or write only this start: {s}.",
+   "say": "Say, \"Each of us goes on for at least six more places, without looking at the other sheet.\" Then ask, \"What is your rule? Do both fit the start?\" If you both had the same, find another rule together. Two that fit: {a}. Or: {b}. Ask, \"Which one is right?\" Both are. With no rule given, the start does not settle it.",
+   "watch": [
+    {
+     "see": "Names a rule that fits the start and keeps to it.",
+     "means": "Your child may see that the rule makes the row.",
+     "next": "Ask, \"How much of the row would I have to show so that everybody goes on as you did?\""
+    },
+    {
+     "see": "Says that only one is right.",
+     "means": "Most puzzles have one in mind and do not say so.",
+     "next": "Test the other rule on every place of the start."
+    },
+    {
+     "see": "Goes on nicely, with no rule.",
+     "means": "That is a free design, and fine too.",
+     "next": "Ask, \"Could you tell me on the phone how it goes on?\" If not, it is no pattern yet."
+    },
+    {
+     "see": "Changes the rule on the way.",
+     "means": "That is easy to do in a long row.",
+     "next": "Say the rule aloud at each place."
+    }
+   ],
+   "safety": "Crayon bits are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "slip.four": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.four.why": "15 + 4 = 19. After 18 the steps are right again, but the numbers stay wrong.",
+  "slip.six": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.six.why": "17 + 6 = 23.",
+  "slip.seven": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.seven.why": "46 − 7 = 39.",
+  "slip.nine": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.nine.why": "36 + 9 = 45.",
+  "slip.double": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.double.why": "Double 12 is 24. 18 is 12 and 6 more.",
+  "slip.half": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.half.why": "Half of 20 is 10. Taking away 20 is another rule.",
+  "slip.three": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.three.why": "25 − 3 = 22.",
+  "slip.colors": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.colors.why": "After red and one blue, a second blue is due.",
+  "slip.claps": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.claps.why": "After clap comes stamp.",
+  "slip.twelve": "Somebody went on with this row by the rule. Which is the first wrong one? Tap one. Then tap the check mark.",
+  "slip.twelve.why": "58 + 12 = 70.",
+  "way.a4": "Which one stands just before the row begins? Tap one. Then tap the check mark.",
+  "way.a4.why": "Going back undoes the step: 11 − 4 = 7.",
+  "way.t5": "Which one stands just before the row begins? Tap one. Then tap the check mark.",
+  "way.t5.why": "Going back undoes the step: 40 + 5 = 45.",
+  "way.d": "Which one stands just before the row begins? Tap one. Then tap the check mark.",
+  "way.d.why": "Undo doubling by taking half. Half of 6 is 3.",
+  "way.t8": "Which one stands just before the row begins? Tap one. Then tap the check mark.",
+  "way.t8.why": "50 + 8 = 58, and 58 − 8 = 50.",
+  "way.a9": "Which one stands just before the row begins? Tap one. Then tap the check mark.",
+  "way.a9.why": "20 − 9 = 11, and 11 + 9 = 20.",
+  "way.m1": "What are the next two? Tap one. Then tap the check mark.",
+  "way.m1.why": "The part is not finished. It has had one moon and needs one more. Then comes sun.",
+  "way.m2": "What are the next two? Tap one. Then tap the check mark.",
+  "way.m2.why": "One red has come. The second is due, then blue.",
+  "way.m3": "What are the next two? Tap one. Then tap the check mark.",
+  "way.m3.why": "The part is not finished. C ends it, and A begins the next.",
+  "way.b1": "What would stand just before the first cup? Tap one. Then tap the check mark.",
+  "way.b1.why": "Before a part begins, the one before it ends, and it ends with fork.",
+  "way.b2": "What would stand just before the first high? Tap one. Then tap the check mark.",
+  "way.b2.why": "Before a part begins, the one before it ends, and it ends with low."
+ }
+}

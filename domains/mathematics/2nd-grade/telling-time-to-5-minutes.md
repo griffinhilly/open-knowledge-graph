@@ -25,15 +25,24 @@ status: validated
 # Telling Time to the Nearest 5 Minutes
 
 ## Core Idea
-An analog clock face is divided into 12 hour sections and 60 minute marks. The minute hand moves through all 60 marks in one hour; each of the 12 major marks represents 5 minutes. Reading time to the nearest 5 minutes means identifying which 5-minute mark the minute hand points to (using skip counting by 5s: 5, 10, 15, 20, …). For example, a minute hand pointing to the 7 means 35 minutes past the hour.
+A clock face has 12 numbers and 60 minute marks, and from one number to the next is 5 minutes. When the long hand points at a number, count by fives: at the 7 it is 35 minutes past. When it stands between two numbers, the nearest 5 minutes is the closer number: 4:37 is about 4:35, and 4:38 is about 4:40. Close to the 12 it can be the next hour: 11:58 is about 12:00.
 
 ## How It's Best Learned
-Use a demonstration clock with movable hands. Have students skip count by 5s while pointing around the clock face. Practice matching analog and digital representations. Introduce a.m. and p.m. once time-reading is fluent.
+1. At any moment of the day, ask your child for the time to the nearest 5 minutes, from a clock with hands.
+2. Ask, "Which number is the long hand closer to?" 1 or 2 minutes after a five go back, and 3 or 4 go on.
+3. Then look at the short hand. Ask which number it has passed. At 2:50 it nearly touches the 3, but it is still 2.
+4. Compare with a digital clock: 4:37 is about 4:35.
+5. Ask when about is good enough. For telling a friend it is, and for catching a train it is not.
+6. Draw a clock without numbers and read it together: top 0, right 15, bottom 30, left 45.
+
+If your child is stuck, read the hour first with the long hand covered.
 
 ## Common Misconceptions
-- Reading the minute hand position as an hour (seeing the 7 and saying 'seven o'clock').
-- Confusing the hour hand (short) and minute hand (long).
-- Not knowing that the hour hand moves slowly — it is between two numbers for most of the hour.
+- Reads the 7 as 7 minutes or as seven o'clock. Count by fives from the 12, touching each number.
+- Takes the hour that is coming. At 2:50 the short hand is close to the 3 but has not reached it, so point that out.
+- Swaps the hands. The short one is for hours, so cover the other.
+- Always goes back to the last five, or always on. Ask which one is closer.
+- At 11:58 says 11:00. Count on two minutes to 12:00, so the nearest is 12:00.
 
 ## Questions
 
@@ -42,44 +51,52 @@ Use a demonstration clock with movable hands. Have students skip count by 5s whi
   type: multiple-choice
   options:
     - "9:02 — because the minute hand is on 9"
-    - "2:45 — because the hour is 2 (the last number passed) and 9 × 5 = 45 minutes"
+    - "2:45, because the 9 means 45 minutes"
     - "3:45 — because the hour hand is heading toward 3"
     - "2:09 — because there are 9 minutes past 2"
   answer: 1
-  explanation: "Two things to get right: (1) The minute hand on 9 means 9 × 5 = 45 minutes — you skip-count by 5s, not read the number directly. (2) The hour hand between 2 and 3 means the hour is 2, the last number it passed — never the number it's heading toward. Options A and D both misread the minute hand as a literal number of minutes; option C takes the wrong hour."
+  explanation: "Count by fives to the 9: it is 45 minutes. The short hand has passed the 2 and has not reached the 3, so the hour is 2. 9:02 mixes up the two hands. 2:09 reads the 9 as 9 minutes. 3:45 takes the hour that is still to come."
 
 - question: "Why does skip-counting by 5s help you read the minute hand on a clock?"
   type: multiple-choice
   options:
     - "It doesn't — you read the numbers 1–12 directly as the minutes"
-    - "The 12 positions on the clock face each represent 5 minutes, so each number the minute hand points to equals that number times 5"
+    - "From each number to the next, the long hand takes 5 minutes"
     - "Skip-counting by 5s tells you what hour it is"
     - "You skip-count to add the hour and minutes together"
   answer: 1
-  explanation: "The clock face divides 60 minutes into 12 equal segments of 5 minutes each. The minute hand on the 1 = 5 minutes, on the 2 = 10 minutes, on the 3 = 15 minutes, and so on. This is exactly the skip-counting sequence: 5, 10, 15, 20... Learning to count around the clock by 5s is the core skill for reading minutes."
+  explanation: "The long hand goes around in 60 minutes and passes 12 numbers, so that is 5 minutes for each. At the 1 it is 5, at the 2 it is 10 and at the 3 it is 15."
 
 - question: "For most of the hour, the hour hand is between two numbers rather than pointing exactly at one."
   type: true-false
   answer: true
-  explanation: "The hour hand moves continuously and slowly throughout the hour — it only points exactly at a number at the moment the hour begins. By 15 minutes past, it has already moved a quarter of the way toward the next number. This is why you always read the last number the hour hand passed, not the nearest one."
+  explanation: "The short hand creeps on all the time. It points straight at a number only when an hour begins. At half past it is halfway to the next number. So take the number it has passed."
 
 - question: "If the minute hand points to the 4, the clock shows 4 minutes past the hour."
   type: true-false
   answer: false
-  explanation: "The minute hand pointing to 4 means 4 × 5 = 20 minutes. The numbers on a clock don't show minutes directly — they are markers for every 5 minutes. Reading the minute hand as a literal number of minutes is the most common mistake when learning to tell time."
+  explanation: "The minute hand pointing to 4 means 4 × 5 = 20 minutes. The numbers on a clock don't show minutes directly — they are markers for every 5 minutes. 4 is the number printed there; count by fives to it: 5, 10, 15, 20."
 
 - question: "The minute hand on a clock points to the 7. How many minutes past the hour is it? Walk through the steps to figure it out."
   type: short-answer
   answer: "35 minutes past the hour. Skip-count by 5s from the 12 around to the 7: 5 (at 1), 10 (at 2), 15 (at 3), 20 (at 4), 25 (at 5), 30 (at 6), 35 (at 7)."
-  explanation: "Each number on the clock face is 5 minutes further along than the previous one. To find the minutes, count how many 5s you need to reach that number, or just skip-count by 5s around the clock until you land on the number the minute hand points to. The 7 is the seventh stop in the skip-count sequence, giving 35 minutes."
+  explanation: "Each number is 5 minutes more than the one before. The 7 is the seventh stop, and 7 × 5 = 35."
 ```
 
 ## Explainer
 
-You already know two special positions of the minute hand: when it points to 12, it's exactly on the hour, and when it points to 6, it's "half past" — 30 minutes in. Now you're going to read the minute hand at any of the 12 numbered positions on the clock face. The key insight that connects this to your skip-counting by 5s: those 12 numbers divide the full 60 minutes of an hour into 12 equal chunks of 5 minutes each.
+Think of a clock as a number line from 0 to 60, bent into a circle. 0 is at the top, 15 is at the right, 30 is at the bottom and 45 is at the left.
 
-Here's how to see it: the clock face is really a number line from 0 to 60, bent into a circle. The 12 at the top represents 0 minutes (and also 60, since they're the same point). Traveling clockwise, every number adds 5 more minutes — the 1 is 5 minutes, the 2 is 10 minutes, the 3 is 15 minutes, and so on. You've practiced skip-counting by 5s (5, 10, 15, 20, 25, 30...), and that exact sequence maps directly onto the clock: touch the 1 and say "5," touch the 2 and say "10," all the way around. When the **minute hand** (the long one) points to the 7, you skip-count around: 5, 10, 15, 20, 25, 30, 35 — so it's 35 minutes past the hour.
+Often the long hand stands between two numbers. Then you give the time to the nearest 5 minutes and say about. Find the two fives on both sides and take the closer one. The small marks help you. If the hand is 1 or 2 marks past a five, go back to it. If it is 3 or 4 marks past, go on to the next five.
 
-Reading the full time requires combining two pieces of information. The **hour hand** (the short one) tells you which hour you're in. The minute hand tells you how many minutes past that hour. The tricky part: the hour hand moves continuously, so it's usually between two numbers, not pointing exactly at one. Always read the hour from the number the hour hand most recently passed — not the one it's heading toward. If the hour hand is between 4 and 5, the hour is 4, and you read the minutes from the minute hand to get something like 4:20 or 4:45.
+Try 3:13. It lies between 3:10 and 3:15. It is 3 minutes past 3:10 and only 2 minutes before 3:15. So it is about 3:15.
 
-Digital clocks show the same information in a different format — 4:35 means 4 hours and 35 minutes past midnight (or noon). When you read an analog clock and get "35 minutes past 4," you can write it as 4:35. Connecting the two formats helps reinforce what the numbers mean: the number before the colon is the hour, and the two digits after it are the minutes, always counted from 0 to 59.
+Then find the hour. The short hand moves all the time, so it is mostly between two numbers. The hour is the number it has passed. Between the 4 and the 5, the hour is 4, even when the hand nearly touches the 5.
+
+Check with both hands. At 4:50 the short hand must be close to the 5. If it is close to the 4, you read one hand wrong.
+
+Rounding can take you into the next hour. 5:59 is about 6:00.
+
+On a digital clock, the hour stands before the two dots. The minutes stand after them, always with two digits. You see 2:05, not 2:5.
+
+Saying about is fine when a friend asks you the time. When you have a train to catch, you need the exact minute. Then count the small marks one by one.

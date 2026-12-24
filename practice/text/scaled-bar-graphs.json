@@ -1,0 +1,131 @@
+{
+ "title": "Bar graphs that count in steps",
+ "intro": "Your child is learning to find what one step at the side of a bar graph is worth, and to draw graphs with even steps from 0.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "Your child may be taking each line for 1.",
+   "next": "Say what the first line above 0 is worth, then count up by that."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may be slipping to the next bar.",
+   "next": "Put a finger on the name and go straight up."
+  },
+  "one-line-off": {
+   "means": "Your child may be slipping while going across from the top of the bar.",
+   "next": "Lay a ruler from the top of the bar to the numbers."
+  },
+  "leaves-a-bar-out": {
+   "means": "Your child may be skipping a bar.",
+   "next": "Tick each bar when it is added."
+  },
+  "step-is-too-small": {
+   "means": "Your child may not have counted up all ten lines.",
+   "next": "Count up ten steps and ask, \"Do you get there?\""
+  },
+  "step-is-larger-than-needed": {
+   "means": "Your child may be taking the first step that works.",
+   "next": "Try the next smaller step and ask, \"Does it still fit?\""
+  }
+ },
+ "tasks": {
+  "bars-in-steps": {
+   "title": "Bars in steps",
+   "about": "This checks whether your child can read bars in steps of 2, 5 and 10."
+  },
+  "which-step-fits": {
+   "title": "Which step fits?",
+   "about": "This checks whether your child can find the smallest step with which the largest number fits."
+  },
+  "is-the-side-right": {
+   "title": "Is the side right?",
+   "materials": "You need paper, a pencil and a ruler.",
+   "setup": "Draw the side line of a bar graph with these numbers, from the bottom up: {s}.",
+   "say": "Say, \"Somebody began a bar graph. Can we use this side? What would you change, and why?\" Your child draws the side again if it needs it, then draws a bar for 10 on it. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Counts up the steps and says what each is worth.",
+     "means": "Your child reads the side as a number line.",
+     "next": "Ask, \"Where would 12 be?\""
+    },
+    {
+     "see": "Looks at the numbers, not at the distances.",
+     "means": "Your child may think the order is enough.",
+     "next": "Measure from one number to the next with a paper strip."
+    },
+    {
+     "see": "Finds a fault where there is none.",
+     "means": "One version is right.",
+     "next": "Ask, \"Is each step worth the same? Is each one as long?\""
+    },
+    {
+     "see": "Wants to write every number.",
+     "means": "This works, but gets crowded.",
+     "next": "Ask, \"What could we leave out and still know where 7 is?\""
+    }
+   ]
+  },
+  "half-a-minute-counts": {
+   "title": "Half a minute counts",
+   "materials": "You need a clock or timer that shows seconds, squared paper or paper with ten lines, and a pencil.",
+   "setup": "Do four things for half a minute each: {t}. One of you does it, and the other counts or keeps the time.",
+   "say": "Your child writes the four numbers in a table. Ask, \"What is the largest? Which step fits on ten lines: 2, 5, 10 or 20?\" Your child writes the step at the side, from 0, and draws the bars. Ask, \"Which bars end between two lines? What do you do with them?\" Then ask, \"How many more is the most than the fewest? How many in all?\"",
+   "watch": [
+    {
+     "see": "Chooses the step by the largest number.",
+     "means": "Your child plans before drawing.",
+     "next": "Ask, \"What would the graph look like with a step twice as large?\""
+    },
+    {
+     "see": "Starts drawing with steps of 1 and runs out of paper.",
+     "means": "Now the reason for a step is clear.",
+     "next": "Ask, \"How much must each line be worth so that it fits?\""
+    },
+    {
+     "see": "All bars end on a line, though the numbers do not.",
+     "means": "Your child may be rounding to the nearest line.",
+     "next": "Ask, \"Is 23 the same as 25? Where would 23 end?\""
+    },
+    {
+     "see": "Adds when asked how many more, or the other way round.",
+     "means": "The words are close.",
+     "next": "Point and ask, \"The bit that sticks out, or both bars together?\""
+    }
+   ],
+   "safety": "Sit down. Stop when a hand gets tired. Be soft, and do not make noise close to an ear."
+  },
+  "between-two-lines": {
+   "title": "Between two lines",
+   "materials": "You need paper, a pencil and a ruler.",
+   "setup": "Draw a side with even steps and put the numbers {lo} and {hi} on two lines next to each other. Draw a bar that ends {h}. It shows the number of people who came to a picnic.",
+   "say": "Ask, \"How many people came? Can you say it exactly?\" Say, \"A friend says {lo}, another one says {hi}. What do you think?\" Ask, \"What would you change in the graph if people had to know the exact number?\" Answer: {a}. Writing the number on the bar, or using a smaller step, tells it exactly.",
+   "watch": [
+    {
+     "see": "Says a number between the two, and that it is not exact.",
+     "means": "Your child reads the space, not only the lines.",
+     "next": "Ask, \"Which numbers are surely wrong?\""
+    },
+    {
+     "see": "Takes one of the two numbers on the lines.",
+     "means": "Your child may think a bar must end on a line.",
+     "next": "Ask, \"Does it touch that line?\""
+    },
+    {
+     "see": "Counts lines and adds 1 for the bit.",
+     "means": "Your child may be taking a step for one.",
+     "next": "Ask, \"How much is the whole step worth? And half of it?\""
+    },
+    {
+     "see": "Says that nobody can know.",
+     "means": "Your child is right about the exact number.",
+     "next": "Ask, \"Could it be 100? So what do we know?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step": "The paper has ten lines above 0. What is the smallest step that fits? Tap one. Then tap the check mark.",
+  "step.two": "Ten steps of 2 reach 20. That is enough.",
+  "step.five": "Ten steps of 2 reach only 20. Ten steps of 5 reach 50.",
+  "step.ten": "Ten steps of 5 reach only 50. Ten steps of 10 reach 100."
+ }
+}

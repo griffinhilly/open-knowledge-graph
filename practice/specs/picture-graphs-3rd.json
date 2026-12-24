@@ -1,0 +1,602 @@
+{
+ "topic": "picture-graphs-3rd",
+ "understand": {
+  "key": "the key says what one picture is worth; without it the graph tells nothing certain",
+  "times": "pictures times key gives how many; how many divided by key gives the pictures",
+  "half": "half a picture is worth half the key",
+  "rekey": "the same pictures with another key tell other numbers; the longest row stays the longest",
+  "back": "a graph can be checked by reading it back"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads whole and half pictures with keys such as 6, 8 and 20"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds the key from the pictures and the number"
+  },
+  "rekey": {
+   "claim": "explain",
+   "does": "says what changes and what stays when the key changes"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "makes a graph from a table that somebody else can read back"
+  }
+ },
+ "errors": {
+  "counts-the-pictures": {
+   "looks": "gives the number of stars",
+   "suggests": "may not look at what one star is worth",
+   "next": "point to the key: how many does one star stand for?"
+  },
+  "counts-a-half-as-whole": {
+   "looks": "counts half a star as a whole one",
+   "suggests": "may miss that a half is worth half as much",
+   "next": "cover all but the half star: how many is that?"
+  },
+  "leaves-the-half-out": {
+   "looks": "counts the whole pictures, not the half",
+   "suggests": "may think a half does not count",
+   "next": "cover the whole ones: what is the half worth?"
+  },
+  "reads-the-wrong-row": {
+   "looks": "gives the number of another row",
+   "suggests": "may slip a row up or down on the way across",
+   "next": "put a finger under the row and go across"
+  },
+  "one-picture-off": {
+   "looks": "is off by one star",
+   "suggests": "may have lost count",
+   "next": "count the stars again, a finger on each"
+  },
+  "adds-instead": {
+   "looks": "adds two numbers where that is not asked",
+   "suggests": "may take the numbers and add them",
+   "next": "ask: what happens here? act it out or draw it"
+  },
+  "reads-one-row": {
+   "looks": "gives the larger row only",
+   "suggests": "may stop after reading one row",
+   "next": "read the other row too, then compare"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks an answer that is close to the right one",
+   "suggests": "may have the idea, with a slip on the way",
+   "next": "work it out again and say each step"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not belong",
+   "suggests": "may be a guess",
+   "next": "do one together first"
+  }
+ },
+ "lines": {
+  "key": "How many people is one picture worth?",
+  "key.why": "share the people out over the pictures; a half picture gets half as many as a whole one"
+ },
+ "tasks": [
+  {
+   "id": "stars-with-harder-keys",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "starGraph",
+   "params": {
+    "labels": [
+     "cats",
+     "dogs",
+     "birds",
+     "fish",
+     "frogs",
+     "bees",
+     "hens"
+    ],
+    "worth": [
+     6,
+     8,
+     20
+    ],
+    "tall": [
+     1,
+     5
+    ],
+    "asks": [
+     "read",
+     "more"
+    ],
+    "half": true
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-key",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "key",
+    "pairs": [
+     {
+      "q": "4 pictures show 8 people.",
+      "a": "2",
+      "near": [
+       "4",
+       "3"
+      ]
+     },
+     {
+      "q": "6 pictures show 12 people.",
+      "a": "2",
+      "near": [
+       "4",
+       "3",
+       "6"
+      ]
+     },
+     {
+      "q": "3 pictures show 9 people.",
+      "a": "3",
+      "near": [
+       "6",
+       "4",
+       "2"
+      ]
+     },
+     {
+      "q": "5 pictures show 15 people.",
+      "a": "3",
+      "near": [
+       "6",
+       "4",
+       "2",
+       "5"
+      ]
+     },
+     {
+      "q": "4 pictures show 12 people.",
+      "a": "3",
+      "near": [
+       "6",
+       "4",
+       "2"
+      ]
+     },
+     {
+      "q": "4 pictures show 16 people.",
+      "a": "4",
+      "near": [
+       "8",
+       "2",
+       "5",
+       "3"
+      ]
+     },
+     {
+      "q": "5 pictures show 20 people.",
+      "a": "4",
+      "near": [
+       "8",
+       "2",
+       "5",
+       "3"
+      ]
+     },
+     {
+      "q": "3 pictures show 12 people.",
+      "a": "4",
+      "near": [
+       "8",
+       "2",
+       "5",
+       "3"
+      ]
+     },
+     {
+      "q": "6 pictures show 24 people.",
+      "a": "4",
+      "near": [
+       "8",
+       "2",
+       "5",
+       "3",
+       "6"
+      ]
+     },
+     {
+      "q": "4 pictures show 20 people.",
+      "a": "5",
+      "near": [
+       "10",
+       "6",
+       "4"
+      ]
+     },
+     {
+      "q": "5 pictures show 25 people.",
+      "a": "5",
+      "near": [
+       "10",
+       "6",
+       "4"
+      ]
+     },
+     {
+      "q": "3 pictures show 15 people.",
+      "a": "5",
+      "near": [
+       "10",
+       "6",
+       "4",
+       "3"
+      ]
+     },
+     {
+      "q": "6 pictures show 30 people.",
+      "a": "5",
+      "near": [
+       "10",
+       "6",
+       "4"
+      ]
+     },
+     {
+      "q": "3 pictures show 18 people.",
+      "a": "6",
+      "near": [
+       "3",
+       "5"
+      ]
+     },
+     {
+      "q": "4 pictures show 24 people.",
+      "a": "6",
+      "near": [
+       "3",
+       "5",
+       "4"
+      ]
+     },
+     {
+      "q": "5 pictures show 30 people.",
+      "a": "6",
+      "near": [
+       "3",
+       "5"
+      ]
+     },
+     {
+      "q": "3 pictures show 24 people.",
+      "a": "8",
+      "near": [
+       "4",
+       "3"
+      ]
+     },
+     {
+      "q": "2 pictures show 16 people.",
+      "a": "8",
+      "near": [
+       "4",
+       "2"
+      ]
+     },
+     {
+      "q": "5 pictures show 40 people.",
+      "a": "8",
+      "near": [
+       "4",
+       "5"
+      ]
+     },
+     {
+      "q": "3 pictures show 30 people.",
+      "a": "10",
+      "near": [
+       "20",
+       "5",
+       "3"
+      ]
+     },
+     {
+      "q": "4 pictures show 40 people.",
+      "a": "10",
+      "near": [
+       "20",
+       "5",
+       "4"
+      ]
+     },
+     {
+      "q": "2 pictures show 20 people.",
+      "a": "10",
+      "near": [
+       "20",
+       "5",
+       "2"
+      ]
+     },
+     {
+      "q": "6 pictures show 60 people.",
+      "a": "10",
+      "near": [
+       "20",
+       "5",
+       "6"
+      ]
+     },
+     {
+      "q": "2 pictures show 40 people.",
+      "a": "20",
+      "near": [
+       "10",
+       "2"
+      ]
+     },
+     {
+      "q": "3 pictures show 60 people.",
+      "a": "20",
+      "near": [
+       "10",
+       "3"
+      ]
+     },
+     {
+      "q": "2 pictures and a half show 5 people.",
+      "a": "2",
+      "near": [
+       "3",
+       "4"
+      ]
+     },
+     {
+      "q": "3 pictures and a half show 7 people.",
+      "a": "2",
+      "near": [
+       "4",
+       "3"
+      ]
+     },
+     {
+      "q": "2 pictures and a half show 10 people.",
+      "a": "4",
+      "near": [
+       "3",
+       "5",
+       "8",
+       "2"
+      ]
+     },
+     {
+      "q": "1 picture and a half show 6 people.",
+      "a": "4",
+      "near": [
+       "3",
+       "6",
+       "8",
+       "2",
+       "5"
+      ]
+     },
+     {
+      "q": "4 pictures and a half show 18 people.",
+      "a": "4",
+      "near": [
+       "5",
+       "8",
+       "2",
+       "3"
+      ]
+     },
+     {
+      "q": "2 pictures and a half show 15 people.",
+      "a": "6",
+      "near": [
+       "5",
+       "8",
+       "3"
+      ]
+     },
+     {
+      "q": "1 picture and a half show 9 people.",
+      "a": "6",
+      "near": [
+       "5",
+       "3"
+      ]
+     },
+     {
+      "q": "2 pictures and a half show 20 people.",
+      "a": "8",
+      "near": [
+       "10",
+       "4"
+      ]
+     },
+     {
+      "q": "1 picture and a half show 12 people.",
+      "a": "8",
+      "near": [
+       "6",
+       "4"
+      ]
+     },
+     {
+      "q": "2 pictures and a half show 25 people.",
+      "a": "10",
+      "near": [
+       "8",
+       "20",
+       "5"
+      ]
+     },
+     {
+      "q": "4 pictures and a half show 45 people.",
+      "a": "10",
+      "near": [
+       "20",
+       "5"
+      ]
+     },
+     {
+      "q": "1 picture and a half show 15 people.",
+      "a": "10",
+      "near": [
+       "8",
+       "20",
+       "5"
+      ]
+     },
+     {
+      "q": "2 pictures and a half show 50 people.",
+      "a": "20",
+      "near": [
+       "10"
+      ]
+     },
+     {
+      "q": "1 picture and a half show 30 people.",
+      "a": "20",
+      "near": [
+       "10"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "same-stars-new-key",
+   "can": "rekey",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "swim 5 stars, run 3, dance 4",
+      "k": "2 people",
+      "n": "10 people",
+      "a": "with the first key 10, 6 and 8 people; with the new key 50, 30 and 40; swim still leads, now by 10 more than dance, not by 2"
+     },
+     {
+      "r": "fish 6 stars, birds 4, frogs 2",
+      "k": "5 animals",
+      "n": "4 animals",
+      "a": "with the first key 30, 20 and 10 animals; with the new key 24, 16 and 8; fish still leads, now by 8, not by 10"
+     },
+     {
+      "r": "tea 3 stars, milk 4, juice 1",
+      "k": "10 cups",
+      "n": "20 cups",
+      "a": "with the first key 30, 40 and 10 cups; with the new key 60, 80 and 20; milk still leads, now by 20 more than tea, not by 10"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw the rows, all from one start line: {r} | write the key: one star is {k}",
+   "ask": "ask: how many are in each row? how far is the first in front of the second? | then cross out the key and write: one star is {n} | ask before any sum: what changes? what stays the same? | child works it out | answer: {a}",
+   "watch": [
+    {
+     "see": "says: the order stays, all the numbers change",
+     "means": "may see what the pictures tell and what the key tells",
+     "next": "ask: which key would make the lead exactly 100?"
+    },
+    {
+     "see": "says nothing changes, because the stars are the same",
+     "means": "may read the pictures only",
+     "next": "ask: if each star is a bus with that many people in it, how many are in the row now?"
+    },
+    {
+     "see": "adds the new key to the old numbers",
+     "means": "may think a new key is something extra",
+     "next": "go star by star: count up by the new key"
+    },
+    {
+     "see": "compares the wrong two rows",
+     "means": "easy to mix up",
+     "next": "point: longest row, next longest row"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-you-read-it-back",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Monday 12, Tuesday 18, Wednesday 6, Thursday 15",
+      "k": "6, with half pictures, or 3",
+      "x": "books lent"
+     },
+     {
+      "t": "oak 20, elm 35, birch 10, pine 25",
+      "k": "10, with half pictures, or 5",
+      "x": "trees in a park"
+     },
+     {
+      "t": "north 16, south 28, east 8, west 20",
+      "k": "4, or 8, with half pictures",
+      "x": "boats"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | pencil | a second reader who has not seen the table: you, or somebody else",
+   "setup": "child gets the table on a slip of paper: {x}: {t} | the reader does not see it",
+   "ask": "say: draw a picture graph of this with a key, so that nobody has to draw more than ten pictures in a row | child draws, writes the key and the names of the rows | the reader reads the graph and writes the numbers down | lay both lists side by side: are they the same? if not, where did it go wrong: in the drawing or in the reading? | keys that work: {k}; others may work too",
+   "watch": [
+    {
+     "see": "chooses a key, divides, checks by multiplying back",
+     "means": "moves both ways between number and picture",
+     "next": "ask: which row would be hardest with a key of 20?"
+    },
+    {
+     "see": "forgets to write the key",
+     "means": "common: the one who draws knows it",
+     "next": "let the reader say aloud what they see: 3 pictures of something"
+    },
+    {
+     "see": "draws one picture for each",
+     "means": "works for small numbers; here it is too many",
+     "next": "ask: what if one picture stood for 5, or for some other number?"
+    },
+    {
+     "see": "a number does not come out even with the key",
+     "means": "then a half may help, or another key",
+     "next": "ask: what is left over? is it half of the key?"
+    },
+    {
+     "see": "pictures of different size, or rows that do not start level",
+     "means": "then the eye is misled",
+     "next": "ask: can I see at once which row is longest?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "half pictures in a key of 10 or 4, rounding large numbers": "scaled-picture-graphs",
+  "which key divides all numbers": "picture-graphs-read-create-2nd",
+  "numbers that do not fit the key": "picture-graphs-with-scale"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/pictograph",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/"
+ ]
+}

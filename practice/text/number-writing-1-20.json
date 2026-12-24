@@ -1,0 +1,151 @@
+{
+ "title": "Writing numbers 1 to 20",
+ "intro": "Your child is learning that in a number with two digits the place matters, so 14 and 41 are different. From thirteen to nineteen we hear the small part first and write it on the right.",
+ "errors": {},
+ "tasks": {
+  "the-row-below": {
+   "title": "The row below",
+   "materials": "A sheet with two rows of ten boxes, one row right below the other, and a crayon.",
+   "setup": "Write 1 to 10 in the top row. In the bottom row, write these in their places: {done}.",
+   "say": "\"Write the numbers that are missing below.\" They are {todo}. Then ask, \"Look at the top row and the bottom row. What is the same? What is different?\" Below 1 to 9 stands the same sign with a 1 in front. Below 10 stands 20.",
+   "watch": [
+    {
+     "see": "Fills them in, and tells what repeats.",
+     "means": "Your child may see how the teen numbers are made.",
+     "next": "Cover the top row and ask your child to write one of them again."
+    },
+    {
+     "see": "Writes all the small signs first, then the ones in front.",
+     "means": "Your child has found the pattern.",
+     "next": "Ask, \"What does that 1 in front tell us?\""
+    },
+    {
+     "see": "Writes one with the signs changed round.",
+     "means": "Your child may go by the way it sounds.",
+     "next": "Read {eg} together, look up at the {top} above it and ask, \"Where does the 1 go?\""
+    },
+    {
+     "see": "Counts from one to find each.",
+     "means": "It is a good way.",
+     "next": "Start at 11 instead."
+    },
+    {
+     "see": "Has had enough after two.",
+     "means": "Two are plenty.",
+     "next": "Write the rest yourself and let your child read them."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "coat-tickets": {
+   "title": "Coat tickets",
+   "materials": "Three strips of paper, a crayon, three soft toys, and three socks as their coats.",
+   "setup": "Fold each strip in half and open it again. Draw a line along the bottom of each half to show which way up. Say that the toys want to leave their coats.",
+   "say": "Say these numbers one at a time and show nothing: {nums}. Your child writes each one on both halves of a strip. Tear it in two, give one half to the toy and put one on its coat. Mix the coats and ask, \"Which coat belongs to which toy?\" Your child finds them by the tickets.",
+   "watch": [
+    {
+     "see": "Both halves say the right number, and the coat is found.",
+     "means": "Your child may write what is heard so that it can be used.",
+     "next": "Swap: you write and your child runs the coat room."
+    },
+    {
+     "see": "One half says {eg}, the other {swap}.",
+     "means": "Your child knows the signs, and their places may not be settled.",
+     "next": "Ask, \"Which one says {name}?\" The 1 for the ten stands on the left."
+    },
+    {
+     "see": "Both halves say {swap}.",
+     "means": "Your child may write what is heard first. This is common.",
+     "next": "Draw one long line and some dots for {name}, and show that the ten is written on the left."
+    },
+    {
+     "see": "A sign is back to front, and the places are right.",
+     "means": "This is common while learning, and it is still {name} if you can read it.",
+     "next": "Go on with the game."
+    },
+    {
+     "see": "Does not know how one is written.",
+     "means": "It may be new.",
+     "next": "Find it on a calendar and copy it."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Paper is not for a child who mouths things."
+  },
+  "my-hand-does-not-know": {
+   "title": "Tell my hand",
+   "materials": "Paper and a crayon.",
+   "setup": "Sit side by side, facing the same way. Pretend that your hand can write 0 to 9, but does not know how to put them together.",
+   "say": "\"I want to write {name}. Which sign first? And then? Where does it go?\" Write just what you are told. If no place is named, put the second sign on the right. Then ask, \"Read it. Is it what we wanted, or do we change something?\" The answer is {right}: {say}.",
+   "watch": [
+    {
+     "see": "Names the signs and their places.",
+     "means": "Your child may know how the number is built.",
+     "next": "Ask, \"What would you tell my hand for the next number?\""
+    },
+    {
+     "see": "Names them the other way round, so that {oops} stands there.",
+     "means": "Your child may go by the ear, or not be sure of the places.",
+     "next": "Leave it there, write {right} below and ask, \"Which one says {name}?\""
+    },
+    {
+     "see": "Starts with the sign on the right, then sends the other to its left.",
+     "means": "This is right: the place counts, and it does not matter which was written first.",
+     "next": "Say, \"That works too. Most people start on the left.\""
+    },
+    {
+     "see": "Says, \"Just write {name}.\"",
+     "means": "Your child knows the name.",
+     "next": "Say, \"My hand does not know that word. Which signs does it need?\""
+    },
+    {
+     "see": "Takes the crayon and writes it.",
+     "means": "Your child can do more than tell.",
+     "next": "Read it aloud. Then ask your child to tell you why it goes that way."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "change-only-what-must": {
+   "title": "Change one thing",
+   "materials": "20 large blocks or socks, paper, a pencil and an eraser.",
+   "setup": "Lay out {from} of them, in rows of ten with the rest below. Your child counts them and writes {from}, big.",
+   "say": "Do this while your child watches: {act}. Ask, \"How many now?\" Then ask, \"What do we have to rub out, and what can stay?\" Your child changes the number. The answer is {to}. As for what changes, {ans}.",
+   "watch": [
+    {
+     "see": "Changes what has to change.",
+     "means": "Your child may link each sign to its part of the amount.",
+     "next": "Swap: your child makes the change and you say what to rub out."
+    },
+    {
+     "see": "Rubs everything out, and writes {to} afresh.",
+     "means": "That is right as well.",
+     "next": "Write {from} above it and ask, \"What is the same, and what is not?\""
+    },
+    {
+     "see": "{slip}",
+     "means": "{hint}",
+     "next": "{then}"
+    },
+    {
+     "see": "Counts them all again first.",
+     "means": "It is a sure way.",
+     "next": "Ask, \"Could you tell from the last number?\""
+    },
+    {
+     "see": "Says the new number, and cannot write it.",
+     "means": "Saying comes before writing.",
+     "next": "Find it on a calendar and copy it."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. The eraser and pencil are not for a child who mouths things.",
+   "values": {
+    "changes the sign on the left": "Changes the sign on the left.",
+    "changes one sign only, so that 10 or 29 stands there": "Changes one sign only, so that 10 or 29 stands there.",
+    "may not know yet which one tells the loose ones": "Your child may not know yet which one tells the loose ones.",
+    "one sign is often enough; here both have to change": "Often one sign is enough, but here both have to change.",
+    "point to the full row, then to the loose ones: which sign tells about these?": "Point to the full row, then to the loose ones, and ask, \"Which sign tells about these?\"",
+    "read it aloud, then count: is that what lies here?": "Read it aloud, then count. Is that what lies here?"
+   }
+  }
+ }
+}

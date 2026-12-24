@@ -1,0 +1,393 @@
+{
+ "topic": "fractions-halves-thirds-fourths",
+ "understand": {
+  "equal": "the parts must hold the same amount; how many pieces there are is not enough",
+  "look": "two halves of the same whole may have different shapes, if they hold the same amount",
+  "place": "a fraction has a place between 0 and 1",
+  "rest": "the parts together make the whole: one third taken, two thirds left"
+ },
+ "can": {
+  "place": {
+   "claim": "produce",
+   "does": "reads halves, thirds and fourths off a line from 0 to 1"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds what is wrong or right in a small story about parts"
+  },
+  "strange": {
+   "claim": "transfer",
+   "does": "colors a given part in an unusual shape and shows that it is right"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "finds a fraction of a path"
+  }
+ },
+ "errors": {
+  "counts-the-marks": {
+   "looks": "bottom number one too large",
+   "suggests": "may count the marks and not the steps, 0 included",
+   "next": "hop from mark to mark with a finger, count the hops"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts back from the far end",
+   "suggests": "may start at the nearer end",
+   "next": "ask: where does the line begin?"
+  },
+  "gives-the-count-only": {
+   "looks": "types a whole number",
+   "suggests": "may count the steps and forget their size",
+   "next": "ask: how many steps make 1?"
+  },
+  "bigger-bottom-is-bigger": {
+   "looks": "takes 1/4 for more than 1/3",
+   "suggests": "may go by the size of the bottom number",
+   "next": "cut one strip into 3 and an equal one into 4, compare one part of each"
+  },
+  "counts-the-parts-only": {
+   "looks": "calls any 3 pieces thirds",
+   "suggests": "may count the pieces and not compare them",
+   "next": "lay the pieces on each other"
+  },
+  "compares-the-two-parts": {
+   "looks": "says one half when 1 part of 3 is meant",
+   "suggests": "may set one part against the other parts",
+   "next": "count all the parts first"
+  },
+  "forgets-the-rest": {
+   "looks": "mixes up the part that is taken and the part that is left",
+   "suggests": "may have read too fast",
+   "next": "draw the parts and cross out the ones that are gone"
+  },
+  "counts-the-cuts": {
+   "looks": "mixes up cuts and parts",
+   "suggests": "may think that 4 parts need 4 cuts, or may not have pictured the cuts or folds",
+   "next": "cut or fold a paper strip and count the parts"
+  },
+  "mixes-up-the-names": {
+   "looks": "uses another fraction word",
+   "suggests": "may mix up half, third and fourth",
+   "next": "say: thirds, 3 equal parts; fourths, 4 equal parts"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by the shape or the longest side",
+   "suggests": "may think that a different shape is a different amount",
+   "next": "cut one half and lay it on the other"
+  },
+  "forgets-the-whole": {
+   "looks": "calls two parts the same because of the name or the cutting",
+   "suggests": "may not look at the size of the whole or of the parts",
+   "next": "draw both and compare"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-on-the-line",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracLine",
+   "params": {
+    "parts": [
+     2,
+     4
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-happened-here",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "story",
+    "items": [
+     {
+      "id": "torn",
+      "show": "Sam tears a strip into 3 pieces. One is much bigger than the others. Sam says: each piece is one third.",
+      "a": "The pieces are not the same size.",
+      "no": {
+       "There should be 4 pieces for thirds.": "mixes-up-the-names",
+       "Nothing. Three pieces are always thirds.": "counts-the-parts-only"
+      }
+     },
+     {
+      "id": "left3",
+      "show": "A bar has 3 equal parts. Mia eats one part.",
+      "a": "two thirds",
+      "no": {
+       "one half": "compares-the-two-parts",
+       "one third": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "left4",
+      "show": "A pie has 4 equal parts. Three parts are eaten.",
+      "a": "one fourth",
+      "no": {
+       "one third": "compares-the-two-parts",
+       "three fourths": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "cuts",
+      "show": "Leo wants to cut a loaf into 4 equal parts. All cuts go straight down, side by side.",
+      "a": "3",
+      "no": {
+       "2": "counts-the-cuts",
+       "4": "counts-the-cuts"
+      }
+     },
+     {
+      "id": "color",
+      "show": "A flag has 3 equal stripes. One is red and two are blue.",
+      "a": "one third",
+      "no": {
+       "one half": "compares-the-two-parts",
+       "two thirds": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Two squares are the same size. One is cut in half from top to bottom, the other from corner to corner.",
+      "a": "Both halves are the same size.",
+      "no": {
+       "the half with the longest side": "goes-by-the-look",
+       "the half shaped like a rectangle": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "whole",
+      "show": "Ana has eaten three thirds of a small pizza.",
+      "a": "nothing",
+      "no": {
+       "one third": "forgets-the-rest",
+       "one half": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "small",
+      "show": "Ben eats half of a tiny cookie. Kim eats half of a giant cookie.",
+      "a": "Kim",
+      "no": {
+       "Ben": "forgets-the-whole",
+       "They eat the same amount.": "forgets-the-whole"
+      }
+     },
+     {
+      "id": "fold",
+      "show": "A strip is folded in the middle, then in the middle again, and opened.",
+      "a": "one fourth",
+      "no": {
+       "one half": "mixes-up-the-names",
+       "one third": "counts-the-cuts"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A bar has 4 equal parts. Two parts are taken.",
+      "a": "one half",
+      "no": {
+       "one fourth": "mixes-up-the-names",
+       "two halves": "mixes-up-the-names"
+      }
+     },
+     {
+      "id": "more",
+      "show": "Nora cuts one strip into thirds and an equal strip into fourths.",
+      "a": "the one cut into thirds",
+      "no": {
+       "the one cut into fourths, as 4 is more": "bigger-bottom-is-bigger",
+       "Both have parts of the same size.": "forgets-the-whole"
+      }
+     },
+     {
+      "id": "need",
+      "show": "Omar holds one fourth of a strip.",
+      "a": "3",
+      "no": {
+       "1": "mixes-up-the-names",
+       "4": "forgets-the-rest"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-strangest-part",
+   "can": "strange",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "grid": "4 squares by 4 squares",
+      "f": "one half",
+      "n": "8",
+      "all": "16",
+      "p": "2"
+     },
+     {
+      "grid": "6 squares by 4 squares",
+      "f": "one fourth",
+      "n": "6",
+      "all": "24",
+      "p": "4"
+     },
+     {
+      "grid": "4 squares by 3 squares",
+      "f": "one third",
+      "n": "4",
+      "all": "12",
+      "p": "3"
+     },
+     {
+      "grid": "6 squares by 3 squares",
+      "f": "one third",
+      "n": "6",
+      "all": "18",
+      "p": "3"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | two colors",
+   "setup": "draw three frames, each {grid}",
+   "ask": "say: color {f} of the first frame | then: color {f} of the next one so that it looks quite different | then: the strangest one you can make that is still {f} | ask: how can you prove it? | answer: {n} of the {all} squares each time, in any shape; the squares need not touch",
+   "watch": [
+    {
+     "see": "counts the squares and shares them into {p} equal groups",
+     "means": "may look at the amount, not at the shape",
+     "next": "ask: may I cut squares in two as well?"
+    },
+    {
+     "see": "colors only neat blocks",
+     "means": "may think that the part needs a certain shape",
+     "next": "you color a wild one and ask: is this {f} too?"
+    },
+    {
+     "see": "colors {p} squares",
+     "means": "may take the name of the part for the number of squares",
+     "next": "ask: how many groups the same size do we need? how many squares in each?"
+    },
+    {
+     "see": "uses half squares",
+     "means": "right, if the total comes to {n}",
+     "next": "ask your child to show how the halves add up"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "walk-part-of-the-way",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "one half",
+      "s": "6",
+      "b": "2"
+     },
+     {
+      "f": "one third",
+      "s": "4",
+      "b": "3"
+     },
+     {
+      "f": "one fourth",
+      "s": "3",
+      "b": "4"
+     },
+     {
+      "f": "two thirds",
+      "s": "8",
+      "b": "3"
+     },
+     {
+      "f": "three fourths",
+      "s": "9",
+      "b": "4"
+     }
+    ]
+   },
+   "materials": "masking tape | clear floor",
+   "setup": "a path as long as 12 of your child's own steps, heel to toe | tape at the start and at the end",
+   "ask": "say: the path is 12 steps long. Stand where {f} of the path is done | ask: how did you find the place? how many steps is that? | then walk it to check | answer: after {s} steps | then: how much of the path is still to go?",
+   "watch": [
+    {
+     "see": "shares the 12 steps into {b} equal groups",
+     "means": "may use the fraction on a number",
+     "next": "ask: and if the path had 24 steps?"
+    },
+    {
+     "see": "goes to a place by eye",
+     "means": "a fair start",
+     "next": "ask: how could you check with steps?"
+    },
+    {
+     "see": "walks {b} steps",
+     "means": "may take the name of the part for the number of steps",
+     "next": "lay a bit of tape at each of the {b} equal pieces of the path"
+    },
+    {
+     "see": "starts from the other end",
+     "means": "just as right, if the steps are counted from there",
+     "next": "mark the start together"
+    }
+   ],
+   "safety": "clear floor, no socks on a slippery floor | tape bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "which is more, 1/3 or 1/4; parts of a pile": "fractions-halves-fourths-thirds-2nd",
+  "cutting and folding": "equal-parts-and-whole-shapes"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings/Number-of-parts-only",
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings/Fractions-as-a-double-count",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+ ],
+ "lines": {
+  "story.torn": "What is wrong?",
+  "story.torn.why": "thirds are 3 parts of the same size",
+  "story.left3": "How much of the bar is left?",
+  "story.left3.why": "3 parts in all, 2 are left: two thirds",
+  "story.left4": "How much of the pie is left?",
+  "story.left4.why": "4 parts in all, 1 is left: one fourth",
+  "story.cuts": "How many cuts does Leo need?",
+  "story.cuts.why": "the first cut makes 2 parts, each new cut makes one more: 3 cuts, 4 parts",
+  "story.color": "How much of the flag is red?",
+  "story.color.why": "count all the stripes: 3; one of them is red",
+  "story.same": "Which half is bigger?",
+  "story.same.why": "each is half of a square of the same size, so they are the same amount",
+  "story.whole": "How much of the pizza is left?",
+  "story.whole.why": "three thirds are all the parts: the whole pizza",
+  "story.small": "Who eats more?",
+  "story.small.why": "both eat one half, but the giant cookie is bigger, so its half is more",
+  "story.fold": "How much of the strip is each part?",
+  "story.fold.why": "the second fold cuts each half in two: 4 equal parts",
+  "story.two": "What is another name for two fourths?",
+  "story.two.why": "two of the four equal parts cover as much as one half",
+  "story.more": "Which strip has the bigger parts?",
+  "story.more.why": "the same length in fewer parts: each part is bigger",
+  "story.need": "How many more parts like it make the whole strip?",
+  "story.need.why": "four fourths make the whole; Omar has one, so 3 more"
+ }
+}

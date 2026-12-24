@@ -1,0 +1,168 @@
+{
+ "title": "Tens and ones",
+ "intro": "Your child is learning that 34 is 30 with 4 laid on its zero. The same digit is worth ten times as much one place to the left.",
+ "errors": {
+  "each-ten-as-one": {
+   "means": "Your child may see a rod as one thing, not yet as ten.",
+   "next": "Lay ten squares along one strip and count them."
+  },
+  "counts-ones-by-ten": {
+   "means": "Your child may carry on with the tens when the ones begin.",
+   "next": "Say, \"Sixty, stop. Now ones: sixty-one.\""
+  },
+  "swaps-the-digits": {
+   "means": "Your child may mix up which digit shows the tens.",
+   "next": "Say the tens first and write them, then the ones."
+  }
+ },
+ "tasks": {
+  "is-this-a-fair-swap": {
+   "title": "Is it a fair swap",
+   "materials": "One paper strip, ten squares long with the squares marked, {k} single paper squares of the same size, and a soft toy.",
+   "setup": "The toy has the strip. Your child has the {k} squares.",
+   "say": "Make the toy say, \"I give you my strip, you give me all your squares.\" Ask, \"Is that an even swap? Who would gain? How can you be sure?\" Your child may lay them side by side. {ans}",
+   "watch": [
+    {
+     "see": "Counts, or lays them side by side, then decides.",
+     "means": "Your child may know that one strip is ten.",
+     "next": "Ask, \"How many squares would be even for two strips?\""
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Wants to swap whatever it is, to be nice to the toy.",
+     "means": "Kindness comes first here.",
+     "next": "Ask, \"And if both want exactly the same?\""
+    },
+    {
+     "see": "Decides without counting.",
+     "means": "Your child may trust the look.",
+     "next": "Ask, \"How many squares are on the strip? How many have you got?\""
+    }
+   ],
+   "safety": "Paper squares are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach.",
+   "values": {
+    "yes, fair: ten squares are just as much as one strip": "The swap is fair: ten squares are just as much as one strip.",
+    "not even: Toy would get only nine for ten; child gains one square": "The swap is not even: the toy would get only nine for ten, so your child gains one square.",
+    "not even: Toy would get eleven for ten; Toy gains one square": "The swap is not even: the toy would get eleven for ten, so the toy gains one square.",
+    "not even: Toy would get only eight for ten; child gains two squares": "The swap is not even: the toy would get only eight for ten, so your child gains two squares.",
+    "says not fair, because ten pieces are more than one piece": "Says it is not fair, because ten pieces are more than one piece.",
+    "says not even, because nine pieces are more than one piece": "Says it is not even, because nine pieces are more than one piece.",
+    "says not even, because eleven pieces are more than one piece": "Says it is not even, because eleven pieces are more than one piece.",
+    "says not even, because eight pieces are more than one piece": "Says it is not even, because eight pieces are more than one piece.",
+    "may count pieces, not squares": "Your child may count pieces and not squares.",
+    "right answer | the reason may be the number of pieces": "The answer is right. The reason may be the number of pieces.",
+    "lay the ten squares along the strip": "Lay the ten squares along the strip.",
+    "lay the nine squares along the strip: which is longer?": "Lay the nine squares along the strip and ask, \"Which is longer?\"",
+    "lay the eight squares along the strip: which is longer?": "Lay the eight squares along the strip and ask, \"Which is longer?\"",
+    "now offer ten squares for the strip: is that even?": "Now offer ten squares for the strip and ask, \"Is that even?\"",
+    "right that it is not even | the reason may be the number of pieces, not of squares": "It is right that the swap is not even. The reason may be the number of pieces and not of squares."
+   }
+  },
+  "the-card-on-top": {
+   "title": "The card on top",
+   "materials": "One long card with {T}, and one short card with {o}, just as wide as one digit. Draw a line under each number to show which way up it goes. Also paper and a pencil.",
+   "setup": "Lay the two cards apart.",
+   "say": "\"This one is {T}, this one is {o}. Together they make {n}. Can you put one card on top of the other so that we can read {n}?\" Then ask, \"What is hiding under the {o}?\" Then, \"How much is the {t} worth?\" The {o} goes on the 0. A 0 is hiding. The {t} is worth {T}. \"{t} tens\" is right too.",
+   "watch": [
+    {
+     "see": "Covers the 0, and says that the {t} means {T}.",
+     "means": "Your child may see both parts inside the number.",
+     "next": "Make another number and ask, \"Which cards do you need for 76?\""
+    },
+    {
+     "see": "Lays the cards side by side: {long}.",
+     "means": "Your child may write what is heard: first {T}, then {o}. This is an important step.",
+     "next": "Ask, \"Which digit in {T} says that there are no single ones?\" The {o} can go on it."
+    },
+    {
+     "see": "Covers the {t}, so it now says {back}.",
+     "means": "Your child may not see which place is for the ones.",
+     "next": "Read it aloud and ask, \"Is that the number we want?\" Then try the other digit."
+    },
+    {
+     "see": "Says that the {t} is worth {t}.",
+     "means": "Your child may take the digit at face value. This is very common.",
+     "next": "Lift the short card and ask, \"What does the long one say?\""
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "knock-ten-tap-one": {
+   "title": "Knock ten, tap one",
+   "materials": "Paper and a pencil for your child.",
+   "setup": "Agree that one knock on the table is ten and one soft tap with a finger is one. Your child should not see your hand. For you to know, not to read out: {play}.",
+   "say": "Play it slowly, once. Say, \"Once more, the same,\" and play it again. Ask, \"Which number was that? Write it down.\" Then your child plays a number for you. The answer is {n}: {tk}.",
+   "watch": [
+    {
+     "see": "Writes {n}.",
+     "means": "Your child may know what each place is for.",
+     "next": "Play a new number, with knocks and soft taps mixed."
+    },
+    {
+     "see": "Writes {slip}.",
+     "means": "{sm}",
+     "next": "{sn}"
+    },
+    {
+     "see": "Says how many sounds there were.",
+     "means": "Your child may count each knock as one.",
+     "next": "Play the knocks first and say it along: ten, twenty, and so on. Then go on with any soft taps, one by one."
+    },
+    {
+     "see": "Says {n}, and writes a digit the wrong way around.",
+     "means": "This is common while learning to write. The number is right.",
+     "next": "Leave it, or show how you write it."
+    },
+    {
+     "see": "Says {n}, and does not want to write.",
+     "means": "The listening part is done.",
+     "next": "Write what your child tells you. Ask, \"Which digit first?\""
+    }
+   ],
+   "safety": "Do not knock or tap close to an ear.",
+   "values": {
+    "may write in the order heard": "Your child may write in the order heard.",
+    "ask: which sound was the ten? how many of those?": "Ask, \"Which sound was the ten? How many of those?\"",
+    "may leave out that there are no ones, or may count each knock as one": "Your child may leave out that there are no ones, or may count each knock as one.",
+    "ask: how much is one knock? | then: what can show that there are no ones?": "Ask, \"How much is one knock?\" Then ask, \"What can show that there are no ones?\""
+   }
+  },
+  "where-is-it-worth-more": {
+   "title": "Where it is worth more",
+   "materials": "Two paper cards, {a} and {b}, with a line under each number to show which way up it goes. Also paper and a pencil.",
+   "setup": "Put the cards side by side. Agree that a long line is ten and a dot is one.",
+   "say": "\"Both numbers have the digit {d}. In which one is the {d} worth {v}?\" Then, \"Show it with lines and dots.\" Then, \"Write another number in which the {d} is worth {v}.\" The answer is {ans}. Another one: {more}.",
+   "watch": [
+    {
+     "see": "Picks {ans}, shows it, and finds another number.",
+     "means": "Your child may know that the place decides the worth.",
+     "next": "Ask, \"What is the {d} worth in the other number?\""
+    },
+    {
+     "see": "Picks {other}.",
+     "means": "Your child may have the two places the wrong way around, or be guessing.",
+     "next": "Read both numbers aloud slowly and draw both."
+    },
+    {
+     "see": "Says that it is the same in both.",
+     "means": "Your child may see the digit and not its place.",
+     "next": "Draw both numbers and ask, \"Where did the {d} go?\""
+    },
+    {
+     "see": "Picks the right one, but cannot find another.",
+     "means": "Making one is harder than choosing.",
+     "next": "Keep the {d} where it is and change the other digit."
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "many-rods": {
+   "title": "Rods and single blocks",
+   "about": "Your child tells the number shown by up to nine ten-rods and some single blocks."
+  }
+ }
+}

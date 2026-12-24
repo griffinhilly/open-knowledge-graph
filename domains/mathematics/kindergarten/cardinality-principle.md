@@ -32,10 +32,23 @@ status: validated
 The cardinality principle states that the last number you count tells you how many objects there are in total. This is a fundamental insight: counting is not just a sequence to recite, but a way to find out "how many."
 
 ## How It's Best Learned
-Count objects together and ask "How many are there?" The child should answer with the last number counted. Play "How many?" games with various objects. Emphasize the last number said.
+1. Start with groups of two and three. Say how many there are, count them, and say how many again.
+2. Let your child count up to five or more. Cover the things and ask, "How many are under here?"
+3. Count other things, such as steps to the door or claps.
+4. Send your child to another room to find out how many socks lie there and bring you only the number. Put out that many and compare.
+5. Move the things, cover some, or take one away. Ask, "Did the number change? How do you know?"
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. Put nothing over a face. For walking, use a clear, dry floor and non-slip feet.
+
+If your child is stuck or starts counting again, they may only have heard your question as a request to count again. Say the last number together a little louder and sweep a hand around the whole group: "Three. There are three." Go back to two or three things.
 
 ## Common Misconceptions
-Young children often recount objects they've already counted, or don't understand that recounting gives the same total. They may not grasp that the last number represents the total quantity.
+- Counts, and when asked how many, counts again. This is common. Cover the group and ask again.
+- Says another number, or "a lot." Use three things, stop on three and say it together.
+- Says the last number, but takes a handful when asked for that many. The last word may be only a habit. Ask for two or three things and count them together.
+- Thinks five is the name of the last thing touched. Draw a finger around all of them and say, "Five is all of these."
+- Thinks the number changes when things are spread out. Push them back and count both ways.
+- Counts one thing twice. This is about keeping track. Move each thing aside as it is counted.
 
 ## Questions
 
@@ -54,17 +67,17 @@ Young children often recount objects they've already counted, or don't understan
     - "6, because she is counting in both directions"
     - "It depends on which block she starts with"
   answer: 1
-  explanation: "The cardinality principle is stable: the last number counted tells you the total, and that total is a property of the set itself, not of the counting order. Five blocks are five blocks regardless of which direction you count them. This stability is what makes counting reliable and useful — if the total changed depending on order, numbers would be meaningless."
+  explanation: "Two ideas work together: the last number counted tells you the total, and the total does not depend on the order of counting, as long as each block is counted once. Five blocks are five blocks regardless of which direction you count them. This stability is what makes counting reliable and useful — if the total changed depending on order, numbers would be meaningless."
 
 - question: "The cardinality principle says that the total number of objects in a set depends on the order in which you count them."
   type: true-false
   answer: false
-  explanation: "The cardinality principle says the opposite: the last number counted tells you the total, and that total is the same no matter what order you count the objects. Order doesn't change quantity. This stability is foundational — it's what makes counting a reliable tool."
+  explanation: "The cardinality principle says that the last number counted tells you the total. It does not make the total depend on the order: as long as each thing is counted once, every order gives the same total. Order doesn't change quantity. This stability is foundational — it's what makes counting a reliable tool."
 
 - question: "A child who can recite counting words in order and touch each object once while counting understands the cardinality principle."
   type: true-false
   answer: false
-  explanation: "Knowing the counting sequence (1, 2, 3...) and practicing one-to-one correspondence are prerequisites, but they do not automatically give a child the cardinality principle. Many children can count flawlessly yet still recount when asked 'how many?' — showing they see counting as a procedure to perform, not a way to find out the total. The cardinality principle is the additional insight that the last number said IS the answer."
+  explanation: "Knowing the counting sequence (1, 2, 3...) and practicing one-to-one correspondence are prerequisites, but they do not automatically give a child the cardinality principle. Many children count well and still count again when asked how many. This may mean that the last number is not yet an answer for them, or that they heard the question as: count again. Covering the things and asking once more helps to tell. The cardinality principle is the additional insight that the last number said IS the answer."
 
 - question: "What does the cardinality principle say, and how is it different from just knowing the counting sequence?"
   type: short-answer
@@ -78,6 +91,6 @@ You've learned to say the counting words in order — 1, 2, 3, 4, 5 — and you'
 
 Think about counting a pile of blocks. You point to each one and say "one, two, three, four, five." When you're done, you haven't just recited a list — you now know something about the blocks. There are five of them. The last number said isn't just the end of the sequence; it is the answer to "how many?" This connection between the final count and the total quantity is called the **cardinality principle**.
 
-A child who doesn't yet have the cardinality principle might count perfectly — touching each block once, saying "1, 2, 3, 4, 5" — and then, when asked "so how many blocks are there?", start counting all over again from 1. They've mastered the counting procedure without grasping what the result means. Once the cardinality principle clicks, the child holds up five fingers and says "five!" without recounting. The last word wasn't just the end of a sequence — it was an answer.
+A child who doesn't yet have the cardinality principle might count perfectly — touching each block once, saying "1, 2, 3, 4, 5" — and then, when asked "so how many blocks are there?", start counting all over again from 1. The counting is there, and the result may not mean an amount yet. Later the child says "five" without counting again, and can also put out five when asked. Saying the last word can be a habit, so asking for that many things tells more. When your child can also put out five, the last word has become an answer.
 
-Cardinality is also stable: the total doesn't change if you count the same objects in a different order or rearrange them. Five blocks counted left-to-right is still five blocks counted right-to-left. This stability is what makes numbers useful — a count you can trust, no matter how you do it. It's the foundation beneath all future arithmetic: adding, comparing, measuring. Every "how many?" question in mathematics rests on this principle.
+Cardinality is also stable: the total doesn't change if you count the same objects in a different order or rearrange them. Five blocks counted left-to-right is still five blocks counted right-to-left. This stability is what makes numbers useful — a count you can trust in any order, as long as each thing is counted once. It's the foundation beneath all future arithmetic: adding, comparing, measuring. Every "how many?" question in mathematics rests on this principle.

@@ -1,0 +1,568 @@
+{
+ "topic": "arithmetic-patterns-sequences-3rd",
+ "understand": {
+  "same": "the same amount is added or taken away at every step",
+  "test": "check every jump you can see, not only the first",
+  "jump": "the 10th number is nine jumps from the start",
+  "table": "a row that starts at its own jump, such as 4, 8, 12, is a times table; 3, 7, 11 is not, but it grows as fast"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the missing number in a row"
+  },
+  "test": {
+   "claim": "recognize",
+   "does": "tells if every jump is the same"
+  },
+  "jump": {
+   "claim": "transfer",
+   "does": "finds a number far along the row"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "tells beforehand if a row going down lands on 0"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a row with a mistake and finds one"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may have dropped the jump and gone back to ones",
+   "next": "ask: how much is it from each number to the next? add that again"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types the size of the jump, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "wrong-group": {
+   "looks": "mixes up the same and not the same",
+   "suggests": "may be a slip in taking one number from the next",
+   "next": "write each jump between its two numbers"
+  },
+  "trusts-the-first-jumps": {
+   "looks": "says the same, though a later jump differs",
+   "suggests": "may look at the first jump or two only",
+   "next": "write down every jump, up to the last"
+  },
+  "takes-any-rule-for-the-same-jump": {
+   "looks": "says the same for a row that multiplies",
+   "suggests": "may think that any rule means equal jumps",
+   "next": "write the jumps: 2, 4, 8 has jumps of 2 and 4"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-missing-number",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     3,
+     12
+    ],
+    "max": 200,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "is-every-jump-the-same",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "jumps",
+    "groups": {
+     "yes": "yes, every jump",
+     "no": "no, not every jump"
+    },
+    "items": [
+     {
+      "t": "42, 36, 30, 24, 18",
+      "g": "yes"
+     },
+     {
+      "t": "5, 16, 27, 38, 49",
+      "g": "yes"
+     },
+     {
+      "t": "30, 38, 46, 54, 62",
+      "g": "yes"
+     },
+     {
+      "t": "63, 51, 39, 27, 15",
+      "g": "yes"
+     },
+     {
+      "t": "3, 15, 27, 39, 51",
+      "g": "yes"
+     },
+     {
+      "t": "1, 13, 25, 37, 49",
+      "g": "yes"
+     },
+     {
+      "t": "48, 38, 28, 18, 8",
+      "g": "yes"
+     },
+     {
+      "t": "8, 19, 30, 41, 52",
+      "g": "yes"
+     },
+     {
+      "t": "23, 29, 35, 41, 47",
+      "g": "yes"
+     },
+     {
+      "t": "57, 47, 37, 27, 17",
+      "g": "yes"
+     },
+     {
+      "t": "16, 27, 38, 49, 60",
+      "g": "yes"
+     },
+     {
+      "t": "21, 30, 39, 48, 57",
+      "g": "yes"
+     },
+     {
+      "t": "27, 22, 17, 12, 7",
+      "g": "yes"
+     },
+     {
+      "t": "28, 33, 38, 43, 48",
+      "g": "yes"
+     },
+     {
+      "t": "13, 24, 35, 46, 57",
+      "g": "yes"
+     },
+     {
+      "t": "33, 30, 27, 24, 21",
+      "g": "yes"
+     },
+     {
+      "t": "6, 10, 14, 18, 22",
+      "g": "yes"
+     },
+     {
+      "t": "2, 14, 26, 38, 50",
+      "g": "yes"
+     },
+     {
+      "t": "52, 45, 38, 30, 23",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "20, 30, 40, 50, 62",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "13, 22, 31, 40, 50",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "35, 27, 19, 12, 4",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "7, 17, 27, 37, 49",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "25, 34, 43, 52, 60",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "70, 59, 48, 37, 28",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "18, 26, 34, 42, 52",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "29, 35, 41, 47, 55",
+      "g": "no",
+      "w": "one-jump",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "1, 4, 8, 13, 19",
+      "g": "no",
+      "w": "growing",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "20, 22, 25, 29, 34",
+      "g": "no",
+      "w": "growing",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "11, 12, 14, 17, 21",
+      "g": "no",
+      "w": "growing",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "7, 10, 14, 19, 25",
+      "g": "no",
+      "w": "growing",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "10, 11, 13, 16, 20",
+      "g": "no",
+      "w": "growing",
+      "e": {
+       "yes": "trusts-the-first-jumps"
+      }
+     },
+     {
+      "t": "2, 4, 8, 16, 32",
+      "g": "no",
+      "w": "times",
+      "e": {
+       "yes": "takes-any-rule-for-the-same-jump"
+      }
+     },
+     {
+      "t": "3, 6, 12, 24, 48",
+      "g": "no",
+      "w": "times",
+      "e": {
+       "yes": "takes-any-rule-for-the-same-jump"
+      }
+     },
+     {
+      "t": "5, 10, 20, 40, 80",
+      "g": "no",
+      "w": "times",
+      "e": {
+       "yes": "takes-any-rule-for-the-same-jump"
+      }
+     },
+     {
+      "t": "1, 3, 9, 27, 81",
+      "g": "no",
+      "w": "times",
+      "e": {
+       "yes": "takes-any-rule-for-the-same-jump"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "one-number-is-wrong",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "rule": [
+      "add the same number each time",
+      "take away the same number each time",
+      "start at a number that is not in the times table of the jump, and add"
+     ]
+    }
+   },
+   "materials": "paper and pencil for each of you",
+   "setup": "each of you makes a row of six numbers in secret: {rule} | then changes one number in the middle, so that it is wrong",
+   "ask": "swap papers | ask: which number is wrong? what should it be? how do you know that it is this one and not its neighbor? | then: what is the rule? where does the row start? | look for: a wrong number spoils two jumps, the one before it and the one after it",
+   "watch": [
+    {
+     "see": "writes the jumps between the numbers and finds two that do not fit",
+     "means": "may know how to test a row",
+     "next": "ask: what if the first or the last number were wrong?"
+    },
+    {
+     "see": "finds the place, blames the neighbor",
+     "means": "easy to do: only one jump was looked at",
+     "next": "ask: if you change that one, do all the jumps fit?"
+    },
+    {
+     "see": "the row has a slip that nobody planned",
+     "means": "happens | then there are two to find",
+     "next": "find the rule from the jumps that agree"
+    },
+    {
+     "see": "looks at the first two numbers only",
+     "means": "may trust one jump",
+     "next": "ask: does the same jump work all the way along?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-tenth-without-the-others",
+   "can": "jump",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "s": 5,
+      "r": "3, 8, 13, 18",
+      "n": 48,
+      "w1": 50,
+      "w2": 53,
+      "g": 45,
+      "h": 498,
+      "gh": 495,
+      "dbl": 46
+     },
+     {
+      "a": 7,
+      "s": 4,
+      "r": "7, 11, 15, 19",
+      "n": 43,
+      "w1": 40,
+      "w2": 47,
+      "g": 36,
+      "h": 403,
+      "gh": 396,
+      "dbl": 46
+     },
+     {
+      "a": 10,
+      "s": 6,
+      "r": "10, 16, 22, 28",
+      "n": 64,
+      "w1": 60,
+      "w2": 70,
+      "g": 54,
+      "h": 604,
+      "gh": 594,
+      "dbl": 68
+     },
+     {
+      "a": 2,
+      "s": 9,
+      "r": "2, 11, 20, 29",
+      "n": 83,
+      "w1": 90,
+      "w2": 92,
+      "g": 81,
+      "h": 893,
+      "gh": 891,
+      "dbl": 76
+     },
+     {
+      "a": 12,
+      "s": 8,
+      "r": "12, 20, 28, 36",
+      "n": 84,
+      "w1": 80,
+      "w2": 92,
+      "g": 72,
+      "h": 804,
+      "gh": 792,
+      "dbl": 88
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {r} | say: start at {a}, add {s} each time",
+   "ask": "ask: what is the 10th number in this row? can you find it without writing them all? | write them all to check | then: what is the 100th? how do you know? | answer: nine jumps from the 1st to the 10th: 9 × {s} = {g}, and {a} + {g} = {n} | the 100th: 99 × {s} = {gh}, and {a} + {gh} = {h}",
+   "watch": [
+    {
+     "see": "counts nine jumps, multiplies, adds the start",
+     "means": "may see how the row is built",
+     "next": "ask: which place in the row has the number {w2}? it is the 11th"
+    },
+    {
+     "see": "says {w2}",
+     "means": "may count ten jumps; the first number needs none",
+     "next": "ask: how many jumps to the 2nd number? to the 3rd?"
+    },
+    {
+     "see": "says {w1}",
+     "means": "may forget where the row starts",
+     "next": "check with a place you can see: what is the 4th?"
+    },
+    {
+     "see": "doubles the 5th number and says {dbl}",
+     "means": "may expect twice the place to give twice the number",
+     "next": "write out the row up to the 10th and compare"
+    },
+    {
+     "see": "writes all ten, gets {n}",
+     "means": "right | too long for the 100th",
+     "next": "ask: how many times did you add {s}?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "will-it-land-on-zero",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 50,
+      "s": 7,
+      "v": "no, it stops at 1",
+      "r": "50, 43, 36, 29, 22, 15, 8, 1",
+      "w": "50 is not in the 7 times table: 7 × 7 is 49",
+      "nt": "from 49 it would"
+     },
+     {
+      "a": 48,
+      "s": 6,
+      "v": "yes",
+      "r": "48, 42, 36, 30, 24, 18, 12, 6, 0",
+      "w": "48 is in the 6 times table: 8 × 6",
+      "nt": "from 49 it would not"
+     },
+     {
+      "a": 60,
+      "s": 8,
+      "v": "no, it stops at 4",
+      "r": "60, 52, 44, 36, 28, 20, 12, 4",
+      "w": "60 is not in the 8 times table: 7 × 8 is 56",
+      "nt": "from 56 it would"
+     },
+     {
+      "a": 72,
+      "s": 9,
+      "v": "yes",
+      "r": "72, 63, 54, 45, 36, 27, 18, 9, 0",
+      "w": "72 is in the 9 times table: 8 × 9",
+      "nt": "from 73 it would not"
+     },
+     {
+      "a": 45,
+      "s": 5,
+      "v": "yes",
+      "r": "45, 40, 35, 30, 25, 20, 15, 10, 5, 0",
+      "w": "45 is in the 5 times table: 9 × 5",
+      "nt": "from 46 it would not"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a}",
+   "ask": "say: we take away {s} again and again | ask: will we land exactly on 0? say what you think and why | then do it | ask: from which number near {a} would it be different? | answer: {v}: {r} | {w} | {nt}",
+   "watch": [
+    {
+     "see": "uses the {s} times table to tell",
+     "means": "may link a row of jumps with multiplying",
+     "next": "ask: how many jumps will it take?"
+    },
+    {
+     "see": "tries it out and finds the right answer",
+     "means": "right",
+     "next": "ask: could you have known before the first jump?"
+    },
+    {
+     "see": "says that every row going down lands on 0",
+     "means": "may not look at what is left at the end",
+     "next": "try 5, taking 2 each time"
+    },
+    {
+     "see": "goes wrong on the way",
+     "means": "a slip in taking away",
+     "next": "check from the end: add {s} again and again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rows that multiply": "patterns-and-sequences",
+  "jumps of 2, 5 and 10": "skip-counting-by-2s, skip-counting-by-5s, skip-counting-by-10s",
+  "tables with in and out": "input-output-tables"
+ },
+ "sources": [
+  "https://static.ias.edu/pcmi/2005/documents/Patterns_000.pdf",
+  "https://www.mic.ul.ie/sites/default/files/uploads/146/2015%20APMC_HouriganLeavy_Growing%20patterns.pdf"
+ ],
+ "lines": {
+  "jumps": "Is every jump from one number to the next the same size?",
+  "jumps.yes": "the same amount is added, or taken away, at every step",
+  "jumps.no": "the jumps are not all the same size",
+  "jumps.one-jump": "all the jumps but one are the same",
+  "jumps.growing": "each jump is 1 larger than the one before",
+  "jumps.times": "each number is multiplied to give the next, so the jumps get larger"
+ }
+}

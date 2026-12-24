@@ -1,0 +1,504 @@
+{
+ "topic": "author-and-illustrator-roles",
+ "understand": {
+  "jobs": "the author writes the words and thinks up what happens; the illustrator makes the pictures",
+  "adds": "pictures do more than repeat the words: they can add things, show a feeling, or even say the opposite",
+  "choose": "the words leave much open; the illustrator decides how it looks: faces, colors, where we stand, what is in the corner",
+  "meet": "often the publisher picks the illustrator, and the two may never meet while the book is made; some do work side by side",
+  "one": "one person can do both; many books have no pictures inside; some have pictures and no words",
+  "find": "look on the cover and the title page: words by, written by, pictures by, illustrated by; sometimes the illustrator stands only in small print"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells which decisions belong to the writing and which to the pictures"
+  },
+  "adds": {
+   "claim": "recognize",
+   "does": "finds what only the words or only the picture tells"
+  },
+  "open": {
+   "claim": "produce",
+   "does": "draws for given words and says what the words left open"
+  },
+  "names": {
+   "claim": "transfer",
+   "does": "finds out who did what in real books"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a wrong idea about the two jobs with a reason"
+  }
+ },
+ "errors": {
+  "illustrator-only-copies": {
+   "looks": "gives a thing the words never mention to the author",
+   "suggests": "may think that the illustrator only draws what the author orders",
+   "next": "ask: do the words say it? if not, who put it there?"
+  },
+  "pictures-make-the-story": {
+   "looks": "gives a choice about the story or its words to the illustrator",
+   "suggests": "may think of the book as its pictures",
+   "next": "ask: could we know this if somebody read it aloud with the pictures covered?"
+  },
+  "told-by-the-other-one": {
+   "looks": "picks something the other part tells",
+   "suggests": "may have joined words and picture into one, as good readers do",
+   "next": "read the words again, then look at what is drawn; which of the two tells it?"
+  },
+  "not-on-the-page": {
+   "looks": "picks something neither tells",
+   "suggests": "may be guessing how the story goes on",
+   "next": "ask: where on the page is it?"
+  },
+  "trusts-the-words-only": {
+   "looks": "believes the words though the picture shows something else",
+   "suggests": "may not expect the two to disagree",
+   "next": "ask: what would somebody say who sees only the picture?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "job",
+    "groups": {
+     "au": "the author's job",
+     "il": "the illustrator's job"
+    },
+    "items": [
+     {
+      "t": "Choosing a name for the hero",
+      "g": "au",
+      "e": {
+       "il": "pictures-make-the-story"
+      }
+     },
+     {
+      "t": "Deciding how the story ends",
+      "g": "au",
+      "e": {
+       "il": "pictures-make-the-story"
+      }
+     },
+     {
+      "t": "Writing what the dog says",
+      "g": "au",
+      "e": {
+       "il": "pictures-make-the-story"
+      }
+     },
+     {
+      "t": "Making up a story before any picture exists",
+      "g": "au",
+      "e": {
+       "il": "pictures-make-the-story"
+      }
+     },
+     {
+      "t": "Finding a stronger word for big",
+      "g": "au"
+     },
+     {
+      "t": "Cutting out a sentence nobody needs",
+      "g": "au"
+     },
+     {
+      "t": "Starting with the line: It was nearly midnight.",
+      "g": "au"
+     },
+     {
+      "t": "Giving the wolf a striped coat the words never mention",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     },
+     {
+      "t": "Making a face look worried, though no word says so",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     },
+     {
+      "t": "Using dark blue for the night page",
+      "g": "il"
+     },
+     {
+      "t": "Showing the street from high above",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     },
+     {
+      "t": "Building each page from cut paper shapes",
+      "g": "il"
+     },
+     {
+      "t": "Hiding a small mouse in every scene, never named",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     },
+     {
+      "t": "Leaving one page white around a tiny boat",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     },
+     {
+      "t": "Choosing who tells the story",
+      "g": "au",
+      "e": {
+       "il": "pictures-make-the-story"
+      }
+     },
+     {
+      "t": "Writing that her coat was green",
+      "g": "au",
+      "e": {
+       "il": "pictures-make-the-story"
+      }
+     },
+     {
+      "t": "Thinking up the joke the parrot tells",
+      "g": "au",
+      "e": {
+       "il": "pictures-make-the-story"
+      }
+     },
+     {
+      "t": "Choosing soft colors for the dream",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     },
+     {
+      "t": "Deciding how big the giant looks on the page",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     },
+     {
+      "t": "Drawing red boots that the text leaves out",
+      "g": "il",
+      "e": {
+       "au": "illustrator-only-copies"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-or-picture",
+   "can": "adds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "page",
+    "items": [
+     {
+      "id": "bus",
+      "show": "WORDS: Ben waited for the bus. PICTURE: Rain pours down. Ben has no coat.",
+      "a": "It is raining.",
+      "no": {
+       "Ben is waiting.": "told-by-the-other-one",
+       "The bus is very late.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "WORDS: “I am not afraid,” said Lu. PICTURE: Lu hides behind a chair with wide eyes.",
+      "a": "Lu may be scared after all.",
+      "no": {
+       "Lu is a very brave person.": "trusts-the-words-only",
+       "Lu is tired.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "WORDS: Grandpa opened the box. In it was a letter from his sister. PICTURE: Grandpa sits at a table and smiles.",
+      "a": "Who the letter is from.",
+      "no": {
+       "That he smiles.": "told-by-the-other-one",
+       "How long the letter is.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "fox",
+      "show": "WORDS: Nobody saw the fox. PICTURE: A girl at a window looks straight at the fox.",
+      "a": "Somebody did see the fox.",
+      "no": {
+       "Nobody saw the fox.": "trusts-the-words-only",
+       "The fox stole a big brown hen.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "boat",
+      "show": "WORDS: The friends built a boat. It took them all summer. PICTURE: A crooked boat made of old doors.",
+      "a": "How long it took.",
+      "no": {
+       "What it is made of.": "told-by-the-other-one",
+       "Where they sailed it.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "garden",
+      "show": "WORDS: Mr. Hill said that his garden was very tidy. PICTURE: Weeds reach up to his window.",
+      "a": "The picture shows the opposite.",
+      "no": {
+       "The picture shows a very tidy garden.": "trusts-the-words-only",
+       "Mr. Hill has gone away on a long trip.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "WORDS: The night was cold, and the wind sang in the wires. PICTURE: A dark street with one lit window.",
+      "a": "How the wind sounded.",
+      "no": {
+       "That one window is lit.": "told-by-the-other-one",
+       "Who lives on the street.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "gift",
+      "show": "WORDS: Kim gave her brother a gift. PICTURE: The box has holes in the lid, and a small nose pokes out.",
+      "a": "The gift is something alive.",
+      "no": {
+       "It is for her brother.": "told-by-the-other-one",
+       "It cost a lot of money.": "not-on-the-page"
+      }
+     },
+     {
+      "id": "table",
+      "show": "WORDS: “Everybody is coming tonight!” said Dad. PICTURE: Dad sets three plates.",
+      "a": "There are only three plates.",
+      "no": {
+       "Guests come.": "told-by-the-other-one",
+       "They will eat soup.": "not-on-the-page"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-words-leave-open",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The door opened, and there stood the visitor.",
+      "must": "an open door and somebody or something in it",
+      "free": "who or what the visitor is, big or small, day or night, how the one inside looks"
+     },
+     {
+      "line": "Late at night, two friends carried the piano up the hill.",
+      "must": "night, two friends, a piano, a hill",
+      "free": "who the friends are (people? mice?), how they carry it, how tired they look, what waits at the top"
+     },
+     {
+      "line": "She had won. She did not smile.",
+      "must": "somebody who has won and does not smile",
+      "free": "what she has won, who is around her, why she does not smile"
+     },
+     {
+      "line": "It was the best house on the street, and it was very small.",
+      "must": "a street with houses, one of them very small",
+      "free": "what makes it the best, what it is made of, who lives there"
+     }
+    ]
+   },
+   "materials": "paper, pencils",
+   "setup": "write: {line} | say: you are the illustrator; I am the author, and I will not tell you how it should look | you draw your own picture for the same line, without showing it",
+   "ask": "child draws | put both pictures beside the line | ask: what had to be in the picture because the words say it? | here: {must} | what did you decide by yourself? | open here: {free} | ask: what did your picture add to the story?",
+   "watch": [
+    {
+     "see": "names something they decided and why",
+     "means": "may see that an illustrator tells part of the story",
+     "next": "child draws the same line again with another feeling"
+    },
+    {
+     "see": "asks you how it should look",
+     "means": "may think the author gives the orders",
+     "next": "say: the words are all you get; many illustrators work like that"
+    },
+    {
+     "see": "leaves out something the words say",
+     "means": "may have been busy with an idea of their own",
+     "next": "read the line again together and look for it in the picture"
+    },
+    {
+     "see": "says: I cannot draw",
+     "means": "drawing well is not the point",
+     "next": "stick figures, or tell in words what would be in the picture"
+    }
+   ],
+   "safety": "crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "who-made-this-book",
+   "can": "names",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "two picture books and one book with few or no pictures",
+      "three books about real things, such as animals or machines",
+      "two books by the same author, and one other",
+      "three books you like, of any kind"
+     ]
+    }
+   },
+   "materials": "{kind}, from home or a library",
+   "setup": "child is the detective | make a list with three columns: book, words by, pictures by",
+   "ask": "child looks on the cover, the title page and the page with small print, and fills in the list | words that help: by, written by, illustrated by, pictures by, photographs by, translated by | then ask: where was it easy? where was a name hidden or missing? what does it mean if there is only one name?",
+   "watch": [
+    {
+     "see": "looks inside when the cover has only one name",
+     "means": "may know that the cover does not always tell all",
+     "next": "look for who translated the words or took the photographs"
+    },
+    {
+     "see": "says one name means that this person did both",
+     "means": "that is often so; the illustrator may also stand only in small print, or there are no pictures",
+     "next": "ask: how can we check?"
+    },
+    {
+     "see": "finds no name for the pictures",
+     "means": "some books do not say it clearly",
+     "next": "write: not told; that is a true answer"
+    },
+    {
+     "see": "takes the publisher for the author",
+     "means": "the publisher prints and sells the book",
+     "next": "ask: who thought of the words?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "answer-the-claim",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "The illustrator just draws what the author orders.",
+      "view": "not so: the author writes the words, and the illustrator thinks up how it looks; often the two do not even meet while the book is made",
+      "test": "find one thing in a picture that the words never say"
+     },
+     {
+      "claim": "One person can write a book and make its pictures too.",
+      "view": "that is right; many picture books are made like that",
+      "test": "look for a title page with only one name, or one that says written and illustrated by"
+     },
+     {
+      "claim": "If I cannot draw, I cannot be an author.",
+      "view": "not so: an author needs words; somebody else can make the pictures, and many books have none",
+      "test": "find a book whose words and pictures come from two people"
+     },
+     {
+      "claim": "The pictures are only there to make the book pretty.",
+      "view": "not so: they can tell things that the words leave out",
+      "test": "cover the words on one page and say what you still learn"
+     }
+    ]
+   },
+   "materials": "one or two picture books",
+   "setup": "say: somebody told me: {claim}",
+   "ask": "ask: are they right? what would you say to them? | then: find something in these books that shows it | one way: {test} | one view: {view}",
+   "watch": [
+    {
+     "see": "shows a page as proof",
+     "means": "may be checking a claim and not only having an opinion",
+     "next": "child makes up a wrong claim for you to answer"
+    },
+    {
+     "see": "agrees at once",
+     "means": "may believe that every claim here is right, or every one wrong; they are mixed",
+     "next": "do the test, then ask again"
+    },
+    {
+     "see": "has a different, well-argued view",
+     "means": "books are made in many ways",
+     "next": "ask: which book shows that?"
+    },
+    {
+     "see": "answers without a reason",
+     "means": "may know it and not have the words yet",
+     "next": "ask: what in this book makes you say that?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the title and the author on a cover": "cover-title-author covers it",
+  "telling a story from pictures alone": "illustrations-tell-stories and wordless-picture-books cover it",
+  "which job is more important": "no right answer"
+ },
+ "sources": [
+  "https://scbwi.blogspot.com/2017/09/how-do-publishers-find-their.html",
+  "https://open-book.ca/Columnists/Why-Do-We-Keep-Picture-Book-Authors-and-Illustrators-Apart-or-How-to-Play-Well-With-Others (summary only)"
+ ],
+ "lines": {
+  "job": "a picture book is made by two people: one writes, one makes the pictures. whose job is this?",
+  "job.au": "it is about the words or about what happens, and that is the writing",
+  "job.il": "it is about what we see on the page, and that is the picture making",
+  "page.bus": "what does only the picture tell?",
+  "page.bus.why": "the words say nothing about the weather; the rain is only in the picture",
+  "page.chair": "what does the picture add?",
+  "page.chair.why": "Lu says one thing and the picture shows another; hiding with wide eyes looks like fear",
+  "page.letter": "what do only the words tell?",
+  "page.letter.why": "you cannot see in the picture who wrote the letter; the words say it was his sister",
+  "page.fox": "what do we learn from the picture?",
+  "page.fox.why": "the words say nobody, but the girl is looking at the fox; words and pictures can disagree on purpose",
+  "page.boat": "what do only the words tell?",
+  "page.boat.why": "a picture of a finished boat cannot show that it took all summer",
+  "page.garden": "what makes this page funny?",
+  "page.garden.why": "he says tidy and we see weeds; the joke is in the gap between words and picture",
+  "page.wind": "what do only the words tell?",
+  "page.wind.why": "you cannot hear a picture; the words say that the wind sang",
+  "page.gift": "what does only the picture tell?",
+  "page.gift.why": "the holes and the nose are only in the picture; the words just say a gift",
+  "page.table": "what does only the picture tell?",
+  "page.table.why": "everybody could mean many; the three plates are only in the picture"
+ }
+}

@@ -1,0 +1,647 @@
+{
+ "topic": "commutative-property-addition-1st",
+ "understand": {
+  "same": "two numbers added in either order give the same total",
+  "partner": "one sum you know gives you its partner",
+  "tool": "start from the larger number: fewer steps",
+  "minus": "it does not hold for taking away",
+  "equals": "the equals sign says that both sides are the same amount"
+ },
+ "can": {
+  "turn": {
+   "claim": "produce",
+   "does": "adds when the small number comes first"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells if both sides are the same amount, with plus and minus"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses the number to start from"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the partners in an adding table"
+  },
+  "limits": {
+   "claim": "explain",
+   "does": "tells what can be turned round and what cannot"
+  }
+ },
+ "errors": {
+  "forgets-the-new-ten": {
+   "looks": "ten too small: 4 + 9 is 3",
+   "suggests": "may leave out the ten that the ones make",
+   "next": "start at the larger number and count on"
+  },
+  "writes-both-digits": {
+   "looks": "writes the ones total beside the ten: 4 + 16 is 110",
+   "suggests": "may put the parts side by side",
+   "next": "ask: is that number about the size you would expect?"
+  },
+  "other-sum": {
+   "looks": "takes away instead of adding",
+   "suggests": "may not have looked at the sign",
+   "next": "read the sum aloud, with the sign"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group",
+   "suggests": "may be a slip, or a guess between two",
+   "next": "work out both sides, or test it with an example"
+  },
+  "overlooks-a-changed-number": {
+   "looks": "says the same, though one number has changed",
+   "suggests": "may go by the look of the numbers",
+   "next": "put a finger on each number and find its partner"
+  },
+  "wants-the-same-numbers": {
+   "looks": "says not the same, because the numbers differ",
+   "suggests": "may think that only the same numbers give the same amount",
+   "next": "work out both sides"
+  },
+  "turns-minus-round-too": {
+   "looks": "says that a sum with minus can be turned round",
+   "suggests": "may hold the rule for all sums",
+   "next": "lay out the first number of things and try to take the second away"
+  },
+  "takes-the-sign-for-here-comes-the-answer": {
+   "looks": "says the same when the total stands right after the equals sign and more follows",
+   "suggests": "may read the equals sign as: here comes the answer",
+   "next": "cover one side, work out the other, then change over"
+  },
+  "overlooks-the-signs": {
+   "looks": "says the same because the numbers look alike",
+   "suggests": "may not have looked at plus and minus",
+   "next": "read both sides aloud, with the signs"
+  }
+ },
+ "tasks": [
+  {
+   "id": "small-number-first",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     8,
+     16
+    ],
+    "max": 20
+   },
+   "items": 8
+  },
+  {
+   "id": "same-amount-or-not",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "yes": "the same amount",
+     "no": "not the same"
+    },
+    "items": [
+     {
+      "t": "5 + 4 = 4 + 5",
+      "g": "yes",
+      "w": "turned"
+     },
+     {
+      "t": "3 + 7 = 7 + 3",
+      "g": "yes",
+      "w": "turned"
+     },
+     {
+      "t": "2 + 8 = 8 + 2",
+      "g": "yes",
+      "w": "turned"
+     },
+     {
+      "t": "4 + 7 = 7 + 4",
+      "g": "yes",
+      "w": "turned"
+     },
+     {
+      "t": "8 + 5 = 5 + 8",
+      "g": "yes",
+      "w": "turned"
+     },
+     {
+      "t": "9 + 6 = 6 + 9",
+      "g": "yes",
+      "w": "turned"
+     },
+     {
+      "t": "9 + 8 = 8 + 9",
+      "g": "yes",
+      "w": "turned"
+     },
+     {
+      "t": "12 = 8 + 4",
+      "g": "yes",
+      "w": "total"
+     },
+     {
+      "t": "15 = 9 + 6",
+      "g": "yes",
+      "w": "total"
+     },
+     {
+      "t": "10 = 8 + 2",
+      "g": "yes",
+      "w": "total"
+     },
+     {
+      "t": "7 + 6 = 8 + 5",
+      "g": "yes",
+      "w": "other",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "9 + 6 = 10 + 5",
+      "g": "yes",
+      "w": "other",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "4 + 9 = 5 + 8",
+      "g": "yes",
+      "w": "other",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "9 + 5 = 10 + 4",
+      "g": "yes",
+      "w": "other",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "4 + 8 = 5 + 7",
+      "g": "yes",
+      "w": "other",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "9 − 2 = 10 − 3",
+      "g": "yes",
+      "w": "minus-same",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "6 − 4 = 7 − 5",
+      "g": "yes",
+      "w": "minus-same",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "6 − 2 = 7 − 3",
+      "g": "yes",
+      "w": "minus-same",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "9 − 7 = 10 − 8",
+      "g": "yes",
+      "w": "minus-same",
+      "e": {
+       "no": "wants-the-same-numbers"
+      }
+     },
+     {
+      "t": "7 − 4 = 4 − 7",
+      "g": "no",
+      "w": "minus-turned",
+      "e": {
+       "yes": "turns-minus-round-too"
+      }
+     },
+     {
+      "t": "8 − 5 = 5 − 8",
+      "g": "no",
+      "w": "minus-turned",
+      "e": {
+       "yes": "turns-minus-round-too"
+      }
+     },
+     {
+      "t": "6 − 4 = 4 − 6",
+      "g": "no",
+      "w": "minus-turned",
+      "e": {
+       "yes": "turns-minus-round-too"
+      }
+     },
+     {
+      "t": "9 − 7 = 7 − 9",
+      "g": "no",
+      "w": "minus-turned",
+      "e": {
+       "yes": "turns-minus-round-too"
+      }
+     },
+     {
+      "t": "8 − 3 = 3 − 8",
+      "g": "no",
+      "w": "minus-turned",
+      "e": {
+       "yes": "turns-minus-round-too"
+      }
+     },
+     {
+      "t": "4 − 3 = 3 − 4",
+      "g": "no",
+      "w": "minus-turned",
+      "e": {
+       "yes": "turns-minus-round-too"
+      }
+     },
+     {
+      "t": "5 − 2 = 2 − 5",
+      "g": "no",
+      "w": "minus-turned",
+      "e": {
+       "yes": "turns-minus-round-too"
+      }
+     },
+     {
+      "t": "3 + 8 = 8 + 4",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "3 + 6 = 6 + 4",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "2 + 3 = 3 + 3",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "8 + 4 = 4 + 9",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "2 + 8 = 8 + 3",
+      "g": "no",
+      "w": "changed",
+      "e": {
+       "yes": "overlooks-a-changed-number"
+      }
+     },
+     {
+      "t": "3 + 7 = 10 + 7",
+      "g": "no",
+      "w": "ran-on",
+      "e": {
+       "yes": "takes-the-sign-for-here-comes-the-answer"
+      }
+     },
+     {
+      "t": "2 + 4 = 6 + 4",
+      "g": "no",
+      "w": "ran-on",
+      "e": {
+       "yes": "takes-the-sign-for-here-comes-the-answer"
+      }
+     },
+     {
+      "t": "6 + 4 = 10 + 4",
+      "g": "no",
+      "w": "ran-on",
+      "e": {
+       "yes": "takes-the-sign-for-here-comes-the-answer"
+      }
+     },
+     {
+      "t": "6 + 5 = 11 + 5",
+      "g": "no",
+      "w": "ran-on",
+      "e": {
+       "yes": "takes-the-sign-for-here-comes-the-answer"
+      }
+     },
+     {
+      "t": "9 − 6 = 6 + 3",
+      "g": "no",
+      "w": "mixed",
+      "e": {
+       "yes": "overlooks-the-signs"
+      }
+     },
+     {
+      "t": "11 − 5 = 5 + 6",
+      "g": "no",
+      "w": "mixed",
+      "e": {
+       "yes": "overlooks-the-signs"
+      }
+     },
+     {
+      "t": "10 − 6 = 6 + 4",
+      "g": "no",
+      "w": "mixed",
+      "e": {
+       "yes": "overlooks-the-signs"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-short-way-to-count",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 13,
+      "t": 15,
+      "f": "3, 4, 5 and so on to 15",
+      "s": "14, 15"
+     },
+     {
+      "a": 3,
+      "b": 11,
+      "t": 14,
+      "f": "4, 5, 6 and so on to 14",
+      "s": "12, 13, 14"
+     },
+     {
+      "a": 2,
+      "b": 16,
+      "t": 18,
+      "f": "3, 4, 5 and so on to 18",
+      "s": "17, 18"
+     },
+     {
+      "a": 3,
+      "b": 14,
+      "t": 17,
+      "f": "4, 5, 6 and so on to 17",
+      "s": "15, 16, 17"
+     },
+     {
+      "a": 4,
+      "b": 9,
+      "t": 13,
+      "f": "5, 6, 7 and so on to 13",
+      "s": "10, 11, 12, 13"
+     }
+    ]
+   },
+   "materials": "none | fingers to keep track",
+   "setup": "anywhere | say: {a} and {b}, how many is that?",
+   "ask": "say: you do not have to work it out yet. You could start at {a} and count on, or start at {b} | ask: how many numbers would you have to say each time? which way would you take? | then try both | ask: did you get to the same number? why? | answer: from {a} it takes {b} numbers: {f} | from {b} only {a}: {s} | {t} both times",
+   "watch": [
+    {
+     "see": "starts at {b} and says why",
+     "means": "may use turning round as a tool",
+     "next": "ask: give me a sum where turning it round helps, and one where it does not"
+    },
+    {
+     "see": "knows {t} without counting",
+     "means": "right | no need to count",
+     "next": "ask: what would you tell someone who counts?"
+    },
+    {
+     "see": "starts at {b} but says that the answer will be another one",
+     "means": "may see it as another sum",
+     "next": "do both, slowly, and compare"
+    },
+    {
+     "see": "counts {b} itself as the first step, gets one too few",
+     "means": "a usual slip",
+     "next": "say: we are at {b} now; the next number is the first step"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fold-the-adding-table",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 3,
+      "all": 9,
+      "d": 3,
+      "p": 3,
+      "k": 6
+     },
+     {
+      "n": 4,
+      "all": 16,
+      "d": 4,
+      "p": 6,
+      "k": 10
+     },
+     {
+      "n": 5,
+      "all": 25,
+      "d": 5,
+      "p": 10,
+      "k": 15
+     },
+     {
+      "n": 6,
+      "all": 36,
+      "d": 6,
+      "p": 15,
+      "k": 21
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a square table: 1 to {n} along the top, 1 to {n} down the side | child fills each box with the total of its two numbers",
+   "ask": "draw a line through 1 + 1, 2 + 2 and so on, corner to corner | fold along it, or look across it | ask: which boxes land on each other? what do you notice? why is that so? | ask: which boxes have no partner? | then: how many sums do you really have to learn here? | answer: partners such as 1 + 2 and 2 + 1 hold the same total | {d} doubles lie on the line | {p} pairs of partners | {k} different sums, not {all}",
+   "watch": [
+    {
+     "see": "says that partners are the same two numbers turned round",
+     "means": "may see why one sum gives the other",
+     "next": "ask: would a table for taking away fold like this?"
+    },
+    {
+     "see": "sees equal totals, no reason",
+     "means": "may see the pattern only",
+     "next": "point to two partners: read both sums aloud"
+    },
+    {
+     "see": "says that each sum must be learned",
+     "means": "may see them as separate facts",
+     "next": "ask: you know this one; what does it tell you about its partner?"
+    },
+    {
+     "see": "says about half of the boxes",
+     "means": "close | the doubles have no partner",
+     "next": "count the boxes on the line"
+    },
+    {
+     "see": "a box and its partner hold different totals",
+     "means": "a slip in one of them",
+     "next": "work out both again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-can-be-turned-round",
+   "can": "limits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "put on a sock, then a shoe",
+      "y": "put on the left glove, then the right glove",
+      "a": 8,
+      "b": 3,
+      "s": 11,
+      "d": 5
+     },
+     {
+      "x": "pour milk into a cup, then drink it",
+      "y": "put a fork on the table, then a spoon",
+      "a": 9,
+      "b": 4,
+      "s": 13,
+      "d": 5
+     },
+     {
+      "x": "open the door, then walk through it",
+      "y": "color the sky, then the grass, in a drawing",
+      "a": 7,
+      "b": 2,
+      "s": 9,
+      "d": 5
+     },
+     {
+      "x": "peel a banana, then eat it",
+      "y": "pick up a red block, then a blue one",
+      "a": 10,
+      "b": 6,
+      "s": 16,
+      "d": 4
+     },
+     {
+      "x": "write a letter, then put it in the envelope",
+      "y": "say hello to Ana, then to Ben",
+      "a": 12,
+      "b": 5,
+      "s": 17,
+      "d": 7
+     }
+    ]
+   },
+   "materials": "paper and pencil | {s} large things to try it out, such as spoons, forks and socks; they need not be alike | drawn dots do as well",
+   "setup": "write {a} + {b} and {a} − {b}",
+   "ask": "say: first you {x}. Can we turn the two round and end up the same? | and this one: {y}? | then: which of the two on the paper can be turned round? how can you show it? | then: can you find one more thing that can be turned round, and one that cannot? | answer: the first cannot, the second can | {a} + {b} and {b} + {a} are both {s} | {a} − {b} is {d}; from {b} things you cannot give {a} away",
+   "watch": [
+    {
+     "see": "says that plus can be turned and minus cannot, and shows it",
+     "means": "may see where the rule stops",
+     "next": "ask: what goes wrong with the things when we turn it round?"
+    },
+    {
+     "see": "says that minus can be turned round too",
+     "means": "may hold the rule for all sums, or always take the smaller from the larger",
+     "next": "lay out {b} things and ask for {a}"
+    },
+    {
+     "see": "says that {b} − {a} is a number below zero",
+     "means": "right | and it is not {d}, so turning round does change it",
+     "next": "ask: how far below zero?"
+    },
+    {
+     "see": "finds a good reason for an everyday pair that you did not expect",
+     "means": "counts as right if the end is really the same",
+     "next": "ask: what is the same at the end, and what is not?"
+    }
+   ],
+   "safety": "large things only; small ones are a choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "three numbers": "associative-property-addition-1st",
+  "two-digit numbers whose ones change places": "two-digit-addition-no-regrouping",
+  "sums with minus from one sum with plus": "addition-fact-families-1st",
+  "whether the child turned the sum round on the screen": "the screen cannot see it; the card asks"
+ },
+ "sources": [
+  "https://frontlinelearningresearch.org/index.php/journal/article/download/37/80",
+  "https://achievethecore.org/peersandpedagogy/misunderstood-math-standards-grade-1/"
+ ],
+ "lines": {
+  "same": "Is it the same amount on both sides?",
+  "same.yes": "both sides come to the same total",
+  "same.no": "the two sides come to different amounts",
+  "same.turned": "the same two numbers are added; their order does not matter",
+  "same.total": "the two numbers together make the number on the other side",
+  "same.other": "one number is 1 larger, the other 1 smaller; so the total stays the same",
+  "same.minus-same": "both numbers are 1 larger, so the difference stays the same",
+  "same.minus-turned": "with minus the order matters: the smaller number take away the larger is not the same as the larger take away the smaller",
+  "same.changed": "one number is 1 larger on the other side, so the totals differ",
+  "same.ran-on": "the first number after the equals sign is already the total; then more is added",
+  "same.mixed": "one side takes away, the other adds; work out both"
+ }
+}

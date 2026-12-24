@@ -25,7 +25,14 @@ status: validated
 Students identify written numerals 1–100 and connect them to quantity and spoken names. This includes recognizing two-digit numerals and understanding which digits compose them (e.g., 47 contains a 4 and a 7).
 
 ## How It's Best Learned
-Say a number aloud and have learners find it on a hundreds chart, build it with tens rods and ones cubes, and write it. Pair numbers with swapped digits, such as 47 and 74 or 16 and 61, and build both to see the different amounts. Give extra practice with pairs whose spoken names sound alike, such as seventeen and seventy.
+1. Read numbers you meet, such as house numbers, pages and prices. Ask, "How do you say it?"
+2. Say a number and have your child write it: 30, 34, 47, then 14, 40, 17, 70.
+3. Draw it, with a long line for each ten and a dot for each one. So 47 is 4 lines and 7 dots.
+4. Take two cards, 4 and 7. Lay 47 and read it, then let the two cards change places to make 74. Ask which is larger, and why.
+5. Take a paper strip with 0 and 100 at the ends, folded once for 50. Ask where 47 belongs, and where 74 does.
+6. Sit back to back. One reads a number, the other writes it. Compare.
+
+If your child is stuck, cover the right digit and say the tens: forty. Uncover it and say the ones: seven.
 
 ## Common Misconceptions
 - 47 and 74 are about the same number because they use the same digits. (The left digit counts tens, so 47 is 4 tens and 7 ones, while 74 is 7 tens and 4 ones.)
@@ -63,7 +70,7 @@ Say a number aloud and have learners find it on a hundreds chart, build it with 
 - question: "The numeral 31 and the numeral 13 represent the same quantity because they use the same digits."
   type: true-false
   answer: false
-  explanation: "31 = 3 tens + 1 one = 31. 13 = 1 ten + 3 ones = 13. They are completely different quantities — 31 is nearly twice as large as 13. Using the same digits does not produce the same number; position determines value. This is the same principle that makes 47 ≠ 74. The teen numbers (13–19) make this especially tricky because the spoken name ('thirteen') puts the smaller part first, even though the numeral 13 places the ten on the left."
+  explanation: "31 = 3 tens + 1 one = 31. 13 = 1 ten + 3 ones = 13. They are completely different quantities — 31 is more than twice as large as 13: two times 13 is only 26. Using the same digits does not produce the same number; position determines value. This is the same principle that makes 47 ≠ 74. The teen numbers (13–19) make this especially tricky because the spoken name ('thirteen') puts the smaller part first, even though the numeral 13 places the ten on the left."
 
 - question: "Why does the position of a digit in a numeral matter when recognizing two-digit numbers?"
   type: short-answer
@@ -79,4 +86,4 @@ Take the numeral 47. You recognize the digit 4 and the digit 7 separately — bu
 
 Connecting the numeral to the spoken name is part of what makes this tricky. "Forty-seven" is not obvious just from seeing the symbols 4 and 7 — you have to learn that "forty" names four tens. The teen numbers (13–19) are especially irregular: "thirteen" puts the three before the ten in spoken form, even though the numeral 13 places the 1 (which stands for a ten) on the left. Practice links the three representations — the numeral, the spoken name, and the quantity — until they become one unified idea.
 
-Recognizing numerals fluently from 1 to 100 is foundational because nearly everything you do in arithmetic involves reading and writing numerals. When you read a problem that says "there are 53 students," you need to instantly recognize that 53 is five tens and three ones, sitting roughly in the middle of the number line between 50 and 60. This fluency — knowing at a glance where a number lives, how big it is, and how its digits are structured — is the heart of what number sense means at this level.
+Recognizing numerals fluently from 1 to 100 is foundational because nearly everything you do in arithmetic involves reading and writing numerals. When you read a problem that says "there are 53 students," you need to instantly recognize that 53 is five tens and three ones, lying between 50 and 60 on the number line, a little nearer to 50. This fluency — knowing at a glance where a number lives, how big it is, and how its digits are structured — is the heart of what number sense means at this level.

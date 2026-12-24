@@ -1,0 +1,362 @@
+{
+ "topic": "matching-numerals-to-quantities",
+ "understand": {
+  "stands": "a written number stands for an amount, whatever the things are",
+  "share": "groups that look quite different can share one number",
+  "exact": "5 means just five: not about five, and not six",
+  "look": "the shape of the sign has nothing to do with the look of the things"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "counts sounds and finds the written number"
+  },
+  "share": {
+   "claim": "recognize",
+   "does": "tells which groups belong to one written number"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "checks an amount against a written number and says what is wrong"
+  },
+  "ways": {
+   "claim": "transfer",
+   "does": "shows one written number in many ways"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "counts dots, then picks the written number"
+  }
+ },
+ "errors": {
+  "missed-one": {
+   "looks": "picks the number one too small",
+   "suggests": "may have missed a dot, or not know this written number yet",
+   "next": "ask how many aloud first, then find that number"
+  },
+  "counted-one-twice": {
+   "looks": "picks the number one too big",
+   "suggests": "may have counted a dot twice, or not know this written number yet",
+   "next": "ask how many aloud first, then find that number"
+  },
+  "far-off": {
+   "looks": "picks a number two or more away",
+   "suggests": "may be guessing, or not know these written numbers yet",
+   "next": "fewer things and two number cards; say each name"
+  }
+ },
+ "tasks": [
+  {
+   "id": "listen-then-find-the-card",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "on": [
+      "knocks on the table",
+      "slow claps",
+      "taps on a cardboard box"
+     ]
+    },
+    "rows": [
+     {
+      "n": "2",
+      "cards": "1, 2, 3 and 5"
+     },
+     {
+      "n": "3",
+      "cards": "2, 3, 4 and 6"
+     },
+     {
+      "n": "4",
+      "cards": "3, 4, 5 and 7"
+     },
+     {
+      "n": "5",
+      "cards": "4, 5, 6 and 8"
+     },
+     {
+      "n": "6",
+      "cards": "4, 5, 6 and 7"
+     }
+    ]
+   },
+   "materials": "four number cards, big and dark, a line under each to show which way up: {cards} | a cardboard box, if you tap on one",
+   "setup": "cards in front of child, mixed, right way up for child",
+   "ask": "say: listen to the end, then find the card that tells how many | do this, slowly, a breath between each: {n} {on} | adult looks at child, not at the cards | answer: {n}",
+   "watch": [
+    {
+     "see": "finds {n}",
+     "means": "may link what was heard with the written number",
+     "next": "swap: child makes the sounds, you find the card"
+    },
+    {
+     "see": "puts up a finger for each sound",
+     "means": "a good way to keep count",
+     "next": "ask: which card says as many as your fingers?"
+    },
+    {
+     "see": "says the right number, takes another card",
+     "means": "the count is fine | this sign may be new",
+     "next": "say its name, find it together"
+    },
+    {
+     "see": "takes a card one away",
+     "means": "may have missed a sound, or counted one too many",
+     "next": "do it again, child drops a sock in a box for each sound"
+    },
+    {
+     "see": "joins in with the sounds",
+     "means": "making them is fun",
+     "next": "do one round together, then listen again"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things | not close to an ear"
+  },
+  {
+   "id": "one-card-two-groups",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6",
+      "spare": "7",
+      "p1": "6 socks spread wide",
+      "p2": "6 spoons close together",
+      "p3": "7 large blocks in a heap",
+      "out": "the blocks: there are 7"
+     },
+     {
+      "n": "5",
+      "spare": "6",
+      "p1": "5 large blocks in a tower",
+      "p2": "6 spoons in a row",
+      "p3": "5 socks in a heap",
+      "out": "the spoons: there are 6"
+     },
+     {
+      "n": "8",
+      "spare": "7",
+      "p1": "7 socks in a row",
+      "p2": "8 spoons close together",
+      "p3": "8 large blocks spread wide",
+      "out": "the socks: there are 7"
+     },
+     {
+      "n": "4",
+      "spare": "3",
+      "p1": "3 spoons spread wide",
+      "p2": "4 big books in a pile",
+      "p3": "4 socks side by side",
+      "out": "the spoons: there are 3"
+     }
+    ]
+   },
+   "materials": "{p1} | {p2} | {p3} | two cards, a line under each number to show which way up: {n} and {spare}",
+   "setup": "the three groups on the floor, apart from each other | card {n} in front of child | the other card face down",
+   "ask": "say: this card belongs to two of the groups, not to all three | ask: which two? how do you know? | then: what card does the third group need? turn the other one over and see | the odd one out: {out}",
+   "watch": [
+    {
+     "see": "counts, and finds the two that share {n}",
+     "means": "may know that the number does not depend on the things",
+     "next": "ask: can you make one more group that belongs to {n}?"
+    },
+    {
+     "see": "picks two groups that take up about as much room",
+     "means": "may go by the look",
+     "next": "count one of them together, put the card beside it, then try the next"
+    },
+    {
+     "see": "finds one group and stops",
+     "means": "has found a true one",
+     "next": "say: yes, that one; there is another"
+    },
+    {
+     "see": "counts right, is unsure what the card says",
+     "means": "the sign may be new",
+     "next": "say its name, then go on"
+    }
+   ],
+   "safety": "things too big to swallow: small objects are a choking risk under 3 or if child mouths things | paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "the-number-machine",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "large blocks",
+      "socks",
+      "spoons"
+     ]
+    },
+    "rows": [
+     {
+      "n": "7",
+      "g": "6",
+      "truth": "one too few; the machine owes one more",
+      "saw": "says it is wrong, not how to mend it",
+      "hint": "seeing it is the first step",
+      "then": "ask: too many or not enough?"
+     },
+     {
+      "n": "5",
+      "g": "5",
+      "truth": "just right; the machine did well",
+      "saw": "says that something is wrong",
+      "hint": "may expect a mistake every time, or have slipped in the count",
+      "then": "count them together, one finger for each, then look at the card"
+     },
+     {
+      "n": "9",
+      "g": "10",
+      "truth": "one too many; one goes back",
+      "saw": "says it is wrong, not how to mend it",
+      "hint": "seeing it is the first step",
+      "then": "ask: too many or not enough?"
+     },
+     {
+      "n": "6",
+      "g": "8",
+      "truth": "two too many; two go back",
+      "saw": "says it is wrong, not how to mend it",
+      "hint": "seeing it is the first step",
+      "then": "ask: too many or not enough?"
+     },
+     {
+      "n": "8",
+      "g": "7",
+      "truth": "one too few; the machine owes one more",
+      "saw": "says it is wrong, not how to mend it",
+      "hint": "seeing it is the first step",
+      "then": "ask: too many or not enough?"
+     }
+    ]
+   },
+   "materials": "12 {things} | a number card with {n}, a line under it to show which way up",
+   "setup": "you are a machine: it reads a card and gives out things; sometimes it makes a mistake | the things are behind you",
+   "ask": "child puts the card into your hand and says nothing | hum, put out {g}, give the card back | say: here is your order | ask: what do you want to tell the machine? | answer: {truth}",
+   "watch": [
+    {
+     "see": "counts, looks at the card, says what is so",
+     "means": "may check an amount against a written number",
+     "next": "swap: child is the machine"
+    },
+    {
+     "see": "takes the things, does not check",
+     "means": "may trust the machine",
+     "next": "ask: what did your card ask for? what did you get?"
+    },
+    {
+     "see": "counts {g} rightly, does not see how that fits the card",
+     "means": "the sign may be new, or not yet mean an exact amount",
+     "next": "count out {n} together beside the card, compare"
+    },
+    {
+     "see": "{saw}",
+     "means": "{hint}",
+     "next": "{then}"
+    },
+    {
+     "see": "wants the machine to make a mistake",
+     "means": "being the one who checks is fun",
+     "next": "give a silly amount"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks, socks or spoons | paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "the-oddest-way-to-show-it",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "materials": "a card with {n}, a line under it to show which way up | paper, crayon | anything in the room",
+   "setup": "card in the middle | first way, by you: put up {n} fingers",
+   "ask": "say: take turns to show what the card says, each time another way, with no number words | then: what is the oddest way that still shows {n}? how can we check it? | right: anything with just {n} in it: jumps, dots, buttons on a coat, legs of toys",
+   "watch": [
+    {
+     "see": "finds many ways, each with just {n}",
+     "means": "may know that the number is in all of them",
+     "next": "ask: is there a way we could only hear?"
+    },
+    {
+     "see": "draws something with the shape of the sign",
+     "means": "goes by the look of the sign, not the amount",
+     "next": "ask: where can I count {n} in it?"
+    },
+    {
+     "see": "stays with one kind, such as dots",
+     "means": "one sure way",
+     "next": "do a way with your feet, then child's turn"
+    },
+    {
+     "see": "comes out one too many or too few",
+     "means": "may be a slip in the count",
+     "next": "check it together: one finger for each"
+    },
+    {
+     "see": "joins two amounts, such as some fingers on each hand",
+     "means": "putting amounts together is a fine way",
+     "next": "ask: where are the two parts?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | clear floor for jumping | things to count too big to swallow"
+  },
+  {
+   "id": "dots-to-written-number",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "howMany",
+   "params": {
+    "min": 6,
+    "max": 10,
+    "layouts": [
+     "rows",
+     "ring"
+    ],
+    "answerAs": "numeral"
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "naming and finding single number cards, silent orders, a card for each plate": "numeral-recognition-and-matching-0-10",
+  "pairs of dot and number cards, a packing list": "number-recognition-1-10; these pages could be one",
+  "teen numbers as ten and some more": "numeral-recognition-11-20",
+  "none and zero": "understanding-zero",
+  "a game that shows a written number and asks for the group": "no such game yet"
+ }
+}

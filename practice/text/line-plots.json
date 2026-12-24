@@ -1,0 +1,214 @@
+{
+ "title": "Line plots",
+ "intro": "Your child is learning to show measurements with one X for each thing, above a number line. Along the line is how long, and up the stack is how many.",
+ "errors": {
+  "counts-the-marks": {
+   "means": "Your child may be starting with 1 at the zero mark.",
+   "next": "Hop along the line with a finger. One hop is one part."
+  },
+  "takes-the-whole-line-as-one": {
+   "means": "Your child may be overlooking the 1.",
+   "next": "Find 1 first. Ask, \"How many parts are there from 0 to 1?\""
+  },
+  "starts-again-at-the-whole": {
+   "means": "Your child has the parts past 1 right, but dropped the whole.",
+   "next": "Say it with the whole: one and three fourths. As fourths that is seven."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "Your child may be starting at the nearer end.",
+   "next": "Have your child put a finger on 0."
+  },
+  "gives-the-count-only": {
+   "means": "Your child may be forgetting the size of a step.",
+   "next": "Ask, \"Steps of what size?\""
+  },
+  "counts-the-places": {
+   "means": "Your child may be taking a stack for one thing.",
+   "next": "Have your child touch each X once."
+  },
+  "gives-the-highest-stack": {
+   "means": "Your child may be stopping at what stands out.",
+   "next": "Go along the whole line with a finger."
+  },
+  "gives-the-count": {
+   "means": "Your child may be mixing up the line and the stack.",
+   "next": "Ask, \"Is that in inches, or in pencils?\""
+  },
+  "takes-the-longest": {
+   "means": "Your child may be reading \"most\" as \"longest\".",
+   "next": "Find the highest stack, then read down to the line."
+  },
+  "counts-the-limit-too": {
+   "means": "Your child may be hearing \"longer than\" or \"shorter than\" as if it took in the length itself.",
+   "next": "Ask, \"Is a 4 inch strip longer than 4 inches? Is it shorter?\""
+  },
+  "one-step-off": {
+   "means": "Your child may slip along the line.",
+   "next": "Read each mark aloud, the empty ones too."
+  },
+  "skips-empty-places": {
+   "means": "Your child may think that empty means not needed.",
+   "next": "Cut the line there and push it together. Ask, \"Does it still measure?\""
+  },
+  "reads-more-into-it": {
+   "means": "Your child may be filling a gap with a guess.",
+   "next": "Ask, \"Which X says that?\""
+  },
+  "one-x-for-each-length": {
+   "means": "Your child may be taking the X for the number.",
+   "next": "Lay the real things above the line."
+  },
+  "takes-one-only": {
+   "means": "Your child may be reading the line and not the stack.",
+   "next": "Add one amount for each X."
+  },
+  "adds-instead": {
+   "means": "Your child may be following the word \"more\".",
+   "next": "Pair up the X of both stacks."
+  },
+  "thinks-it-is-a-line-graph": {
+   "means": "The two names are nearly the same.",
+   "next": "Ask, \"Is it one thing at many times, or many things?\""
+  },
+  "mixes-names-and-amounts": {
+   "means": "Your child may be looking only at how many were asked.",
+   "next": "Ask, \"Is one answer a word or a number?\""
+  },
+  "misses-the-time": {
+   "means": "Your child may be seeing only the numbers.",
+   "next": "Ask, \"How many plants, lakes or cups are there?\""
+  },
+  "one-mark-off": {
+   "means": "Your child may be misreading the small marks.",
+   "next": "Name each mark aloud, starting from the last whole number."
+  },
+  "reads-the-number-below": {
+   "means": "Your child may be mixing up the length and how many there are.",
+   "next": "Ask, \"Is that how long, or how many?\""
+  },
+  "counts-every-cross": {
+   "means": "Your child may be missing that only one length was asked about.",
+   "next": "Cover the other stacks."
+  },
+  "counts-the-mark-itself": {
+   "means": "Your child may be taking \"longer than\" as \"as long or longer\".",
+   "next": "Ask, \"Is this one longer than that, or just as long?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be mixing up longer and shorter on the line.",
+   "next": "Ask, \"Which way do the numbers grow?\""
+  },
+  "counts-the-marks-on-the-line": {
+   "means": "Your child may be counting places where nothing was measured.",
+   "next": "Ask, \"What does an empty place tell you?\""
+  },
+  "one-off": {
+   "means": "Your child may have lost count.",
+   "next": "Count again, with a finger on each."
+  }
+ },
+ "tasks": {
+  "where-is-the-point": {
+   "title": "Where is the point?",
+   "about": "This checks whether your child can read a point on a number line with fractions, also past 1."
+  },
+  "how-long-or-how-many": {
+   "title": "How long or how many?",
+   "about": "This checks whether your child can answer questions about how many and how long from a described plot."
+  },
+  "which-graph-fits": {
+   "title": "Which graph fits?",
+   "about": "This checks whether your child can pick the graph that fits the data."
+  },
+  "how-good-is-your-eye": {
+   "title": "How good is your eye?",
+   "materials": "Paper, a pencil, a ruler with quarter inches and {m}.",
+   "setup": "This is the job: {s}. No ruler is used while making them.",
+   "say": "Say, \"Measure each one to the nearest quarter inch and write it down.\" Your child then draws a number line with a mark at every quarter inch, and puts one X for each. Ask, \"Where do the X crowd? Is your eye a bit too long, or a bit too short? Which one stands alone?\" A good plot has ten X, even steps and an empty mark where nothing was measured.",
+   "watch": [
+    {
+     "see": "Uses the plot to say something about the ten together.",
+     "means": "Your child may be reading the shape, not only single X.",
+     "next": "Do ten more after seeing the plot. Ask, \"Does the crowd move?\""
+    },
+    {
+     "see": "Marks only the lengths that came up.",
+     "means": "Then the steps are uneven.",
+     "next": "Ask, \"How far is it from this mark to the next? And from that one?\""
+    },
+    {
+     "see": "Is unhappy that few are exact.",
+     "means": "Hardly anyone is, and the spread is the interesting part.",
+     "next": "You make ten too, then compare the two plots."
+    },
+    {
+     "see": "Has a length that lies between two marks.",
+     "means": "Then the nearest mark counts.",
+     "next": "Ask, \"Which one is it nearer to?\" For halfway, agree on one rule and keep it."
+    }
+   ]
+  },
+  "mend-this-plot": {
+   "title": "Mend this plot",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Write down these numbers, in inches: {d}. Draw this line plot for them: {p}.",
+   "say": "Say, \"Somebody made a plot of these numbers. Is everything right? What would you change?\" Your child mends it. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Checks the plot against the list, one number at a time.",
+     "means": "That is a sure way.",
+     "next": "Ask, \"How many X must there be? How do you know before looking?\""
+    },
+    {
+     "see": "Finds that the picture looks odd, but not why.",
+     "means": "Your child's eye has noticed something.",
+     "next": "Ask, \"Does every step along the line have the same size? Is there an X for every number?\""
+    },
+    {
+     "see": "Says that only the X matter.",
+     "means": "Your child may not see what the line is for.",
+     "next": "Ask, \"How far apart are 2 and 2 1/4? And on this line?\""
+    },
+    {
+     "see": "Mends something else, such as a missing title.",
+     "means": "That is right too.",
+     "next": "Then go on looking."
+    }
+   ]
+  },
+  "count-the-crosses": {
+   "title": "Count the crosses",
+   "about": "This checks whether your child can count the leaves on a line plot with quarter inches: at one length, longer than a length, or all of them."
+  }
+ },
+ "lines": {
+  "best-graph": "Which kind of graph fits best? Tap one. Then tap the check mark.",
+  "best-graph.plot": "Many things were each measured or counted once. Every result gets one X above its number.",
+  "best-graph.bar": "The answers are names of groups. Every name gets a bar.",
+  "best-graph.line": "One thing was measured again and again. The line shows how it went up and down over time.",
+  "plot-talk.how-many": "How many pencils were measured? Tap one. Then tap the check mark.",
+  "plot-talk.how-many.why": "There is one X for each pencil: 1 + 3 + 2 + 1 = 7.",
+  "plot-talk.common": "Which length is the most common? Tap one. Then tap the check mark.",
+  "plot-talk.common.why": "The highest stack is above 4 1/4. The 3 says how many pencils have that length.",
+  "plot-talk.longer": "How many pencils are longer than 4 1/4 inches? Tap one. Then tap the check mark.",
+  "plot-talk.longer.why": "Two are at 4 3/4 and one is at 5. Those at 4 1/4 are not longer than 4 1/4.",
+  "plot-talk.spread": "How much longer is the longest pencil than the shortest? Tap one. Then tap the check mark.",
+  "plot-talk.spread.why": "5 − 4 = 1.",
+  "plot-talk.empty": "Why is there nothing above 4 1/2? Tap one. Then tap the check mark.",
+  "plot-talk.empty.why": "The place stays on the line, so that the steps stay even.",
+  "plot-talk.new": "One more pencil is 4 3/4 inches long. Where does its X go? Tap one. Then tap the check mark.",
+  "plot-talk.new.why": "Every pencil gets its own X, also when the length has come before.",
+  "plot-talk.rain-days": "How many wet days were there? Tap one. Then tap the check mark.",
+  "plot-talk.rain-days.why": "3 + 4 + 1 = 8.",
+  "plot-talk.rain-quarter": "How much rain fell on the three 1/4 inch days together? Tap one. Then tap the check mark.",
+  "plot-talk.rain-quarter.why": "1/4 + 1/4 + 1/4 = 3/4.",
+  "plot-talk.rain-half": "How much rain fell on the four 1/2 inch days together? Tap one. Then tap the check mark.",
+  "plot-talk.rain-half.why": "Four halves are 2.",
+  "plot-talk.strips-more": "How many more strips are 3 1/2 inches long than 4 inches long? Tap one. Then tap the check mark.",
+  "plot-talk.strips-more.why": "There are 5 X and 3 X, and 5 − 3 = 2. The question is about how many strips, not how long.",
+  "plot-talk.strips-short": "How many strips are shorter than 4 inches? Tap one. Then tap the check mark.",
+  "plot-talk.strips-short.why": "2 + 5 = 7. Those at 4 are not shorter than 4.",
+  "plot-talk.joined": "Someone draws a line from stack to stack. What does the line show? Tap one. Then tap the check mark.",
+  "plot-talk.joined.why": "Ten strips were each measured once. Nothing went up or down over time."
+ }
+}

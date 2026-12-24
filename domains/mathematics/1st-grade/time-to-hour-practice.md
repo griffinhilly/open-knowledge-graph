@@ -26,15 +26,26 @@ status: validated
 # Telling Time to the Hour
 
 ## Core Idea
-Reading an analog clock when the minute hand points to 12: the hour hand tells the hour (1 o'clock, 2 o'clock, etc.). Understanding that the hour hand is shorter and the minute hand is longer, and what position means '12,' are key.
+Reading an analog clock when the minute hand points to 12: the hour hand tells the hour (1 o'clock, 2 o'clock, etc.). Two things matter. First, the short hand is the hour hand and the long hand is the minute hand. Second, when the long hand points to 12, it is exactly an hour.
 
 ## How It's Best Learned
-Work in pairs with a practice clock and a stack of cards from 1 o'clock to 12 o'clock. One learner draws a card and sets the clock, and the partner checks it with the two-step check: long hand at 12, then read the short hand. Mix in a few clocks that are not on the hour, such as 12:15 with the long hand at 3, so the learner practices saying "not o'clock yet."
+You need a paper clock with 1 to 12, a clearly long and a clearly short paper hand, and a real clock with hands.
+
+1. Teach the two looks. Is the long hand on 12? Then read the short hand.
+2. Sort. Set 4 o'clock, then a quarter past 4 with the long hand on 3, then 7 o'clock. Your child says the hour, or says that it is not o'clock now.
+3. Try the odd ones. At 12 o'clock one hand hides the other. At 6 o'clock they make one straight line.
+4. Use it. Write down two times of your own day, such as supper at 6. Set the paper clock to an o'clock, call it now, and ask whether that time is still to come.
+5. Look at real clocks, with different numbers and hands.
+
+Paper hands are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach. No climbing to reach a clock.
+
+If your child says 12 for every clock, take the long hand off and read the short one alone, then put the long one back on 12. If the numbers are the trouble, say them around the clock from 1 to 12 first.
 
 ## Common Misconceptions
-- The long hand shows the hour, so long hand at 12 means 12 o'clock. (The long hand is the minute hand. At 12 it only signals an exact hour, and the short hand gives the hour.)
-- If the short hand points at a number, the time is that number o'clock, wherever the long hand is. (The time is exactly that hour only when the long hand points to 12.)
-- At 12 o'clock the clock looks wrong because both hands point to the same place. (At 12:00 both hands point to 12. The short hand still names the hour, which is 12.)
+- Says 12 o'clock whenever the long hand is on 12. Cover the long hand and read the short one.
+- Says an exact hour although the long hand is not on 12. Ask, "Is the long hand at the top?" If not, it is not exactly o'clock.
+- Thinks the clock is broken at 12 o'clock, because only one hand can be seen. Lift the top hand and look under it.
+- Thinks the short hand waits on its number and then jumps. Look at a real clock twice in one hour to see that it creeps.
 
 ## Questions
 
@@ -81,4 +92,4 @@ An analog clock has two hands, and the first thing to learn is how to tell them 
 
 When the long (minute) hand points straight up to the 12, that is the signal that a new hour has just started. At that moment, the short (hour) hand is pointing directly at a number on the clock face — and whatever number that is, that is the time. If the short hand points to 3 and the long hand points to 12, the time is 3 o'clock. If the short hand points to 7 and the long hand points to 12, the time is 7 o'clock. The minute hand at 12 is your green light to read the hour hand directly.
 
-It helps to remember that there are 12 numbers on the clock face, and the short hand visits each one in order: 1, 2, 3, all the way up to 12, and then back to 1. Each visit takes exactly one hour. By practicing reading clocks set to different hours, you build up the habit of first checking the long hand (is it at 12?), then reading the short hand to get the hour. This two-step check — long hand at 12, then read the short hand — is the foundation for reading half-hours and minutes later on.
+It helps to remember that there are 12 numbers on the clock face, and the short hand comes to each one in order: 1, 2, 3, all the way up to 12, and then to 1 again. It creeps all the time, and from one number to the next takes one hour. By practicing reading clocks set to different hours, you build up the habit of first checking the long hand (is it at 12?), then reading the short hand to get the hour. This two-step check — long hand at 12, then read the short hand — is the foundation for reading half-hours and minutes later on.

@@ -16,6 +16,7 @@ import sys
 import re
 import json
 import html as html_mod
+import urllib.parse
 from pathlib import Path
 from collections import defaultdict, deque
 
@@ -603,6 +604,94 @@ function revealAnswer(btn) {{
 </html>"""
 
 
+EXPLAINERS_DIR = ROOT / "explainers"
+_EXPLAINER_TITLES = None
+
+
+def _interactive_card(tid):
+    """Link card to explainers/<tid>/index.html (hand-built interactive page), if one exists."""
+    global _EXPLAINER_TITLES
+    if _EXPLAINER_TITLES is None:
+        _EXPLAINER_TITLES = {}
+        if EXPLAINERS_DIR.is_dir():
+            for d in EXPLAINERS_DIR.iterdir():
+                f = d / "index.html"
+                if d.name.startswith("_") or not f.exists():
+                    continue
+                m = re.search(r"<h1[^>]*>(.*?)</h1>", f.read_text(encoding="utf-8"), re.S)
+                _EXPLAINER_TITLES[d.name] = re.sub(r"<[^>]+>", "", m.group(1)).strip() if m else ""
+    if tid not in _EXPLAINER_TITLES:
+        return ""
+    title = html_mod.escape(_EXPLAINER_TITLES[tid] or "Explore this idea hands-on")
+    return (f"<a class='interactive-card' href='../explainers/{tid}/index.html'>"
+            f"<span><span class='ic-kicker'>Interactive explainer</span>"
+            f"<span class='ic-title'>{title}</span></span><span class='ic-go'>&rarr;</span></a>")
+
+
+def copy_explainers():
+    """Copy hand-built interactive explainers into the site, adding the shared SEO head block."""
+    if not EXPLAINERS_DIR.is_dir():
+        return
+    import shutil
+    shutil.copytree(EXPLAINERS_DIR, OUTPUT_DIR / "explainers", dirs_exist_ok=True)
+    n_exp = 0
+    for page in (OUTPUT_DIR / "explainers").glob("*/index.html"):
+        tid = page.parent.name
+        text = page.read_text(encoding="utf-8")
+        n_exp += 1
+        if 'rel="canonical"' in text:
+            continue
+        title_m = re.search(r"<title>(.*?)</title>", text, re.S)
+        desc_m = re.search(r'<meta name="description" content="([^"]*)">\n?', text)
+        title = html_mod.unescape(title_m.group(1).strip()) if title_m else tid
+        desc = html_mod.unescape(desc_m.group(1)) if desc_m else f"Interactive explainer: {title}"
+        if desc_m:
+            text = text.replace(desc_m.group(0), "", 1)
+        img = f"{SITE_BASE_URL}/og/{tid}.png" if (OUTPUT_DIR / "og" / f"{tid}.png").exists() else None
+        text = text.replace("</head>", seo_meta_tags(title, desc, f"explainers/{tid}/index.html", image=img) + "\n</head>", 1)
+        page.write_text(text, encoding="utf-8")
+    print(f"Copied {n_exp} interactive explainers (with SEO tags) to {OUTPUT_DIR / 'explainers'}")
+
+
+PRACTICE_DIR = ROOT / "practice"
+_PRACTICE_READY = None
+
+
+def _practice_card(tid):
+    """Link card to the shared practice page, only when the topic has both a spec and its wording."""
+    global _PRACTICE_READY
+    if _PRACTICE_READY is None:
+        shared = PRACTICE_DIR / "text" / "_shared.json"
+        ui = json.loads(shared.read_text(encoding="utf-8"))["ui"] if shared.exists() else {}
+        ready = {f.stem for f in (PRACTICE_DIR / "specs").glob("*.json")} & {f.stem for f in (PRACTICE_DIR / "text").glob("*.json")}
+        _PRACTICE_READY = {t: ui for t in ready if ui.get("topicLink") and ui.get("topicLinkNote")}
+    ui = _PRACTICE_READY.get(tid)
+    if not ui:
+        return ""
+    return (f"<a class='interactive-card' href='../practice/index.html?topic={urllib.parse.quote(tid, safe='')}'>"
+            f"<span><span class='ic-kicker'>{html_mod.escape(ui['topicLink'])}</span>"
+            f"<span class='ic-title'>{html_mod.escape(ui['topicLinkNote'])}</span></span><span class='ic-go'>&rarr;</span></a>")
+
+
+def copy_practice():
+    """Copy the practice page and its data into the site. Research notes, briefs and tests stay out."""
+    if not (PRACTICE_DIR / "index.html").exists():
+        return
+    import shutil
+    dst = OUTPUT_DIR / "practice"
+    for rel in ("index.html", "runner.js", "engine/generators.js", "engine/numbers.js", "engine/drawings.js", "engine/charts.js"):
+        (dst / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(PRACTICE_DIR / rel, dst / rel)
+    ready = {f.name for f in (PRACTICE_DIR / "specs").glob("*.json")} & {f.name for f in (PRACTICE_DIR / "text").glob("*.json")}
+    for sub in ("specs", "text"):
+        (dst / sub).mkdir(parents=True, exist_ok=True)
+        for f in (PRACTICE_DIR / sub).glob("*.json"):  # minified: the site is near its size cap
+            if f.name not in ready and f.name != "_shared.json":
+                continue  # a spec without its wording would open as a broken page
+            (dst / sub / f.name).write_text(json.dumps(json.loads(f.read_text(encoding="utf-8")), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Copied the practice page for {len(ready)} topics to {dst}")
+
+
 def _render_cta(is_reflective, tid, questions):
     """Build the CTA block beneath the explainer: quiz link for assessable
     topics, reflective card for reflective ones. Returns HTML or empty."""
@@ -1048,6 +1137,17 @@ h1 {{
 }}
 .explainer-section p:last-child {{ margin-bottom:0; }}
 
+.interactive-card {{
+  display:flex; align-items:center; gap:14px; margin:-12px 0 32px;
+  padding:14px 18px; border-radius:10px; text-decoration:none;
+  background:linear-gradient(90deg,hsl(var(--h),35%,14%),hsl(var(--h),25%,10%));
+  border:1px solid hsl(var(--h),40%,30%);
+}}
+.interactive-card:hover {{ border-color:hsl(var(--h),55%,50%); text-decoration:none; }}
+.interactive-card .ic-kicker {{ font-size:11px; letter-spacing:1px; text-transform:uppercase; color:hsl(var(--h),55%,65%); font-weight:700; }}
+.interactive-card .ic-title {{ display:block; color:#eee; font-size:16px; font-weight:600; margin-top:2px; }}
+.interactive-card .ic-go {{ margin-left:auto; color:hsl(var(--h),55%,70%); font-size:20px; }}
+
 .questions-link {{
   display:inline-flex; align-items:center; gap:8px;
   padding:10px 20px;
@@ -1150,6 +1250,9 @@ h1 {{
   <h2>Core Idea</h2>
   {markdown_to_html(core_idea) if core_idea else '<p class="empty-state">No description available yet.</p>'}
 </div>
+
+{_interactive_card(tid)}
+{_practice_card(tid)}
 
 {"<div class='section'><h2>How It's Best Learned</h2>" + markdown_to_html(how_learned) + "</div>" if how_learned else ""}
 
@@ -1552,6 +1655,9 @@ def main():
         fluency_dst.parent.mkdir(parents=True, exist_ok=True)
         import shutil
         shutil.copy2(fluency_src, fluency_dst)
+
+    copy_explainers()
+    copy_practice()
 
     print(f"Done! {count} topic pages + {q_count} question pages + {len(tag_map)} tag pages in {TOPICS_DIR}")
 

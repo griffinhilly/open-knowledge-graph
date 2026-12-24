@@ -1,0 +1,170 @@
+{
+ "title": "Sorting shapes",
+ "intro": "Your child is learning that shapes of one kind belong together, whatever their size, turn or proportions, and that each group has a rule everybody can check. A shape that fits nowhere gets a new group or a wider rule, and groups can be joined into bigger ones.",
+ "errors": {
+  "follows-the-other-feature": {
+   "means": "Your child may be matching the first likeness seen.",
+   "next": "Take one group at a time and ask, \"What is the same about all of these?\""
+  },
+  "rule-not-found": {
+   "means": "Your child may not see yet what each group shares, or may be guessing.",
+   "next": "Sort paper shapes together first and say the rule aloud."
+  }
+ },
+ "tasks": {
+  "two-of-a-kind": {
+   "title": "Stand on another one",
+   "materials": "Six big sheets of paper, each with one shape in the same color: a wide triangle, a tall thin triangle pointing down, a small circle, a big circle, a square and a square standing on one corner. Paper tape.",
+   "setup": "Tape the sheets flat to the floor, mixed up and a step apart.",
+   "say": "\"Stand on a {kind}.\" Then, \"Now stand on a different-looking {kind}.\" Ask, \"Why are both of them {kind}s?\" The pair: {a} and {b}. What they share: {tell}.",
+   "watch": [
+    {
+     "see": "Finds both and tells something they share.",
+     "means": "Your child may go by the kind of shape, whatever its look.",
+     "next": "Your child calls out the next one for you."
+    },
+    {
+     "see": "Finds one and says there is no other.",
+     "means": "Your child may expect all of that kind to look alike.",
+     "next": "Stand by the other one and count or feel its edge together."
+    },
+    {
+     "see": "Goes to a shape of another kind.",
+     "means": "The name may be new, or two may look alike from there.",
+     "next": "Say what to look for: {tell}."
+    },
+    {
+     "see": "Jumps from sheet to sheet.",
+     "means": "Movement is the fun part.",
+     "next": "Call the shapes faster and ask about them at the end."
+    }
+   ],
+   "safety": "Tape down all four edges of each sheet so it cannot slip. Clear the floor. Bare feet or shoes, no socks. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Lift the tape afterward."
+  },
+  "sort-the-outlines": {
+   "title": "Sort the outlines",
+   "materials": "These things: {all}. A sheet of paper for each, and a crayon.",
+   "setup": "Your child puts each thing on its own sheet and draws around it with your help. Then put the things out of sight.",
+   "say": "\"Which shapes are the same kind? Put them together.\" Then ask, \"What is the same about these?\" Bring back the things and ask, \"Which thing made which shape?\" One way to sort them is {ans}.",
+   "watch": [
+    {
+     "see": "Groups by sides, corners or roundness.",
+     "means": "Your child may sort by the shape alone, without the thing.",
+     "next": "Ask, \"What else at home would make a shape for this group?\""
+    },
+    {
+     "see": "Groups by big and small.",
+     "means": "It is a fair sort.",
+     "next": "Say, \"That is by size. Now sort by kind of shape.\""
+    },
+    {
+     "see": "Groups by what the things are for.",
+     "means": "Your child remembers the things.",
+     "next": "Turn the sheets around and look only at the line."
+    },
+    {
+     "see": "Draws a wobbly line that is hard to make out.",
+     "means": "Drawing around things is hard.",
+     "next": "Hold the thing still and go over the line together."
+    }
+   ],
+   "safety": "Use nothing sharp or breakable. For cut-outs, you do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "check-the-group": {
+   "title": "Find the toy's slips",
+   "materials": "Paper cut-outs: {in}, {out}. Two sheets of paper and a soft toy.",
+   "setup": "The toy has sorted the {name}. Sheet one holds {in}. Sheet two holds all the others: {out}.",
+   "say": "In the toy's voice: \"The {name} are here. The others are there. I made two slips.\" Ask, \"Which one has to go out? Which has to come in? Why?\" The answer: out goes {go}. In comes {come}.",
+   "watch": [
+    {
+     "see": "Finds both and gives a reason.",
+     "means": "Your child may test each shape against the rule.",
+     "next": "Your child sorts with one slip and you find it."
+    },
+    {
+     "see": "Finds the one to go out but not the one to come in.",
+     "means": "A shape that is left out is harder to notice.",
+     "next": "Go through sheet two one at a time and ask, \"What is this one?\""
+    },
+    {
+     "see": "Says there is nothing wrong.",
+     "means": "Your child may go by the general look.",
+     "next": "Put a plain one next to each and ask, \"What is different?\""
+    },
+    {
+     "see": "Wants to sort by another rule.",
+     "means": "It is a good idea of its own.",
+     "next": "Say, \"After this one. The toy wants {name}.\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-newcomer": {
+   "title": "Where does it live?",
+   "materials": "Paper cut-outs in one color: 2 circles, 2 squares, 2 plain triangles and {new}. Four sheets of paper.",
+   "setup": "Put circles, squares and triangles on three sheets. Set the fourth sheet empty, to the side.",
+   "say": "Your child names each group. Hold up {new}. \"Where does this one live? Why there?\" If your child is unsure, ask, \"Does it follow that group's rule?\" The empty sheet may be used. Sensible answers: {ans}.",
+   "watch": [
+    {
+     "see": "Decides and gives a reason others can check.",
+     "means": "Your child may use a rule as well as a likeness.",
+     "next": "Ask, \"What else could live there?\""
+    },
+    {
+     "see": "Puts it with the one it looks most like and gives no reason.",
+     "means": "A likeness is a start.",
+     "next": "Compare the two side by side: sides, corners, curves."
+    },
+    {
+     "see": "Uses the empty sheet for it at once.",
+     "means": "This is right for some shapes. It may also be where anything odd goes.",
+     "next": "Ask, \"How is it different from each of the other groups?\""
+    },
+    {
+     "see": "Leaves it out and says it does not belong.",
+     "means": "Your child sees that it is different.",
+     "next": "Say, \"Everybody needs a home. What would you call that home?\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "not-enough-boxes": {
+   "title": "Not enough boxes",
+   "materials": "Paper cut-outs in one color, one big and one small of each: circle, triangle, square and long rectangle. Boxes or sheets of paper: {k}.",
+   "setup": "Your child first sorts them into four groups: circles, triangles, squares and long rectangles. Then bring out only {k} boxes.",
+   "say": "\"We only have {k} boxes. Every shape goes in.\" Ask, \"How can each box have a rule?\" Then, \"What do we call each box?\" Many answers are right, such as {eg}.",
+   "watch": [
+    {
+     "see": "Joins groups and names the new rule.",
+     "means": "Your child may see groups inside bigger groups.",
+     "next": "Ask, \"One box more, or one fewer. How now?\""
+    },
+    {
+     "see": "Fills the boxes with no rule.",
+     "means": "Packing is a job too.",
+     "next": "Ask, \"What could I write on this box?\""
+    },
+    {
+     "see": "Says it cannot be done.",
+     "means": "The four groups may feel fixed.",
+     "next": "{hint}"
+    },
+    {
+     "see": "Starts again with quite another rule.",
+     "means": "That is just as good.",
+     "next": "Ask, \"Is there a place for every shape?\""
+    }
+   ],
+   "safety": "Paper pieces are not for a child who mouths things. You do the cutting and keep scissors out of reach. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "with corners and without; or big and small": "with corners and without, or big and small",
+    "no corners here; what could all the others share?": "Say, \"No corners here. What could all the others share?\"",
+    "which two groups are most alike?": "Ask, \"Which two groups are most alike?\""
+   }
+  },
+  "sorted-by-shape": {
+   "title": "Which group?",
+   "about": "This checks whether your child can put a new piece with the group of its own shape, even when color pulls to the other group; it does not show that your child can find out a hidden rule."
+  }
+ }
+}

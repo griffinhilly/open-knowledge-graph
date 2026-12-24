@@ -1,0 +1,378 @@
+{
+ "topic": "contrast-in-design",
+ "understand": {
+  "amount": "contrast has an amount: from none, white on white, to very strong, black on white",
+  "where": "strong contrast in one place, with quiet all around, helps people find that place",
+  "read": "words need light on dark or dark on light; two different colors alone may not be enough",
+  "loud": "if everything is loud, nothing is; make the others quieter before you make one louder",
+  "pull": "contrast is not all: faces, big things and what people look for pull the eye as well"
+ },
+ "can": {
+  "amount": {
+   "claim": "recognize",
+   "does": "puts contrasts in order from weak to strong"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what to change so that the important thing is seen"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "makes a sign that can be read from the door"
+  },
+  "quiet": {
+   "claim": "transfer",
+   "does": "quiets down a picture so that one place speaks"
+  }
+ },
+ "errors": {
+  "adds-more-noise": {
+   "looks": "makes everything stronger",
+   "suggests": "may think that more is always clearer",
+   "next": "ask: what could become quieter instead?"
+  },
+  "goes-by-color-names": {
+   "looks": "thinks that two different colors are enough",
+   "suggests": "may not look at light and dark",
+   "next": "nearly shut your eyes: which is darker?"
+  },
+  "turns-weak-and-strong": {
+   "looks": "takes the weaker contrast for the clearer one",
+   "suggests": "may not have compared both",
+   "next": "write one word both ways and walk to the door"
+  },
+  "thinks-it-is-a-must": {
+   "looks": "says a quiet picture is a mistake",
+   "suggests": "has learned contrast as a law",
+   "next": "ask: what is this picture for?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the two ends but not the middle",
+   "next": "ask: which two are hardest to tell apart? what is different about them?"
+  }
+ },
+ "lines": {
+  "on-white": "letters on white paper. from the weakest contrast to the strongest",
+  "on-white.why": "the darker the letters, the farther they are from the white of the paper",
+  "on-black": "chalk marks on black paper. from the weakest contrast to the strongest",
+  "on-black.why": "here it runs the other way: the lighter the mark, the stronger the contrast",
+  "fix.marker": "which line stands out now?",
+  "fix.marker.why": "all lines look alike again, so nothing is special",
+  "fix.poster": "what helps most?",
+  "fix.poster.why": "the date can only be big if the others are smaller",
+  "fix.rivers": "what helps most?",
+  "fix.rivers.why": "quiet neighbors let the one river speak",
+  "fix.redgreen": "what helps most?",
+  "fix.redgreen.why": "light on dark can be read without telling the colors apart",
+  "fix.photo": "which half?",
+  "fix.photo.why": "white on white has no contrast; white on dark trees has a lot",
+  "fix.street": "which one can you read from across the street?",
+  "fix.street.why": "dark blue and black are both very dark; black and white are as far apart as can be",
+  "fix.button": "what helps most?",
+  "fix.button.why": "dark on white is easy to read; pale yellow and light orange are nearly as light as the screen",
+  "fix.cat": "is the weak contrast a mistake?",
+  "fix.cat.why": "how much contrast is right depends on what the picture is for",
+  "fix.band": "what helps most?",
+  "fix.band.why": "now each letter is light on dark, wherever it lies"
+ },
+ "tasks": [
+  {
+   "id": "from-whisper-to-shout",
+   "can": "amount",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "on-white",
+      "steps": [
+       "White on white",
+       "Very pale gray on white",
+       "Light gray on white",
+       "Middle gray on white",
+       "Dark gray on white",
+       "Black on white"
+      ]
+     },
+     {
+      "id": "on-black",
+      "steps": [
+       "Black on black",
+       "Very dark gray on black",
+       "Middle gray on black",
+       "Light gray on black",
+       "White on black"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-would-you-change",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fix",
+    "items": [
+     {
+      "id": "marker",
+      "show": "A pupil has colored every line on a page with a yellow marker.",
+      "a": "None",
+      "no": {
+       "The first line": "adds-more-noise",
+       "The most yellow one": "adds-more-noise"
+      }
+     },
+     {
+      "id": "poster",
+      "show": "A poster has ten words, all huge. The date must be seen first.",
+      "a": "Make the other nine smaller",
+      "no": {
+       "Make all ten even bigger": "adds-more-noise",
+       "Print the nine others in bold": "adds-more-noise"
+      }
+     },
+     {
+      "id": "rivers",
+      "show": "A map shows ten rivers in the same strong blue. One must be found fast.",
+      "a": "Turn the other nine pale",
+      "no": {
+       "Make all ten a darker blue": "adds-more-noise",
+       "Draw little arrows on each river": "adds-more-noise"
+      }
+     },
+     {
+      "id": "redgreen",
+      "show": "Red letters stand on green, both equally dark. A friend who mixes up red and green cannot read them.",
+      "a": "White letters on dark green",
+      "no": {
+       "Orange letters on the same green": "goes-by-color-names",
+       "Brighter red": "goes-by-color-names"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "White letters lie across a photo with white clouds and dark trees. Half of the letters vanish.",
+      "a": "The half on the clouds",
+      "no": {
+       "The half on the trees": "turns-weak-and-strong",
+       "Both halves a little": "turns-weak-and-strong"
+      }
+     },
+     {
+      "id": "street",
+      "show": "Two signs. A: black on white. B: dark blue on black.",
+      "a": "A",
+      "no": {
+       "B": "turns-weak-and-strong",
+       "Both equally well": "goes-by-color-names"
+      }
+     },
+     {
+      "id": "button",
+      "show": "On a white screen the word STOP is written in pale yellow.",
+      "a": "Make the word dark red",
+      "no": {
+       "Make the word light orange": "goes-by-color-names",
+       "Make the word white": "turns-weak-and-strong"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "A picture of a sleeping cat has only soft grays. Nobody needs to find anything fast.",
+      "a": "No, it can be the plan.",
+      "no": {
+       "Yes, each picture needs a strong one.": "thinks-it-is-a-must",
+       "Yes, gray is always wrong.": "thinks-it-is-a-must"
+      }
+     },
+     {
+      "id": "band",
+      "show": "White letters lie on a photo full of light and dark spots. You may not change the photo or the letters.",
+      "a": "Put a dark strip behind the letters",
+      "no": {
+       "Put a white strip behind the letters": "turns-weak-and-strong",
+       "Add a second line of white letters": "adds-more-noise"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-it-from-the-door",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "yellow on white",
+      "b": "dark blue on white",
+      "usual": "dark blue on white wins"
+     },
+     {
+      "a": "red on green, both strong",
+      "b": "white on dark green, cut from paper",
+      "usual": "white on dark green mostly wins; for some people red on green is very hard"
+     },
+     {
+      "a": "light gray on white",
+      "b": "black on yellow paper",
+      "usual": "black on yellow wins"
+     }
+    ]
+   },
+   "materials": "two sheets | markers, or colored paper and glue | a measuring tape or your own steps",
+   "setup": "your child writes one short word twice, same size, same thickness: once {a}, once {b}",
+   "ask": "bet first: which one can be read from farther away? | somebody who does not know the word stands at the far end of the room and comes closer step by step until it can be read | write down for each how many steps away that was | usual result: {usual} | ask: what is the difference between the two: the color name, or how light and dark they are? | then make the weaker one better by changing one color only",
+   "watch": [
+    {
+     "see": "changes light or dark, not only the color",
+     "means": "has found what counts for reading",
+     "next": "ask: how would it look in a black-and-white photo?"
+    },
+    {
+     "see": "swaps in another color that is just as light",
+     "means": "goes by color names",
+     "next": "ask: is it darker than the paper, or only different?"
+    },
+    {
+     "see": "the viewer guesses the word",
+     "means": "knows it from the first sheet",
+     "next": "use a new word for the second sheet, with as many letters"
+    },
+    {
+     "see": "both are read from the same place",
+     "means": "letters too big for the room",
+     "next": "write it smaller and try again"
+    }
+   ],
+   "safety": "clear the floor; walk toward the sheet, never backward | glue stick or white school glue with the AP seal, not for eating | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "turn-the-others-down",
+   "can": "quiet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a lost mitten",
+      "big": "the picture of the mitten"
+     },
+     {
+      "m": "a puppet show on Friday",
+      "big": "the day"
+     },
+     {
+      "m": "a door that has to stay shut",
+      "big": "the word shut"
+     }
+    ]
+   },
+   "materials": "two sheets | markers and pencils",
+   "setup": "first sheet: a poster about {m}; everything on it as big, dark and colorful as it can be",
+   "ask": "show it to somebody for as long as one breath: what do you remember? | say: now {big} must be seen first. you may not make it any bigger or stronger. what could you do with all the rest? | second sheet, a new try | show it to another person for one breath | ask: what did you turn down: size, darkness, color, number? | ask: is there still a second thing and a third thing to see?",
+   "watch": [
+    {
+     "see": "makes the rest smaller, paler or fewer",
+     "means": "knows that quiet neighbors help",
+     "next": "ask: what is seen second?"
+    },
+    {
+     "see": "still makes the main thing bigger",
+     "means": "the usual way first",
+     "next": "say: that worked; now try with only the others changed"
+    },
+    {
+     "see": "the viewer names something else first",
+     "means": "people differ; faces and big things pull too",
+     "next": "ask: what pulled you there?"
+    },
+    {
+     "see": "takes all the rest away",
+     "means": "the strongest quiet of all",
+     "next": "ask: what do people still need to know?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "where-is-it-strongest",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a book cover"
+     },
+     {
+      "thing": "the front of a cereal box or another package"
+     },
+     {
+      "thing": "a sign or a poster you can see from here"
+     }
+    ]
+   },
+   "materials": "{thing} | a phone or a camera that can make a black-and-white photo; without one, nearly shut eyes",
+   "setup": "stand three steps away and look at {thing}",
+   "ask": "ask: where do light and dark meet most strongly? point | look at it in black and white, or with nearly shut eyes: still there? | ask: is that the thing the makers want you to see? | ask somebody else what they saw first: is it the same place? | ask: what else pulled the eye: a face, size, a word you know? | your child says one thing to change and why",
+   "watch": [
+    {
+     "see": "finds a strong place that is not the main thing",
+     "means": "looks for itself",
+     "next": "ask: what would you make quieter?"
+    },
+    {
+     "see": "picks the most colorful place",
+     "means": "color is one kind of contrast",
+     "next": "look at the black-and-white picture: does it still stand out?"
+    },
+    {
+     "see": "the other person looked at a face first",
+     "means": "common: people look at faces",
+     "next": "ask: is there contrast in the face too?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which kinds of contrast there are": "contrast-creating-visual-interest",
+  "strong contrast means drama, weak means calm": "an opinion; talk, not a test",
+  "light and dark in a gray copy": "value-and-tone"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+  "https://experts.umn.edu/en/publications/psychophysics-of-reading-xi-comparing-color-contra-and-luminance-/ (summary only)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7546463/ (summary only)"
+ ]
+}

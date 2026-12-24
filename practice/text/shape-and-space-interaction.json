@@ -1,0 +1,137 @@
+{
+ "title": "What the gaps do",
+ "intro": "Your child is learning that the same shapes look different when only the gaps between them change. Things that lie close together are often seen as one group.",
+ "errors": {
+  "ignores-the-gaps": {
+   "means": "Your child may count the things and not look at the gaps.",
+   "next": "Say, \"Nearly shut your eyes. What sticks together?\""
+  },
+  "swaps-number-and-size": {
+   "means": "Your child may read the two numbers in either order.",
+   "next": "Ask, \"How many heaps? How many in a heap?\""
+  },
+  "goes-by-the-things": {
+   "means": "Your child may sort by what the things are, not by where they lie.",
+   "next": "Ask, \"What if they were all alike?\""
+  },
+  "fills-every-gap": {
+   "means": "Your child may think that empty means unfinished.",
+   "next": "Cover the new things and ask, \"Which picture speaks more clearly?\""
+  }
+ },
+ "tasks": {
+  "what-sticks-together": {
+   "title": "What sticks together?",
+   "about": "Your child says which things most people would see as a group."
+  },
+  "only-the-gap-may-change": {
+   "title": "Only the gap may change",
+   "materials": "You need two or three sheets of one size, three equal circles of dark paper for each sheet, and a glue stick.",
+   "setup": "Show the circles. They stay as they are and none is added.",
+   "say": "Say, \"On the first sheet lay them {first}. On the second, {second}. On the third, your own way. Give each a title.\" Cover the titles and ask somebody for a title for each. Compare. Ask, \"What is different, if the circles are the same? Trace the empty space on one sheet with a finger. What shape is it?\"",
+   "watch": [
+    {
+     "see": "Talks about the space, not only about the circles.",
+     "means": "Your child sees both.",
+     "next": "Ask, \"Where is the biggest empty piece? Does it do something?\""
+    },
+    {
+     "see": "Wants to add more.",
+     "means": "An empty place may feel unfinished.",
+     "next": "Say, \"First try to say it by moving.\""
+    },
+    {
+     "see": "Two people find quite different titles.",
+     "means": "People see different stories.",
+     "next": "Ask each, \"Which gap made you think that?\""
+    },
+    {
+     "see": "All three sheets look alike.",
+     "means": "Your child moves things only a little.",
+     "next": "Push one circle until it nearly falls off."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Glue stick or white school glue with the AP seal, not for eating. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "the-gap-that-changes-a-word": {
+   "title": "The gap that changes a word",
+   "materials": "You need the letters of {word} on separate pieces of paper, all one size.",
+   "setup": "Lay them in this order with equal gaps: {word}.",
+   "say": "Say, \"Move the letters sideways, but keep their order. What else can it say?\" It can say {ans}. Read each aloud. Ask, \"What did you add?\" The answer is only space. Say, \"Make the gap smaller and smaller. When does it turn back into one word?\" Then find a sign or a list at home and ask, \"Which gaps tell you what belongs together?\"",
+   "watch": [
+    {
+     "see": "Finds more than one way.",
+     "means": "Your child uses the gap as a tool.",
+     "next": "Ask, \"Can you find another word that does this?\""
+    },
+    {
+     "see": "Changes the order of the letters.",
+     "means": "That is another game.",
+     "next": "Say, \"They are on a rail. They can only slide.\""
+    },
+    {
+     "see": "Does not read it yet.",
+     "means": "The words may be new.",
+     "next": "You read while your child moves the letters."
+    },
+    {
+     "see": "Makes all the gaps wide.",
+     "means": "Then no gap says more than another.",
+     "next": "Ask, \"Which gap must be the widest?\""
+    }
+   ],
+   "safety": "Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "a-snail-of-scraps": {
+   "title": "Scraps and white",
+   "materials": "You need ten or so pieces of colored paper, each about as big as a palm, a big white sheet, a glue stick and, if you like, The Snail by Henri Matisse, 1953, in a book or on a screen.",
+   "setup": "If you have it, look first at The Snail, with its big pieces of colored paper that go around.",
+   "say": "Say, \"Lay your pieces {lay}. Do not glue yet. Look only at the white. Where is it narrow, where wide, where do pieces touch? Move two pieces to make the white better. Then glue.\" Somebody looks from the door. Ask, \"What do the pieces do? Which white piece do you like best?\"",
+   "watch": [
+    {
+     "see": "Moves pieces because of the white.",
+     "means": "Your child works with both.",
+     "next": "Ask, \"What if one more piece were taken away?\""
+    },
+    {
+     "see": "Glues at once.",
+     "means": "Your child wants to be done.",
+     "next": "Lay it again beside it in another way, without glue."
+    },
+    {
+     "see": "Fills the sheet to the edge.",
+     "means": "Your child likes it full.",
+     "next": "Ask, \"Where can the eye rest? Or is full your plan?\""
+    },
+    {
+     "see": "Asks if it looks like a snail.",
+     "means": "Your child thinks of a likeness.",
+     "next": "Say, \"It need not. Does it go around?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Glue stick or white school glue with the AP seal, not for eating. Small pieces: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "group.pairs": "How do most people see these eight dots at a glance? Tap one. Then tap the check mark.",
+  "group.pairs.why": "The dots with the small gap stick together, two and two.",
+  "group.threes": "How do most people see these twelve dots at a glance? Tap one. Then tap the check mark.",
+  "group.threes.why": "Count up to the wide gap and you get three. That happens four times.",
+  "group.fives": "How do most people see these ten dots at a glance? Tap one. Then tap the check mark.",
+  "group.fives.why": "One wide gap cuts the row into two parts.",
+  "group.columns": "With wide gaps from side to side, how do most people see the dots? Tap one. Then tap the check mark.",
+  "group.columns.why": "The dots are closest to the ones above and below.",
+  "group.rows": "With wide gaps up and down, how do most people see the dots? Tap one. Then tap the check mark.",
+  "group.rows.why": "The dots are closest to the ones beside them.",
+  "group.alone": "How do most people see the seven squares? Tap one. Then tap the check mark.",
+  "group.alone.why": "The wide space sets the seventh apart, though it is the same.",
+  "group.frame": "With lines around them, how do most people see the dots? Tap one. Then tap the check mark.",
+  "group.frame.why": "A line around things can bind them together even when the gaps are equal.",
+  "group.word": "What do you read? Tap one. Then tap the check mark.",
+  "group.word.why": "The wide gap says where a word ends. Move it and other words come out.",
+  "group.caption": "Which photo does the name belong to? Tap one. Then tap the check mark.",
+  "group.caption.why": "Words that lie close to a picture are read as belonging to it.",
+  "group.seats": "How do most people see the chairs? Tap one. Then tap the check mark.",
+  "group.seats.why": "The aisle is the wide gap."
+ }
+}

@@ -1,0 +1,575 @@
+{
+ "topic": "subject-and-predicate",
+ "understand": {
+  "two": "a full sentence has two parts: the subject, who or what it tells about, and the predicate, what it says about that",
+  "whole": "each part takes all its words: the old dog | sleeps by the door",
+  "find": "find the verb, then ask who or what in front of it: who sleeps? what was eaten?",
+  "place": "the subject is often first, not always: on the hill stood a tall tree",
+  "doer": "the subject is not always the doer: the cake was eaten by the twins",
+  "you": "in a command the subject is you, and it is not said: sit down",
+  "length": "short can be complete and long can be unfinished: birds sing | all the books on the top shelf"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "finds the word that names who or what a sentence tells about, wherever it stands"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "tells the whole subject, the whole predicate and a mere piece apart"
+  },
+  "full": {
+   "claim": "recognize",
+   "does": "tells a complete sentence from one with a part missing"
+  },
+  "swap": {
+   "claim": "produce",
+   "does": "builds sentences from subjects and predicates"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "finds the subject in an unusual sentence and shows how"
+  }
+ },
+ "errors": {
+  "leaves-words-behind": {
+   "looks": "takes one word, such as dog or paints, for the whole part",
+   "suggests": "may have learned to look for one noun or one verb",
+   "next": "ask: which dog? all the words that answer belong to the part"
+  },
+  "taps-another-word": {
+   "looks": "taps a word that does not name the subject",
+   "suggests": "may be guessing, or tapping a word beside it",
+   "next": "find the verb, then ask who or what"
+  },
+  "another-noun": {
+   "looks": "taps a noun from the rest of the sentence",
+   "suggests": "may know it is a noun and not have asked which one",
+   "next": "find the verb, then ask who or what in front of it"
+  },
+  "first-is-subject": {
+   "looks": "takes the first words, or a noun near the start, for the subject",
+   "suggests": "may go by the place in the sentence",
+   "next": "find the verb first, then ask who or what"
+  },
+  "doer-is-subject": {
+   "looks": "takes the one who acts for the subject, as in eaten by the twins",
+   "suggests": "may have learned that the subject does the action",
+   "next": "ask: what was eaten? the answer is the subject"
+  },
+  "command-seems-unfinished": {
+   "looks": "says a command such as Sit down has no subject",
+   "suggests": "is right that none is said; the subject is you",
+   "next": "say it with the word: you sit down"
+  },
+  "long-means-complete": {
+   "looks": "takes a long group of words for a sentence, or a short sentence for a piece",
+   "suggests": "may go by length",
+   "next": "ask two things: who or what? and what about it?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-or-what",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "ask": "who",
+    "items": [
+     {
+      "s": "The old dog sleeps by my door.",
+      "a": "dog",
+      "no": {
+       "door": "another-noun"
+      }
+     },
+     {
+      "s": "My sister washed the car.",
+      "a": "sister",
+      "no": {
+       "car": "another-noun"
+      }
+     },
+     {
+      "s": "The girl with a green hat waved.",
+      "a": "girl",
+      "no": {
+       "hat": "another-noun"
+      }
+     },
+     {
+      "s": "The keys on that table belong to Ana.",
+      "a": "keys",
+      "no": {
+       "table": "another-noun",
+       "Ana": "another-noun"
+      }
+     },
+     {
+      "s": "Down the road ran three goats.",
+      "a": "goats",
+      "no": {
+       "road": "first-is-subject"
+      }
+     },
+     {
+      "s": "On a hill stood the tall tree.",
+      "a": "tree",
+      "no": {
+       "hill": "first-is-subject"
+      }
+     },
+     {
+      "s": "In this box live two mice.",
+      "a": "mice",
+      "no": {
+       "box": "first-is-subject"
+      }
+     },
+     {
+      "s": "Under this bridge lives a small troll.",
+      "a": "troll",
+      "no": {
+       "bridge": "first-is-subject"
+      }
+     },
+     {
+      "s": "Every morning the rooster wakes us.",
+      "a": "rooster",
+      "no": {
+       "morning": "first-is-subject"
+      }
+     },
+     {
+      "s": "After lunch my uncle took a nap.",
+      "a": "uncle",
+      "no": {
+       "lunch": "first-is-subject",
+       "nap": "another-noun"
+      }
+     },
+     {
+      "s": "Yesterday a letter came for Ida.",
+      "a": "letter",
+      "no": {
+       "Yesterday": "first-is-subject",
+       "Ida": "another-noun"
+      }
+     },
+     {
+      "s": "The cake was eaten by my brothers.",
+      "a": "cake",
+      "no": {
+       "brothers": "doer-is-subject"
+      }
+     },
+     {
+      "s": "The window was broken by a ball.",
+      "a": "window",
+      "no": {
+       "ball": "doer-is-subject"
+      }
+     },
+     {
+      "s": "The song was sung by our teacher.",
+      "a": "song",
+      "no": {
+       "teacher": "doer-is-subject"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "s": "the whole subject",
+     "p": "the whole predicate",
+     "x": "only a piece of a part"
+    },
+    "items": [
+     {
+      "t": "THE OLD DOG sleeps by the door.",
+      "g": "s"
+     },
+     {
+      "t": "SHE paints boats.",
+      "g": "s"
+     },
+     {
+      "t": "On the hill stood A TALL TREE.",
+      "g": "s",
+      "e": {
+       "p": "first-is-subject",
+       "x": "first-is-subject"
+      }
+     },
+     {
+      "t": "Down the road ran THREE GOATS.",
+      "g": "s",
+      "e": {
+       "p": "first-is-subject",
+       "x": "first-is-subject"
+      }
+     },
+     {
+      "t": "THE CAKE was eaten by the twins.",
+      "g": "s"
+     },
+     {
+      "t": "MY BROTHER AND I washed the car.",
+      "g": "s"
+     },
+     {
+      "t": "The old dog SLEEPS BY THE DOOR.",
+      "g": "p"
+     },
+     {
+      "t": "She PAINTS BOATS.",
+      "g": "p"
+     },
+     {
+      "t": "Birds SING.",
+      "g": "p"
+     },
+     {
+      "t": "The cake WAS EATEN BY THE TWINS.",
+      "g": "p"
+     },
+     {
+      "t": "My hands ARE COLD.",
+      "g": "p"
+     },
+     {
+      "t": "The bus from town IS LATE.",
+      "g": "p"
+     },
+     {
+      "t": "The old DOG sleeps by the door.",
+      "g": "x",
+      "e": {
+       "s": "leaves-words-behind"
+      }
+     },
+     {
+      "t": "My brother AND I washed the car.",
+      "g": "x",
+      "e": {
+       "s": "leaves-words-behind"
+      }
+     },
+     {
+      "t": "She PAINTS boats.",
+      "g": "x",
+      "e": {
+       "p": "leaves-words-behind"
+      }
+     },
+     {
+      "t": "My hands ARE cold.",
+      "g": "x",
+      "e": {
+       "p": "leaves-words-behind"
+      }
+     },
+     {
+      "t": "The cake was eaten by THE TWINS.",
+      "g": "x",
+      "e": {
+       "s": "doer-is-subject"
+      }
+     },
+     {
+      "t": "On THE HILL stood a tall tree.",
+      "g": "x",
+      "e": {
+       "s": "first-is-subject"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-complete",
+   "can": "full",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "complete",
+    "groups": {
+     "ok": "a complete sentence",
+     "s": "the subject is missing",
+     "p": "the predicate is missing"
+    },
+    "items": [
+     {
+      "t": "Birds sing.",
+      "g": "ok",
+      "e": {
+       "s": "long-means-complete",
+       "p": "long-means-complete"
+      }
+     },
+     {
+      "t": "Two dogs in the park barked at me.",
+      "g": "ok"
+     },
+     {
+      "t": "My best friend from school won the race.",
+      "g": "ok"
+     },
+     {
+      "t": "The small door at the back is open.",
+      "g": "ok"
+     },
+     {
+      "t": "Sit down.",
+      "g": "ok",
+      "e": {
+       "s": "command-seems-unfinished"
+      }
+     },
+     {
+      "t": "Close the gate.",
+      "g": "ok",
+      "e": {
+       "s": "command-seems-unfinished"
+      }
+     },
+     {
+      "t": "Ran down the long hill.",
+      "g": "s"
+     },
+     {
+      "t": "Is hungry again.",
+      "g": "s"
+     },
+     {
+      "t": "Fell off the shelf.",
+      "g": "s"
+     },
+     {
+      "t": "Made a big mess.",
+      "g": "s"
+     },
+     {
+      "t": "Was very late today.",
+      "g": "s"
+     },
+     {
+      "t": "Has two loud parrots.",
+      "g": "s"
+     },
+     {
+      "t": "The red bus.",
+      "g": "p"
+     },
+     {
+      "t": "My best friend from school.",
+      "g": "p",
+      "e": {
+       "ok": "long-means-complete"
+      }
+     },
+     {
+      "t": "Two dogs in the park.",
+      "g": "p",
+      "e": {
+       "ok": "long-means-complete"
+      }
+     },
+     {
+      "t": "The girl with the green hat.",
+      "g": "p",
+      "e": {
+       "ok": "long-means-complete"
+      }
+     },
+     {
+      "t": "All the books on the top shelf.",
+      "g": "p",
+      "e": {
+       "ok": "long-means-complete"
+      }
+     },
+     {
+      "t": "A loud noise.",
+      "g": "p"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-and-mix",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s1": "The sleepy bear",
+      "s2": "My left shoe",
+      "s3": "A cloud shaped like a fish",
+      "p1": "fell into the soup",
+      "p2": "won the race",
+      "p3": "sang all night"
+     },
+     {
+      "s1": "The king of the frogs",
+      "s2": "An old umbrella",
+      "s3": "Our bus driver",
+      "p1": "rolled down the hill",
+      "p2": "ate nine pancakes",
+      "p3": "was afraid of the dark"
+     },
+     {
+      "s1": "The smallest whale",
+      "s2": "Grandma's blue teapot",
+      "s3": "A robot with one wheel",
+      "p1": "danced on the table",
+      "p2": "hid behind a tree",
+      "p3": "wrote a long letter"
+     }
+    ]
+   },
+   "materials": "paper, pencil, blunt scissors",
+   "setup": "write three subjects on strips: {s1}, {s2}, {s3} | and three predicates on other strips: {p1}, {p2}, {p3}",
+   "ask": "child mixes them into sentences and reads them; silly ones are welcome | ask: what happens if you join two strips of the first kind? what is missing? | then child writes one new strip of each kind and tests it with all the others | last: add three words to a strip; does it still belong to the same pile?",
+   "watch": [
+    {
+     "see": "makes a new strip that works with the others",
+     "means": "may see the two jobs",
+     "next": "try a subject for more than one, such as two old hats, with is or are"
+    },
+    {
+     "see": "writes a strip that is already a whole sentence",
+     "means": "may not feel yet where one part ends",
+     "next": "cut it in two: who or what? what about it?"
+    },
+    {
+     "see": "says the silly ones are wrong",
+     "means": "right about the world; as sentences they are complete",
+     "next": "ask: is anything missing, or is it only untrue?"
+    },
+    {
+     "see": "reads slowly",
+     "means": "the words may be hard",
+     "next": "you read, child builds"
+    }
+   ],
+   "safety": "blunt scissors, sitting down"
+  },
+  {
+   "id": "hidden-subject",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Under the old bridge lived a very small troll.",
+      "s": "a very small troll",
+      "how": "the verb is lived; who lived? turn it round: A very small troll lived under the old bridge"
+     },
+     {
+      "line": "The window was broken by a ball.",
+      "s": "the window",
+      "how": "the verb is was broken; what was broken? not the ball; the ball did it"
+     },
+     {
+      "line": "Every morning my neighbor's rooster wakes us.",
+      "s": "my neighbor's rooster",
+      "how": "the verb is wakes; who or what wakes us? my neighbor's rooster"
+     },
+     {
+      "line": "Please close the gate.",
+      "s": "you, which is not said",
+      "how": "the verb is close; who should close it? the person spoken to"
+     },
+     {
+      "line": "The boy with the two big dogs waved.",
+      "s": "the boy with the two big dogs",
+      "how": "the verb is waved; who waved? the boy, and with the two big dogs tells which boy"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line}",
+   "ask": "ask: what is the subject? | then: how could you prove it to somebody who picked other words? | answer: {s} | how: {how} | child then writes a sentence whose subject is hard to find, for you",
+   "watch": [
+    {
+     "see": "starts from the verb and asks who or what",
+     "means": "may have a method that works for new sentences",
+     "next": "child teaches it to somebody else"
+    },
+    {
+     "see": "picks the first noun",
+     "means": "the subject often comes first, so this often works",
+     "next": "ask: did that do or be what the verb says?"
+    },
+    {
+     "see": "gives one word of the subject",
+     "means": "has found its center",
+     "next": "ask: which one? add the words that tell"
+    },
+    {
+     "see": "gives the right words without a reason",
+     "means": "a good ear",
+     "next": "ask for the verb, then the question"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "diagrams of sentences": "a later topic",
+  "sentences that begin with there is": "even grammar books explain them in different ways"
+ },
+ "sources": [
+  "https://grammarist.com/grammar/subjects-and-predicates/"
+ ],
+ "lines": {
+  "who": "who or what does this sentence tell about? tap the one noun that names it",
+  "who.why": "find the verb; put who or what before it and ask: who ran? what was eaten? the answer is the subject; it need not stand first in the sentence",
+  "part": "look at the words in capitals. are they the whole subject, the whole predicate, or only a piece?",
+  "part.s": "find the verb and ask who or what in front of it; the words in capitals are the full answer",
+  "part.p": "they say everything the sentence tells about its subject, verb included",
+  "part.x": "more words belong to that part; the subject and the predicate each take all their words",
+  "complete": "is this a complete sentence? if not, which part is missing?",
+  "complete.ok": "it tells about somebody or something, and says something about it; in a command the subject is you, and it is not said",
+  "complete.s": "it tells what happened or how it is, but not who or what it is about",
+  "complete.p": "it names somebody or something, but says nothing about them"
+ }
+}

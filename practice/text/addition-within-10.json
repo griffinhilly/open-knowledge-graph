@@ -1,0 +1,69 @@
+{
+ "title": "Adding up to 10",
+ "intro": "Your child is learning that plus means to put two groups together and count all of them. The sum is the same whichever number comes first, and adding none changes nothing.",
+ "errors": {
+  "one-off": {"means": "Your child may have said the first number again, lost one, or counted one twice.", "next": "Say the bigger number, then put up one finger for each number after it."},
+  "shows-the-start": {"means": "Your child may not have followed the ones that slid under.", "next": "Do it with real blocks, sliding one under at a time and saying, \"And one more.\""},
+  "shows-what-moved": {"means": "Your child may be showing the ones seen last.", "next": "Lift the cover and say, \"These were in there too.\" Cover them and try again."},
+  "other-way-round": {"means": "Your child may have taken away.", "next": "Act it out: the second group comes in and nobody leaves."},
+  "repeats-a-number": {"means": "Your child may stop after one group.", "next": "Lay out both groups and draw a finger round all of them."}
+ },
+ "tasks": {
+  "slide-more-under": {"title": "Slide more under", "about": "This checks whether your child can tell how many are under a cover after more went in."},
+  "the-paper-tells-you": {"title": "The paper tells you",
+   "materials": "Paper and a crayon. This round you show the sum with {how}. For blocks, have ten ready.",
+   "setup": "Write {a} + {b} in big print. Point along it and say, \"This number first. This sign says: put them together. Then this number.\"",
+   "say": "\"The paper tells you what to do. Show it with {how}.\" Ask, \"How many is that altogether?\" Then ask, \"What did this sign tell you to do?\" The answer is {t}. Next round your child makes up the numbers, up to five and five, and you act it out.",
+   "watch": [
+    {"see": "Does {a}, then {b}, and says {t}.", "means": "Your child may know what the sign asks for.", "next": "Write it the other way round and ask, \"Will it be the same?\""},
+    {"see": "Says {lure}.", "means": "Your child {why}.", "next": "{next}"},
+    {"see": "Counts all of them from one.", "means": "It is the usual first way, and a right one.", "next": "Let it be, and ask, \"How many were there before the second lot?\""},
+    {"see": "Does both groups but does not say how many.", "means": "Your child may be busy with the doing.", "next": "Ask, \"How many altogether?\" Do it again and count together."},
+    {"see": "Cannot read the numbers or the sign.", "means": "Reading them is another skill.", "next": "Read it aloud: \"{a} and {b} more.\""}
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. For jumps, clear the floor and do not wear socks on a smooth floor. Do not clap close to an ear.",
+   "values": {
+    "say: four are here, and none come; act it out": "Say, \"Four are here, and none come.\" Act it out.",
+    "say: none are here, then six come; act it out": "Say, \"None are here, then six come.\" Act it out.",
+    "say: this is not one number; three things, and five more": "Say, \"This is not one number. It is three things, and five more.\"",
+    "say: this sign brings them together; show the second group coming in": "Say, \"This sign brings them together.\" Show the second group coming in.",
+    "say: that is one of the groups; now both together": "Say, \"That is one of the groups. Now both together.\"",
+    "say: this is not one number; one thing, and seven more": "Say, \"This is not one number. It is one thing, and seven more.\""
+   }},
+  "open-just-one-bowl": {"title": "Open just one bowl",
+   "materials": "{t} large blocks, two bowls or boxes, two cloths, paper and a crayon.",
+   "setup": "Before your child looks, put {s} blocks in one bowl and {b} in the other, and cover each with a cloth. Lay a slip of paper with its number on each cloth. Draw a line under a 6 or a 9 to show which way up it goes. The bigger number can be on either side.",
+   "say": "\"The slips tell how many are in each bowl.\" Ask, \"How many altogether? You may open just one bowl. Which one do you want?\" After the answer, ask, \"Why did you choose that one?\" Then open both and count. The answer is {t}. The short way is to open the bowl with {s}, say {b}, and go on: {seq}.",
+   "watch": [
+    {"see": "Opens the bowl with {s} and goes on from {b}.", "means": "Your child may be choosing what is less to count.", "next": "Ask, \"Could you do it with both shut?\""},
+    {"see": "Opens the bowl with {b}, then adds the {s}.", "means": "It is right too, with more to count.", "next": "Next round ask, \"Which one would be less work?\""},
+    {"see": "Counts all of them from one, tapping {b} times on the shut bowl.", "means": "It is a good and sure way.", "next": "Ask, \"Could one tap stand for all of these?\""},
+    {"see": "Says {off}.", "means": "Your child may be giving the number {b} to the first block as well.", "next": "Say, \"There are {b} in there already. The first one here is the next number.\""},
+    {"see": "Tells how many are in the open bowl only.", "means": "Your child may be counting what can be seen.", "next": "Tap the shut one and ask, \"And these?\""}
+   ],
+   "safety": "Use large blocks, too big to swallow. Put no cloth over a face."},
+  "copy-my-fingers": {"title": "Copy my fingers",
+   "materials": "Just your hands.",
+   "setup": "Sit facing each other and use one hand each. A thumb counts as a finger here.",
+   "say": "Hold up this many fingers: {d}. Say, \"Do the same.\" Ask, \"How many are up, yours and mine together?\" Then put up one more and ask, \"And now?\" The answers are {t}, then {u}.",
+   "watch": [
+    {"see": "Says {t}, then {u} at once.", "means": "Your child may be using the double and adding just one more.", "next": "Ask, \"What if you put up one more too?\""},
+    {"see": "Counts all the fingers each time.", "means": "It is the usual first way, and a right one.", "next": "Before the last count ask, \"Did many come, or just one?\""},
+    {"see": "Says {d}.", "means": "Your child may be telling what is on one hand.", "next": "Hold the two hands side by side and say, \"All of these.\""},
+    {"see": "Puts up one more too.", "means": "Your child may still be copying.", "next": "Laugh, count what there is now, then say, \"This time only mine changes.\""}
+   ]},
+  "which-total-wins": {"title": "Which total wins",
+   "materials": "{k} slips of paper, two bowls, a sheet of paper and a crayon.",
+   "setup": "Write the numbers 1 to {m} on slips, twice over, and put one set in each bowl. On the sheet, write the numbers 1 to {hi} in a row, with room above each.",
+   "say": "\"We take one slip from each bowl, add them, and put a mark over the total. The first total with three marks wins.\" Each of you bets on a total. Your child draws, adds and marks. Then the slips go back and are mixed. When a total has won, ask, \"Which totals never came, or came just once? Why might that be?\" For you to know: {best} can come in the most ways, {ways} of them ({pairs}), but any total can win. A total of 1 can never come.",
+   "watch": [
+    {"see": "Counts dots or fingers for each sum.", "means": "It is a right way, and the game gives many turns.", "next": "After a while ask, \"Is there any sum you just know by now?\""},
+    {"see": "Knows some sums at once.", "means": "Your child may know these by heart.", "next": "Ask, \"Did that one help with the next?\""},
+    {"see": "Bets on a total that came before, or on one in the middle.", "means": "Your child may be learning from what happens.", "next": "Ask, \"Which two slips would make your total?\""},
+    {"see": "Counts wrong now and then.", "means": "It happens in a game.", "next": "Lay out that many blocks or fingers and count again."},
+    {"see": "Is sad about losing the bet.", "means": "Luck is hard.", "next": "Bet together, on one total each round."}
+   ],
+   "safety": "Slips of paper stay out of mouths, so stay close to a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "sums-to-ten": {"title": "Sums up to 10", "about": "This checks whether your child can pick the answer to a written sum."}
+ }
+}

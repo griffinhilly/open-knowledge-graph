@@ -28,12 +28,22 @@ status: validated
 The fraction a/b is equivalent to a divided by b. This is one of the most important conceptual connections in elementary mathematics. 3/4 means "3 divided into 4 equal parts," and each part is 0.75. This interpretation explains why fractions can represent quotients (sharing 3 pizzas among 4 people gives each person 3/4 of a pizza), connects fractions to decimals (just do the division), and makes the number line placement of fractions meaningful. It also explains why the fraction bar behaves like a division symbol.
 
 ## How It's Best Learned
-Use fair-sharing problems: "Share 3 granola bars equally among 4 friends. How much does each person get?" Students draw and partition, discovering that each person gets 3/4 of a bar. Extend to other examples: 7 / 2 = 7/2 = 3 1/2. Connect to long division: dividing 3 by 4 on paper gives 0.75, and 3/4 = 0.75. Practice converting fractions to decimals via division.
+You need 3 paper bars of the same size, a pencil, scissors, 4 cups or toys to be friends, and a calculator. Use blunt scissors, sitting down. Small paper pieces can choke a child under 3 or one who mouths things.
+
+Share the 3 bars equally among the 4 friends. Cut every bar into 4 equal parts, and let each friend take one part from every bar. Lay one friend's three parts on a whole bar. They cover 3/4 of it, so 3 ÷ 4 = 3/4. The top number (numerator) was shared, and the bottom number (denominator) is how many shared it. Each friend has 3 of all 12 parts, but 3/4 of one bar.
+
+Find another fair way: half a bar each, then a fourth of a bar each, which makes 3/4 again. Now turn it round with 4 bars for 3 friends. Does each get more or less than one bar? Each gets 4/3, or 1 1/3.
+
+Guess, then divide on paper or with the calculator. 3 ÷ 4 = 0.75, and 1 ÷ 3 = 0.333..., where the 3 never ends. Ask whether a leftover can be cut: bars can, balloons cannot.
+
+If you are stuck, use smaller numbers: 1 bar for 2, then 1 bar for 4, then 2 bars for 4.
 
 ## Common Misconceptions
-- Not recognizing that 3/4 and 3 / 4 are the same thing.
-- Thinking the larger number must always be on top (not recognizing fractions less than 1 as valid division results).
-- Dividing denominator by numerator instead of numerator by denominator.
+- You think the larger number must be divided by the smaller. 3 ÷ 4 works too, and each one gets less than 1.
+- You work out 3/4 as 4 ÷ 3. The top is shared by the bottom. 3/4 is less than 1, so 1.33 cannot be right.
+- You say 3 bars for 4 people give each 3/12. That is true of all the parts together, but of one bar it is 3/4.
+- You see 3/4 and 3 ÷ 4 as two different things. They are the same number; one looks like a result and the other like a task.
+- You expect every fraction to end as a decimal. 1/3 is 0.333... and never ends.
 
 ## Questions
 
@@ -46,7 +56,7 @@ Use fair-sharing problems: "Share 3 granola bars equally among 4 friends. How mu
     - "1 pizza each — you round up when the division doesn't come out evenly"
     - "This problem can't be solved because 4 doesn't divide evenly into 3"
   answer: 1
-  explanation: "3 pizzas ÷ 4 people = 3/4 of a pizza each. The fraction 3/4 IS the division problem 3 ÷ 4 — the fraction bar means divide. Option D is the classic misconception this topic directly overturns: division always produces a valid answer, and when the dividend is smaller than the divisor, the answer is a fraction less than 1. Option A confuses the number of people (4) with the denominator — the denominator is 4 because that's what you divide BY."
+  explanation: "3 pizzas ÷ 4 people = 3/4 of a pizza each. The fraction 3/4 IS the division problem 3 ÷ 4 — the fraction bar means divide. Option D is the classic misconception this topic directly overturns: any whole number can be divided by any whole number except 0, and when the first number is smaller than the second, the answer is less than 1. Option A turns the division round: 4/3 is 4 ÷ 3, with pizzas and people swapped. With fewer pizzas than people, each person gets less than 1 pizza."
 
 - question: "Which expression is equivalent to the fraction 7/8?"
   type: multiple-choice
@@ -71,7 +81,7 @@ Use fair-sharing problems: "Share 3 granola bars equally among 4 friends. How mu
 - question: "Why does 3/4 equal 0.75? Use the fraction-as-division idea to explain step by step."
   type: short-answer
   answer: "The fraction 3/4 means 3 ÷ 4 — divide 3 by 4. Carrying out that long division: 4 goes into 3 zero times, so you add a decimal point and a zero to get 30. 4 goes into 30 seven times (4 × 7 = 28), remainder 2. Bring down another zero to get 20. 4 goes into 20 exactly 5 times (4 × 5 = 20), remainder 0. Result: 0.75. So 3/4 = 0.75 because performing the division that the fraction represents gives 0.75."
-  explanation: "This is why fractions and decimals are not two separate kinds of numbers — they are two different notations for the same quantity. The fraction 3/4 is an exact representation; 0.75 is the decimal result of carrying out the implied division. Any fraction can be converted to a decimal by performing this division, which is why the fraction bar and the division symbol are functionally identical."
+  explanation: "This is why fractions and decimals are not two separate kinds of numbers — they are two different notations for the same quantity. The fraction 3/4 is an exact representation; 0.75 is the decimal result of carrying out the implied division. Every fraction can be turned into a decimal by dividing; some end, like 0.75, and some go on for ever, like 1/3 = 0.333..., and the fraction bar means the same as the division sign."
 ```
 
 ## Explainer
@@ -82,4 +92,4 @@ The clearest way to see this is through a sharing story. Suppose 3 friends share
 
 This connection explains something that might have seemed strange: why does the fraction 3/4 produce the decimal 0.75? Because 3/4 means 3 ÷ 4, and if you carry out that long division, you get 0.75. The fraction is an instruction ("divide 3 by 4") and 0.75 is the result. Fractions and decimals aren't two different kinds of numbers — they're two ways of writing the same quantity. Whenever you want to convert a fraction to a decimal, just do the division.
 
-The deeper implication is that **any division problem can be written as a fraction**, even when the result is less than 1. Before, you might have thought "5 ÷ 8 doesn't work because 8 doesn't go into 5." Now you know it does work — the answer is 5/8, which equals 0.625. Division always has an answer; it's just that sometimes the answer is a fraction. This unlocks dividing fractions later, where you'll need to trust that a ÷ b is always a valid number, no matter how a and b compare.
+The deeper implication is that **any division problem can be written as a fraction**, even when the result is less than 1. Before, you might have thought "5 ÷ 8 doesn't work because 8 doesn't go into 5." Now you know it does work — the answer is 5/8, which equals 0.625. Dividing by any whole number except 0 has an answer, and sometimes the answer is a fraction. Dividing by 0 has none. This helps later with dividing fractions: a ÷ b is a number whichever of the two is larger, as long as b is not 0.

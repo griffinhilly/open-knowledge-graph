@@ -26,21 +26,34 @@ Our number system is positional -- the value of a digit depends on its position.
 
 ## How It's Best Learned
 
-Use base-ten blocks or bundling sticks to make the grouping-by-tens structure physical. Have students compose and decompose numbers using expanded form. Place value charts help, but the physical trading (10 ones for 1 ten-rod, 10 ten-rods for 1 hundred-flat) is what builds real understanding. Extend to thousands and beyond once the pattern is clear.
+1. Start with a number you can draw, such as 243: 2 big squares for hundreds, 4 long lines for tens and 3 dots for ones.
+2. Trade ten dots for one line, and ten lines for one square. Each place is worth ten times the place to its right.
+3. Write it taken apart: 243 = 200 + 40 + 3. Then try 4,527 = 4,000 + 500 + 20 + 7.
+4. Now take a number with an empty place: 3,052 = 3,000 + 50 + 2. There are no hundreds, so a 0 stands there.
+5. Have someone read numbers aloud, and write them in digits. Four thousand six hundred seven is 4,607.
+6. Look for tens inside a number. 320 pencils in boxes of ten fill 32 boxes. With 326 pencils, 32 boxes are full and 6 pencils are left.
+7. To compare, first see which number has more digits, as that one is larger. If they have as many, go from the left to the first place that differs.
+8. Write 4,527 < 4,572 or 4,572 > 4,527. The wide end opens to the larger number. Use = when they are the same.
+9. Five digits start with ten thousands: 45,306 = 40,000 + 5,000 + 300 + 6.
+
+If you are stuck, draw a box for each place, from ten thousands or thousands down to ones. Fill in every box, with 0 where there is nothing.
 
 ## Common Misconceptions
 
-- Treating digits independently rather than positionally (reading 305 as "thirty-five" because the zero is ignored).
-- Not understanding that a zero in a position means "none of that unit" but still holds the place.
+- You may leave out the 0, but 305 is not 35. Draw a box for each place and fill every box.
+- You may write each part in full, but four thousand six hundred seven is not 40006007. Write 4,000, 600 and 7 under one another and add.
+- You may say that the 5 in 4,527 is worth 5. Cover the digits to its right and count them. There are two, so it is worth 500.
+- You may see only 2 tens in 320. The 3 hundreds hold 30 tens more, so there are 32 in all.
+- You may compare by the last digits. Start from the left instead: 4,527 is less than 4,572.
 
 ## Questions
 
 ```yaml
 - question: "In the number 3,052, what does the digit 0 represent?"
   type: multiple-choice
-  options: ["Zero tens — none of that unit, but the place is still held", "Nothing — it can be removed to give 352", "Zero ones", "A placeholder that makes the 3 worth more"]
+  options: ["Zero hundreds", "Nothing — it can be removed to give 352", "Zero ones", "Zero tens"]
   answer: 0
-  explanation: "The 0 sits in the tens position, meaning there are zero tens. Without it, 352 is a completely different number (three hundred fifty-two vs. three thousand fifty-two). The zero is not decorative — it pushes the 3 and 5 into the correct positions."
+  explanation: "The 0 stands in the hundreds place, meaning there are no hundreds. Without it the number is 352, three hundred fifty-two, not three thousand fifty-two. The 0 keeps the 3 in the thousands place, while the 5 and the 2 stay where they are: 5 tens and 2 ones."
 
 - question: "The number 405 can be rewritten as 45 because the zero contributes no value."
   type: true-false
@@ -55,7 +68,7 @@ Use base-ten blocks or bundling sticks to make the grouping-by-tens structure ph
 
 ## Explainer
 
-Our number system is called a **positional** or **place-value** system. Unlike Roman numerals, where X always means 10 regardless of where it appears, our system gives each digit a value that depends entirely on its position. The digit 3 alone tells you almost nothing — but once you know it sits in the hundreds place, you know it represents 300.
+Our number system is called a **positional** or **place-value** system. In Roman numerals an X stands for ten wherever it is written, though it is sometimes added and sometimes taken away; our system gives each digit a value that depends entirely on its position. The digit 3 alone tells you almost nothing — but once you know it sits in the hundreds place, you know it represents 300.
 
 The organizing principle is simple: each position to the left is worth exactly ten times the position to its right. Ones × 10 = tens. Tens × 10 = hundreds. Hundreds × 10 = thousands. This is why we call it base-ten. When you write a number like 4,527, you are really writing a sum in disguise: 4,000 + 500 + 20 + 7. This "expanded form" makes the positional values visible.
 

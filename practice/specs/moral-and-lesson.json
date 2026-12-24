@@ -1,0 +1,556 @@
+{
+ "topic": "moral-and-lesson",
+ "understand": {
+  "what": "a lesson says something about life that reaches beyond the story; when it is said plainly at the end, as in many fables, it is called a moral",
+  "three": "a topic is a word or two; what happened belongs to one story; a lesson is a sentence that could help others",
+  "proof": "a lesson must fit what happens: what did they do, and what came of it?",
+  "size": "not too narrow (goats and bridges), not too wide (always, everybody)",
+  "more": "a story can hold more than one lesson, and readers can differ, if each can show it in the story",
+  "agree": "you may understand a lesson and not agree with it",
+  "none": "a story does not need a lesson: it may be there for fun, for a feeling or for a puzzle"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells a topic, an event and a lesson apart"
+  },
+  "fits": {
+   "claim": "recognize",
+   "does": "finds the lesson that the story shows"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "defends two lessons for one story with proof"
+  },
+  "fable": {
+   "claim": "produce",
+   "does": "makes a small tale that shows a lesson without saying it"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "tests a lesson: when does it help, and when not?"
+  }
+ },
+ "errors": {
+  "topic-for-lesson": {
+   "looks": "mixes up a topic with a lesson or an event",
+   "suggests": "may not know yet that a lesson says something about the topic",
+   "next": "ask: greed is what? what does the story say about it?"
+  },
+  "stays-with-the-story": {
+   "looks": "mixes up what happened with what it shows",
+   "suggests": "the story itself is easier to hold than the idea",
+   "next": "leave out the fox: what could somebody else learn from it?"
+  },
+  "too-narrow": {
+   "looks": "picks a rule about the things in the story",
+   "suggests": "may stay with goats, nets or coats",
+   "next": "ask: could it help somebody who has never seen a goat?"
+  },
+  "too-wide": {
+   "looks": "picks a rule about everybody of one kind",
+   "suggests": "may make a big rule from one case",
+   "next": "ask: does the story show that it is always so?"
+  },
+  "against-the-story": {
+   "looks": "picks something the story speaks against",
+   "suggests": "may know the saying, but not have checked it",
+   "next": "ask: what happened to the one who did that?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "topic-event-lesson",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "which",
+    "groups": {
+     "t": "a topic",
+     "h": "something that happened",
+     "l": "a lesson"
+    },
+    "items": [
+     {
+      "t": "Sharing with other people",
+      "g": "t",
+      "e": {
+       "h": "topic-for-lesson",
+       "l": "topic-for-lesson"
+      }
+     },
+     {
+      "t": "A fox lost his cheese.",
+      "g": "h",
+      "e": {
+       "l": "stays-with-the-story",
+       "t": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Small helpers can be great helpers.",
+      "g": "l",
+      "e": {
+       "t": "topic-for-lesson",
+       "h": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Courage in the dark",
+      "g": "t",
+      "e": {
+       "h": "topic-for-lesson",
+       "l": "topic-for-lesson"
+      }
+     },
+     {
+      "t": "A boy told the truth and got his kite back.",
+      "g": "h",
+      "e": {
+       "l": "stays-with-the-story",
+       "t": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Look twice at sweet words.",
+      "g": "l",
+      "e": {
+       "t": "topic-for-lesson",
+       "h": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Two friends and a quarrel",
+      "g": "t",
+      "e": {
+       "h": "topic-for-lesson",
+       "l": "topic-for-lesson"
+      }
+     },
+     {
+      "t": "A mouse helped a lion.",
+      "g": "h",
+      "e": {
+       "l": "stays-with-the-story",
+       "t": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "It takes time for good things to grow.",
+      "g": "l",
+      "e": {
+       "t": "topic-for-lesson",
+       "h": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Being honest when it is hard",
+      "g": "t",
+      "e": {
+       "h": "topic-for-lesson",
+       "l": "topic-for-lesson"
+      }
+     },
+     {
+      "t": "She waited, and the seed came up.",
+      "g": "h",
+      "e": {
+       "l": "stays-with-the-story",
+       "t": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Those who lie are not believed later.",
+      "g": "l",
+      "e": {
+       "t": "topic-for-lesson",
+       "h": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Life in a very small town",
+      "g": "t",
+      "e": {
+       "h": "topic-for-lesson",
+       "l": "topic-for-lesson"
+      }
+     },
+     {
+      "t": "The king gave half his bread to a beggar.",
+      "g": "h",
+      "e": {
+       "l": "stays-with-the-story",
+       "t": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Give way, or nobody gets across.",
+      "g": "l",
+      "e": {
+       "t": "topic-for-lesson",
+       "h": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Greed",
+      "g": "t",
+      "e": {
+       "h": "topic-for-lesson",
+       "l": "topic-for-lesson"
+      }
+     },
+     {
+      "t": "Two goats met on a bridge and fell in.",
+      "g": "h",
+      "e": {
+       "l": "stays-with-the-story",
+       "t": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Asking for help is no shame.",
+      "g": "l",
+      "e": {
+       "t": "topic-for-lesson",
+       "h": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Brothers and sisters",
+      "g": "t",
+      "e": {
+       "h": "topic-for-lesson",
+       "l": "topic-for-lesson"
+      }
+     },
+     {
+      "t": "A crow believed a fox.",
+      "g": "h",
+      "e": {
+       "l": "stays-with-the-story",
+       "t": "stays-with-the-story"
+      }
+     },
+     {
+      "t": "Wanting more can cost what you have.",
+      "g": "l",
+      "e": {
+       "t": "topic-for-lesson",
+       "h": "stays-with-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-show",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fits",
+    "items": [
+     {
+      "id": "goats",
+      "show": "Two goats met on a narrow bridge. “You go back!” “No, you!” They pushed. Both fell into the cold river, and neither got to the grass.",
+      "a": "If nobody gives way, both lose.",
+      "no": {
+       "The strongest one always wins.": "against-the-story",
+       "Goats should not cross bridges.": "too-narrow"
+      }
+     },
+     {
+      "id": "seed",
+      "show": "Ana dug up her seed every day to see if it was growing. Her brother watered his and waited. Only his came up.",
+      "a": "Some things need to be left in peace.",
+      "no": {
+       "Everything will grow if you water it.": "too-wide",
+       "Never plant a seed, it will not come up.": "against-the-story"
+      }
+     },
+     {
+      "id": "crow",
+      "show": "A crow sat with a nut in her beak. “What a voice you must have!” said the fox. She opened her beak to sing, and the nut was his.",
+      "a": "Praise can be a trick.",
+      "no": {
+       "Crows cannot sing at all.": "too-narrow",
+       "Sing as loud as you can, wherever you are.": "against-the-story"
+      }
+     },
+     {
+      "id": "lion",
+      "show": "The mouse asked the lion to let her go. “I may help you one day.” He laughed, but he let her go. In spring she bit through the net that held him.",
+      "a": "Even someone small can help.",
+      "no": {
+       "Lions do not need any help.": "against-the-story",
+       "Stay away from nets and ropes.": "too-narrow"
+      }
+     },
+     {
+      "id": "wall",
+      "show": "Bo built his wall fast, and it fell. He built it fast again, and it fell again. The third time he laid one stone, looked, and laid the next. It is still there.",
+      "a": "Going slowly can save time.",
+      "no": {
+       "Never build a wall yourself.": "too-narrow",
+       "The first try is the best.": "against-the-story"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "Three neighbors had one pot, one carrot and one fish. Alone, each had a poor supper. One evening they put it all together, and there was enough for a guest.",
+      "a": "Together we have more.",
+      "no": {
+       "Guests always come too late.": "not-in-the-text",
+       "Every person needs a pot.": "too-narrow"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "The wise woman came to the feast in an old coat, and they sent her away. She came back in silk and got the best chair. She put her sleeve into the soup. “Eat, dear coat,” she said.",
+      "a": "Do not judge people by their clothes.",
+      "no": {
+       "Always buy the best coat you can get.": "against-the-story",
+       "Silk coats must stay out of the soup.": "too-narrow"
+      }
+     },
+     {
+      "id": "bell",
+      "show": "Tim cracked the school bell and told nobody. All week he slept badly. On Friday he told the teacher. “We can mend it,” she said. That night he slept.",
+      "a": "It can feel good to tell the truth.",
+      "no": {
+       "Teachers always get angry about such things.": "against-the-story",
+       "Bells have to be made of iron.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "A dog lay on the hay. He did not eat hay. When the hungry ox came, the dog barked and bit until the ox went away.",
+      "a": "Do not keep from others what you cannot use.",
+      "no": {
+       "Never let a dog and an ox share a barn.": "too-narrow",
+       "An ox should always bark back at a dog in a barn.": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-readers-two-lessons",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A hare laughed at a slow tortoise. They ran a race. The hare was so sure of winning that he lay down to sleep. The tortoise walked on and on, and was first.",
+      "one": "Keep going, and you can get there.",
+      "two": "Do not be too sure of yourself.",
+      "view": "the first looks at the tortoise, the second at the hare; tellers have used both, and more"
+     },
+     {
+      "story": "A boy shouted “Wolf!” for fun, and the people came running. He did it again. When the wolf really came, he shouted, and nobody came.",
+      "one": "If you lie, people stop believing you.",
+      "two": "It is wise to go and look, even when you have been fooled.",
+      "view": "the old Greek telling says the first, about the boy; the second looks at the people of the village, and the lost sheep speak for it"
+     },
+     {
+      "story": "A grasshopper made music all summer while the ants carried grain. In winter he was hungry and knocked at their door. The ants looked at each other for a long time.",
+      "one": "Think of the winter while it is summer.",
+      "two": "Those who have enough can share.",
+      "view": "the story stops before the ants decide, so both are open; music was a gift to the ants, too, one could say"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read or tell: {story}",
+   "ask": "say: one reader says: {one} another says: {two} | child finds proof for the first in the story, then for the second | ask: which one do you find stronger? is there a third? | a look at both: {view} | last: could this story also be told with no lesson at all, only for fun?",
+   "watch": [
+    {
+     "see": "finds proof for both and then chooses",
+     "means": "may see that a lesson is a reading, and needs proof",
+     "next": "ask: what would the loser of the story say it teaches?"
+    },
+    {
+     "see": "chooses at once and will not look at the other",
+     "means": "has a view",
+     "next": "say: be the lawyer for the other one for a minute"
+    },
+    {
+     "see": "tells what happened",
+     "means": "the step from the story to life is a big one",
+     "next": "ask: and what could you or I do with that?"
+    },
+    {
+     "see": "finds a lesson you did not think of",
+     "means": "right if the story holds it",
+     "next": "ask: where do you see it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "show-do-not-say",
+   "can": "fable",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lesson": "Asking for help is no shame."
+     },
+     {
+      "lesson": "Being quick is not always best."
+     },
+     {
+      "lesson": "A small kindness can come back."
+     },
+     {
+      "lesson": "Things you share do not always get less."
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "the lesson, for the teller only: {lesson}",
+   "ask": "child makes up a very short tale that shows it: two animals or two people, one choice, and what comes of it | rule: nobody in the tale says the lesson | somebody who has not heard it listens and says what they think it shows | child tells if it is near | then change one thing so that it shows the opposite",
+   "watch": [
+    {
+     "see": "the listener comes near without help",
+     "means": "may be able to put an idea into a story",
+     "next": "child chooses the next lesson"
+    },
+    {
+     "see": "the end has a speech in it",
+     "means": "saying is easier than showing",
+     "next": "ask: what could happen so that nobody has to say it?"
+    },
+    {
+     "see": "the listener finds another lesson",
+     "means": "that is how stories are",
+     "next": "ask: what in the tale led there?"
+    },
+    {
+     "see": "nothing comes",
+     "means": "an idea is a hard place to start",
+     "next": "ask: who would do the opposite? what goes wrong for them?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-it-always-so",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "saying": "Slow and steady wins the race.",
+      "good": "learning an instrument",
+      "bad": "calling for help when something burns"
+     },
+     {
+      "saying": "Look before you leap.",
+      "good": "before you trade away your favorite thing",
+      "bad": "when you look so long that the bus is gone"
+     },
+     {
+      "saying": "Many hands make light work.",
+      "good": "clearing a table",
+      "bad": "when six people salt one soup"
+     },
+     {
+      "saying": "Finish what you begin.",
+      "good": "a sweater for a cold friend",
+      "bad": "a book that you do not enjoy"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: many people say: {saying}",
+   "ask": "child thinks of a time or a story where it is good advice | then of one where it is not | one of each: good: {good}; not so good: {bad} | ask: what does it depend on? | child makes the saying better: ... when ... | do not use the talk to point at something child did this week",
+   "watch": [
+    {
+     "see": "finds both and says what it depends on",
+     "means": "may be weighing advice and not only learning it",
+     "next": "look for a saying that says the opposite"
+    },
+    {
+     "see": "finds only the good side",
+     "means": "sayings sound so sure",
+     "next": "tell the other example and ask what is different there"
+    },
+    {
+     "see": "says that the saying is silly",
+     "means": "a fair start",
+     "next": "ask: when might somebody have needed it?"
+    },
+    {
+     "see": "takes it as said about them",
+     "means": "may feel told off",
+     "next": "say: I mean the saying, not you; choose a funny one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the one right moral": "readers differ; on a card, with proof",
+  "lessons about own behavior": "turns a story into a scolding",
+  "finding the main problem": "problem-and-solution covers it"
+ },
+ "sources": [
+  "https://www.edweek.org/teaching-learning/one-key-question-may-help-children-get-deeper-meaning-from-stories/2017/08",
+  "https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare",
+  "https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf"
+ ],
+ "lines": {
+  "which": "is this the topic, a thing that happened, or a lesson?",
+  "which.t": "it names what a story is about, and says nothing about it yet",
+  "which.h": "it happened to somebody in one story, once",
+  "which.l": "it says something for other people and other days, too",
+  "fits.goats": "which lesson does this story show?",
+  "fits.goats.why": "both pushed and both fell; no one won; it is not about goats only",
+  "fits.seed": "which lesson does this story show?",
+  "fits.seed.why": "digging it up again and again kept hers from growing; his was watered and also left alone",
+  "fits.crow": "which lesson does this story show?",
+  "fits.crow.why": "he praised her to get the nut; who believed it paid for it",
+  "fits.lion": "which lesson does this story show?",
+  "fits.lion.why": "the lion laughed at the idea, and then the mouse was the one who saved him",
+  "fits.wall": "which lesson does this story show?",
+  "fits.wall.why": "two quick walls fell, and the slow one stands",
+  "fits.soup": "which lesson does this story show?",
+  "fits.soup.why": "each thing alone was little; put together it was a meal",
+  "fits.coat": "which lesson does this story show?",
+  "fits.coat.why": "she was the same person both times; they had only honored the silk, and she showed them",
+  "fits.bell": "which lesson does this story show?",
+  "fits.bell.why": "he slept badly while he hid it and well after he told; that is what the story shows",
+  "fits.dog": "which lesson does this story show?",
+  "fits.dog.why": "the hay is no use to him, and still he will not let the ox have it"
+ }
+}

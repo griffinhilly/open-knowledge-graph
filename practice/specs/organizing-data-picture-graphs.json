@@ -1,0 +1,357 @@
+{
+ "topic": "organizing-data-picture-graphs",
+ "understand": {
+  "make": "a graph is made from something collected: marks, a list, a pile of answers",
+  "each": "every answer gives one picture, none left out, none twice",
+  "name": "each row needs a name; a row nobody chose keeps its name and stays empty",
+  "fair": "same start line, same size, one picture in each box",
+  "grow": "a new answer changes the graph"
+ },
+ "can": {
+  "gather": {
+   "claim": "produce",
+   "does": "makes a tidy graph out of scattered pictures"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "turns tally marks into a picture graph, with an empty row too"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what makes a graph hard to read or unfair, and mends it"
+  },
+  "late": {
+   "claim": "transfer",
+   "does": "says what new answers will do to the graph, then checks"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells someone who cannot see it how to draw the same graph"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "tidy-the-page",
+   "can": "gather",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "4 suns, 3 clouds, 2 umbrellas",
+      "t": 9
+     },
+     {
+      "g": "5 cats, 2 birds, 3 fish",
+      "t": 10
+     },
+     {
+      "g": "3 cups, 1 hat, 6 shoes",
+      "t": 10
+     }
+    ]
+   },
+   "materials": "two sheets of paper | crayon",
+   "setup": "sheet one: adult draws, mixed up all over the page, {g} | sheet two: three rows of six boxes, all starting at the same line",
+   "ask": "say: this page is a muddle; can you make a graph of it? | child gives each row a name picture and draws one picture in each box | then: how can we be sure that none is missing and none is there twice? | answer: {g}; {t} altogether",
+   "watch": [
+    {
+     "see": "crosses off each one on sheet one as it is drawn",
+     "means": "may see that keeping track is part of the job",
+     "next": "ask: which page would you rather use to answer how many? why?"
+    },
+    {
+     "see": "counts one kind first, then draws that many",
+     "means": "a good way too",
+     "next": "count the whole graph: does it make {t}?"
+    },
+    {
+     "see": "one is missing or there twice",
+     "means": "easy with a muddle",
+     "next": "go through it again, cross off each one"
+    },
+    {
+     "see": "draws the pictures with great care, stops after a few",
+     "means": "the drawing may matter more",
+     "next": "a dot in the box will do; the name picture tells what it is"
+    },
+    {
+     "see": "does not know how to begin",
+     "means": "three kinds at once can be a lot",
+     "next": "do only one kind first: find them all"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "from-marks-to-pictures",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "chart": "apples: one bundle and 2 single lines; pears: 4 single lines; plums: no lines",
+      "names": "apples, pears, plums",
+      "ans": "apples 7, pears 4, plums 0",
+      "z": "plums",
+      "big": "apples",
+      "bw": 3
+     },
+     {
+      "chart": "cats: 3 single lines; dogs: one bundle and 1 single line; fish: no lines",
+      "names": "cats, dogs, fish",
+      "ans": "cats 3, dogs 6, fish 0",
+      "z": "fish",
+      "big": "dogs",
+      "bw": 2
+     },
+     {
+      "chart": "swings: no lines; slide: one bundle and 3 single lines; sandbox: 2 single lines",
+      "names": "swings, slide, sandbox",
+      "ans": "swings 0, slide 8, sandbox 2",
+      "z": "swings",
+      "big": "slide",
+      "bw": 4
+     }
+    ]
+   },
+   "materials": "two sheets of paper | crayon",
+   "setup": "sheet one: adult draws a tally chart with a name picture for each row | {chart} | say: people chose one of these: {names}; nobody chose the {z} | sheet two: three rows of eight empty boxes, all starting at the same line",
+   "ask": "say: make a picture graph from these marks, one picture for each person; a dot or a circle will do | then: what did you do with the {z}? why? | answer: {ans}; the row for the {z} has its name and no pictures",
+   "watch": [
+    {
+     "see": "one picture for each mark, the empty row has its name",
+     "means": "may see that nobody is an answer too",
+     "next": "ask: how could someone tell from your graph that the {z} were offered?"
+    },
+    {
+     "see": "draws {bw} pictures for the {big}",
+     "means": "may take the bundle for one",
+     "next": "touch the five lines of the bundle, draw one for each"
+    },
+    {
+     "see": "leaves the {z} out",
+     "means": "nothing to draw, so it seems not to matter",
+     "next": "say: someone will ask if people could choose it; what does the graph tell them?"
+    },
+    {
+     "see": "draws a picture in the empty row",
+     "means": "an empty row may look unfinished",
+     "next": "ask: who chose that one?"
+    },
+    {
+     "see": "draws one picture too few or too many",
+     "means": "may lose count while drawing",
+     "next": "tick each mark as its picture is drawn"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "my-friend-read-it-wrong",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "bad": "top row 6 dots, bottom row 5 dots, same start line, and nothing that tells which row is which",
+      "said": "I cannot tell which row is cats and which is dogs",
+      "ans": "each row needs a name at the start, in pictures or words; asking which row is which is a very good answer: tell child then, top row cats, bottom row dogs",
+      "help": "point to one row: is this the cats or the dogs? how could my friend know?"
+     },
+     {
+      "bad": "a cat at the start of the top row, 6 dots; a dog at the start of the bottom row, 5 dots, but starting three dots farther along, so that it sticks out",
+      "said": "there are more dogs, that row goes farther",
+      "ans": "both rows have to start at the same line; there are more cats, 6 against 5",
+      "help": "put a finger on the first dot of each row: do they start together?"
+     },
+     {
+      "bad": "a cat at the start of the top row, 6 small dots; a dog at the start of the bottom row, 5 dots twice as big, so that this row is longer",
+      "said": "there are more dogs, that row is longer",
+      "ans": "all dots the same size; there are more cats, 6 against 5",
+      "help": "count both rows: which has more? what makes the other one longer?"
+     },
+     {
+      "bad": "boxes all the same size; a cat at the start of the top row, 6 dots, two of them squeezed into each box; a dog at the start of the bottom row, 5 dots, one in each box",
+      "said": "there are more dogs, that row is longer",
+      "ans": "the same number of dots in each full box, and one is easiest; there are more cats, 6 against 5",
+      "help": "look at one box in each row: how many dots live there?"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph about cats and dogs, two rows | {bad}",
+   "ask": "say: my friend looked at this and said: {said} | ask: what made it hard for my friend? how should we draw it? | child mends it or draws a new one | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds what is wrong and draws it better",
+     "means": "may know what makes a graph fair to read",
+     "next": "child draws one with a slip for adult"
+    },
+    {
+     "see": "says the friend should count",
+     "means": "counting helps | with names missing it is not enough",
+     "next": "ask: could we draw it so that nobody gets it wrong?"
+    },
+    {
+     "see": "adds or takes away dots to make it look right",
+     "means": "that changes what people said",
+     "next": "say: these dots are real answers; what else could we change?"
+    },
+    {
+     "see": "sees nothing wrong",
+     "means": "may know what was meant already",
+     "next": "{help}"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "late-answers",
+   "can": "late",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": 5,
+      "n": 4,
+      "g": "2 more people choose",
+      "ans": "pears, 6 against 5",
+      "need": "2 more for the apples to lead again"
+     },
+     {
+      "m": 6,
+      "n": 3,
+      "g": "3 more people choose",
+      "ans": "both the same, 6 and 6",
+      "need": "1 more for either one to lead"
+     },
+     {
+      "m": 7,
+      "n": 5,
+      "g": "1 more person chooses",
+      "ans": "still apples, 7 against 6",
+      "need": "2 more for the pears to lead"
+     },
+     {
+      "m": 4,
+      "n": 2,
+      "g": "4 more people choose",
+      "ans": "pears, 6 against 4",
+      "need": "3 more for the apples to lead again"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph with two rows of eight boxes, same start line | apples {m}, pears {n} | a small picture at the start of each row, away from the line, as its name",
+   "ask": "say: {g} pears; before we draw it: which row will have more then, or will they be the same? | child says first, then draws the new pictures | then: what would have to happen to change that? | answer: {ans}; one idea: {need}",
+   "watch": [
+    {
+     "see": "tells what will happen, then checks by drawing",
+     "means": "may see a graph as something that can change",
+     "next": "child decides who comes next and what they choose"
+    },
+    {
+     "see": "says pears, only because more are coming",
+     "means": "right for some numbers, not for all | more coming is not always enough",
+     "next": "draw them one at a time: who has more now? and now?"
+    },
+    {
+     "see": "draws first, then answers",
+     "means": "a sure way",
+     "next": "next time a guess first, it may be wrong"
+    },
+    {
+     "see": "puts the new pictures in both rows, or in the wrong one",
+     "means": "may miss which one was chosen",
+     "next": "say it again: these people want pears"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "draw-what-i-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "4 cats, 2 dogs, 5 birds",
+      "w": 4
+     },
+     {
+      "g": "3 hats, 6 socks, 1 scarf",
+      "w": 6
+     },
+     {
+      "g": "5 suns, 5 clouds, 2 stars",
+      "w": 2
+     }
+    ]
+   },
+   "materials": "two sheets of paper | two crayons",
+   "setup": "adult first draws a graph with three rows and gives it to child: {g} | adult sits back to back with child, or in the next room with the door open, with an empty sheet",
+   "ask": "say: tell me how to draw your graph; I cannot see it | adult draws exactly what is said, and guesses nothing: if no number is said, draw one | then lay the two side by side: what is the same? what did I need to know?",
+   "watch": [
+    {
+     "see": "tells what each row is and how many",
+     "means": "may know what a graph is made of",
+     "next": "swap: child draws, adult tells"
+    },
+    {
+     "see": "tells the kinds, no numbers",
+     "means": "may forget that the listener cannot see",
+     "next": "look at both sheets: what is missing on mine?"
+    },
+    {
+     "see": "tells only the numbers",
+     "means": "may think the pictures are plain to all",
+     "next": "ask: {w} of what?"
+    },
+    {
+     "see": "wants to show it",
+     "means": "showing is quicker, that is true",
+     "next": "say: pretend we are on the phone"
+    },
+    {
+     "see": "same numbers, rows in another order",
+     "means": "the order of the rows does not change what the graph says",
+     "next": "ask: does your graph tell the same as mine?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "one picture for each person asked, rows spread wide": "picture-graph-simple",
+  "reading and comparing a finished graph, one picture for two": "picture-graphs",
+  "choosing the groups": "data-and-graphs-intro",
+  "collecting the marks": "collecting-data-tally-marks",
+  "any screen task": "making the graph is the skill"
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "topic": "numeral-formation-0-10",
+ "understand": {
+  "path": "most numbers start at the top; the same path each time makes it easier",
+  "way": "some numbers have a side they face",
+  "sign": "a written number tells somebody how many",
+  "normal": "numbers written back to front are common while learning; it does not mean child does not know the number"
+ },
+ "can": {
+  "path": {
+   "claim": "produce",
+   "does": "makes the number with a big movement, starting at the top"
+  },
+  "feel": {
+   "claim": "recognize",
+   "does": "knows a number by the path a finger takes"
+  },
+  "alone": {
+   "claim": "produce",
+   "does": "writes a number after the model is covered"
+  },
+  "face": {
+   "claim": "explain",
+   "does": "tells what is wrong with a number that faces the wrong way"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "writes a number so that somebody else learns how many"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "whole-arm-numbers",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "your whole arm in the air",
+      "one finger on the floor",
+      "one finger on a tabletop",
+      "a dry paintbrush on a door"
+     ]
+    },
+    "rows": [
+     {
+      "n": "0",
+      "path": "start at the top, curve to the left, go down and round, back up to the top"
+     },
+     {
+      "n": "1",
+      "path": "start at the top, straight down"
+     },
+     {
+      "n": "2",
+      "path": "start near the top, curve over to the right, slant down to the left, then straight across to the right"
+     },
+     {
+      "n": "3",
+      "path": "start near the top on the left, curve round to the right and in to the middle, then round to the right again and back to the left"
+     },
+     {
+      "n": "4",
+      "path": "start at the top, go down, then across to the right; lift; start at the top again, farther to the right, straight down through the line"
+     },
+     {
+      "n": "5",
+      "path": "start at the top, go down a little, then a big curve round to the right and back to the left; lift; go back to the top, straight across to the right"
+     },
+     {
+      "n": "6",
+      "path": "start at the top, curve down on the left, go round the bottom to the right, then up and in to the left, and close a loop in the lower half"
+     },
+     {
+      "n": "7",
+      "path": "start at the top, straight across to the right, then slant down to the left"
+     },
+     {
+      "n": "8",
+      "path": "start at the top, make an S, then go back up to the top, crossing in the middle"
+     },
+     {
+      "n": "9",
+      "path": "make a loop at the top, starting on its right side and going left, close it, then straight down"
+     },
+     {
+      "n": "10",
+      "path": "first the 1: straight down; then the 0, close to it on the right"
+     }
+    ]
+   },
+   "materials": "none, or a dry paintbrush | a crayon for later",
+   "setup": "stand, sit or kneel side by side, facing the same way, not face to face: then left and right are the same for both | use {where} | on a floor or table, the top is the side farthest from you",
+   "ask": "adult makes a big {n} and says the path: {path} | then together | then child alone, saying it if child likes | your child's school may teach a slightly different path: use that one",
+   "watch": [
+    {
+     "see": "starts in the right place, goes the right way",
+     "means": "may be learning the path",
+     "next": "make it smaller, then with a crayon"
+    },
+    {
+     "see": "starts at the bottom",
+     "means": "may be copying the look, not the path",
+     "next": "touch the starting place together, then go"
+    },
+    {
+     "see": "goes the other way round",
+     "means": "may not have a fixed way yet | common",
+     "next": "adult's hand beside child's hand, same time, slowly"
+    },
+    {
+     "see": "makes some other big move",
+     "means": "moving is the fun part",
+     "next": "join in, then one number at the end"
+    }
+   ],
+   "safety": "clear space round the arms"
+  },
+  {
+   "id": "number-in-your-hand",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8"
+     ]
+    }
+   },
+   "materials": "paper | crayon",
+   "setup": "sit side by side | child holds out an open hand, eyes shut or looking away, only if child likes the tickle | or use a tabletop: adult moves child's finger",
+   "ask": "adult draws a slow, big {n} in the hand with one finger, the right way up for child | ask: which number was that? | then child writes it on paper | then swap: child draws one in adult's hand",
+   "watch": [
+    {
+     "see": "names it, writes it",
+     "means": "may know the number by its path",
+     "next": "two numbers, one after the other"
+    },
+    {
+     "see": "names another number with a part in common",
+     "means": "feeling a path is hard",
+     "next": "do it once more with eyes open"
+    },
+    {
+     "see": "knows it, writes it back to front",
+     "means": "knows the number | which way it faces comes later",
+     "next": "show where to start, go on playing"
+    },
+    {
+     "see": "laughs, pulls the hand away",
+     "means": "tickles",
+     "next": "use the tabletop, or let your child draw in your hand"
+    }
+   ],
+   "safety": "stop when child wants | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "look-cover-write",
+   "can": "alone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    }
+   },
+   "materials": "paper | thick crayon | a sheet to cover with",
+   "setup": "adult writes a big {n} while child watches, saying where it starts | child goes over it once with a finger",
+   "ask": "cover it | ask child to write {n} from memory | uncover, put them side by side | ask: what is the same? is there anything you want to change? | at most three tries",
+   "watch": [
+    {
+     "see": "writes one that can be read",
+     "means": "may hold the shape in mind",
+     "next": "try it again tomorrow without a model"
+    },
+    {
+     "see": "peeks",
+     "means": "needs one more look",
+     "next": "fine: look again, cover again"
+    },
+    {
+     "see": "writes it back to front",
+     "means": "common while learning | does not show that the number is not known",
+     "next": "say where to start and which way to go; no crossing out"
+    },
+    {
+     "see": "lines are shaky, or a loop is open",
+     "means": "hands are still learning",
+     "next": "bigger paper, thicker crayon, or back to the air"
+    },
+    {
+     "see": "writes another number, or does not know how to start",
+     "means": "this one may be new",
+     "next": "copy it with the model in view first"
+    },
+    {
+     "see": "is cross or tired",
+     "means": "enough for today",
+     "next": "stop; count or play instead"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "toy-wrote-it-back-to-front",
+   "can": "face",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2",
+      "ans": "the curve at the top opens to the left, and the flat line at the bottom goes to the right",
+      "flip": "no: it looks more like a 5"
+     },
+     {
+      "n": "3",
+      "ans": "both round parts bulge to the right and open to the left",
+      "flip": "yes: it reads as a 3 now, so your child is right"
+     },
+     {
+      "n": "5",
+      "ans": "the round part bulges to the right, and the top line goes to the right",
+      "flip": "no: it looks more like a 2"
+     },
+     {
+      "n": "7",
+      "ans": "the flat line is at the top, and the long line comes down from its right end",
+      "flip": "no: the flat line is at the bottom now"
+     },
+     {
+      "n": "9",
+      "ans": "the loop is on the left of the long line",
+      "flip": "no: the loop is at the bottom now"
+     }
+    ]
+   },
+   "materials": "two sheets of paper | thick marker or crayon | a sock or soft toy",
+   "setup": "cards right way up for child, with a line under each to show the bottom | sheet A: {n} as you usually write it | sheet B: the same number back to front, as in a mirror | sheet A stays face down",
+   "ask": "show sheet B | Toy says: I wrote {n}! | ask: can you help Toy? what should change? | child shows with a finger or writes it | then turn over sheet A and compare | answer: {ans}",
+   "watch": [
+    {
+     "see": "shows which way it should go",
+     "means": "may have a clear picture of this number",
+     "next": "let your child teach Toy how to start it"
+    },
+    {
+     "see": "says it looks funny, cannot say why",
+     "means": "sees that something is off",
+     "next": "turn over sheet A, follow both with a finger"
+    },
+    {
+     "see": "says Toy is right",
+     "means": "may see the same shape either way | common while learning",
+     "next": "put the two side by side; which one is in our book?"
+    },
+    {
+     "see": "turns the sheet upside down",
+     "means": "a good idea to test",
+     "next": "look together: did that mend it? | {flip}"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "write-it-so-they-know",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "up to ten blocks in a box",
+      "what": "the blocks in the box",
+      "on": "a label for the box"
+     },
+     {
+      "things": "up to ten socks",
+      "what": "the socks in the pile",
+      "on": "a note for the sock drawer"
+     },
+     {
+      "things": "some potatoes, apples or cans, up to ten",
+      "what": "the food you have at home",
+      "on": "a shopping note: we have this many"
+     },
+     {
+      "things": "up to ten books",
+      "what": "the books in one pile",
+      "on": "a slip to lay on the pile"
+     }
+    ]
+   },
+   "materials": "{things} | paper | crayon",
+   "setup": "ask who will read it: someone who is not in the room",
+   "ask": "child counts {what} | ask child to write the number on {on} | then somebody else reads it, or adult comes in fresh: this tells me there are ... | neat does not matter; being read does",
+   "watch": [
+    {
+     "see": "counts, writes a number that can be read",
+     "means": "using a number to tell somebody",
+     "next": "make another one with a different number"
+    },
+    {
+     "see": "writes a number that is not the count",
+     "means": "may have lost the count or the number's look",
+     "next": "count again, find that number on a card or calendar, copy it"
+    },
+    {
+     "see": "writes it back to front",
+     "means": "it can still be read",
+     "next": "read it out with thanks; no need to mend it"
+    },
+    {
+     "see": "draws that many marks instead",
+     "means": "a real way to write how many",
+     "next": "say: that tells me too; put the number beside it"
+    },
+    {
+     "see": "asks how to write it",
+     "means": "knows that a certain shape is needed",
+     "next": "write it on a scrap, let your child copy it"
+    }
+   ],
+   "safety": "things too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any screen task": "a finger on glass is not a crayon, and nothing here can judge a drawn number yet",
+  "knowing which number is which": "numeral-recognition-and-matching-0-10",
+  "marks for neatness or size": "hands grow into it",
+  "a score for facing the right way": "back to front is common while learning",
+  "small lined paper": "later"
+ }
+}

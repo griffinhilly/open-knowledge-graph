@@ -1,0 +1,154 @@
+{
+ "title": "The thing and the space",
+ "intro": "Your child is learning to see the space around and between things as a shape of its own. The thing and the space share one edge.",
+ "errors": {
+  "takes-a-gap-for-the-thing": {
+   "means": "Your child may think of the whole thing with all that lies inside.",
+   "next": "Ask, \"Could you put a finger through there?\""
+  },
+  "takes-the-thing-for-a-gap": {
+   "means": "Your child may think that thin or pale parts are nothing.",
+   "next": "Ask, \"Could you touch it?\""
+  },
+  "thinks-white-is-nothing": {
+   "means": "Your child may think that a thing must be colored to be there.",
+   "next": "Cover the colored part and ask, \"What edge is left?\""
+  },
+  "forgets-the-shared-edge": {
+   "means": "Your child may not think of one cut as making both.",
+   "next": "Lay the piece back into its hole."
+  }
+ },
+ "tasks": {
+  "thing-or-space": {
+   "title": "Thing or space?",
+   "about": "Your child tells a part of a thing from the space around or through it."
+  },
+  "color-only-the-space": {
+   "title": "Color only the space",
+   "about": "Your child says what appears when only the space is colored or cut."
+  },
+  "draw-only-the-gaps": {
+   "title": "Draw only the gaps",
+   "materials": "You need {thing}, paper and crayons.",
+   "setup": "Sit so that you see the gaps well, {gap}.",
+   "say": "Say, \"Today we do not draw the thing at all, only the air. Choose one gap. What shape is it? Draw just that shape and color it in. Then the gap beside it, then all the space around, up to the edge of the sheet.\" The thing stays white. Say, \"Step back. What do you see? Which gap surprised you? Compare one gap on the paper with the real one. Is it longer or narrower?\" For you: in one study this way helped some children to show what overlaps what, but not to show depth. It is one tool, not the best for all.",
+   "watch": [
+    {
+     "see": "Colors a gap without drawing the thing first.",
+     "means": "Your child can look at the space.",
+     "next": "Ask, \"Which gap has the oddest shape?\""
+    },
+    {
+     "see": "Draws the chair or other thing and colors around it.",
+     "means": "That is a common way and a good start.",
+     "next": "Try one gap alone on a new sheet."
+    },
+    {
+     "see": "The gaps do not fit together.",
+     "means": "One may be too wide.",
+     "next": "Measure one gap with the pencil and compare it with the next."
+    },
+    {
+     "see": "Says that there is nothing there.",
+     "means": "Your child thinks of things only.",
+     "next": "Hold colored paper behind the gap."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Pencils and pens: point down when walking about. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "an open pair of blunt scissors on white paper": "a pair of blunt scissors, open, on white paper",
+    "your child's own hand with spread fingers on paper": "your child's hand, fingers spread, on paper"
+   }
+  },
+  "out-over-the-edge": {
+   "title": "Out over the edge",
+   "materials": "You need a square of black paper as wide as a hand is long, a big white sheet, scissors, a glue stick and a pencil.",
+   "setup": "Lay the black square in the middle of the white sheet.",
+   "say": "Say, \"Draw {cut}, starting and ending at the edge. Cut it out in one piece. Flip it over its own edge like a page in a book, so that it lies outside and touches the place it came from.\" Glue all. Ask, \"Where is the white shape? Where is the black one? Which one is the thing?\" Ask somebody, \"Do you see black on white or white on black?\" Nothing was added and nothing thrown away.",
+   "watch": [
+    {
+     "see": "Flips the piece like a page.",
+     "means": "Your child keeps the shared edge.",
+     "next": "Ask, \"Can you cut a small piece out of the flipped one and flip it back?\""
+    },
+    {
+     "see": "Slides it out without flipping.",
+     "means": "Then the two do not mirror each other.",
+     "next": "Hold a finger on the edge and turn the piece over it."
+    },
+    {
+     "see": "Cuts right through a corner.",
+     "means": "The piece has no edge to turn on.",
+     "next": "Start a little away from the corner."
+    },
+    {
+     "see": "Cuts many tiny pieces.",
+     "means": "They are hard to keep in order.",
+     "next": "Flip each one before cutting the next."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Glue stick or white school glue with the AP seal, not for eating. Small pieces: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "one half circle on each side of the square": "a half circle on each side of the square"
+   }
+  },
+  "birds-or-fish": {
+   "title": "What do you see?",
+   "materials": "You need {pic}, paper and a pencil.",
+   "setup": "A grown-up opens or makes it. Look without a word first.",
+   "say": "Ask, \"What do you see? And what else?\" Then {ask2}. For you: {ans}. Ask, \"Can you see both at the same moment?\" Say, \"Now try two simple shapes that fit into each other, one dark and one light.\" Show it to somebody and ask what they see first.",
+   "watch": [
+    {
+     "see": "Jumps back and forth between the two.",
+     "means": "Your child sees that thing and space can swap.",
+     "next": "Ask, \"What do you do with your eyes to make it change?\""
+    },
+    {
+     "see": "Sees only one of them.",
+     "means": "This happens to many people.",
+     "next": "Cover one half, or trace its edge with a finger."
+    },
+    {
+     "see": "Their own try has gaps between the two.",
+     "means": "That is the hard part.",
+     "next": "Use one line for both and color only one side."
+    },
+    {
+     "see": "Says that one of them is the right one.",
+     "means": "Your child is used to one answer.",
+     "next": "Ask, \"Does the edge belong to this one or to that one?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "Sky and Water I by M. C. Escher, a woodcut from 1938": "Sky and Water I, a woodcut by M. C. Escher from 1938",
+    "a cut paper: fold a dark sheet, cut half a vase along the fold so that its side looks like a face from the side, open it, lay it on white": "a cut paper: fold a dark sheet, cut half a vase along the fold so that its side looks like a face, open it and lay it on white",
+    "start at the top with a black bird and go down slowly: where does it stop being a bird? what are the fish made of?": "say, \"Start at the top with a black bird and go down slowly. Where does it stop being a bird? What are the fish made of?\"",
+    "what do you see in the dark part, what in the white part beside it?": "ask, \"What do you see in the dark part, and what in the white part beside it?\"",
+    "high up the birds are black and the white between them is sky; low down the fish are white and the black between them is water; in the middle both fit into each other": "high up the birds are black and the white between them is sky. Low down the fish are white and the black between them is water. In the middle both fit into each other"
+   }
+  }
+ },
+ "lines": {
+  "side": "The picture is about the thing named first. Is this the thing, or the space around and between? Tap one. Then tap the check mark.",
+  "side.pos": "This part belongs to the thing itself. It is positive space.",
+  "side.neg": "The thing is not here. You see the space around it or through it, called negative space.",
+  "space.cat": "What can you see now? Tap one. Then tap the check mark.",
+  "space.cat.why": "The black ends where the cat begins, so the cat is there in white.",
+  "space.star": "What can you see in the hole? Tap one. Then tap the check mark.",
+  "space.star.why": "The hole has the edge of the star, and yellow shows through.",
+  "space.handle": "Which shape have you colored? Tap one. Then tap the check mark.",
+  "space.handle.why": "The gap has an edge all around, made by the inside of the handle and the wall of the cup.",
+  "space.chair": "What is left white? Tap one. Then tap the check mark.",
+  "space.chair.why": "All that is not space is chair.",
+  "space.key": "Whose edge is right? Tap one. Then tap the check mark.",
+  "space.key.why": "It is one and the same edge, seen from two sides.",
+  "space.vase": "Who is right? Tap one. Then tap the check mark.",
+  "space.vase.why": "The edge of the vase is also the edge of the faces. You can see either one.",
+  "space.letter": "Can the word be read? Tap one. Then tap the check mark.",
+  "space.letter.why": "The letters stay white and keep their edges.",
+  "space.hole": "What has the same edge as the hole? Tap one. Then tap the check mark.",
+  "space.hole.why": "One cut makes both the piece and the hole."
+ }
+}

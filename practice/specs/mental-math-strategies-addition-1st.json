@@ -1,0 +1,267 @@
+{
+ "topic": "mental-math-strategies-addition-1st",
+ "understand": {
+  "many": "one sum can be worked out in several ways, and all give the same answer",
+  "fit": "the numbers can make one way shorter than another",
+  "known": "a sum you know can help with one you do not know",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "two": {
+   "claim": "explain",
+   "does": "works out one sum in two ways"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells a way so clearly that someone else can follow it"
+  },
+  "help": {
+   "claim": "transfer",
+   "does": "finds a known sum that helps with a new one"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "lay it out with blocks: name the first pile, then touch only the others while counting on"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "put out both piles, move a finger round all of them: how many in all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "another-way-to-get-there",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 7,
+      "b": 6,
+      "t": 13,
+      "w1": "6 and 6 is 12, one more",
+      "w2": "7 and 3 is 10, three more"
+     },
+     {
+      "a": 9,
+      "b": 3,
+      "t": 12,
+      "w1": "from 9: 10, 11, 12",
+      "w2": "9 and 1 is 10, two more"
+     },
+     {
+      "a": 8,
+      "b": 7,
+      "t": 15,
+      "w1": "7 and 7 is 14, one more",
+      "w2": "8 and 2 is 10, five more"
+     },
+     {
+      "a": 5,
+      "b": 7,
+      "t": 12,
+      "w1": "5 and 5 is 10, two more",
+      "w2": "7 and 3 is 10, two more"
+     },
+     {
+      "a": 9,
+      "b": 8,
+      "t": 17,
+      "w1": "8 and 8 is 16, one more",
+      "w2": "9 and 1 is 10, seven more"
+     }
+    ]
+   },
+   "materials": "none | blocks or paper if wanted",
+   "setup": "any quiet moment",
+   "ask": "say: {a} and {b} | ask: how many? how did you do it? | say child's way back in your own words: is that what you did? | then: could someone else do it in another way? | if child has no other way, show one: {w1}; or {w2} | ask: did it come to the same? | answer: {t}",
+   "watch": [
+    {
+     "see": "finds a second way, tells both",
+     "means": "may see that many roads lead to one answer",
+     "next": "ask: which one do you like for these numbers?"
+    },
+    {
+     "see": "says: I just know it",
+     "means": "may know it by heart | right",
+     "next": "ask: how would you show it to someone who does not know?"
+    },
+    {
+     "see": "has one way only",
+     "means": "one way is enough to be right",
+     "next": "show one of the others with blocks; say: this is my way"
+    },
+    {
+     "see": "gets two different answers",
+     "means": "one of the two ways has a slip",
+     "next": "lay it out with blocks, go through both ways slowly"
+    },
+    {
+     "see": "counts all from one",
+     "means": "right | a sure way",
+     "next": "do your way next to it, and compare the ends"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "i-do-just-what-you-say",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 9,
+      "b": 6,
+      "t": 15
+     },
+     {
+      "a": 8,
+      "b": 5,
+      "t": 13
+     },
+     {
+      "a": 7,
+      "b": 8,
+      "t": 15
+     },
+     {
+      "a": 6,
+      "b": 5,
+      "t": 11
+     },
+     {
+      "a": 9,
+      "b": 4,
+      "t": 13
+     }
+    ]
+   },
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards",
+   "setup": "piles of {a} and {b} in front of you, not of child | child only talks",
+   "ask": "say: I forgot how to add. Tell me what to do, but do not tell me the answer | do just what child says, no more; stop when child stops | ask at the end: so how many is it? did I do what you meant? | answer: {t}; any way that gets there is right",
+   "watch": [
+    {
+     "see": "gives steps that you can follow",
+     "means": "may be able to look at its own way from outside",
+     "next": "next time without blocks: tell me what to think"
+    },
+    {
+     "see": "says: count them",
+     "means": "a good start and a right way",
+     "next": "start with the pile of {b} and stop there: what now?"
+    },
+    {
+     "see": "says the answer",
+     "means": "may have the answer and not the way",
+     "next": "say: how would I find it if you were not here?"
+    },
+    {
+     "see": "takes the blocks and shows you",
+     "means": "showing is telling too",
+     "next": "do it after child, and say aloud what was done"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "sums-i-know-help-the-others",
+   "can": "help",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "5 + 5, 5 + 6, 10 + 4, 9 + 4",
+      "ex": "5 and 5 helps with 5 and 6: one more"
+     },
+     {
+      "list": "7 + 7, 7 + 8, 10 + 6, 9 + 6",
+      "ex": "10 and 6 helps with 9 and 6: one less"
+     },
+     {
+      "list": "6 + 6, 6 + 7, 10 + 3, 9 + 3",
+      "ex": "6 and 6 helps with 6 and 7: one more"
+     },
+     {
+      "list": "8 + 8, 8 + 9, 10 + 5, 9 + 5",
+      "ex": "10 and 5 helps with 9 and 5: one less"
+     }
+    ]
+   },
+   "materials": "four slips of paper | pencil | 18 large blocks, or other large things that are all alike, such as spoons or playing cards, if child wants them",
+   "setup": "write one sum on each slip: {list} | read them out",
+   "ask": "say: make two piles: sums that you just know, and sums that you have to work out | then child picks one to work out | ask: is there one in the other pile that could help? how? | all in one pile is fine too: ask which two slips belong together | one pair that helps: {ex}; others are possible",
+   "watch": [
+    {
+     "see": "puts two slips together, tells what changes",
+     "means": "may use a known sum to find a new one",
+     "next": "child writes a new slip that belongs to one of them"
+    },
+    {
+     "see": "works each one out alone",
+     "means": "right | does not need the help yet",
+     "next": "lay two slips side by side: what is the same, what is different?"
+    },
+    {
+     "see": "says that it knows them all",
+     "means": "may be so",
+     "next": "ask which two belong together, and why"
+    },
+    {
+     "see": "knows none of them yet",
+     "means": "the sums may be new",
+     "next": "work out one with blocks, then change one block and ask again"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil: sitting down"
+  },
+  {
+   "id": "mixed-sums-any-way",
+   "can": "help",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "double",
+     "near",
+     "cross"
+    ],
+    "max": 20
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "learning each way for the first time": "making-10-addition-strategy, near-doubles-facts-within-20, addition-strategies-counting-on",
+  "one best way for each sum": "there is none; it depends on what the child knows",
+  "a timer": "speed does not show how the child thinks",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

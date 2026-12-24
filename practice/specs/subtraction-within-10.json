@@ -1,0 +1,411 @@
+{
+ "topic": "subtraction-within-10",
+ "understand": {
+  "three": "the same subtraction answers three questions: how many are left, how many more, how many in the other part",
+  "order": "the number you start with comes first; the number that goes comes after the minus sign",
+  "ways": "when few go, counting back is short; when many go, counting up from them is short; counting what is left is right too",
+  "undo": "putting back what went brings the first number again"
+ },
+ "can": {
+  "hidden": {
+   "claim": "recognize",
+   "does": "tells how many are left under a cover"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "finds how many more by pairing"
+  },
+  "signs": {
+   "claim": "recognize",
+   "does": "picks the written subtraction that tells what happened"
+  },
+  "inside": {
+   "claim": "explain",
+   "does": "works out what stays in a shut box and tells how"
+  },
+  "stories": {
+   "claim": "explain",
+   "does": "sees one subtraction in three kinds of story"
+  },
+  "written": {
+   "claim": "produce",
+   "does": "finds the answer to a written subtraction"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the answer",
+   "suggests": "may have counted the first number as one step back, or lost one",
+   "next": "put up fingers for the first number, fold them one at a time"
+  },
+  "shows-the-start": {
+   "looks": "picks as many as were there at first",
+   "suggests": "may not have followed the ones that came out",
+   "next": "lift, cover again, take out just one: who is still in there?"
+  },
+  "shows-what-moved": {
+   "looks": "picks as many as came out",
+   "suggests": "may show the ones that can be seen",
+   "next": "say: those are out here; how many are still under there?"
+  },
+  "other-way-round": {
+   "looks": "picks a number bigger than the first one",
+   "suggests": "may have added",
+   "next": "act it out: some go away; can there be more now?"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "may tell what went, or what there was",
+   "next": "ask: who went? who is still here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "some-come-out",
+   "can": "hidden",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "underCover",
+   "params": {
+    "kinds": [
+     "leave"
+    ],
+    "max": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "no-spoon-for-this-cup",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 7,
+      "b": 5,
+      "r": 2
+     },
+     {
+      "a": 8,
+      "b": 5,
+      "r": 3
+     },
+     {
+      "a": 9,
+      "b": 5,
+      "r": 4
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "r": 4
+     },
+     {
+      "a": 10,
+      "b": 7,
+      "r": 3
+     },
+     {
+      "a": 9,
+      "b": 7,
+      "r": 2
+     }
+    ]
+   },
+   "materials": "{a} plastic or paper cups | {b} spoons",
+   "setup": "cups in a loose bunch | spoons in a pile next to them | child counts the cups and the spoons",
+   "ask": "say: every cup wants one spoon | ask for a bet: how many cups will get no spoon? | child lays one spoon in front of each cup, not in it: a light cup tips over; then looks | ask: so how many more cups than spoons are there? | answer: {r}, both times",
+   "watch": [
+    {
+     "see": "gives out the spoons, counts the cups without one",
+     "means": "may see: how many more, as what is left over after pairing",
+     "next": "next round ask for the number before the spoons go out"
+    },
+    {
+     "see": "works it out before giving out spoons",
+     "means": "may use the two numbers",
+     "next": "ask: how did you do it?"
+    },
+    {
+     "see": "says {a} to: how many more",
+     "means": "may hear: more, as: which has the most",
+     "next": "say: how many cups got no spoon? that is how many more"
+    },
+    {
+     "see": "says {b}",
+     "means": "may count the pairs, or the spoons",
+     "next": "push the pairs aside: these are happy; who is left?"
+    },
+    {
+     "see": "wants more spoons so that all have one",
+     "means": "a kind answer, and useful",
+     "next": "ask: how many do we have to fetch?"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | throw away cracked cups"
+  },
+  {
+   "id": "which-paper-tells-it",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 7,
+      "k": 2,
+      "r": 5
+     },
+     {
+      "n": 8,
+      "k": 3,
+      "r": 5
+     },
+     {
+      "n": 6,
+      "k": 2,
+      "r": 4
+     },
+     {
+      "n": 9,
+      "k": 4,
+      "r": 5
+     },
+     {
+      "n": 10,
+      "k": 3,
+      "r": 7
+     },
+     {
+      "n": 9,
+      "k": 2,
+      "r": 7
+     }
+    ]
+   },
+   "materials": "{n} large blocks | a basket | three slips of paper, crayon",
+   "setup": "write on the slips: {n} − {k}; {k} − {n}; {n} + {k} | a line under a 6 or a 9 shows which way up | read each aloud once, call the sign: take away, and: plus | lay them down in any order | child counts the {n} blocks",
+   "ask": "say: watch what I do, I will not say a word | put {k} blocks in the basket | ask: which paper tells what I did? how do you know? | then: how many are still on the table? | answer: {n} − {k}; {r} are left | then child does something with the blocks, and you pick or write the paper",
+   "watch": [
+    {
+     "see": "picks {n} − {k}, shows what each number counts",
+     "means": "may know what the sign and the order tell",
+     "next": "ask: if I put them back, what would the paper say? | answer: {r} + {k}, or {k} + {r}; none of the three papers says it, write a new one"
+    },
+    {
+     "see": "picks {k} − {n}",
+     "means": "knows that some went | may not know yet that the first number is the one you start with",
+     "next": "ask: how many were there before I did anything? find the paper that begins with that"
+    },
+    {
+     "see": "picks {n} + {k}",
+     "means": "may mix up the two signs",
+     "next": "say: this sign brings them in, this one takes them away; do both with your hands"
+    },
+    {
+     "see": "points without a reason",
+     "means": "one of three can be luck",
+     "next": "play again, and ask what the first number counts"
+    },
+    {
+     "see": "says {k} for how many are left",
+     "means": "may count those in the basket",
+     "next": "point to the table: who is still here?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "still-in-the-box",
+   "can": "inside",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 9,
+      "k": 2,
+      "r": 7,
+      "way": "count back from 9: 8, 7"
+     },
+     {
+      "n": 9,
+      "k": 7,
+      "r": 2,
+      "way": "count up from 7: 8, 9, that is 2 more"
+     },
+     {
+      "n": 8,
+      "k": 6,
+      "r": 2,
+      "way": "count up from 6: 7, 8, that is 2 more"
+     },
+     {
+      "n": 10,
+      "k": 8,
+      "r": 2,
+      "way": "count up from 8: 9, 10, that is 2 more"
+     },
+     {
+      "n": 8,
+      "k": 3,
+      "r": 5,
+      "way": "count back from 8: 7, 6, 5"
+     },
+     {
+      "n": 10,
+      "k": 7,
+      "r": 3,
+      "way": "count up from 7: 8, 9, 10, that is 3 more"
+     }
+    ]
+   },
+   "materials": "{n} large blocks | a box with a lid",
+   "setup": "child counts the {n} blocks into the box | lid on",
+   "ask": "you take out {k}, one at a time, and lay them where child can see | lid on again at once, no peeking | ask: how many are still in the box? how did you find out? | then open and count | answer: {r}; one short way: {way}",
+   "watch": [
+    {
+     "see": "counts back, or counts up, and says {r}",
+     "means": "both are right ways",
+     "next": "ask: would the other way be shorter or longer here?"
+    },
+    {
+     "see": "uses fingers or draws",
+     "means": "a good way to see what is hidden",
+     "next": "ask: which fingers are the ones in the box?"
+    },
+    {
+     "see": "says {k}",
+     "means": "may tell what is outside",
+     "next": "knock on the lid: and in here?"
+    },
+    {
+     "see": "is one off",
+     "means": "may have counted the first number as a step, or lost one",
+     "next": "say the first number with a nod, then a finger for each step after it"
+    },
+    {
+     "see": "knows it at once",
+     "means": "may know the two parts of {n}",
+     "next": "ask: how many would be in there if one more came out?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | no fingers under the lid"
+  },
+  {
+   "id": "three-bird-stories",
+   "can": "stories",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 7,
+      "k": 3,
+      "r": 4
+     },
+     {
+      "n": 8,
+      "k": 3,
+      "r": 5
+     },
+     {
+      "n": 9,
+      "k": 4,
+      "r": 5
+     },
+     {
+      "n": 6,
+      "k": 2,
+      "r": 4
+     },
+     {
+      "n": 10,
+      "k": 4,
+      "r": 6
+     },
+     {
+      "n": 7,
+      "k": 2,
+      "r": 5
+     }
+    ]
+   },
+   "materials": "{n} large blocks as birds | {k} spoons as worms",
+   "setup": "one story at a time | blocks and spoons back in the pile after each",
+   "ask": "story one: {n} birds sit on a wall, {k} fly off; how many are on the wall? | story two: {n} birds, {k} worms, each bird wants one; how many birds get none? | story three: {n} birds, {k} are in the tree and the others on the grass; how many are on the grass? | child shows each with the things | after all three ask: what was the same? what was different? | answer: {r} each time; {n} − {k} tells all three",
+   "watch": [
+    {
+     "see": "sees that the numbers are the same each time, tells what is different",
+     "means": "may see one subtraction in three stories",
+     "next": "ask child for one more story with {n} and {k}"
+    },
+    {
+     "see": "says {r} for the second and third at once",
+     "means": "may see that it is the same again, or just repeat the last answer",
+     "next": "ask: show me who the {r} are in this story"
+    },
+    {
+     "see": "says that story two or three is not taking away",
+     "means": "true: nobody leaves",
+     "next": "say: right; and still the same numbers fit; look at what is left over"
+    },
+    {
+     "see": "adds in story two or three",
+     "means": "may have no picture of it yet",
+     "next": "lay it out: a spoon to each bird, or two places for the birds"
+    },
+    {
+     "see": "has had enough after one story",
+     "means": "three stories are a lot",
+     "next": "one a day is fine"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow"
+  },
+  {
+   "id": "take-away-to-ten",
+   "can": "written",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "take"
+    ],
+    "min": 5,
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "none left, or none taken": "understanding-zero",
+  "bowling, birds on the fingers, giving back": "separating-sets-pre-subtraction",
+  "taking away inside five": "separating-small-groups",
+  "all four sums from three numbers": "fact-families",
+  "reading how many more from a chart": "picture-graph-simple",
+  "starting with 8 and taking 4, 10 and 5": "what went and what stays are the same number, so a mix-up would not show"
+ }
+}

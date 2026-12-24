@@ -1,0 +1,71 @@
+{
+ "title": "Subtracting within 10",
+ "intro": "Your child is learning that one subtraction can tell how many are left, how many more, or how many are in the other part. The number you start with comes first, and the number that goes comes after the minus sign.",
+ "errors": {
+  "one-off": {"means": "Your child may have counted the first number as one step back, or lost one.", "next": "Put up fingers for the first number and fold them one at a time."},
+  "shows-the-start": {"means": "Your child may not have followed the ones that came out.", "next": "Lift the cover, cover them again, take out just one and ask, \"Who is still in there?\""},
+  "shows-what-moved": {"means": "Your child may be showing the ones that can be seen.", "next": "Say, \"Those are out here. How many are still under there?\""},
+  "other-way-round": {"means": "Your child may have added.", "next": "Act it out: some go away. Ask, \"Can there be more now?\""},
+  "repeats-a-number": {"means": "Your child may be telling what went, or what there was.", "next": "Ask, \"Who went? Who is still here?\""}
+ },
+ "tasks": {
+  "some-come-out": {"title": "Some come out", "about": "This checks whether your child can tell how many are left under a cover."},
+  "no-spoon-for-this-cup": {"title": "A spoon for each cup",
+   "materials": "{a} plastic or paper cups and {b} spoons.",
+   "setup": "Set the cups in a loose bunch with the spoons in a pile next to them. Have your child count both.",
+   "say": "\"Every cup wants one spoon.\" Ask for a bet: \"How many cups will get no spoon?\" Your child lays one spoon in front of each cup and then looks. The spoon goes in front, not inside, because a light cup tips over. Then ask, \"So how many more cups than spoons are there?\" The answer is {r}, both times.",
+   "watch": [
+    {"see": "Gives out the spoons and counts the cups without one.", "means": "Your child may see \"how many more\" as what is left over after pairing.", "next": "Next round ask for the number before the spoons go out."},
+    {"see": "Works it out before giving out spoons.", "means": "Your child may be using the two numbers.", "next": "Ask, \"How did you do it?\""},
+    {"see": "Says {a} when asked how many more.", "means": "Your child may hear \"more\" as \"which has the most\".", "next": "Ask, \"How many cups got no spoon?\" Tell your child that is how many more."},
+    {"see": "Says {b}.", "means": "Your child may be counting the pairs, or the spoons.", "next": "Push the pairs aside, say, \"These are happy,\" and ask, \"Who is left?\""},
+    {"see": "Wants more spoons so that every cup has one.", "means": "It is a kind answer, and useful.", "next": "Ask, \"How many do we have to fetch?\""}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. Throw away cracked cups."},
+  "which-paper-tells-it": {"title": "Which paper tells it",
+   "materials": "{n} large blocks, a basket, three slips of paper and a crayon.",
+   "setup": "Write {n} − {k} on one slip, {k} − {n} on another and {n} + {k} on the third. Draw a line under a 6 or a 9 to show which way up it goes. Read each aloud once, calling the signs \"take away\" and \"plus\". Lay them down in any order and have your child count the {n} blocks.",
+   "say": "\"Watch what I do. I will not say a word.\" Put {k} blocks in the basket. Ask, \"Which paper tells what I did? How do you know?\" Then ask, \"How many are still on the table?\" The answer is {n} − {k}, and {r} are left. Then your child does something with the blocks, and you pick or write the paper.",
+   "watch": [
+    {"see": "Picks {n} − {k} and shows what each number counts.", "means": "Your child may know what the sign and the order tell.", "next": "Ask, \"If I put them back, what would the paper say?\" The answer is {r} + {k}, or {k} + {r}. None of the three papers says it, so write a new one."},
+    {"see": "Picks {k} − {n}.", "means": "Your child knows that some went. Your child may not know yet that the first number is the one you start with.", "next": "Ask, \"How many were there before I did anything? Find the paper that begins with that.\""},
+    {"see": "Picks {n} + {k}.", "means": "Your child may mix up the two signs.", "next": "Say, \"This sign brings them in. This one takes them away.\" Do both with your hands."},
+    {"see": "Points without giving a reason.", "means": "With three papers, one can be right by luck.", "next": "Play again, and ask what the first number counts."},
+    {"see": "Says {k} for how many are left.", "means": "Your child may be counting the ones in the basket.", "next": "Point to the table and ask, \"Who is still here?\""}
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "still-in-the-box": {"title": "Still in the box",
+   "materials": "{n} large blocks and a box with a lid.",
+   "setup": "Have your child count the {n} blocks into the box. Put the lid on.",
+   "say": "Take out {k}, one at a time, and lay them where your child can see. Put the lid on again at once, with no peeking. Ask, \"How many are still in the box? How did you find out?\" Then open and count. The answer is {r}. One short way is to {way}.",
+   "watch": [
+    {"see": "Counts back, or counts up, and says {r}.", "means": "Both are right ways.", "next": "Ask, \"Would the other way be shorter or longer here?\""},
+    {"see": "Uses fingers or draws.", "means": "It is a good way to see what is hidden.", "next": "Ask, \"Which fingers are the ones in the box?\""},
+    {"see": "Says {k}.", "means": "Your child may be telling what is outside.", "next": "Knock on the lid and ask, \"And in here?\""},
+    {"see": "Is one off.", "means": "Your child may have counted the first number as a step, or lost one.", "next": "Say the first number with a nod, then put up a finger for each step after it."},
+    {"see": "Knows it at once.", "means": "Your child may know the two parts of {n}.", "next": "Ask, \"How many would be in there if one more came out?\""}
+   ],
+   "safety": "Use large blocks, too big to swallow. Keep fingers out from under the lid.",
+   "values": {
+    "count back from 9: 8, 7": "count back from 9, saying 8, 7",
+    "count up from 7: 8, 9, that is 2 more": "count up from 7, saying 8, 9, which is 2 more",
+    "count up from 6: 7, 8, that is 2 more": "count up from 6, saying 7, 8, which is 2 more",
+    "count up from 8: 9, 10, that is 2 more": "count up from 8, saying 9, 10, which is 2 more",
+    "count back from 8: 7, 6, 5": "count back from 8, saying 7, 6, 5",
+    "count up from 7: 8, 9, 10, that is 3 more": "count up from 7, saying 8, 9, 10, which is 3 more"
+   }},
+  "three-bird-stories": {"title": "Three bird stories",
+   "materials": "{n} large blocks for birds and {k} spoons for worms.",
+   "setup": "Tell one story at a time. After each, put the blocks and spoons back in the pile.",
+   "say": "Story one: \"{n} birds sit on a wall. {k} fly off. How many are on the wall?\" Story two: \"There are {n} birds and {k} worms. Each bird wants one. How many birds get none?\" Story three: \"There are {n} birds. {k} are in the tree and the others are on the grass. How many are on the grass?\" Your child shows each story with the things. After all three ask, \"What was the same? What was different?\" The answer is {r} each time, and {n} − {k} tells all three.",
+   "watch": [
+    {"see": "Sees that the numbers are the same each time and tells what is different.", "means": "Your child may see one subtraction in three stories.", "next": "Ask your child for one more story with {n} and {k}."},
+    {"see": "Says {r} for the second and third stories at once.", "means": "Your child may see that it is the same again, or may be repeating the last answer.", "next": "Say, \"Show me who the {r} are in this story.\""},
+    {"see": "Says that story two or three is not taking away.", "means": "That is true. Nobody leaves.", "next": "Say, \"Right, and the same numbers still fit.\" Look together at what is left over."},
+    {"see": "Adds in story two or three.", "means": "Your child may have no picture of the story yet.", "next": "Lay it out, with a spoon to each bird, or two places for the birds."},
+    {"see": "Has had enough after one story.", "means": "Three stories are a lot.", "next": "One story a day is fine."}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow."},
+  "take-away-to-ten": {"title": "Take away sums", "about": "This checks whether your child can find the answer to a written subtraction."}
+ }
+}

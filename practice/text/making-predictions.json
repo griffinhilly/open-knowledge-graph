@@ -1,0 +1,148 @@
+{
+ "title": "Making predictions",
+ "intro": "Your child is learning to say what may happen next in a story and which clues make them think so, then to keep, change or drop the idea as new clues come.",
+ "errors": {
+  "could-happen-is-enough": {
+   "means": "Your child may think anything possible is a good prediction.",
+   "next": "Ask, \"Which words made you think so?\""
+  },
+  "not-checked-against-the-text": {
+   "means": "Your child may be holding on to an idea without checking it.",
+   "next": "Read the text once more and look for a word that says no."
+  },
+  "wrong-is-failing": {
+   "means": "Your child may think predicting is about being right.",
+   "next": "Ask, \"What clues did the reader have at that moment?\""
+  },
+  "drops-a-good-one": {
+   "means": "Your child may think a prediction must always be changed.",
+   "next": "Ask, \"Do the new words speak for it or against it?\""
+  },
+  "picks-a-detail": {
+   "means": "Your child may choose what is easy to remember.",
+   "next": "Ask, \"How does that make it more likely?\""
+  }
+ },
+ "tasks": {
+  "what-may-come-next": {
+   "title": "What may come next",
+   "about": "Your child picks the prediction that has clues, and decides what to do when new clues come."
+  },
+  "stop-twice": {
+   "title": "Stop twice",
+   "materials": "Paper and a pencil.",
+   "setup": "Read aloud in three parts, or write each on its own sheet. Part 1: {p1} Part 2: {p2} Part 3: {p3}",
+   "say": "After part 1 ask, \"What may happen next? Which words make you think so?\" After part 2 ask, \"Do you keep your idea, change it or drop it? Why?\" After part 3 ask, \"Which clue mattered? Did you miss one?\" For you: {turn}. Say, \"A wrong prediction with good clues is a good prediction.\"",
+   "watch": [
+    {
+     "see": "Names a clue, and changes the idea when a new one comes.",
+     "means": "Your child may be checking their own ideas against the text.",
+     "next": "Stop at two places in a real book."
+    },
+    {
+     "see": "Has an idea without a clue.",
+     "means": "Your child may be thinking of what would be fun.",
+     "next": "Say, \"That could be a story too. What in this one points there?\""
+    },
+    {
+     "see": "Keeps the first idea though the text speaks against it.",
+     "means": "It is hard to let go of an idea.",
+     "next": "Read the new part again and ask what it says about the idea."
+    },
+    {
+     "see": "Is upset at being wrong, or says \"I knew it.\"",
+     "means": "Your child may think it is a test.",
+     "next": "Tell what you predicted wrongly, and laugh about the writer's trick."
+    },
+    {
+     "see": "Says \"I do not know.\"",
+     "means": "There may be too little to go on yet, which is a fair answer after part 1.",
+     "next": "Ask, \"What would you not expect?\""
+    }
+   ]
+  },
+  "two-guesses": {
+   "title": "Two guesses",
+   "materials": "You need no materials.",
+   "setup": "Read or tell: {text}",
+   "say": "Say, \"One reader thinks: {g1}. Another thinks: {g2}.\" Ask, \"Who has the better clues? What are they?\" One view: {best}. Then ask, \"What could the next sentence say that would change your mind?\"",
+   "watch": [
+    {
+     "see": "Weighs the clues for both.",
+     "means": "Your child may see that some predictions have better reasons.",
+     "next": "Have your child write a story start with two good predictions."
+    },
+    {
+     "see": "Chooses the one that would be more fun.",
+     "means": "That is a wish, and a good way to make a story.",
+     "next": "Ask, \"Which one do the words point to?\""
+    },
+    {
+     "see": "Picks one without a reason.",
+     "means": "Your child may have a feeling and no words for it yet.",
+     "next": "Ask, \"Which words gave you the feeling?\""
+    },
+    {
+     "see": "Says it depends.",
+     "means": "That is often the best answer.",
+     "next": "Ask, \"On what?\""
+    }
+   ]
+  },
+  "check-back": {
+   "title": "Check back",
+   "materials": "You need {text}, plus paper and a pencil.",
+   "setup": "Look at the title and the start together. For a page about real things, predict what it will tell.",
+   "say": "Ask, \"Write two predictions, each with because.\" Go on for some pages or minutes. Ask your child to mark each one: it happened, it did not, or it may still happen. Then write one new one. At the end ask, \"Which clue did the writer give you early? Which surprise was fair? How can you check?\" Go back and find the clue.",
+   "watch": [
+    {
+     "see": "Goes back and finds the clue.",
+     "means": "Your child may see how writers prepare what happens.",
+     "next": "Ask, \"Where would you have put a clue?\""
+    },
+    {
+     "see": "Writes only what is sure to happen.",
+     "means": "That is safe, and it gives little to look for.",
+     "next": "Ask for one that is a bit braver, with a reason."
+    },
+    {
+     "see": "Forgets the paper because it is exciting.",
+     "means": "The story has won, which is good.",
+     "next": "Talk about it afterwards."
+    },
+    {
+     "see": "Predicts from the picture on the front.",
+     "means": "A picture is a clue too, though it can mislead.",
+     "next": "Look for one more clue in the words."
+    }
+   ],
+   "safety": "For a film, an adult chooses it with your child."
+  }
+ },
+ "lines": {
+  "next.lake": "What will Ivy most likely do? Tap one. Then tap the check mark.",
+  "next.lake.why": "Goggles, a towel and a lake point to a swim. A hot day speaks against ice.",
+  "next.milk": "What will most likely happen next? Tap one. Then tap the check mark.",
+  "next.milk.why": "The foam is at the rim and nobody is watching.",
+  "next.fox": "What will most likely happen next? Tap one. Then tap the check mark.",
+  "next.fox.why": "The writer shows you that the dog has seen the fox.",
+  "next.secret": "What will Kim most likely do? Tap one. Then tap the check mark.",
+  "next.secret.why": "What a person always does is a clue to what they will do.",
+  "next.bridge": "What will most likely happen next? Tap one. Then tap the check mark.",
+  "next.bridge.why": "The bridge is closed and the car has turned around.",
+  "next.cat": "What will the cat most likely do? Tap one. Then tap the check mark.",
+  "next.cat.why": "The cat always waits until Nour comes, and tonight Nour comes late.",
+  "next.nothing": "What does the text tell you about what comes next? Tap one. Then tap the check mark.",
+  "next.nothing.why": "Many things could happen, but no word points to one of them. Read on.",
+  "next.drop": "What should Mia do with her prediction? Tap one. Then tap the check mark.",
+  "next.drop.why": "The dog was not there. A new clue is a good reason to try another idea.",
+  "next.keep": "What should Raj do with his prediction? Tap one. Then tap the check mark.",
+  "next.keep.why": "The clouds and the packing both speak for rain.",
+  "next.storm": "Was it a good prediction? Tap one. Then tap the check mark.",
+  "next.storm.why": "The clues pointed to rain. The writer chose a surprise.",
+  "next.leash": "Which clue tells you best that Ben will walk the dog? Tap one. Then tap the check mark.",
+  "next.leash.why": "He takes the leash to walk the dog. The color and the hook do not tell you that.",
+  "next.shop": "Which clue tells you best that Mrs. Bell will leave soon? Tap one. Then tap the check mark.",
+  "next.shop.why": "People look for their keys when they are about to lock up and go."
+ }
+}

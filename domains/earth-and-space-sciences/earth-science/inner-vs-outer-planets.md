@@ -24,45 +24,59 @@ status: validated
 # Inner vs. Outer Planets
 
 ## Core Idea
-The eight planets in our solar system fall into two distinct groups. The four inner planets (Mercury, Venus, Earth, Mars) are small, rocky, dense, and have few or no moons — they are called terrestrial (Earth-like) planets. The four outer planets (Jupiter, Saturn, Uranus, Neptune) are much larger, made mostly of gas and ice, less dense, have many moons and ring systems, and are called gas giants (or ice giants for Uranus and Neptune). The asteroid belt between Mars and Jupiter roughly marks the boundary between these two groups. This division is not random — it reflects the conditions in the early solar system where these planets formed.
+The eight planets come in two families. Mercury, Venus, Earth and Mars are small, made of rock and metal, with hard ground and few or no moons. Jupiter, Saturn, Uranus and Neptune are giants without ground, with many moons and rings. Jupiter and Saturn are **gas giants**. Uranus and Neptune are **ice giants**. Between the families lie most asteroids. The reason for the two families is how warm it was where each planet formed.
 
 ## How It's Best Learned
-Create a scale model of the solar system using everyday objects — a basketball for Jupiter, a marble for Earth — to make the size differences visceral. Compare data tables: inner planets' diameters (thousands of km), masses, densities, and number of moons versus outer planets'. The contrast is dramatic. Discuss why the inner planets are rocky and the outer planets are gassy by explaining the temperature gradient in the early solar system — close to the Sun, only rock and metal could survive; far out, lighter materials like ice and gas could accumulate.
+1. Write the numbers of the eight planets on cards without names: width, length of the year, ground or none, moons. Sort them into two piles. What is your rule?
+2. Say why. Near the hot young sun only rock and metal stayed solid. Far out there was ice too, so planets grew big and held gas.
+3. Invent a planet near a star and one far from it.
+
+Numbers for the cards: Mercury 4,900 kilometers wide, 88 days; Venus 12,100, 225 days; Earth 12,800, 365 days; Mars 6,800, 687 days; Jupiter 140,000, 12 years; Saturn 120,000, 29 years; Uranus 51,000, 84 years; Neptune 50,000, 165 years.
+
+Stuck? Ask: is there ground to stand on?
+
+The number of moons grows as better telescopes find more, so look it up on a NASA page with a grown-up.
 
 ## Common Misconceptions
 - The outer planets are solid like Earth, just bigger. Jupiter and Saturn are mostly hydrogen and helium gas with no solid surface — you could not stand on them.
-- Pluto is the ninth planet. Pluto was reclassified as a dwarf planet in 2006 because it does not meet all three criteria for planethood (it has not cleared its orbital neighborhood).
+- Pluto is the ninth planet. Since 2006 it is called a dwarf planet: it is round and goes round the sun, but it shares its path with many other icy bodies.
 - The asteroid belt is a dense field of rocks. It is actually mostly empty space — spacecraft routinely fly through it without hitting anything.
 
 ## Questions
 
 ```yaml
-- question: "What is the main difference between the inner and outer planets?"
+- question: "What is the main difference between the inner and the outer planets?"
   type: multiple-choice
   options:
-    - "Inner planets are older; outer planets are younger"
-    - "Inner planets are small and rocky; outer planets are large and made mostly of gas and ice"
-    - "Inner planets are colder; outer planets are warmer"
-    - "Inner planets have more moons than outer planets"
+    - "The inner ones are old, the outer ones quite new"
+    - "The inner ones are small and rocky, the outer ones giants"
+    - "The inner ones are icy cold, the outer ones hot"
+    - "The inner ones have many moons, the outer ones few"
   answer: 1
-  explanation: "The inner planets (Mercury, Venus, Earth, Mars) are small, dense, and composed of rock and metal. The outer planets (Jupiter, Saturn, Uranus, Neptune) are much larger, less dense, and composed primarily of hydrogen, helium, and ices. Jupiter alone has more mass than all the other planets combined. The outer planets also have far more moons and ring systems."
+  explanation: "Mercury, Venus, Earth and Mars are small and have hard ground. Jupiter, Saturn, Uranus and Neptune are giants of gas and ices with rings and many moons. Jupiter alone weighs more than all the others together."
 
 - question: "Why are the inner planets rocky while the outer planets are gassy?"
   type: short-answer
-  answer: "In the early solar system, the area close to the young Sun was too hot for lightweight materials like ice and gas to condense — only rock and metal could survive, forming the inner planets. Farther from the Sun, temperatures were low enough for ices to form, creating larger cores that could attract and hold onto huge amounts of hydrogen and helium gas, building the gas giants."
-  explanation: "The boundary where ice could first form is called the frost line (or snow line). It corresponds roughly to the current position of the asteroid belt. Inside the frost line, only rocky materials condensed from the solar nebula. Outside it, ices added significantly to the building material available, allowing much larger planets to form."
+  answer: "Near the hot young sun only rock and metal stayed solid, and there was little of it, so small rocky planets formed. Far out it was cold enough for ice, so there was much more to build with. Big lumps grew there, pulled in gas and became giants."
+  explanation: "The border where ice begins lay about where the asteroids are today, between Mars and Jupiter."
 
 - question: "Saturn would float in water because its density is less than water's density."
   type: true-false
   answer: true
-  explanation: "Saturn's average density is about 0.69 g/cm³, while water is 1.0 g/cm³. If you could find a bathtub large enough, Saturn would indeed float. This remarkably low density is because Saturn is composed mainly of hydrogen and helium gas, which are much less dense than the rock and metal that make up Earth and the other terrestrial planets."
+  explanation: "A piece of Saturn as big as a 1 liter bottle would weigh about 690 grams on average, and the water 1,000. Saturn is mostly hydrogen and helium, the lightest gases. No real tub is big enough."
 ```
 
 ## Explainer
-Our solar system has eight planets, and they split neatly into two families that could hardly be more different. Understanding why tells you a lot about how the solar system formed.
+Eight planets go round the sun, and they come in two families.
 
-The **inner planets** — Mercury, Venus, Earth, and Mars — are small, rocky worlds. They have solid surfaces you could (in theory) walk on. They are dense because they are made of rock and metal: iron cores surrounded by rocky mantles and crusts. Mercury is barely larger than Earth's Moon. Mars is about half Earth's diameter. Venus is almost Earth's twin in size but radically different in conditions (surface temperature hot enough to melt lead, atmosphere of crushing CO2). These four planets orbit relatively close to the Sun and are called **terrestrial planets** because they resemble Earth.
+The **inner planets** are Mercury, Venus, Earth and Mars. They are small, made of rock and metal, and have hard ground. Their years are short: Mercury's is 88 days. They have three moons in all, one for Earth and two for Mars, and no rings. Venus is the hottest, since its thick air holds the warmth.
 
-The **outer planets** — Jupiter, Saturn, Uranus, and Neptune — are an entirely different class. Jupiter, the largest, has a diameter 11 times Earth's and a mass more than 300 times greater. Saturn is famous for its spectacular ring system (though all four outer planets have rings). These planets have no solid surface — they are massive balls of gas (mainly hydrogen and helium) that get denser toward the center. If you sent a spacecraft into Jupiter's atmosphere, it would descend through layers of increasingly compressed gas until conditions became so extreme that gas transitions to liquid, and deeper still, possibly to a solid core. Jupiter and Saturn are called **gas giants**. Uranus and Neptune, made more of water, ammonia, and methane ices, are called **ice giants**. All four outer planets have dozens of moons — Jupiter alone has at least 95 known moons.
+Then comes a wide gap with the asteroids. It is mostly empty space.
 
-Why this dramatic split? The answer lies in the **early solar system**. When the Sun first formed, it was surrounded by a disk of gas and dust — the solar nebula. Close to the hot young Sun, temperatures were too high for lightweight substances like water ice, methane, and ammonia to exist as solids — they were boiled away. Only rock and metal could condense and stick together, limiting the building material available. This is why the inner planets are small and rocky. Beyond a boundary called the **frost line** (roughly where the asteroid belt is today), temperatures were cold enough for ices to form. Ice added enormously to the available building material, allowing larger rocky-icy cores to grow. Once these cores reached a certain mass, their gravity was strong enough to capture and hold vast quantities of hydrogen and helium gas from the nebula, building the gas giants. The inner planets were too small and too close to the Sun to hold onto these light gases.
+The **outer planets** are Jupiter, Saturn, Uranus and Neptune. They are giants. Jupiter is 11 Earths wide and weighs more than all the other planets together. These giants have no ground. A probe sinks into thicker and hotter gas until it is crushed. All four have rings, and Saturn's are the bright ones. They have hundreds of moons, and new ones are found nearly every year. Their years are long: Jupiter's is 12 of ours, Neptune's 165.
+
+Jupiter and Saturn are **gas giants**, mostly hydrogen and helium. Uranus and Neptune are **ice giants**, with much water and other ices. Saturn is lighter than water for its size.
+
+Why two families? The planets formed from a cloud of gas, dust and ice round the young sun. Near the sun it was too hot for ice. Only rock and metal were left, and there was little of it, so those planets stayed small. Far out there was ice too. Big lumps grew there, pulled in gas and became giants.
+
+Pluto fits neither family. It is a dwarf planet.

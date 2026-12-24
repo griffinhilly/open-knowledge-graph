@@ -1,0 +1,507 @@
+{
+ "topic": "intro-to-fractions-4th-grade",
+ "understand": {
+  "unit": "the bottom number names the size of the part, the top number counts the parts",
+  "number": "a fraction is one number with its own place on the number line",
+  "over-one": "a fraction can be 1 or more: 5/4 is five fourths",
+  "share": "3 things shared by 4 give 3/4 each",
+  "whole": "the same fraction of a larger whole is more"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "writes a fraction for a shaded part"
+  },
+  "place": {
+   "claim": "produce",
+   "does": "reads a fraction off a number line from 0 to 2"
+  },
+  "share": {
+   "claim": "recognize",
+   "does": "joins a fair share to its fraction"
+  },
+  "far": {
+   "claim": "produce",
+   "does": "puts fractions below, at and above 1 on a line to 2"
+  },
+  "grow": {
+   "claim": "transfer",
+   "does": "builds the whole when a fraction of it is given"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "judges a claim about fractions and shows why"
+  }
+ },
+ "errors": {
+  "compares-the-two-parts": {
+   "looks": "writes 3/5 for 3 colored parts of 8",
+   "suggests": "may set colored parts against white parts",
+   "next": "count all the parts: that is the bottom number"
+  },
+  "counts-the-white-parts": {
+   "looks": "writes the white parts on top",
+   "suggests": "may not see which parts are meant",
+   "next": "touch the colored ones and count"
+  },
+  "upside-down": {
+   "looks": "writes 8/3 for 3/8",
+   "suggests": "may mix up the two places",
+   "next": "ask: is it more or less than one whole?"
+  },
+  "counts-the-marks": {
+   "looks": "counts the marks on the line, not the steps",
+   "suggests": "may count 0 as one",
+   "next": "hop from mark to mark with a finger, count the hops"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts from 1 back to the dot",
+   "suggests": "may start at the nearer end",
+   "next": "ask: where does the line begin?"
+  },
+  "gives-the-count-only": {
+   "looks": "types a whole number",
+   "suggests": "may count the steps and forget their size",
+   "next": "ask: how large is each step? how many steps make 1?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "turns the fraction over: 4/3 for 3 things shared by 4",
+   "suggests": "may put the larger number at the bottom, or on top, from habit",
+   "next": "ask: does each one get more than one, or less?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a fraction from another story",
+   "suggests": "may be guessing",
+   "next": "draw the things, cut each one for all the people"
+  },
+  "takes-the-whole-line-as-one": {
+   "looks": "counts all the steps from 0 to 2 as the bottom number",
+   "suggests": "may take the whole line for 1",
+   "next": "ask: where is 1? count the steps up to there"
+  },
+  "starts-again-at-the-whole": {
+   "looks": "writes 1/4 for 5/4",
+   "suggests": "may start counting again at 1",
+   "next": "ask: is the dot before 1 or after it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "write-the-fraction",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "shaded",
+   "params": {
+    "parts": [
+     3,
+     10
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-is-the-dot",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracLine",
+   "params": {
+    "parts": [
+     3,
+     8
+    ],
+    "whole": 2
+   },
+   "items": 8
+  },
+  {
+   "id": "fair-shares",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "share",
+    "pairs": [
+     {
+      "q": "3 people share 2 cookies equally",
+      "a": "2/3",
+      "near": [
+       "3/2"
+      ]
+     },
+     {
+      "q": "3 cookies shared equally by 2 people",
+      "a": "3/2",
+      "near": [
+       "2/3"
+      ]
+     },
+     {
+      "q": "3 pies shared equally by 4 people",
+      "a": "3/4",
+      "near": [
+       "4/3"
+      ]
+     },
+     {
+      "q": "3 people share 4 pies equally",
+      "a": "4/3",
+      "near": [
+       "3/4"
+      ]
+     },
+     {
+      "q": "5 people share 2 pizzas equally",
+      "a": "2/5",
+      "near": [
+       "5/2"
+      ]
+     },
+     {
+      "q": "5 pizzas shared equally by 2 people",
+      "a": "5/2",
+      "near": [
+       "2/5"
+      ]
+     },
+     {
+      "q": "3 sandwiches shared equally by 5 people",
+      "a": "3/5",
+      "near": [
+       "5/3"
+      ]
+     },
+     {
+      "q": "3 people share 5 sandwiches equally",
+      "a": "5/3",
+      "near": [
+       "3/5"
+      ]
+     },
+     {
+      "q": "5 people share 4 oranges equally",
+      "a": "4/5",
+      "near": [
+       "5/4"
+      ]
+     },
+     {
+      "q": "5 oranges shared equally by 4 people",
+      "a": "5/4",
+      "near": [
+       "4/5"
+      ]
+     },
+     {
+      "q": "5 bars shared equally by 6 people",
+      "a": "5/6",
+      "near": [
+       "6/5"
+      ]
+     },
+     {
+      "q": "5 people share 6 bars equally",
+      "a": "6/5",
+      "near": [
+       "5/6"
+      ]
+     },
+     {
+      "q": "7 people share 2 cookies equally",
+      "a": "2/7",
+      "near": [
+       "7/2"
+      ]
+     },
+     {
+      "q": "7 cookies shared equally by 2 people",
+      "a": "7/2",
+      "near": [
+       "2/7"
+      ]
+     },
+     {
+      "q": "3 pies shared equally by 7 people",
+      "a": "3/7",
+      "near": [
+       "7/3"
+      ]
+     },
+     {
+      "q": "3 people share 7 pies equally",
+      "a": "7/3",
+      "near": [
+       "3/7"
+      ]
+     },
+     {
+      "q": "8 people share 3 pizzas equally",
+      "a": "3/8",
+      "near": [
+       "8/3"
+      ]
+     },
+     {
+      "q": "8 pizzas shared equally by 3 people",
+      "a": "8/3",
+      "near": [
+       "3/8"
+      ]
+     },
+     {
+      "q": "5 sandwiches shared equally by 8 people",
+      "a": "5/8",
+      "near": [
+       "8/5"
+      ]
+     },
+     {
+      "q": "5 people share 8 sandwiches equally",
+      "a": "8/5",
+      "near": [
+       "5/8"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-line-to-two",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1/4",
+      "b": "5/4",
+      "c": "2/3",
+      "ans": "1/4 at 3 cm, 2/3 at 8 cm and 5/4 at 15 cm",
+      "near": "5/4"
+     },
+     {
+      "a": "1/2",
+      "b": "5/3",
+      "c": "6/6",
+      "ans": "1/2 at 6 cm, 6/6 at 12 cm, the same place as 1, 5/3 at 20 cm",
+      "near": "6/6, which is 1"
+     },
+     {
+      "a": "3/2",
+      "b": "1/3",
+      "c": "7/4",
+      "ans": "1/3 at 4 cm, 3/2 at 18 cm, 7/4 at 21 cm",
+      "near": "3/2"
+     },
+     {
+      "a": "5/6",
+      "b": "4/3",
+      "c": "2/4",
+      "ans": "2/4 at 6 cm, 5/6 at 10 cm, 4/3 at 16 cm",
+      "near": "5/6"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, the long way | ruler with centimeters | pencil",
+   "setup": "draw a line 24 cm long | write 0 at the left end, 1 in the middle at 12 cm, 2 at the right end",
+   "ask": "say: put these three on the line: {a}, {b}, {c} | your child may fold, measure or reckon | then ask: which is the greatest? which is closest to 1? | answer, measured from 0: {ans}; closest to 1: {near}",
+   "watch": [
+    {
+     "see": "cuts the piece from 0 to 1 into equal parts, then counts on, past 1 if need be",
+     "means": "may see a fraction as a place on the line",
+     "next": "ask: which fraction would sit just at 2?"
+    },
+    {
+     "see": "squeezes all of them between 0 and 1",
+     "means": "may think that a fraction is always less than 1",
+     "next": "ask: how many parts make 1? how many have we got?"
+    },
+    {
+     "see": "divides the whole line up to 2 into the parts",
+     "means": "may take the line for the whole",
+     "next": "ask: where is 1? cut only the piece from 0 to 1"
+    },
+    {
+     "see": "places are a little off, order is right",
+     "means": "the idea is there, the hand slipped",
+     "next": "measure one of them together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-the-whole",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "3/4",
+      "len": "6",
+      "whole": "8",
+      "top": "3",
+      "bottom": "4",
+      "how": "each fourth is 2 inches",
+      "slip": "cuts the strip into 4 parts",
+      "slipm": "may read the 4 as the parts of the strip in hand",
+      "slipn": "ask: is this strip the whole, or 3 parts of it?"
+     },
+     {
+      "f": "2/3",
+      "len": "6",
+      "whole": "9",
+      "top": "2",
+      "bottom": "3",
+      "how": "each third is 3 inches",
+      "slip": "cuts the strip into 3 parts",
+      "slipm": "may read the 3 as the parts of the strip in hand",
+      "slipn": "ask: is this strip the whole, or 2 parts of it?"
+     },
+     {
+      "f": "4/3",
+      "len": "8",
+      "whole": "6",
+      "top": "4",
+      "bottom": "3",
+      "how": "each third is 2 inches; the whole is shorter than the strip",
+      "slip": "draws something longer than the strip",
+      "slipm": "may think that a fraction is always less than the whole",
+      "slipn": "ask: how many thirds make a whole? how many has this strip?"
+     },
+     {
+      "f": "3/5",
+      "len": "6",
+      "whole": "10",
+      "top": "3",
+      "bottom": "5",
+      "how": "each fifth is 2 inches",
+      "slip": "cuts the strip into 5 parts",
+      "slipm": "may read the 5 as the parts of the strip in hand",
+      "slipn": "ask: is this strip the whole, or 3 parts of it?"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler | scissors",
+   "setup": "cut a paper strip {len} inches long and 1 inch wide",
+   "ask": "say: this strip is {f} of a whole strip. Draw the whole one, just as wide | ask: how did you find it? | answer: the whole is {whole} inches long; {how}",
+   "watch": [
+    {
+     "see": "splits the strip into {top} equal parts, then takes {bottom} of them",
+     "means": "may see the fraction as a number of equal parts",
+     "next": "ask: and how long would half of the whole be?"
+    },
+    {
+     "see": "{slip}",
+     "means": "{slipm}",
+     "next": "{slipn}"
+    },
+    {
+     "see": "knows the length by reckoning, draws nothing",
+     "means": "just as good",
+     "next": "ask to see one part of it on the strip"
+    },
+    {
+     "see": "thinks the whole must always be longer than the strip, or guesses a length",
+     "means": "may not use both numbers yet",
+     "next": "ask: how many equal parts are in this strip? mark them first"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down | paper strips: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "would-you-believe-it",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "3/5 of a bar is colored, so 3 parts are colored and 5 are white",
+      "ans": "no: 5 equal parts in all, 3 colored, 2 white"
+     },
+     {
+      "says": "I ate 1/2 of my pizza and you ate 1/2 of yours, so we ate the same amount",
+      "ans": "only if both pizzas are the same size; half of a larger one is more"
+     },
+     {
+      "says": "7/4 is impossible: you cannot take 7 parts when there are only 4",
+      "ans": "no: take the parts from two wholes; 7 fourths are one whole and 3 fourths"
+     },
+     {
+      "says": "With 3 pies for 4 people, everybody can have 3/4 of a pie",
+      "ans": "yes: cut each pie into 4 equal parts, each person takes one part from every pie"
+     },
+     {
+      "says": "6/8 is more than 3/4, because 6 and 8 are bigger numbers",
+      "ans": "no: the parts are half as large and there are twice as many; it is the same amount"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out as if you had heard it somewhere",
+   "ask": "say: somebody told me: {says} | ask: do you believe it? draw something that shows it | answer: {ans}",
+   "watch": [
+    {
+     "see": "draws it and uses the drawing to answer",
+     "means": "may have a reason and not only a rule",
+     "next": "ask: can you make up one that sounds right and is not?"
+    },
+    {
+     "see": "gives the right answer with no reason",
+     "means": "could be luck",
+     "next": "ask: what would you draw for somebody who does not believe you?"
+    },
+    {
+     "see": "works with the two numbers apart from each other",
+     "means": "may see two numbers, not one amount",
+     "next": "ask: about how much is it: near 0, near 1, or more?"
+    },
+    {
+     "see": "gives a right reason you did not think of",
+     "means": "good",
+     "next": "write it down beside the drawing"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "comparing with one half": "comparing-fractions",
+  "equal fractions in numbers": "equivalent-fractions",
+  "writing 5/4 as 1 1/4": "mixed-numbers-and-improper-fractions"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15"
+ ],
+ "lines": {
+  "share": "How much does each person get?",
+  "share.why": "the things are shared out: the number of things goes on top, the number of people at the bottom"
+ }
+}

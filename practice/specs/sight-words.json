@@ -1,0 +1,465 @@
+{
+ "topic": "sight-words",
+ "understand": {
+  "what": "a sight word is any word a reader knows at once; every word can become one, also a regular one such as and",
+  "common": "a small number of words turn up all the time: the, and, is, was, to, said",
+  "parts": "most of the odd ones are only partly odd: in said, the s and the d do their usual job, and ai does not",
+  "how": "say the word, look at every letter, find the odd part, write it, meet it again in real sentences",
+  "not": "the outline of a word, a picture or the first letter is not enough: was and saw, of and on"
+ },
+ "can": {
+  "odd": {
+   "claim": "explain",
+   "does": "finds which letters do their usual job in a common word, and which do not"
+  },
+  "hear": {
+   "claim": "explain",
+   "does": "hears that a word was read too literally, and says the real word"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds an odd word from memory, letter by letter"
+  },
+  "know": {
+   "claim": "recognize",
+   "does": "reads a common word alone, on a card that does not help"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds the word on a real page and reads it in its sentence"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "usual-or-odd",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "said",
+      "line": "I said hello.",
+      "usual": "s, as at the start of sun, and d, as at the end of bed",
+      "odd": "ai: here it sounds like the e in bed; most often it sounds as in rain",
+      "miss": "says every letter is odd, or none is",
+      "fair": "say: yes. and look: some letters still help"
+     },
+     {
+      "word": "was",
+      "line": "It was cold.",
+      "usual": "w, as at the start of web",
+      "odd": "a: in most American speech it sounds like the u in up; and s sounds like the start of zoo",
+      "miss": "says every letter is odd, or none is",
+      "fair": "say: yes. and look: some letters still help"
+     },
+     {
+      "word": "of",
+      "line": "A cup of milk.",
+      "usual": "neither of the two",
+      "odd": "both: o sounds like the u in up, and f sounds like the start of van",
+      "miss": "says that one of the two letters does its usual job",
+      "fair": "say: yes. both letters are odd here, and it is only two letters to learn"
+     },
+     {
+      "word": "to",
+      "line": "What are you up to?",
+      "usual": "t, as at the start of top",
+      "odd": "o: said clearly, it sounds like the end of zoo; in quick talk it is only a short uh",
+      "miss": "says every letter is odd, or none is",
+      "fair": "say: yes. and look: some letters still help"
+     },
+     {
+      "word": "they",
+      "line": "They like it.",
+      "usual": "th, a team, as at the start of this",
+      "odd": "ey: sounds like the end of day",
+      "miss": "says every letter is odd, or none is",
+      "fair": "say: yes. and look: some letters still help"
+     },
+     {
+      "word": "come",
+      "line": "Come here.",
+      "usual": "c, as in cup, and m, as at the start of map",
+      "odd": "o: sounds like the u in up; and e at the end says nothing",
+      "miss": "says every letter is odd, or none is",
+      "fair": "say: yes. and look: some letters still help"
+     },
+     {
+      "word": "you",
+      "line": "I like you.",
+      "usual": "y, as at the start of yes",
+      "odd": "ou: sounds like the end of zoo, as it does in soup",
+      "miss": "says every letter is odd, or none is",
+      "fair": "say: yes. and look: some letters still help"
+     },
+     {
+      "word": "have",
+      "line": "I have a cat.",
+      "usual": "h, a and v: h as in hat, a as in apple, v as at the end of five",
+      "odd": "e at the end: it says nothing",
+      "miss": "says every letter is odd, or none is",
+      "fair": "say: yes. and look: some letters still help"
+     }
+    ]
+   },
+   "materials": "paper | pen or crayon",
+   "setup": "sit side by side | use a word that has already turned up in a book you read",
+   "ask": "say the word in a sentence: {line} | say {word} slowly together and listen to it | write it big, one letter at a time | ask: which letters do what we expect? put a dot under them | which part is odd? draw a loop round it | answer, usual: {usual} | odd: {odd} | then child says the word once more, pointing along it",
+   "watch": [
+    {
+     "see": "finds the odd part",
+     "means": "may be matching letters with sounds, not just looking",
+     "next": "ask: how would you help somebody remember that part?"
+    },
+    {
+     "see": "{miss}",
+     "means": "may not be sure of the usual sounds of these letters yet",
+     "next": "tell the word again; take one letter at a time"
+    },
+    {
+     "see": "asks why it is written like that",
+     "means": "a good question",
+     "next": "say: people said some words another way long ago, and the spelling stayed"
+    },
+    {
+     "see": "says it in another way than written here",
+     "means": "people speak differently",
+     "next": "go by how your family says it, and look for the odd part again"
+    },
+    {
+     "see": "is cross that it is not fair",
+     "means": "a fair complaint",
+     "next": "{fair}"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "toy-reads-every-letter",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "was",
+      "said": "wass, to rhyme with gas",
+      "line": "The soup … hot.",
+      "trick": "the a, and the s that sounds like the start of zoo",
+      "fits": "is, or looks"
+     },
+     {
+      "word": "said",
+      "said": "sayd, to rhyme with paid",
+      "line": "Yes, … the cat.",
+      "trick": "the ai",
+      "fits": "meowed, or asked"
+     },
+     {
+      "word": "have",
+      "said": "hayv, to rhyme with cave",
+      "line": "I … two feet.",
+      "trick": "the e at the end, which makes many words say the name of their a, but not this one",
+      "fits": "see, or need"
+     },
+     {
+      "word": "come",
+      "said": "kohm, to rhyme with home",
+      "line": "Please … here.",
+      "trick": "the o, and the e at the end that says nothing",
+      "fits": "sit, or stay"
+     },
+     {
+      "word": "what",
+      "said": "wat, to rhyme with cat",
+      "line": "… is in the box?",
+      "trick": "the a: in most American speech it sounds like the u in up",
+      "fits": "who"
+     },
+     {
+      "word": "is",
+      "said": "iss, to rhyme with hiss",
+      "line": "My hat … red.",
+      "trick": "the s, which sounds like the start of zoo",
+      "fits": "was, or looks"
+     }
+    ]
+   },
+   "materials": "a soft toy | a paper slip with the word: {word}",
+   "setup": "the slip lies in front of Toy | Toy reads every letter just as it usually sounds",
+   "ask": "Toy reads a sentence, and the dots are where the word goes: {line} | in that place Toy says: {said} | ask: what word does Toy mean? | child says it: {word} | then: which letters tricked Toy? | answer: {trick} | child reads the sentence for Toy",
+   "watch": [
+    {
+     "see": "says {word} and points to the tricky part",
+     "means": "may be using the sounds first and the sense after that, which works for many odd words",
+     "next": "child is Toy with another word"
+    },
+    {
+     "see": "says {word}, not which letters",
+     "means": "the ear found it | the letters come next",
+     "next": "say it slowly, finger under each letter"
+    },
+    {
+     "see": "says another word that fits, such as {fits}",
+     "means": "goes by the sense, which is good thinking; the letters come next",
+     "next": "say: that would fit. now look at the letters: which word is written here?"
+    },
+    {
+     "see": "thinks Toy is right",
+     "means": "the word may be new in print, or Toy is trusted",
+     "next": "say the sentence in your own voice, stop before the word: what comes here?"
+    },
+    {
+     "see": "laughs and copies Toy",
+     "means": "funny words are good listening",
+     "next": "let Toy say two more, then ask"
+    },
+    {
+     "see": "says nothing, or looks at your face",
+     "means": "may be new, tired, or hoping for a hint",
+     "next": "look at the paper yourself, wait about five seconds, then do it together"
+    }
+   ],
+   "safety": "slips too big to swallow"
+  },
+  {
+   "id": "mixed-up-letters",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "was",
+      "slips": "w, a, s, u, z",
+      "spare": "u and z",
+      "why": "they sound right and are not used here"
+     },
+     {
+      "word": "said",
+      "slips": "s, a, i, d, e",
+      "spare": "e",
+      "why": "it sounds right and is not used here"
+     },
+     {
+      "word": "of",
+      "slips": "o, f, u, v",
+      "spare": "u and v",
+      "why": "they sound right and are not used here"
+     },
+     {
+      "word": "come",
+      "slips": "c, o, m, e, u, k",
+      "spare": "u and k",
+      "why": "they sound right and are not used here"
+     },
+     {
+      "word": "they",
+      "slips": "t, h, e, y, a",
+      "spare": "a",
+      "why": "day has an a, and this word does not"
+     }
+    ]
+   },
+   "materials": "paper slips with small letters: {slips} | paper and pen",
+   "setup": "write {word} on the paper and read it | look at every letter together: what is odd? | then turn the paper over",
+   "ask": "mix the slips | ask: build {word} from what you remember | then turn the paper back and compare letter by letter | left over: {spare}: {why} | then child writes it once, any size",
+   "watch": [
+    {
+     "see": "builds it from memory",
+     "means": "may hold every letter in mind, not only the look",
+     "next": "cover it and write it in a message"
+    },
+    {
+     "see": "uses one of these: {spare}",
+     "means": "spelled it the way it sounds: good listening",
+     "next": "say: that is how it sounds. this word does it another way; look at the odd part"
+    },
+    {
+     "see": "has all the letters, in another order",
+     "means": "knows which, not yet where",
+     "next": "read what it says now with a finger, then mend it"
+    },
+    {
+     "see": "peeks",
+     "means": "needs one more look",
+     "next": "fine: look again, then cover it"
+    },
+    {
+     "see": "wants to use up all the slips",
+     "means": "thinks that every slip must go in",
+     "next": "say: some are left over on purpose"
+    }
+   ],
+   "safety": "slips too big to swallow | pen: sitting down"
+  },
+  {
+   "id": "turn-one-over",
+   "can": "know",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "at, is, the, it",
+      "twins": "is, it and at",
+      "help": "look at both letters: at and it differ at the start, it and is at the end"
+     },
+     {
+      "words": "was, can, saw, up",
+      "twins": "was and saw",
+      "help": "start at the left and see which letter is first"
+     },
+     {
+      "words": "of, on, he, and",
+      "twins": "of and on",
+      "help": "look at the last letter"
+     },
+     {
+      "words": "said, did, you, in",
+      "twins": "said and did",
+      "help": "look at the first letter"
+     },
+     {
+      "words": "to, the, we, me",
+      "twins": "we and me, to and the",
+      "help": "slide along all the letters"
+     }
+    ]
+   },
+   "materials": "eight paper slips of the same size and color, no pictures: these words, each written twice by hand, once small and once big: {words}",
+   "setup": "only words you have looked at together before | face down, mixed",
+   "ask": "child turns one over and reads it, then uses it in a few words of own | put it aside, take the next | take all the time you need; nobody is counting | words that are easy to mix up here: {twins}",
+   "watch": [
+    {
+     "see": "reads it at once, small and big",
+     "means": "may know this word by heart",
+     "next": "look for it in a book today; ask again another day"
+    },
+    {
+     "see": "sounds it out, then says it",
+     "means": "a good way to get there",
+     "next": "do it the same way next time; knowing it at once comes from that"
+    },
+    {
+     "see": "swaps two of these: {twins}",
+     "means": "they share letters",
+     "next": "{help}; put the two side by side"
+    },
+    {
+     "see": "says any common word",
+     "means": "may be guessing",
+     "next": "use two slips only, and look at the odd part again"
+    },
+    {
+     "see": "knows it here and not in a book",
+     "means": "a new place makes it harder",
+     "next": "find it together on a page"
+    },
+    {
+     "see": "had enough",
+     "means": "a few words are plenty",
+     "next": "stop; read a book together"
+    }
+   ],
+   "safety": "slips too big to swallow"
+  },
+  {
+   "id": "word-on-a-real-page",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "page": [
+      "a picture book you both like",
+      "a comic, a letter or a note from somebody",
+      "a recipe or a page of a magazine"
+     ]
+    },
+    "rows": [
+     {
+      "word": "the",
+      "note": "at the start of a sentence it has a capital T"
+     },
+     {
+      "word": "and",
+      "note": "it also hides inside sand and hand; here we want it alone"
+     },
+     {
+      "word": "is",
+      "note": "it also hides inside this; here we want it alone"
+     },
+     {
+      "word": "to",
+      "note": "it also hides inside into and today; here we want it alone"
+     },
+     {
+      "word": "you",
+      "note": "it also hides inside your; here we want it alone"
+     }
+    ]
+   },
+   "materials": "{page} | a slip with {word} | paper for tally marks",
+   "setup": "you choose a page where the word is there at least twice | read the page aloud first, for the story",
+   "ask": "say: here is our word: {word}. where is it on this page? | child points; you make a mark for each one | then read one of the sentences together: child reads {word}, you read the rest | tip: {note} | ask: does the sentence still make sense if we leave it out?",
+   "watch": [
+    {
+     "see": "finds it and reads it in the sentence",
+     "means": "may know it outside the game too",
+     "next": "child looks for it in another book, with other letters"
+    },
+    {
+     "see": "points to a word with the same first letter",
+     "means": "uses the start only",
+     "next": "put the slip under it: is every letter the same?"
+    },
+    {
+     "see": "points into the middle of a longer word",
+     "means": "sharp eyes: the letters are there",
+     "next": "say: yes, hiding. now one that stands alone"
+    },
+    {
+     "see": "misses the one with a capital letter",
+     "means": "it does look different",
+     "next": "put the two side by side"
+    },
+    {
+     "see": "wants the story instead",
+     "means": "the story is what words are for",
+     "next": "read on, stop at {word} once and let child say it"
+    }
+   ],
+   "safety": "paper slips and pages: nothing in the mouth"
+  }
+ ],
+ "left_out": {
+  "any screen task": "no game can show a printed word yet",
+  "flash cards against a clock": "speed is not rewarded; a word read slowly with all its letters is good reading",
+  "outlines of words, or a picture beside the word": "child can be right without looking at the letters",
+  "a number of words to learn each week": "no good evidence for one number; a few at a time",
+  "from, want, water": "how the vowel sounds differs between American accents",
+  "reading short regular words": "covered by decoding-cvc-words"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "title": "First, second, third: places in a line",
+ "intro": "Your child is learning that third tells which one in a line, while three tells how many. A place needs a starting end, and last is the one at the other end, however long the line is.",
+ "errors": {
+  "starts-at-the-wrong-end": {
+   "means": "Your child may count from the left every time, or not see the flag as the front.",
+   "next": "Line up toys with a flag at one end and walk along from the flag. Then move the flag."
+  },
+  "one-place-off": {
+   "means": "Your child may have skipped one, counted one twice, or started counting after the first.",
+   "next": "Touch each one and say, \"First, second, third.\""
+  },
+  "place-not-known": {
+   "means": "Your child may not know this place word yet, or may be guessing.",
+   "next": "Use first, second and last only, with three toys."
+  }
+ },
+ "tasks": {
+  "waiting-for-the-bus": {
+   "title": "Waiting for the bus",
+   "materials": "{len} toys, or socks and spoons as people, and a box as the bus.",
+   "setup": "Line them up a little apart, with the bus at the {end} end as your child sees it. First in line is the one nearest the bus.",
+   "say": "\"Who is first in line for the bus? Who is last?\" Then, \"Who is {nth}?\" On another day ask in mixed order. To find the {nth} one, count from the bus.",
+   "watch": [
+    {
+     "see": "Touches the right one each time.",
+     "means": "Your child may know that places start at the bus.",
+     "next": "Drive the bus to the other end and ask, \"Who is first now?\""
+    },
+    {
+     "see": "Asked for {nth}, touches {wrong}.",
+     "means": "Your child may have started from the back.",
+     "next": "Say, \"The bus is here.\" Touch the first one, then go on."
+    },
+    {
+     "see": "Asked for {nth}, picks one next to the right one.",
+     "means": "Your child may have lost the place while counting, or a word may be new.",
+     "next": "Say the words together, one touch each."
+    },
+    {
+     "see": "Puts them all on the bus.",
+     "means": "The ride is the fun part.",
+     "next": "Let them get on one by one and ask who gets on first and who is next."
+    }
+   ],
+   "safety": "Use things too big to swallow."
+  },
+  "third-or-three": {
+   "title": "Third or three",
+   "materials": "Eight {things} and a cup to mark the front.",
+   "setup": "Set the {things} in a row with the cup at one end. That end is the front.",
+   "say": "\"The cup is the front. Give me {a}.\" Put back what was moved. \"Give me {b}.\" Then, \"What is different?\" The difference: {ord} is one, counted from the cup, and {num} means {num} of them, any ones.",
+   "watch": [
+    {
+     "see": "Gives one for {ord} and a group for {num}.",
+     "means": "Your child may hear the two words as different questions.",
+     "next": "Let your child ask while you do it, and get one wrong."
+    },
+    {
+     "see": "Gives {num} things for {ord}.",
+     "means": "Your child may hear {ord} as {num}. This is common.",
+     "next": "Touch from the cup, saying first and so on. Stop at {ord} and say, \"Only this one.\""
+    },
+    {
+     "see": "Gives one thing both times.",
+     "means": "Your child may hear {num} as {ord}, or stay with one kind of question.",
+     "next": "Say, \"I need {num} of them,\" and hold out both hands."
+    },
+    {
+     "see": "Gives one thing for {ord}, from the wrong end.",
+     "means": "The idea may be there, and the start is not.",
+     "next": "Move the cup along and say, \"This is first.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons."
+  },
+  "parade": {
+   "title": "The toy parade",
+   "materials": "{n} toys or socks.",
+   "setup": "Let them wait at one side, and clear a strip of floor for the parade.",
+   "say": "\"Call out the place of each one as it marches past.\" March them past one at a time. This time {start}. The right words are {words}.",
+   "watch": [
+    {
+     "see": "Says the place words in order.",
+     "means": "Your child may have the words ready.",
+     "next": "Stop in the middle and ask, \"Who comes next? What place?\""
+    },
+    {
+     "see": "Says counting words, such as one, two, three.",
+     "means": "Counting words come first for many children.",
+     "next": "Say, \"The one in front is first.\" Then, \"Next is ...\""
+    },
+    {
+     "see": "Makes up a word, such as threeth or fiveth.",
+     "means": "Your child has heard how the words are built. It is not carelessness.",
+     "next": "Say the usual word and march on."
+    },
+    {
+     "see": "Stops partway.",
+     "means": "The later words may be new.",
+     "next": "Say the last two words again together, then the next."
+    }
+   ],
+   "safety": "Clear the floor. Use things too big to swallow.",
+   "values": {
+    "child starts": "your child starts",
+    "adult calls the first two, child goes on": "you call the first two places and your child goes on",
+    "adult calls the first five, child goes on": "you call the first five places and your child goes on",
+    "child starts, adult joins in only when child waits for help": "your child starts, and you join in only when your child waits for help"
+   }
+  },
+  "boss-of-the-train": {
+   "title": "Boss of the train",
+   "materials": "Five toys or blocks, all different, and a sheet of paper as the engine.",
+   "setup": "Put the engine on the floor and the things in a pile. First is the one right behind the engine.",
+   "say": "\"You are the boss. Tell me who goes first, second, third, fourth and fifth.\" Build just what is said. Then say, \"Oops, the train shook!\" Let the {x} and the {y} change places where your child can see. \"What place is each one in now?\" Then, \"Tell me how to put it right.\"",
+   "watch": [
+    {
+     "see": "Gives orders with place words, and puts the slip right with them.",
+     "means": "Your child may use the words to steer somebody else.",
+     "next": "Shake up two that are not next to each other while your child looks away."
+    },
+    {
+     "see": "Says \"this one, then that one\".",
+     "means": "Your child knows the order they want. The words can come later.",
+     "next": "Each time ask, \"Is that the second one?\""
+    },
+    {
+     "see": "Moves them back without saying anything.",
+     "means": "Your child sees the slip and shows it by doing.",
+     "next": "Say what your child did: \"Now it is second again.\""
+    },
+    {
+     "see": "Says the old places.",
+     "means": "Your child may think a toy keeps its place word.",
+     "next": "Point from the engine, saying first, second and on, and ask, \"Who is here now?\""
+    }
+   ],
+   "safety": "Use things too big to swallow. Tape the paper down, since it can slip."
+  },
+  "under-which-one": {
+   "title": "Under which sheet",
+   "materials": "{len} sheets of paper, all alike, and one flat thing to hide, such as a drawn star.",
+   "setup": "Lay the sheets in a row across the floor. While your child hides the star under one sheet, {eyes}.",
+   "say": "\"Tell me where it is, with words only. No pointing.\" Do just what is said. If your child does not say which end to start from, pick one end and start there. If it is the wrong sheet, ask, \"Why did I land in the wrong place? What else do I need to know?\" If you are right by luck, ask, \"How could I know which end to start from?\" A full answer has a place word and the end to start from.",
+   "watch": [
+    {
+     "see": "Says a place word and the end.",
+     "means": "Your child may know that a place needs a start.",
+     "next": "Swap: you hide it, and tell a place and an end."
+    },
+    {
+     "see": "Says a place word only.",
+     "means": "Your child may think there is one front that everybody knows. This is common.",
+     "next": "Ask, \"From which end?\""
+    },
+    {
+     "see": "Says \"over there\", or points.",
+     "means": "Showing is quicker than telling.",
+     "next": "Shut your eyes and say, \"I can only hear you.\""
+    },
+    {
+     "see": "Says a number, such as number four.",
+     "means": "This is a clear way too.",
+     "next": "Say, \"The fourth one, counted from where?\""
+    }
+   ],
+   "safety": "Papers slip, so no running or stepping on them.",
+   "values": {
+    "adult shuts eyes": "shut your eyes",
+    "adult turns round": "turn around",
+    "adult waits outside the door": "wait outside the door"
+   }
+  },
+  "one-passes-another": {
+   "title": "One runs past",
+   "materials": "Five toys, and a line on the floor as the finish.",
+   "setup": "Line the toys up running to the finish, not there yet. First is the one nearest the finish. Say the places together once.",
+   "say": "\"The one in {from} place runs faster and passes just one.\" Before anything moves, ask, \"What place is it in now? And the one it passed?\" Then move it and look. It is {to} now, and the one it passed is {from}.",
+   "watch": [
+    {
+     "see": "Says {to}, and {from} for the other.",
+     "means": "Your child may see that both places change.",
+     "next": "Let it pass one more, if there is one, and ask what place it is now."
+    },
+    {
+     "see": "Says {from} again.",
+     "means": "Your child may think the place belongs to the toy.",
+     "next": "Move it slowly and say the places again from the finish."
+    },
+    {
+     "see": "Says a later place.",
+     "means": "A bigger number may sound like further ahead. This is common.",
+     "next": "Ask, \"How many are in front of it now?\""
+    },
+    {
+     "see": "Cares only who wins.",
+     "means": "Racing is the fun part.",
+     "next": "Let them finish, and call out the places as they come in."
+    }
+   ],
+   "safety": "Use things too big to swallow, on a clear floor."
+  },
+  "from-the-flag": {
+   "title": "Count from the flag",
+   "about": "Your child hears a place word and taps that one in a short line, counting from the flag at the front."
+  }
+ }
+}

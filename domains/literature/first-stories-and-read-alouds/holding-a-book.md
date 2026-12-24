@@ -26,34 +26,43 @@ status: draft
 # Holding a Book
 
 ## Core Idea
-A book has a front cover, a back cover, and pages in between. You hold a book right-side up, open it from the front, and turn pages one at a time from left to right. Learning how to handle a book is the very first step toward reading on your own.
+A book has a front cover, a back cover, and pages in between. You hold it the right way up, with the front cover facing you. In an English book the spine is then on the left. Pages turn from the right side over to the left, one at a time, and the words on each page run left to right. Handling a book is one early step toward reading.
 
 ## How It's Best Learned
-Practice picking up a book, finding the front cover, and turning pages carefully. A grown-up can show you which way is right-side up and how to turn pages without ripping them. Try with board books, picture books, and books of different sizes.
+1. Hand your child a picture book upside down and back to front. Say nothing about that, just ask them to get it ready to read. Watch what they do.
+2. Make your child the page turner. Use a board book first, then paper pages, then the thin pages of an old catalog.
+3. For a paper page, lift the top right corner a little, slide a finger under and bring it over to the left.
+4. Have a puppet do it wrong: upside down, starting at the end, or many pages at once. Your child puts it right.
+5. Later, try a notepad that opens upward, a folded leaflet or a tiny book. Ask, 'Where does it begin?'
+
+Ask for the action rather than the words 'front' and 'back'.
+
+If the book stays upside down, look for a face or animal in a picture. Which way is its head? If several pages turn at once, go back and ask, 'What did we miss?' Use thicker pages. If a page tears, mend it together with no telling-off.
 
 ## Common Misconceptions
-- Thinking it does not matter which way you hold the book; stories make sense when read front to back, left to right.
-- Believing you should turn many pages at once to get through the book faster; one page at a time lets you see every part of the story.
-- Assuming all books open the same way; most English books go left to right, but some books from other cultures open differently.
+- Your child opens the book from the back or holds it upside down. Put a finger on the front cover and say the story starts here, or look which way up the picture is.
+- Your child turns many pages at once. Go back and see what was missed. Thicker pages help.
+- Your child points to the picture when asked where to read. Run a finger under the words while you read.
+- Your child thinks every book opens the same way. English books have the spine on the left. Many Arabic, Hebrew and Japanese books have it on the right and open the other way, so say so or show one.
 
 ## Questions
 
 ```yaml
-- question: "What is on the cover of a book?"
+- question: "What can you usually find on the front cover of a book?"
   type: multiple-choice
-  options: ["Just blank pages", "The front cover, and it shows the title and a picture", "Only inside the book", "Nothing important"]
+  options: ["Only blank paper", "The title and often a picture", "The last page of the story", "Nothing at all"]
   answer: 1
-  explanation: "The front cover is the outside of the book. It shows the title, author, and usually a picture about the story."
+  explanation: "The front cover usually shows the title, who made the book and often a picture that hints at the story."
 
 - question: "It does not matter which way you hold a book or which direction you turn the pages."
   type: true-false
   answer: false
-  explanation: "Books should be held right-side up and pages turn from left to right. This helps the story make sense!"
+  explanation: "Hold the book the right way up and start at the front. In an English book the spine is on the left when the front cover faces you, and pages turn from the right side over to the left. That way the story comes in order."
 
 - question: "Show with your hands: how do you hold a book and turn the pages? Describe what you do."
   type: short-answer
-  answer: "Example: I hold the book so the picture is right-side up, I open it from the front, and I turn one page at a time from left to right."
-  explanation: "A good answer shows understanding of how to handle a book carefully and correctly."
+  answer: "Example: I hold the book so the picture is the right way up, I open it from the front, I take the right-hand page by its edge and turn it over to the left, one page at a time."
+  explanation: "Showing it is enough. The child need not use the words left and right."
 
 - question: "Why should you turn one page at a time instead of many pages at once?"
   type: multiple-choice
@@ -69,12 +78,12 @@ Practice picking up a book, finding the front cover, and turning pages carefully
 
 ## Explainer
 
-**Holding a book** is the very first thing you need to learn as a beginning reader. Every book has a **front cover**, a **back cover**, and **pages** in between. The front cover shows you what the book is about and whose name is on it. When you open a book, you open it from the front and then turn the **pages** one at a time from **left to right**.
+When you are **holding a book**, notice its parts. Every book has a **front cover**, a **back cover**, and **pages** in between. The front cover often shows what the book is about and who made it. You open the book from the front and turn one **page** at a time, from the right side over to the left.
 
-Here is something important: **the direction matters!** You need to hold the book **right-side up** so the pictures and words look correct, not upside down or sideways. When you turn a page, you go **left to right**, which is how the story flows. This way, you see everything in the right order, and the story makes sense.
+Here is something important: **the direction matters.** Hold the book **right-side up**, so the pictures and words are not upside down. Start at the front. Read the left page, then the right page. Then turn the right-hand page over to the left. The words on a page run left to right. This way the story comes in order.
 
 When you turn **pages**, do it gently one at a time. Do not skip pages or turn two or three at once! Turning one page at a time helps you see every **picture** and understand every part of the story. Some kids want to rush through the book, but the fun is in **enjoying** each page. A grown-up can show you how to turn pages without ripping them, maybe by gently holding the corner and sliding your finger under the page.
 
-You can practice with different kinds of books. Some books are **board books** with thick, sturdy pages that are hard to tear. Some are **picture books** with thinner pages. Some books are big and some are small. But they all work the same way: front to back, left to right, one page at a time.
+You can practice with different kinds of books. **Board books** have thick pages that are hard to tear. **Picture books** have thinner pages. Big books and small books work the same way: right way up, start at the front, one page at a time.
 
-Here is one more cool thing: some books from other **countries** open and read **differently**. Some Japanese books, for example, open from the back and go right to left! Is not that interesting? But most books you read in **English** go left to right. Learning to hold a book the right way is your very first step toward becoming an amazing reader!
+Some books open the other way. Many Japanese, Arabic and Hebrew books have the spine on the right. Their front cover is where the back cover of an English book would be, and their pages turn from the left side over to the right. That is the right way for those books. Books in English have the spine on the left. Knowing how a book works is one early step toward reading.

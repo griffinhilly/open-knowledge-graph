@@ -1,0 +1,300 @@
+{
+ "topic": "choosing-books",
+ "understand": {
+  "ways": "a book can be picked by its cover, by a peek inside, by asking someone or by what you want today",
+  "any-reason": "any reason will do, and so will none",
+  "change": "you can put a book down and take another",
+  "learn": "seeing how a pick turned out helps with the next one"
+ },
+ "can": {
+  "pick": {
+   "claim": "produce",
+   "does": "chooses one from a few"
+  },
+  "peek": {
+   "claim": "transfer",
+   "does": "looks inside and uses what is there to decide"
+  },
+  "leave": {
+   "claim": "produce",
+   "does": "says whether to go on, skip ahead or change books"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "tells someone what kind of book they are looking for"
+  },
+  "look-back": {
+   "claim": "explain",
+   "does": "tells how a book fitted what they hoped for"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-of-these",
+   "can": "pick",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "books": [
+      "three library books",
+      "two books from home and one that is borrowed",
+      "three old magazines or catalogs with pictures"
+     ],
+     "where": [
+      "on the floor",
+      "on the bed",
+      "along a wall"
+     ]
+    }
+   },
+   "materials": "{books}",
+   "setup": "lay them {where}, covers up, none on top of another",
+   "ask": "ask: which one shall we look at first? | wait about ten seconds, do not point or praise one | read or look at the one child picks",
+   "watch": [
+    {
+     "see": "picks one",
+     "means": "choosing | the reason may be the picture, the color or nothing",
+     "next": "go with it; no need to ask why"
+    },
+    {
+     "see": "picks the one nearest to the hand",
+     "means": "may not have looked at the others",
+     "next": "next time name each one first and move them around"
+    },
+    {
+     "see": "wants them all",
+     "means": "they all look good",
+     "next": "ask: which one is first?"
+    },
+    {
+     "see": "asks for one that is not there",
+     "means": "knows what they want",
+     "next": "get it if you can, or ask which of these is most like it"
+    },
+    {
+     "see": "does not pick",
+     "means": "may be too many, or not a book moment",
+     "next": "put two in front; or you pick today and child picks next time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "peek-first",
+   "can": "peek",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "peek": [
+      "listen to the first page",
+      "look at one picture in the middle",
+      "turn three pages without reading"
+     ]
+    }
+   },
+   "materials": "two books that are new to child",
+   "setup": "show the two covers | child says which one looks better so far",
+   "ask": "say: covers do not tell everything; let us peek | with each book: {peek} | ask: what did you find in there? | then: which one now? | keeping the first choice and changing are both fine",
+   "watch": [
+    {
+     "see": "tells something from inside, then chooses",
+     "means": "may be using the inside to decide",
+     "next": "next time child peeks alone and tells you"
+    },
+    {
+     "see": "chooses by the cover again",
+     "means": "covers are strong, and it is a fair reason",
+     "next": "read it; afterward ask: was the inside like the outside?"
+    },
+    {
+     "see": "wants to read on at once",
+     "means": "the peek did its work",
+     "next": "read that one"
+    },
+    {
+     "see": "likes neither",
+     "means": "knowing that is useful",
+     "next": "ask: what was missing? look for it next time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "go-on-or-change",
+   "can": "leave",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "after about four pages",
+      "at a place where the story takes a breath",
+      "when your child has looked away for a while"
+     ]
+    }
+   },
+   "materials": "a book that is new to child | another book close by",
+   "setup": "read as usual | stop {when}",
+   "ask": "hold up three fingers, one for each: go on, skip ahead, or change books | ask: which shall we do? | then do what child says",
+   "watch": [
+    {
+     "see": "says go on",
+     "means": "wants more",
+     "next": "read on; ask once more only if child drifts away"
+    },
+    {
+     "see": "says change",
+     "means": "this book is not for now",
+     "next": "put it away kindly; it can come back another day"
+    },
+    {
+     "see": "wants to skip ahead",
+     "means": "may be looking for a good part, or the text is long",
+     "next": "turn the pages together; tell the pictures in your own words"
+    },
+    {
+     "see": "changes book after book",
+     "means": "may be looking for something, or be done with books for now",
+     "next": "ask: shall we do something else?"
+    },
+    {
+     "see": "shrugs",
+     "means": "may not mind",
+     "next": "read two more pages and see"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "help-me-find",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "helper": "the librarian",
+      "needs": "a library, or a room with books to borrow",
+      "place": "at the library, at a quiet moment"
+     },
+     {
+      "helper": "a toy shopkeeper",
+      "needs": "a soft toy and a few books or magazines",
+      "place": "at home, with the books in a pretend shop and you as the voice of the toy"
+     },
+     {
+      "helper": "an older friend or relative",
+      "needs": "someone older that your child knows and a few books",
+      "place": "at their home or yours"
+     }
+    ]
+   },
+   "materials": "{needs}",
+   "setup": "{place} | before you start ask child: what kind of book do you want today?",
+   "ask": "child tells {helper} what they are looking for | adult waits and does not answer for child | then look at what {helper} finds | a topic, a feeling, a character or \"one like that one\" are all good ways to ask",
+   "watch": [
+    {
+     "see": "says what kind they want",
+     "means": "may be able to put a wish into words",
+     "next": "ask: was it what you meant?"
+    },
+    {
+     "see": "says only: a book",
+     "means": "the wish is still wide",
+     "next": "{helper} asks: about what? or: like which one?"
+    },
+    {
+     "see": "goes quiet",
+     "means": "talking to a helper can feel big",
+     "next": "adult says it, child points; let child do one word next time"
+    },
+    {
+     "see": "asks for something that is not there",
+     "means": "a clear wish",
+     "next": "ask together: what is the nearest thing to it?"
+    }
+   ],
+   "safety": "stay with child, also in a library | nothing small enough to fit in a mouth in a pretend shop"
+  },
+  {
+   "id": "was-it-what-you-hoped",
+   "can": "look-back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "before": "what do you hope is in this book?",
+      "after": "was it in there? What did you find?"
+     },
+     {
+      "before": "who would you like to meet in this book?",
+      "after": "who did we meet?"
+     },
+     {
+      "before": "what kind of book do you want this to be?",
+      "after": "what kind of book was it?"
+     }
+    ]
+   },
+   "materials": "a book that is new to child",
+   "setup": "before opening it, ask: {before} | remember the answer",
+   "ask": "read the book, or as much as child wants | then: {after} | then: so what shall we look for next time? | \"it was not like that, but I liked it\" is a fine answer",
+   "watch": [
+    {
+     "see": "compares the hope with the book",
+     "means": "may be learning how to pick",
+     "next": "keep the answer for the next time you choose"
+    },
+    {
+     "see": "tells you a part of the story",
+     "means": "shows what stayed with them",
+     "next": "say: so there was that; is it what you hoped for?"
+    },
+    {
+     "see": "has forgotten the hope",
+     "means": "a book is long",
+     "next": "say what they told you, then ask again"
+    },
+    {
+     "see": "says it was bad",
+     "means": "an opinion that helps the next choice",
+     "next": "ask: what would have made it better?"
+    },
+    {
+     "see": "had nothing to hope for before the book",
+     "means": "guessing about a new book is hard",
+     "next": "adult says own hope, and tells how it turned out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "a choice of books cannot be right or wrong",
+  "why this one, as a test": "many children cannot say, and no reason is needed",
+  "a book for a certain person or day": "favorite-books covers it",
+  "guessing the story from the cover, and the words title and author": "cover-title-author covers them",
+  "how hard a book is": "about reading it alone, which comes later"
+ }
+}

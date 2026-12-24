@@ -1,0 +1,807 @@
+{
+ "topic": "scaled-picture-graphs",
+ "understand": {
+  "half": "half a picture is worth half of what the key says",
+  "save": "a larger key makes fewer pictures and hides small differences",
+  "back": "from number to pictures: how often does the key fit in?",
+  "sense": "half a picture must make sense: half of 5 people cannot be"
+ },
+ "can": {
+  "half": {
+   "claim": "produce",
+   "does": "reads a row that ends in half a picture"
+  },
+  "draw": {
+   "claim": "recognize",
+   "does": "picks the pictures for a number, with a half where needed"
+  },
+  "means": {
+   "claim": "explain",
+   "does": "says what a half picture means, and when it makes no sense"
+  },
+  "large": {
+   "claim": "transfer",
+   "does": "makes a graph of large real numbers and says what got lost in it"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "is half a picture or a whole picture off",
+   "suggests": "may leave the half out, count it as a whole, see a half where there is none, or be one picture off",
+   "next": "count the whole pictures by the key together, then ask: is there a half? what is half of the key?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a number that does not belong",
+   "suggests": "may be a guess, or may pass over the key",
+   "next": "write the key under each picture"
+  },
+  "counts-the-pictures": {
+   "looks": "gives the number of stars",
+   "suggests": "may not look at what one star is worth",
+   "next": "point to the key: how many does one star stand for?"
+  },
+  "adds-instead": {
+   "looks": "adds the two rows",
+   "suggests": "may hear two numbers and add them",
+   "next": "ask: which row is longer, and by how much?"
+  },
+  "reads-one-row": {
+   "looks": "gives the number in the longer row",
+   "suggests": "may stop after reading one row",
+   "next": "read the other row too, then compare"
+  },
+  "leaves-a-row-out": {
+   "looks": "adds all rows but one",
+   "suggests": "may skip a row",
+   "next": "tick each row when it is added"
+  },
+  "one-picture-off": {
+   "looks": "is off by one star",
+   "suggests": "may have lost count",
+   "next": "count the stars again, a finger on each"
+  },
+  "counts-a-half-as-whole": {
+   "looks": "counts half a star as a whole one",
+   "suggests": "may miss that a half is worth half as much",
+   "next": "cover all but the half star: how many is that?"
+  },
+  "reads-the-wrong-row": {
+   "looks": "gives the number of another row",
+   "suggests": "may lose the row on the way",
+   "next": "lay a ruler under the row that is asked for"
+  },
+  "leaves-the-half-out": {
+   "looks": "leaves the half star out",
+   "suggests": "may count only whole stars",
+   "next": "point to the half star: how much is this one worth?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "stars-with-a-key",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "starGraph",
+   "params": {
+    "labels": [
+     "cats",
+     "dogs",
+     "birds",
+     "fish",
+     "frogs",
+     "bees",
+     "hens"
+    ],
+    "worth": [
+     2,
+     4,
+     10
+    ],
+    "tall": [
+     2,
+     6
+    ],
+    "asks": [
+     "read",
+     "more",
+     "all"
+    ],
+    "half": true
+   },
+   "items": 8
+  },
+  {
+   "id": "row-with-a-half-picture",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "half-row",
+    "pairs": [
+     {
+      "q": "Key: one picture is 10 books. Row: 2 pictures and a half.",
+      "a": "25",
+      "near": [
+       "30",
+       "35"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 3 pictures and a half.",
+      "a": "35",
+      "near": [
+       "25",
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 4 pictures and a half.",
+      "a": "45",
+      "near": [
+       "35",
+       "40"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 6 pictures and a half.",
+      "a": "65",
+      "near": [
+       "60",
+       "70"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 8 pictures and a half.",
+      "a": "85",
+      "near": [
+       "80",
+       "90"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Row: 2 pictures and a half.",
+      "a": "10",
+      "near": [
+       "14"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Row: 3 pictures and a half.",
+      "a": "14",
+      "near": [
+       "16",
+       "18"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Row: 5 pictures and a half.",
+      "a": "22",
+      "near": [
+       "18",
+       "24"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Row: 7 pictures and a half.",
+      "a": "30",
+      "near": [
+       "28",
+       "32"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Row: 1 picture and a half.",
+      "a": "9",
+      "near": [
+       "15"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Row: 2 pictures and a half.",
+      "a": "15",
+      "near": [
+       "9",
+       "18"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Row: 3 pictures and a half.",
+      "a": "21",
+      "near": [
+       "15",
+       "18"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Row: 5 pictures and a half.",
+      "a": "33",
+      "near": [
+       "30",
+       "36"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Row: 1 picture and a half.",
+      "a": "30",
+      "near": [
+       "40",
+       "50"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Row: 2 pictures and a half.",
+      "a": "50",
+      "near": [
+       "60",
+       "70"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Row: 3 pictures and a half.",
+      "a": "70",
+      "near": [
+       "60",
+       "90"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Row: 4 pictures and a half.",
+      "a": "9",
+      "near": [
+       "10"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Row: 6 pictures and a half.",
+      "a": "13",
+      "near": [
+       "14",
+       "15"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Row: 8 pictures and a half.",
+      "a": "17",
+      "near": [
+       "15",
+       "16"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 4 pictures.",
+      "a": "40",
+      "near": [
+       "30",
+       "35",
+       "45"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 6 pictures.",
+      "a": "60",
+      "near": [
+       "65",
+       "70"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 7 pictures.",
+      "a": "70",
+      "near": [
+       "60",
+       "65"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 8 pictures.",
+      "a": "80",
+      "near": [
+       "85",
+       "90"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Row: 9 pictures.",
+      "a": "90",
+      "near": [
+       "80",
+       "85"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Row: 6 pictures.",
+      "a": "24",
+      "near": [
+       "22",
+       "28"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Row: 7 pictures.",
+      "a": "28",
+      "near": [
+       "30",
+       "32"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Row: 8 pictures.",
+      "a": "32",
+      "near": [
+       "28",
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Row: 4 pictures.",
+      "a": "24",
+      "near": [
+       "18",
+       "21"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Row: 5 pictures.",
+      "a": "30",
+      "near": [
+       "33",
+       "36"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Row: 6 pictures.",
+      "a": "36",
+      "near": [
+       "30",
+       "33"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Row: 3 pictures.",
+      "a": "60",
+      "near": [
+       "40",
+       "50"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Row: 4 pictures.",
+      "a": "80",
+      "near": [
+       "60",
+       "70",
+       "90"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Row: 8 pictures.",
+      "a": "16",
+      "near": [
+       "14",
+       "17"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Row: 9 pictures.",
+      "a": "18",
+      "near": [
+       "16",
+       "17"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 books. Row: 3 pictures.",
+      "a": "15",
+      "near": [
+       "10"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 books. Row: 5 pictures.",
+      "a": "25",
+      "near": [
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 books. Row: 7 pictures.",
+      "a": "35",
+      "near": [
+       "30",
+       "40"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-number-to-pictures",
+   "can": "draw",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "draw-it",
+    "pairs": [
+     {
+      "q": "Key: one picture is 10 books. Show 15 books.",
+      "a": "1 picture and a half",
+      "near": [
+       "2 pictures",
+       "2 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Show 25 books.",
+      "a": "2 pictures and a half",
+      "near": [
+       "1 picture and a half",
+       "2 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Show 45 books.",
+      "a": "4 pictures and a half",
+      "near": [
+       "3 pictures and a half",
+       "4 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Show 55 books.",
+      "a": "5 pictures and a half",
+      "near": [
+       "5 pictures",
+       "6 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Show 30 books.",
+      "a": "3 pictures",
+      "near": [
+       "2 pictures",
+       "2 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Show 40 books.",
+      "a": "4 pictures",
+      "near": [
+       "3 pictures",
+       "3 pictures and a half",
+       "4 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 books. Show 60 books.",
+      "a": "6 pictures",
+      "near": [
+       "5 pictures",
+       "5 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Show 6 books.",
+      "a": "1 picture and a half",
+      "near": [
+       "2 pictures",
+       "2 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Show 10 books.",
+      "a": "2 pictures and a half",
+      "near": [
+       "1 picture and a half",
+       "3 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Show 14 books.",
+      "a": "3 pictures and a half",
+      "near": [
+       "3 pictures",
+       "4 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Show 22 books.",
+      "a": "5 pictures and a half",
+      "near": [
+       "4 pictures and a half",
+       "5 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Show 12 books.",
+      "a": "3 pictures",
+      "near": [
+       "2 pictures",
+       "2 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 books. Show 20 books.",
+      "a": "5 pictures",
+      "near": [
+       "5 pictures and a half",
+       "6 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Show 30 books.",
+      "a": "1 picture and a half",
+      "near": [
+       "2 pictures",
+       "2 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Show 50 books.",
+      "a": "2 pictures and a half",
+      "near": [
+       "1 picture and a half",
+       "2 pictures",
+       "3 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Show 70 books.",
+      "a": "3 pictures and a half",
+      "near": [
+       "4 pictures",
+       "4 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Show 40 books.",
+      "a": "2 pictures",
+      "near": [
+       "2 pictures and a half",
+       "3 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 20 books. Show 60 books.",
+      "a": "3 pictures",
+      "near": [
+       "3 pictures and a half",
+       "4 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Show 9 books.",
+      "a": "1 picture and a half",
+      "near": [
+       "2 pictures",
+       "2 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Show 15 books.",
+      "a": "2 pictures and a half",
+      "near": [
+       "1 picture and a half",
+       "2 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Show 21 books.",
+      "a": "3 pictures and a half",
+      "near": [
+       "3 pictures",
+       "4 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Show 33 books.",
+      "a": "5 pictures and a half",
+      "near": [
+       "4 pictures and a half",
+       "5 pictures",
+       "6 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Show 18 books.",
+      "a": "3 pictures",
+      "near": [
+       "3 pictures and a half",
+       "4 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 6 books. Show 30 books.",
+      "a": "5 pictures",
+      "near": [
+       "4 pictures",
+       "4 pictures and a half",
+       "5 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Show 3 books.",
+      "a": "1 picture and a half",
+      "near": [
+       "2 pictures",
+       "2 pictures and a half"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Show 7 books.",
+      "a": "3 pictures and a half",
+      "near": [
+       "3 pictures",
+       "4 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Show 11 books.",
+      "a": "5 pictures and a half",
+      "near": [
+       "4 pictures and a half",
+       "5 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Show 4 books.",
+      "a": "2 pictures",
+      "near": [
+       "1 picture and a half",
+       "3 pictures"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 books. Show 8 books.",
+      "a": "4 pictures",
+      "near": [
+       "3 pictures and a half",
+       "4 pictures and a half"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-half-a-star",
+   "can": "means",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 3,
+      "k": "10 pages",
+      "a": "35 pages: the half star is 5 pages",
+      "odd": "it does here: 5 pages are half of 10; ask how your child sees it"
+     },
+     {
+      "n": 4,
+      "k": "2 birds",
+      "a": "9 birds: the half star is one whole bird",
+      "odd": "it does here: half of 2 birds is one bird; ask how your child sees it"
+     },
+     {
+      "n": 2,
+      "k": "5 people",
+      "a": "12 and a half people, and that cannot be: with a key of 5 people a half star has no meaning",
+      "odd": "right: nobody can be half a person"
+     },
+     {
+      "n": 5,
+      "k": "4 miles",
+      "a": "22 miles: the half star is 2 miles",
+      "odd": "it does here: 2 miles are half of 4; ask how your child sees it"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw a row: {n} stars and half a star | write the key: one star is {k}",
+   "ask": "ask: how much does the row show? what does the half star mean here? | then say: my friend thinks that a half star always means one half | ask: what do you tell my friend? | answer: {a}",
+   "watch": [
+    {
+     "see": "takes half of what the key says, and tells why",
+     "means": "may see that the key also rules the half",
+     "next": "ask: what would a quarter of a star be here? does that make sense?"
+    },
+    {
+     "see": "says {n} and a half",
+     "means": "may read the pictures without the key",
+     "next": "ask: how much is one whole star worth?"
+    },
+    {
+     "see": "counts the half star as a whole one",
+     "means": "may count shapes",
+     "next": "cut a paper star in two: is each part worth as much as before?"
+    },
+    {
+     "see": "says that it makes no sense here",
+     "means": "{odd}",
+     "next": "ask: which key would be better for these numbers?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "large-numbers-small-paper",
+   "can": "large",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "four books",
+      "w": "the number on the last page of each book"
+     },
+     {
+      "m": "four food packages, closed",
+      "w": "how many grams each one holds, printed on the front"
+     },
+     {
+      "m": "a list of films or shows",
+      "w": "how many minutes each of four films lasts"
+     }
+    ]
+   },
+   "materials": "paper | pencil | {m}",
+   "setup": "write down four numbers: {w}",
+   "ask": "ask: with one picture for each one, how many pictures would the longest row need? | choose a key together, so that no row has more than ten pictures | your child rounds to whole and half pictures and draws the graph | then: what can the graph still tell? what got lost? | right: it shows which has more; small differences and the exact numbers are lost",
+   "watch": [
+    {
+     "see": "chooses a key that fits the largest number and goes by it",
+     "means": "may see why a key is chosen before drawing",
+     "next": "ask: what would the graph look like with a key twice as large?"
+    },
+    {
+     "see": "chooses a key that is too small, runs out of paper",
+     "means": "a good way to find out",
+     "next": "ask: how many pictures do you want in the longest row? so what must one be worth?"
+    },
+    {
+     "see": "two different numbers get the same row",
+     "means": "that is what rounding does",
+     "next": "ask: is the graph wrong? how could you show the difference?"
+    },
+    {
+     "see": "wants quarter pictures too",
+     "means": "possible, but hard to read",
+     "next": "try one: can somebody else read it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading whole pictures with a key": "picture-graphs-read-create-2nd",
+  "which key lets you draw whole pictures": "picture-graphs-read-create-2nd"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/pictograph",
+  "https://www.doe.virginia.gov/home/showpublisheddocument/75279/639027637504300000 (summary only)",
+  "https://www.cambridgemaths.org/blogs/the-trouble-with-graphs/"
+ ],
+ "lines": {
+  "half-row": "How many books does the row show?",
+  "half-row.why": "count what the key says for each whole picture, then add half of it for the half picture",
+  "draw-it": "How do you draw this number?",
+  "draw-it.why": "see how often the key fits into the number; half of the key is half a picture"
+ }
+}

@@ -1,0 +1,484 @@
+{
+ "topic": "positive-and-negative-space",
+ "understand": {
+  "two": "positive space: the thing the picture is about; negative space: all around it and between its parts",
+  "share": "both share one edge: draw one and you have drawn the other",
+  "shape": "the gaps have shapes too, and you can draw them",
+  "flip": "sometimes the two can change places, as in a picture that is a vase or two faces",
+  "choice": "empty space is not left over; whether to fill it depends on the plan"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells the thing from the space"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "says what appears when only the space is colored or cut"
+  },
+  "gaps": {
+   "claim": "produce",
+   "does": "draws a thing by its gaps"
+  },
+  "flip": {
+   "claim": "transfer",
+   "does": "makes a picture in which thing and space change places"
+  }
+ },
+ "errors": {
+  "takes-a-gap-for-the-thing": {
+   "looks": "counts a gap as part of the thing",
+   "suggests": "may think of the whole thing with all that lies inside",
+   "next": "ask: could you put a finger through there?"
+  },
+  "takes-the-thing-for-a-gap": {
+   "looks": "counts a part of the thing as space",
+   "suggests": "may think that thin or pale parts are nothing",
+   "next": "ask: could you touch it?"
+  },
+  "thinks-white-is-nothing": {
+   "looks": "says nothing can be seen",
+   "suggests": "may think that a thing must be colored to be there",
+   "next": "cover the colored part: what edge is left?"
+  },
+  "forgets-the-shared-edge": {
+   "looks": "gives the piece and the hole different shapes",
+   "suggests": "may not think of one cut as making both",
+   "next": "lay the piece back into its hole"
+  }
+ },
+ "lines": {
+  "side": "the picture is about the thing named first. is this the thing, or the space around and between?",
+  "side.pos": "this part belongs to the thing itself: positive space",
+  "side.neg": "here the thing is not; you see the space around it or through it: negative space",
+  "space.cat": "what can you see now?",
+  "space.cat.why": "the black ends where the cat begins; so the cat is there in white",
+  "space.star": "what can you see?",
+  "space.star.why": "the hole has the edge of the star, and yellow shows through",
+  "space.handle": "which shape have you colored?",
+  "space.handle.why": "the gap has an edge all around: the inside of the handle and the wall of the cup",
+  "space.chair": "what is left white?",
+  "space.chair.why": "all that is not space is chair",
+  "space.key": "whose edge is right?",
+  "space.key.why": "it is one and the same edge, seen from two sides",
+  "space.vase": "who is right?",
+  "space.vase.why": "the edge of the vase is also the edge of the faces; you can see either",
+  "space.letter": "can the word be read?",
+  "space.letter.why": "the letters stay white and keep their edges",
+  "space.hole": "which one has the same edge as the hole?",
+  "space.hole.why": "one cut makes both the piece and the hole"
+ },
+ "tasks": [
+  {
+   "id": "thing-or-space",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "side",
+    "groups": {
+     "pos": "The thing: positive",
+     "neg": "The space: negative"
+    },
+    "items": [
+     {
+      "t": "A doughnut: its sugar crust",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A mug: its handle",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A tree: a thin twig",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A bicycle: one spoke",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A chair: its left leg",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "Scissors: the two metal rings",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A fence: one white board",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A white cat on black: its tail",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A ladder: the third rung",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A letter A: the bar in the middle",
+      "g": "pos",
+      "e": {
+       "neg": "takes-the-thing-for-a-gap"
+      }
+     },
+     {
+      "t": "A doughnut: the hole",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A mug: what lies between cup and handle",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A tree: the sky between two branches",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A bicycle: the air between the spokes",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A chair: what you see between the legs",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "Scissors: the inside of the metal rings",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A fence: the slits between the boards",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A white cat on black: the black all around",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A ladder: the opening between two rungs",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "t": "A letter O: the round spot in its middle",
+      "g": "neg",
+      "e": {
+       "pos": "takes-a-gap-for-the-thing"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "color-only-the-space",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "space",
+    "items": [
+     {
+      "id": "cat",
+      "show": "You trace a cat on white paper. You color everything around it black.",
+      "a": "A white cat",
+      "no": {
+       "A black cat": "forgets-the-shared-edge",
+       "Nothing: the cat has no color": "thinks-white-is-nothing"
+      }
+     },
+     {
+      "id": "star",
+      "show": "You cut a star out of black paper and hold the sheet with the hole over a yellow one.",
+      "a": "A yellow star",
+      "no": {
+       "A black star": "forgets-the-shared-edge",
+       "A yellow circle": "forgets-the-shared-edge"
+      }
+     },
+     {
+      "id": "handle",
+      "show": "You color only the gap inside a cup handle.",
+      "a": "A shape like a D or an ear",
+      "no": {
+       "The whole cup": "takes-a-gap-for-the-thing",
+       "No shape: a gap has none": "thinks-white-is-nothing"
+      }
+     },
+     {
+      "id": "chair",
+      "show": "You color all the gaps of a chair and all the space around it. You leave the chair out.",
+      "a": "The chair itself",
+      "no": {
+       "Only its seat": "takes-the-thing-for-a-gap",
+       "The space under it": "takes-a-gap-for-the-thing"
+      }
+     },
+     {
+      "id": "key",
+      "show": "Two people trace one key. One colors the key, the other colors all around it.",
+      "a": "Both",
+      "no": {
+       "Only the first": "thinks-white-is-nothing",
+       "Only the second": "forgets-the-shared-edge"
+      }
+     },
+     {
+      "id": "vase",
+      "show": "A picture shows a white vase on black. A friend sees two black faces that look at each other.",
+      "a": "You and the friend",
+      "no": {
+       "The friend": "forgets-the-shared-edge",
+       "You: black is only background": "thinks-white-is-nothing"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "White paper. You color all around a word, close to its letters.",
+      "a": "Yes, in white",
+      "no": {
+       "Yes, but mirrored": "forgets-the-shared-edge",
+       "No: it was never written": "thinks-white-is-nothing"
+      }
+     },
+     {
+      "id": "hole",
+      "show": "You cut a fish out of a sheet.",
+      "a": "The paper fish",
+      "no": {
+       "The whole sheet": "forgets-the-shared-edge",
+       "A bigger fish": "forgets-the-shared-edge"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "draw-only-the-gaps",
+   "can": "gaps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a chair, seen from the side",
+      "gap": "between the legs, and between seat and back"
+     },
+     {
+      "thing": "an open pair of blunt scissors on white paper",
+      "gap": "inside the two rings and between the blades"
+     },
+     {
+      "thing": "a houseplant or a bare branch on a light wall",
+      "gap": "between the stems"
+     },
+     {
+      "thing": "your child's own hand with spread fingers on paper",
+      "gap": "between the fingers"
+     }
+    ]
+   },
+   "materials": "{thing} | paper | crayons",
+   "setup": "sit so that you see the gaps well: {gap}",
+   "ask": "say: today we do not draw the thing at all, only the air | choose one gap: what shape is it? draw just that shape and color it in | then the gap beside it, then the space all around, up to the edge of the sheet | the thing stays white | step back: what do you see? | ask: which gap surprised you? | then compare one gap on the paper with the real one: longer, narrower? | for you: in one study this way helped some children to show what overlaps what, but not to show depth; it is one tool, not the best for all",
+   "watch": [
+    {
+     "see": "colors a gap without drawing the thing first",
+     "means": "can look at the space",
+     "next": "ask: which gap has the oddest shape?"
+    },
+    {
+     "see": "draws the chair and colors around it",
+     "means": "a common way, and a good start",
+     "next": "now one gap alone, on a new sheet"
+    },
+    {
+     "see": "the gaps do not fit together",
+     "means": "one was too wide",
+     "next": "measure one gap with the pencil and compare it with the next"
+    },
+    {
+     "see": "says that there is nothing there",
+     "means": "thinks of things only",
+     "next": "hold colored paper behind the gap"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "out-over-the-edge",
+   "can": "flip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cut": "one half circle on each side of the square"
+     },
+     {
+      "cut": "a leaf shape from one side, a triangle from the next"
+     },
+     {
+      "cut": "half a face or half a tree along one side"
+     }
+    ]
+   },
+   "materials": "a square of black paper, as wide as a hand is long | a big white sheet | scissors | a glue stick | a pencil",
+   "setup": "lay the black square in the middle of the white sheet",
+   "ask": "draw on the black square, starting and ending at the edge: {cut} | cut it out in one piece | flip each piece over its own edge like a page in a book, so that it lies outside and touches the place it came from | glue all | ask: where is the white shape? where is the black one? which one is the thing? | ask somebody: do you see black on white or white on black? | nothing was added, nothing thrown away",
+   "watch": [
+    {
+     "see": "flips the piece like a page",
+     "means": "keeps the shared edge",
+     "next": "ask: can you cut a small piece out of the flipped one and flip it back?"
+    },
+    {
+     "see": "slides it out without flipping",
+     "means": "then the two do not mirror each other",
+     "next": "hold a finger on the edge and turn the piece over it"
+    },
+    {
+     "see": "cuts right through a corner",
+     "means": "the piece has no edge to turn on",
+     "next": "start a little away from the corner"
+    },
+    {
+     "see": "cuts many tiny pieces",
+     "means": "hard to keep in order",
+     "next": "flip each one before cutting the next"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | glue stick or white school glue with the AP seal, not for eating | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "birds-or-fish",
+   "can": "flip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "Sky and Water I by M. C. Escher, a woodcut from 1938",
+      "ask2": "start at the top with a black bird and go down slowly: where does it stop being a bird? what are the fish made of?",
+      "ans": "high up the birds are black and the white between them is sky; low down the fish are white and the black between them is water; in the middle both fit into each other"
+     },
+     {
+      "pic": "a cut paper: fold a dark sheet, cut half a vase along the fold so that its side looks like a face from the side, open it, lay it on white",
+      "ask2": "what do you see in the dark part, what in the white part beside it?",
+      "ans": "a vase, or two faces that look at each other; most people can see only one at a time"
+     }
+    ]
+   },
+   "materials": "{pic} | paper | a pencil",
+   "setup": "a grown-up opens or makes it; look without a word first",
+   "ask": "ask: what do you see? and what else? | {ask2} | answer: {ans} | ask: can you see both at the same moment? | then your child tries it: two simple shapes that fit into each other, one dark, one light | show it to somebody: what do they see first?",
+   "watch": [
+    {
+     "see": "jumps back and forth between the two",
+     "means": "sees that thing and space can swap",
+     "next": "ask: what do you do with your eyes to make it change?"
+    },
+    {
+     "see": "sees only one of them",
+     "means": "happens to many people",
+     "next": "cover one half, or trace its edge with a finger"
+    },
+    {
+     "see": "own try has gaps between the two",
+     "means": "that is the hard part",
+     "next": "use one line for both and color only one side"
+    },
+    {
+     "see": "says that one of them is the right one",
+     "means": "is used to one answer",
+     "next": "ask: does the edge belong to this one or to that one?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "how much space around a thing": "shape-and-space-interaction",
+  "logos of firms": "no brands; the page used two",
+  "better drawing through gaps": "mixed results in the one study we read"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.968918/full",
+  "https://escherinhetpaleis.nl/en/about-escher/masterpieces/sky-and-water-i"
+ ]
+}

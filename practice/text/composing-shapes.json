@@ -1,0 +1,182 @@
+{
+ "title": "Putting shapes together",
+ "intro": "Your child is learning that shapes touching along whole edges of the same length make a bigger shape, with no gap and no overlap. A piece can be slid, turned or flipped over to fit, and the same outline can often be filled in more than one way.",
+ "errors": {},
+ "tasks": {
+  "fill-it-two-ways": {
+   "title": "Fill it two ways",
+   "materials": "Paper pieces: 2 squares with 3-inch sides, and 4 triangles made by cutting two more such squares from corner to corner. A sheet of paper and a pencil.",
+   "setup": "While your child looks away, lay out {lay}. Draw around the outside, take the pieces away and mix them. The outline is {shape}.",
+   "say": "\"Fill it right up. No gaps. Nothing over the line.\" Tell your child they may not need every piece. Then say, \"Now fill it another way, with different pieces.\" Ways that work: {ways}.",
+   "watch": [
+    {
+     "see": "Fills it, then finds a second way.",
+     "means": "Your child may see that pieces can stand in for each other.",
+     "next": "Ask, \"Which pieces took the place of the square?\""
+    },
+    {
+     "see": "Tries, turns and tries again.",
+     "means": "This is how fitting is learned.",
+     "next": "Wait, and say what you see: \"You turned it.\""
+    },
+    {
+     "see": "Leaves a gap or lets a piece stick out.",
+     "means": "Your child may be looking at the picture rather than the edges.",
+     "next": "Run a finger along the line and ask, \"Where can you still see paper? What sticks out?\""
+    },
+    {
+     "see": "Fills it once and says that is all.",
+     "means": "Your child may think that there is only one way.",
+     "next": "Take off one square, or two triangles that make one, and ask, \"What else could go in that space?\""
+    },
+    {
+     "see": "Cannot get started.",
+     "means": "An empty outline is hard.",
+     "next": "Put one piece in for your child and let them go on."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "1 square, 1 triangle above it and 1 to its right, square corners all pointing the same way as the big one": "1 square, 1 triangle above it and 1 to its right, with square corners all pointing the same way as the big one",
+    "a boat: long side on top, shorter side below": "a boat with the long side on top and the shorter side below",
+    "1 square with a triangle at each end, a short side of each against the square; the left one has its other short side level with the bottom of the square, the right one level with the top": "1 square with a triangle at each end, a short side of each against the square. The left triangle has its other short side level with the bottom of the square, and the right one level with the top"
+   }
+  },
+  "one-piece-is-wrong": {
+   "title": "What is not right",
+   "materials": "Paper pieces: 3 squares with 3-inch sides, and 4 triangles made by cutting two more such squares from corner to corner. A sheet of paper and a pencil.",
+   "setup": "Your child looks away until all is laid out. First lay the pieces the right way and draw the outline. The right way: {right}. Keep unused squares out of sight. Then swap to the wrong way: {wrong}. {spare}.",
+   "say": "\"Somebody was in a hurry. This should fill the shape exactly.\" Ask, \"What is not right? Can you mend it?\" One way: {fix}.",
+   "watch": [
+    {
+     "see": "Points to the place and mends it.",
+     "means": "Your child may be comparing each edge with the line.",
+     "next": "Mix up the pieces and let your child set a wrong one for you."
+    },
+    {
+     "see": "Takes everything off and starts again.",
+     "means": "That is fair, since it can be mended that way too.",
+     "next": "Ask at the end, \"What was the trouble? Was a piece too big, or one missing?\""
+    },
+    {
+     "see": "Pushes the pieces about, and adds or swaps nothing.",
+     "means": "Your child may hope that it will fit if moved.",
+     "next": "Trace the line at that place with a finger and ask, \"What shape would just fit there?\""
+    },
+    {
+     "see": "Says it looks fine.",
+     "means": "Small gaps and overlaps are easy to miss.",
+     "next": "Run a finger around the line together, slowly."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "put the other 3 triangles beside it": "Put the other 3 triangles beside it",
+    "1 square, 1 triangle above it and 1 to its right, square corners all pointing the same way as the big one: a big triangle": "1 square, 1 triangle above it and 1 to its right, with square corners all pointing the same way as the big one, to make a big triangle",
+    "1 square with a triangle at each end, a short side of each against the square, the left one level with the bottom of the square, the right one level with the top: a slanted shape": "1 square with a triangle at each end, a short side of each against the square, the left one level with the bottom of the square and the right one level with the top, to make a slanted shape"
+   }
+  },
+  "where-did-the-sides-go": {
+   "title": "Where did sides go",
+   "materials": "{pieces}. Tape and a crayon.",
+   "setup": "Put the pieces apart on the table. Count the sides of each piece together: {before} altogether.",
+   "say": "\"When we push {edges} together, how many sides will the new shape have? Guess.\" Push them together, tape across the join, run a finger around the outside and count. Ask, \"Where did the others go?\" The answer: {after}.",
+   "watch": [
+    {
+     "see": "Counts only around the outside and says that the edges which touch are inside now.",
+     "means": "Your child may see why the number drops.",
+     "next": "Draw over the join with crayon and ask, \"Is it a side?\""
+    },
+    {
+     "see": "Guesses {before}.",
+     "means": "A sensible guess that adds up the sides and forgets the join.",
+     "next": "Ask, \"Can your finger still run along that edge from the outside?\""
+    },
+    {
+     "see": "Counts two sides that make one straight line as two.",
+     "means": "That is close, since they were two before.",
+     "next": "Slide a finger along and ask, \"Is there a corner between them?\""
+    },
+    {
+     "see": "{odd}.",
+     "means": "That is right as well.",
+     "next": "Count that one too. The number of sides is {oddn}."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "4: a long rectangle": "4 sides, a long rectangle",
+    "4: a square": "4 sides, a square",
+    "4: two of the edges run on in one straight line": "4 sides, because two of the edges run on in one straight line",
+    "4: a longer rectangle": "4 sides, a longer rectangle",
+    "slides one square along, so that only part of the sides touch": "Slides one square along, so that only part of the sides touch",
+    "pushes two short edges together instead": "Pushes two short edges together instead",
+    "pushes the long edge of the triangle to the square instead": "Pushes the long edge of the triangle to the square instead",
+    "makes an L instead of a row": "Makes an L instead of a row",
+    "7, or 6 if a corner is level,": "7, or 6 if a corner is level"
+   }
+  },
+  "turn-it-or-flip-it": {
+   "title": "Turn it or flip",
+   "materials": "One white paper rectangle, 6 inches by 3, colored lightly with crayon on one side, then cut from corner to corner into 2 long triangles. A sheet of paper and a pencil.",
+   "setup": "While your child looks away, start with both colored sides up and make {target}: {how}. Draw around it and take the pieces away. Then lay both pieces down colored side up, pointing the same way.",
+   "say": "\"Can you fill this with both colored sides still up, only sliding and turning? Or do you have to flip one over?\" Your child bets, then tries. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tries turning first, and flips only if nothing else fits.",
+     "means": "Your child is testing one kind of move at a time.",
+     "next": "Ask, \"How can we tell afterwards that one was flipped?\" The white side shows."
+    },
+    {
+     "see": "Flips a piece and says that it was turned.",
+     "means": "The two words are easy to mix.",
+     "next": "Do both with a flat hand: turn it on the table, then flip it, palm up."
+    },
+    {
+     "see": "Flips both.",
+     "means": "With both flipped, the two still match each other as they did before.",
+     "next": "Start again with the colored sides up and change only one."
+    },
+    {
+     "see": "Fits it, but cannot say which move.",
+     "means": "The hands may know before the words do.",
+     "next": "Do it again slowly and say each move aloud."
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "long edges together, one piece turned half round": "long edges together, one piece turned halfway around",
+    "6-inch edges together, one piece turned half round": "6-inch edges together, one piece turned halfway around"
+   }
+  },
+  "your-words-my-hands": {
+   "title": "Your words, my hands",
+   "materials": "{pieces}. A sheet of paper and a pencil.",
+   "setup": "Make {shape}, draw around it and take the pieces off. Put one piece back in its place. Hold the other in your hand, {start}.",
+   "say": "\"My hands only do what you tell them: slide, turn, flip over, stop. No pointing.\" Do exactly what your child says, and no more. Stop when the outline is full.",
+   "watch": [
+    {
+     "see": "Tells one move, looks, then tells the next.",
+     "means": "Your child may see the move before it is made.",
+     "next": "Swap, so that you give the words."
+    },
+    {
+     "see": "Says only, \"Put it there.\"",
+     "means": "Your child knows the place and may lack words for the move.",
+     "next": "Hold the piece still and ask, \"Slide, turn or flip?\""
+    },
+    {
+     "see": "Reaches for the piece.",
+     "means": "Showing is easier than telling.",
+     "next": "Let your child do it once, then tell it again to you."
+    },
+    {
+     "see": "Says turn, and the piece goes around the other way.",
+     "means": "One word is not enough for this.",
+     "next": "Ask, \"Which way? Show me with a finger in the air.\""
+    }
+   ],
+   "safety": "You do the cutting and put the scissors out of reach after. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

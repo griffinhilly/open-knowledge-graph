@@ -1,0 +1,147 @@
+{
+ "title": "Telling o'clock",
+ "intro": "Your child is learning to take two looks at a clock: is the long hand on 12, and then which hour does the short hand name? The numbers tell the time, whichever way up the clock hangs.",
+ "errors": {
+  "swaps-the-hands": {
+   "means": "Your child may take the long hand for the one that names the hour.",
+   "next": "Lay a long and a short paper hand side by side and say which one names the hour."
+  },
+  "one-hour-off": {
+   "means": "Your child may have looked quickly, or misread a number.",
+   "next": "Trace the short hand out to its number and say the number aloud."
+  }
+ },
+ "tasks": {
+  "exact-just-after-nearly": {
+   "title": "Exactly o'clock or not",
+   "materials": "Four clocks drawn on paper, each with 1 to 12, and a pencil. Also a paper clock with a long and a short paper hand, if you have one.",
+   "setup": "Draw a long and a short hand on each. First clock: short hand on {h}, long hand on 12. Second: short hand on {j}, long hand on 12. Third: short hand a little past {h}, long hand on 3. Fourth: short hand nearly at {k}, long hand on 10. Lay them down mixed up.",
+   "say": "\"Some of these show exactly something o'clock, some do not. Find the ones that do.\" Then, \"What time do they show?\" Then, about the other two, \"Has {h} o'clock just gone by, or is {k} o'clock coming soon?\" The exact ones are {h} o'clock and {j} o'clock. With the long hand on 3, {h} o'clock has gone by. With the long hand on 10, it is soon {k} o'clock.",
+   "watch": [
+    {
+     "see": "Looks at the long hand first, then reads the short one.",
+     "means": "Your child may use the two looks as a habit.",
+     "next": "Have your child draw one exact clock and one that is not, for you to sort."
+    },
+    {
+     "see": "Takes all four as exact hours.",
+     "means": "Your child may look at the short hand only.",
+     "next": "Cover the short hands and ask, \"Which long hands are right at the top?\""
+    },
+    {
+     "see": "Says 12 o'clock for both exact ones.",
+     "means": "Your child may read the long hand.",
+     "next": "Cover the long hands and ask, \"What do the short ones say?\""
+    },
+    {
+     "see": "Finds the exact ones, but is not sure about the others.",
+     "means": "Sorting is the main thing here.",
+     "next": "Move the hands of a paper clock from {h} to {k}, and stop at both places."
+    }
+   ],
+   "safety": "Paper hands are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "what-shape-do-the-hands-make": {
+   "title": "Shapes made by hands",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper.",
+   "setup": "Lay both hands beside the clock. The rule: the long hand has to stay on 12, and only the short hand may move from number to number. Make the short hand no wider than the long one. At 12 the long one goes on top and hides the short one.",
+   "say": "\"Can you make an o'clock where the hands look like this: {shape}?\" Then, \"What time is it? Is there another one?\" The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Makes the shape and names the hour from the short hand.",
+     "means": "Your child may know what each hand does.",
+     "next": "Have your child make an o'clock and tell you its shape, and you name the time."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Makes the shape with the long hand away from 12.",
+     "means": "The shape is right, but the rule got lost.",
+     "next": "Ask, \"Where must the long hand be for an o'clock?\""
+    },
+    {
+     "see": "Tries one number after the other.",
+     "means": "It is a good way to find out.",
+     "next": "Ask, \"What changes each time the short hand moves on?\""
+    }
+   ],
+   "safety": "Paper hands are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach.",
+   "values": {
+    "says 12 o'clock": "Says 12 o'clock.",
+    "says that the clock is broken or a hand is missing": "Says that the clock is broken or a hand is missing.",
+    "finds one, is sure there is no other": "Finds one, and is sure there is no other.",
+    "may name the hour from the long hand": "Your child may name the hour from the long hand.",
+    "may expect to see two hands": "Your child may expect to see two hands.",
+    "may look at one side of the clock only": "Your child may look at one side of the clock only.",
+    "ask: which hand names the hour? where is it?": "Ask, \"Which hand names the hour? Where is it?\"",
+    "lift the top hand: what is under it?": "Lift the top hand and ask, \"What is under it?\"",
+    "ask: could the corner be on the other side too?": "Ask, \"Could the corner be on the other side too?\"",
+    "ask: could the slice be on the other side too?": "Ask, \"Could the slice be on the other side too?\""
+   }
+  },
+  "which-bus-is-next": {
+   "title": "Which bus is next",
+   "materials": "Five clocks drawn on paper, each with 1 to 12, one more sheet of paper, a pencil and a toy.",
+   "setup": "Draw the hands, with the long hand on 12 on all of them. Four are the bus times of this afternoon and evening, in a row: short hand on 2, on 5, on 8 and on 11. The fifth is the time now: short hand on {now}. Do not say the times.",
+   "say": "\"The toy is at the bus stop. This clock shows the time now, and those show when a bus comes. Which bus will be the next one for the toy? How long is the wait?\" It is {now} o'clock, so the next bus is at {nx} o'clock. The wait is {wait}.",
+   "watch": [
+    {
+     "see": "Reads the clocks, picks {nx} and tells the wait.",
+     "means": "Your child may use the clock to decide something.",
+     "next": "Have your child draw a new clock for the time now, some time before 11. You look for the bus."
+    },
+    {
+     "see": "Picks {nx}, but does not know how long.",
+     "means": "Working out how long is one more step.",
+     "next": "Walk a finger around the clock from {now} to {nx} and count the moves."
+    },
+    {
+     "see": "Picks another bus.",
+     "means": "Your child may have misread a clock, or gone by the first in the row.",
+     "next": "Read all five clocks aloud together and ask, \"Which bus times are later than now?\""
+    },
+    {
+     "see": "Says 12 o'clock for the clocks.",
+     "means": "Your child may read the long hand.",
+     "next": "Cover the long hands and read again."
+    }
+   ]
+  },
+  "the-clock-that-hangs-wrong": {
+   "title": "The clock hangs wrong",
+   "materials": "A paper plate or paper circle with 1 to 12, and a clearly long hand and a clearly short hand cut from paper. Draw a line under the 6 and under the 9, to show which way up they go.",
+   "setup": "Out of sight, set {h} o'clock: short hand on {h}, long hand on 12. Stick both hands down with a bit of tape, with no pins, since loose hands slide. Then turn the whole clock, hands and all, so that the 12 is at the {side} as your child sees it. Sit side by side.",
+   "say": "\"Somebody hung this clock up wrong. Can we still tell the time? What time is it?\" Then turn it until 12 is at the top. Ask, \"Did the time change? Why not?\" It is {h} o'clock both times, because the hands still point to the same numbers.",
+   "watch": [
+    {
+     "see": "Says {h} o'clock, by the numbers or by turning the clock in the head.",
+     "means": "Your child may know that the numbers tell the time.",
+     "next": "Turn it another way and ask again."
+    },
+    {
+     "see": "Says {p} o'clock.",
+     "means": "Your child may go by the place where the short hand points, as on a clock that hangs right.",
+     "next": "Ask, \"Which number is at the end of the short hand?\""
+    },
+    {
+     "see": "Turns the clock or their own head first.",
+     "means": "It is a clever way.",
+     "next": "Ask, \"Did the hands move when you turned it?\""
+    },
+    {
+     "see": "Says that nobody can tell.",
+     "means": "A turned clock can look all new.",
+     "next": "Find the 12 together and ask, \"Is the long hand on it?\""
+    }
+   ],
+   "safety": "Paper hands are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "find-the-clock": {
+   "title": "Find the o'clock",
+   "about": "Your child picks the clock that shows a spoken hour."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "title": "Multiplication as equal groups",
+ "intro": "Your child is learning that 3 × 4 is short for 3 groups of 4, and that × needs equal groups. Some books and countries read it the other way, and the total is the same.",
+ "errors": {
+  "chooses-another-way": {
+   "means": "Your child may go by the numbers or by one word instead of by what happens.",
+   "next": "Draw the story. Ask whether something is added, taken away, repeated or shared."
+  },
+  "adds-instead": {
+   "means": "Your child may be adding the two numbers on the page.",
+   "next": "Draw 3 circles with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the count for each group in a row, then count the groups."
+  }
+ },
+ "tasks": {
+  "which-sign-fits": {
+   "title": "Which sign fits",
+   "about": "This checks whether your child can pick the sign that fits a story."
+  },
+  "small-groups-of": {
+   "title": "Small groups of",
+   "about": "This checks whether your child can work out a small multiplication."
+  },
+  "draw-what-it-says": {
+   "title": "Draw what it says",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {g} × {n} on the paper.",
+   "say": "\"Draw something that shows this.\" Ask, \"Where is the {g} in your drawing? Where is the {n}?\" Have your child write the long sum under it. Then say, \"Draw {n} × {g}. What stays the same, and what is different?\" Answer: here {g} × {n} is {g} groups of {n}, {sum} = {t}. {n} × {g} is {n} groups of {g}, also {t}.",
+   "watch": [
+    {
+     "see": "Draws equal groups and points to both numbers.",
+     "means": "Your child may know what each number does.",
+     "next": "Ask, \"How would you draw 1 × {n}?\""
+    },
+    {
+     "see": "Draws {n} groups of {g} first.",
+     "means": "Your child read it the other way round, as some books do. The total is the same.",
+     "next": "Say which way this page reads it. Then ask for the other one."
+    },
+    {
+     "see": "Draws {g} things and {n} things.",
+     "means": "Your child may read × as \"and\".",
+     "next": "Say it as {g} groups of {n}, and draw one group first."
+    },
+    {
+     "see": "Writes the answer, with no groups.",
+     "means": "Your child may know the fact and not yet show what it means.",
+     "next": "Ask, \"How would you show it to someone who has never seen this sign?\""
+    }
+   ]
+  },
+  "two-stories": {
+   "title": "Two stories",
+   "materials": "Paper and a pencil, if wanted.",
+   "setup": "Write {g} × {n} and {g} + {n} side by side.",
+   "say": "\"Make up a short story for each.\" Ask, \"How many are there in each story?\" Many stories are right. For ×, one is: {mul} ({t}). For +, one is: {add} ({s}).",
+   "watch": [
+    {
+     "see": "Tells one story with the same number in every group, and one that puts two amounts together.",
+     "means": "Your child may know what each sign means.",
+     "next": "Ask, \"Can you change one word so that the first story does not fit × any more?\""
+    },
+    {
+     "see": "Tells the same kind of story for both.",
+     "means": "Your child may not hear the difference between the signs yet.",
+     "next": "Draw both stories side by side."
+    },
+    {
+     "see": "Tells a × story with groups of different size.",
+     "means": "Your child may think that any groups will do.",
+     "next": "Ask, \"How many in each? Is it the same everywhere?\""
+    },
+    {
+     "see": "Has no idea for a story.",
+     "means": "A story from nothing is hard.",
+     "next": "Give the things: bags and apples, or cars and wheels."
+    }
+   ]
+  },
+  "can-we-use-times": {
+   "title": "Can we use times?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw bags with these numbers of dots in them: {gr}.",
+   "say": "Ask, \"Can we write this with ×? How? If not all of it, which part?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Sees which bags are equal, and writes that part with ×.",
+     "means": "Your child may know that × needs equal groups.",
+     "next": "Let your child draw bags for you, and ask whether you can use × there."
+    },
+    {
+     "see": "{bad}",
+     "means": "{bm}",
+     "next": "{bn}"
+    },
+    {
+     "see": "Adds all the numbers one by one.",
+     "means": "It is right for the total.",
+     "next": "Ask, \"Which numbers are the same? How often?\""
+    },
+    {
+     "see": "Wants to add or move dots so that the bags match.",
+     "means": "It is a good idea, but then it is another picture.",
+     "next": "Ask, \"And with the bags just as they are?\""
+    }
+   ],
+   "values": {
+    "writes 4 × 3": "Writes 4 × 3.",
+    "writes 3 + 4": "Writes 3 + 4.",
+    "writes 3 × 5": "Writes 3 × 5.",
+    "writes 5 + 2": "Writes 5 + 2.",
+    "writes 3 × 6": "Writes 3 × 6.",
+    "may not notice that the last bag has only 2": "Your child may not notice that the last bag has only 2.",
+    "may not notice that the last bag has only 1": "Your child may not notice that the last bag has only 1.",
+    "may not notice that the last bag has only 4": "Your child may not notice that the last bag has only 4.",
+    "may put a plus between the two numbers": "Your child may put a plus between the two numbers.",
+    "ask: how many in each bag? say all four numbers": "Ask, \"How many in each bag? Say all four numbers.\"",
+    "ask: how many in each bag? say all three numbers": "Ask, \"How many in each bag? Say all three numbers.\"",
+    "ask: how many dots are there really? count one bag, then the next": "Ask, \"How many dots are there really?\" Count one bag, then the next."
+   }
+  }
+ }
+}

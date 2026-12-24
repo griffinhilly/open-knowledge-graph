@@ -1,0 +1,116 @@
+{
+ "title": "Near doubles up to 20",
+ "intro": "Your child is learning to use a double to work out two neighbor numbers: go one up from the smaller double, or one down from the bigger one. Numbers that are two apart can be made into a double by moving one over. Any way of working that gives the right number is right.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "Lay it out with blocks. Name the first pile, then touch only the others while your child counts on."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Put out both piles and move a finger around all of them. Ask, \"How many in all?\""
+  }
+ },
+ "tasks": {
+  "which-double-helps-you": {
+   "title": "Which double helps?",
+   "materials": "Nothing, or blocks if your child wants them.",
+   "setup": "Any quiet moment will do: walking, waiting, or at the table.",
+   "say": "\"{a} and {b}. That is not a double, but doubles live next door. Which double could help? How do you get from there to {a} and {b}?\" The answer is {t}. {l} and {l} is {lt}, and one more. Or {h} and {h} is {ht}, and one less.",
+   "watch": [
+    {
+     "see": "Names either double and goes one step the right way.",
+     "means": "Your child may use a known sum to find a new one.",
+     "next": "Ask, \"Does the other double work too?\""
+    },
+    {
+     "see": "Names a double, then goes the wrong way.",
+     "means": "Your child may know that it is one step, and not which way.",
+     "next": "Ask, \"Is {a} and {b} more than your double, or less?\" Show it with two towers."
+    },
+    {
+     "see": "Fills up to ten, counts on, counts all from one, or just knows it, and gets {t}.",
+     "means": "It is right, and another good way.",
+     "next": "Say, \"That works.\" Then ask, only for fun, \"Is there a double near it?\""
+    },
+    {
+     "see": "Does not know the double.",
+     "means": "The bigger doubles may still be new.",
+     "next": "Build it with blocks: two equal towers first, then change one."
+    },
+    {
+     "see": "Says nothing for a while.",
+     "means": "Your child may be working it out.",
+     "next": "Use no clock and do not hurry. Thinking time is not a mistake."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "toy-went-next-door": {
+   "title": "Toy went next door",
+   "materials": "A soft toy, and {t} large blocks that you keep back at first. If you have no blocks for towers, make two rows on the floor with spoons or playing cards.",
+   "setup": "Say, \"Toy wants to know how many {a} and {b} make, and starts with a double.\"",
+   "say": "Speak as Toy: \"{says}!\" Then ask, \"The double is right, so what went wrong? How can you show Toy?\" The answer is {t}. What happened: {slip}.",
+   "watch": [
+    {
+     "see": "Tells what Toy should have done after the double.",
+     "means": "Your child may see how the sum and the double differ.",
+     "next": "Let your child be Toy and make a slip for you to find."
+    },
+    {
+     "see": "Works out {t} another way.",
+     "means": "It is right. Your child has the number, and not yet the slip.",
+     "next": "Ask, \"Is Toy too high or too low?\""
+    },
+    {
+     "see": "Says that the double is wrong.",
+     "means": "The double was right this time. Your child may be looking for the slip in the first place.",
+     "next": "Check the double with fingers or blocks, then hear Toy again."
+    },
+    {
+     "see": "Agrees with Toy.",
+     "means": "Your child may trust Toy, or have lost the story.",
+     "next": "Build {a} and {b} as two towers and count."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "make-the-towers-match": {
+   "title": "Make the towers match",
+   "materials": "{t} large blocks. If you have no blocks for towers, make two rows on the floor with spoons or playing cards.",
+   "setup": "Build two towers side by side, one of {a} blocks and one of {b}. If towers fall, make two rows on the floor.",
+   "say": "\"These two are not the same. Make them match. No new blocks come in and none go out.\" Ask, \"What did you do? What double is it now? How many blocks altogether?\" Then ask, \"Did the number of blocks change?\" The answer: move one over to make {m} and {m}, that is {t}.",
+   "watch": [
+    {
+     "see": "Moves one across and tells the double.",
+     "means": "Your child may see that moving keeps the total.",
+     "next": "Say two such numbers with no blocks and ask, \"What would the double be?\""
+    },
+    {
+     "see": "Takes blocks off the taller tower and keeps them.",
+     "means": "The towers match, but some blocks went out.",
+     "next": "Say, \"Every block wants a place.\""
+    },
+    {
+     "see": "Moves two, so that the other tower is taller.",
+     "means": "Your child may be moving as many as the towers differ by.",
+     "next": "Ask, \"How many over there now?\" Try one at a time."
+    },
+    {
+     "see": "Counts them all to find the total.",
+     "means": "It is right, and a sure way.",
+     "next": "Ask, \"Did any come in or go out?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "neighbors-of-doubles": {
+   "title": "Next door to doubles",
+   "about": "Your child picks the total of two numbers that are one apart, with totals past ten."
+  }
+ }
+}

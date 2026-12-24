@@ -1,0 +1,352 @@
+{
+ "topic": "word-problems-addition-subtraction-1st",
+ "understand": {
+  "word": "words such as more, left, fewer or altogether do not tell which sum to do; the whole story does",
+  "bar": "a drawing of the whole, its parts or the difference shows what is looked for",
+  "sense": "not every story can be worked out, and not every number in it is needed"
+ },
+ "can": {
+  "draw": {
+   "claim": "produce",
+   "does": "draws a story as bars or dots and finds the number, also when a word points the wrong way"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells a story that fits a given sum, without the usual words"
+  },
+  "enough": {
+   "claim": "explain",
+   "does": "says if a story can be worked out, and what is missing or not needed"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears a story and picks the number that is missing"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "picks the answer of the other sum in a story where a word such as more or left points the wrong way",
+   "suggests": "may go by one word and not by the story",
+   "next": "play the story with blocks, and ask what is not known yet"
+  },
+  "other-way-round": {
+   "looks": "picks the answer of the other sum",
+   "suggests": "may not have followed what happens in the story, or may just have picked a sum",
+   "next": "tell the story again slowly, and ask: do we want all of them, only a part, or how many more or fewer one has?"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number heard in the story",
+   "suggests": "may not have caught the question",
+   "next": "ask only the question again, and let the child say it back"
+  },
+  "one-off": {
+   "looks": "picks the number one too big or one too small",
+   "suggests": "may have the right sum and a slip in counting",
+   "next": "count it again with blocks, touching each one once"
+  }
+ },
+ "tasks": [
+  {
+   "id": "draw-it-first",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Mia has 6 stamps. Mia gets some more. Now Mia has 13. How many did Mia get?",
+      "t": 7,
+      "w": 19,
+      "sum": "13 − 6 = 7",
+      "word": "more",
+      "pic": "a long bar of 13, a piece of 6 marked off; the rest is the question",
+      "seems": "adding",
+      "sm": "may not know yet how they belong together",
+      "sn": "read one sentence at a time: which is all of them? which is a part? or does one have more than the other?"
+     },
+     {
+      "story": "Ben has 12 cars. Ana has 9 cars. How many more cars does Ben have than Ana?",
+      "t": 3,
+      "w": 21,
+      "sum": "12 − 9 = 3",
+      "word": "more",
+      "pic": "two bars, one of 12 and one of 9, starting at the same edge; the piece that sticks out is the question",
+      "seems": "adding",
+      "sm": "fits here: this story has two groups to compare",
+      "sn": "ask: they start at the same edge; which piece sticks out?"
+     },
+     {
+      "story": "Jo gives away 5 cards. Now Jo has 7 cards left. How many cards did Jo have at first?",
+      "t": 12,
+      "w": 2,
+      "sum": "5 + 7 = 12",
+      "word": "gives away, and the word left,",
+      "pic": "a piece of 5 and a piece of 7 end to end; the whole bar is the question",
+      "seems": "taking away",
+      "sm": "may not know yet how they belong together",
+      "sn": "read one sentence at a time: which is all of them? which is a part? or does one have more than the other?"
+     },
+     {
+      "story": "Leo has 9 pens. Leo has 4 fewer pens than Zoe. How many pens does Zoe have?",
+      "t": 13,
+      "w": 5,
+      "sum": "9 + 4 = 13",
+      "word": "fewer",
+      "pic": "a bar of 9 for Leo, a longer one for Zoe that sticks out by 4; the whole bar of Zoe is the question",
+      "seems": "taking away",
+      "sm": "may not know yet how they belong together",
+      "sn": "read one sentence at a time: which is all of them? which is a part? or does one have more than the other?"
+     },
+     {
+      "story": "There are 14 animals altogether. 6 are goats, the others are hens. How many hens are there?",
+      "t": 8,
+      "w": 20,
+      "sum": "14 − 6 = 8",
+      "word": "altogether",
+      "pic": "a bar of 14, a piece of 6 marked off; the rest is the question",
+      "seems": "adding",
+      "sm": "may not know yet how they belong together",
+      "sn": "read one sentence at a time: which is all of them? which is a part? or does one have more than the other?"
+     },
+     {
+      "story": "Zoe has 11 beads. Zoe has 3 more beads than Leo. How many beads does Leo have?",
+      "t": 8,
+      "w": 14,
+      "sum": "11 − 3 = 8",
+      "word": "more",
+      "pic": "a bar of 11 for Zoe, a shorter one for Leo; Zoe sticks out by 3; the whole bar of Leo is the question",
+      "seems": "adding",
+      "sm": "may not know yet how they belong together",
+      "sn": "read one sentence at a time: which is all of them? which is a part? or does one have more than the other?"
+     }
+    ]
+   },
+   "materials": "paper, crayon",
+   "setup": "sit side by side | say: we draw before we work anything out",
+   "ask": "tell slowly, twice: {story} | child draws it: dots, bars or a quick picture | ask: where in your picture is the number we are looking for? | then: how can we find it? | a drawing that fits: {pic} | answer: {t}; {sum} | careful: {word} may sound like {seems} here, and that does not fit",
+   "watch": [
+    {
+     "see": "the drawing fits the story, and child finds {t}",
+     "means": "may see how the numbers belong together",
+     "next": "tell it again with other numbers; does the drawing still fit?"
+    },
+    {
+     "see": "says {w}",
+     "means": "may have followed one word, or just picked a sum",
+     "next": "go back to the drawing: where is {w}? can that be?"
+    },
+    {
+     "see": "draws a lovely picture that does not show the numbers",
+     "means": "it shows the people or things, not how many",
+     "next": "say: now quickly, with dots only"
+    },
+    {
+     "see": "draws only the two numbers side by side",
+     "means": "{sm}",
+     "next": "{sn}"
+    },
+    {
+     "see": "finds {t} before drawing",
+     "means": "may have it in the mind",
+     "next": "ask: draw it for a friend who does not believe you"
+    },
+    {
+     "see": "counts on from one number to the other, or tries numbers out",
+     "means": "a right way too",
+     "next": "ask: which sum says what you just did?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "a-story-for-this-sum",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sum": "9 − 4",
+      "t": 5,
+      "ban": "take away, gives away, left",
+      "ex": "Ana is 9 and Ben is 4. How many years older is Ana?"
+     },
+     {
+      "sum": "7 + 5",
+      "t": 12,
+      "ban": "more, altogether",
+      "ex": "5 frogs hop away. 7 frogs stay. How many were there at first?"
+     },
+     {
+      "sum": "11 − 3",
+      "t": 8,
+      "ban": "take away, gives away, left",
+      "ex": "11 animals are on a farm. 3 are cows, the others are pigs. How many pigs are there?"
+     },
+     {
+      "sum": "6 + 8",
+      "t": 14,
+      "ban": "more, altogether",
+      "ex": "6 red and 8 green apples are in a basket. How many apples are in the basket?"
+     },
+     {
+      "sum": "12 − 7",
+      "t": 5,
+      "ban": "take away, gives away, left",
+      "ex": "7 cups are out. We need 12. How many still have to come?"
+     }
+    ]
+   },
+   "materials": "14 large blocks | paper, crayon",
+   "setup": "write {sum} on paper, read it aloud",
+   "ask": "say: tell me a story with a question that this sum answers | adult plays with the blocks just what is said, no more and no less | ask: did it come out right? | then the hard one: another story, and nobody may say these words: {ban} | the sum makes {t} | one that fits: {ex}",
+   "watch": [
+    {
+     "see": "tells a story with a question, and the sum fits",
+     "means": "may turn a sum into something that happens",
+     "next": "ask: can you tell one where two children compare?"
+    },
+    {
+     "see": "tells a story without a question",
+     "means": "a story, not yet a problem",
+     "next": "ask: what could we want to know now?"
+    },
+    {
+     "see": "puts the answer in the story, or tells the sum only",
+     "means": "inventing the middle is hard",
+     "next": "say: {t} is our secret; how could we ask for it?"
+    },
+    {
+     "see": "the story fits the other sum: adding for taking away, or the other way round",
+     "means": "may have the numbers but not what happens",
+     "next": "play it with the blocks; look at the number that comes out"
+    },
+    {
+     "see": "cannot do without the forbidden words",
+     "means": "these words are handy",
+     "next": "let it be with the words; try the hard one another day"
+    },
+    {
+     "see": "tells something wild with dragons",
+     "means": "just right if the sum fits",
+     "next": "play it exactly as told"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "can-we-work-it-out",
+   "can": "enough",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A boat has 8 sheep and 5 goats on it. How old is the captain?",
+      "v": "no: nothing in the story tells the age",
+      "ok": "what would the story have to tell us?",
+      "tr": "13",
+      "trw": "8 and 5 added"
+     },
+     {
+      "story": "Ana has 9 shells. Ana gives some to Ben. How many does Ana have now?",
+      "v": "no: we do not know how many Ana gives away",
+      "ok": "which number is missing? choose one; now it can be worked out",
+      "tr": "9",
+      "trw": "the only number in the story"
+     },
+     {
+      "story": "6 birds sit on a roof. 2 cats sit below. 5 more birds come. How many birds are there now?",
+      "v": "yes: 11 birds; the cats are not needed",
+      "ok": "which number did we not need?",
+      "tr": "13",
+      "trw": "all three numbers added"
+     },
+     {
+      "story": "Leo has 12 blocks and is 6 years old. Leo gives 4 blocks to Mia. How many blocks does Leo have now?",
+      "v": "yes: 8 blocks; the age is not needed",
+      "ok": "which number did we not need?",
+      "tr": "2",
+      "trw": "both 4 and 6 taken from 12"
+     },
+     {
+      "story": "Ben has 7 cars. Zoe has more cars than Ben. How many cars does Zoe have?",
+      "v": "no: we do not know how many more; only that it is over 7",
+      "ok": "what could it be? what can it not be?",
+      "tr": "7",
+      "trw": "the only number in the story"
+     },
+     {
+      "story": "10 children are at a party. 3 have a hat. How many children have no hat?",
+      "v": "yes: 7 children",
+      "ok": "how did you know that everything was there?",
+      "tr": "13",
+      "trw": "10 and 3 added"
+     }
+    ]
+   },
+   "materials": "paper, crayon for a drawing, if wanted",
+   "setup": "say: some of my stories are broken. Something is missing, or something is too much | say: some are fine",
+   "ask": "tell slowly, twice: {story} | ask: can we work that out? how do you know? | then: {ok} | answer: {v}",
+   "watch": [
+    {
+     "see": "says yes or no as it should be, with a reason",
+     "means": "may look at the story before reaching for a sum",
+     "next": "child tells you a broken story"
+    },
+    {
+     "see": "says {tr}",
+     "means": "may have used the numbers without asking if they fit: {trw}",
+     "next": "say the question again; ask: which sentence tells us about that?"
+    },
+    {
+     "see": "says that it is a silly story",
+     "means": "may have seen that something is wrong",
+     "next": "ask: what makes it silly?"
+    },
+    {
+     "see": "says yes or no and has no reason",
+     "means": "may be guessing: there are only two answers",
+     "next": "ask: show me with a drawing"
+    },
+    {
+     "see": "makes up the missing number",
+     "means": "a good way to mend a story; for a story that lacks nothing, listen to it again",
+     "next": "ask: did I say that, or did you?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "hear-a-story-pick-the-number",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "storySum",
+   "params": {
+    "max": 20
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "playing stories with blocks, comparing cups and spoons, stories with no numbers": "addition-subtraction-word-problems-1st",
+  "lists of signal words": "left out on purpose: they often point to the wrong sum",
+  "stories in two steps": "multi-step-word-problems-3rd",
+  "merge": "three pages teach story sums; one would do"
+ }
+}

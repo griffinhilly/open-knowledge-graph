@@ -1,0 +1,156 @@
+{
+ "title": "Parallel and perpendicular lines",
+ "intro": "Your child is learning that parallel lines never meet, however far they go, and that perpendicular lines meet at a right angle (a square corner).",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work this one out together on paper."
+  },
+  "any-crossing-will-do": {
+   "means": "Your child may think that crossing, or nearly a square corner, is enough.",
+   "next": "Put a paper corner into the crossing."
+  },
+  "does-not-extend": {
+   "means": "Your child may be forgetting that lines go on.",
+   "next": "Lay a ruler along each and follow it."
+  },
+  "mixes-the-two-words": {
+   "means": "Your child may know the pictures but not yet the words.",
+   "next": "Find the two l's side by side in the word parallel: they are parallel themselves."
+  },
+  "misses-the-pair": {
+   "means": "Your child may not be picturing the edges.",
+   "next": "Draw the two edges and test with a paper corner."
+  },
+  "wants-equal-length": {
+   "means": "Your child may think parallel lines must be equally long. A study found this in sixth graders too.",
+   "next": "Make one longer and ask, \"Did its direction change?\""
+  },
+  "wants-level-ends": {
+   "means": "Your child may think parallel lines must start side by side. A study found this in sixth graders too.",
+   "next": "Measure the gap in two places."
+  },
+  "wants-level-lines": {
+   "means": "Your child may know only the usual picture, with level or upright lines.",
+   "next": "Turn the sheet and look again."
+  },
+  "wants-a-full-cross": {
+   "means": "Your child may not see that a T or an L has right angles.",
+   "next": "Put a paper corner into the L."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may be going by the look, or stopping after one pair of sides.",
+   "next": "Lay a ruler along both pairs of opposite sides and ask, \"Would they ever meet?\""
+  },
+  "mixes-two-names": {
+   "means": "Your child may be mixing up two names of four-sided shapes.",
+   "next": "Check both pairs of opposite sides."
+  },
+  "believes-the-photo": {
+   "means": "Your child may not be thinking of far things looking smaller.",
+   "next": "In a hallway, measure the gap at your feet and a few steps on."
+  }
+ },
+ "tasks": {
+  "parallel-perpendicular-or-neither": {
+   "title": "Parallel, perpendicular or neither?",
+   "about": "This checks whether your child can tell whether two edges or lines are parallel, perpendicular or neither."
+  },
+  "what-do-you-say-to-that": {
+   "title": "What do you say?",
+   "about": "This checks whether your child can answer a doubtful remark about such lines."
+  },
+  "two-pairs-of-parallel-sides": {
+   "title": "Two pairs of parallel sides",
+   "about": "This checks whether your child can find the shape with two pairs of parallel sides."
+  },
+  "will-they-ever-meet": {
+   "title": "Will they ever meet?",
+   "materials": "Squared paper, a ruler, a pencil, and a sheet with a square corner.",
+   "setup": "Draw two short lines from crossing points of the grid. First: {a}. Second: {b}.",
+   "say": "Before anyone uses the ruler, ask, \"If both go on and on, will they meet? Where? At a right angle? How can the squares help you tell?\" Then draw them on with the ruler and test with the paper corner. Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Compares how many squares each line goes across and up.",
+     "means": "Your child may have a way to tell the direction.",
+     "next": "Say, \"Draw another line parallel to the first.\""
+    },
+    {
+     "see": "Says they are parallel because they do not touch now.",
+     "means": "Your child may think a line ends where the pencil stopped.",
+     "next": "Draw both on, one square at a time."
+    },
+    {
+     "see": "Says they cannot be parallel because one is longer or starts elsewhere.",
+     "means": "This is common in studies of older students too.",
+     "next": "Measure the gap in two places, with the paper corner on one line."
+    },
+    {
+     "see": "Sees the longer lines miss a little.",
+     "means": "A thick pencil or a slipped ruler does that.",
+     "next": "Draw again from grid point to grid point."
+    }
+   ],
+   "values": {
+    "never: both rise 1 for every 4, so they are parallel, though one is longer": "Never. Both rise 1 for every 4, so they are parallel, though one is longer",
+    "never: they go the same way, so they are parallel": "Never. They go the same way, so they are parallel"
+   }
+  },
+  "fold-lines-that-fit": {
+   "title": "Fold lines that fit",
+   "materials": "A sheet of thin paper, a pencil, a ruler, and a second sheet with a square corner.",
+   "setup": "Draw one long slanting line, not along any edge.",
+   "say": "Say, \"Without ruler or pencil, only by folding, make a line {goal}.\" Give time to try. Ask, \"How do you know that it is right? Test it.\" One way: {how}. Why it works: {why}.",
+   "watch": [
+    {
+     "see": "Lines up the line with itself and holds it against the light.",
+     "means": "Your child may see what makes a right angle.",
+     "next": "Ask, \"Could you fold a square that way?\""
+    },
+    {
+     "see": "Folds along the edge of the paper.",
+     "means": "Your child may think such lines must be level or upright.",
+     "next": "Ask, \"Does your fold fit the slanting line?\""
+    },
+    {
+     "see": "Folds a line that crosses at a slant.",
+     "means": "Your child may take any crossing for perpendicular.",
+     "next": "Put the paper corner into the crossing."
+    },
+    {
+     "see": "Is off by a little.",
+     "means": "Folding is never exact.",
+     "next": "Press the fold again, more slowly."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "say.short": "Are they parallel? Tap one. Then tap the check mark.",
+  "say.short.why": "Parallel is about direction, not about length.",
+  "say.shift": "Are they parallel? Tap one. Then tap the check mark.",
+  "say.shift.why": "The gap stays the same, so they never meet.",
+  "say.slant": "What are they? Tap one. Then tap the check mark.",
+  "say.slant.why": "A line may go in any direction.",
+  "say.open": "Are they parallel? Tap one. Then tap the check mark.",
+  "say.open.why": "The gap shrinks, so they meet farther to the right.",
+  "say.sixty": "Are they perpendicular? Tap one. Then tap the check mark.",
+  "say.sixty.why": "Perpendicular lines need 90 degrees.",
+  "say.tilt": "Are two sides that meet still perpendicular? Tap one. Then tap the check mark.",
+  "say.tilt.why": "Turning a shape does not change its angles.",
+  "say.tee": "Are they perpendicular? Tap one. Then tap the check mark.",
+  "say.tee.why": "A T counts as well as a plus sign.",
+  "say.photo": "Are the real rails parallel? Tap one. Then tap the check mark.",
+  "say.photo.why": "Far things look smaller, so the gap looks smaller. The real gap stays the same.",
+  "say.both": "What are A and B to each other? Tap one. Then tap the check mark.",
+  "say.both.why": "Both stand square on C, so they run the same way.",
+  "say.four": "How big are the other three? Tap one. Then tap the check mark.",
+  "say.four.why": "Neighbors make a straight line together, and 180 less 90 is 90.",
+  "pair": "What are these two to each other? Tap one. Then tap the check mark.",
+  "pair.par": "They run the same way and keep the same gap.",
+  "pair.perp": "They meet, or would meet, at a right angle.",
+  "pair.no": "They meet, or would meet, but not at a right angle.",
+  "say.near": "Are they perpendicular? Tap one. Then tap the check mark.",
+  "say.near.why": "Perpendicular lines meet at exactly 90 degrees."
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "topic": "multiplication-fluency-facts-2-through-5",
+ "understand": {
+  "near": "a fact you know leads to one you do not: double, one group more, one group less, half",
+  "swap": "3 × 7 and 7 × 3 have the same answer, so one fact serves twice",
+  "quick": "quick comes from understanding first, then short practice often",
+  "check": "an answer can be checked without being told"
+ },
+ "can": {
+  "work-out": {
+   "claim": "produce",
+   "does": "types products with 2, 3, 4 and 5"
+  },
+  "missing": {
+   "claim": "produce",
+   "does": "finds the missing number in a fact"
+  },
+  "derive": {
+   "claim": "explain",
+   "does": "finds a forgotten fact from a known one"
+  },
+  "practise": {
+   "claim": "produce",
+   "does": "sorts facts by how well they are known, practices a few"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds out whether an answer can be right and what went wrong"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 circles with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the count for each group in a row, then count the groups"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "multiplies the two numbers in sight, so ? × 6 = 24 gives 144",
+   "suggests": "may do the sign without asking what is missing",
+   "next": "read it aloud: how many sixes make 24?"
+  },
+  "one-off": {
+   "looks": "one too many or too few for the missing number",
+   "suggests": "may be a slip in the count",
+   "next": "put the number in and work out the left side"
+  }
+ },
+ "tasks": [
+  {
+   "id": "twos-and-threes",
+   "can": "work-out",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     2,
+     3
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fours-and-fives",
+   "can": "work-out",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     4,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-missing",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     2,
+     5
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "you-forgot-one",
+   "can": "derive",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "4 × 7",
+      "t": 28,
+      "way": "2 × 7 is 14, double it"
+     },
+     {
+      "f": "3 × 8",
+      "t": 24,
+      "way": "2 × 8 is 16, and one more 8"
+     },
+     {
+      "f": "5 × 6",
+      "t": 30,
+      "way": "10 × 6 is 60, take half"
+     },
+     {
+      "f": "4 × 9",
+      "t": 36,
+      "way": "4 × 10 is 40, take away 4"
+     },
+     {
+      "f": "3 × 9",
+      "t": 27,
+      "way": "3 × 10 is 30, take away 3"
+     },
+     {
+      "f": "5 × 7",
+      "t": 35,
+      "way": "5 × 5 is 25, and two more fives"
+     },
+     {
+      "f": "4 × 6",
+      "t": 24,
+      "way": "2 × 6 is 12, double it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {f} = ? on the paper",
+   "ask": "say: imagine you forgot this one | ask: which fact do you know that is close to it? how can it help? | then: is there a second way? | answer: {t} | one way: {way}",
+   "watch": [
+    {
+     "see": "starts from a known fact and says what to add, take away, double or halve",
+     "means": "may see how facts hang together",
+     "next": "ask for a fact that can be found from this one"
+    },
+    {
+     "see": "says {t} at once",
+     "means": "knows it by heart",
+     "next": "ask: how would you prove it to someone who does not believe you?"
+    },
+    {
+     "see": "counts in jumps from the start",
+     "means": "right and sure | slower",
+     "next": "ask: is there a fact near it where you could start?"
+    },
+    {
+     "see": "starts from a near fact, then adds or takes the wrong amount",
+     "means": "good start | may lose what one group is",
+     "next": "draw the groups; ring the ones that you know"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-piles",
+   "can": "practise",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "table": [
+      "the twos and fives",
+      "the threes",
+      "the fours"
+     ]
+    }
+   },
+   "materials": "ten small paper cards | pencil",
+   "setup": "write ten facts from {table} on the cards, one on each, without the answer",
+   "ask": "say: make three piles: I know it at once, I can work it out, I am not sure | then choose three cards from the last two piles; work them out, say how | practice those three for a few minutes: look, say, check | same again tomorrow; a card moves when you know it | no clock, no race",
+   "watch": [
+    {
+     "see": "sorts honestly, some in each pile, or nearly all in one",
+     "means": "useful | the piles only show where to practice",
+     "next": "ask: what helps you with this one?"
+    },
+    {
+     "see": "puts a card under known, gives a wrong answer",
+     "means": "happens to everyone | close answers get in the way",
+     "next": "work it out together, put it with the other two"
+    },
+    {
+     "see": "wants to do all the cards at once",
+     "means": "keen | three new ones at a time stay better",
+     "next": "mix in some known ones"
+    },
+    {
+     "see": "gets upset or tired",
+     "means": "too long or too many",
+     "next": "stop; two cards tomorrow"
+    }
+   ],
+   "safety": "paper cards and squares: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "can-that-be-right",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "3 × 8 = 11",
+      "ans": "wrong: it is 24; 3 and 8 were added"
+     },
+     {
+      "claim": "4 × 6 = 20",
+      "ans": "wrong: it is 24; 20 is only 5 fours, one short"
+     },
+     {
+      "claim": "5 × 7 = 35",
+      "ans": "right: 7, 14, 21, 28, 35"
+     },
+     {
+      "claim": "3 × 7 = 24",
+      "ans": "wrong: it is 21; 24 is one 3 too many"
+     },
+     {
+      "claim": "4 × 8 = 32",
+      "ans": "right: 2 × 8 is 16, and double that is 32"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {claim}",
+   "ask": "say: someone wrote this | ask: is it right? how can you find out by yourself? | then: if it is wrong, what may they have done? | answer: {ans}",
+   "watch": [
+    {
+     "see": "checks with a drawing, jumps or a near fact, then decides",
+     "means": "may have a way to check any fact",
+     "next": "write one for each other: right or wrong?"
+    },
+    {
+     "see": "decides at once, no reason",
+     "means": "may know it, or guess: there are only two answers",
+     "next": "ask: how would you show it?"
+    },
+    {
+     "see": "finds the right number, cannot say what went wrong",
+     "means": "the fact is there | finding the slip is a second skill",
+     "next": "make the drawing for both answers"
+    },
+    {
+     "see": "thinks that it must be wrong because you ask",
+     "means": "fair: many such questions are tricks",
+     "next": "say: some are right, some are wrong"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a clock on the screen": "research on hurrying is mixed; speed comes after sure answers",
+  "what × means": "multiplication-introduction-equal-groups",
+  "facts from 6 to 9 on both sides": "multiplication-fluency-facts-6-through-9"
+ },
+ "sources": [
+  "https://my.chartered.college/impact_article/learning-using-and-applying-multiplication-facts-insights-from-research/",
+  "https://www.edweek.org/teaching-learning/4-research-backed-tips-for-mastering-math-facts/2026/01"
+ ]
+}

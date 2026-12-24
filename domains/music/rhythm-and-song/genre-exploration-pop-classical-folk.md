@@ -23,14 +23,23 @@ status: draft
 # Exploring Genres: Pop, Classical, and Folk
 
 ## Core Idea
-A genre is a category of music with shared characteristics. Pop music usually has a strong beat, catchy melodies, and verse-chorus form. Classical music is often performed by orchestras and uses complex forms. Folk music comes from cultural traditions and is often passed down by ear. Recognizing genres helps you describe and compare music.
+A genre is a name for music that shares some features. Pop is made for many listeners. It is mostly recorded songs, often with a strong beat, a catchy tune and a chorus. Classical, as meant here, is a tradition from Europe. It is mostly written down by a composer, for one player or a whole orchestra. Folk music is the songs and dances of a community, often passed on by ear. Many pieces fit more than one name. Knowing the names helps you say what you hear. It does not tell you what to like.
 
 ## How It's Best Learned
-Listen to one example from each genre and list what you notice about the instruments, form, and feeling. Create a comparison chart with columns for each genre. Discuss: Which genre do you hear most often? Where would you hear each one?
+1. Pick one piece you like. Write three things you can hear: instruments, beat and what comes back.
+2. Add one classical and one folk piece from a library or the radio, and ask a grown-up to find them. Listen to a minute or two of each, twice.
+3. Put them side by side. What do two share? What has only one?
+4. Keep two lists: what I hear, and what I think of it. Another person can check the first. The second is yours.
+5. Look for a piece that fits two names.
+6. Sing one song as a lullaby, then as a march. What did you change?
+
+Liking is never right or wrong, and you may stop a piece you do not enjoy. If you cannot talk over the music, turn it down.
+
+If you are stuck, listen for one thing only, such as the drums.
 
 ## Common Misconceptions
 - Thinking genres are completely separate; many songs blend elements from multiple genres.
-- Believing classical music is old and boring; classical music spans centuries and includes exciting, dramatic works.
+- Believing classical music is only from long ago. Composers write it today, too. Whether you enjoy a piece is your own matter.
 - Assuming folk music is only from one culture; every culture has its own folk music tradition.
 
 ## Questions
@@ -42,10 +51,10 @@ Listen to one example from each genre and list what you notice about the instrum
   answer: 1
   explanation: "A genre is a category or group of music that shares certain characteristics like instruments, form, and style."
 
-- question: "Classical music is always old and boring."
+- question: "A piece written this year can be classical music."
   type: true-false
-  answer: false
-  explanation: "Classical music spans many centuries and includes exciting, dramatic, and beautiful works. New classical music is still being composed today."
+  answer: true
+  explanation: "Composers still write classical music. How it is made and played counts, not its age."
 
 - question: "Many songs blend elements from more than one genre."
   type: true-false
@@ -57,19 +66,23 @@ Listen to one example from each genre and list what you notice about the instrum
   answer: "Pop music usually has a strong beat and catchy melodies."
   explanation: "A good answer mentions any of these: strong beat, catchy melodies, verse-chorus form, or wide popularity. Pop music is designed to be memorable and appealing to many listeners."
 
-- question: "How is folk music usually passed down from generation to generation?"
+- question: "A song has been in a village for 200 years. Every family sings it a little differently. Which is the best reason?"
   type: multiple-choice
-  options: ["Through television commercials", "By ear, from person to person", "Only through written sheet music", "Through video games"]
+  options:
+    - "The singers cannot remember music"
+    - "People learned it by ear from each other"
+    - "The printed notes were wrong"
+    - "It was written for an orchestra"
   answer: 1
-  explanation: "Folk music comes from cultural traditions and is often learned by ear, passed from one person or generation to the next, rather than through written notation."
+  explanation: "What is passed on by ear changes a little from singer to singer. That is usual in folk music, not a mistake."
 ```
 
 ## Explainer
 
 A **genre** is a category of music where the songs share similar characteristics. Think of it like genres in books: mystery, fantasy, and science fiction are all different kinds of stories, and pop, classical, and folk are all different kinds of music. Learning about genres helps you describe what you hear and understand why different music sounds the way it does.
 
-**Pop music** is probably the music you hear most often on the radio, in stores, and in movies. It usually has a **strong beat** that is easy to follow, **catchy melodies** that stick in your head, and a **verse-chorus form** where different verses alternate with a repeated chorus. Pop songs are designed to be memorable and enjoyable for a wide audience. Artists like Taylor Swift and Bruno Mars make pop music.
+Many people hear **pop music** on the radio, in stores and in films. It often has a strong beat, a catchy tune and verses that take turns with a chorus. It is made to reach many listeners. Not every pop song has all of these, and some are slow and quiet.
 
-**Classical music** has a long history stretching back hundreds of years. It is often performed by **orchestras** with many instruments playing together, and it uses complex musical forms. Classical music can be quiet and gentle, or thunderously loud and dramatic. Composers like Beethoven and Mozart are famous for classical music, but new classical pieces are still being written today. Do not let anyone tell you it is boring until you have given it a real listen.
+The **classical music** meant here comes from Europe and goes back hundreds of years. It is mostly written down note by note, for one player, a small group or an orchestra. It can be quiet or thunderous. Mozart and Beethoven are two well-known composers, and new pieces are written today. India, for example, has classical music of its own, with old rules and much that is made up while playing. If a piece is not for you, that is fine. You may try another one.
 
-**Folk music** comes from the traditions of everyday people in a culture. It is often passed down **by ear**, meaning people learn it by listening to others rather than reading it from a page. Every culture around the world has its own folk music, from American bluegrass to Irish jigs to West African griot songs. Folk music tells stories about the lives, work, and celebrations of ordinary people, and it has influenced almost every other genre you can name.
+**Folk music** is the songs and dances of a community, often learned by ear, so there are many versions. It is used for work, for dancing, for feasts and for telling what happened. Irish jigs, sailors' work songs and lullabies in many languages are examples. Many places have folk music of their own, more than one kind. Some folk songs have a known writer. Folk music has fed into other music, pop and classical too.

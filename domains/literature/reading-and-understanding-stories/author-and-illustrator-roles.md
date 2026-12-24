@@ -21,24 +21,34 @@ status: draft
 # Author and Illustrator Roles
 
 ## Core Idea
-The author writes the words of a book and the illustrator creates the pictures. Sometimes one person does both, but often they are different people working together. The author decides what happens in the story while the illustrator decides how it looks. Both roles are creative and important -- the words and pictures work as a team to tell the complete story.
+The author writes the words of a book and the illustrator makes the pictures. One person may do both, or two people share the work. The author decides what happens. The illustrator works out how it looks, and may add things the words do not say. Many books have no pictures and no illustrator. Both roles are creative and important -- the words and pictures work as a team to tell the complete story.
 
 ## How It's Best Learned
-Look at the title page of several books and find the author's name and the illustrator's name. Are they the same person or different people? Compare two books by the same author but different illustrators. Discuss how the illustrations change the feel of the story even when the words are the same.
+Take a picture book and a pencil.
+
+1. Find the names on the cover or the title page. The words by, written by, pictures by and illustrated by tell you who did what. If you see one name only, that person may have done both. Look in the small print for an illustrator.
+2. Cover the pictures on one page and read the words. Say what you know.
+3. Cover the words and look at the picture. Say what you know now.
+4. Name one thing only the words tell, and one thing only the picture tells.
+5. Try it yourself. Write one sentence, give it to somebody and let them draw it without asking you anything. Are you surprised? Then swap jobs. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+Stuck because you found no names? Look at the first pages and the last page, or ask at a library.
+
+Stuck because the words and the picture seem to say the same? Look at faces, the weather and small things at the edge of the picture.
 
 ## Common Misconceptions
-- Thinking the author always draws the pictures too; in many books the author and illustrator are different people.
-- Believing the illustrator just follows orders from the author; illustrators bring their own creative vision to the book.
-- Assuming books without illustrations do not have visual creativity; chapter books still use cover art, and the words themselves create pictures in your mind.
+- You may think the author draws the pictures too. Look for a second name.
+- You may think the illustrator only draws what the author orders. Find something in a picture that the words never say.
+- You may think every book needs two people. Look for a book by one person, and for one with no pictures.
 
 ## Questions
 
 ```yaml
 - question: "What does an author do in making a book?"
   type: multiple-choice
-  options: ["Writes the words and tells the story", "Draws all the pictures", "Decides what stores sell the book", "Types the book on a computer only"]
+  options: ["Writes the words", "Draws the pictures", "Prints the pages", "Chooses which books a store sells"]
   answer: 0
-  explanation: "An author writes the words and creates the story that readers enjoy."
+  explanation: "The author writes the words. An illustrator draws, a printer prints and a store chooses what to sell. One person may do more than one of these."
 
 - question: "An illustrator's pictures are less important than the author's words in a picture book."
   type: true-false
@@ -47,9 +57,9 @@ Look at the title page of several books and find the author's name and the illus
 
 - question: "How do illustrators help you understand a story?"
   type: multiple-choice
-  options: ["They make the book longer", "They show what characters and places look like", "They make the book more expensive", "They replace the author"]
+  options: ["They repeat each sentence and add nothing", "They can show things the words do not say", "They tell you who wrote the book", "They show how a word is spelled"]
   answer: 1
-  explanation: "Illustrators draw pictures that show you what the characters, settings, and emotions look like, bringing the story to life."
+  explanation: "A picture can show a face, a place or a small thing that the words leave out."
 
 - question: "The same person is always both the author and the illustrator of every book."
   type: true-false
@@ -65,10 +75,10 @@ Look at the title page of several books and find the author's name and the illus
 
 ## Explainer
 
-Every book is created by at least two important people: the **author** and the **illustrator**. The author writes the words—the story, the dialogue, and all the ideas that fill the pages. The illustrator draws the pictures that help you see the story come alive. In a book like *Winnie the Pooh*, A.A. Milne was the author who created the lovable characters and their adventures with words, and E.H. Shepard was the illustrator who drew Winnie, Piglet, and the Hundred Acre Wood.
+Many picture books have two makers: the **author** and the **illustrator**. Some are made by one person who does both. Many books have no pictures, and so no illustrator. The author writes the words: the story and what the people say. The illustrator draws the pictures that help you see the story come alive, and may add ideas that the words never say. In the book *Winnie-the-Pooh*, A.A. Milne was the author who created the lovable characters and their adventures with words, and E.H. Shepard was the illustrator who drew Winnie, Piglet, and the Hundred Acre Wood.
 
-Both jobs are creative and important. The **author's job** is to choose the words carefully, describe emotions, and decide what the character says. The **illustrator's job** is to show you what those characters look like, what their faces show about their feelings, and what the settings look like. When an illustrator draws a character with a big smile or scary eyes, they are adding meaning that even the best words might not capture.
+Both jobs are creative and important. The **author's job** is to choose the words carefully, describe emotions, and decide what the character says. The **illustrator's job** is to show you what those characters look like, what their faces show about their feelings, and what the settings look like. When an illustrator draws a character with a big smile or scary eyes, the picture may add something the words do not say. It can even show the opposite: the words say she was not afraid, and the picture shows her hiding.
 
-In picture books for younger readers, illustrations do even more of the storytelling work. Sometimes you can understand parts of the story just from looking at the pictures! In chapter books with fewer or smaller illustrations, the author's words carry more of the story. But in both kinds of books, author and illustrator are **partners in creativity**.
+In picture books for younger readers, illustrations do even more of the storytelling work. Sometimes you can understand parts of the story just from looking at the pictures! In chapter books with fewer or smaller illustrations, the author's words carry more of the story. But in both kinds of books, the author and the illustrator both help to make the book, and they may never meet. Often the publisher chooses the illustrator.
 
-Not every book has the same author and illustrator. Sometimes one person does both jobs, but often, publishers bring together different authors and illustrators because they have special talents. When you read a book, notice both the words and the pictures. Think: How do the pictures help me understand the story better? How do the words give details the pictures don't show? This helps you appreciate both the author's and illustrator's hard work.
+Not every book has the same author and illustrator. Sometimes one person does both jobs. Often a publisher takes the words of one person and looks for an illustrator whose style fits them. When you read a book, notice both the words and the pictures. Think: How do the pictures help me understand the story better? How do the words give details the pictures don't show? This helps you appreciate both the author's and illustrator's hard work.

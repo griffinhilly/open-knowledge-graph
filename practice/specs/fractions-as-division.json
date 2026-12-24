@@ -1,0 +1,580 @@
+{
+ "topic": "fractions-as-division",
+ "understand": {
+  "same": "3/4 and 3 ÷ 4 are the same number: 3 things shared equally by 4",
+  "order": "the number that gets shared stands on top; 3 ÷ 4 and 4 ÷ 3 differ",
+  "any": "a whole number can be divided by any whole number except 0, also by a larger one",
+  "unit": "the share is 3/4 of one thing, or 3 of 12 small parts of all the things together",
+  "cut": "some leftovers can be cut and shared, some cannot",
+  "decimal": "dividing gives the decimal: 3 ÷ 4 = 0.75; for 1/3 the digits never end"
+ },
+ "can": {
+  "value": {
+   "claim": "recognize",
+   "does": "finds the decimal for a division, smaller by larger too"
+  },
+  "cut": {
+   "claim": "transfer",
+   "does": "tells whether a leftover can be shared out as a fraction"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "draws a fair share and names it as a fraction of one thing"
+  },
+  "table": {
+   "claim": "transfer",
+   "does": "compares shares at two tables"
+  },
+  "bet": {
+   "claim": "explain",
+   "does": "predicts the size of a decimal from the fraction, then checks"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing",
+   "next": "work this one out together on paper"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks the number for the division turned round, or one that is close",
+   "suggests": "may have turned the division round, or slipped in dividing",
+   "next": "ask: is the first number smaller than the second? then the answer is less than 1. Check by going back: answer times the second number"
+  },
+  "leaves-what-can-be-cut": {
+   "looks": "leaves over something that could be cut or poured",
+   "suggests": "may think that a leftover always stays",
+   "next": "ask: could a knife or a cup make it fair?"
+  },
+  "cuts-what-must-stay-whole": {
+   "looks": "wants to cut something that is no use in pieces",
+   "suggests": "may work with the numbers and forget the thing",
+   "next": "ask: what would you do with half of it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-decimal-is-it",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "value",
+    "pairs": [
+     {
+      "q": "1 ÷ 2",
+      "a": "0.5",
+      "near": [
+       "0.25"
+      ]
+     },
+     {
+      "q": "1 ÷ 4",
+      "a": "0.25",
+      "near": [
+       "0.5"
+      ]
+     },
+     {
+      "q": "3 ÷ 4",
+      "a": "0.75",
+      "near": [
+       "1.5"
+      ]
+     },
+     {
+      "q": "1 ÷ 5",
+      "a": "0.2",
+      "near": [
+       "0.4"
+      ]
+     },
+     {
+      "q": "2 ÷ 5",
+      "a": "0.4",
+      "near": [
+       "2.5",
+       "0.2",
+       "0.6"
+      ]
+     },
+     {
+      "q": "3 ÷ 5",
+      "a": "0.6",
+      "near": [
+       "0.4",
+       "0.8"
+      ]
+     },
+     {
+      "q": "4 ÷ 5",
+      "a": "0.8",
+      "near": [
+       "1.25",
+       "0.6"
+      ]
+     },
+     {
+      "q": "5 ÷ 2",
+      "a": "2.5",
+      "near": [
+       "0.4",
+       "1.25"
+      ]
+     },
+     {
+      "q": "5 ÷ 4",
+      "a": "1.25",
+      "near": [
+       "0.8",
+       "2.5"
+      ]
+     },
+     {
+      "q": "3 ÷ 2",
+      "a": "1.5",
+      "near": [
+       "0.75"
+      ]
+     },
+     {
+      "q": "7 ÷ 2",
+      "a": "3.5",
+      "near": [
+       "1.75"
+      ]
+     },
+     {
+      "q": "9 ÷ 2",
+      "a": "4.5",
+      "near": [
+       "2.25"
+      ]
+     },
+     {
+      "q": "7 ÷ 4",
+      "a": "1.75",
+      "near": [
+       "3.5"
+      ]
+     },
+     {
+      "q": "6 ÷ 5",
+      "a": "1.2",
+      "near": []
+     },
+     {
+      "q": "8 ÷ 5",
+      "a": "1.6",
+      "near": [
+       "0.625",
+       "1.8"
+      ]
+     },
+     {
+      "q": "9 ÷ 4",
+      "a": "2.25",
+      "near": [
+       "4.5"
+      ]
+     },
+     {
+      "q": "9 ÷ 5",
+      "a": "1.8",
+      "near": [
+       "1.6"
+      ]
+     },
+     {
+      "q": "5 ÷ 8",
+      "a": "0.625",
+      "near": [
+       "1.6"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-the-leftover-be-shared",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cut",
+    "groups": {
+     "yes": "yes, share it out",
+     "no": "no, it stays over"
+    },
+    "items": [
+     {
+      "t": "5 pancakes for 4 people",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "7 feet of ribbon for 2 bows",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "9 cups of soup for 4 people",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "10 pizzas for 8 people",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "3 apples for 2 people",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "11 pounds of rice for 4 families",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "7 granola bars for 3 people",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "13 sandwiches for 5 people",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "9 yards of cloth for 2 curtains",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "5 quarts of juice for 3 tables",
+      "g": "yes",
+      "e": {
+       "no": "leaves-what-can-be-cut"
+      }
+     },
+     {
+      "t": "5 balloons for 4 people",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "7 hens for 2 farms",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "9 chairs for 4 tables",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "10 marbles for 8 people",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "3 kites for 2 people",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "11 library books for 4 families",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "7 bicycles for 3 people",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "13 soccer balls for 5 teams",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "9 light bulbs for 2 rooms",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     },
+     {
+      "t": "5 puppies for 3 homes",
+      "g": "no",
+      "e": {
+       "yes": "cuts-what-must-stay-whole"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "share-it-two-ways",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "3",
+      "p": "4",
+      "f": "3/4",
+      "all": "12",
+      "q": "fourths",
+      "v": "half a bar and a fourth of a bar"
+     },
+     {
+      "n": "3",
+      "p": "5",
+      "f": "3/5",
+      "all": "15",
+      "q": "fifths",
+      "v": "half a bar and a tenth of a bar"
+     },
+     {
+      "n": "5",
+      "p": "4",
+      "f": "5/4",
+      "all": "20",
+      "q": "fourths",
+      "v": "one whole bar and a fourth of a bar"
+     },
+     {
+      "n": "2",
+      "p": "3",
+      "f": "2/3",
+      "all": "6",
+      "q": "thirds",
+      "v": "half a bar and a sixth of a bar"
+     }
+    ]
+   },
+   "materials": "{n} paper bars, all the same size | pencil | scissors | {p} toys",
+   "setup": "bars and toys on the table, nothing cut",
+   "ask": "say: share {n} bars among {p} toys, all of them used up, everybody the same | ask: how much of one bar does each toy get? | then: find another way to cut that is fair too | answer: {f} of a bar each | one way: cut every bar into {q}, one part from each bar | another way: {v}",
+   "watch": [
+    {
+     "see": "cuts, deals out, then says {f} of a bar",
+     "means": "may see the division and the fraction as one thing",
+     "next": "write {n} ÷ {p} = {f} under it"
+    },
+    {
+     "see": "says 3 of 12, 5 of 20 or the like: parts out of all the {all} parts",
+     "means": "true for all the bars together, but the question was about one bar",
+     "next": "lay one toy's pieces along a whole bar: what part of one bar do they make, or do they make more than one?"
+    },
+    {
+     "see": "says that it cannot be done, or divides the larger number by the smaller",
+     "means": "may think that the larger number always comes first",
+     "next": "ask: does each one get more than a bar, or less?"
+    },
+    {
+     "see": "shares differently, but fairly",
+     "means": "right",
+     "next": "ask: is that as much as the first way? how can you show it?"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "where-would-you-sit",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3 pies for 4 people",
+      "b": "4 pies for 6 people",
+      "ans": "the first: 3/4 is more than 4/6, which is 2/3"
+     },
+     {
+      "a": "2 pies for 3 people",
+      "b": "4 pies for 6 people",
+      "ans": "it makes no difference: 2/3 and 4/6 are the same"
+     },
+     {
+      "a": "5 pies for 4 people",
+      "b": "4 pies for 3 people",
+      "ans": "the second: 1 and 1/4 against 1 and 1/3"
+     },
+     {
+      "a": "3 pies for 5 people",
+      "b": "2 pies for 4 people",
+      "ans": "the first: 3/5 is more than one half"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw two tables | first: {a} | second: {b} | all pies are the same size, and you are already counted among the people",
+   "ask": "say: you want as much pie as you can get. At which table do you sit? | ask: how much does each person get here, and there? | answer: {ans}",
+   "watch": [
+    {
+     "see": "works out the share for one person at each table",
+     "means": "may compare amounts",
+     "next": "ask: can you make up a third table where each person gets as much as at the first?"
+    },
+    {
+     "see": "goes by the number of pies, or by the number of people, alone",
+     "means": "may look at one number only",
+     "next": "ask: how much does one person get?"
+    },
+    {
+     "see": "goes by how many pies are missing for one each",
+     "means": "works at times, not always",
+     "next": "try 1 pie for 2 people against 9 pies for 10 people: one is missing at both"
+    },
+    {
+     "see": "compares each share with one half or with one whole",
+     "means": "a very good way",
+     "next": "ask: does that settle it here, or do you need more?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "bet-before-you-press",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "5",
+      "d": "8",
+      "z": "more than one half, less than 1",
+      "dec": "0.625"
+     },
+     {
+      "n": "4",
+      "d": "9",
+      "z": "a little less than one half",
+      "dec": "0.444..., the 4 never ends"
+     },
+     {
+      "n": "7",
+      "d": "6",
+      "z": "a little more than 1",
+      "dec": "1.166..., the 6 never ends; a calculator may show a 7 at the end, because it rounds"
+     },
+     {
+      "n": "1",
+      "d": "3",
+      "z": "less than one half",
+      "dec": "0.333..., the 3 never ends"
+     },
+     {
+      "n": "3",
+      "d": "8",
+      "z": "less than one half",
+      "dec": "0.375"
+     }
+    ]
+   },
+   "materials": "a calculator | paper and pencil",
+   "setup": "write {n}/{d} | the calculator stays covered",
+   "ask": "ask: about how large is this number: less than one half, more than one half, more than 1? why? | then: which keys will show it as a decimal, and in which order? | press and compare | answer: {n} ÷ {d}; {z}; {dec}",
+   "watch": [
+    {
+     "see": "bets by comparing top and bottom",
+     "means": "may see the size before working it out",
+     "next": "ask: write a fraction that is a tiny bit larger"
+    },
+    {
+     "see": "presses the numbers the other way round",
+     "means": "may think that the larger number goes first, or may mix up the order",
+     "next": "ask: does that fit your bet? which number gets shared?"
+    },
+    {
+     "see": "has no bet",
+     "means": "may see two numbers, not one amount",
+     "next": "draw a bar and color about that much"
+    },
+    {
+     "see": "works it out on paper",
+     "means": "just as good",
+     "next": "compare it with the calculator"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "joining sharing stories to a fraction": "intro-to-fractions-4th-grade, the game about fair shares",
+  "what a whole-number leftover means": "division topics"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings/Fractions-as-a-double-count",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15",
+  "https://koreascience.kr/article/JAKO201215734998186.pdf (summary only)"
+ ],
+ "lines": {
+  "value": "Which number is it?",
+  "value.why": "the first number is shared, the second tells into how many parts; if the first is smaller, the answer is less than 1",
+  "cut": "These are shared equally. Can what is left over be cut or poured into fair parts?",
+  "cut.yes": "it can be cut or poured into equal parts, and every part is still of use",
+  "cut.no": "cut in pieces, it is no use, or it is alive; so something stays over"
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "title": "Sounding out words",
+ "intro": "Your child is learning to look at all the letters from left to right, say their sounds, join them and hear the word. The last step is to check that the word makes sense in its sentence.",
+ "errors": {
+  "first-letters-only": {
+   "means": "Your child may read the first letters and guess the rest.",
+   "next": "Cover the start of the word and have your child read only the end."
+  },
+  "one-part-different": {
+   "means": "Your child may pass over a letter or a part of the word.",
+   "next": "Have your child slide a finger under the whole word and say each part."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be looking at only part of the word.",
+   "next": "Write the first word and change the one letter. Then have your child slide a finger under all of it."
+  },
+  "goes-by-length": {
+   "means": "Your child may be judging by the look of the word, or may not be able to read it yet.",
+   "next": "Clap the word together, or feel how often the chin drops."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-word-is-printed": {
+   "title": "Which word is printed",
+   "about": "Your child finds the printed word among words that begin or look alike."
+  },
+  "change-one-part": {
+   "title": "Change one part",
+   "about": "Your child works out what one changed letter does to a word."
+  },
+  "how-many-beats": {
+   "title": "How many beats",
+   "about": "Your child reads a word and counts its beats."
+  },
+  "long-word-in-parts": {
+   "title": "A long word in parts",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the word {word} alone, without saying it. On the back write: {line}",
+   "say": "Say, \"Look for parts you know at the start and the end. Find the vowels left over. Say the parts one by one, then faster as one word.\" For you the parts are {parts}. Turn the paper over and have your child read the sentence. Ask, \"Does it fit? What does the word mean?\" It means {mean}.",
+   "watch": [
+    {
+     "see": "Reads the parts, then the whole word.",
+     "means": "Your child may be able to do this with any long word.",
+     "next": "Have your child pick a long word from a book and mark its parts."
+    },
+    {
+     "see": "Breaks it in other places and still gets the word.",
+     "means": "That is fine, since the parts are only a help.",
+     "next": "Go on."
+    },
+    {
+     "see": "Says the parts and cannot join them.",
+     "means": "Your child is holding many sounds at once.",
+     "next": "Join the first two parts, say them as one, then add the next."
+    },
+    {
+     "see": "Says a word that starts the same.",
+     "means": "Your child may be guessing from the start.",
+     "next": "Cover the start and have your child read only the end part, then put them together."
+    },
+    {
+     "see": "Reads it right and does not know what it means.",
+     "means": "The reading worked. The word is new.",
+     "next": "Tell the meaning and use the word today."
+    }
+   ]
+  },
+  "names-nobody-knows": {
+   "title": "Names nobody knows",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a small map of an island with two towns. Write the names {n1} and {n2} on it without saying them.",
+   "say": "Say, \"Nobody has ever heard these names, so the letters are all we have. Where are we going first?\" Have your child read both. For you: {key}. Then your child adds a town for you to read, and you read exactly what is written. Ask, \"How do you know I read yours right?\"",
+   "watch": [
+    {
+     "see": "Reads both names.",
+     "means": "Your child may be using all the letters, since these names cannot be known or guessed.",
+     "next": "Ask for a name with two beats."
+    },
+    {
+     "see": "Turns one into a real word.",
+     "means": "Your child is looking for sense, which helps in a story but not here.",
+     "next": "Say, \"It is a name. What do the letters say, one after the other?\""
+    },
+    {
+     "see": "Leaves out one sound of two that stand together.",
+     "means": "The inside sound is easy to lose.",
+     "next": "Cover the name and uncover it letter by letter."
+    },
+    {
+     "see": "Gives a vowel its long sound, such as the o in go where the o in hot fits.",
+     "means": "This is a fair try. English vowels have more than one sound.",
+     "next": "Say, \"That could be. Try the short sound too.\""
+    }
+   ]
+  },
+  "try-the-other-sound": {
+   "title": "Try the other sound",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the sentence: {line} Cover all of it but one word, {word}.",
+   "say": "Say, \"A puppet read this word as {one}.\" Ask, \"Is that a word you know?\" Have your child try another sound for the first vowel. Then uncover the sentence and ask, \"Which one fits?\" For you it is {word}, {kind}. Ask, \"Which came first, the letters or the sentence?\" The letters come first, and the sentence is the check.",
+   "watch": [
+    {
+     "see": "Changes the vowel and hears the word.",
+     "means": "Your child may know that a vowel can have more than one sound.",
+     "next": "Find another word in a book where the first try was not right."
+    },
+    {
+     "see": "Waits for the sentence and guesses from it.",
+     "means": "The sentence is doing the reading.",
+     "next": "Cover it again. Have your child say the letters first, then check."
+    },
+    {
+     "see": "Stays with {one}.",
+     "means": "Your child may not know that a second try is allowed, or may not know the word.",
+     "next": "Say both ways and ask which one is a word. Then tell what it means."
+    },
+    {
+     "see": "Reads it right at once.",
+     "means": "Your child knows the word already.",
+     "next": "Ask your child to explain what a beginner could do."
+    }
+   ]
+  },
+  "what-went-wrong": {
+   "title": "What went wrong",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the line: {line}",
+   "say": "Say, \"Somebody read it like this: {said}\" Ask, \"Which word did they get wrong? What was good about their try? What did they miss? What would you tell them to do?\" For you, what was good: {good}. What was missed: {miss}. A useful tip is to {tip}.",
+   "watch": [
+    {
+     "see": "Names both what was good and what was missed.",
+     "means": "Your child may see that letters and sense must both agree.",
+     "next": "Have your child make up a slip for you to explain."
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child sees the slip and not yet the reason.",
+     "next": "Put the two words under each other and compare them letter by letter."
+    },
+    {
+     "see": "Says the try is good enough.",
+     "means": "Your child may think a near word will do.",
+     "next": "Ask, \"Is that what the writer wrote? How can you tell?\""
+    },
+    {
+     "see": "Says to look at the picture.",
+     "means": "A picture helps with the story, and it cannot say which word is printed.",
+     "next": "Ask, \"What if there is no picture?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "find-word2.horse": "Which word names an animal that people ride? Tap one. Then tap the check mark.",
+  "find-word2.horse.why": "Horse has an r before the s.",
+  "find-word2.plate": "Which word names the flat thing you put food on? Tap one. Then tap the check mark.",
+  "find-word2.plate.why": "Plate starts with p and l. With the e at the end, the a says its name.",
+  "find-word2.chicken": "Which word names a farm bird that lays eggs? Tap one. Then tap the check mark.",
+  "find-word2.chicken.why": "Chicken: chick, then en.",
+  "find-word2.forest": "Which word names a place with a great many trees? Tap one. Then tap the check mark.",
+  "find-word2.forest.why": "Forest: for, then est.",
+  "find-word2.kitchen": "Which word names the room where people cook? Tap one. Then tap the check mark.",
+  "find-word2.kitchen.why": "Kitchen: kitch, then en.",
+  "find-word2.button": "Which word names the small round thing that closes a shirt? Tap one. Then tap the check mark.",
+  "find-word2.button.why": "Button: but, then ton.",
+  "find-word2.spoon": "Which word names the thing you eat soup with? Tap one. Then tap the check mark.",
+  "find-word2.spoon.why": "Spoon: s, p, then the team oo, then n.",
+  "find-word2.pocket": "Which word names the part of a coat for small things? Tap one. Then tap the check mark.",
+  "find-word2.pocket.why": "Pocket: pock, then et. Look at the first letter and the vowel.",
+  "find-word2.brother": "Which word names a boy who has the same parents as you? Tap one. Then tap the check mark.",
+  "find-word2.brother.why": "Brother has an r after the b.",
+  "find-word2.winter": "Which word names the coldest season? Tap one. Then tap the check mark.",
+  "find-word2.winter.why": "Winter: win, then ter.",
+  "find-word2.carrot": "Which word names a long orange vegetable? Tap one. Then tap the check mark.",
+  "find-word2.carrot.why": "Carrot starts with c and ends in t.",
+  "find-word2.thunder": "Which word names the loud noise that follows lightning? Tap one. Then tap the check mark.",
+  "find-word2.thunder.why": "Thunder: thun, then der.",
+  "new-word": "Read the line. Make that one change to the word. Which new word do you get? Tap one. Then tap the check mark.",
+  "new-word.why": "Change only that one place and keep all the other letters. Then read the new word from first letter to last.",
+  "beats": "Read the word to yourself, then say it and clap. How many beats does it have? Tap one. Then tap the check mark.",
+  "beats.b1": "It has one beat. There is one vowel sound, however many letters there are.",
+  "beats.b2": "It has two beats, because there are two vowel sounds.",
+  "beats.b3": "It has three beats, because there are three vowel sounds."
+ }
+}

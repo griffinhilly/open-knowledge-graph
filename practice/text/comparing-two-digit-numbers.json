@@ -1,0 +1,169 @@
+{
+ "title": "Which number is bigger",
+ "intro": "Your child is learning to look at the tens first when comparing two numbers, and at the ones only when the tens are the same. The signs < and > are open on the side of the bigger number, and = says that both sides are the same.",
+ "errors": {
+  "goes-by-the-ones": {
+   "means": "Your child may look at the ones and not at the tens, or may have missed which word was said.",
+   "next": "Build both numbers with sticks in bundles of ten, and compare the bundles first."
+  },
+  "same-tens-not-settled": {
+   "means": "Your child may stop once the tens match, or may have missed which word was said.",
+   "next": "Cover the tens digits and compare what is left."
+  },
+  "mixes-more-and-less": {
+   "means": "Your child may have missed which word was said.",
+   "next": "Say the word again. Ask it first about two piles of blocks."
+  }
+ },
+ "tasks": {
+  "ten-strips-and-ones": {
+   "title": "Strips and singles",
+   "materials": "9 paper strips, each ten squares long with the squares marked. 12 single paper squares of the same size. Paper and a pencil.",
+   "setup": "Agree that a strip is ten and a small square is one. Lay ten squares along a strip once to see.",
+   "say": "Write {x} and {y}. Your child builds both, side by side. Ask, \"Which number is more? What makes you think so? How could somebody see it quickly?\" The answer is {big}, because {why}.",
+   "watch": [
+    {
+     "see": "Compares the strips first.",
+     "means": "Your child may know that tens count for more.",
+     "next": "Ask, \"Could any number of single squares under ten change that?\""
+    },
+    {
+     "see": "Counts the pieces, and chooses the one with more: {sp} against {bp}.",
+     "means": "Your child may count each strip as one.",
+     "next": "Lay single squares along one strip and ask, \"How many are in here?\""
+    },
+    {
+     "see": "Chooses the one with the {lure} on the right, and points to that digit or names it.",
+     "means": "Your child may go by the biggest digit in sight.",
+     "next": "Ask, \"Which pile does that digit tell about?\""
+    },
+    {
+     "see": "Counts every square in both.",
+     "means": "It is a sure way.",
+     "next": "Ask, \"Could you stop after the strips?\""
+    }
+   ],
+   "safety": "Paper squares are a choking risk for a child under 3 or one who mouths things."
+  },
+  "two-cards-two-numbers": {
+   "title": "Make the biggest number",
+   "materials": "Two cards for your child with one digit on each: {d}. One card for you: {mine}. Draw a line under each number to show which way up.",
+   "setup": "Put your card face down. Lay your child's two cards side by side, with the smaller digit on the left.",
+   "say": "\"Make the biggest number you can with your two cards.\" Read it aloud, then turn over your card. Ask, \"Who has more? How do you know?\" Then say, \"Change your two cards round. Who has more now?\" The answer is that {big} is more than {mine}, and {small} is less.",
+   "watch": [
+    {
+     "see": "Puts the bigger digit on the left, and says why.",
+     "means": "Your child may know that the left place is worth more.",
+     "next": "Use new cards, and this time the smaller number wins."
+    },
+    {
+     "see": "Leaves the cards as they lay.",
+     "means": "Your child may not see that the place matters.",
+     "next": "Make both numbers, read both and draw lines for the tens."
+    },
+    {
+     "see": "Makes {big}, and is not sure against {mine}.",
+     "means": "Comparing two numbers is one more step.",
+     "next": "Cover the right digits of both and ask, \"Which has more tens?\""
+    },
+    {
+     "see": "Says both ways are the same number.",
+     "means": "Your child sees the same two signs.",
+     "next": "Build or draw both, with a long line for ten and a dot for one."
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "too-big-too-small": {
+   "title": "Too big or small",
+   "materials": "A folded paper with {n} on it and a line under it to show which way up. Paper and a pencil for you.",
+   "setup": "Your child holds the paper so that you cannot see it. Act as if you did not know the number.",
+   "say": "\"I will guess your number. Only tell me: too big, too small, or yes.\" Write down and say these guesses one after the other: {g}, and then {n}. The answers are: {a}. At the end ask, \"Which guess was hardest to judge? Why?\"",
+   "watch": [
+    {
+     "see": "Is right about each guess.",
+     "means": "Your child may compare tens first, then ones.",
+     "next": "Swap: you hold the number and your child guesses."
+    },
+    {
+     "see": "Slips on a guess that is only one away.",
+     "means": "The tens are the same, so the ones have to be looked at.",
+     "next": "Lay both numbers one below the other and look at the right digits."
+    },
+    {
+     "see": "Says that {t} is too big.",
+     "means": "Your child may go by the 9 on the right.",
+     "next": "Ask, \"How many tens has your number? And mine?\""
+    },
+    {
+     "see": "Tells you the number.",
+     "means": "A secret is hard to keep.",
+     "next": "Laugh and go on: \"Is {t} too big or too small?\""
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "a-scrap-over-a-digit": {
+   "title": "Hidden digits",
+   "materials": "Two number cards with a line under each to show which way up: {l} and {r}. Two scraps of thick paper.",
+   "setup": "Before your child looks, cover {cover}. {l} lies on the left and {r} on the right.",
+   "say": "\"Some of it is hidden.\" Ask, \"Can we tell already which number is bigger, or do we have to look? What makes you think so?\" Then lift the scraps and check. For you to know, {ans}.",
+   "watch": [
+    {
+     "see": "Says whether it can be known, and why.",
+     "means": "Your child may know that the tens settle it, unless they are the same.",
+     "next": "Swap: your child covers a digit for you."
+    },
+    {
+     "see": "Names one of the two, and gives no reason.",
+     "means": "A guess can be right by luck.",
+     "next": "Ask, \"What could be under the scrap? Could that change it?\""
+    },
+    {
+     "see": "Always wants to look.",
+     "means": "Your child is being careful.",
+     "next": "Ask, \"What is the biggest digit that could be under there?\""
+    },
+    {
+     "see": "Compares the digits in sight, wherever they stand.",
+     "means": "Your child may not think of their places.",
+     "next": "Put a finger on the tens place of each card."
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "toy-and-the-open-sign": {
+   "title": "Toy and the sign",
+   "materials": "Paper cards for each number and sign in {s}, with a line under each number. One spare card with <, which becomes > when it is turned round.",
+   "setup": "Lay out {s}. Say how the sign works: it is open on the side of the bigger number, and two level lines say the same.",
+   "say": "Read it aloud together: {read}. Say, \"Toy made this. What do you tell Toy?\" If something has to change, ask, \"How can you mend it? Is there another way?\" For you to know, it is {ans}.",
+   "watch": [
+    {
+     "see": "Reads it, tells whether it holds, and mends it if needed.",
+     "means": "Your child may link the sign to the numbers.",
+     "next": "Let your child make one, true or not, for you to check."
+    },
+    {
+     "see": "Knows which number is bigger, and is unsure about the sign.",
+     "means": "The numbers are fine, and the sign is new.",
+     "next": "Use words first, \"is more than\" and \"is less than\", then find the sign."
+    },
+    {
+     "see": "Goes by the digits on the right.",
+     "means": "Your child may look at the ones before the tens.",
+     "next": "Cover the right digits and ask, \"Which has more tens?\""
+    },
+    {
+     "see": "Says every line is wrong, or every line is right.",
+     "means": "Your child may be waiting for the trick.",
+     "next": "Say, \"Read it to me. Which number has more tens?\""
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "more-or-less-number": {
+   "title": "Which number is more",
+   "about": "Your child picks the bigger or the smaller of two written numbers from 11 to 99; picking right does not show on its own that your child understands tens."
+  }
+ }
+}

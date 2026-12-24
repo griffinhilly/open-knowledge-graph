@@ -1,0 +1,493 @@
+{
+ "topic": "parts-of-speech-overview",
+ "understand": {
+  "job": "a part of speech is the job a word does in a sentence",
+  "eight": "many school books name eight: noun, verb, adjective, adverb, pronoun, preposition, conjunction, interjection",
+  "nine": "many newer grammars add a ninth for a, the, this, my: determiner; older ones count those as adjectives",
+  "same": "one word can have several jobs: a light, light the candle, a light bag",
+  "clues": "three clues: the job it does, the words beside it, and its ending; no single clue is enough: friendly ends in -ly and is an adjective",
+  "find": "ask what the word does here, not what it is"
+ },
+ "can": {
+  "big": {
+   "claim": "recognize",
+   "does": "tells noun, verb, adjective and adverb by their job in a sentence"
+  },
+  "small": {
+   "claim": "recognize",
+   "does": "tells pronoun, preposition, conjunction and interjection"
+  },
+  "nonsense": {
+   "claim": "explain",
+   "does": "finds the job of made-up words from the clues around them"
+  },
+  "jobs": {
+   "claim": "produce",
+   "does": "uses one word in two jobs"
+  },
+  "without": {
+   "claim": "transfer",
+   "does": "shows what is lost when one kind of word is taken out"
+  }
+ },
+ "errors": {
+  "fixed-label": {
+   "looks": "gives run, light, fast or hard one label in every sentence",
+   "suggests": "may remember a label and not look at the job",
+   "next": "put two sentences with the word side by side"
+  },
+  "ly-means-adverb": {
+   "looks": "calls friendly an adverb",
+   "suggests": "may go by the ending only",
+   "next": "ask what it tells about: the dog, a noun; so it is an adjective"
+  },
+  "wrong-group": {
+   "looks": "mixes up two of the jobs",
+   "suggests": "some pairs are close, such as adjective and adverb",
+   "next": "ask what the word tells you about: a thing, or how something is done?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-big-four",
+   "can": "big",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "big",
+    "groups": {
+     "n": "noun: names something",
+     "v": "verb: does, has or is",
+     "a": "adjective: describes a noun",
+     "d": "adverb: tells how, when or how often"
+    },
+    "items": [
+     {
+      "t": "I heard a loud CRASH.",
+      "g": "n",
+      "e": {
+       "v": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "We went for a RUN.",
+      "g": "n",
+      "e": {
+       "v": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "The LIGHT is on.",
+      "g": "n",
+      "e": {
+       "v": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "This PLAY has three acts.",
+      "g": "n",
+      "e": {
+       "v": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "Her KINDNESS helped us.",
+      "g": "n"
+     },
+     {
+      "t": "They RUN every day.",
+      "g": "v",
+      "e": {
+       "n": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "Please LIGHT the candle.",
+      "g": "v",
+      "e": {
+       "n": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "The children PLAY outside.",
+      "g": "v",
+      "e": {
+       "n": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "Cars sometimes CRASH here.",
+      "g": "v",
+      "e": {
+       "n": "fixed-label",
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "He SEEMS tired.",
+      "g": "v"
+     },
+     {
+      "t": "She is a FAST runner.",
+      "g": "a",
+      "e": {
+       "d": "fixed-label",
+       "n": "fixed-label",
+       "v": "fixed-label"
+      }
+     },
+     {
+      "t": "This bag is LIGHT.",
+      "g": "a",
+      "e": {
+       "d": "fixed-label",
+       "n": "fixed-label",
+       "v": "fixed-label"
+      }
+     },
+     {
+      "t": "It was a HARD test.",
+      "g": "a",
+      "e": {
+       "d": "fixed-label",
+       "n": "fixed-label",
+       "v": "fixed-label"
+      }
+     },
+     {
+      "t": "The soup is HOT.",
+      "g": "a"
+     },
+     {
+      "t": "We have a FRIENDLY dog.",
+      "g": "a",
+      "e": {
+       "d": "ly-means-adverb"
+      }
+     },
+     {
+      "t": "She runs FAST.",
+      "g": "d",
+      "e": {
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "He works HARD.",
+      "g": "d",
+      "e": {
+       "a": "fixed-label"
+      }
+     },
+     {
+      "t": "They left EARLY.",
+      "g": "d"
+     },
+     {
+      "t": "She SLOWLY opened the door.",
+      "g": "d"
+     },
+     {
+      "t": "We OFTEN sing.",
+      "g": "d"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-small-four",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "small",
+    "groups": {
+     "pro": "pronoun: stands for a name",
+     "pre": "preposition: shows where, when or from whom",
+     "con": "conjunction: joins words or parts",
+     "int": "interjection: a sudden cry"
+    },
+    "items": [
+     {
+      "t": "SHE lost her hat.",
+      "g": "pro"
+     },
+     {
+      "t": "Give it to THEM.",
+      "g": "pro"
+     },
+     {
+      "t": "WE are late.",
+      "g": "pro"
+     },
+     {
+      "t": "Did you see HIM?",
+      "g": "pro"
+     },
+     {
+      "t": "The cat is UNDER the bed.",
+      "g": "pre"
+     },
+     {
+      "t": "We met AFTER lunch.",
+      "g": "pre"
+     },
+     {
+      "t": "He sat BESIDE Grandma.",
+      "g": "pre"
+     },
+     {
+      "t": "The gift is FROM Dad.",
+      "g": "pre"
+     },
+     {
+      "t": "I ran, BUT I missed the bus.",
+      "g": "con"
+     },
+     {
+      "t": "Do you want tea OR milk?",
+      "g": "con"
+     },
+     {
+      "t": "We stayed in BECAUSE it rained.",
+      "g": "con"
+     },
+     {
+      "t": "Ana AND Leo sang.",
+      "g": "con"
+     },
+     {
+      "t": "WOW, that is big!",
+      "g": "int"
+     },
+     {
+      "t": "OUCH, that hurt!",
+      "g": "int"
+     },
+     {
+      "t": "OOPS, I dropped it!",
+      "g": "int"
+     },
+     {
+      "t": "HOORAY, we won!",
+      "g": "int"
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-that-do-not-exist",
+   "can": "nonsense",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The wimply glorp sneeped loudly under the bick.",
+      "a": "wimply is an adjective, glorp and bick are nouns, sneeped is a verb",
+      "why": "the word the comes before glorp and bick; wimply tells which glorp; sneeped has the ending -ed and loudly tells how"
+     },
+     {
+      "line": "My two flomps drabbled the tarky spoon.",
+      "a": "flomps is a noun, drabbled is a verb, tarky is an adjective",
+      "why": "the word two comes before flomps, and it ends in -s; drabbled ends in -ed; tarky tells which spoon"
+     },
+     {
+      "line": "She was plindering a vosh very morply.",
+      "a": "plindering is a verb, vosh is a noun, morply is an adverb",
+      "why": "was and -ing go with a verb; the word a comes before vosh; very morply tells how"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line} | say: some of these words do not exist",
+   "ask": "ask: which made-up words are nouns, verbs or something else? how can you tell? | answer: {a} | the clues: {why} | then child draws it, or tells what may be happening | last: child writes one for you",
+   "watch": [
+    {
+     "see": "uses the words beside it, or the ending, as a reason",
+     "means": "may see that the job shows in the sentence",
+     "next": "ask: which clue was the surest?"
+    },
+    {
+     "see": "says: you cannot know, they mean nothing",
+     "means": "right about the meaning",
+     "next": "ask: could you say two of them? which one happened yesterday?"
+    },
+    {
+     "see": "gives the job, no reason",
+     "means": "a good ear for the language",
+     "next": "swap in a real word that fits: what kind is it?"
+    },
+    {
+     "see": "mixes up the describing words",
+     "means": "adjective and adverb are close",
+     "next": "ask: does it tell about the thing, or how it was done?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-jobs",
+   "can": "jobs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "light",
+      "ex": "Please light the candle; This bag is light; Turn on the light"
+     },
+     {
+      "w": "fast",
+      "ex": "A fast car went by; She runs fast"
+     },
+     {
+      "w": "clean",
+      "ex": "We clean the sink; My hands are clean"
+     },
+     {
+      "w": "back",
+      "ex": "My back is wet; Please come back"
+     },
+     {
+      "w": "cook",
+      "ex": "I cook rice; The cook is late"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the word on its own: {w}",
+   "ask": "ask: what part of speech is it? | the honest answer: nobody can say until it is in a sentence | child makes two sentences in which it does different jobs | for example, one of these each time: {ex} | ask: what does the word do in each?",
+   "watch": [
+    {
+     "see": "makes two different jobs and tells them apart",
+     "means": "may look at the job, not the label",
+     "next": "look for such words in a headline or on a sign"
+    },
+    {
+     "see": "answers with one label straight away",
+     "means": "that label is right in some sentences",
+     "next": "ask for a sentence where it does something else"
+    },
+    {
+     "see": "makes two sentences with one job",
+     "means": "the other use may be new",
+     "next": "read an example, child says what the word does there"
+    },
+    {
+     "see": "knows the jobs and not the names",
+     "means": "the names come after the idea",
+     "next": "say what it does in own words; you add the name"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-them-out",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "nouns",
+      "left": "The tired quickly ate a cold and fell asleep.",
+      "gone": "giant, pie"
+     },
+     {
+      "kind": "verbs",
+      "left": "The tired giant quickly a cold pie and asleep.",
+      "gone": "ate, fell"
+     },
+     {
+      "kind": "adjectives",
+      "left": "The giant quickly ate a pie and fell.",
+      "gone": "tired, cold, asleep"
+     },
+     {
+      "kind": "adverbs",
+      "left": "The tired giant ate a cold pie and fell asleep.",
+      "gone": "quickly"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: The tired giant quickly ate a cold pie and fell asleep. | say: we take out all the {kind}",
+   "ask": "first ask: how badly will it hurt the sentence? guess: a little or a lot | child crosses them out and reads what is left aloud | answer: gone: {gone}; left: {left} | ask: what do we not know now? | child tries another kind and says which loss was worst",
+   "watch": [
+    {
+     "see": "crosses out the right words and says what is lost",
+     "means": "may see what each kind of word brings",
+     "next": "do the same with a line from a book"
+    },
+    {
+     "see": "crosses out too many or too few",
+     "means": "two jobs may still be mixed",
+     "next": "ask of each word: what does it tell us here?"
+    },
+    {
+     "see": "is unsure about asleep",
+     "means": "a fair doubt; it describes the giant, so it is an adjective, and it stands after the verb",
+     "next": "say so, and go on"
+    },
+    {
+     "see": "says the sentence is still fine",
+     "means": "sometimes true: some words only add detail",
+     "next": "ask: what picture did you have before, and now?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a, the, this, my": "books count them in different ways, so they are in no game",
+  "learning definitions by heart": "the job in the sentence comes first"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Part_of_speech",
+  "https://theconversation.com/improving-kids-literacy-a-little-knowledge-can-go-a-long-way-26838",
+  "https://news-archive.exeter.ac.uk/2017/december/title_629925_en.html",
+  "https://ore.exeter.ac.uk/repository/handle/10036/15273 (summary only)"
+ ],
+ "lines": {
+  "big": "what job does the word in capitals do in this sentence?",
+  "big.n": "here it names something: a thing, an event or an idea",
+  "big.v": "here it tells what the subject does, or links the subject to what it is like",
+  "big.a": "here it describes a person, an animal or a thing",
+  "big.d": "here it tells how, when or how often something is done",
+  "small": "what job does the word in capitals do in this sentence?",
+  "small.pro": "it stands in place of a name or a noun",
+  "small.pre": "it links a noun to the rest: where, when or from whom",
+  "small.con": "it joins two words or two parts of the sentence",
+  "small.int": "it is a cry that stands by itself; take it away and the sentence is still whole"
+ }
+}

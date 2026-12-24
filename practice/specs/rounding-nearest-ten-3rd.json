@@ -1,0 +1,636 @@
+{
+ "topic": "rounding-nearest-ten-3rd",
+ "understand": {
+  "nearest": "round to the ten that is nearest",
+  "between": "first find the two tens around the number, then see which is nearer",
+  "middle": "a number that ends in 5 is just as far from both; people agreed to go up",
+  "spread": "all of 45 to 54 round to 50",
+  "use": "a rounded number is good for about how many, and can mislead when it has to be enough"
+ },
+ "can": {
+  "small": {
+   "claim": "produce",
+   "does": "rounds numbers up to 199"
+  },
+  "large": {
+   "claim": "produce",
+   "does": "rounds numbers up to 999, also over the next hundred"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "tells which numbers round to 50"
+  },
+  "middle": {
+   "claim": "explain",
+   "does": "tells what is a fact and what is an agreement about 5"
+  },
+  "enough": {
+   "claim": "transfer",
+   "does": "judges whether a rounded sum can be trusted"
+  },
+  "fives": {
+   "claim": "recognize",
+   "does": "picks the right ten for numbers that end in 5, and leaves a ten as it is"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks a group that does not fit",
+   "suggests": "may be guessing, or may not know yet what the question means",
+   "next": "say in your own words what the question asks, then find the number on a line from 40 to 60"
+  },
+  "goes-the-wrong-way": {
+   "looks": "takes the ten on the other side",
+   "suggests": "may always go up, may always go down, or not know which way 5 goes",
+   "next": "draw the line between the two tens, mark the middle, put the number in"
+  },
+  "rounds-to-a-bigger-place": {
+   "looks": "rounds to the nearest hundred",
+   "suggests": "may round to another place than asked",
+   "next": "ask: count by tens; which two tens is it between?"
+  },
+  "goes-by-the-tens-digit": {
+   "looks": "goes by the first digit: 47 cannot be 50, or 57 must be 50",
+   "suggests": "may think that the tens digit stays the same, or just change the ones digit to 0",
+   "next": "count the steps from 47 to 40 and to 50"
+  },
+  "leaves-the-number": {
+   "looks": "picks the number itself, not a ten",
+   "suggests": "may think that this number cannot be rounded, or may not know what a ten is",
+   "next": "count by tens; which two tens is it between?"
+  },
+  "moves-a-ten": {
+   "looks": "goes from a ten to the next ten, up or down",
+   "suggests": "may think that rounding always changes the number",
+   "next": "count by tens; 40 is one of them, so it stays 40"
+  }
+ },
+ "tasks": [
+  {
+   "id": "to-the-nearest-ten",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     10
+    ],
+    "max": 199
+   },
+   "items": 8
+  },
+  {
+   "id": "fives-and-tens",
+   "can": "fives",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tens",
+    "items": [
+     {
+      "id": "n25",
+      "show": "25",
+      "a": "30",
+      "no": {
+       "20": "goes-the-wrong-way",
+       "25": "leaves-the-number"
+      }
+     },
+     {
+      "id": "n65",
+      "show": "65",
+      "a": "70",
+      "no": {
+       "60": "goes-the-wrong-way",
+       "100": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n85",
+      "show": "85",
+      "a": "90",
+      "no": {
+       "80": "goes-the-wrong-way",
+       "100": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n95",
+      "show": "95",
+      "a": "100",
+      "no": {
+       "90": "goes-the-wrong-way",
+       "95": "leaves-the-number"
+      }
+     },
+     {
+      "id": "n135",
+      "show": "135",
+      "a": "140",
+      "no": {
+       "130": "goes-the-wrong-way",
+       "100": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n155",
+      "show": "155",
+      "a": "160",
+      "no": {
+       "150": "goes-the-wrong-way",
+       "200": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n175",
+      "show": "175",
+      "a": "180",
+      "no": {
+       "170": "goes-the-wrong-way",
+       "200": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n195",
+      "show": "195",
+      "a": "200",
+      "no": {
+       "190": "goes-the-wrong-way",
+       "195": "leaves-the-number"
+      }
+     },
+     {
+      "id": "n40",
+      "show": "40",
+      "a": "40",
+      "no": {
+       "30": "moves-a-ten",
+       "50": "moves-a-ten"
+      }
+     },
+     {
+      "id": "n70",
+      "show": "70",
+      "a": "70",
+      "no": {
+       "80": "moves-a-ten",
+       "100": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n100",
+      "show": "100",
+      "a": "100",
+      "no": {
+       "90": "moves-a-ten",
+       "110": "moves-a-ten"
+      }
+     },
+     {
+      "id": "n160",
+      "show": "160",
+      "a": "160",
+      "no": {
+       "170": "moves-a-ten",
+       "200": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "24",
+      "a": "20",
+      "no": {
+       "30": "goes-the-wrong-way",
+       "24": "leaves-the-number"
+      }
+     },
+     {
+      "id": "n64",
+      "show": "64",
+      "a": "60",
+      "no": {
+       "70": "goes-the-wrong-way",
+       "100": "rounds-to-a-bigger-place"
+      }
+     },
+     {
+      "id": "n94",
+      "show": "94",
+      "a": "90",
+      "no": {
+       "100": "goes-the-wrong-way",
+       "94": "leaves-the-number"
+      }
+     },
+     {
+      "id": "n104",
+      "show": "104",
+      "a": "100",
+      "no": {
+       "110": "goes-the-wrong-way",
+       "104": "leaves-the-number"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "36",
+      "a": "40",
+      "no": {
+       "30": "goes-the-wrong-way",
+       "36": "leaves-the-number"
+      }
+     },
+     {
+      "id": "n86",
+      "show": "86",
+      "a": "90",
+      "no": {
+       "80": "goes-the-wrong-way",
+       "100": "rounds-to-a-bigger-place"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "larger-numbers",
+   "can": "large",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "roundTo",
+   "params": {
+    "to": [
+     10
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-round-to-fifty",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fifty",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "45",
+      "g": "yes",
+      "e": {
+       "no": "goes-the-wrong-way"
+      },
+      "w": "half"
+     },
+     {
+      "t": "46",
+      "g": "yes",
+      "e": {
+       "no": "goes-by-the-tens-digit"
+      }
+     },
+     {
+      "t": "47",
+      "g": "yes",
+      "e": {
+       "no": "goes-by-the-tens-digit"
+      }
+     },
+     {
+      "t": "48",
+      "g": "yes",
+      "e": {
+       "no": "goes-by-the-tens-digit"
+      }
+     },
+     {
+      "t": "49",
+      "g": "yes",
+      "e": {
+       "no": "goes-by-the-tens-digit"
+      }
+     },
+     {
+      "t": "50",
+      "g": "yes",
+      "w": "is"
+     },
+     {
+      "t": "51",
+      "g": "yes",
+      "e": {
+       "no": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "52",
+      "g": "yes",
+      "e": {
+       "no": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "53",
+      "g": "yes",
+      "e": {
+       "no": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "54",
+      "g": "yes",
+      "e": {
+       "no": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "40",
+      "g": "no",
+      "w": "is40"
+     },
+     {
+      "t": "41",
+      "g": "no",
+      "e": {
+       "yes": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "42",
+      "g": "no",
+      "e": {
+       "yes": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "43",
+      "g": "no",
+      "e": {
+       "yes": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "44",
+      "g": "no",
+      "e": {
+       "yes": "goes-the-wrong-way"
+      }
+     },
+     {
+      "t": "55",
+      "g": "no",
+      "e": {
+       "yes": "goes-the-wrong-way"
+      },
+      "w": "half55"
+     },
+     {
+      "t": "56",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-tens-digit"
+      }
+     },
+     {
+      "t": "57",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-tens-digit"
+      }
+     },
+     {
+      "t": "58",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-tens-digit"
+      }
+     },
+     {
+      "t": "59",
+      "g": "no",
+      "e": {
+       "yes": "goes-by-the-tens-digit"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "just-in-the-middle",
+   "can": "middle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 35,
+      "lo": 30,
+      "hi": 40,
+      "b": 36
+     },
+     {
+      "n": 45,
+      "lo": 40,
+      "hi": 50,
+      "b": 46
+     },
+     {
+      "n": 65,
+      "lo": 60,
+      "hi": 70,
+      "b": 66
+     },
+     {
+      "n": 85,
+      "lo": 80,
+      "hi": 90,
+      "b": 86
+     },
+     {
+      "n": 95,
+      "lo": 90,
+      "hi": 100,
+      "b": 96
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a line from {lo} to {hi} with a small mark for every number | put a dot at {n}",
+   "ask": "say: someone says: {n} is just as near to {lo} as to {hi}, so {lo} is fine too | ask: what is right about that? what have people agreed on? why is it good to agree? | then: what about {b}? is that an agreement too? | answer: {n} is 5 steps from each | at school we go up: {hi}, so that everyone gets the same answer | {b} is nearer to {hi}, that is a fact",
+   "watch": [
+    {
+     "see": "tells apart what is nearer and what is agreed",
+     "means": "may know that 5 is a special case",
+     "next": "ask: what would happen if everyone did as they liked?"
+    },
+    {
+     "see": "says that {n} is nearer to {hi}",
+     "means": "may know the rule, not the reason",
+     "next": "count the steps to both ends"
+    },
+    {
+     "see": "says that rounding down is wrong because 5 is large",
+     "means": "may see a rule as a fact about numbers",
+     "next": "ask: how far is it from {lo}? and from {hi}?"
+    },
+    {
+     "see": "knows that some do it another way",
+     "means": "right | some computer programs use another rule for the middle",
+     "next": "say: here we go up"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-it-enough-money",
+   "can": "enough",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "$14, $14 and $14",
+      "have": 40,
+      "r": "10 + 10 + 10 = 30",
+      "s": "it looks like enough",
+      "t": 42,
+      "a": "not enough",
+      "why": "every price went down"
+     },
+     {
+      "p": "$23, $24 and $21",
+      "have": 65,
+      "r": "20 + 20 + 20 = 60",
+      "s": "it looks like enough",
+      "t": 68,
+      "a": "not enough",
+      "why": "every price went down"
+     },
+     {
+      "p": "$16 and $17",
+      "have": 35,
+      "r": "20 + 20 = 40",
+      "s": "it looks like too little",
+      "t": 33,
+      "a": "enough",
+      "why": "both prices went up"
+     },
+     {
+      "p": "$19, $28 and $12",
+      "have": 60,
+      "r": "20 + 30 + 10 = 60",
+      "s": "it looks like just enough",
+      "t": 59,
+      "a": "only just enough",
+      "why": "two prices went up and one went down"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: things in a shop cost {p}; you have ${have}; the prices include tax",
+   "ask": "ask: round each price to the nearest ten and add; do you have enough? | then: work it out exactly; what do you see? | ask: when is rounding good enough, and when not? | answer: {r}: {s} | exactly ${t}: {a} | what rounding did: {why} | rounding is good for a quick look; when it is close, add the exact prices",
+   "watch": [
+    {
+     "see": "says which way the rounding went and what that does",
+     "means": "may see that rounding has a direction",
+     "next": "ask: how would you round to be on the safe side in a shop? | every price up"
+    },
+    {
+     "see": "trusts the rounded sum",
+     "means": "may think that rounded means right",
+     "next": "add the real prices and compare"
+    },
+    {
+     "see": "works it out exactly and does not round",
+     "means": "right | rounding is for a quick look",
+     "next": "ask: what could you say after three seconds?"
+    },
+    {
+     "see": "rounds the sum, not each price",
+     "means": "also a way | often closer",
+     "next": "compare both"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rounding to 100 and 1,000": "rounding-nearest-hundred-3rd",
+  "what a digit is worth": "place-value-whole-numbers"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1683",
+  "https://blogs.sas.com/content/iml/2019/11/11/round-to-even.html",
+  "https://doe.virginia.gov/home/showpublisheddocument/30476/638046499570600000 (summary only)"
+ ],
+ "lines": {
+  "fifty": "Round it to the nearest ten. Do you get 50?",
+  "fifty.yes": "50 is the nearest ten",
+  "fifty.no": "another ten is nearer",
+  "fifty.half": "45 is as far from 40 as from 50; people agreed to go up in the middle",
+  "fifty.half55": "55 is as far from 50 as from 60; people agreed to go up in the middle, so it is 60",
+  "fifty.is": "it is 50 already",
+  "fifty.is40": "40 is a ten already, so it stays 40",
+  "tens.n25": "Round this number to the nearest ten. What do you get?",
+  "tens.n25.why": "25 is 5 steps from 20 and 5 steps from 30. People agreed to go up, to 30.",
+  "tens.n65": "Round this number to the nearest ten. What do you get?",
+  "tens.n65.why": "65 is 5 steps from 60 and 5 steps from 70. People agreed to go up, to 70.",
+  "tens.n85": "Round this number to the nearest ten. What do you get?",
+  "tens.n85.why": "85 is 5 steps from 80 and 5 steps from 90. People agreed to go up, to 90.",
+  "tens.n95": "Round this number to the nearest ten. What do you get?",
+  "tens.n95.why": "95 is 5 steps from 90 and 5 steps from 100. People agreed to go up, to 100.",
+  "tens.n135": "Round this number to the nearest ten. What do you get?",
+  "tens.n135.why": "135 is 5 steps from 130 and 5 steps from 140. People agreed to go up, to 140.",
+  "tens.n155": "Round this number to the nearest ten. What do you get?",
+  "tens.n155.why": "155 is 5 steps from 150 and 5 steps from 160. People agreed to go up, to 160.",
+  "tens.n175": "Round this number to the nearest ten. What do you get?",
+  "tens.n175.why": "175 is 5 steps from 170 and 5 steps from 180. People agreed to go up, to 180.",
+  "tens.n195": "Round this number to the nearest ten. What do you get?",
+  "tens.n195.why": "195 is 5 steps from 190 and 5 steps from 200. People agreed to go up, to 200.",
+  "tens.n40": "Round this number to the nearest ten. What do you get?",
+  "tens.n40.why": "40 is a ten already, so it stays 40.",
+  "tens.n70": "Round this number to the nearest ten. What do you get?",
+  "tens.n70.why": "70 is a ten already, so it stays 70.",
+  "tens.n100": "Round this number to the nearest ten. What do you get?",
+  "tens.n100.why": "100 is a ten already, so it stays 100.",
+  "tens.n160": "Round this number to the nearest ten. What do you get?",
+  "tens.n160.why": "160 is a ten already, so it stays 160.",
+  "tens.n24": "Round this number to the nearest ten. What do you get?",
+  "tens.n24.why": "24 is 4 steps from 20 and 6 steps from 30. So 20 is nearer.",
+  "tens.n64": "Round this number to the nearest ten. What do you get?",
+  "tens.n64.why": "64 is 4 steps from 60 and 6 steps from 70. So 60 is nearer.",
+  "tens.n94": "Round this number to the nearest ten. What do you get?",
+  "tens.n94.why": "94 is 4 steps from 90 and 6 steps from 100. So 90 is nearer.",
+  "tens.n104": "Round this number to the nearest ten. What do you get?",
+  "tens.n104.why": "104 is 4 steps from 100 and 6 steps from 110. So 100 is nearer.",
+  "tens.n36": "Round this number to the nearest ten. What do you get?",
+  "tens.n36.why": "36 is 4 steps from 40 and 6 steps from 30. So 40 is nearer.",
+  "tens.n86": "Round this number to the nearest ten. What do you get?",
+  "tens.n86.why": "86 is 4 steps from 90 and 6 steps from 80. So 90 is nearer."
+ }
+}

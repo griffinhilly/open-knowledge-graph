@@ -1,0 +1,188 @@
+{
+ "title": "Adjectives and adverbs",
+ "intro": "Your child is learning that an adjective tells about a person, animal or thing, and an adverb tells about a verb, an adjective, another adverb or a whole sentence. The job in the sentence decides which it is.",
+ "errors": {
+  "one-word-one-label": {
+   "means": "Your child may be going by the word, not by its job.",
+   "next": "Put \"a hard chair\" and \"he works hard\" side by side. Ask, \"What does hard tell about?\""
+  },
+  "ly-means-adverb": {
+   "means": "Your child may be going by the ending.",
+   "next": "Ask, \"Lovely what?\" A voice, so it tells about a thing."
+  },
+  "adjective-after-a-doing-word": {
+   "means": "Your child may be using the form heard at home or with friends. School writing often wants the other one.",
+   "next": "Ask, \"Does it tell how it is done?\""
+  },
+  "adverb-after-a-link": {
+   "means": "Your child may think every verb takes an adverb.",
+   "next": "Put in is: \"The milk is sour.\""
+  },
+  "takes-the-naming-word": {
+   "means": "Your child may know the word family and not the form.",
+   "next": "Say the whole sentence aloud together."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  },
+  "adds-ly-by-habit": {
+   "means": "Your child may add -ly to every word that goes with a verb.",
+   "next": "Say, \"He hardly worked.\" Ask, \"Did he work a lot?\""
+  }
+ },
+ "tasks": {
+  "what-does-it-tell-about": {
+   "title": "What does it tell?",
+   "about": "This checks whether your child can tell, by the job in the sentence, whether a word is an adjective or an adverb."
+  },
+  "which-form-fits": {
+   "title": "Which form fits?",
+   "about": "This checks whether your child can choose the form that school writing uses."
+  },
+  "is-it-the-ending": {
+   "title": "Is that always so?",
+   "materials": "Paper and a pencil.",
+   "setup": "You will play someone who has a rule wrong.",
+   "say": "Say, \"Somebody told me: {claim}. Is that always so? Find a word that breaks the rule.\" One that does: {ex}. Have your child make a sentence with it and say what the word tells about. Then ask, \"How could we say the rule so that it is true?\"",
+   "watch": [
+    {
+     "see": "Finds a word and tells what it goes with.",
+     "means": "Your child may be looking at the job, not the ending.",
+     "next": "Ask for one more word from a book."
+    },
+    {
+     "see": "Says the rule is right.",
+     "means": "It fits many words, but not all.",
+     "next": "Show your example and ask, \"What does the word tell about there?\""
+    },
+    {
+     "see": "Says it is mostly true.",
+     "means": "That is a good answer.",
+     "next": "Ask, \"What else must you check?\""
+    },
+    {
+     "see": "Finds a word you did not think of.",
+     "means": "Your child may well be right.",
+     "next": "Put it in a sentence and see what it goes with. A dictionary can settle it."
+    }
+   ],
+   "values": {
+    "friendly, as in a friendly dog; it tells about the dog": "friendly, as in \"a friendly dog\", where it tells about the dog",
+    "soon, as in we eat soon; it tells when": "soon, as in \"we eat soon\", where it tells when",
+    "fast, as in she runs fast; here it tells how": "fast, as in \"she runs fast\", where it tells how",
+    "hot, as in the soup is hot; it stands after the verb": "hot, as in \"the soup is hot\", where it stands after the verb"
+   }
+  },
+  "add-one-act-it": {
+   "title": "Add a word, act it",
+   "materials": "Paper and a pencil, and a clear floor.",
+   "setup": "Clear the floor. Write this sentence: {line}",
+   "say": "Say, \"Add one word that tells about the {n}.\" Act it out or draw it. Then say, \"Add one word that tells how, when or how much it {v}.\" Act it out or draw it again. For example: {ex}. Ask, \"Which word changed the picture more?\"",
+   "watch": [
+    {
+     "see": "Adds one of each and says which is which.",
+     "means": "Your child may know what each kind of word goes with.",
+     "next": "Swap places: your child acts and you add the words."
+    },
+    {
+     "see": "Adds two words about the {n}.",
+     "means": "Your child may find words for things easier.",
+     "next": "Ask, \"And how does it happen?\""
+    },
+    {
+     "see": "Changes the verb instead, such as to rushed or crept.",
+     "means": "That is a strong choice that many writers would make.",
+     "next": "Say so, then ask for a word that goes with the new verb."
+    },
+    {
+     "see": "Adds a whole group of words, such as \"in the rain\".",
+     "means": "It does the same job with more words.",
+     "next": "Take it, then ask for one single word."
+    }
+   ],
+   "safety": "Clear the floor before anybody acts. No running.",
+   "values": {
+    "A sleepy dog walked by; A sleepy dog walked by slowly": "\"A sleepy dog walked by\", then \"A sleepy dog walked by slowly\"",
+    "The angry king sat down; The angry king sat down heavily": "\"The angry king sat down\", then \"The angry king sat down heavily\"",
+    "A tiny robot waved; A tiny robot waved wildly": "\"A tiny robot waved\", then \"A tiny robot waved wildly\"",
+    "The greedy cat ate; The greedy cat ate noisily": "\"The greedy cat ate\", then \"The greedy cat ate noisily\""
+   }
+  },
+  "where-does-only-go": {
+   "title": "Where does only go?",
+   "materials": "Paper, a pencil and scissors with round tips.",
+   "setup": "Write this sentence large and cut it into words: {line} Write \"only\" on one more slip.",
+   "say": "Say, \"Put only in different places and read each one aloud.\" Ask, \"What does each one say? Who or what is left out?\" For example: {ans}. Then ask, \"Does a small word have a best place?\"",
+   "watch": [
+    {
+     "see": "Explains two places by what is left out.",
+     "means": "Your child may see that place carries meaning.",
+     "next": "Try the word almost: \"Almost all came\" and \"All almost came\"."
+    },
+    {
+     "see": "Says they all mean the same.",
+     "means": "In talk the voice does the work, so this is a fair thought.",
+     "next": "Read one aloud with no stress and ask, \"Could it mean something else?\""
+    },
+    {
+     "see": "Finds a place that sounds odd.",
+     "means": "Some places do sound odd.",
+     "next": "Ask, \"What would make it sound right?\""
+    },
+    {
+     "see": "Explains with a drawing or toys.",
+     "means": "That is a full answer.",
+     "next": "Let the drawing stand beside the sentence."
+    }
+   ],
+   "safety": "Sit down to cut with the scissors."
+  }
+ },
+ "lines": {
+  "what": "What does the word in capitals tell about in this sentence? Tap one. Then tap the check mark.",
+  "what.a": "It tells which person, animal or thing, or what it is like.",
+  "what.d": "It tells how, where, when or how often something is done.",
+  "what.much": "It tells how much. It goes with the adjective next to it: very hot, too tired.",
+  "form.sang": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.sang.why": "It tells how they sang. Sang is something they did.",
+  "form.sounds": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.sounds.why": "It tells what the music is like. Put in is: the music is beautiful.",
+  "form.bread": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.bread.why": "It tells what the bread is like. Bread has no nose to smell well with.",
+  "form.swims": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.swims.why": "It tells how Priya swims. Many people say swims good when they talk. School writing uses well.",
+  "form.spoke": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.spoke.why": "It tells how the nurse spoke.",
+  "form.box": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.box.why": "It tells how Diego opened it.",
+  "form.milk": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.milk.why": "It tells what the milk is like. Put in is: the milk is sour.",
+  "form.stop": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.stop.why": "It tells how the bus stopped.",
+  "form.seem": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.seem.why": "It tells what Grandpa was like. Put in was: Grandpa was angry.",
+  "form.were": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.were.why": "It tells what the singers were like.",
+  "form.slept": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.slept.why": "It tells how the baby slept.",
+  "form.hard": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.hard.why": "Hard has no -ly here. It tells how he worked. Hardly means almost not.",
+  "form.late": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.late.why": "Late has no -ly here. It tells when. Lately means in the last days or weeks.",
+  "form.high": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.high.why": "High has no -ly here. It tells where. Highly means very, as in highly unusual.",
+  "form.fast": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.fast.why": "Fast has the same form in both jobs: a fast horse, it runs fast.",
+  "form.road": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.road.why": "It tells what the road is like. Put in is: the road is dangerous.",
+  "form.lucky": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.lucky.why": "It tells about the whole sentence: it was lucky that nobody was hurt.",
+  "form.greedy": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.greedy.why": "It tells how the dog ate.",
+  "form.noisy": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.noisy.why": "It tells how they played.",
+  "form.thirsty": "Which word fits in school writing? Tap one. Then tap the check mark.",
+  "form.thirsty.why": "It tells what the horse was like."
+ }
+}

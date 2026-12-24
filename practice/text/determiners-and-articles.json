@@ -1,0 +1,158 @@
+{
+ "title": "Words like a, the, this and some",
+ "intro": "Your child is learning that determiners are small words that open a noun phrase and say which one or how many.",
+ "errors": {
+  "goes-by-the-letter": {
+   "means": "Your child may be looking at the letter and not listening, or may not have the sound rule yet.",
+   "next": "Say the next word aloud together. Ask, \"Does it begin with a vowel sound?\""
+  },
+  "goes-by-the-noun": {
+   "means": "Your child may be looking at the noun, not at the next word.",
+   "next": "Ask, \"Which word comes right after?\""
+  },
+  "treats-known-as-new": {
+   "means": "Your child may not be thinking of what the listener knows.",
+   "next": "Ask, \"Can we tell which one?\""
+  },
+  "treats-new-as-known": {
+   "means": "Your child may not be thinking of what the listener knows.",
+   "next": "Ask, \"Would I know which one you mean?\""
+  },
+  "does-not-fit-the-noun": {
+   "means": "Your child may not notice whether the thing can be counted, or how many there are.",
+   "next": "Ask, \"Can you count it? How many are there?\""
+  },
+  "adds-a-word": {
+   "means": "This may come from another language, or from a rule that each noun needs a word.",
+   "next": "Say it both ways aloud."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  },
+  "leaves-it-out": {
+   "means": "Your child may speak a language that has no such words. The thinking can be sound.",
+   "next": "Say it aloud with the small word in: \"She wears a uniform.\""
+  }
+ },
+ "tasks": {
+  "what-goes-in-the-gap": {
+   "title": "What goes in the gap?",
+   "about": "This checks whether your child can choose a, an, the, another word or none, by sound and by what the listener knows."
+  },
+  "opens-or-stands-alone": {
+   "title": "Opens or stands alone?",
+   "about": "This checks whether your child can tell a word that opens a noun phrase from one that stands alone."
+  },
+  "which-one-do-you-mean": {
+   "title": "Which one do you mean?",
+   "materials": "You need nothing. Add paper for drawing if you like.",
+   "setup": "You will listen to a tiny story about {start}.",
+   "say": "Say, \"Tell me a tiny story, three or four sentences, about {start}. I may stop you once.\" Listen for the first time each thing comes up. If the came too early, ask, \"Which one?\" Have your child mend that sentence. Then tell a story with one such slip, and your child stops you.",
+   "watch": [
+    {
+     "see": "Says a first and the later.",
+     "means": "Your child may be thinking of what the listener knows.",
+     "next": "Ask, \"When could you begin with the at once?\""
+    },
+    {
+     "see": "Uses this for a new thing, as in \"This man came in.\"",
+     "means": "Many people tell stories that way. It is fine when talking.",
+     "next": "Ask, \"How would you write it for somebody far away?\""
+    },
+    {
+     "see": "Leaves out a and the.",
+     "means": "Your child may speak a language that has no such words. The thinking can be sound.",
+     "next": "Say it back with the small word in, and go on with the story."
+    },
+    {
+     "see": "Uses the for the moon or the door of the room.",
+     "means": "That is right: there is one, and you both know it.",
+     "next": "Say why it works."
+    }
+   ]
+  },
+  "how-many-spoons": {
+   "title": "How many spoons?",
+   "materials": "Eight spoons or socks, and a box.",
+   "setup": "Lay the eight in a row beside the box.",
+   "say": "Say, \"Put {d} of them in the box.\" Ask how many went in. A fair number: {n}. Ask, \"Could it be one more? One less?\" Then ask, \"Is this true now: {line}?\"",
+   "watch": [
+    {
+     "see": "Can say where the word would stop being true.",
+     "means": "Your child may feel how exact or loose the word is.",
+     "next": "Let your child give you the next word."
+    },
+    {
+     "see": "Takes another number than you would.",
+     "means": "Few and most are loose words, and people differ.",
+     "next": "Ask, \"From which number on would it be wrong?\""
+    },
+    {
+     "see": "Mixes up few and a few.",
+     "means": "They are close: a few means some, a small number. Few points at how small the number is: not many.",
+     "next": "Say, \"I have a few friends here. I have few friends here.\" Ask, \"Who sounds lonely?\""
+    },
+    {
+     "see": "Counts with care for a loose word.",
+     "means": "That is careful work.",
+     "next": "Ask, \"Would you count if somebody said it at the table?\""
+    }
+   ]
+  },
+  "the-in-the-first-line": {
+   "title": "The in line one",
+   "materials": "You need nothing.",
+   "setup": "Read both aloud: {a} {b}",
+   "say": "Ask, \"Which one makes you ask a question? Which question?\" Then ask, \"Is the second one a mistake?\" One answer: no. A writer can use the on purpose: you feel that you are already in the story and want to know who or what it is. Then say, \"Begin a story both ways and pick one.\"",
+   "watch": [
+    {
+     "see": "Says what question it raises.",
+     "means": "Your child may see that the points to something known.",
+     "next": "Look at the first lines of three books."
+    },
+    {
+     "see": "Says the second is wrong, since nobody knows who or what it is.",
+     "means": "Your child has the rule right: the means you can tell which.",
+     "next": "Ask, \"Could a writer want you to wonder?\""
+    },
+    {
+     "see": "Likes the first better.",
+     "means": "That is taste, with no right or wrong here.",
+     "next": "Ask what the first does well."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gap.apple": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.pencil": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.hour": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.uniform": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.egg": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.coin": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.sun": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.bike": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.soccer": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.rice": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.unicorn": "What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.goat": "It is the same goat. What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.goat.why": "You know which goat by now. A goat would be another goat.",
+  "gap.apple.why": "It is one of many, and apple begins with a vowel sound.",
+  "gap.pencil.why": "Any one pencil will do, so it is a. Pencil begins with a consonant sound.",
+  "gap.hour.why": "One hour needs its small word. The h is silent, so you hear a vowel sound first.",
+  "gap.uniform.why": "One uniform needs its small word. It begins with the letter u and the sound of you, so it takes a.",
+  "gap.egg.why": "One egg needs its small word. The next word counts, and big begins with a consonant sound.",
+  "gap.coin.why": "The next word counts. Old begins with a vowel sound.",
+  "gap.sun.why": "Everybody knows which sun. There is one in our sky.",
+  "gap.bike.why": "The word red tells which of the two. You know it from the sentence before.",
+  "gap.soccer.why": "Names of games mostly stand without such a word.",
+  "gap.rice.why": "Rice is not counted one by one, so a and many do not fit.",
+  "gap.unicorn.why": "It begins with the letter u and the sound of you.",
+  "gap.music": "This is about music of any kind. What goes in the gap? Tap one. Then tap the check mark.",
+  "gap.music.why": "Music in general needs no such word.",
+  "alone": "What does the word in capitals do? Tap one. Then tap the check mark.",
+  "alone.o": "A noun belongs to it in the same phrase. The word says which one, whose or how many.",
+  "alone.s": "No noun belongs to it. It does the job of a whole noun phrase by itself."
+ }
+}

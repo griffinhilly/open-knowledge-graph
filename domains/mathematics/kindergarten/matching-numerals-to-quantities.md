@@ -31,24 +31,35 @@ status: validated
 Matching numerals to quantities means connecting the written symbol (e.g., '7') to the correct number of physical objects. This integration of symbolic and concrete representation is essential for all future arithmetic. Children who can do this understand that symbols stand for real amounts.
 
 ## How It's Best Learned
-Use matching games where children pair numeral cards with dot cards or groups of objects. Number books where each page shows a numeral and that many pictures reinforce the connection.
+1. Start with 1 to 5. Your child counts a group and finds its card. Then they see a card and put out that many. A line under each card shows which way up. Mix the cards, or your child may count along instead of reading.
+2. Go on up to 10. Show one card and three groups, and ask which two groups it belongs to. Use different things, spread out or close together.
+3. Knock on the table five times, not close to an ear, and let your child find the card.
+4. Play a machine that reads a card and sometimes gives out too many or too few. Your child checks.
+5. Last, show the same number in many ways, such as fingers, jumps, dots or claps. Clear the floor for jumping.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. Paper cards and scraps are not for a child who mouths things.
+
+If your child is stuck, use two cards only, one of them well known. Or put dots on the back of the card and count them together.
 
 ## Common Misconceptions
-- Matching by shape rather than quantity (e.g., pairing '8' with any round picture).
-- Confusing adjacent numerals (5 and 6) when the quantities look similar.
+- Matches by the look of the sign and puts 8 with something round. Ask, "Where can I count eight here?"
+- Counts right, then takes another card. The sign may be new. Say its name and find it together.
+- Takes a card one away. Taking 5 for 6 may be a missed one, and 7 for 6 one counted twice. Move each thing aside and count again.
+- Thinks big things need a bigger number. Pair five socks with five spoons and show that the same card fits both.
+- Puts any card by any group. Do one group together: count, say and find the card.
 
 ## Questions
 
 ```yaml
-- question: "A child sees the numeral '5' on a card and places it next to a picture of 5 bananas, not because she counted them but because both looked familiar together. She then places '8' next to a picture of a round clock. What mistake does the second pairing reveal?"
+- question: "A child sees the numeral '5' on a card and places it next to a picture of 5 bananas, not because she counted them but because both looked familiar together. She then places '8' next to a picture of a round clock. What may the second pairing tell you?"
   type: multiple-choice
   options:
-    - "She cannot recognize the numeral 8"
-    - "She is matching by visual shape or familiarity rather than by counting the quantity"
+    - "She counted eight clocks"
+    - "She may be matching by the look of things, round 8 and round clock, and not by how many there are"
     - "She correctly matched 8 to the clock since clocks have 8 numbers on them"
     - "She forgot the cardinality principle"
   answer: 1
-  explanation: "The clock pairing shows the classic misconception: matching by shape (round 8, round clock) rather than by counted quantity. Matching numerals to quantities requires counting the objects and connecting that count to the written symbol — not visual similarity. The numeral '8' means a group of exactly 8 things, and only a group you've counted to 8 is the right match."
+  explanation: "The clock pairing may show matching by shape (round 8, round clock) rather than by how many there are. Matching numerals to quantities needs knowing how many, by counting or, for small groups, at a glance, and connecting that number to the written symbol. The numeral '8' belongs to any group of exactly eight things, and counting is a good way to find out."
 
 - question: "Why does learning to match the numeral '5' to a group of 5 objects matter for addition?"
   type: multiple-choice
@@ -60,7 +71,7 @@ Use matching games where children pair numeral cards with dot cards or groups of
   answer: 1
   explanation: "Addition combines two quantities — but that only makes sense if each numeral already stands for a real amount. If '5' is just a squiggle without a meaning, '5 + 3' is meaningless. Matching numerals to quantities is the step that gives symbols their meaning as amounts, which is the prerequisite for all arithmetic operations."
 
-- question: "The numeral '7' is important mainly because it comes after '6' in the counting sequence."
+- question: "The numeral '7' tells only a place in the counting sequence, not an amount."
   type: true-false
   answer: false
   explanation: "Knowing '7' as a position in sequence (after 6, before 8) is number-order knowledge, but that's different from what numerals mean. The deeper meaning of '7' is that it represents a specific quantity — the amount you have when you count out exactly seven objects. Matching numerals to quantities is about connecting the written symbol to that counted amount, not just to its place in a sequence."
@@ -82,6 +93,6 @@ You already know two big things: you can recognize what the written numerals loo
 
 Think of a numeral as a name for an amount. The symbol "3" is just a written code that stands for the quantity you get when you count out three objects — one, two, three — and stop. When you place the card showing "3" next to a picture of three apples, you're saying: this symbol and this group are the same idea, just in different forms. The number itself — the idea of threeness — is the thing they share. The numeral is how we write it; the group of objects is how we see it.
 
-The way to build this connection is to practice going back and forth. Start with a numeral card: look at "4," count out 4 blocks, and place them next to the card. Then flip it: look at a group of 6 dots, count them (one, two, three, four, five, six), and find the card that says "6." Each time you do this, you're strengthening the link between the written symbol and the counted quantity. Over time, you won't need to count every time — you'll start to recognize the amount just from the numeral, and recognize the numeral just from a quick look at the group.
+The way to build this connection is to practice going back and forth. Start with a numeral card: look at "4," count out 4 blocks, and place them next to the card. Then flip it: look at a group of 6 dots, count them (one, two, three, four, five, six), and find the card that says "6." Each time you do this, you're strengthening the link between the written symbol and the counted quantity. Over time the numeral alone tells you how many. Groups of one, two or three can often be seen at a glance. Bigger ones are counted, or seen as smaller groups put together.
 
 This matching skill is one of the foundations of all arithmetic. Once you know that "5" means a specific quantity, you can start asking: what happens when you put 5 things together with 3 more things? That's addition — but it only makes sense if you already know what the numerals 5 and 3 mean as quantities. For now, the goal is simply to make the symbol and the amount feel like two names for the same thing, the way "dog" and a picture of a dog both refer to the same animal.

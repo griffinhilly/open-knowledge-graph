@@ -1,0 +1,145 @@
+{
+ "title": "Steady beat",
+ "intro": "Your child is learning that the beat is the even pulse you can walk or tap to. It goes on in silence and under long notes, and it is not the rhythm of the words.",
+ "errors": {
+  "claps-the-words": {
+   "means": "Your child may take the rhythm of the words for the beat. The words are what one hears first.",
+   "next": "Walk while you sing, so that the feet show the beat."
+  },
+  "beat-stops-in-silence": {
+   "means": "Your child may let the beat stop when the sound stops, going by what can be heard.",
+   "next": "Count the silent beats in a whisper."
+  },
+  "quick-notes-quick-beat": {
+   "means": "Your child may think quick notes make the beat quicker. Many notes feel fast.",
+   "next": "Tap slowly and say \"wa-ter-mel-on\" on one tap."
+  },
+  "steady-means-never-changes": {
+   "means": "Your child may think that the beat can never change, or that all music has one. Steady is often explained like that.",
+   "next": "Listen together to a song that slows down at the end."
+  },
+  "steady-is-together": {
+   "means": "Your child may be mixing steady with together. Both sound right when it works.",
+   "next": "Tap two different speeds, each one even."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  }
+ },
+ "tasks": {
+  "beat-or-words": {
+   "title": "Beat or words?",
+   "about": "This checks whether your child can tell tapping the beat from tapping the words."
+  },
+  "what-does-the-beat-do": {
+   "title": "What does the beat do?",
+   "about": "This checks whether your child can work out what the beat does in rests, long notes and quick notes."
+  },
+  "the-music-disappears": {
+   "title": "The music disappears",
+   "materials": "A song with a clear beat, on a phone or radio with a volume button.",
+   "setup": "You both {move} to the beat until it feels easy.",
+   "say": "Turn the sound right down for {long}, then up again. Go on moving in the silence. When the music is back, ask, \"Are you still with it?\" Take three tries, then swap, so that your child works the volume. Close counts.",
+   "watch": [
+    {
+     "see": "Is still with it, or nearly.",
+     "means": "Your child carries the beat inside.",
+     "next": "Make the silence longer."
+    },
+    {
+     "see": "Is ahead of the music.",
+     "means": "Most people hurry when alone.",
+     "next": "Whisper the numbers one to four in the silence."
+    },
+    {
+     "see": "Stops when the sound stops.",
+     "means": "Your child may need the sound to lean on.",
+     "next": "Leave the sound on very softly."
+    },
+    {
+     "see": "Was never with it.",
+     "means": "The beat may be hard to find in this song.",
+     "next": "Sit beside each other and tap at your child's own speed, or take a song with drums."
+    }
+   ],
+   "safety": "Turn the sound down, never suddenly up, and keep a volume you can talk over. Clear the floor, and no socks on a slippery floor."
+  },
+  "feet-and-hands": {
+   "title": "Feet and hands",
+   "materials": "Nothing is needed.",
+   "setup": "Sit or stand side by side. The line is \"{line}\".",
+   "say": "Say it together in a slow, even way. \"Feet step on these parts: {feet}.\" Then the feet stop, and hands clap every part of every word: {claps} claps. Now do feet and hands together, slowly. If it is hard, one of you does the feet and the other the hands, then swap. Ask, \"Which one goes evenly? Which one tells the song?\"",
+   "watch": [
+    {
+     "see": "Does both.",
+     "means": "Your child keeps two layers apart.",
+     "next": "Do it faster, or whisper the words."
+    },
+    {
+     "see": "Lets the feet follow the hands.",
+     "means": "That is very common, also with grown-ups.",
+     "next": "Take one job each, then swap."
+    },
+    {
+     "see": "Claps only on the steps.",
+     "means": "Your child has the beat, not yet the words.",
+     "next": "Say the line and clap each part of a word."
+    }
+   ],
+   "safety": "Step softly. Clear the floor, and wear shoes or go barefoot, not socks."
+  },
+  "beat-doctor": {
+   "title": "Beat doctor",
+   "materials": "A pot turned upside down on a towel, or a table, and a wooden spoon or a flat hand.",
+   "setup": "Practice it first, out of your child's hearing.",
+   "say": "Say, \"I tap for a march. What is wrong with it?\" Tap about sixteen beats, and this time {flaw}. Your child says what is wrong and taps it as it should be. Answer: {name}. Then tap once with nothing wrong. Then your child plays the patient and you are the doctor.",
+   "watch": [
+    {
+     "see": "Names it and shows it right.",
+     "means": "Your child hears and does it.",
+     "next": "Make the flaw smaller."
+    },
+    {
+     "see": "Hears that something is off, but not what.",
+     "means": "The ear is ahead of the words.",
+     "next": "Walk to it and ask, \"Where do your feet stumble?\""
+    },
+    {
+     "see": "Hears it, but taps the same flaw.",
+     "means": "Ear and hand are two skills.",
+     "next": "Tap together at your child's own speed."
+    },
+    {
+     "see": "Finds a flaw in the good one.",
+     "means": "No hand is a machine, so your child may be right.",
+     "next": "Say, \"Show me where.\""
+    }
+   ],
+   "safety": "Tap softly, not close to an ear."
+  }
+ },
+ "lines": {
+  "tap": "What is this person tapping, clapping or stepping? Tap one. Then tap the check mark.",
+  "tap.b": "It comes evenly, whatever the voice does.",
+  "tap.w": "It follows the words, sometimes close together and sometimes far apart.",
+  "beat.rest": "How many beats is that? Tap one. Then tap the check mark.",
+  "beat.rest.why": "The silent beat counts too.",
+  "beat.long": "How many times does your foot tap in that time? Tap one. Then tap the check mark.",
+  "beat.long.why": "The note is one, and the beat goes on under it.",
+  "beat.melon": "What happened to the beat? Tap one. Then tap the check mark.",
+  "beat.melon.why": "Four quick parts of a word can fit on one beat.",
+  "beat.quick": "What did the beat do? Tap one. Then tap the check mark.",
+  "beat.quick.why": "More notes to a beat do not make the beat quicker.",
+  "beat.slow": "What is true? Tap one. Then tap the check mark.",
+  "beat.slow.why": "A leader may change the speed. The skill is to do it together.",
+  "beat.free": "What is true? Tap one. Then tap the check mark.",
+  "beat.free.why": "Much music has a beat you can tap, but not all.",
+  "beat.two": "What is true? Tap one. Then tap the check mark.",
+  "beat.two.why": "Steady means even. Together means at the same time.",
+  "beat.drift": "What would help Mia most? Tap one. Then tap the check mark.",
+  "beat.drift.why": "Keeping it alone is a skill of its own. Short bits are the way to it.",
+  "beat.verse": "What is the same in both? Tap one. Then tap the check mark.",
+  "beat.verse.why": "The words change, the pulse does not."
+ }
+}

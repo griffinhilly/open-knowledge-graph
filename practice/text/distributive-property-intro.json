@@ -1,0 +1,148 @@
+{
+ "title": "Splitting a multiplication",
+ "intro": "Your child is learning to split one number, multiply each part, and add the results. Every group has both parts in it, so both parts are multiplied.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be adding the two numbers on the page.",
+   "next": "Draw 3 circles with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the count for each group in a row, then count the groups."
+  },
+  "multiplies-one-part-only": {
+   "means": "Your child may lose track that both parts are in every group, so 7 × 14 gives 74.",
+   "next": "Draw 7 rows of 14 and cut after 10. Ask, \"How large is the other piece?\""
+  },
+  "uses-the-whole-number": {
+   "means": "Your child may not see that one part of the number is already used.",
+   "next": "Point to the part that is there. Ask, for example, \"14 is 10 and what?\""
+  },
+  "gives-the-product": {
+   "means": "Your child may work out a step without looking at the gap.",
+   "next": "Read the line aloud up to the gap and ask, \"What is still missing?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may look at the numbers in sight instead of at the gap.",
+   "next": "Read the line aloud up to the gap and ask, \"What is still missing?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may not picture what is in each bag.",
+   "next": "Draw the bags with both things in them."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing, or may be counting one bag only.",
+   "next": "Draw all the bags, and write a line for each part."
+  }
+ },
+ "tasks": {
+  "in-every-bag-or-not": {
+   "title": "In every bag or not",
+   "about": "This checks whether your child can tell what is in every bag from what is there only once."
+  },
+  "what-is-still-missing": {
+   "title": "What is still missing?",
+   "about": "This checks whether your child can find the missing part when a multiplication is split."
+  },
+  "split-it-and-work-it-out": {
+   "title": "Split it and work it out",
+   "about": "This checks whether your child can multiply with a two-digit number."
+  },
+  "cut-it-where-you-like": {
+   "title": "Cut it where you like",
+   "materials": "Squared paper, a pencil and scissors.",
+   "setup": "Draw a rectangle on squared paper, {a} squares high and {b} wide.",
+   "say": "Ask, \"How many squares are in it?\" Say, \"Cut it from top to bottom, along a line, wherever it makes counting easy.\" Ask, \"How many in each piece? How do you write that? How many together?\" Put it together and cut in another place. Ask, \"What changes, and what stays?\" Answer: always {t}. For example {x}, or {y}.",
+   "watch": [
+    {
+     "see": "Cuts at an easy place and multiplies both pieces.",
+     "means": "Your child may see why both parts are multiplied.",
+     "next": "Ask, \"Which cut is the easiest for you? Why?\""
+    },
+    {
+     "see": "Counts the squares one by one.",
+     "means": "It is right and slow.",
+     "next": "Ask, \"How many rows are in this piece? How many in one row?\""
+    },
+    {
+     "see": "Multiplies one piece, and adds only the width of the other.",
+     "means": "This is the usual slip.",
+     "next": "Lay the second piece down and ask, \"Is it only one row high?\""
+    },
+    {
+     "see": "Thinks that the total changes with the cut.",
+     "means": "Your child may look at the pieces and not at the whole.",
+     "next": "Put the pieces together again and ask, \"Did any square get lost?\""
+    }
+   ],
+   "safety": "Scissors: sitting down, blunt ones. Thin paper strips are a choking risk for a child under 3 or one who mouths things."
+  },
+  "is-anything-missing": {
+   "title": "Is anything missing?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {line} on the paper.",
+   "say": "\"Someone worked this out in their head.\" Ask, \"Is it right? Show me with {a} bags that each hold {t} nuts and {o} raisins. What would you tell that person?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Draws or tells how many of each are in all the bags.",
+     "means": "Your child may see that both parts are in every bag.",
+     "next": "Ask, \"Can you write one with a mistake for me to find?\""
+    },
+    {
+     "see": "Works out {a} × {n} another way and compares.",
+     "means": "That is a good check.",
+     "next": "Ask, \"Where in the line is the raisin part?\""
+    },
+    {
+     "see": "Says that it is wrong or right, with no reason.",
+     "means": "There are only two answers, so it may be a guess.",
+     "next": "Draw two of the bags and ask, \"What is in each?\""
+    },
+    {
+     "see": "Counts the raisins of one bag only.",
+     "means": "Your child may multiply the first part only.",
+     "next": "Ask, \"How many bags have raisins?\""
+    }
+   ],
+   "values": {
+    "not right: 4 × 10 = 40 and 4 × 3 = 12, together 52; 9 are missing": "it is not right. 4 × 10 = 40 and 4 × 3 = 12, together 52, so 9 are missing",
+    "not right: 6 × 10 = 60 and 6 × 4 = 24, together 84; 20 are missing": "it is not right. 6 × 10 = 60 and 6 × 4 = 24, together 84, so 20 are missing",
+    "right: 3 × 10 = 30 and 3 × 2 = 6, together 36": "it is right. 3 × 10 = 30 and 3 × 2 = 6, together 36",
+    "not right: 5 × 10 = 50 and 5 × 7 = 35, together 85; 28 are missing": "it is not right. 5 × 10 = 50 and 5 × 7 = 35, together 85, so 28 are missing",
+    "right: 7 × 10 = 70 and 7 × 5 = 35, together 105": "it is right. 7 × 10 = 70 and 7 × 5 = 35, together 105"
+   }
+  },
+  "in-your-head-at-the-shop": {
+   "title": "In your head at the shop",
+   "materials": "Nothing, or paper only for checking.",
+   "setup": "Tell the story, with nothing written.",
+   "say": "Say, \"{q}.\" Ask, \"What is the total? Do it in your head, any way you like.\" Then ask, \"How did you split it? Is there another way?\" Answer: ${t}. For example {w1}, or {w2}.",
+   "watch": [
+    {
+     "see": "Chooses a split that suits the numbers and tells it.",
+     "means": "Your child may use the idea without being told.",
+     "next": "Ask, \"With which price would you do it the other way?\""
+    },
+    {
+     "see": "Multiplies one part, and adds the other just once.",
+     "means": "That part is easy to lose in the head.",
+     "next": "Ask, \"Does every one of them cost that much?\""
+    },
+    {
+     "see": "Writes it in columns in their head.",
+     "means": "It works too, with more to hold in mind.",
+     "next": "Ask, \"Which round number is near this price?\""
+    },
+    {
+     "see": "Goes over to a round number, then takes off too little or too much.",
+     "means": "It is a good start.",
+     "next": "Ask, \"How much too much for one? And for all of them?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bags": "Which one tells how many there are in all? Tap one. Then tap the check mark.",
+  "bags.why": "Multiply what is in every bag by the number of bags. What is not in the bags is just added."
+ }
+}

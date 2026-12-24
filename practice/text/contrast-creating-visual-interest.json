@@ -1,0 +1,161 @@
+{
+ "title": "Making one thing stand out",
+ "intro": "Your child is learning that a clear difference between things side by side makes one of them easy to see, and that a small difference can hide it.",
+ "errors": {
+  "misses-light-and-dark": {
+   "means": "Your child may think of color names first.",
+   "next": "Ask, \"In a black-and-white photo, which one would be darker?\""
+  },
+  "misses-the-size": {
+   "means": "Your child may be looking for a fancier difference.",
+   "next": "Ask, \"If they stood back to back, what would you say?\""
+  },
+  "misses-the-outline": {
+   "means": "Your child may look at the things and not at their outlines.",
+   "next": "Trace both outlines in the air."
+  },
+  "misses-the-surface": {
+   "means": "Your child may forget what fingers would notice.",
+   "next": "Ask, \"With your eyes shut, how could you tell them apart?\""
+  },
+  "red-always-wins": {
+   "means": "Your child may think that red wins everywhere.",
+   "next": "Ask, \"How many red ones are there?\""
+  },
+  "biggest-always-wins": {
+   "means": "Your child may think that big wins everywhere.",
+   "next": "Ask, \"What is special about the small one here?\""
+  },
+  "goes-by-the-place": {
+   "means": "Your child may think that the middle or the first one is special.",
+   "next": "Ask, \"Is anything about it different from the others?\""
+  },
+  "difference-hides": {
+   "means": "Your child may have turned hiding and showing round.",
+   "next": "Hold a white scrap on black paper, then on white paper."
+  }
+ },
+ "tasks": {
+  "what-is-the-difference": {
+   "title": "What sets them apart?",
+   "about": "Your child names the kind of difference between two things."
+  },
+  "the-odd-one-out": {
+   "title": "The odd one out",
+   "about": "Your child says which thing is seen first, or how to hide one."
+  },
+  "one-difference-only": {
+   "title": "One difference only",
+   "materials": "You need black, gray and white paper, scissors and a sheet as the ground.",
+   "setup": "The difference today is {kind}. Cut {piece}.",
+   "say": "Say, \"Only {kind} may differ. Keep the {keep}.\" Your child lays all nine and chooses the place of the odd one. Uncover it for someone for one breath and ask, \"What did you see first?\" Then make a second one odd, then a third, each in its own way, and ask another viewer. Ask, \"When was it easiest to spot?\" Usually one odd one is easy and many odd ones are not.",
+   "watch": [
+    {
+     "see": "The odd one is seen at once.",
+     "means": "One difference is enough.",
+     "next": "Ask, \"How small may the difference get before nobody sees it?\""
+    },
+    {
+     "see": "Two things differ at once.",
+     "means": "A second difference slipped in.",
+     "next": "Ask, \"Which of the two did the work?\" Take one away."
+    },
+    {
+     "see": "The viewer names another one.",
+     "means": "Place may count as well, or chance.",
+     "next": "Move the odd one and ask someone else."
+    },
+    {
+     "see": "Wants all of them special.",
+     "means": "Your child likes variety.",
+     "next": "Make that one too and compare. Ask, \"Where does the eye go?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "same size, same shape, same direction": "size, shape and direction the same",
+    "same color, same shape, same direction": "color, shape and direction the same",
+    "same color, about the same size": "color the same and the size about the same",
+    "same color, same size, same shape": "color, size and shape the same"
+   }
+  },
+  "the-paper-moth": {
+   "title": "The paper moth",
+   "materials": "You need {g}, more paper, a pencil and crayons, scissors and a sheet of white paper.",
+   "setup": "Your child cuts out one moth as big as a palm.",
+   "say": "Say, \"Color the moth so that it is hard to find. Lay it on the busy ground.\" Somebody looks from the door. Ask, \"Where is it?\" Then lay the same moth on the white sheet and ask again. Say, \"Now change just one thing so that it stands out on the busy ground.\" Ask, \"What did you change: light and dark, size, shape or marks? When is it good not to be seen?\"",
+   "watch": [
+    {
+     "see": "Copies the marks of the ground, not only its color.",
+     "means": "Your child sees more than one kind of difference.",
+     "next": "Ask, \"What about the edge? How could you hide that?\""
+    },
+    {
+     "see": "The moth is found at once.",
+     "means": "One difference is left.",
+     "next": "Ask the finder what gave it away."
+    },
+    {
+     "see": "Makes it only red to stand out.",
+     "means": "That is one way that works.",
+     "next": "Ask, \"And without a new color?\""
+    },
+    {
+     "see": "Thinks the moth itself has changed.",
+     "means": "The ground did it.",
+     "next": "Lay it back and forth twice."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "strongest-pair-in-the-house": {
+   "title": "The strongest pair",
+   "materials": "You need things from one room that cannot break and are not sharp.",
+   "setup": "Each of you takes two minutes.",
+   "say": "Say, \"Find the two things with the strongest contrast of this kind: {kind}.\" Lay them side by side. Each of you says why the pair is strong. Then swap one thing for something else and ask, \"Does the contrast get weaker or stronger? Do your two differ in another way as well?\"",
+   "watch": [
+    {
+     "see": "Names a second difference too.",
+     "means": "Your child sees that contrasts come together.",
+     "next": "Ask, \"Which one would you notice from the door?\""
+    },
+    {
+     "see": "Brings two things with different color names.",
+     "means": "Your child may think of color first.",
+     "next": "Nearly shut your eyes and ask, \"Is the difference we chose still there?\""
+    },
+    {
+     "see": "Each of you thinks your own pair is stronger.",
+     "means": "That can happen.",
+     "next": "Ask a third person which pair they notice first."
+    }
+   ],
+   "safety": "Nothing hot, sharp or made of glass. Small pieces: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "kind": "Two things are side by side. What makes the strongest difference here? Tap one. Then tap the check mark.",
+  "kind.tone": "One is much lighter than the other.",
+  "kind.size": "They are the same kind of thing, but one is much bigger.",
+  "kind.shape": "The outlines differ. One is round or bendy, the other straight or pointed.",
+  "kind.feel": "The surfaces differ. One is smooth, the other rough or fluffy.",
+  "odd.circle": "Which one do most people see first? Tap one. Then tap the check mark.",
+  "odd.circle.why": "It is the only one that is not a square.",
+  "odd.tulip": "Which one stands out among the tulips? Tap one. Then tap the check mark.",
+  "odd.tulip.why": "Red is everywhere here, so white is the only difference.",
+  "odd.drum": "Which drum stands out? Tap one. Then tap the check mark.",
+  "odd.drum.why": "Nine are big, so small is what is special here.",
+  "odd.kite": "Which kite stands out? Tap one. Then tap the check mark.",
+  "odd.kite.why": "All are red. Only one points the other way.",
+  "odd.fish": "Which fish stands out? Tap one. Then tap the check mark.",
+  "odd.fish.why": "The way something faces can make the difference too.",
+  "odd.rabbit": "What do you paint behind it? Tap one. Then tap the check mark.",
+  "odd.rabbit.why": "White on white has little contrast, so the rabbit nearly vanishes.",
+  "odd.bowl": "Which cloth do you take instead? Tap one. Then tap the check mark.",
+  "odd.bowl.why": "Pale against dark can be seen from farther away than pale against pale.",
+  "odd.moth": "Why do birds overlook it? Tap one. Then tap the check mark.",
+  "odd.moth.why": "It is about as dark as the bark and has the same spots: next to no contrast.",
+  "odd.mixed": "A friend must find the star at once. Why is that hard? Tap one. Then tap the check mark.",
+  "odd.mixed.why": "One difference shows best when all the rest is alike."
+ }
+}

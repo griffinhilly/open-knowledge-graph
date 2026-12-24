@@ -1,0 +1,444 @@
+{
+ "topic": "light-to-dark-value-scale",
+ "understand": {
+  "scale": "a value scale is a row of grays from white to black with even jumps; nine steps are common; here 1 is white and 9 is black, some books count the other way",
+  "middle": "the ends are easy, the middle grays are hard: find the middle first, then halve again and again",
+  "contrast": "contrast is how many steps lie between two tones, not how dark they are",
+  "range": "a picture may use all steps, only light ones or only dark ones; that is a choice"
+ },
+ "can": {
+  "gap": {
+   "claim": "explain",
+   "does": "reads contrast as a number of steps"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts things in order by light and dark"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes nine even steps"
+  },
+  "find": {
+   "claim": "recognize",
+   "does": "finds where a step is missing"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "makes one picture in a part of the scale"
+  }
+ },
+ "errors": {
+  "takes-dark-for-contrast": {
+   "looks": "calls two dark grays a strong contrast",
+   "suggests": "may think that dark means contrast",
+   "next": "count the steps from one to the other"
+  },
+  "misses-the-long-way": {
+   "looks": "calls a long way quiet",
+   "suggests": "may have looked at one number only",
+   "next": "start at the smaller number and count up to the other"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in backward order",
+   "suggests": "may have read the question the other way round",
+   "next": "ask: which one is at the very start?"
+  },
+  "swaps-two-steps": {
+   "looks": "has one or two steps out of place",
+   "suggests": "may know the two ends but not the middle",
+   "next": "ask: which two are hardest to tell apart? what is different about them?"
+  },
+  "misses-the-short-way": {
+   "looks": "calls a way of one or two steps strong",
+   "suggests": "may have looked at one number only, or guessed",
+   "next": "start at the smaller number and count up to the other"
+  }
+ },
+ "lines": {
+  "apart": "a scale has nine steps: 1 is white, 9 is black. how strong is the contrast between these two?",
+  "apart.far": "count from one to the other: it is five steps or more",
+  "apart.near": "count from one to the other: it is only one or two steps; two darks or two lights together are quiet",
+  "kitchen": "think of a black-and-white photo of all of them. from the lightest to the darkest",
+  "kitchen.why": "forget the color names; ask how near to white or to black each one is",
+  "ground": "from the lightest to the darkest",
+  "ground.why": "water makes sand darker; snow is nearly white, coal nearly black",
+  "blue": "all of these are blue. from the lightest to the darkest",
+  "blue.why": "the hue stays blue; only the value moves"
+ },
+ "tasks": [
+  {
+   "id": "how-far-apart",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "apart",
+    "groups": {
+     "far": "Strong: 5 steps or more",
+     "near": "Quiet: 1 or 2 steps"
+    },
+    "items": [
+     {
+      "t": "1 and 9",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "2 and 8",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "1 and 7",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "3 and 9",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "2 and 7",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "1 and 6",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "4 and 9",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "3 and 8",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "9 and 2",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "8 and 1",
+      "g": "far",
+      "e": {
+       "near": "misses-the-long-way"
+      }
+     },
+     {
+      "t": "8 and 9",
+      "g": "near",
+      "e": {
+       "far": "takes-dark-for-contrast"
+      }
+     },
+     {
+      "t": "1 and 2",
+      "g": "near",
+      "e": {
+       "far": "misses-the-short-way"
+      }
+     },
+     {
+      "t": "7 and 9",
+      "g": "near",
+      "e": {
+       "far": "takes-dark-for-contrast"
+      }
+     },
+     {
+      "t": "1 and 3",
+      "g": "near",
+      "e": {
+       "far": "misses-the-short-way"
+      }
+     },
+     {
+      "t": "5 and 6",
+      "g": "near",
+      "e": {
+       "far": "misses-the-short-way"
+      }
+     },
+     {
+      "t": "4 and 5",
+      "g": "near",
+      "e": {
+       "far": "misses-the-short-way"
+      }
+     },
+     {
+      "t": "6 and 8",
+      "g": "near",
+      "e": {
+       "far": "takes-dark-for-contrast"
+      }
+     },
+     {
+      "t": "3 and 2",
+      "g": "near",
+      "e": {
+       "far": "misses-the-short-way"
+      }
+     },
+     {
+      "t": "9 and 8",
+      "g": "near",
+      "e": {
+       "far": "takes-dark-for-contrast"
+      }
+     },
+     {
+      "t": "2 and 4",
+      "g": "near",
+      "e": {
+       "far": "misses-the-short-way"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "lightest-to-darkest",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "kitchen",
+      "steps": [
+       "Milk",
+       "A ripe lemon",
+       "A ripe orange",
+       "A red brick",
+       "Dark chocolate",
+       "Black coal"
+      ]
+     },
+     {
+      "id": "ground",
+      "steps": [
+       "Fresh snow",
+       "Dry pale sand",
+       "The same sand, wet",
+       "Dark garden soil",
+       "Black coal"
+      ]
+     },
+     {
+      "id": "blue",
+      "steps": [
+       "White with a trace of blue",
+       "Pale sky blue",
+       "Middle blue",
+       "Dark blue",
+       "Nearly black blue"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "nine-steps-by-halving",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "way": "pencil, layer over layer",
+      "mat": "a soft pencil, such as 2B, or an ordinary one",
+      "help": "more layers make it darker, not only more pressure"
+     },
+     {
+      "way": "black and white paint",
+      "mat": "washable black and white paint, a brush, a plate, water",
+      "help": "begin with white and add black by the smallest dab; black is strong"
+     },
+     {
+      "way": "grays cut from old newspaper and magazine pictures",
+      "mat": "old newspapers and magazines, scissors, a glue stick",
+      "help": "cut many scraps first, then choose"
+     }
+    ]
+   },
+   "materials": "a paper strip with nine boxes | {mat} | a scrap with a small hole",
+   "setup": "number the boxes 1 to 9; box 1 stays white",
+   "ask": "say: do not go from left to right. first 1 and 9, then 5: a gray just as far from white as from black | then 3 and 7 in the middle of the gaps, then 2, 4, 6 and 8 | today: {way} | tip: {help} | slide the hole along the strip: is each jump about the same? | mend the one that is too small or too big | ask: which two were hardest to tell apart?",
+   "watch": [
+    {
+     "see": "mends a step by comparing both neighbors",
+     "means": "looks at jumps, not at one gray",
+     "next": "ask: could you squeeze in one more step?"
+    },
+    {
+     "see": "the middle is too dark",
+     "means": "very common; dark comes quickly",
+     "next": "make a new 5 on a scrap and lay it over"
+    },
+    {
+     "see": "all the steps from 6 on look the same",
+     "means": "the dark end is full",
+     "next": "lighten 6 and 7 a little, or start 9 darker"
+    },
+    {
+     "see": "wants to stop at five",
+     "means": "five even steps are a scale too",
+     "next": "do 1, 3, 5, 7 and 9 now, the rest another day"
+    }
+   ],
+   "safety": "washable, child-safe paint with the AP seal and no warning on the label, not for eating | brush never in the mouth | no food or drink on the table | wash hands after | pencils and pens: point down when walking about | scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "which-one-did-i-take",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "out": "take one from the middle, such as 5, and close the gap"
+     },
+     {
+      "out": "take one near the light end, such as 2 or 3, and close the gap"
+     },
+     {
+      "out": "take one near the dark end, such as 7 or 8, and close the gap"
+     },
+     {
+      "out": "take none at all, only push the row together"
+     }
+    ]
+   },
+   "materials": "nine gray cards from white to black, with the numbers on the back: made by your child, or cut from printed grays",
+   "setup": "the cards lie in order, numbers down, touching",
+   "ask": "your child looks away | you do this: {out} | ask: is one missing? where? how do you see it? | your child lays a finger on the place; then turn the cards over to check | then swap: your child takes one away for you | then shuffle all nine and lay them again without the numbers",
+   "watch": [
+    {
+     "see": "finds the place by the bigger jump",
+     "means": "sees jumps, not single grays",
+     "next": "next time take one away at an end: can you still tell?"
+    },
+    {
+     "see": "points somewhere at the dark end",
+     "means": "dark steps are hard to tell apart",
+     "next": "look from farther away, with better light"
+    },
+    {
+     "see": "says none is missing",
+     "means": "a small jump, or a right answer if you took none",
+     "next": "turn the cards over together"
+    },
+    {
+     "see": "two cards have the same gray",
+     "means": "the cards are not even yet",
+     "next": "make a new one for one of them"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "high-low-or-all",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "only steps 1 to 4",
+      "two": "only steps 6 to 9"
+     },
+     {
+      "one": "all nine steps",
+      "two": "only steps 4 to 6"
+     },
+     {
+      "one": "only steps 6 to 9, and one single spot of step 1",
+      "two": "only steps 1 to 4, and one single spot of step 9"
+     }
+    ]
+   },
+   "materials": "a value scale | a soft pencil, or black and white paint | two sheets with the same simple picture: a house, a tree, a moon",
+   "setup": "trace the picture so that both are alike",
+   "ask": "shade the first with {one}, the second with {two} | hold the scale beside it to check | show both to somebody: what time could it be? what is the weather? what do you see first? | ask your child: which was harder to do? what could you no longer show? | there is no better one",
+   "watch": [
+    {
+     "see": "keeps to the steps",
+     "means": "uses the scale as a tool",
+     "next": "ask: which picture you know looks like that?"
+    },
+    {
+     "see": "slips out of the steps",
+     "means": "the pencil does it by itself",
+     "next": "hold the scale beside that place"
+    },
+    {
+     "see": "says that the pale one is unfinished",
+     "means": "is used to strong contrast",
+     "next": "look from across the room: can you read it?"
+    },
+    {
+     "see": "the viewer says something quite different",
+     "means": "people differ",
+     "next": "ask what in the picture made them think so"
+    }
+   ],
+   "safety": "washable, child-safe paint with the AP seal and no warning on the label, not for eating | brush never in the mouth | no food or drink on the table | wash hands after | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "a strip of five as a ruler": "value-and-tone",
+  "what the gray photo shows": "value-and-tone",
+  "color and value apart": "color-hue-saturation-and-value"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+  "https://en.wikipedia.org/wiki/Relative_luminance",
+  "https://www.winsornewton.com/blogs/guides/how-to-understand-pencil-grades (from the finished spec pencil-shading, not opened again)"
+ ]
+}

@@ -1,0 +1,537 @@
+{
+ "topic": "prepositions-and-conjunctions",
+ "understand": {
+  "pre": "a preposition ties a noun phrase to the rest: after lunch, under the bridge, with a spoon",
+  "con": "a conjunction joins words or parts of a sentence: tea or juice; we ate because we were hungry",
+  "both": "before, after, since and until do both jobs; look at what follows: a noun phrase, or a part with its own verb",
+  "mean": "the joining word tells how two things belong together: reason, time, contrast, choice, condition",
+  "rules": "a sentence may begin with and, but or because, and may end with a preposition; some teachers and some formal texts avoid it"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells a preposition from a conjunction by what follows"
+  },
+  "mean": {
+   "claim": "recognize",
+   "does": "finds the sentence that says the same as two short ones"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins two sentences in different ways and tells how the story changes"
+  },
+  "rules": {
+   "claim": "explain",
+   "does": "tests a rule against real sentences"
+  },
+  "where": {
+   "claim": "transfer",
+   "does": "uses prepositions so that somebody can draw the place"
+  }
+ },
+ "errors": {
+  "one-word-one-label": {
+   "looks": "gives after or before the same label each time",
+   "suggests": "may go by the word alone",
+   "next": "ask: what comes after it: a thing, or somebody who does something?"
+  },
+  "long-group-taken-for-a-verb-part": {
+   "looks": "takes a long noun phrase for a part with a verb",
+   "suggests": "may go by the length",
+   "next": "ask: which word there tells what somebody does?"
+  },
+  "turns-the-time-around": {
+   "looks": "mixes up before and after",
+   "suggests": "the order of the words and the order of events can differ",
+   "next": "draw two boxes: what happened first?"
+  },
+  "turns-the-reason-around": {
+   "looks": "takes what happened for the reason",
+   "suggests": "may join the two in the order heard",
+   "next": "ask: which one made the other happen?"
+  },
+  "reason-for-surprise": {
+   "looks": "uses because or so where something surprises",
+   "suggests": "may join any two things with because",
+   "next": "ask: did the first thing make the second one happen?"
+  },
+  "another-link": {
+   "looks": "picks a joining word that says something else",
+   "suggests": "may not feel what the small word adds",
+   "next": "say both sentences and ask what changed"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-follows",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "p": "preposition: a noun phrase follows",
+     "c": "conjunction: a part with its own verb follows"
+    },
+    "items": [
+     {
+      "t": "We rest AFTER lunch.",
+      "g": "p",
+      "e": {
+       "c": "one-word-one-label"
+      }
+     },
+     {
+      "t": "We left AFTER the long game in the rain.",
+      "g": "p",
+      "e": {
+       "c": "long-group-taken-for-a-verb-part"
+      }
+     },
+     {
+      "t": "Wash your hands BEFORE dinner.",
+      "g": "p",
+      "e": {
+       "c": "one-word-one-label"
+      }
+     },
+     {
+      "t": "He called BEFORE the big storm last week.",
+      "g": "p",
+      "e": {
+       "c": "long-group-taken-for-a-verb-part"
+      }
+     },
+     {
+      "t": "I have been here SINCE Monday.",
+      "g": "p",
+      "e": {
+       "c": "one-word-one-label"
+      }
+     },
+     {
+      "t": "Wait UNTIL noon.",
+      "g": "p",
+      "e": {
+       "c": "one-word-one-label"
+      }
+     },
+     {
+      "t": "She slept UNTIL the end of the film.",
+      "g": "p",
+      "e": {
+       "c": "long-group-taken-for-a-verb-part"
+      }
+     },
+     {
+      "t": "The cat hid UNDER the old green sofa.",
+      "g": "p",
+      "e": {
+       "c": "long-group-taken-for-a-verb-part"
+      }
+     },
+     {
+      "t": "Eat it WITH a spoon.",
+      "g": "p"
+     },
+     {
+      "t": "We walked TOWARD the lights of the town.",
+      "g": "p",
+      "e": {
+       "c": "long-group-taken-for-a-verb-part"
+      }
+     },
+     {
+      "t": "A bird flew INTO the room.",
+      "g": "p"
+     },
+     {
+      "t": "We rest AFTER we eat.",
+      "g": "c",
+      "e": {
+       "p": "one-word-one-label"
+      }
+     },
+     {
+      "t": "We left AFTER the game ended.",
+      "g": "c",
+      "e": {
+       "p": "one-word-one-label"
+      }
+     },
+     {
+      "t": "Wash your hands BEFORE you cook.",
+      "g": "c",
+      "e": {
+       "p": "one-word-one-label"
+      }
+     },
+     {
+      "t": "He called BEFORE the storm began.",
+      "g": "c",
+      "e": {
+       "p": "one-word-one-label"
+      }
+     },
+     {
+      "t": "I have been sad SINCE you left.",
+      "g": "c",
+      "e": {
+       "p": "one-word-one-label"
+      }
+     },
+     {
+      "t": "Wait UNTIL it stops.",
+      "g": "c",
+      "e": {
+       "p": "one-word-one-label"
+      }
+     },
+     {
+      "t": "She slept UNTIL the film ended.",
+      "g": "c",
+      "e": {
+       "p": "one-word-one-label"
+      }
+     },
+     {
+      "t": "The cat hid BECAUSE it was afraid.",
+      "g": "c"
+     },
+     {
+      "t": "We walked home ALTHOUGH it rained.",
+      "g": "c"
+     },
+     {
+      "t": "Call me IF you need help.",
+      "g": "c"
+     },
+     {
+      "t": "He sang WHILE the soup boiled.",
+      "g": "c"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-says-the-same",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "same",
+    "items": [
+     {
+      "id": "so",
+      "show": "It rained hard. For that reason we played indoors.",
+      "a": "It rained hard, so we played indoors.",
+      "no": {
+       "It rained hard, but we played indoors.": "reason-for-surprise",
+       "We played indoors, so it rained hard.": "turns-the-reason-around"
+      }
+     },
+     {
+      "id": "although",
+      "show": "Omar was tired. To our surprise he walked on.",
+      "a": "Omar walked on although he was tired.",
+      "no": {
+       "Omar walked on because he was tired.": "reason-for-surprise",
+       "Omar walked on until he was tired.": "another-link"
+      }
+     },
+     {
+      "id": "after",
+      "show": "First we ate. Later we danced.",
+      "a": "We danced after we ate.",
+      "no": {
+       "We ate after we danced.": "turns-the-time-around",
+       "We danced before we ate.": "turns-the-time-around"
+      }
+     },
+     {
+      "id": "before",
+      "show": "We went home. The film was not over yet.",
+      "a": "We went home before the film ended.",
+      "no": {
+       "We went home after the film ended.": "turns-the-time-around",
+       "We went home when the film ended.": "another-link"
+      }
+     },
+     {
+      "id": "or",
+      "show": "You may have tea. You may have juice. You may not have both.",
+      "a": "You may have either tea or juice.",
+      "no": {
+       "You may have both tea and juice.": "another-link",
+       "You may have tea, but not juice.": "another-link"
+      }
+     },
+     {
+      "id": "if",
+      "show": "Maybe it will snow. Then, and only then, school stays closed.",
+      "a": "School stays closed only if it snows.",
+      "no": {
+       "School stays closed only until it snows.": "another-link",
+       "School stays closed, and it snows.": "another-link"
+      }
+     },
+     {
+      "id": "while",
+      "show": "The cat slept. All that time the rain fell.",
+      "a": "The cat slept while it rained.",
+      "no": {
+       "The cat slept until it rained.": "another-link",
+       "The cat slept after it rained.": "turns-the-time-around"
+      }
+     },
+     {
+      "id": "until",
+      "show": "Lina waited. The bus came, and the waiting was over.",
+      "a": "Lina waited until the bus came.",
+      "no": {
+       "Lina waited after the bus came.": "turns-the-time-around",
+       "The bus came until Lina waited.": "another-link"
+      }
+     },
+     {
+      "id": "but",
+      "show": "The box looked heavy. To our surprise it was light.",
+      "a": "The box looked heavy, but it was light.",
+      "no": {
+       "The box looked heavy because it was light.": "reason-for-surprise",
+       "The box looked heavy, so it was light.": "reason-for-surprise"
+      }
+     },
+     {
+      "id": "because",
+      "show": "Mateo dropped the cup. That broke it.",
+      "a": "The cup broke because Mateo dropped it.",
+      "no": {
+       "Mateo dropped the cup because it broke.": "turns-the-reason-around",
+       "The cup broke before Mateo dropped it.": "turns-the-time-around"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-pair-many-stories",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "because, after, before, but, so",
+      "a": "The dog barked.",
+      "b": "The baby woke up.",
+      "ex": "The baby woke up because the dog barked; The dog barked after the baby woke up"
+     },
+     {
+      "words": "because, when, until, although, so",
+      "a": "The music stopped.",
+      "b": "Everyone danced.",
+      "ex": "Everyone danced until the music stopped; The music stopped, although everyone danced"
+     },
+     {
+      "words": "because, while, after, if, but",
+      "a": "Grandpa laughed.",
+      "b": "The cake fell.",
+      "ex": "Grandpa laughed because the cake fell; The cake fell while Grandpa laughed"
+     }
+    ]
+   },
+   "materials": "paper and pencil; five slips",
+   "setup": "write on slips: {words} | say: {a} {b}",
+   "ask": "child draws a slip and joins the two with that word, in either order | after each: what happened first? did one make the other happen? | for example: {ex} | keep the three stories that make sense, and draw one",
+   "watch": [
+    {
+     "see": "tells how the story changes",
+     "means": "may feel what the small word does",
+     "next": "ask: which word tells the reason?"
+    },
+    {
+     "see": "joins them and one makes no sense",
+     "means": "finding that out is part of it",
+     "next": "ask: what must happen for it to make sense?"
+    },
+    {
+     "see": "uses and for all of them",
+     "means": "and joins without telling how",
+     "next": "ask: did one of them make the other happen?"
+    },
+    {
+     "see": "mixes up the order with before and after",
+     "means": "the words can stand one way and the events another",
+     "next": "draw two boxes and number them"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-rule-true",
+   "can": "rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "never end a sentence with a preposition",
+      "line": "What are you looking at?",
+      "other": "At what are you looking?",
+      "ans": "the first is good English; the second is very formal"
+     },
+     {
+      "rule": "never begin a sentence with and or but",
+      "line": "We knocked. But nobody came.",
+      "other": "We knocked, but nobody came.",
+      "ans": "both are good; many writers do it, and too many in a row get dull"
+     },
+     {
+      "rule": "never begin a sentence with because",
+      "line": "Because it rained, we stayed in.",
+      "other": "We stayed in because it rained.",
+      "ans": "both are good; because it rained needs its other half in school writing"
+     }
+    ]
+   },
+   "materials": "a story book or a newspaper",
+   "setup": "say: somebody told me: {rule} | here is a sentence: {line}",
+   "ask": "ask: is the sentence a mistake? say it in a way that keeps the rule: {other} | which one would you say to a friend? | child looks for another such sentence in print | the honest answer: {ans}",
+   "watch": [
+    {
+     "see": "finds one in a book",
+     "means": "may see that a rule can be tested",
+     "next": "ask: why did the writer do that?"
+    },
+    {
+     "see": "says a teacher does not allow it",
+     "means": "some do not, for good practice; do as they ask in that class",
+     "next": "ask: what does the rule help young writers with?"
+    },
+    {
+     "see": "likes the longer way better",
+     "means": "it can sound more formal, and that has its place",
+     "next": "ask: for what kind of text?"
+    },
+    {
+     "see": "says anything goes",
+     "means": "nearly; the reader must still follow",
+     "next": "ask: when would it be hard to follow?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-what-i-tell",
+   "can": "where",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a street with a tree",
+      "words": "beside, behind, across, between"
+     },
+     {
+      "scene": "a table with food",
+      "words": "on, under, next to, in the middle of"
+     },
+     {
+      "scene": "a hill with a path",
+      "words": "over, through, at the top of, along"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, pencils",
+   "setup": "sit so that neither sees the paper of the other | child draws {scene}, simple and with four things in it",
+   "ask": "child tells you where each thing is, and you draw it | then lay the two side by side | ask: which small word would have helped? | words that help: {words} | then trade places",
+   "watch": [
+    {
+     "see": "uses a different small word for each place",
+     "means": "may know how exact these words are",
+     "next": "ask for a picture with seven things"
+    },
+    {
+     "see": "says there or like that",
+     "means": "hands and eyes do the work",
+     "next": "say: I cannot see it; there is where?"
+    },
+    {
+     "see": "uses another small word than you: in line, on line",
+     "means": "people in different places say it differently",
+     "next": "say so; neither is a mistake"
+    },
+    {
+     "see": "left and right are turned around",
+     "means": "whose left? a fair question",
+     "next": "agree: the left side of the paper"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the list for, and, nor, but, or, yet, so": "named in the lesson; saying a list by heart shows little",
+  "either and or as a pair": "one item in the game",
+  "because of": "two words that work as one preposition; not in the game",
+  "other books": "some grammars call after a preposition in both uses; we follow the school use"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Preposition_and_postposition",
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+  "https://en.wikipedia.org/wiki/Sentence_clause_structure"
+ ],
+ "lines": {
+  "job": "what job does the word in capitals do here?",
+  "job.p": "a noun phrase follows it, with no verb of its own",
+  "job.c": "somebody or something does or is something in the part that follows",
+  "same.so": "which one says the same?",
+  "same.so.why": "so leads from the reason to what came of it",
+  "same.although": "which one says the same?",
+  "same.although.why": "although goes with something that surprises",
+  "same.after": "which one says the same?",
+  "same.after.why": "after stands with the thing that came first",
+  "same.before": "which one says the same?",
+  "same.before.why": "the end of the film came later, and before stands with the later thing",
+  "same.or": "which one says the same?",
+  "same.or.why": "or gives a choice",
+  "same.if": "which one says the same?",
+  "same.if.why": "if tells on what it depends; nobody knows yet",
+  "same.while": "which one says the same?",
+  "same.while.why": "while tells that two things go on at the same time",
+  "same.until": "which one says the same?",
+  "same.until.why": "until tells when something stops",
+  "same.but": "which one says the same?",
+  "same.but.why": "but goes with something that surprises",
+  "same.because": "which one says the same?",
+  "same.because.why": "because stands with the reason"
+ }
+}

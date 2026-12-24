@@ -32,13 +32,28 @@ status: validated
 # Sorting and Classifying Shapes
 
 ## Core Idea
-Sorting shapes by characteristics (color, size, type) helps children organize and think logically. It reinforces shape identification and builds early classification skills.
+Children sort shapes by one thing at a time, such as kind of shape, size or color, and say the rule for each group. It reinforces shape identification and builds early classification skills.
 
 ## How It's Best Learned
-Provide mixed shapes and ask children to sort them: "Put all the circles together" or "Put all the red shapes here." Use hula hoops or boxes to create sorting spaces. Let children decide how to sort.
+Cut big and small circles, triangles, squares and long rectangles, all one color at first.
+
+1. Start with two kinds: circles here, triangles there.
+2. Add harder ones: a thin triangle, an upside-down one, a square standing on one corner. Do they still belong?
+3. Sort all four kinds. A square is a special rectangle, so putting it with the rectangles is right too. Ask why.
+4. Draw around a lid and a small box, and sort the outlines. Use nothing sharp or breakable.
+5. Bring a newcomer, such as a half circle or an oval. New group or wider rule?
+6. Your child chooses a rule, sorts and says it, then sorts again another way.
+
+If your child is stuck, use fewer shapes and two kinds. Say the rule each time one goes down, and count its corners together.
+
+You do the cutting and keep scissors out of reach. Paper bits are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-Children may sort by size rather than shape, or mix multiple sorting criteria. They may be unsure what characteristics to use for sorting.
+- Leaves out a turned or thin triangle. Turn it slowly and count the three sides.
+- Puts an oval with the circles. Roll or turn both: the oval is longer one way. A group called curved all around can hold both.
+- Changes the rule partway, such as triangles and then all the big ones. Say the rule each time and use fewer shapes.
+- Sorts by size when you asked for kind. This is a fair sort. Say so, then ask for the other rule.
+- Does not know what to sort by. Put down two that go together and ask for one more like them.
 
 ## Questions
 
@@ -53,15 +68,15 @@ Children may sort by size rather than shape, or mix multiple sorting criteria. T
   answer: 1
   explanation: "When sorting by color, the only property that matters is color — shape and size are irrelevant. Both shapes are blue, so they both go in the blue bin. This is the key insight of sorting: you choose *one* rule, and then apply only that rule to every shape. A child who puts them in different bins because they look different is applying multiple criteria (shape or size) without realizing it, which violates the single-rule principle."
 
-- question: "A child sorts 12 shapes into two piles, but you notice that some triangles appear in both piles. What most likely happened?"
+- question: "A child sorts 12 shapes into two piles, and there are triangles in both piles. What should you do first?"
   type: multiple-choice
   options:
-    - "The child is wrong — all triangles must always go in the same pile"
-    - "The child applied two different rules at the same time (e.g., large triangles sorted by size into one pile, red triangles sorted by color into another)"
-    - "The child doesn't know what triangles look like"
-    - "Triangles are too complex to sort by a single rule"
+    - "Move all the triangles into one pile"
+    - "Ask the child what the rule is, then check each pile against it"
+    - "Teach the child what a triangle is"
+    - "Take the triangles away, because they cannot be sorted"
   answer: 1
-  explanation: "If triangles appear in both piles, the child likely switched sorting rules mid-way — sorting some shapes by size and others by color, for example. The result is an inconsistent sort where the same shape type lands in different places. Correct sorting requires picking *one* rule and applying it the *same way* to every shape without switching. Option A is wrong because in a different valid sorting (e.g., by color), red and blue triangles would correctly go in separate groups."
+  explanation: "Triangles in both piles can be quite right: sorted by color or by size, triangles land in different piles. So ask for the rule first, then see whether every shape follows it. If some follow one rule and some another, the child may have changed the rule partway."
 
 - question: "When sorting the same set of shapes, there is only one correct way to sort them."
   type: true-false
@@ -83,7 +98,7 @@ Children may sort by size rather than shape, or mix multiple sorting criteria. T
 
 You already know what circles, squares, triangles, and rectangles look like — you can point to one and name it. Sorting takes that recognition one step further: instead of identifying a single shape, you organize a whole collection of shapes by choosing a **rule**. The rule is a sorting criterion — a property you decide matters, like "what shape is it?", "what color is it?", or "how many sides does it have?"
 
-Think of it like putting toys in separate bins. If you sort by shape, all circles go in one bin, squares in another, triangles in a third. The rule "goes in the circle bin" means the same as "is a circle" — you're using what you already know about each shape to decide where it belongs. Every shape gets exactly one bin, and shapes that are "the same" by your chosen rule end up together.
+Think of it like putting toys in separate bins. If you sort by shape, all circles go in one bin, squares in another, triangles in a third. The rule "goes in the circle bin" means the same as "is a circle" — you're using what you already know about each shape to decide where it belongs. Shapes that are the same by your rule end up together. A square is also a special rectangle, so agree first: do squares get a bin of their own?
 
 Here is something interesting: the same collection of shapes can be sorted in different ways depending on the rule you pick. A big red square and a small red circle would both go in the "red" bin if you sort by color, but they go in different bins if you sort by shape. Neither sorting is wrong — what matters is that you pick one rule, apply it the same way to every shape, and put each shape in the bin where it belongs. Choosing your own sorting rule and explaining it out loud is part of the skill.
 

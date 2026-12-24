@@ -1,0 +1,129 @@
+{
+ "title": "Being read to",
+ "intro": "Your child is learning that a listener can look, point, ask and move, and that words and pictures tell about people and things that are not here. Hearing a book again can show new things.",
+ "errors": {},
+ "tasks": {
+  "pause": {
+   "title": "Stop and wait",
+   "materials": "Any picture book.",
+   "setup": "Sit so you can both see. Read slowly.",
+   "say": "Stop {when}. Say nothing and wait about five seconds.",
+   "watch": [
+    {
+     "see": "Points, talks or asks.",
+     "means": "Your child is taking part.",
+     "next": "Answer and add one new word."
+    },
+    {
+     "see": "Turns the page.",
+     "means": "Your child wants to know what happens, which is also taking part.",
+     "next": "Go on reading and pause later."
+    },
+    {
+     "see": "Waits quietly.",
+     "means": "Listening is taking part too.",
+     "next": "Point to one thing you notice and wait again."
+    }
+   ],
+   "values": {
+    "at a page the child likes": "at a page your child likes"
+   }
+  },
+  "show-me": {
+   "title": "Tell it back",
+   "materials": "A book you have just read, and toys if you want them.",
+   "setup": "Close the book.",
+   "say": "In your own words, ask your child about {what}. End with, \"Tell me or show me.\" Then open the book and look together.",
+   "watch": [
+    {
+     "see": "Tells or acts out something from the book.",
+     "means": "Your child held the story in mind.",
+     "next": "Ask, \"What happened just before that?\""
+    },
+    {
+     "see": "Tells about their own life.",
+     "means": "Your child is linking the story to life, which is good.",
+     "next": "Ask, \"And in the book?\""
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may be shy, tired or done.",
+     "next": "Tell one part yourself and let your child find the page."
+    }
+   ]
+  },
+  "guess-next": {
+   "title": "Guess what happens",
+   "materials": "A book that is new to your child.",
+   "setup": "Sit so you can both see.",
+   "say": "Stop {when}. Ask, \"What do you think will happen?\" Then read on and find out together.",
+   "watch": [
+    {
+     "see": "Makes a guess that fits what you have seen or heard so far.",
+     "means": "{fit}",
+     "next": "Ask what made your child think so."
+    },
+    {
+     "see": "Makes a wild guess.",
+     "means": "This is playing with ideas, and there is no wrong guess.",
+     "next": "Enjoy it, read on and see what happens."
+    },
+    {
+     "see": "Does not guess.",
+     "means": "Your child may want to hear the story first.",
+     "next": "Make a guess yourself."
+    }
+   ],
+   "values": {
+    "may be following the story": "Your child may be following the story.",
+    "may be using clues from the cover | no story heard yet": "Your child may be using clues from the cover, with no story heard yet."
+   }
+  },
+  "again": {
+   "title": "Look again",
+   "materials": "A book your child already knows well.",
+   "setup": "Sit so you can both see.",
+   "say": "Read it again. Look closely at {look}. Ask, \"What is in this picture that we did not notice the other times?\"",
+   "watch": [
+    {
+     "see": "Points out something new.",
+     "means": "Your child is finding more in a known book.",
+     "next": "Ask your child to tell you about it."
+    },
+    {
+     "see": "Says the words along with you.",
+     "means": "The book is a familiar one now.",
+     "next": "Stop before a line and let your child say it."
+    },
+    {
+     "see": "Wants to go on.",
+     "means": "Your child is enjoying the story itself.",
+     "next": "Keep reading and look another time."
+    }
+   ]
+  },
+  "you-pick": {
+   "title": "You choose the book",
+   "materials": "Three books your child can reach.",
+   "setup": "Lay the books out {place}.",
+   "say": "\"Which book today?\" Let your child hold it and turn the pages.",
+   "watch": [
+    {
+     "see": "Picks the same book as always.",
+     "means": "Your child likes knowing what comes.",
+     "next": "Read it and pause before a line your child knows."
+    },
+    {
+     "see": "Picks a new one.",
+     "means": "Your child is curious.",
+     "next": "Look at the cover and guess together what it is about."
+    },
+    {
+     "see": "Walks off.",
+     "means": "Your child does not want it right now.",
+     "next": "Try a shorter book another time."
+    }
+   ]
+  }
+ }
+}

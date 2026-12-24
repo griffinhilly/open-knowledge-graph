@@ -27,7 +27,16 @@ status: validated
 Equal groups are sets containing the same number of objects. Recognizing and counting equal groups develops foundational understanding for multiplication as repeated groups.
 
 ## How It's Best Learned
-Give the learner cups and a pile of counters. Ask them to make 4 cups with 2 counters each, then check each cup by counting. Next, they find the total by adding 2 + 2 + 2 + 2 and then by counting all the counters to confirm it. Then show a set of cups with 2, 5 and 1 counters and ask why it is not equal groups.
+1. Your child puts 2 socks in each of 3 bowls. Check each bowl and say both numbers: 3 groups, 2 in each.
+2. Show bowls with 2, 5 and 1 blocks. Ask if they are equal groups and what tells them.
+3. Put 2, 4 and 3 blocks on plates. Your child moves blocks until there are 3 on each.
+4. Show groups that look different and are equal, such as 3 big socks and 3 spoons.
+5. Find the total of 4 bowls with 2 in each. Count them all, then say 2, 4, 6, 8.
+6. Put the same number in every bowl and cover them. Open one and ask how many there are altogether. Cloths never go over a face.
+
+If your child is stuck, use fewer groups. Lay each group in a row, side by side, and match them one to one.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use socks, spoons or large blocks, not buttons, beads, coins or small counters.
 
 ## Common Misconceptions
 - Groups are equal if they are in the same kind of container, like all cups or all bags. (Equal groups means each group has the same number of objects inside.)
@@ -66,4 +75,4 @@ Now think of a different situation: you have 3 pockets, but one has 2 coins, ano
 
 Why do equal groups matter? When groups are equal, you can find the total without counting every object one by one. If you know there are 5 jars and each jar has 3 marbles, you can add: 3 + 3 + 3 + 3 + 3 = 15. You added the same number five times — that repeated adding is the seed of a powerful idea you will learn later called multiplication.
 
-Equal groups appear everywhere: rows of seats in a classroom (the same number in each row), egg cartons (the same number in each section), packs of crayons (the same number per pack). Learning to spot equal groups — and to describe them by saying "how many groups" and "how many in each group" — is one of the most important building blocks in all of mathematics.
+Equal groups appear everywhere: an egg carton with the same number of eggs in each row, chairs with the same number of legs, packs of the same kind of crayons. Learning to spot equal groups — and to describe them by saying "how many groups" and "how many in each group" — is a first step toward multiplication.

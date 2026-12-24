@@ -1,0 +1,135 @@
+{
+ "title": "Take-away number families",
+ "intro": "A take-away sentence starts with the whole, and the two parts can trade places. Your child is learning to answer a take-away by asking what goes with one part to make the whole.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the first number itself, or lost one while counting.",
+   "next": "Do the same sum with blocks. Say the first number, then count on from the next one."
+  },
+  "repeats-a-number": {
+   "means": "Your child may take a number they heard for the answer, or may not know yet what is asked.",
+   "next": "Lay out the blocks and ask, \"Which ones are we looking for?\""
+  },
+  "other-way-round": {
+   "means": "Your child may have missed the sign or the words.",
+   "next": "Tell it as a tiny story. Ask, \"Did some come, or did some go?\""
+  },
+  "adds-what-it-sees": {
+   "means": "Your child may see a plus sign and add, without looking at where the gap is.",
+   "next": "Lay out the first number, then add blocks one by one until the total is there. Ask, \"How many came?\""
+  }
+ },
+ "tasks": {
+  "toy-dropped-the-slips": {
+   "title": "Toy drops the slips",
+   "materials": "Five paper slips, a crayon and a soft toy.",
+   "setup": "Write on the slips: {k}, {n}, {r}, a minus sign and an equals sign. Draw a line under any 6 or 9 to show which way up it goes. Lay them like this: {k} − {n} = {r}.",
+   "say": "Say, \"Toy had {n} blocks and gave {k} away. {r} are still here. Toy dropped the slips and put them back like this.\" Read the slips out loud. Ask, \"Does this tell what Toy did? Can you put it right? How do you know?\" The answer is {n} − {k} = {r}.",
+   "watch": [
+    {
+     "see": "Lays {n} − {k} = {r} and says why.",
+     "means": "Your child may know that a take-away starts with all there was.",
+     "next": "Ask, \"And if Toy had given away {r}?\""
+    },
+    {
+     "see": "Lays {n} − {r} = {k}, or {k} = {n} − {r}.",
+     "means": "This is true and from the same family. It tells of {r} given away.",
+     "next": "Say the story once more and ask, \"Which number went away?\""
+    },
+    {
+     "see": "Lays {r} = {n} − {k}.",
+     "means": "This is true. It is the same take-away, written from the other end.",
+     "next": "Say, \"That is right. Can you lay it so that it starts with all the blocks Toy had?\""
+    },
+    {
+     "see": "Puts the slips in another order, and it is not true.",
+     "means": "Your child may not know yet what each place means.",
+     "next": "Say, \"Put down the number Toy had at the start. What happened then?\""
+    },
+    {
+     "see": "Says it is fine as it is.",
+     "means": "Your child may read the numbers and not mind the order.",
+     "next": "Ask, \"Toy has only {k} blocks. Can Toy give {n} away?\""
+    },
+    {
+     "see": "Makes an adding sentence from the slips in some way.",
+     "means": "Your child sees that the parts and the whole belong together.",
+     "next": "Say, \"Right idea. This story is about giving away. Where does the minus go?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "now-you-see-the-others": {
+   "title": "Hide one part",
+   "materials": "{n} large blocks or rolled-up pairs of socks, and a box to hide them in.",
+   "setup": "Your child counts all {n}.",
+   "say": "Your child looks away. You put {k} in the box behind you, so {r} stay. Ask, \"How many have I got? How do you know?\" The answer is {k}. Put them all back together. Your child looks away again. This time hide the other {r}, so that {k} stay. Say, \"Now you see {k}. How many have I got this time?\" The answer is {r}. Then ask, \"Can you say both as taking away?\" They are {n} − {k} = {r} and {n} − {r} = {k}.",
+   "watch": [
+    {
+     "see": "Finds {k} by counting on, by adding or by taking away.",
+     "means": "Each of these is a right way.",
+     "next": "Ask, \"Which adding sum goes with it?\""
+    },
+    {
+     "see": "Knows the second one at once, and says it is the same family.",
+     "means": "Your child may see that the two parts trade places.",
+     "next": "Ask, \"What if I hide all {n}?\""
+    },
+    {
+     "see": "Works out the second one from the beginning.",
+     "means": "Your child may not link the two facts yet.",
+     "next": "Lay both parts side by side. Hide one, then the other."
+    },
+    {
+     "see": "Names the number that can be seen.",
+     "means": "Your child may be telling what is in view.",
+     "next": "Say, \"These are here. How many are missing until it is {n} again?\""
+    },
+    {
+     "see": "Is one off.",
+     "means": "Your child may have counted the first number again, or lost one.",
+     "next": "Say the number you see, then count on from the next one."
+    }
+   ],
+   "safety": "With blocks, use large ones, too big to swallow. With socks, put nothing over a face."
+  },
+  "which-sum-helps": {
+   "title": "Which sum helps",
+   "materials": "Three paper strips, paper and a crayon.",
+   "setup": "Write one sum on each strip: {s1}, then {s2}, then {s3}. On the paper, write {n} − {k} = ? Lay it all out.",
+   "say": "Read all of it out loud. All three strips are true. Ask, \"Which strip tells you the answer? Where is the answer on it?\" The strip is {good}, so {n} − {k} = {r}.",
+   "watch": [
+    {
+     "see": "Takes {good} and points to {r}.",
+     "means": "Your child may see the take-away inside the adding sum.",
+     "next": "Hide the strips and ask for {n} − {r}."
+    },
+    {
+     "see": "Takes {big}.",
+     "means": "The same two numbers are in it, but added.",
+     "next": "Ask, \"{n} are there and {k} go. Can it become more?\""
+    },
+    {
+     "see": "Takes {near}.",
+     "means": "It has {k} in it, but its whole is another number.",
+     "next": "Ask, \"Which strip is about {n} altogether?\""
+    },
+    {
+     "see": "Works out {n} − {k} without the strips.",
+     "means": "Your child can do the sum in another way.",
+     "next": "Ask, \"Does one of the strips say the same?\""
+    },
+    {
+     "see": "Takes {good}, but cannot find the answer on it.",
+     "means": "Your child may have matched the numbers {n} and {k}.",
+     "next": "Lay a finger on {n} and one on {k} and ask, \"Which number is left?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "sum-with-a-gap": {
+   "title": "Find the number",
+   "about": "Your child picks the number that fits a take-away sum or a sum with a gap, with a total from 11 to 20."
+  }
+ }
+}

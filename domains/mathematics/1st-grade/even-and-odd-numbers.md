@@ -22,10 +22,16 @@ status: validated
 # Even and Odd Numbers
 
 ## Core Idea
-Even numbers (2, 4, 6, 8...) can be split into two equal groups; odd numbers (1, 3, 5, 7...) cannot. Recognizing this property helps with number classification and patterns.
+An even number of whole things (2, 4, 6, 8 and so on) splits into two equal groups with none left over. With an odd number (1, 3, 5, 7 and so on), one is always left over. Recognizing this property helps with number classification and patterns.
 
 ## How It's Best Learned
-Have the learner build each number from 1 to 12 as a two-column tower of cubes, filling the columns in pairs. Even numbers make a flat top. Odd numbers leave one cube sticking up with no partner. Lining the towers up in order shows the flat, bumpy, flat, bumpy pattern. Putting two bumpy towers together shows that the two extra cubes make a pair.
+Have the child pair up a pile of 6 socks or spoons. None left over, so 6 is even. With 7, one is left, so 7 is odd. Say it the same way each time: even, none left; odd, one left. Small objects are a choking risk under 3 or for a child who mouths things, so use large blocks or socks instead.
+
+Next, with numbers up to 10, the child guesses before pairing. Then share whole things between two soft toys. Even is a fair share; odd leaves one.
+
+Then build or draw 1 to 12 in order, each in two columns, with blocks or squared paper. Even ones have a flat top, odd ones have one sticking up, and they take turns. Turn one odd tower upside down and fit it onto the other, so the two single blocks sit side by side. The two extras make a pair, so the total is even. Last, teach the ones digit rule for bigger numbers.
+
+If the child is stuck or leaves two or more over, ask whether the leftovers could be partners. A child who pairs well but says the wrong word has the idea, so practice the words. Wanting to cut the last one in half is a fair idea, but even and odd are about whole things.
 
 ## Common Misconceptions
 - Zero is odd, or is neither even nor odd, because there is nothing to pair. (Zero is even. It splits into two groups of 0 with nothing left over.)
@@ -43,7 +49,7 @@ Have the learner build each number from 1 to 12 as a two-column tower of cubes, 
     - "You can make two groups of 4.5, so 9 is even"
     - "You cannot tell whether 9 is even or odd without counting to 10 first"
   answer: 0
-  explanation: "Even numbers split perfectly into two equal groups with nothing left over. Nine cannot do this — you get 4 and 4 with 1 block left without a partner. That leftover is the defining mark of an odd number. Option B describes the same result but misclassifies it; options C and D reflect confusion about what 'splitting into equal groups' means."
+  explanation: "Even numbers split perfectly into two equal groups with nothing left over. Nine cannot do this — you get 4 and 4 with 1 block left without a partner. That leftover is the defining mark of an odd number. Option B describes the same result but misclassifies it; option C cuts a block in half, but even and odd are about whole things. For option D, there is no need to count to 10, because pairing the blocks is enough."
 
 - question: "Sarah says: 'When I add two odd numbers, I should get an odd answer — because odd plus odd feels like it should stay odd.' Is she right?"
   type: multiple-choice
@@ -73,7 +79,7 @@ Have the learner build each number from 1 to 12 as a two-column tower of cubes, 
 
 ## Explainer
 
-You already know how to skip-count by 2s: 2, 4, 6, 8, 10... That counting pattern is exactly the list of **even numbers**. Every number you land on when you skip-count by 2s is even. The numbers you skip over — 1, 3, 5, 7, 9... — are **odd numbers**. So the two lists take turns: odd, even, odd, even, going up forever.
+You already know how to skip-count by 2s: 2, 4, 6, 8, 10... Counting by 2s from 2 lands on **even numbers**. Zero is even too and comes just before 2 in the pattern. Every number you land on when you skip-count by 2s is even. The numbers you skip over — 1, 3, 5, 7, 9... — are **odd numbers**. So the two lists take turns: odd, even, odd, even, going up forever.
 
 Here's the best way to understand what "even" really means: if you have an even number of things, you can split them into two perfectly equal groups with nothing left over. 8 apples split into two groups of 4 — no leftovers. 6 split into two groups of 3 — no leftovers. But try it with 7: you get two groups of 3 and one apple left over. That leftover is what makes 7 odd. **Even means pairs with no leftovers; odd means one is always left alone.**
 

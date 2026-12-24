@@ -1,0 +1,140 @@
+{
+ "title": "Verbs with and without objects",
+ "intro": "Your child is learning that a verb is used with an object in some sentences and without one in others, and how to find out which.",
+ "errors": {
+  "when-or-where-as-object": {
+   "means": "Your child may be taking whatever follows the verb.",
+   "next": "Put in it, as in \"She runs it.\" If that does not work, it is no object."
+  },
+  "one-verb-one-kind": {
+   "means": "Your child may think each verb has one kind.",
+   "next": "Ask, \"Is there an answer to what in this sentence?\""
+  },
+  "overlooks-the-object": {
+   "means": "Your child may not be asking the question.",
+   "next": "Ask, for example, \"Rang what?\""
+  },
+  "takes-the-doer": {
+   "means": "Your child may be looking for the most important noun.",
+   "next": "Ask, \"Who does it? And what is it done to?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not know the test yet.",
+   "next": "Say the test for each word in turn."
+  }
+ },
+ "tasks": {
+  "with-or-without": {
+   "title": "With or without?",
+   "about": "This checks whether your child can tell whether the verb has an object in this sentence."
+  },
+  "find-the-object": {
+   "title": "Find the object",
+   "about": "This checks whether your child can find the object."
+  },
+  "mime-it": {
+   "title": "Act the verb",
+   "materials": "A clear floor, a pencil and paper.",
+   "setup": "Clear the floor. Whisper one verb to your child: {w}.",
+   "say": "Say, \"Act it without a word, and I will guess.\" Each time you guess, ask, \"{q}\" The answer: {ans}. Then trade places. Keep two lists and a third: always something with it, nothing with it, and both.",
+   "watch": [
+    {
+     "see": "Says whether a thing belongs to it.",
+     "means": "Your child may feel what the verb needs.",
+     "next": "Ask for a verb that can go on both lists."
+    },
+    {
+     "see": "Finds a thing for a verb that you put with nothing.",
+     "means": "English is full of such surprises, such as \"laugh a loud laugh\".",
+     "next": "Write it down with its sentence."
+    },
+    {
+     "see": "Does not know how to act it.",
+     "means": "Some verbs are hard to show.",
+     "next": "Let your child draw it, or take another."
+    },
+    {
+     "see": "Asks what the lists are for.",
+     "means": "That is a fair question.",
+     "next": "Say that a sentence with fix and no thing sounds unfinished."
+    }
+   ],
+   "safety": "Clear the floor. Act slowly, with no real falling and nothing hot or sharp.",
+   "values": {
+    "stir what?": "Stir what?",
+    "sneeze what?": "Sneeze what?",
+    "eat what?": "Eat what?",
+    "carry what?": "Carry what?",
+    "draw what?": "Draw what?",
+    "fall what?": "Fall what?"
+   }
+  },
+  "is-that-an-object": {
+   "title": "Is that an object?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {line}",
+   "say": "Say, \"Somebody told me: {claim}.\" Ask, \"Are they right? How can you show it?\" The answer: {ans}. One way to show it: put in it or them for those words and read the sentence aloud. Then have your child make a sentence that would fool somebody.",
+   "watch": [
+    {
+     "see": "Shows it by putting in it or them.",
+     "means": "Your child may have a test and not only a feeling.",
+     "next": "Try \"We walked the dog all day\" and ask, \"Which is the object?\""
+    },
+    {
+     "see": "Goes by the place after the verb.",
+     "means": "The object does stand there, but other words can too.",
+     "next": "Ask, \"Does it tell when, or what it is done to?\""
+    },
+    {
+     "see": "Says two miles is hard to tell.",
+     "means": "It is. People who study grammar argue about \"he ran two miles\".",
+     "next": "Keep to plain ones."
+    },
+    {
+     "see": "Sees that one of them is an object after all.",
+     "means": "Your child checks each one and does not guess.",
+     "next": "Ask what made the difference."
+    }
+   ]
+  },
+  "who-is-left-out": {
+   "title": "Who is left out?",
+   "materials": "Paper and a pencil.",
+   "setup": "Say the first sentence, then the second: \"{a}\" and \"{b}\"",
+   "say": "Ask, \"What do you learn from the second one that the first one hides? When is the first one honest, and when is it a way out?\" For example: {ex}. Then have your child look for another verb that works both ways, such as open, burn, stop or spill.",
+   "watch": [
+    {
+     "see": "Says that the first one leaves out who did it.",
+     "means": "Your child may see how a verb can hide the doer.",
+     "next": "Ask, \"How could you say it kindly and honestly?\""
+    },
+    {
+     "see": "Says the first one is a lie.",
+     "means": "Not always. A window can break in a storm, or nobody knows.",
+     "next": "Ask, \"When would it be true?\""
+    },
+    {
+     "see": "Says both are the same.",
+     "means": "The thing ends up the same.",
+     "next": "Ask, \"Who should sweep it up?\""
+    },
+    {
+     "see": "Tells of something that happened.",
+     "means": "It is a common thing to say.",
+     "next": "Listen, do not ask further, and go on with the made-up one."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "use": "How is the verb in capitals used in this sentence? Tap one. Then tap the check mark.",
+  "use.t": "Ask what or whom after the verb. The sentence gives the answer.",
+  "use.i": "The sentence gives no answer to what or whom. Anything after the verb tells when, where, how or how often.",
+  "obj": "What or whom does the verb reach? Find the main word of the object. Tap one. Then tap the check mark.",
+  "obj.why": "Find the verb and ask what or whom after it. Words for when, where and how are no objects."
+ }
+}

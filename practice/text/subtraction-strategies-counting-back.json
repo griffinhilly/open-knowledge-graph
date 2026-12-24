@@ -1,0 +1,126 @@
+{
+ "title": "Counting back to take away",
+ "intro": "Your child is learning to count back to take away: the first word back is the number below the start, and the last word is what is left. It is handy when only a few go. When most go, counting up from the number that goes is shorter.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step back, or lost one count.",
+   "next": "Let your child stand a toy on the number. The first step is the next number down."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up minus and plus.",
+   "next": "Act it out: some go away. Ask, \"Can there be more than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept one number from the question in mind and not finished, or be guessing.",
+   "next": "Act it out with blocks: \"These went away. How many are still here?\""
+  }
+ },
+ "tasks": {
+  "out-of-the-box-one-by-one": {
+   "title": "Out of the box",
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards. Also a box that you cannot see through.",
+   "setup": "Your child counts {n} blocks into the box. Hold it so that your child cannot see in from above.",
+   "say": "\"{n} are in there.\" Take out one block, show it and ask, \"How many are in the box now?\" Go on one at a time until {k} are out. Ask, \"How many are still in there? How do you know?\" Then look and count. The answer is {r}. The numbers on the way are {seq}.",
+   "watch": [
+    {
+     "see": "Says one number lower each time and ends at {r}.",
+     "means": "Your child may link each step back with one block gone.",
+     "next": "Take out {k} at once and ask, \"How many are left?\""
+    },
+    {
+     "see": "Says {n} for the first block taken out.",
+     "means": "Your child may be naming the start and not what is left. The count would end at {off}.",
+     "next": "Look into the box after the first one. Ask, \"Is it still {n}?\""
+    },
+    {
+     "see": "Cannot say the numbers going down.",
+     "means": "Counting down is often harder than counting up.",
+     "next": "Count down together from ten, then try with 6 blocks."
+    },
+    {
+     "see": "Counts the blocks that are out and says that number.",
+     "means": "Your child may be answering a different question.",
+     "next": "Point to the box and ask, \"How many in here?\""
+    },
+    {
+     "see": "Wants to look in and count.",
+     "means": "It is right, and a sure way.",
+     "next": "Say, \"Tell me first what you think, then look.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "toy-lands-on-the-wrong-step": {
+   "title": "Toy on the ladder",
+   "materials": "A soft toy, a strip of paper and a pencil.",
+   "setup": "Draw a ladder on the strip. Write the numbers 5 to 14 on its steps, with 5 at the bottom. Stand the toy, called Toy, on {n}.",
+   "say": "\"Toy wants to go down {k} steps.\" Without moving Toy yet, say as Toy, \"{says}. I land on {got}!\" Ask, \"What happened? Where should Toy land?\" Your child walks Toy down. The answer is {r}. {slip}.",
+   "watch": [
+    {
+     "see": "Tells what Toy did and lands on {r}.",
+     "means": "Your child may know what counts as a step.",
+     "next": "Let your child give Toy a new walk to go wrong on."
+    },
+    {
+     "see": "Lands on {r}, but cannot say what Toy did.",
+     "means": "It is right. Your child has the place, and not yet the slip.",
+     "next": "Say the words of Toy again, moving Toy one step for each. Ask, \"What do you see?\""
+    },
+    {
+     "see": "Lands on {got} too.",
+     "means": "Your child may count the way Toy did.",
+     "next": "{chk}"
+    },
+    {
+     "see": "Takes {n} blocks and moves {k} away.",
+     "means": "It is right, and another good way.",
+     "next": "Put the answer on the ladder and ask, \"How many steps is it from {n}?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use the pencil sitting down, and not with a child who mouths things.",
+   "values": {
+    "ask: where is Toy after just one step?": "Ask, \"Where is Toy after just one step?\"",
+    "ask: Toy goes down; do the numbers get bigger or smaller?": "Ask, \"Toy goes down. Do the numbers get bigger or smaller?\"",
+    "put up one finger for each step together: how many steps was that?": "Put up one finger for each step together and ask, \"How many steps was that?\""
+   }
+  },
+  "a-few-go-or-nearly-all-go": {
+   "title": "A few or most",
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards, for checking.",
+   "setup": "Keep the blocks out of sight at first.",
+   "say": "\"There were {n}, and {k} went. How many are left? How did you work it out?\" Then say, \"There were {n}, and {r} went. How many are left? Did you do it the same way?\" Show both with blocks. The answers are {r}, then {k}. One short way for the first is to count back {k} steps: {s1}. One short way for the second is to count up from {r} to {n}: {s2}. That is {k} steps.",
+   "watch": [
+    {
+     "see": "Counts back for the first and finds a shorter way for the second.",
+     "means": "Your child may choose the way that suits the numbers.",
+     "next": "Ask, \"How did you know to change?\""
+    },
+    {
+     "see": "Uses the first answer for the second.",
+     "means": "It is right. Your child sees that the two parts belong together.",
+     "next": "Ask, \"Which sum with plus goes with these?\""
+    },
+    {
+     "see": "Counts back {r} steps for the second and gets {k}.",
+     "means": "It is right. It is a long way, and easy to lose track.",
+     "next": "Ask, \"How far is it from {r} up to {n}?\""
+    },
+    {
+     "see": "Counts back {r} steps and gets lost.",
+     "means": "It is a lot to keep in mind.",
+     "next": "Take {r} blocks away from {n} and look at what is left."
+    },
+    {
+     "see": "Counts up, then says {n}.",
+     "means": "Your child may be telling where the count stopped.",
+     "next": "Ask, \"How many steps did it take to get there?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "take-away-any-way": {
+   "title": "Take away",
+   "about": "Your child picks what is left in a take-away sum with numbers up to 14."
+  }
+ }
+}

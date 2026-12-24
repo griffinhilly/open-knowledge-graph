@@ -1,0 +1,38 @@
+{
+ "topic": "skip-counting-by-10s-fluency",
+ "understand": {
+  "one-more-ten": "each step adds one ten",
+  "tens-named": "60 is 6 tens; 100 is 10 tens",
+  "past-100": "after 90 comes 100, then 110",
+  "any-start": "from 7: 17, 27, 37; the ones digit stays the same",
+  "smooth": "fluent = right and without stopping to work it out; speed alone does not show understanding"
+ },
+ "can": {
+  "next": {"claim":"recognize","does":"picks the next ten, below and past 100"},
+  "flow": {"claim":"produce","does":"counts by tens smoothly from different starts, forward and back"},
+  "tens": {"claim":"explain","does":"tells how many tens are in a number reached"},
+  "shift": {"claim":"transfer","does":"counts by tens from a number that is not a ten"}
+ },
+ "errors": {
+  "skipped-one": {"looks":"picks the number two jumps on","suggests":"may have jumped twice","next":"add one more ten of real things and say the new total"},
+  "said-the-last-word": {"looks":"picks the number just heard","suggests":"may be repeating, not going on","next":"take turns: adult says one number, child says the next"},
+  "went-back": {"looks":"picks an earlier number in the count","suggests":"may be unsure which way the count goes","next":"lay out one more group for each number said"},
+  "started-again": {"looks":"goes back to the first number","suggests":"may only know the count from the start","next":"say the count together up to the stopping place"},
+  "far-off": {"looks":"picks a number several jumps on","suggests":"may be guessing","next":"shorter count, with real groups"},
+  "back-to-ones": {"looks":"picks the number one more than the last","suggests":"may have gone back to counting by ones","next":"add a whole group at once, ask for the new total"}
+ },
+ "tasks": [
+  {"id":"steady-beat","can":"flow","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard","params":{"slots":{"beat":["pat knees","march on the spot","clap softly"]},"rows":[{"from":10,"to":100,"way":"forward","count":"10, 20, 30, 40, 50, 60, 70, 80, 90, 100"},{"from":40,"to":100,"way":"forward","count":"40, 50, 60, 70, 80, 90, 100"},{"from":70,"to":130,"way":"forward","count":"70, 80, 90, 100, 110, 120, 130"},{"from":90,"to":140,"way":"forward","count":"90, 100, 110, 120, 130, 140"},{"from":60,"to":10,"way":"back","count":"60, 50, 40, 30, 20, 10"},{"from":100,"to":50,"way":"back","count":"100, 90, 80, 70, 60, 50"}]},"materials":"none","setup":"{beat} together, slow and steady","ask":"ask child to count by tens, going {way}, from {from} to {to}, one number on each beat | adult keeps the beat, does not say the numbers | answer: {count}","watch":[{"see":"stays with the beat, numbers right","means":"this stretch may come easily","next":"a new start, the other direction, or past 100"},{"see":"right, but pauses to work out some numbers","means":"may know how, not yet smooth | fine","next":"slower beat, shorter stretch, a little each day"},{"see":"stumbles near 100, or says a made-up word or 200","means":"the step between 90, 100 and 110 may be new","next":"ten tens make 100; practice only 80, 90, 100, 110"},{"see":"goes to ones, such as 40, 41","means":"may have lost the size of the step","next":"flash ten fingers for each number said"}],"safety":"clear floor space if marching"},
+  {"id":"finger-tens","can":"tens","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard","params":{"slots":{},"rows":[{"k":3,"total":30},{"k":4,"total":40},{"k":5,"total":50},{"k":6,"total":60},{"k":7,"total":70},{"k":8,"total":80}]},"materials":"hands","setup":"sit facing each other","ask":"adult opens all ten fingers {k} times, a pause between | child counts the fingers by tens aloud | ask: how many fingers was that? | ask: how many tens? | answer: {total} fingers, {k} tens","watch":[{"see":"says {total}, then {k} tens","means":"may know both the total and the tens inside it","next":"adult does one more flash; ask for the new total"},{"see":"says {total}, not sure how many tens","means":"the count may be a chant so far","next":"count the flashes: one ten, two tens; then 10, 20"},{"see":"says {k} for the number of fingers","means":"may count each flash as one","next":"look at one flash: how many fingers in it?"},{"see":"loses track of the flashes","means":"watching and counting together is a lot","next":"slower, or lay down a sheet of paper for each ten"}],"safety":""},
+  {"id":"make-the-number","can":"tens","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard","params":{"slots":{"how":["a flash of all ten fingers","a long line drawn on paper","a giant step"]},"rows":[{"total":40,"k":4},{"total":60,"k":6},{"total":70,"k":7},{"total":90,"k":9},{"total":100,"k":10}]},"materials":"hands, paper and pencil, or floor space","setup":"agree: {how} is worth ten","ask":"ask: how many of those will make {total}? | child says first, then does it, counting by tens | answer: {k}","watch":[{"see":"says {k} first, then shows it","means":"may know that {total} is {k} tens","next":"ask for a number ten less; then ten more"},{"see":"counts by tens to find out, gets {k}","means":"working it out | a good way","next":"ask a nearby number next"},{"see":"says {total}, or keeps going far past {k}","means":"may not hold that each one is worth ten","next":"start with 20: one ten, another ten"},{"see":"stops at a different place","means":"may have lost count while moving","next":"adult does the action, child does the counting"}],"safety":"clear floor space if stepping"},
+  {"id":"odd-starts","can":"shift","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard","params":{"slots":{},"rows":[{"start":"7, 17","rest":"27, 37, 47","same":7},{"start":"3, 13","rest":"23, 33, 43","same":3},{"start":"14, 24","rest":"34, 44, 54","same":4},{"start":"25, 35","rest":"45, 55, 65","same":5},{"start":"48, 58","rest":"68, 78, 88","same":8},{"start":"71, 81","rest":"91, 101, 111","same":1}]},"materials":"paper and pencil","setup":"adult says and writes: {start}","ask":"ask: keep adding ten, what are the next three? | child says, either one writes | ask: what changes? what stays the same? | answer: {rest}; the last digit stays {same}","watch":[{"see":"goes on with {rest}, says the last digit stays","means":"may see that adding ten adds no ones","next":"cover the paper, give a new start"},{"see":"jumps to a number ending in 0","means":"may know the count only from ten","next":"show the start with lines for tens and dots for ones; draw one more line"},{"see":"adds one each time","means":"may have gone back to ones","next":"add ten fingers at once, ask for the new total"},{"see":"right numbers, cannot say what stays","means":"the pattern may be used before it can be told","next":"underline the last digits, look down the list"}],"safety":""},
+  {"id":"next-ten","can":"next","mode":"CHECK","judge":"screen","medium":"screen","level":1,"gen":"nextNumber","params":{"min":20,"max":90,"step":10,"run":3},"items":6},
+  {"id":"past-one-hundred","can":"next","mode":"CHECK","judge":"screen","medium":"screen","level":3,"gen":"nextNumber","params":{"min":80,"max":150,"step":10,"run":2},"items":6}
+ ],
+ "left_out": {
+  "counting by 2s and 5s, and where counts meet": "number-patterns-skip-counting-1st",
+  "a timer or speed score": "speed alone does not show understanding",
+  "bundling loose things into tens": "tens-and-ones-place-value",
+  "multiplying by ten": "later topic"
+ }
+}

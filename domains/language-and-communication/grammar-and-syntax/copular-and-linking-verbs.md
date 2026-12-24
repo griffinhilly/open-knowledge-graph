@@ -18,61 +18,80 @@ status: validated
 # Copular and Linking Verbs
 
 ## Core Idea
-Copular and linking verbs (be, become, seem, appear, feel, smell, taste, sound) don't describe actions but rather states or qualities. They connect the subject to a subject complement that describes or renames it. In "She is a teacher," the linking verb "is" connects the subject to the complement "teacher" that identifies her.
+A linking verb joins the subject to a word that tells what it is or what it is like. In Amara is the captain, is joins Amara and captain. In the milk went sour, went joins milk and sour. Be is the most common linking verb. Others are become, seem, stay, turn, grow, get, go, look, sound, smell, taste and feel. Most of these can do another job too, as in Leo turned the page. Another name for a linking verb is copular verb.
 
 ## How It's Best Learned
-Identify linking verbs by testing if they can be replaced with "is" or "am" while maintaining meaning. Practice distinguishing linking verbs from action verbs by noticing that linking verbs describe what the subject is, not what it does.
+Read the leaves turned yellow. Draw an equals sign over turned: leaves = yellow.
+
+Now test it. Put in is or was: the leaves were yellow. It still tells about the leaves, so turned links. Try Leo turned the page. Leo was the page is silly, so there is no link.
+
+Try both ways with get, go, grow, look, taste and sound. Then swap is for seems, became and stayed, and say what changes.
+
+The test can fool you. A deer appeared at the gate can turn into a deer was at the gate. So ask one more thing: does the last part tell what the deer is like? No, it tells where. After is or was a place can follow too, as in the keys are on the table. Many books still call is a linking verb there. The where question is only for other verbs, such as appeared.
+
+If you are stuck, ask: what is the subject, or what is it like? If the sentence answers that, the verb links.
 
 ## Common Misconceptions
-- Confusing linking verbs with action verbs ("The soup smells good" uses linking "smells," not action "smells" as in "the dog smells the food").
-- Not recognizing less common linking verbs like "prove," "turn," "stay," and "grow."
+- You learn a list of linking verbs. Turn, grow and smell are on it, and they do other jobs too, so check the sentence.
+- You think only is and was link. Watch for became, seemed, stayed and went sour, which link as well.
+- You put an -ly word after a link. Write the music sounds beautiful, since beautiful tells about the music.
+- You think a link says nothing. Compare seems and became: they say very different things.
+- You take the word after a link for an object. In Fatima became a doctor, doctor is no object: Fatima and the doctor are the same person.
 
 ## Questions
 
 ```yaml
-- question: "In which sentence is the verb used as a linking verb?"
+- question: "In which sentence does the verb link?"
   type: multiple-choice
   options:
-    - "The detective smelled the roses carefully."
-    - "The roses smelled wonderful after the rain."
-    - "She tasted the broth and added more salt."
-    - "He felt around in the dark for the light switch."
+    - "Mina got a letter."
+    - "Mina got hungry."
+    - "Mina got the ball."
+    - "Mina got to school."
   answer: 1
-  explanation: "In option B, 'smelled' connects the subject 'roses' to the adjective complement 'wonderful' — it describes what the roses ARE, not what they DO. The substitution test confirms it: 'The roses were wonderful' makes sense, so 'smelled' is linking here. In the other options, the verbs describe actions the subjects are performing: the detective is actively smelling, she is actively tasting, he is actively feeling. Substituting 'is/are' would produce nonsense in each of those cases."
+  explanation: "Mina was hungry tells what Mina is like, so got links there. Mina was a letter is silly. Got to school tells where she arrived."
 
-- question: "A student writes: 'After the long hike, she felt badly.' What is the grammatical error?"
+- question: "The bear smells bad. What does that say?"
   type: multiple-choice
   options:
-    - "'Felt' is an action verb here, so it should be modified by an adjective"
-    - "'Felt' is a linking verb connecting the subject to a complement, so the complement must be the adjective 'bad,' not the adverb 'badly'"
-    - "There is no error — adverbs are always correct after verbs of sensation"
-    - "'Badly' is acceptable here as an idiomatic expression meaning unwell"
-  answer: 1
-  explanation: "After a linking verb, the complement describes the subject — and adjectives (not adverbs) describe nouns. 'She felt bad' means the subject is in a bad state — which is what we want to say. 'She felt badly' would mean her sense of touch is impaired, which is almost certainly not the intended meaning. The test: replace 'felt' with 'was' — 'she was bad' (not 'she was badly') confirms that 'bad' is correct."
+    - "the bear stinks"
+    - "its nose is stuffed"
+    - "it sniffs too much"
+    - "it smells bad food"
+  answer: 0
+  explanation: "Smells links here: the bear has a bad smell. If its nose worked poorly, school writing would say that it smells badly."
 
-- question: "In the sentence 'The music sounds beautiful,' the word 'beautiful' is a subject complement describing the music, not an adverb modifying the verb."
+- question: "In The answer proved wrong, the word wrong tells about the answer."
   type: true-false
   answer: true
-  explanation: "'Sounds' is a linking verb here — 'the music is beautiful' passes the substitution test. Because 'sounds' links the subject 'music' (a noun) to a description of it, the description must be an adjective ('beautiful'), not an adverb ('beautifully'). Subject complements always describe or rename the subject, so they must be adjectives or nouns, never adverbs."
+  explanation: "The answer was wrong: proved is a link here."
 
-- question: "In 'The soup smells good' and 'The chef smells the soup,' the word 'smells' functions as the same type of verb."
+- question: "Grew is a linking verb in every sentence."
   type: true-false
   answer: false
-  explanation: "In the first sentence, 'smells' is a linking verb: 'the soup is good' makes sense, and 'good' is an adjective complement describing the soup. In the second sentence, 'smells' is an action verb: 'the chef is the soup' is nonsense. The chef is actively using their sense of smell. The same word can function as either a linking or action verb depending on sentence structure — which is why the substitution test, not word recognition, is the reliable method."
+  explanation: "In Grandma grew tired, it is a link. In Grandma grew beans, it is not. Look at the sentence each time."
 
-- question: "How can you determine whether a verb like 'feel,' 'look,' or 'smell' is functioning as a linking verb or an action verb in a given sentence?"
+- question: "How can you find out whether a verb links in a sentence?"
   type: short-answer
-  answer: "Replace the verb with a form of 'be' (is, are, was) and check whether the sentence still makes sense. If the substitution preserves the meaning, the verb is linking — the word after it is an adjective complement describing the subject. If the substitution produces nonsense, the verb is an action verb describing something the subject is doing."
-  explanation: "The substitution test works because linking verbs and 'be' share the same grammatical job: attributing a quality to the subject. Action uses of these verbs describe physical acts (actively tasting, touching, perceiving) that 'be' cannot replace. This test is more reliable than trying to memorize every possible linking verb, because many verbs can function both ways."
+  answer: "Put in is or was and see if it still tells what the subject is or is like."
+  explanation: "The soup went cold, the soup was cold: a link. We went home, we were home: here the test fits, yet home tells where, not what we are like. So ask both."
 ```
 
 ## Explainer
 
-From your study of verbs, you know that verbs are the engine of a sentence — they express what happens. Most verbs express actions: run, build, think, destroy. But a special class of verbs does something fundamentally different: instead of expressing an action, they express a **state of being** or a condition. These are **copular verbs** (from the Latin for "link"), and the most common of them is simply *be* in all its forms — is, are, was, were, will be.
+Some verbs tell what somebody does. Others join two parts of a sentence.
 
-The grammatical job of a linking verb is to connect the subject of the sentence to a **subject complement** — a word or phrase that describes or renames the subject. In "The soup *is* hot," the verb *is* does not describe what the soup is doing; it tells us what the soup *is*. The adjective *hot* is the complement, attributed back to *soup* via the linking verb. This is the core test: can you replace the verb with a form of *be* and have the sentence still make sense? "The soup smells good" → "The soup is good" — yes, that works, so *smells* is functioning as a linking verb here. But "The dog smells the food" → "The dog is the food" — that fails, so *smells* is an action verb there.
+Read this: the milk went sour. The milk goes nowhere. The word went joins milk and sour. Think of an equals sign: milk = sour. In my uncle became a nurse, it is uncle = nurse.
 
-The most common linking verbs beyond *be* fall into two groups. **Verbs of the senses** — *look, sound, feel, smell, taste* — can function as either action verbs or linking verbs depending on sentence structure. The trick is whether the word after the verb is an adjective (complement, linking use) or a noun/adverb phrase (action use). "She looked tired" uses *looked* as a linking verb with the adjective *tired*. "She looked at me" uses *looked* as an action verb. **Verbs of becoming or remaining** — *become, grow, turn, remain, stay, seem, appear, prove* — always link the subject to a description of what it has come to be or continues to be. "The leaves turned golden." "The situation remained tense." In each case, the word after the verb answers the question "What is the subject like?" not "What is the subject doing?"
+The most common of these joining verbs is be, in all its shapes: am, is, are, was, were. Others that can link are become, seem, stay, remain, turn, grow, get, go, prove, look, sound, smell, taste and feel.
 
-The most important grammatical consequence of linking verbs is that they require an **adjective** as complement, not an adverb. This trips up many writers. You should say "I feel *bad*" (adjective, describing your condition) not "I feel *badly*" (adverb, which would absurdly mean your sense of touch is impaired). The same logic applies: "The music sounds *beautiful*" not "sounds *beautifully*." Adverbs modify verbs; adjectives modify nouns. Because linking verbs attribute a quality to the subject (a noun), the complement must be an adjective. Getting this right requires correctly identifying whether the verb is linking or active — which is exactly what the substitution test gives you.
+Here is the test. Put in is or was. If the sentence still tells what the subject is or is like, the verb links.
+
+One verb can have two jobs. In the sky turned gray, turned links. In Leo turned the page, it does not. In my aunt grows tomatoes, grows does not link either.
+
+The word after a link tells about the subject, so it is mostly a noun or an adjective. The bear smells bad means the bear stinks. The bear smells badly means its nose works poorly. In school writing, use I feel bad about it. Many people say I feel badly, and everyone understands.
+
+Why pick another link than is? Seems leaves room for doubt. Became tells of a change. Stayed says that nothing changed.
+
+Next time you meet a small quiet verb, ask what it joins.
 

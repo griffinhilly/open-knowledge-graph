@@ -1,0 +1,341 @@
+{
+ "topic": "input-output-tables",
+ "understand": {
+  "one-rule": "one rule for every row; the same number in always gives the same number out",
+  "test": "one row fits many rules; each further row rules some out",
+  "across": "look from in to out, not down the column",
+  "back": "going from out to in means undoing the rule",
+  "two-steps": "times 2, then add 1 is not times 3"
+ },
+ "can": {
+  "out": {
+   "claim": "produce",
+   "does": "finds the number that comes out"
+  },
+  "in": {
+   "claim": "produce",
+   "does": "finds the number that comes out or went in"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "finds the number that comes out when the rule has two steps"
+  },
+  "machine": {
+   "claim": "explain",
+   "does": "invents a rule, finds a hidden one, says how sure it is"
+  },
+  "one-row": {
+   "claim": "explain",
+   "does": "shows that one row fits several rules"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "makes a table for a cost or for growth and uses it both ways"
+  }
+ },
+ "errors": {
+  "looks-down-the-column": {
+   "looks": "goes on from the number above",
+   "suggests": "may look down one column, not across from in to out",
+   "next": "cover all rows but one: what happened from left to right?"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "uses the rule backward, or forward when it should go back",
+   "suggests": "may find the rule, then lose which side is missing",
+   "next": "ask: is the gap before the machine or after it?"
+  },
+  "uses-one-row-only": {
+   "looks": "adds what fits the row above it, though the machine multiplies",
+   "suggests": "may check a rule on one row only",
+   "next": "try the rule on every row"
+  },
+  "stops-after-one-step": {
+   "looks": "multiplies and leaves out the part that is added",
+   "suggests": "may find the first step and stop there",
+   "next": "try it on a full row: is the number that comes out right?"
+  },
+  "one-off": {
+   "looks": "one more or one less than the right number",
+   "suggests": "may know the rule and slip in the sum",
+   "next": "say the sum again, slowly, from left to right"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-comes-out",
+   "can": "out",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "+",
+     "-"
+    ],
+    "by": [
+     2,
+     9
+    ],
+    "max": 40,
+    "ask": "out"
+   },
+   "items": 8
+  },
+  {
+   "id": "out-or-in",
+   "can": "in",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "+",
+     "-",
+     "×"
+    ],
+    "by": [
+     2,
+     6
+    ],
+    "max": 60,
+    "ask": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "two-steps",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "machine",
+   "params": {
+    "two": true,
+    "max": 60
+   },
+   "items": 8
+  },
+  {
+   "id": "you-are-the-machine",
+   "can": "machine",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "add or take away one number",
+      "multiply by one number",
+      "two steps: multiply, then add"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a table with two columns: in, out | child thinks of a secret rule: {kind}",
+   "ask": "say: I give you a number, you do your rule and tell me what comes out | start with numbers up to 10; if the rule takes away, with larger ones | write each pair in the table | you say aloud what you think and which number you want to try next, and why | then swap: you are the machine | ask: how sure are you? which number could show that your guess is wrong?",
+   "watch": [
+    {
+     "see": "tries a number on purpose to test a guess",
+     "means": "may know that a rule has to stand up to every row",
+     "next": "ask: try a large number, such as 100. What do you expect?"
+    },
+    {
+     "see": "names a rule after one pair",
+     "means": "fits so far",
+     "next": "ask: what else could it be? try one more number"
+    },
+    {
+     "see": "looks only at how the out numbers go up",
+     "means": "sees a pattern down the column",
+     "next": "ask for a number far away, such as 20"
+    },
+    {
+     "see": "makes a slip as the machine",
+     "means": "easy when it goes fast",
+     "next": "let child check each row before you go on"
+    },
+    {
+     "see": "changes the rule on the way",
+     "means": "more fun, but then nobody can find it",
+     "next": "say: a machine always does the same"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-row-is-not-enough",
+   "can": "one-row",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": 3,
+      "o": 12,
+      "i2": 5,
+      "o2": 20,
+      "ex": "add 9; times 4; times 3, then add 3; times 5, then take away 3",
+      "fit": "times 4"
+     },
+     {
+      "i": 2,
+      "o": 10,
+      "i2": 4,
+      "o2": 20,
+      "ex": "add 8; times 5; times 3, then add 4; times 6, then take away 2",
+      "fit": "times 5"
+     },
+     {
+      "i": 4,
+      "o": 9,
+      "i2": 6,
+      "o2": 11,
+      "ex": "add 5; times 2, then add 1; times 3, then take away 3",
+      "fit": "add 5"
+     },
+     {
+      "i": 2,
+      "o": 7,
+      "i2": 5,
+      "o2": 13,
+      "ex": "add 5; times 2, then add 3; times 3, then add 1",
+      "fit": "times 2, then add 3"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {i} → {o}",
+   "ask": "say: a machine turned {i} into {o} | ask: which rules could it have? find at least three | then: another row: {i2} → {o2} | ask: which of your rules are still possible? | answer: for the first row for example {ex} | with the second row: {fit}",
+   "watch": [
+    {
+     "see": "finds several rules, tests each on the second row",
+     "means": "may know that a rule must fit every row",
+     "next": "ask: make a third row that fits"
+    },
+    {
+     "see": "finds one rule, looks for no more",
+     "means": "may think that there is only one",
+     "next": "ask: could it also be done with times? with plus? in two steps?"
+    },
+    {
+     "see": "keeps a rule that fails on the second row",
+     "means": "may check the first row only",
+     "next": "put {i2} into the rule: what comes out?"
+    },
+    {
+     "see": "finds a rule that is not in the answer",
+     "means": "right for the first row if it turns {i} into {o} | it stays only if it also turns {i2} into {o2}",
+     "next": "ask: how did you find it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-start-and-so-much-more-each-time",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "hiring a bike costs $3 to start and $2 for each hour",
+      "o1": 5,
+      "o2": 7,
+      "o3": 9,
+      "o10": 23,
+      "T": 17,
+      "back": 7,
+      "wrong10": 50,
+      "u": "hours",
+      "rule": "times 2, then add 3"
+     },
+     {
+      "story": "a plant is 4 inches tall and grows 2 inches each week",
+      "o1": 6,
+      "o2": 8,
+      "o3": 10,
+      "o10": 24,
+      "T": 20,
+      "back": 8,
+      "wrong10": 60,
+      "u": "weeks",
+      "rule": "times 2, then add 4"
+     },
+     {
+      "story": "an empty box weighs 5 pounds, each book in it 3 pounds",
+      "o1": 8,
+      "o2": 11,
+      "o3": 14,
+      "o10": 35,
+      "T": 26,
+      "back": 7,
+      "wrong10": 80,
+      "u": "books",
+      "rule": "times 3, then add 5"
+     },
+     {
+      "story": "a pizza costs $8, and each topping $1 more",
+      "o1": 9,
+      "o2": 10,
+      "o3": 11,
+      "o10": 18,
+      "T": 14,
+      "back": 6,
+      "wrong10": 90,
+      "u": "toppings",
+      "rule": "add 8"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a story: {story}",
+   "ask": "say: make a table for 1, 2 and 3 {u} | ask: what about 10 {u}? what is the rule? | then backward: how many {u} for {T}? | answer: {o1}, {o2}, {o3}; for 10: {o10} | rule: {rule} | {T} means {back} {u}",
+   "watch": [
+    {
+     "see": "adds the start once, whatever the number of {u}",
+     "means": "may see both parts of the rule",
+     "next": "ask: what would the table say for 0 {u}?"
+    },
+    {
+     "see": "says {wrong10} for 10",
+     "means": "may take ten times the first answer, start and all",
+     "next": "ask: how often is the start counted? once or ten times?"
+    },
+    {
+     "see": "goes on step by step up to 10",
+     "means": "right | the rule saves work for large numbers",
+     "next": "ask: and for 100 {u}?"
+    },
+    {
+     "see": "is stuck on the way back",
+     "means": "undoing is harder",
+     "next": "ask: take the start away first; what is left for the {u}?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "going backward through two steps on the screen": "only in the card about a start and so much more",
+  "letters for numbers": "later topic",
+  "rows of numbers in one line": "patterns-and-sequences"
+ },
+ "sources": [
+  "https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/280/2023/08/02221827/ATME_McEldoonandRittle-JohnsonPME-NApaper_2010.pdf"
+ ]
+}

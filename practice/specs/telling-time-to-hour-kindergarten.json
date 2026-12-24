@@ -1,0 +1,351 @@
+{
+ "topic": "telling-time-to-hour-kindergarten",
+ "understand": {
+  "ring": "the numbers 1 to 12 stand in a ring, 12 at the top; after 12 it goes on with 1",
+  "short": "the short hand alone names the hour",
+  "day": "an hour on the clock belongs to something in the day",
+  "twice": "the short hand goes round twice in one day and night, so each hour comes two times"
+ },
+ "can": {
+  "ring": {
+   "claim": "produce",
+   "does": "puts the clock numbers in their places and mends a mix-up"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "reads the short hand and says the next hours, past twelve too"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "links hours on the clock to things that happened today"
+  },
+  "twice": {
+   "claim": "explain",
+   "does": "tells what happens at the same hour by day and by night"
+  },
+  "early": {
+   "claim": "explain",
+   "does": "compares two clocks and tells early from late"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "numbers-in-the-ring",
+   "can": "ring",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cards": "12 paper cards numbered 1 to 12",
+      "ready": "12 at the top, 6 at the bottom, 3 at the right, 9 at the left | the other cards mixed beside the circle",
+      "q": "where do the others go?",
+      "ans": "1 and 2 come after 12; 4 and 5 after 3; 7 and 8 after 6; 10 and 11 after 9",
+      "odd": "goes round the other way",
+      "oddm": "the order may be known, the direction not",
+      "oddn": "touch 12, then trace the way the hands go: to the right from the top"
+     },
+     {
+      "cards": "12 paper cards numbered 1 to 12",
+      "ready": "all 12 in place, but 4 and 5 have changed places",
+      "q": "two numbers have changed places; which? can you mend it?",
+      "ans": "4 and 5",
+      "odd": "finds nothing wrong",
+      "oddm": "may be looking at the ring as a whole",
+      "oddn": "start at 1, touch and say each one"
+     },
+     {
+      "cards": "12 paper cards numbered 1 to 12",
+      "ready": "all 12 in place, but 8 and 10 have changed places",
+      "q": "two numbers have changed places; which? can you mend it?",
+      "ans": "8 and 10",
+      "odd": "finds nothing wrong",
+      "oddm": "may be looking at the ring as a whole",
+      "oddn": "start at 1, touch and say each one"
+     },
+     {
+      "cards": "13 paper cards numbered 1 to 13",
+      "ready": "all in place, but 11 is missing: it lies beside the circle with a spare 13",
+      "q": "which of these two belongs in the empty place?",
+      "ans": "11; there is no 13 on this clock",
+      "odd": "chooses 13",
+      "oddm": "may take the biggest number",
+      "oddn": "say the numbers from 9 on: nine, ten, ..."
+     }
+    ]
+   },
+   "materials": "a big paper circle, about 20 inches or 50 cm across, or a ring drawn on taped sheets | {cards}, each as big as the hand of a child",
+   "setup": "sit side by side, so that 12 is at the top for child too | {ready}",
+   "ask": "ask: {q} | then start at 1 and say them round together | answer: {ans}",
+   "watch": [
+    {
+     "see": "goes round in counting order to find it",
+     "means": "may use the count to read the ring",
+     "next": "cover one number: which one is hiding?"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "is unsure about 10, 11 or 12",
+     "means": "numbers with two signs may be newer",
+     "next": "say those three together, pointing, then try again"
+    },
+    {
+     "see": "looks at a real clock to check",
+     "means": "a good way to be sure",
+     "next": "find 12 on the real clock: where is it always?"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things | floor: tape cards down if anyone walks on them"
+  },
+  {
+   "id": "short-hand-walks-on",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "9",
+      "list": "ten, eleven, twelve, one"
+     },
+     {
+      "h": "10",
+      "list": "eleven, twelve, one, two"
+     },
+     {
+      "h": "11",
+      "list": "twelve, one, two, three"
+     },
+     {
+      "h": "12",
+      "list": "one, two, three, four"
+     }
+    ]
+   },
+   "materials": "paper plate or paper circle with 1 to 12 | one short paper hand",
+   "setup": "short hand on {h} | no long hand today",
+   "ask": "ask: what hour does the short hand say? | then: walk it on to the next number and say the hour, and on, four times | adult keeps quiet | answer: {h} o'clock, then {list}",
+   "watch": [
+    {
+     "see": "says each hour as the hand moves, past twelve too",
+     "means": "may read the short hand and know how the ring goes on",
+     "next": "start at another hour with eyes on the clock only"
+    },
+    {
+     "see": "says thirteen after twelve",
+     "means": "right in counting | this clock starts again at one",
+     "next": "look at the ring: what stands next to 12?"
+    },
+    {
+     "see": "stops at twelve",
+     "means": "may think the clock is finished",
+     "next": "ask: does a real clock stop there? move the hand on"
+    },
+    {
+     "see": "reads another number",
+     "means": "the sign may be new, or the hand sits between two",
+     "next": "set the tip right on the number, say it together"
+    }
+   ],
+   "safety": "paper hand: not for a child who mouths things"
+  },
+  {
+   "id": "clocks-of-my-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "when": [
+      "breakfast, lunch and supper",
+      "getting up, going out and bath time",
+      "three times when something good happens"
+     ]
+    }
+   },
+   "materials": "three paper circles with 1 to 12 | crayon | a real clock with hands, or a clock app with hands",
+   "setup": "one day, at {when}: look at the real clock together | say the hour it is nearest to",
+   "ask": "each time child draws the short hand on a new circle, and a small picture of what is happening | adult writes nothing | at bedtime mix the three | ask: which came first today? what were we doing? what hour does the short hand say? | right order: how the day really went",
+   "watch": [
+    {
+     "see": "puts them in the order of the day, tells what happened",
+     "means": "may link the clock with the day",
+     "next": "show them to someone who was out: what was I doing at this hour?"
+    },
+    {
+     "see": "puts them by number, small to big",
+     "means": "a sensible idea | after 12 the clock starts at 1 again",
+     "next": "ask: which happened just after we got up?"
+    },
+    {
+     "see": "remembers the pictures, not the hours",
+     "means": "the day comes first, the clock later",
+     "next": "read one short hand together each time"
+    },
+    {
+     "see": "draws the hand between two numbers",
+     "means": "may have drawn just what the clock showed",
+     "next": "say: nearly ..., or a little after ..."
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | no climbing to reach a clock"
+  },
+  {
+   "id": "same-hour-twice",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "7",
+      "one": "in the morning",
+      "two": "in the evening"
+     },
+     {
+      "h": "8",
+      "one": "in the morning",
+      "two": "in the evening"
+     },
+     {
+      "h": "10",
+      "one": "in the morning",
+      "two": "at night"
+     },
+     {
+      "h": "3",
+      "one": "in the afternoon",
+      "two": "in the middle of the night"
+     }
+    ]
+   },
+   "materials": "paper plate or paper circle with 1 to 12 | a short and a long paper hand",
+   "setup": "clock set to {h} o'clock: short hand on {h}, long hand on 12",
+   "ask": "ask: what are we doing when it is {h} o'clock {one}? | then: and {h} o'clock {two}? | then: will the clock look different? | your own home decides what is right | the clock looks just the same both times",
+   "watch": [
+    {
+     "see": "tells two different things, says the clock looks the same",
+     "means": "may know that each hour comes twice",
+     "next": "ask: how could we tell which one it is? look outside, or ask someone"
+    },
+    {
+     "see": "tells one thing only",
+     "means": "may know the hour from one part of the day",
+     "next": "tell about the other one yourself: at that time you are ..."
+    },
+    {
+     "see": "thinks the clock must look different",
+     "means": "sensible: the two times feel so different",
+     "next": "set it again for the second time; what moved?"
+    },
+    {
+     "see": "talks about today and forgets the clock",
+     "means": "the day is worth telling",
+     "next": "listen, then hold up the clock again"
+    }
+   ],
+   "safety": "paper hands: not for a child who mouths things"
+  },
+  {
+   "id": "too-early-for-the-shop",
+   "can": "early",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "open": "9",
+      "now": "8",
+      "part": "morning",
+      "ans": "wait: 8 comes before 9; one more hour",
+      "then": "move clock two on until the customer can come in"
+     },
+     {
+      "open": "9",
+      "now": "11",
+      "part": "morning",
+      "ans": "come in: 9 o'clock has gone by",
+      "then": "move clock two back to a time when the customer would have to wait"
+     },
+     {
+      "open": "10",
+      "now": "8",
+      "part": "morning",
+      "ans": "wait: 8 comes before 10; two more hours",
+      "then": "move clock two on until the customer can come in"
+     },
+     {
+      "open": "2",
+      "now": "4",
+      "part": "afternoon",
+      "ans": "come in: 2 o'clock has gone by",
+      "then": "move clock two back to a time when the customer would have to wait"
+     },
+     {
+      "open": "3",
+      "now": "1",
+      "part": "afternoon",
+      "ans": "wait: 1 comes before 3; two more hours",
+      "then": "move clock two on until the customer can come in"
+     }
+    ]
+   },
+   "materials": "two paper clocks, each with 1 to 12 and a short and a long paper hand laid on top, no pins or fasteners | a few things to sell",
+   "setup": "clocks lie flat, side by side | clock one is the clock of the shop: it opens at {open} o'clock | clock two is the time now: {now} o'clock | long hands both on 12 | the shop is open until evening; it is {part}",
+   "ask": "adult is the customer, stands outside | ask: what should I do, come in or wait? how do you know from the clocks? | answer: {ans} | then ask child: {then}",
+   "watch": [
+    {
+     "see": "compares the two short hands, gives a reason",
+     "means": "may use the clock to tell early from late",
+     "next": "ask: how many hours do I have to wait, or how long have you been open?"
+    },
+    {
+     "see": "says they are the same, because the long hands match",
+     "means": "may be looking at the long hands",
+     "next": "cover both long hands, read the short ones"
+    },
+    {
+     "see": "lets the customer in, or not, without a look at the clocks",
+     "means": "playing shop is the fun part | one of two, so it may be a guess",
+     "next": "sell something, then ask what the clocks say"
+    },
+    {
+     "see": "goes by which number is bigger",
+     "means": "works here, since both are on the same side of 12",
+     "next": "walk the short hand from one hour to the other"
+    }
+   ],
+   "safety": "things to sell too big to swallow | paper hands: not for a child who mouths things | no pins or paper fasteners: small and sharp, choking risk"
+  }
+ ],
+ "left_out": {
+  "reading both hands, finding clocks, matching 4:00": "telling-time-to-hour",
+  "setting the clock, how the hands move together, picking a clock on the screen": "telling-time-to-hour-1st",
+  "half past": "telling-time-to-half-hour-1st",
+  "fixed times for meals, school or bed": "they differ from home to home"
+ }
+}

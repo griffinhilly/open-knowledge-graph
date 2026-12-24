@@ -1,0 +1,121 @@
+{
+ "title": "Counting by fives",
+ "intro": "Your child is learning to count by fives, where the number said is the total so far. A group that is not a full five is counted in ones.",
+ "errors": {
+  "counts-one-group": {
+   "means": "Your child may be stopping after the first group.",
+   "next": "Point to each group in turn and ask, \"Does this one count too?\""
+  },
+  "one-off": {
+   "means": "This may be a slip in counting.",
+   "next": "Go through it once more, slowly."
+  },
+  "adds-instead": {
+   "means": "Your child may be adding groups and dots.",
+   "next": "Count one group and write 5. Count the next and write 10."
+  },
+  "one-group-off": {
+   "means": "Your child may be losing track of the groups.",
+   "next": "Write the total after each group, then count the groups."
+  },
+  "counts-the-coins": {
+   "means": "Your child may be counting each coin as one cent.",
+   "next": "Ask, \"How much is this one coin worth? And these two together?\""
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may be going by size. The dime is smaller and worth more.",
+   "next": "Lay one of each side by side and say both values."
+  },
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones.",
+   "next": "Ask how much it is from each number to the next. Add that again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That is the rule. Now use it once.\""
+  },
+  "counts-the-groups": {
+   "means": "Your child gave the number of plates or rows, and may be counting the groups and not the dots.",
+   "next": "Touch one group and ask, \"How many dots are in here? How many in all of them?\""
+  }
+ },
+ "tasks": {
+  "dots-in-fives": {
+   "title": "Dots in fives",
+   "about": "This checks whether your child can find how many are in groups of five."
+  },
+  "a-row-of-nickels": {
+   "title": "A row of nickels",
+   "about": "This checks whether your child can count nickels by 5s."
+  },
+  "find-the-missing-number": {
+   "title": "Find the missing number",
+   "about": "This checks whether your child can go on by 5s, forward and back, from any number."
+  },
+  "some-fingers-are-hidden": {
+   "title": "Hidden fingers",
+   "materials": "Paper and pencil, and a slip of paper.",
+   "setup": "Trace or draw {n} open hands in a row, five fingers on each.",
+   "say": "Ask, \"How many fingers? Count by 5s.\" Then lay the slip over {k} of the fingers on the last hand. Ask, \"How many can you see now? What is the shortest way to find out?\" There are {T} fingers: {c}. Then {W}.",
+   "watch": [
+    {
+     "see": "Says {T}, then takes {k} away.",
+     "means": "Your child may be using the count by 5s as a tool.",
+     "next": "Cover the same number on a second hand too and ask, \"How many now?\""
+    },
+    {
+     "see": "Counts by 5s up to {less}, then goes on by ones.",
+     "means": "That is right, and another good way.",
+     "next": "Ask, \"Could you also start from {T}?\""
+    },
+    {
+     "see": "Still says {T}.",
+     "means": "Your child may be counting every hand as five, whatever can be seen.",
+     "next": "Look at the last hand alone and ask, \"How many fingers show?\""
+    },
+    {
+     "see": "Says {less}.",
+     "means": "Your child may be leaving out the whole hand.",
+     "next": "Ask, \"Are there fingers left to see on it?\""
+    },
+    {
+     "see": "Counts every finger by ones.",
+     "means": "That is right, and slow.",
+     "next": "Count one hand to see that it is five, then try by 5s."
+    }
+   ]
+  },
+  "same-pile-in-tens": {
+   "title": "Fives, then tens",
+   "materials": "{n} pencil marks or dots that can be ringed, paper and two colors of pencil.",
+   "setup": "Draw {n} dots in rows of five. Do not say how many.",
+   "say": "Your child rings the dots in fives and counts by 5s. Ask, \"If we ring them in tens, will the total be more, fewer or the same? More rings or fewer?\" Ring tens in the other color and count by 10s. Ask, \"Why?\" It is {n} both times: {f} rings of five, {c}, and {t} rings of ten, {d}.",
+   "watch": [
+    {
+     "see": "Says same total, half as many rings, since two fives make a ten.",
+     "means": "Your child may see how the two counts fit together.",
+     "next": "Ask, \"Which count did not say 5, 15 or 25? Why?\""
+    },
+    {
+     "see": "Expects more, because ten is more than five.",
+     "means": "Your child may be mixing up the size of a ring and the number of dots.",
+     "next": "Ask, \"Did we draw any new dots?\""
+    },
+    {
+     "see": "Gives the number of rings as the total.",
+     "means": "Your child may be counting rings, not dots.",
+     "next": "Touch one ring and ask, \"How many dots are in here?\""
+    },
+    {
+     "see": "Rings a wrong number of dots.",
+     "means": "That slip spoils both counts.",
+     "next": "Count the dots in each ring once more."
+    }
+   ]
+  }
+ }
+}

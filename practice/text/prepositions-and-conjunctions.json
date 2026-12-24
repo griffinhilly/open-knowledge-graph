@@ -1,0 +1,158 @@
+{
+ "title": "Prepositions and conjunctions",
+ "intro": "Your child is learning that a preposition ties a noun phrase to the rest of a sentence, and a conjunction joins words or parts. These small words tell how two things belong together.",
+ "errors": {
+  "one-word-one-label": {
+   "means": "Your child may be going by the word alone.",
+   "next": "Ask, \"What comes after it: a thing, or somebody who does something?\""
+  },
+  "long-group-taken-for-a-verb-part": {
+   "means": "Your child may be going by the length.",
+   "next": "Ask, \"Which word there tells what somebody does?\""
+  },
+  "turns-the-time-around": {
+   "means": "The order of the words and the order of events can differ.",
+   "next": "Draw two boxes and ask, \"What happened first?\""
+  },
+  "turns-the-reason-around": {
+   "means": "Your child may be joining the two in the order heard.",
+   "next": "Ask, \"Which one made the other happen?\""
+  },
+  "reason-for-surprise": {
+   "means": "Your child may join any two things with because.",
+   "next": "Ask, \"Did the first thing make the second one happen?\""
+  },
+  "another-link": {
+   "means": "Your child may not feel yet what the small word adds.",
+   "next": "Say both sentences and ask what changed."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask what the word does there."
+  }
+ },
+ "tasks": {
+  "what-follows": {
+   "title": "What follows?",
+   "about": "This checks whether your child can tell a preposition from a conjunction by what follows."
+  },
+  "which-says-the-same": {
+   "title": "Which says the same?",
+   "about": "This checks whether your child can find the sentence that says the same as two short ones."
+  },
+  "one-pair-many-stories": {
+   "title": "One pair, many stories",
+   "materials": "Paper, a pencil and five slips.",
+   "setup": "Write these words on the slips, one on each: {words}.",
+   "say": "Say these two sentences: \"{a}\" and \"{b}\" Say, \"Draw a slip and join the two with that word, in either order.\" After each one ask, \"What happened first? Did one make the other happen?\" For example: {ex}. Then say, \"Keep the three stories that make sense, and draw one.\"",
+   "watch": [
+    {
+     "see": "Tells how the story changes.",
+     "means": "Your child may feel what the small word does.",
+     "next": "Ask, \"Which word tells the reason?\""
+    },
+    {
+     "see": "Joins them, and one makes no sense.",
+     "means": "Finding that out is part of the task.",
+     "next": "Ask, \"What must happen for it to make sense?\""
+    },
+    {
+     "see": "Uses and for all of them.",
+     "means": "And joins without telling how.",
+     "next": "Ask, \"Did one of them make the other happen?\""
+    },
+    {
+     "see": "Mixes up the order with before and after.",
+     "means": "The words can stand one way and the events another.",
+     "next": "Draw two boxes and number them."
+    }
+   ],
+   "values": {
+    "The baby woke up because the dog barked; The dog barked after the baby woke up": "\"The baby woke up because the dog barked\" and \"The dog barked after the baby woke up\"",
+    "Everyone danced until the music stopped; The music stopped, although everyone danced": "\"Everyone danced until the music stopped\" and \"The music stopped, although everyone danced\"",
+    "Grandpa laughed because the cake fell; The cake fell while Grandpa laughed": "\"Grandpa laughed because the cake fell\" and \"The cake fell while Grandpa laughed\""
+   }
+  },
+  "is-that-rule-true": {
+   "title": "Is that rule true?",
+   "materials": "A story book or a newspaper.",
+   "setup": "You will test a rule that somebody told you.",
+   "say": "Say, \"Somebody told me: {rule}. Here is a sentence: {line}\" Ask, \"Is the sentence a mistake?\" Then say it in a way that keeps the rule: \"{other}\" Ask, \"Which one would you say to a friend?\" Have your child look for another such sentence in print. The honest answer: {ans}.",
+   "watch": [
+    {
+     "see": "Finds one in a book.",
+     "means": "Your child may see that a rule can be tested.",
+     "next": "Ask, \"Why did the writer do that?\""
+    },
+    {
+     "see": "Says a teacher does not allow it.",
+     "means": "Some do not, for good practice. Your child can do as they ask in that class.",
+     "next": "Ask, \"What does the rule help young writers with?\""
+    },
+    {
+     "see": "Likes the longer way better.",
+     "means": "It can sound more formal, and that has its place.",
+     "next": "Ask, \"For what kind of text?\""
+    },
+    {
+     "see": "Says anything goes.",
+     "means": "That is nearly so, but the reader must still follow.",
+     "next": "Ask, \"When would it be hard to follow?\""
+    }
+   ]
+  },
+  "draw-what-i-tell": {
+   "title": "Draw what I tell",
+   "materials": "Two sheets of paper and pencils.",
+   "setup": "Sit so that neither of you sees the other's paper. Your child draws {scene}, simple and with four things in it.",
+   "say": "Say, \"Tell me where each thing is, and I will draw it.\" Then lay the two drawings side by side. Ask, \"Which small word would have helped?\" Words that help: {words}. Then trade places.",
+   "watch": [
+    {
+     "see": "Uses a different small word for each place.",
+     "means": "Your child may know how exact these words are.",
+     "next": "Ask for a picture with seven things."
+    },
+    {
+     "see": "Says \"there\" or \"like that\".",
+     "means": "Hands and eyes are doing the work.",
+     "next": "Say, \"I cannot see it. There is where?\""
+    },
+    {
+     "see": "Uses another small word than you would, such as in line or on line.",
+     "means": "People in different places say it differently.",
+     "next": "Say so. Neither is a mistake."
+    },
+    {
+     "see": "Turns left and right around.",
+     "means": "Whose left is a fair question.",
+     "next": "Agree on the left side of the paper."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What job does the word in capitals do here? Tap one. Then tap the check mark.",
+  "job.p": "A noun phrase follows it, with no verb of its own.",
+  "job.c": "Somebody or something does or is something in the part that follows.",
+  "same.so": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.so.why": "So leads from the reason to what came of it.",
+  "same.although": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.although.why": "Although goes with something that surprises.",
+  "same.after": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.after.why": "After stands with the thing that came first.",
+  "same.before": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.before.why": "The end of the film came later, and before stands with the later thing.",
+  "same.or": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.or.why": "Or gives a choice.",
+  "same.if": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.if.why": "If tells on what it depends. Nobody knows yet.",
+  "same.while": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.while.why": "While tells that two things go on at the same time.",
+  "same.until": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.until.why": "Until tells when something stops.",
+  "same.but": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.but.why": "But goes with something that surprises.",
+  "same.because": "Which one says the same? Tap one. Then tap the check mark.",
+  "same.because.why": "Because stands with the reason."
+ }
+}

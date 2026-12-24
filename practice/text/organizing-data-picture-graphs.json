@@ -1,0 +1,188 @@
+{
+ "title": "Making picture graphs",
+ "intro": "Your child is learning to make a graph from something collected, so that every answer gives one picture, none left out and none twice. Each row needs a name, and the pictures need the same start line and size.",
+ "errors": {},
+ "tasks": {
+  "tidy-the-page": {
+   "title": "Tidy the page",
+   "materials": "Two sheets of paper and a crayon.",
+   "setup": "On sheet one, draw {g}, mixed up all over the page. On sheet two, draw three rows of six boxes, all starting at the same line.",
+   "say": "\"This page is a muddle. Can you make a graph of it?\" Your child gives each row a name picture and draws one picture in each box. Then ask, \"How can we be sure that none is missing and none is there twice?\" The answer: {g}, {t} altogether.",
+   "watch": [
+    {
+     "see": "Crosses off each one on sheet one as it is drawn.",
+     "means": "Your child may see that keeping track is part of the job.",
+     "next": "Ask, \"Which page would you rather use to answer how many? Why?\""
+    },
+    {
+     "see": "Counts one kind first, then draws that many.",
+     "means": "That is a good way too.",
+     "next": "Count the whole graph and ask, \"Does it make {t}?\""
+    },
+    {
+     "see": "Leaves one out or draws one twice.",
+     "means": "That is easy with a muddle.",
+     "next": "Go through it again and cross off each one."
+    },
+    {
+     "see": "Draws the pictures with great care and stops after a few.",
+     "means": "The drawing may matter more.",
+     "next": "A dot in the box will do. The name picture tells what it is."
+    },
+    {
+     "see": "Does not know how to begin.",
+     "means": "Three kinds at once can be a lot.",
+     "next": "Do only one kind first and find them all."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "from-marks-to-pictures": {
+   "title": "Marks into pictures",
+   "materials": "Two sheets of paper and a crayon.",
+   "setup": "On sheet one, draw a tally chart with a name picture for each row. {chart}. Say, \"People chose one of these: {names}. Nobody chose the {z}.\" On sheet two, draw three rows of eight empty boxes, all starting at the same line.",
+   "say": "\"Make a picture graph from these marks, one picture for each person. A dot or a circle will do.\" Then ask, \"What did you do with the {z}? Why?\" The answer: {ans}. The row for the {z} has its name and no pictures.",
+   "watch": [
+    {
+     "see": "Draws one picture for each mark, and the empty row has its name.",
+     "means": "Your child may see that nobody is an answer too.",
+     "next": "Ask, \"How could someone tell from your graph that the {z} were offered?\""
+    },
+    {
+     "see": "Draws {bw} pictures for the {big}.",
+     "means": "Your child may be taking the bundle for one.",
+     "next": "Touch the five lines of the bundle and draw one for each."
+    },
+    {
+     "see": "Leaves the {z} out.",
+     "means": "There is nothing to draw, so it seems not to matter.",
+     "next": "Say, \"Someone will ask if people could choose it. What does the graph tell them?\""
+    },
+    {
+     "see": "Draws a picture in the empty row.",
+     "means": "An empty row may look unfinished.",
+     "next": "Ask, \"Who chose that one?\""
+    },
+    {
+     "see": "Draws one picture too few or too many.",
+     "means": "Your child may be losing count while drawing.",
+     "next": "Tick each mark as its picture is drawn."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "apples: one bundle and 2 single lines; pears: 4 single lines; plums: no lines": "Apples: one bundle and 2 single lines; pears: 4 single lines; plums: no lines",
+    "cats: 3 single lines; dogs: one bundle and 1 single line; fish: no lines": "Cats: 3 single lines; dogs: one bundle and 1 single line; fish: no lines",
+    "swings: no lines; slide: one bundle and 3 single lines; sandbox: 2 single lines": "Swings: no lines; slide: one bundle and 3 single lines; sandbox: 2 single lines"
+   }
+  },
+  "my-friend-read-it-wrong": {
+   "title": "My friend read wrong",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw a graph about cats and dogs with two rows: {bad}.",
+   "say": "\"My friend looked at this and said: {said}.\" Ask, \"What made it hard for my friend? How should we draw it?\" Your child mends it or draws a new one. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Finds what is wrong and draws it better.",
+     "means": "Your child may know what makes a graph fair to read.",
+     "next": "Let your child draw one with a slip in it for you."
+    },
+    {
+     "see": "Says the friend should count.",
+     "means": "Counting helps. With names missing it is not enough.",
+     "next": "Ask, \"Could we draw it so that nobody gets it wrong?\""
+    },
+    {
+     "see": "Adds or takes away dots to make it look right.",
+     "means": "That changes what people said.",
+     "next": "Say, \"These dots are real answers. What else could we change?\""
+    },
+    {
+     "see": "Sees nothing wrong.",
+     "means": "Your child may know what was meant already.",
+     "next": "{help}"
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "top row 6 dots, bottom row 5 dots, same start line, and nothing that tells which row is which": "6 dots in the top row and 5 in the bottom row, from the same start line, with nothing that tells which row is which",
+    "a cat at the start of the top row, 6 dots; a dog at the start of the bottom row, 5 dots, but starting three dots farther along, so that it sticks out": "a cat at the start of the top row with 6 dots, and a dog at the start of the bottom row with 5 dots that start three dots farther along, so that the row sticks out",
+    "a cat at the start of the top row, 6 small dots; a dog at the start of the bottom row, 5 dots twice as big, so that this row is longer": "a cat at the start of the top row with 6 small dots, and a dog at the start of the bottom row with 5 dots twice as big, so that this row is longer",
+    "boxes all the same size; a cat at the start of the top row, 6 dots, two of them squeezed into each box; a dog at the start of the bottom row, 5 dots, one in each box": "boxes all the same size, a cat at the start of the top row with 6 dots, two of them squeezed into each box, and a dog at the start of the bottom row with 5 dots, one in each box",
+    "there are more dogs, that row goes farther": "There are more dogs, that row goes farther",
+    "there are more dogs, that row is longer": "There are more dogs, that row is longer",
+    "both rows have to start at the same line; there are more cats, 6 against 5": "both rows have to start at the same line. There are more cats, 6 against 5",
+    "all dots the same size; there are more cats, 6 against 5": "all dots the same size. There are more cats, 6 against 5",
+    "the same number of dots in each full box, and one is easiest; there are more cats, 6 against 5": "the same number of dots in each full box, and one is easiest. There are more cats, 6 against 5",
+    "point to one row: is this the cats or the dogs? how could my friend know?": "Point to one row and ask, \"Is this the cats or the dogs? How could my friend know?\"",
+    "put a finger on the first dot of each row: do they start together?": "Put a finger on the first dot of each row and ask, \"Do they start together?\"",
+    "count both rows: which has more? what makes the other one longer?": "Count both rows and ask, \"Which has more? What makes the other one longer?\"",
+    "look at one box in each row: how many dots live there?": "Look at one box in each row and ask, \"How many dots live there?\"",
+    "each row needs a name at the start, in pictures or words; asking which row is which is a very good answer: tell child then, top row cats, bottom row dogs": "each row needs a name at the start, in pictures or words. Asking which row is which is a very good answer. Tell your child then that the top row is cats and the bottom row is dogs"
+   }
+  },
+  "late-answers": {
+   "title": "Late answers",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw a graph with two rows of eight boxes from the same start line: apples {m} and pears {n}. Put a small picture at the start of each row, away from the line, as its name.",
+   "say": "\"{g} pears. Before we draw it, which row will have more then, or will they be the same?\" Your child says first, then draws the new pictures. Ask, \"What would have to happen to change that?\" The answer: {ans}. One idea for changing it: {need}.",
+   "watch": [
+    {
+     "see": "Tells what will happen, then checks by drawing.",
+     "means": "Your child may see a graph as something that can change.",
+     "next": "Let your child decide who comes next and what they choose."
+    },
+    {
+     "see": "Says pears only because more are coming.",
+     "means": "That is right for some numbers but not all. More coming is not always enough.",
+     "next": "Draw them one at a time and ask, \"Who has more now? And now?\""
+    },
+    {
+     "see": "Draws first, then answers.",
+     "means": "That is a sure way.",
+     "next": "Next time ask for a guess first. It may be wrong."
+    },
+    {
+     "see": "Puts the new pictures in both rows, or in the wrong one.",
+     "means": "Your child may miss which one was chosen.",
+     "next": "Say it again: \"These people want pears.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "draw-what-i-say": {
+   "title": "Draw what I say",
+   "materials": "Two sheets of paper and two crayons.",
+   "setup": "First draw a graph with three rows and give it to your child: {g}. Then take an empty sheet and sit back to back with your child, or in the next room with the door open.",
+   "say": "\"Tell me how to draw your graph. I cannot see it.\" Draw exactly what is said and guess nothing. If no number is said, draw one. Then lay the two sheets side by side and ask, \"What is the same? What did I need to know?\"",
+   "watch": [
+    {
+     "see": "Tells what each row is and how many.",
+     "means": "Your child may know what a graph is made of.",
+     "next": "Swap: your child draws and you tell."
+    },
+    {
+     "see": "Tells the kinds but no numbers.",
+     "means": "Your child may forget that the listener cannot see.",
+     "next": "Look at both sheets and ask, \"What is missing on mine?\""
+    },
+    {
+     "see": "Tells only the numbers.",
+     "means": "Your child may think the pictures are plain to all.",
+     "next": "Ask, \"{w} of what?\""
+    },
+    {
+     "see": "Wants to show it.",
+     "means": "Showing is quicker, that is true.",
+     "next": "Say, \"Pretend we are on the phone.\""
+    },
+    {
+     "see": "Gives the same numbers with the rows in another order.",
+     "means": "The order of the rows does not change what the graph says.",
+     "next": "Ask, \"Does your graph tell the same as mine?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -21,24 +21,35 @@ status: draft
 # Asking Questions While Reading
 
 ## Core Idea
-Strong readers ask questions before, during, and after reading. Before you start, you might ask: What will this book be about? During reading, you wonder: Why did the character do that? What does this word mean? After reading, you ask: What was the author trying to say? Asking questions keeps you thinking deeply about what you read instead of just moving your eyes across the words.
+Strong readers ask questions before, during, and after reading. Before you start, you might ask: What will this book be about? During reading, you wonder: Why did the character do that? What does this word mean? After reading, you ask: What was the author trying to say? A question gives you something to look for. It also shows you a place you did not understand, so you can read that place again. Questions help most when you go back to them.
 
 ## How It's Best Learned
-Keep a sticky note or bookmark nearby while reading. Jot down questions as they pop up. After finishing a chapter or the whole book, go back to your questions and see which ones the story answered and which ones are still open. Discuss your unanswered questions with someone else who has read the same book.
+Keep paper beside the book.
+
+1. Before you read, look at the title and ask what you want to know.
+2. Stop at a few places, such as the end of a page or a chapter, and write one question. Begin with who, what and where. Then try why and how.
+3. Read on and look for the answer.
+4. At the end, mark each question: the words say it, I can work it out from clues, or the text does not tell.
+5. Show your proof. Put a finger on the words, or name the clues.
+6. Talk about the open ones with somebody.
+
+For a text about real things, ask how they know, and look it up in a second place. If you look online, have an adult sit beside you, and type no names or addresses.
+
+If no question comes, start with "I wonder why ..." or read on. You need not stop on every page. If you are lost, ask who "he" is and what happened just before. Then go back and read that part again.
 
 ## Common Misconceptions
-- Thinking that having questions means you do not understand the book; questioning is a sign of deep understanding, not confusion.
+- Thinking a question shows you are a bad reader. Some questions come from wonder and some because you are lost, and good readers notice both. When you are lost, go back and read the part again.
 - Believing you should already know all the answers before asking; questions are tools for discovery, not tests.
 - Assuming only teachers ask questions about books; every reader benefits from asking their own questions.
 
 ## Questions
 
 ```yaml
-- question: "What is one benefit of asking questions while reading?"
+- question: "You read a page and ask yourself, who is he? You do not know. What does your question tell you?"
   type: multiple-choice
-  options: ['It helps you read faster', 'It keeps you thinking deeply about what you read', "It means you don't understand the book", 'It wastes time']
-  answer: 1
-  explanation: "Asking questions keeps your mind engaged and helps you understand the story better."
+  options: ["The book is badly written", "I should stop reading this book", "I missed something, so I look back", "The question was a silly one"]
+  answer: 2
+  explanation: "A question can show the place where you got lost, so go back and look for the name. Sometimes the writer keeps it a secret, and then you read on to find out."
 
 - question: "Good readers know all the answers to their questions before reading a book."
   type: true-false
@@ -47,7 +58,7 @@ Keep a sticky note or bookmark nearby while reading. Jot down questions as they 
 
 - question: "When should you ask questions about a story?"
   type: multiple-choice
-  options: ['Only after you finish the whole book', 'Before, during, and after reading', 'Only during reading', 'Questions stop learning']
+  options: ['Only after you finish the whole book', 'Before, during, and after reading', 'Only during reading', 'Only when a teacher tells you to']
   answer: 1
   explanation: "Strong readers ask questions at all stages: before (predictions), during (understanding), and after (reflection)."
 
@@ -65,10 +76,10 @@ Keep a sticky note or bookmark nearby while reading. Jot down questions as they 
 
 ## Explainer
 
-**Questioning** is a superpower that strong readers use to stay engaged with stories. Before you even open a book, ask yourself: What might this story be about? What do I already know about the topic? During reading, pause and wonder: Why did that character do that? What will happen next? After reading, think: What was the author trying to teach me? These questions turn you from a passive reader into an **active reader** who thinks deeply.
+**Questioning** gives you something to look for as you read. Before you even open a book, ask yourself: What might this story be about? What do I already know about the topic? During reading, pause and wonder: Why did that character do that? What will happen next? After reading, think: What was the author trying to teach me? These questions turn you from a passive reader into an **active reader** who thinks deeply.
 
-You might worry that having questions means you don't understand the book—but the opposite is true. **Questioning is a sign of deep understanding**, not confusion. Great readers are curious people who want to dig deeper into stories. Keep a sticky note or bookmark handy while reading, and jot down your questions as they pop up. Some questions the story will answer. Others might stay mysterious, and that is okay—sometimes the mystery is the fun part!
+Having questions does not make you a bad reader. Some questions come from wonder: why did she hide the letter? Others come because you are lost: who is he? That is useful to notice, so go back and read again. Keep a sticky note or bookmark handy while reading, and jot down your questions as they pop up. Some questions the story will answer. Others might stay mysterious, and that is okay—sometimes the mystery is the fun part!
 
-After you finish a chapter or the whole book, go back to your questions. Did the story answer them? Are there new questions now? Talk with someone else who has read the book and compare your questions. You might discover that they wondered about different things, and that conversation will help you both understand the story even better.
+After you finish a chapter or the whole book, go back to your questions. Did the story answer them? Do you have new ones? Talk with someone who has read the book and compare. They may have wondered about other things. Talking about it can help you both understand the story better.
 
-Remember, **every reader asks questions**—your teacher, your librarian, your parents. Asking questions is not something only smart kids do; it is something all readers do to think more deeply and enjoy books more. Start small: ask one question per chapter or page, and soon questioning will become as natural as turning the pages.
+Remember, **every reader asks questions**—your teacher, your librarian and the grown-ups at home. Anybody can ask questions. Start small, with one question for a chapter. Too many stops can spoil a story, so if you are deep in it, read on and ask afterwards.

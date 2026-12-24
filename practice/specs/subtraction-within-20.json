@@ -1,0 +1,392 @@
+{
+ "topic": "subtraction-within-20",
+ "understand": {
+  "left": "minus can mean: how many are left",
+  "gap": "minus can also mean: how many more, or how many are missing",
+  "undo": "the part that is left and the part that went make the whole again",
+  "ways": "taking away with blocks, counting back, counting up, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "any": {
+   "claim": "produce",
+   "does": "finds what is left in its own way and tells how"
+  },
+  "more": {
+   "claim": "explain",
+   "does": "finds how many more one row has than another"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "makes a story that fits two numbers"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step back, or lost one count",
+   "next": "child stands a toy on the number: the first step is the next number down"
+  },
+  "other-way-round": {
+   "looks": "picks the two numbers added together",
+   "suggests": "may have mixed up minus and plus",
+   "next": "act it out: some go away; can there be more than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the numbers already in the problem",
+   "suggests": "may have kept one number in mind and not finished, or be guessing",
+   "next": "act it out with blocks: these went away; how many are still here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "some-go-home",
+   "can": "any",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "soft toys at a party",
+      "cars in a garage",
+      "children on a bus"
+     ]
+    },
+    "rows": [
+     {
+      "n": 13,
+      "k": 4,
+      "r": 9,
+      "off": 10
+     },
+     {
+      "n": 12,
+      "k": 5,
+      "r": 7,
+      "off": 8
+     },
+     {
+      "n": 15,
+      "k": 7,
+      "r": 8,
+      "off": 9
+     },
+     {
+      "n": 17,
+      "k": 4,
+      "r": 13,
+      "off": 14
+     },
+     {
+      "n": 14,
+      "k": 3,
+      "r": 11,
+      "off": 12
+     },
+     {
+      "n": 18,
+      "k": 6,
+      "r": 12,
+      "off": 13
+     }
+    ]
+   },
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards | paper and pencil",
+   "setup": "the blocks stand for {who}; child counts all {n}",
+   "ask": "say: there are {n} {who}, and {k} leave | ask: how many are still there? take blocks, fingers, paper or just your head | then: how did you work it out? | answer: {r}",
+   "watch": [
+    {
+     "see": "takes {k} away, counts the rest",
+     "means": "right | a sure way",
+     "next": "ask: how could you check it? put them back"
+    },
+    {
+     "see": "counts back, counts up, or uses a sum it knows, gets {r}",
+     "means": "right | works with the numbers",
+     "next": "ask child to show it to you with the blocks"
+    },
+    {
+     "see": "says {off}",
+     "means": "may have counted {n} as the first one to go",
+     "next": "count back together: the first one goes, so now it is one less than {n}"
+    },
+    {
+     "see": "says {k}",
+     "means": "may tell how many went",
+     "next": "ask: who is still there?"
+    },
+    {
+     "see": "takes a long time",
+     "means": "may be working it out",
+     "next": "no clock and no hurry; thinking time is not a mistake"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil: sitting down"
+  },
+  {
+   "id": "who-has-no-partner",
+   "can": "more",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 13,
+      "k": 8,
+      "r": 5,
+      "add": 21
+     },
+     {
+      "n": 12,
+      "k": 8,
+      "r": 4,
+      "add": 20
+     },
+     {
+      "n": 11,
+      "k": 4,
+      "r": 7,
+      "add": 15
+     },
+     {
+      "n": 14,
+      "k": 8,
+      "r": 6,
+      "add": 22
+     },
+     {
+      "n": 15,
+      "k": 12,
+      "r": 3,
+      "add": 27
+     }
+    ]
+   },
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards | {k} pieces of paper, each big enough for one block",
+   "setup": "blocks in one row, papers in another, not side by side | child counts both rows: {n} and {k}",
+   "ask": "say: every block wants a paper to sit on | ask before moving anything: how many blocks will get none? | then: how did you work it out? | put one block on each paper and see | then: so how many more blocks than papers are there? | answer: {r}, both times",
+   "watch": [
+    {
+     "see": "works out {r} before matching",
+     "means": "may see the gap between two numbers",
+     "next": "ask: how many more papers do we need?"
+    },
+    {
+     "see": "matches them, then counts the ones without",
+     "means": "right | the surest way to compare",
+     "next": "ask: and if there were one more paper?"
+    },
+    {
+     "see": "says {n} for: how many more",
+     "means": "may hear: how many are there",
+     "next": "ask again: how many got no paper?"
+    },
+    {
+     "see": "says {add}",
+     "means": "may add the two numbers",
+     "next": "put a block on each paper, look only at the ones without"
+    },
+    {
+     "see": "says: there are more blocks",
+     "means": "true | tells who, not how many",
+     "next": "ask: how many more?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "make-up-a-story-for-it",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 13,
+      "k": 9,
+      "r": 4,
+      "kind": "in which some go away",
+      "need": "13 large blocks",
+      "open": "there were 13 birds on a roof, and then"
+     },
+     {
+      "n": 13,
+      "k": 9,
+      "r": 4,
+      "kind": "in which one has more than the other",
+      "need": "13 large blocks for one, 9 spoons or pieces of paper for the other",
+      "open": "one child has 13 shells, and another child has 9"
+     },
+     {
+      "n": 13,
+      "k": 9,
+      "r": 4,
+      "kind": "in which some are still missing",
+      "need": "13 large blocks",
+      "open": "13 children want to ride on the bus, and 9 are there already"
+     },
+     {
+      "n": 12,
+      "k": 9,
+      "r": 3,
+      "kind": "in which some go away",
+      "need": "12 large blocks",
+      "open": "there were 12 birds on a roof, and then"
+     },
+     {
+      "n": 12,
+      "k": 9,
+      "r": 3,
+      "kind": "in which one has more than the other",
+      "need": "12 large blocks for one, 9 spoons or pieces of paper for the other",
+      "open": "one child has 12 shells, and another child has 9"
+     },
+     {
+      "n": 12,
+      "k": 9,
+      "r": 3,
+      "kind": "in which some are still missing",
+      "need": "12 large blocks",
+      "open": "12 children want to ride on the bus, and 9 are there already"
+     },
+     {
+      "n": 14,
+      "k": 6,
+      "r": 8,
+      "kind": "in which some go away",
+      "need": "14 large blocks",
+      "open": "there were 14 birds on a roof, and then"
+     },
+     {
+      "n": 14,
+      "k": 6,
+      "r": 8,
+      "kind": "in which one has more than the other",
+      "need": "14 large blocks for one, 6 spoons or pieces of paper for the other",
+      "open": "one child has 14 shells, and another child has 6"
+     },
+     {
+      "n": 14,
+      "k": 6,
+      "r": 8,
+      "kind": "in which some are still missing",
+      "need": "14 large blocks",
+      "open": "14 children want to ride on the bus, and 6 are there already"
+     },
+     {
+      "n": 11,
+      "k": 6,
+      "r": 5,
+      "kind": "in which some go away",
+      "need": "11 large blocks",
+      "open": "there were 11 birds on a roof, and then"
+     },
+     {
+      "n": 11,
+      "k": 6,
+      "r": 5,
+      "kind": "in which one has more than the other",
+      "need": "11 large blocks for one, 6 spoons or pieces of paper for the other",
+      "open": "one child has 11 shells, and another child has 6"
+     },
+     {
+      "n": 11,
+      "k": 6,
+      "r": 5,
+      "kind": "in which some are still missing",
+      "need": "11 large blocks",
+      "open": "11 children want to ride on the bus, and 6 are there already"
+     },
+     {
+      "n": 15,
+      "k": 9,
+      "r": 6,
+      "kind": "in which some go away",
+      "need": "15 large blocks",
+      "open": "there were 15 birds on a roof, and then"
+     },
+     {
+      "n": 15,
+      "k": 9,
+      "r": 6,
+      "kind": "in which one has more than the other",
+      "need": "15 large blocks for one, 9 spoons or pieces of paper for the other",
+      "open": "one child has 15 shells, and another child has 9"
+     },
+     {
+      "n": 15,
+      "k": 9,
+      "r": 6,
+      "kind": "in which some are still missing",
+      "need": "15 large blocks",
+      "open": "15 children want to ride on the bus, and 9 are there already"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "write or say: {n} − {k} | say one of your own first, {kind}, with 5 and 2",
+   "ask": "ask: can you tell me a story for {n} and {k}, {kind}? | act out with the blocks just what child says | ask: what is the question in your story? what is the answer? | answer: {r}; every story that uses {n} and {k} and comes to {r} fits",
+   "watch": [
+    {
+     "see": "tells a story that fits, asks its question",
+     "means": "may know what minus is for",
+     "next": "ask for the same numbers in another kind of story"
+    },
+    {
+     "see": "tells a story, leaves out the question",
+     "means": "the story is there",
+     "next": "ask: what could we want to know now?"
+    },
+    {
+     "see": "tells a story in which more come, up to {n}",
+     "means": "fits too, if it starts with {k}",
+     "next": "ask: how many came?"
+    },
+    {
+     "see": "tells a story in which {k} come to the {n}",
+     "means": "a plus story",
+     "next": "act it out: are there more now, or fewer? what should happen instead?"
+    },
+    {
+     "see": "finds no story",
+     "means": "making one up is hard",
+     "next": "you start: {open}; child goes on"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "take-away-to-twenty",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "take"
+    ],
+    "max": 20,
+    "min": 11
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "counting back by itself": "subtraction-strategies-counting-back",
+  "stopping at ten, using a known sum": "mental-math-strategies-subtraction-1st; the two pages overlap and could be one",
+  "finding a hidden part on the screen": "addition-within-20",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "title": "How much contrast, and where",
+ "intro": "Your child is learning that contrast has an amount, and that strong contrast in one place with quiet around it helps people find that place.",
+ "errors": {
+  "adds-more-noise": {
+   "means": "Your child may think that more is always clearer.",
+   "next": "Ask, \"What could become quieter instead?\""
+  },
+  "goes-by-color-names": {
+   "means": "Your child may not be looking at light and dark.",
+   "next": "Say, \"Nearly shut your eyes. Which one is darker?\""
+  },
+  "turns-weak-and-strong": {
+   "means": "Your child may not have compared both.",
+   "next": "Write one word both ways and walk to the door."
+  },
+  "thinks-it-is-a-must": {
+   "means": "Your child may have learned contrast as a law.",
+   "next": "Ask, \"What is this picture for?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way round.",
+   "next": "Ask, \"Which one is at the very start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may know the two ends and not yet the middle.",
+   "next": "Ask, \"Which two are hardest to tell apart? What is different about them?\""
+  }
+ },
+ "tasks": {
+  "from-whisper-to-shout": {
+   "title": "From whisper to shout",
+   "about": "Your child puts contrasts in order from the weakest to the strongest."
+  },
+  "what-would-you-change": {
+   "title": "What would you change?",
+   "about": "Your child finds the change that lets the important thing be seen."
+  },
+  "read-it-from-the-door": {
+   "title": "Read it from the door",
+   "materials": "You need two sheets, markers or colored paper and glue, and a measuring tape or your own steps.",
+   "setup": "Your child writes one short word twice, in one size and thickness, once {a} and once {b}.",
+   "say": "Say, \"Bet first. Which one can be read from farther away?\" Somebody who does not know the word stands at the far end of the room and comes closer, step by step, until it can be read. Write down for each how many steps away that was. The usual result is that {usual}. Ask, \"What differs: the color name, or how light and dark they are?\" Then say, \"Make the weaker one better by changing one color only.\"",
+   "watch": [
+    {
+     "see": "Changes light or dark, not only the color.",
+     "means": "Your child has found what counts for reading.",
+     "next": "Ask, \"How would it look in a black-and-white photo?\""
+    },
+    {
+     "see": "Swaps in another color that is just as light.",
+     "means": "Your child may go by color names.",
+     "next": "Ask, \"Is it darker than the paper, or only different?\""
+    },
+    {
+     "see": "The viewer guesses the word.",
+     "means": "They know it from the first sheet.",
+     "next": "Use a new word with as many letters for the second sheet."
+    },
+    {
+     "see": "Both are read from the same place.",
+     "means": "The letters are too big for the room.",
+     "next": "Write it smaller and try again."
+    }
+   ],
+   "safety": "Clear the floor. Walk toward the sheet, never backward. Glue stick or white school glue with the AP seal, not for eating. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  },
+  "turn-the-others-down": {
+   "title": "Turn the others down",
+   "materials": "You need two sheets, markers and pencils.",
+   "setup": "On the first sheet make a poster about {m}, with everything as big, dark and colorful as it can be.",
+   "say": "Show it to somebody for one breath and ask, \"What do you remember?\" Say to your child, \"Now {big} must be seen first. You may not make that any bigger or stronger. What could you do with all the rest?\" Your child makes a new try on the second sheet. Show it to another person for one breath. Ask your child, \"What did you turn down: size, darkness, color or number? Is there still a second and a third thing to see?\"",
+   "watch": [
+    {
+     "see": "Makes the rest smaller, paler or fewer.",
+     "means": "Your child knows that quiet neighbors help.",
+     "next": "Ask, \"What is seen second?\""
+    },
+    {
+     "see": "Still makes the main thing bigger.",
+     "means": "This is the usual way first.",
+     "next": "Say, \"That worked. Now try it with only the others changed.\""
+    },
+    {
+     "see": "The viewer names something else first.",
+     "means": "People differ, and faces and big things pull the eye too.",
+     "next": "Ask, \"What pulled you there?\""
+    },
+    {
+     "see": "Takes all the rest away.",
+     "means": "That is the strongest quiet of all.",
+     "next": "Ask, \"What do people still need to know?\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  },
+  "where-is-it-strongest": {
+   "title": "Where is it strongest?",
+   "materials": "You need {thing}, and a phone or camera that can make a black-and-white photo. Without one, nearly shut your eyes.",
+   "setup": "Stand three steps away and look at it.",
+   "say": "Ask, \"Where do light and dark meet most strongly? Point.\" Look at it in black and white, or with nearly shut eyes, and ask, \"Is it still there? Is that what the makers want you to see?\" Ask somebody else what they saw first, and compare. Ask, \"What else pulled your eye: a face, a big thing, a word you know? Name one thing you would change, and why.\"",
+   "watch": [
+    {
+     "see": "Finds a strong place that is not the main thing.",
+     "means": "Your child looks with their own eyes.",
+     "next": "Ask, \"What would you make quieter?\""
+    },
+    {
+     "see": "Picks the most colorful place.",
+     "means": "Color is one kind of contrast.",
+     "next": "Look at the black-and-white picture and ask, \"Does it still stand out?\""
+    },
+    {
+     "see": "The other person looked at a face first.",
+     "means": "This is common, as people look at faces.",
+     "next": "Ask, \"Is there contrast in the face too?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "on-white": "The letters are on white paper. Put them from the weakest contrast to the strongest. Tap them in order. Then tap the check mark.",
+  "on-white.why": "The darker the letters, the farther they are from the white of the paper.",
+  "on-black": "The chalk marks are on black paper. Put them from the weakest contrast to the strongest. Tap them in order. Then tap the check mark.",
+  "on-black.why": "Here it runs the other way. The lighter the mark, the stronger the contrast.",
+  "fix.marker": "Which line stands out now? Tap one. Then tap the check mark.",
+  "fix.marker.why": "All the lines look alike again, so nothing is special.",
+  "fix.poster": "What helps most to show the date first? Tap one. Then tap the check mark.",
+  "fix.poster.why": "The date can only be big if the others are smaller.",
+  "fix.rivers": "What helps most to find the one river? Tap one. Then tap the check mark.",
+  "fix.rivers.why": "Quiet neighbors let the one river speak.",
+  "fix.redgreen": "What helps the friend most? Tap one. Then tap the check mark.",
+  "fix.redgreen.why": "Light on dark can be read without telling the colors apart.",
+  "fix.photo": "Which half of the letters vanishes? Tap one. Then tap the check mark.",
+  "fix.photo.why": "White on white has no contrast. White on dark trees has a lot.",
+  "fix.street": "Which sign can you read from across the street? Tap one. Then tap the check mark.",
+  "fix.street.why": "Dark blue and black are both very dark. Black and white are as far apart as can be.",
+  "fix.button": "What helps the word most? Tap one. Then tap the check mark.",
+  "fix.button.why": "Dark on white is easy to read. Pale yellow and light orange are nearly as light as the screen.",
+  "fix.cat": "Is the weak contrast a mistake? Tap one. Then tap the check mark.",
+  "fix.cat.why": "How much contrast is right depends on what the picture is for.",
+  "fix.band": "What helps the letters most? Tap one. Then tap the check mark.",
+  "fix.band.why": "On a dark strip each letter is light on dark, wherever it lies."
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "topic": "character-dialogue",
+ "understand": {
+  "what": "dialogue is what people in a story say to each other; in English books it stands between quotation marks",
+  "who": "said, asked or called and a name tell who speaks; when there is no name, two speakers usually take turns",
+  "teller": "the words outside the marks belong to the one who tells the story",
+  "sound": "the words somebody picks, how long the sentences are and what is left out show a mood or a character",
+  "under": "people do not always say what they mean; put the words beside what they do",
+  "moves": "talk can move a story on: a plan, a secret, a quarrel, news",
+  "marks": "other books and languages show talk in other ways: single marks, « », a dash, a speech balloon"
+ },
+ "can": {
+  "speaker": {
+   "claim": "recognize",
+   "does": "finds who speaks, and not who is spoken to or about"
+  },
+  "sound": {
+   "claim": "recognize",
+   "does": "hears a mood in the words"
+  },
+  "mean": {
+   "claim": "recognize",
+   "does": "puts words and actions together to see what somebody means"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "says one line in different ways and says what changed"
+  },
+  "scene": {
+   "claim": "produce",
+   "does": "turns telling into talk so that the two people sound different"
+  },
+  "overheard": {
+   "claim": "transfer",
+   "does": "listens to talk in a film or a story and says what is meant"
+  }
+ },
+ "errors": {
+  "takes-the-one-spoken-to": {
+   "looks": "taps the one who is spoken to",
+   "suggests": "may take the first name for the speaker",
+   "next": "ask: whose name goes with said or asked?"
+  },
+  "takes-the-one-spoken-about": {
+   "looks": "taps somebody the speaker talks about",
+   "suggests": "may take any name for the speaker",
+   "next": "cover what stands between the marks and read the rest"
+  },
+  "taps-another-word": {
+   "looks": "taps a word that does another job",
+   "suggests": "may be a guess, or a slip of the finger",
+   "next": "read the sentence aloud together and ask the question again"
+  },
+  "takes-the-words": {
+   "looks": "believes the words and passes over the action",
+   "suggests": "may not put the two together yet",
+   "next": "ask: what does the body do while the mouth says that?"
+  },
+  "misses-what-talk-does": {
+   "looks": "sees talk only as a voice",
+   "suggests": "may not ask what happens because of it",
+   "next": "ask: what is different after these words?"
+  },
+  "mixes-teller-and-speaker": {
+   "looks": "gives the teller’s words to a person in the story",
+   "suggests": "may not use the quotation marks",
+   "next": "read only what stands between the marks"
+  },
+  "loses-the-turns": {
+   "looks": "gives a line to the wrong speaker",
+   "suggests": "may lose track when the names stop",
+   "next": "read it with two people, one line each"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-talking",
+   "can": "speaker",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tapWord",
+   "items": 8,
+   "params": {
+    "ask": "speaker",
+    "items": [
+     {
+      "s": "“Sit down, Max,” said Nora.",
+      "a": "Nora",
+      "no": {
+       "Max": "takes-the-one-spoken-to"
+      }
+     },
+     {
+      "s": "Ben called, “Ella, dinner is ready!”",
+      "a": "Ben",
+      "no": {
+       "Ella": "takes-the-one-spoken-to"
+      }
+     },
+     {
+      "s": "“Ask Tom,” whispered Lily, “before he leaves.”",
+      "a": "Lily",
+      "no": {
+       "Tom": "takes-the-one-spoken-about"
+      }
+     },
+     {
+      "s": "“Is that Pia’s hat?” asked Sam.",
+      "a": "Sam",
+      "no": {
+       "Pia’s": "takes-the-one-spoken-about"
+      }
+     },
+     {
+      "s": "Grandma told Leo, “Your kite is in the tree.”",
+      "a": "Grandma",
+      "no": {
+       "Leo": "takes-the-one-spoken-to"
+      }
+     },
+     {
+      "s": "“Rosa, wait for me!” shouted Omar.",
+      "a": "Omar",
+      "no": {
+       "Rosa": "takes-the-one-spoken-to"
+      }
+     },
+     {
+      "s": "“I saw Kim,” Ada said quietly, “at the lake.”",
+      "a": "Ada",
+      "no": {
+       "Kim": "takes-the-one-spoken-about"
+      }
+     },
+     {
+      "s": "“Dad, the goat is eating your hat,” said Mia.",
+      "a": "Mia",
+      "no": {
+       "Dad": "takes-the-one-spoken-to",
+       "goat": "takes-the-one-spoken-about"
+      }
+     },
+     {
+      "s": "Jo looked at Finn and said, “Your turn.”",
+      "a": "Jo",
+      "no": {
+       "Finn": "takes-the-one-spoken-to"
+      }
+     },
+     {
+      "s": "“Good night, moon,” yawned Theo.",
+      "a": "Theo",
+      "no": {
+       "moon": "takes-the-one-spoken-to"
+      }
+     },
+     {
+      "s": "“Where,” asked Bo, “has Lena put the ladder?”",
+      "a": "Bo",
+      "no": {
+       "Lena": "takes-the-one-spoken-about"
+      }
+     },
+     {
+      "s": "“No soup for Hal,” the cook told Ida.",
+      "a": "cook",
+      "no": {
+       "Hal": "takes-the-one-spoken-about",
+       "Ida": "takes-the-one-spoken-to"
+      }
+     },
+     {
+      "s": "Ivy laughed. “Look at Grandpa, he is dancing!”",
+      "a": "Ivy",
+      "no": {
+       "Grandpa": "takes-the-one-spoken-about"
+      }
+     },
+     {
+      "s": "After lunch Eli asked his sister, “Can you swim?”",
+      "a": "Eli",
+      "no": {
+       "sister": "takes-the-one-spoken-to"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hear-the-mood",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "sound",
+    "pairs": [
+     {
+      "q": "“Stand here. Hold this. Not like that. Like this.”",
+      "a": "bossy",
+      "w": "bossy",
+      "near": [
+       "stubborn"
+      ]
+     },
+     {
+      "q": "“Nobody in the world swims as well as I do.”",
+      "a": "boastful",
+      "w": "boastful"
+     },
+     {
+      "q": "“It is … I only … never mind. It is not important.”",
+      "a": "shy",
+      "w": "shy",
+      "near": [
+       "sleepy"
+      ]
+     },
+     {
+      "q": "“Did you lock the door? What if somebody comes? Did you really lock it?”",
+      "a": "worried",
+      "w": "worried",
+      "near": [
+       "curious"
+      ]
+     },
+     {
+      "q": "“You broke it! You always break my things!”",
+      "a": "angry",
+      "w": "angry"
+     },
+     {
+      "q": "“You came all this way for me? I will never forget it.”",
+      "a": "grateful",
+      "w": "grateful"
+     },
+     {
+      "q": "“What is in there? How does it open? Who made it?”",
+      "a": "curious",
+      "w": "curious",
+      "near": [
+       "worried"
+      ]
+     },
+     {
+      "q": "“Mmm? Just five more … wait … what day is it?”",
+      "a": "sleepy",
+      "w": "sleepy",
+      "near": [
+       "shy"
+      ]
+     },
+     {
+      "q": "“I would help you, but my legs are on vacation.”",
+      "a": "joking",
+      "w": "joking"
+     },
+     {
+      "q": "“Excuse me, would you mind if I sat here?”",
+      "a": "polite",
+      "w": "polite"
+     },
+     {
+      "q": "“Oh, so she gets a new bike. And what do I get?”",
+      "a": "jealous",
+      "w": "jealous"
+     },
+     {
+      "q": "“It was my fault. I should have told you.”",
+      "a": "sorry",
+      "w": "sorry"
+     },
+     {
+      "q": "“No. I said no, and tomorrow I will still say no.”",
+      "a": "stubborn",
+      "w": "stubborn",
+      "near": [
+       "bossy"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-and-mean",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mean",
+    "items": [
+     {
+      "id": "hat",
+      "show": "“I love your new hat,” said Bea. Then she turned to Tim and rolled her eyes.",
+      "a": "she does not like it",
+      "no": {
+       "she thinks it is lovely": "takes-the-words",
+       "she wants to buy the same one": "not-in-the-text"
+      }
+     },
+     {
+      "id": "knee",
+      "show": "Ravi fell off the wall. “It does not hurt,” he said. He bit his lip, and his eyes were wet.",
+      "a": "it hurts, and he hides it",
+      "no": {
+       "it does not hurt him at all": "takes-the-words",
+       "he is angry with the wall": "not-in-the-text"
+      }
+     },
+     {
+      "id": "warm",
+      "show": "“It is very warm in here,” said Grandma, and looked at the window. Nobody moved. “Very warm,” she said.",
+      "a": "somebody to open the window",
+      "no": {
+       "to tell them about the weather": "takes-the-words",
+       "a hot cup of tea": "not-in-the-text"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "“I guess I could come along,” said Lu. She already had her coat on and stood at the door.",
+      "a": "very much",
+      "no": {
+       "only a little": "takes-the-words",
+       "not at all": "takes-the-words"
+      }
+     },
+     {
+      "id": "plum",
+      "show": "“Did you eat the last plum?” asked Mom. “Which plum?” said Jo, and wiped his chin.",
+      "a": "he gets around the question",
+      "no": {
+       "he says that he ate no plum": "not-in-the-text",
+       "he asks for one more plum": "takes-the-words"
+      }
+     },
+     {
+      "id": "road",
+      "show": "“The bridge is out,” said the driver. “We take the forest road.” Everybody on the bus went quiet.",
+      "a": "they change the way",
+      "no": {
+       "they only show his mood": "misses-what-talk-does",
+       "they end the trip": "not-in-the-text"
+      }
+     },
+     {
+      "id": "dragon",
+      "show": "“Ten dragons!” cried Pip. “Big ones! No, twelve!” His sister looked at the one small lizard on the wall.",
+      "a": "making it bigger than it is",
+      "no": {
+       "counting twelve real dragons": "takes-the-words",
+       "being afraid of his sister": "not-in-the-text"
+      }
+     },
+     {
+      "id": "soup",
+      "show": "The soup was cold and gray. “Delicious,” said the guest, and put down his spoon.",
+      "a": "the one who tells the story",
+      "no": {
+       "the guest who put down his spoon": "mixes-teller-and-speaker",
+       "the cook in the kitchen": "not-in-the-text"
+      }
+     },
+     {
+      "id": "fine",
+      "show": "“Fine,” said Ana. “Go without me.” She shut the door so hard that the cups rang.",
+      "a": "hurt or angry",
+      "no": {
+       "glad for them": "takes-the-words",
+       "a bit sleepy": "not-in-the-text"
+      }
+     },
+     {
+      "id": "turns",
+      "show": "“Is it far?” asked Mo. “Two hours,” said Fay. “Is there any food?” “Apples.”",
+      "a": "Fay",
+      "no": {
+       "Mo": "loses-the-turns",
+       "a third person": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-four-ways",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "You came.",
+      "a": "surprised",
+      "b": "angry that it is so late",
+      "c": "very happy",
+      "d": "disappointed, hoping for somebody else"
+     },
+     {
+      "line": "That is my chair.",
+      "a": "proud to have made it",
+      "b": "cross",
+      "c": "shy",
+      "d": "as a secret"
+     },
+     {
+      "line": "Is anybody there?",
+      "a": "scared",
+      "b": "bored",
+      "c": "hopeful",
+      "d": "as a joke"
+     },
+     {
+      "line": "We have to go now.",
+      "a": "in a hurry",
+      "b": "sad",
+      "c": "excited",
+      "d": "bossy"
+     }
+    ]
+   },
+   "materials": "four slips of paper",
+   "setup": "write on the slips: {a} / {b} / {c} / {d} | the line is: “{line}”",
+   "ask": "child draws a slip in secret and says the line that way | you guess which one | then you draw | after each round ask: what did the voice do? faster, louder, a stop, a higher end? | then: in a book there is no voice. what could the writer add so that we hear it? | such as: she whispered; he threw down his bag",
+   "watch": [
+    {
+     "see": "the voice changes, and child can say how",
+     "means": "may hear how much a voice adds to words",
+     "next": "child writes the line with one action that shows it"
+    },
+    {
+     "see": "makes a face and keeps the voice the same",
+     "means": "the face helps, but a listener on the phone would miss it",
+     "next": "play it back to back"
+    },
+    {
+     "see": "you guess another one that fits as well",
+     "means": "lines can sound like two things at once",
+     "next": "ask: what would have made it clear?"
+    },
+    {
+     "see": "does not want to act",
+     "means": "may feel watched",
+     "next": "you say the lines, child guesses"
+    }
+   ],
+   "safety": "voices show a mood: nobody copies how a real person speaks, a stutter or an accent to laugh at it"
+  },
+  {
+   "id": "no-names-needed",
+   "can": "scene",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "told": "A customer wanted to give back a hat. The seller did not want it.",
+      "one": "the customer is very polite",
+      "two": "the seller is in a hurry"
+     },
+     {
+      "told": "Two explorers found a locked chest and could not agree if they should open it.",
+      "one": "one is careful",
+      "two": "one cannot wait"
+     },
+     {
+      "told": "A giant asked a small bird to move out of his hair.",
+      "one": "the giant is shy",
+      "two": "the bird is bossy"
+     },
+     {
+      "told": "A grandfather taught a robot to make soup.",
+      "one": "the grandfather loves to talk",
+      "two": "the robot takes every word exactly"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or just talk",
+   "setup": "what happened: {told}",
+   "ask": "child makes it a talk, six lines or more, and writes it or plays both parts | rule: no names and no he said; one listener must still know who is speaking | {one} and {two} | read it out; you point to who is speaking after each line | then ask: which words gave it away? | last: put in two actions, such as she counted the coins again",
+   "watch": [
+    {
+     "see": "the two sound different all the way",
+     "means": "may be hearing each person in the head",
+     "next": "try three speakers, and see where names are needed"
+    },
+    {
+     "see": "both sound the same",
+     "means": "the first try often does",
+     "next": "ask: which of the two uses short sentences? who asks questions?"
+    },
+    {
+     "see": "one of them is only silly or only mean",
+     "means": "a start; people are more than one thing",
+     "next": "ask: what does that one want? let them say it"
+    },
+    {
+     "see": "writes what they do and little talk",
+     "means": "telling comes easily",
+     "next": "say one line as the first person and wait for an answer"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "listen-behind-the-words",
+   "can": "overheard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a story from a book or a comic",
+      "a film or a cartoon you both know",
+      "a radio play or a recorded story",
+      "a story one of you tells, with two people talking"
+     ]
+    }
+   },
+   "materials": "one of these: {from}",
+   "setup": "read, watch or listen to a short talk between two people in it, then stop",
+   "ask": "ask: what did they say? what did they mean? is it the same? | what showed it: a word, a stop, a look, something they did? | then ask: what is different in the story after this talk? | child says one line the way that person really meant it, in plain words | swap: child finds the next one",
+   "watch": [
+    {
+     "see": "finds a line where words and meaning part",
+     "means": "may be reading between the lines",
+     "next": "ask: why do they not say it straight?"
+    },
+    {
+     "see": "takes it word for word",
+     "means": "many lines do mean just what they say",
+     "next": "look for one where somebody does something at the same time"
+    },
+    {
+     "see": "sees another meaning than you",
+     "means": "both can be right if the scene supports it",
+     "next": "each shows the word or the look"
+    },
+    {
+     "see": "starts on real people: that is how my friend talks",
+     "means": "a good link, and private",
+     "next": "listen; with a real person the best way to know is to ask"
+    }
+   ],
+   "safety": "film or recording: you choose it with your child"
+  }
+ ],
+ "left_out": {
+  "placing commas and marks in own writing": "a writing topic of its own",
+  "the main character": "main-character-vs-supporting covers it",
+  "telling good from bad people by their voice": "false; voices do not show that"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Quotation_mark",
+  "https://newsela.com/blog/read/point-of-view",
+  "https://www.education.com/lesson-plan/punctuating-dialogue",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "speaker": "tap the one who is speaking",
+  "speaker.why": "look for a word such as said, asked, called, told or laughed; whoever does that is the speaker; a name inside the quotation marks is not the speaker; neither is the one who is asked, told or looked at",
+  "sound": "how does the speaker sound most of all?",
+  "sound.why": "the words, the length and the marks tell you",
+  "sound.bossy": "one order after another, and no please",
+  "sound.boastful": "the speaker claims to be better than everybody",
+  "sound.shy": "the speaker starts, stops and takes it back",
+  "sound.worried": "what if, and the same question twice: the speaker is thinking of what may go wrong",
+  "sound.angry": "exclamation marks, always, and blame",
+  "sound.grateful": "the speaker sees how much somebody did, and will remember it",
+  "sound.curious": "question after question, to find something out",
+  "sound.sleepy": "half words and five more: somebody has just been woken",
+  "sound.joking": "legs cannot go on vacation; it is said for a laugh",
+  "sound.polite": "excuse me and would you mind: the speaker asks with care",
+  "sound.jealous": "the speaker looks at what somebody else has",
+  "sound.sorry": "my fault, I should have: the speaker owns up to it",
+  "sound.stubborn": "three times no, and it will not change",
+  "mean.hat": "what does Bea most likely think of the hat?",
+  "mean.hat.why": "her words are kind, but her eyes say something else to Tim",
+  "mean.knee": "what is most likely true?",
+  "mean.knee.why": "the bitten lip and wet eyes do not fit his words",
+  "mean.warm": "what does Grandma most likely want?",
+  "mean.warm.why": "she looks at the window and says it twice; people often hint and do not ask",
+  "mean.coat": "how much does Lu want to go?",
+  "mean.coat.why": "she says I guess, but the coat and the door show that she can hardly wait",
+  "mean.plum": "what does Jo do with his answer?",
+  "mean.plum.why": "he does not say yes or no; the chin is a clue",
+  "mean.road": "what do the driver’s words do in the story?",
+  "mean.road.why": "after he speaks, the bus goes through the forest; talk can move a story on",
+  "mean.dragon": "what is Pip doing?",
+  "mean.dragon.why": "there is one small lizard; his number grows as he talks",
+  "mean.soup": "who tells us that the soup was cold and gray?",
+  "mean.soup.why": "these words have no quotation marks; the guest says only one word: delicious",
+  "mean.fine": "how does Ana most likely feel?",
+  "mean.fine.why": "she says fine, but the door says that it is not",
+  "mean.turns": "who says “Apples”?",
+  "mean.turns.why": "the two take turns: Mo asks, Fay answers, Mo asks, Fay answers"
+ }
+}

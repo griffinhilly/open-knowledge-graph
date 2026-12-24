@@ -1,0 +1,140 @@
+{
+ "title": "Melody basics",
+ "intro": "Your child is learning that a melody is a line of notes you hear as one tune. Each note has a height and a length, and changing either one changes the tune.",
+ "errors": {
+  "up-is-down": {
+   "means": "Your child may take going down for going up, reading only the first number or taking 1 as the top.",
+   "next": "Draw the ladder together and show that 1 is the lowest rung."
+  },
+  "leap-or-step": {
+   "means": "Your child may see the direction and not the distance.",
+   "next": "Ask, \"Is a rung left out?\""
+  },
+  "sound-is-melody": {
+   "means": "Your child may think loudness, words or instrument make another melody. It does sound different.",
+   "next": "Hum both and ask, \"Is the tune the same?\""
+  },
+  "rhythm-does-not-count": {
+   "means": "Your child may think that only high and low matter. Melody is often explained that way.",
+   "next": "Clap both versions and ask, \"Are they the same?\""
+  },
+  "mixes-pitch-and-rhythm": {
+   "means": "Your child may take long and short for high and low. Both change at once in most tunes.",
+   "next": "Ask, \"Does the note get higher, or does it last longer?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "steps-or-leaps": {
+   "title": "Steps or leaps?",
+   "about": "This checks whether your child can read steps, leaps and direction from numbers on a ladder."
+  },
+  "is-it-another-tune": {
+   "title": "Is it another tune?",
+   "about": "This checks whether your child can tell whether a change touches the melody or not."
+  },
+  "draw-the-tune": {
+   "title": "Draw the tune",
+   "materials": "Paper and a pencil.",
+   "setup": "The tune is {tune}. Say, \"High notes go high on the paper. Low notes go low.\"",
+   "say": "Hum the tune slowly together, with a hand going up and down in the air. Then your child draws it as dots or a line, humming again. Compare it with the shape of the tune: {shape}. Then your child draws another tune that you both know, and you guess which it is.",
+   "watch": [
+    {
+     "see": "Draws a line that goes up and down with the voice.",
+     "means": "Your child hears direction.",
+     "next": "Ask, \"Where is the biggest leap?\""
+    },
+    {
+     "see": "Draws a line that only runs along.",
+     "means": "Your child may be drawing the words or the time.",
+     "next": "Hum two notes only and ask, \"Up, down or the same?\""
+    },
+    {
+     "see": "Draws big for loud.",
+     "means": "High and loud are mixed.",
+     "next": "Hum the high note very softly and let your child draw it again."
+    },
+    {
+     "see": "Starts on another note than you.",
+     "means": "That is fine. A tune can begin on any note.",
+     "next": "Say, \"The shape stays the same.\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "four-note-tune": {
+   "title": "A four-note tune",
+   "materials": "Paper with a ladder of four rungs, and a button or coin for each hand, or only a finger.",
+   "setup": "Say, \"Each rung is a note. 1 is low, 4 is high.\" Sing them up and down together until they feel easy.",
+   "say": "\"Make a tune of six to eight notes, {how}.\" Your child sings it on la while a finger goes from rung to rung. Write the numbers down. Your child sings it again from the numbers, and you learn it from the paper. Ask, \"What would you change?\" Nobody marks it.",
+   "watch": [
+    {
+     "see": "Can do it again the same way.",
+     "means": "Your child keeps a tune in mind.",
+     "next": "Offer to put words to it."
+    },
+    {
+     "see": "Sings it differently each time.",
+     "means": "Inventing and keeping are two jobs.",
+     "next": "Make it shorter, then write it down."
+    },
+    {
+     "see": "Uses only two notes.",
+     "means": "Many good tunes do.",
+     "next": "Ask, \"Where would a third one be a surprise?\""
+    },
+    {
+     "see": "Does not like to sing.",
+     "means": "That is fine.",
+     "next": "Use a toy keyboard, or let your child point while you sing."
+    }
+   ],
+   "safety": "Buttons and coins are a choking risk for a child under 3 or one who mouths things."
+  },
+  "tune-taken-apart": {
+   "title": "A tune taken apart",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"Think of {song}. Do not say the name.\"",
+   "say": "First your child claps only its rhythm, with claps that all sound the same, and you guess which song it is. Then your child hums the notes, all equally long, and you guess again. Ask, \"Which one was easier to know? What was missing each time?\" Then put both together and swap to another song. Answer: a melody needs both, high and low and long and short.",
+   "watch": [
+    {
+     "see": "Knows it from the clapping.",
+     "means": "That song has a rhythm of its own.",
+     "next": "Try one with even notes."
+    },
+    {
+     "see": "Knows it from the notes only.",
+     "means": "The ups and downs tell more here.",
+     "next": "Ask, \"Is it so with every song?\""
+    },
+    {
+     "see": "Claps the beat, all even.",
+     "means": "Beat and rhythm are mixed.",
+     "next": "Say the words aloud together and clap each part of a word."
+    },
+    {
+     "see": "Finds equal notes hard to hum.",
+     "means": "That is usual. The rhythm wants to come back.",
+     "next": "Tap a slow beat and sing one note to each tap."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "rung": "The numbers are rungs of a ladder, and 1 is the lowest note. How does the tune move? Tap one. Then tap the check mark.",
+  "rung.u": "Each new note is on the same rung or on the next one up.",
+  "rung.d": "Each new note is on the same rung or on the next one down.",
+  "rung.j": "At least one rung is left out on the way.",
+  "rung.r1": "It starts in steps, but from 3 to 6 it leaves out two rungs.",
+  "rung.r2": "It comes down in steps, but the last move leaves out rung 2.",
+  "tune": "You know a tune well, and now something is changed. What is it? Tap one. Then tap the check mark.",
+  "tune.p": "A note moved up or down, so the tune is not quite the same.",
+  "tune.r": "The rhythm of the tune changed: long and short, or a gap.",
+  "tune.n": "High and low, long and short stay as they were.",
+  "tune.r1": "The chords are harmony. They go with the tune and leave it as it was."
+ }
+}

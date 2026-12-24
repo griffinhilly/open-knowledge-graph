@@ -1,0 +1,275 @@
+{
+ "topic": "skip-counting-by-2s",
+ "understand": {
+  "total": "the number said is how many there are so far, not how many pairs",
+  "two": "one number for every two things; one number for each single thing comes out twice too big",
+  "single": "one left over adds one, one missing takes one away",
+  "start": "the jump is always 2, from any starting number"
+ },
+ "can": {
+  "pairs": {
+   "claim": "produce",
+   "does": "finds how many are in pairs"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "goes on by 2s, forward and back, from even and odd numbers"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts by 2s and mends the total when one is missing"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why a count came out twice too big"
+  }
+ },
+ "errors": {
+  "counts-one-group": {
+   "looks": "gives the number in one group",
+   "suggests": "may stop after the first group",
+   "next": "point to each group in turn: does this one count too?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may be a slip in counting",
+   "next": "go through it once more, slowly"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers: 5 groups of 2 is 7",
+   "suggests": "may add groups and things",
+   "next": "draw the groups; is that all of them?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups",
+   "next": "write the total after each group, then count the groups"
+  },
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may have dropped the jump and gone back to ones",
+   "next": "ask: how much is it from each number to the next? add that again"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types the size of the jump, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "counts-the-groups": {
+   "looks": "gives the number of groups",
+   "suggests": "may count the groups and not the dots",
+   "next": "touch one group: how many dots are here? so what do we say for this one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "dots-in-twos",
+   "can": "pairs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     4,
+     12
+    ],
+    "each": [
+     2,
+     2
+    ],
+    "as": [
+     "plates"
+    ],
+    "plain": true
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-missing-number",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     2,
+     2
+    ],
+    "max": 60,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "eyes-and-a-wink",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 5,
+      "T": 10,
+      "W": 9,
+      "c": "2, 4, 6, 8, 10",
+      "last": 8
+     },
+     {
+      "n": 6,
+      "T": 12,
+      "W": 11,
+      "c": "2, 4, 6, 8, 10, 12",
+      "last": 10
+     },
+     {
+      "n": 7,
+      "T": 14,
+      "W": 13,
+      "c": "2, 4, 6, 8, 10, 12, 14",
+      "last": 12
+     },
+     {
+      "n": 8,
+      "T": 16,
+      "W": 15,
+      "c": "2, 4, 6, 8, 10, 12, 14, 16",
+      "last": 14
+     },
+     {
+      "n": 9,
+      "T": 18,
+      "W": 17,
+      "c": "2, 4, 6, 8, 10, 12, 14, 16, 18",
+      "last": 16
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {n} simple faces in a row, two eyes on each",
+   "ask": "say: count all the eyes by 2s | then cover one eye with a finger: this one is winking | ask: how many open eyes now? how do you know without starting again? | answer: {T} eyes: {c} | with the wink {W}",
+   "watch": [
+    {
+     "see": "counts by 2s to {T}, then says {W} at once",
+     "means": "may know that the count is a total and can be mended by one",
+     "next": "ask: what if two different faces wink?"
+    },
+    {
+     "see": "says {last} after the wink",
+     "means": "may take a whole pair away for one eye",
+     "next": "point to the winking face: is one of its eyes still open?"
+    },
+    {
+     "see": "says {n} for all the eyes",
+     "means": "may have counted faces",
+     "next": "touch one face: how many eyes are here? so what do we say?"
+    },
+    {
+     "see": "counts every eye by ones",
+     "means": "right | the count by 2s is not a tool yet",
+     "next": "count again together, touching two eyes for each number"
+    },
+    {
+     "see": "says that a winking eye is still an eye",
+     "means": "true | the question is about open eyes",
+     "next": "ask: and how many open ones?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "twice-too-many",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 6,
+      "b": 12,
+      "c": "2, 4, 6, 8, 10, 12",
+      "r": "2, 4, 6"
+     },
+     {
+      "n": 7,
+      "b": 14,
+      "c": "2, 4, 6, 8, 10, 12, 14",
+      "r": "2, 4, 6, and one more: 7"
+     },
+     {
+      "n": 8,
+      "b": 16,
+      "c": "2, 4, 6, 8, 10, 12, 14, 16",
+      "r": "2, 4, 6, 8"
+     },
+     {
+      "n": 9,
+      "b": 18,
+      "c": "2, 4, 6, 8, 10, 12, 14, 16, 18",
+      "r": "2, 4, 6, 8, and one more: 9"
+     },
+     {
+      "n": 10,
+      "b": 20,
+      "c": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20",
+      "r": "2, 4, 6, 8, 10"
+     }
+    ]
+   },
+   "materials": "{n} spoons or other large things that are all alike",
+   "setup": "lay {n} spoons in a row, one by one, with gaps | do not say how many",
+   "ask": "say: someone touched one spoon for each number and said: {c}. So there are {b} spoons | ask: can that be right? what happened? | then: show how to count them by 2s | answer: there are {n}; every number needs two spoons: {r}",
+   "watch": [
+    {
+     "see": "says that each number stands for two spoons",
+     "means": "may know what the count by 2s means",
+     "next": "ask: how much too large was {b}? why just that much?"
+    },
+    {
+     "see": "counts by ones and says {n}, without a reason",
+     "means": "right so far",
+     "next": "ask: why did the other count come out so large?"
+    },
+    {
+     "see": "agrees with {b}",
+     "means": "the count may still be a chant",
+     "next": "push the first two spoons together: how many are here? and what did we say at the first spoon?"
+    },
+    {
+     "see": "says that you cannot count these by 2s",
+     "means": "may think only ready-made pairs can be counted so",
+     "next": "push them into twos and try"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "turns, walking in pairs, last digits, past 100": "skip-counting-by-2s-fluency",
+  "jumps of other sizes": "number-patterns-skip-counting-1st",
+  "even and odd": "even-and-odd-numbers"
+ },
+ "sources": [
+  "https://portal.ct.gov/-/media/sde/ct-core-standards/2014/07/ctdt_gr2_nbt_2.pdf"
+ ]
+}

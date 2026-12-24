@@ -1,0 +1,121 @@
+{
+ "title": "Subject and predicate",
+ "intro": "Your child is learning that a full sentence has a subject, who or what it tells about, and a predicate, what it says about that.",
+ "errors": {
+  "leaves-words-behind": {
+   "means": "Your child may have learned to look for one noun or one verb.",
+   "next": "Ask, \"Which dog?\" All the words that answer belong to the part."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or tapping a word beside the right one.",
+   "next": "Find the verb together, then ask who or what."
+  },
+  "another-noun": {
+   "means": "Your child may know it is a noun and not have asked which one.",
+   "next": "Find the verb, then ask who or what in front of it."
+  },
+  "first-is-subject": {
+   "means": "Your child may go by the place in the sentence.",
+   "next": "Find the verb first, then ask who or what."
+  },
+  "doer-is-subject": {
+   "means": "Your child may have learned that the subject does the action.",
+   "next": "Ask, \"What was eaten?\" The answer is the subject."
+  },
+  "command-seems-unfinished": {
+   "means": "Your child is right that no subject is said. The subject is you.",
+   "next": "Say it with the word, as in \"You sit down.\""
+  },
+  "long-means-complete": {
+   "means": "Your child may go by length.",
+   "next": "Ask two things: who or what, and what about it."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "who-or-what": {
+   "title": "Who or what",
+   "about": "Your child finds the noun that names what a sentence tells about, wherever it stands."
+  },
+  "which-part": {
+   "title": "Which part",
+   "about": "Your child tells the whole subject, the whole predicate and a mere piece apart."
+  },
+  "is-it-complete": {
+   "title": "Is it complete",
+   "about": "Your child tells a complete sentence from one with a part missing."
+  },
+  "cut-and-mix": {
+   "title": "Cut and mix",
+   "materials": "Paper, a pencil and blunt scissors.",
+   "setup": "Write on three strips: {s1}; {s2}; {s3}. On three other strips write: {p1}; {p2}; {p3}.",
+   "say": "Say, \"Mix them into sentences and read them. Silly ones are welcome.\" Ask, \"What happens if you join two strips of the first kind? What is missing?\" Then your child writes one new strip of each kind and tries it with the others. Ask, \"Add three words to a strip. Does it still belong in the same pile?\"",
+   "watch": [
+    {
+     "see": "Makes a new strip that works with the others.",
+     "means": "Your child may see the two jobs.",
+     "next": "Try a subject for more than one, such as two old hats, with is or are."
+    },
+    {
+     "see": "Writes a strip that is already a whole sentence.",
+     "means": "Your child may not feel yet where one part ends.",
+     "next": "Cut it in two and ask who or what, then what about it."
+    },
+    {
+     "see": "Says the silly ones are wrong.",
+     "means": "Your child is right about the world. As sentences they are complete.",
+     "next": "Ask, \"Is anything missing, or is it only untrue?\""
+    },
+    {
+     "see": "Reads slowly.",
+     "means": "The words may be hard.",
+     "next": "Read the strips yourself while your child builds."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down."
+  },
+  "hidden-subject": {
+   "title": "Find the hidden subject",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {line}",
+   "say": "Ask, \"What is the subject? How could you prove it to somebody who picked other words?\" For you the subject is {s}. To show how: {how}. Then ask your child to write a sentence for you whose subject is hard to find.",
+   "watch": [
+    {
+     "see": "Starts from the verb and asks who or what.",
+     "means": "Your child may have a method that works for new sentences.",
+     "next": "Have your child teach it to somebody else."
+    },
+    {
+     "see": "Picks the first noun.",
+     "means": "The subject often comes first, so this often works.",
+     "next": "Ask, \"Did that do or be what the verb says?\""
+    },
+    {
+     "see": "Gives one word of the subject.",
+     "means": "Your child has found its center.",
+     "next": "Ask, \"Which one?\" Add the words that tell."
+    },
+    {
+     "see": "Gives the right words without a reason.",
+     "means": "Your child has a good ear.",
+     "next": "Ask for the verb, then the question."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who": "Who or what does this sentence tell about? Find the one noun. Tap one. Then tap the check mark.",
+  "who.why": "Find the verb. Put who or what before it: who ran? What was eaten? The answer is the subject.",
+  "part": "Look at the words in capitals. Are they the whole subject, the whole predicate or a piece? Tap one. Then tap the check mark.",
+  "part.s": "Find the verb and ask who or what. The words in capitals are the full answer.",
+  "part.p": "These words say everything the sentence tells about its subject, verb included.",
+  "part.x": "More words belong to that part. Each part takes all its words.",
+  "complete": "Is this a complete sentence? If not, which part is missing? Tap one. Then tap the check mark.",
+  "complete.ok": "It says something about somebody or something. In a command, the unsaid subject is you.",
+  "complete.s": "It does not say who or what it is about.",
+  "complete.p": "It names somebody or something, but says nothing about them."
+ }
+}

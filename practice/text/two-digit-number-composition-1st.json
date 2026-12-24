@@ -1,0 +1,175 @@
+{
+ "title": "Building numbers with tens and ones",
+ "intro": "Your child is learning that tens and ones put together make a number, and that fewer tens and more ones can make the same one. More than nine ones cannot be written in the ones place: 2 tens and 14 ones is 34, not 214.",
+ "errors": {
+  "each-ten-as-one": {
+   "means": "Your child may count pieces and not blocks.",
+   "next": "Count the blocks in one rod together."
+  },
+  "counts-ones-by-ten": {
+   "means": "Your child may carry on with the tens when the ones begin.",
+   "next": "Say, \"Twenty, stop. Now ones: twenty-one.\""
+  },
+  "swaps-the-digits": {
+   "means": "Your child may write the two counts side by side, the ones first.",
+   "next": "Swap ten of the ones for a ten, then read it again."
+  }
+ },
+ "tasks": {
+  "change-it-in-few-moves": {
+   "title": "Change it in few moves",
+   "materials": "5 paper strips, each ten squares long with the squares marked, and 9 single paper squares of the same size.",
+   "setup": "Build {a} with {na}. Lay the rest beside it.",
+   "say": "\"This is {a}. Change it into {b}, and move as few pieces as you can.\" Then ask, \"What did you do? Why those?\" The answer is {mv}.",
+   "watch": [
+    {
+     "see": "Moves just those pieces: {mv}.",
+     "means": "Your child may see which part of the number has to change.",
+     "next": "Now your child builds a number and tells you what to change it into."
+    },
+    {
+     "see": "Clears it all away and builds {b} from the start.",
+     "means": "It is the right number. Your child may not yet see what the two have in common.",
+     "next": "Draw both numbers with lines and dots, one under the other, and ask, \"What is different?\""
+    },
+    {
+     "see": "Moves the wrong kind of piece.",
+     "means": "Your child may mix up tens and ones.",
+     "next": "Read out what lies there now, by tens, then ones."
+    },
+    {
+     "see": "Gets to {b} with more moves than needed, such as pieces taken off and put back.",
+     "means": "That is right too.",
+     "next": "Ask, \"Is there a way with fewer moves?\""
+    }
+   ],
+   "safety": "Paper squares are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "flash-ten-fingers": {
+   "title": "Flash ten fingers",
+   "materials": "Your hands.",
+   "setup": "Sit facing each other. Agree that all ten fingers open, then shut, is ten.",
+   "say": "\"Together we make {n}.\" Open all ten fingers {f}. Then say, \"My turn is over. How many have we got so far? What do you have to show so that it makes {n}?\" You have {got} so far. Your child shows {c}: {how}.",
+   "watch": [
+    {
+     "see": "Shows {c}, and tells how many we have so far.",
+     "means": "Your child may put a number together from parts.",
+     "next": "Swap: your child flashes the tens and is the boss, and you make the rest."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Counts on by ones from {got} to {n} with fingers.",
+     "means": "This is a good way.",
+     "next": "Ask, \"How many fingers was that?\""
+    },
+    {
+     "see": "Counts each flash as one.",
+     "means": "Your child may not hold on to the idea that one flash is ten.",
+     "next": "Count aloud with each flash: ten, twenty, and so on."
+    }
+   ],
+   "values": {
+    "shows all ten fingers again": "Shows all ten fingers again.",
+    "shows only 6 fingers": "Shows only 6 fingers.",
+    "shows only 4 fingers": "Shows only 4 fingers.",
+    "shows only 5 fingers": "Shows only 5 fingers.",
+    "may go on with the tens": "Your child may go on with the tens.",
+    "may go by the last digit of 36": "Your child may go by the last digit of 36.",
+    "may go by the last digit of 24": "Your child may go by the last digit of 24.",
+    "may go by the last digit of 45": "Your child may go by the last digit of 45.",
+    "count: we have 30 already; would ten more be too many?": "Count, then say, \"We have 30 already. Would ten more be too many?\"",
+    "count: we have 20 already; would ten more be too many?": "Count, then say, \"We have 20 already. Would ten more be too many?\"",
+    "count: we have 40 already; would ten more be too many?": "Count, then say, \"We have 40 already. Would ten more be too many?\"",
+    "count by tens up to 20, then add those: have we got 36?": "Count by tens up to 20, then add those fingers. Ask, \"Have we got 36?\"",
+    "start with ten, then add those: have we got 24?": "Start with ten, then add those fingers. Ask, \"Have we got 24?\"",
+    "count by tens up to 30, then add those: have we got 45?": "Count by tens up to 30, then add those fingers. Ask, \"Have we got 45?\""
+   }
+  },
+  "every-way-to-pay": {
+   "title": "Every way to pay",
+   "materials": "Paper and a pencil.",
+   "setup": "Agree that a big ring is a coin worth ten and a dot is a coin worth one. The shop is drawn, with no real coins.",
+   "say": "\"Something costs {n}. How can you pay with tens and ones, just the right amount? Draw it.\" Then ask, \"Is there another way? Find them all.\" Then, \"How do you know that there are no more?\" There are {k} ways: {ways}.",
+   "watch": [
+    {
+     "see": "Changes one ten into ten ones each time until no ten is left.",
+     "means": "Your child may see how all the ways hang together.",
+     "next": "Ask, \"How many ways would there be for 41?\" There are five."
+    },
+    {
+     "see": "Finds one way, and says that this is the only one.",
+     "means": "Your child may know the way that the digits show.",
+     "next": "Say, \"You have one ten less in your purse and plenty of ones. How do you pay now?\""
+    },
+    {
+     "see": "Takes away a ten and adds fewer than ten ones.",
+     "means": "Your child may see that ones are needed, but not how many.",
+     "next": "Count what is drawn and ask, \"Is it still {n}?\""
+    },
+    {
+     "see": "Gets tired of drawing dots.",
+     "means": "Many dots are a lot of work.",
+     "next": "Let your child tell you what to draw, or write the number of ones."
+    }
+   ],
+   "values": {
+    "1 ten and 2 ones | no tens and 12 ones": "1 ten and 2 ones, or no tens and 12 ones",
+    "2 tens and 1 one | 1 ten and 11 ones | no tens and 21 ones": "2 tens and 1 one, 1 ten and 11 ones, or no tens and 21 ones",
+    "2 tens and 3 ones | 1 ten and 13 ones | no tens and 23 ones": "2 tens and 3 ones, 1 ten and 13 ones, or no tens and 23 ones",
+    "2 tens and 4 ones | 1 ten and 14 ones | no tens and 24 ones": "2 tens and 4 ones, 1 ten and 14 ones, or no tens and 24 ones",
+    "3 tens and no ones | 2 tens and 10 ones | 1 ten and 20 ones | no tens and 30 ones": "3 tens and no ones, 2 tens and 10 ones, 1 ten and 20 ones, or no tens and 30 ones"
+   }
+  },
+  "what-the-toy-wrote": {
+   "title": "What the toy wrote",
+   "materials": "You need {who}, paper and a pencil.",
+   "setup": "Agree that a long line is ten and a dot is one. Draw lines: {t}. Draw dots: {o}. The toy has written {x} beside them.",
+   "say": "Make the toy say, \"I counted, and it is {x}.\" Ask, \"What do you tell the toy? How can you show it?\" {ans}",
+   "watch": [
+    {
+     "see": "Tells the right number and shows it on the drawing.",
+     "means": "Your child may count each line as ten and go on with the dots.",
+     "next": "Have your child draw a tricky one for the toy."
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "Counts every dot and every line as one.",
+     "means": "Your child may count marks and not what they are worth.",
+     "next": "Draw ten dots beside one line and say, \"These are the same amount.\""
+    },
+    {
+     "see": "Is not sure, and asks what the toy means.",
+     "means": "The toy may be hard to follow.",
+     "next": "Cover what the toy wrote and ask, \"How many do you count?\""
+    }
+   ],
+   "values": {
+    "it is 25: ten of the dots make one more line, so 2 lines and 5 dots": "The answer is 25. Ten of the dots make one more line, so there are 2 lines and 5 dots.",
+    "it is 51: ten of the dots make one more line, so 5 lines and 1 dot": "The answer is 51. Ten of the dots make one more line, so there are 5 lines and 1 dot.",
+    "it is 38: ten of the dots make one more line, so 3 lines and 8 dots": "The answer is 38. Ten of the dots make one more line, so there are 3 lines and 8 dots.",
+    "it is 24: each line is ten, not one": "The answer is 24. Each line stands for ten.",
+    "Toy is right: 46": "The toy is right: 46.",
+    "agrees with 115": "Agrees with 115.",
+    "agrees with 411": "Agrees with 411.",
+    "agrees with 218": "Agrees with 218.",
+    "agrees with 6": "Agrees with 6.",
+    "says it should be 316": "Says it should be 316.",
+    "may write the two counts side by side": "Your child may write the two counts side by side.",
+    "may count each line as one": "Your child may count each line as one.",
+    "count aloud: the lines by tens, then on with each dot": "Count aloud: the lines by tens, then on with each dot."
+   }
+  },
+  "many-single-blocks": {
+   "title": "Tens and many ones",
+   "about": "Your child tells the number shown by ten-rods and more than ten single blocks."
+  }
+ }
+}

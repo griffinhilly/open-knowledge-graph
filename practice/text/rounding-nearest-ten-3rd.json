@@ -1,0 +1,149 @@
+{
+ "title": "Rounding to the nearest ten",
+ "intro": "Your child is learning to find the two tens around a number and pick the nearer one. A number ending in 5 is in the middle, and people agreed to go up, so all of 45 to 54 round to 50.",
+ "errors": {
+  "wrong-group": {
+   "means": "Your child may be guessing, or may not know yet what the question means.",
+   "next": "Have your child say the question in their own words. Then draw a line from 40 to 60 and find the number on it."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may always go up, may always go down, or may not know which way 5 goes.",
+   "next": "Draw the line between the two tens. Mark the middle, then put the number in."
+  },
+  "rounds-to-a-bigger-place": {
+   "means": "Your child may be rounding to another place than the one asked.",
+   "next": "Ask: \"Count by tens. Which two tens is the number between?\""
+  },
+  "goes-by-the-tens-digit": {
+   "means": "Your child may think that the tens digit stays the same, or may just change the ones digit to 0.",
+   "next": "Have your child count the steps from 47 to 40 and from 47 to 50."
+  },
+  "leaves-the-number": {
+   "means": "Your child may think that this number cannot be rounded, or may not know yet which numbers are tens.",
+   "next": "Count by tens together: 10, 20, 30. Ask: \"Which two tens is the number between?\""
+  },
+  "moves-a-ten": {
+   "means": "Your child may think that rounding always changes the number.",
+   "next": "Say: \"Count by tens. Did you say 40? Then 40 is a ten already, and it stays 40.\""
+  }
+ },
+ "tasks": {
+  "to-the-nearest-ten": {
+   "title": "Find the nearest ten",
+   "about": "This checks whether your child can round numbers up to 199 to the nearest ten."
+  },
+  "fives-and-tens": {
+   "title": "Numbers that end in 5 or 0",
+   "about": "This checks two special cases: a number that ends in 5 goes up, and a number that is a ten already stays. Some other numbers are mixed in."
+  },
+  "larger-numbers": {
+   "title": "Round bigger numbers",
+   "about": "This checks rounding numbers up to 999. Now and then one goes over to the next hundred, such as 398 to 400."
+  },
+  "does-it-round-to-fifty": {
+   "title": "Does it give 50?",
+   "about": "This checks whether your child can tell which numbers round to 50."
+  },
+  "just-in-the-middle": {
+   "title": "Right in the middle",
+   "materials": "paper and pencil",
+   "setup": "Draw a line from {lo} to {hi} with a small mark for every number. Put a dot at {n}.",
+   "say": "\"Someone says: {n} is just as near to {lo} as to {hi}, so {lo} is fine too.\" Ask: \"What is right about that? What have people agreed on? Why is it good to agree?\" Then: \"What about {b}? Is that an agreement too?\" Answer: {n} is 5 steps from each. At school we go up, to {hi}, so that everyone gets the same answer. It is a fact that {b} is nearer to {hi}.",
+   "watch": [
+    {
+     "see": "Tells apart what is nearer and what is agreed.",
+     "means": "Your child may know that 5 is a special case.",
+     "next": "Ask: \"What would happen if everyone did as they liked?\""
+    },
+    {
+     "see": "Says that {n} is nearer to {hi}.",
+     "means": "Your child may know the rule but not the reason.",
+     "next": "Count the steps to both ends together."
+    },
+    {
+     "see": "Says that rounding down is wrong because 5 is large.",
+     "means": "Your child may see a rule as a fact about numbers.",
+     "next": "Ask: \"How far is it from {lo}? And from {hi}?\""
+    },
+    {
+     "see": "Knows that some do it another way.",
+     "means": "That is right. Some computer programs use another rule for the middle.",
+     "next": "Say: \"Here we go up.\""
+    }
+   ]
+  },
+  "is-it-enough-money": {
+   "title": "Is it enough money?",
+   "materials": "paper and pencil",
+   "setup": "Say: \"Things in a shop cost {p}. You have ${have}. The prices include tax.\"",
+   "say": "Ask: \"Round each price to the nearest ten and add. Do you have enough?\" Then: \"Work it out exactly. What do you see?\" Ask: \"When is rounding good enough, and when not?\" Answer: rounded, {r}, so {s}. The exact sum is ${t}: {a}. What rounding did: {why}. Rounding is good for a quick look. When it is close, add the exact prices.",
+   "watch": [
+    {
+     "see": "Says which way the rounding went and what that does.",
+     "means": "Your child may see that rounding has a direction.",
+     "next": "Ask: \"How would you round to be on the safe side in a shop?\" (Every price up.)"
+    },
+    {
+     "see": "Trusts the rounded sum.",
+     "means": "Your child may think that rounded means right.",
+     "next": "Add the real prices together and compare."
+    },
+    {
+     "see": "Works it out exactly and does not round.",
+     "means": "That is right too. Rounding is for a quick look.",
+     "next": "Ask: \"What could you say after three seconds?\""
+    },
+    {
+     "see": "Rounds the sum, not each price.",
+     "means": "This is also a way, and it is often closer.",
+     "next": "Compare both ways."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fifty": "Round it to the nearest ten. Do you get 50? Tap one. Then tap the check mark.",
+  "fifty.yes": "For this number, 50 is the nearest ten.",
+  "fifty.no": "Another ten is nearer to this number than 50.",
+  "fifty.half": "45 is as far from 40 as from 50. People agreed to go up, to 50.",
+  "fifty.half55": "55 is as far from 50 as from 60. People agreed to go up, to 60.",
+  "fifty.is": "This number is 50 already.",
+  "fifty.is40": "40 is a ten already, so it stays 40.",
+  "tens.n25": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n25.why": "25 is 5 steps from 20 and 5 steps from 30. People agreed to go up, to 30.",
+  "tens.n65": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n65.why": "65 is 5 steps from 60 and 5 steps from 70. People agreed to go up, to 70.",
+  "tens.n85": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n85.why": "85 is 5 steps from 80 and 5 steps from 90. People agreed to go up, to 90.",
+  "tens.n95": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n95.why": "95 is 5 steps from 90 and 5 steps from 100. People agreed to go up, to 100.",
+  "tens.n135": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n135.why": "135 is 5 steps from 130 and 5 steps from 140. People agreed to go up, to 140.",
+  "tens.n155": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n155.why": "155 is 5 steps from 150 and 5 steps from 160. People agreed to go up, to 160.",
+  "tens.n175": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n175.why": "175 is 5 steps from 170 and 5 steps from 180. People agreed to go up, to 180.",
+  "tens.n195": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n195.why": "195 is 5 steps from 190 and 5 steps from 200. People agreed to go up, to 200.",
+  "tens.n40": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n40.why": "40 is a ten already, so it stays 40.",
+  "tens.n70": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n70.why": "70 is a ten already, so it stays 70.",
+  "tens.n100": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n100.why": "100 is a ten already, so it stays 100.",
+  "tens.n160": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n160.why": "160 is a ten already, so it stays 160.",
+  "tens.n24": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n24.why": "24 is 4 steps from 20 and 6 steps from 30. So 20 is nearer.",
+  "tens.n64": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n64.why": "64 is 4 steps from 60 and 6 steps from 70. So 60 is nearer.",
+  "tens.n94": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n94.why": "94 is 4 steps from 90 and 6 steps from 100. So 90 is nearer.",
+  "tens.n104": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n104.why": "104 is 4 steps from 100 and 6 steps from 110. So 100 is nearer.",
+  "tens.n36": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n36.why": "36 is 4 steps from 40 and 6 steps from 30. So 40 is nearer.",
+  "tens.n86": "Round this number to the nearest ten. What do you get? Tap one. Then tap the check mark.",
+  "tens.n86.why": "86 is 4 steps from 90 and 6 steps from 80. So 90 is nearer."
+ }
+}

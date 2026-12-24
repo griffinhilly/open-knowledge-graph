@@ -1,0 +1,494 @@
+{
+ "topic": "equivalent-fractions",
+ "understand": {
+  "same": "two fractions can name the same amount: 2/3 and 8/12",
+  "why": "cutting every part into 4 gives 4 times as many parts in all and 4 times as many taken: the amount stays",
+  "add": "adding the same number to top and bottom changes the amount, unless the fraction is 1",
+  "back": "dividing top and bottom by the same number joins small parts into larger ones",
+  "family": "4/6 and 6/9 are equal, though no whole number takes one to the other"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the missing number in two equal fractions"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells whether two fractions are the same amount"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "shows with one strip why times top and bottom keeps the amount"
+  },
+  "clock": {
+   "claim": "transfer",
+   "does": "finds equal fractions of an hour"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "judges a claim about equal fractions"
+  }
+ },
+ "errors": {
+  "adds-to-both": {
+   "looks": "writes 2/4 for 1/3",
+   "suggests": "may add the same number to top and bottom",
+   "next": "draw both: do they reach equally far?"
+  },
+  "keeps-the-top": {
+   "looks": "leaves the top number as it was",
+   "suggests": "may change one number only",
+   "next": "ask: every part was cut; were the colored ones cut too?"
+  },
+  "gives-the-step": {
+   "looks": "types the number to multiply by",
+   "suggests": "took the first step of two",
+   "next": "now use that number on the top as well"
+  },
+  "misses-equal-ones": {
+   "looks": "calls equal fractions different",
+   "suggests": "may go by the look of the numbers",
+   "next": "shrink both as far as they go, then compare"
+  },
+  "looks-for-one-step-only": {
+   "looks": "calls 4/6 and 6/9 different",
+   "suggests": "may only look for a whole number that takes one to the other; in one study most children had trouble with such pairs",
+   "next": "shrink both as far as they go"
+  },
+  "changes-one-number-only": {
+   "looks": "calls 3/8 and 6/8, or other unequal ones, the same",
+   "suggests": "may check one of the two numbers",
+   "next": "check the top and the bottom"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-missing-number",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracSame",
+   "params": {
+    "max": 48,
+    "by": [
+     2,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "same-amount-or-not",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "yes": "the same amount",
+     "no": "not the same amount"
+    },
+    "items": [
+     {
+      "t": "1/2 and 3/6",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "2/3 and 8/12",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "4/6 and 6/9",
+      "g": "yes",
+      "e": {
+       "no": "looks-for-one-step-only"
+      }
+     },
+     {
+      "t": "6/8 and 9/12",
+      "g": "yes",
+      "e": {
+       "no": "looks-for-one-step-only"
+      }
+     },
+     {
+      "t": "2/4 and 3/6",
+      "g": "yes",
+      "e": {
+       "no": "looks-for-one-step-only"
+      }
+     },
+     {
+      "t": "3/5 and 6/10",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "9/12 and 3/4",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "10/15 and 2/3",
+      "g": "yes",
+      "e": {
+       "no": "misses-equal-ones"
+      }
+     },
+     {
+      "t": "6/9 and 8/12",
+      "g": "yes",
+      "e": {
+       "no": "looks-for-one-step-only"
+      }
+     },
+     {
+      "t": "4/10 and 6/15",
+      "g": "yes",
+      "e": {
+       "no": "looks-for-one-step-only"
+      }
+     },
+     {
+      "t": "5/5 and 8/8",
+      "g": "yes",
+      "e": {
+       "no": "looks-for-one-step-only"
+      }
+     },
+     {
+      "t": "3/12 and 2/8",
+      "g": "yes",
+      "e": {
+       "no": "looks-for-one-step-only"
+      }
+     },
+     {
+      "t": "1/3 and 2/4",
+      "g": "no",
+      "e": {
+       "yes": "adds-to-both"
+      },
+      "w": "add"
+     },
+     {
+      "t": "2/3 and 3/4",
+      "g": "no",
+      "e": {
+       "yes": "adds-to-both"
+      },
+      "w": "add"
+     },
+     {
+      "t": "3/5 and 5/7",
+      "g": "no",
+      "e": {
+       "yes": "adds-to-both"
+      },
+      "w": "add"
+     },
+     {
+      "t": "4/6 and 6/8",
+      "g": "no",
+      "e": {
+       "yes": "adds-to-both"
+      },
+      "w": "add"
+     },
+     {
+      "t": "2/5 and 4/7",
+      "g": "no",
+      "e": {
+       "yes": "adds-to-both"
+      },
+      "w": "add"
+     },
+     {
+      "t": "5/6 and 7/8",
+      "g": "no",
+      "e": {
+       "yes": "adds-to-both"
+      },
+      "w": "add"
+     },
+     {
+      "t": "3/8 and 6/8",
+      "g": "no",
+      "e": {
+       "yes": "changes-one-number-only"
+      }
+     },
+     {
+      "t": "2/3 and 6/8",
+      "g": "no",
+      "e": {
+       "yes": "changes-one-number-only"
+      }
+     },
+     {
+      "t": "6/9 and 3/5",
+      "g": "no",
+      "e": {
+       "yes": "changes-one-number-only"
+      }
+     },
+     {
+      "t": "4/10 and 2/4",
+      "g": "no",
+      "e": {
+       "yes": "changes-one-number-only"
+      }
+     },
+     {
+      "t": "1/4 and 3/9",
+      "g": "no",
+      "e": {
+       "yes": "changes-one-number-only"
+      }
+     },
+     {
+      "t": "2/9 and 4/11",
+      "g": "no",
+      "e": {
+       "yes": "adds-to-both"
+      },
+      "w": "add"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "cut-every-part-again",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "2",
+      "d": "3",
+      "step": "8",
+      "k": "2",
+      "N": "4",
+      "D": "6"
+     },
+     {
+      "n": "3",
+      "d": "4",
+      "step": "6",
+      "k": "2",
+      "N": "6",
+      "D": "8"
+     },
+     {
+      "n": "1",
+      "d": "2",
+      "step": "12",
+      "k": "4",
+      "N": "4",
+      "D": "8"
+     },
+     {
+      "n": "2",
+      "d": "3",
+      "step": "8",
+      "k": "4",
+      "N": "8",
+      "D": "12"
+     }
+    ]
+   },
+   "materials": "paper strip, 24 cm long | ruler | two pencils of different color",
+   "setup": "draw a line every {step} cm, so that the strip has {d} equal parts | color {n} of them",
+   "ask": "say: this is {n}/{d} | say: now cut every part into {k} equal parts, with thin lines, also the parts with no color | ask before drawing: how many parts will there be in all? how many colored? | draw and count | ask: did the colored piece get longer? so what has changed, and what has not? | answer: {N}/{D}, the same length as before",
+   "watch": [
+    {
+     "see": "says that both numbers grow {k} times and the amount stays",
+     "means": "may see why the rule works",
+     "next": "ask: which fraction do you get if every part is cut into 10 equal pieces?"
+    },
+    {
+     "see": "cuts only the colored parts",
+     "means": "very common; then the parts are no longer equal",
+     "next": "ask: are all the parts the same size now?"
+    },
+    {
+     "see": "thinks {N}/{D} is more, because its numbers are larger",
+     "means": "may read two whole numbers and not one amount",
+     "next": "lay a finger at the end of the colored piece: did it move?"
+    },
+    {
+     "see": "goes straight to the answer with a rule",
+     "means": "right, but the reason is still open",
+     "next": "ask: where can you see the times {k} on the strip?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fractions-of-an-hour",
+   "can": "clock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1/2",
+      "tw": "6/12",
+      "six": "30/60",
+      "m": "30"
+     },
+     {
+      "f": "1/3",
+      "tw": "4/12",
+      "six": "20/60",
+      "m": "20"
+     },
+     {
+      "f": "3/4",
+      "tw": "9/12",
+      "six": "45/60",
+      "m": "45"
+     },
+     {
+      "f": "2/3",
+      "tw": "8/12",
+      "six": "40/60",
+      "m": "40"
+     },
+     {
+      "f": "5/6",
+      "tw": "10/12",
+      "six": "50/60",
+      "m": "50"
+     }
+    ]
+   },
+   "materials": "a clock with hands, or a drawn clock face with 12 numbers | paper and pencil",
+   "setup": "agree: once around the clock is one whole hour",
+   "ask": "say: a cake needs {f} of an hour. How many minutes is that? | ask: the numbers cut the clock into 12 equal parts. How many twelfths are {f}? | then: how many sixtieths? | answer: {tw} and {six}: {m} minutes",
+   "watch": [
+    {
+     "see": "cuts the clock into the parts the bottom number names, then counts the small ones",
+     "means": "may use equal fractions, not only write them",
+     "next": "ask: which other fractions of an hour are whole minutes?"
+    },
+    {
+     "see": "knows the minutes, not the twelfths",
+     "means": "half the way",
+     "next": "count the five-minute steps up to {m}"
+    },
+    {
+     "see": "adds the same number to top and bottom",
+     "means": "may look for a pattern in the numbers alone",
+     "next": "show the fraction on the clock face and count"
+    },
+    {
+     "see": "writes another equal fraction",
+     "means": "right as well",
+     "next": "ask: how do you know that it is equal?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-so",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "3/4 is the same as 4/5: I added 1 to both",
+      "ans": "no: 3/4 lacks one fourth, 4/5 lacks only one fifth, so 4/5 is a little more"
+     },
+     {
+      "says": "4/6 and 6/9 are equal, even though 4 times a whole number is never 6",
+      "ans": "yes: both are 2/3"
+     },
+     {
+      "says": "I shrank 6/8 to 3/4, so now I have less",
+      "ans": "no: half as many parts, each twice as large"
+     },
+     {
+      "says": "5/5 and 6/6 are the same, though I only added 1 to both",
+      "ans": "yes: both are 1 whole; for a fraction other than 1 the trick fails, try 1/2 and 2/3"
+     },
+     {
+      "says": "10/20 is more than 1/2, because there are more parts",
+      "ans": "no: more parts, but smaller ones; ten twentieths are one half"
+     }
+    ]
+   },
+   "materials": "paper and pencil | two strips the same length",
+   "setup": "read it out as if you had heard it somewhere, no hint in your face",
+   "ask": "say: somebody told me: {says} | ask: is that so? how could you show it? | answer: {ans} | then your child makes up one for you, true or false",
+   "watch": [
+    {
+     "see": "draws it, or works both down to the smallest numbers",
+     "means": "may have a way to check",
+     "next": "ask: which way is quicker here?"
+    },
+    {
+     "see": "answers yes or no without a reason",
+     "means": "could be luck: only two answers",
+     "next": "ask: how would you show that to somebody who does not believe you?"
+    },
+    {
+     "see": "compares the numbers one by one",
+     "means": "may see two whole numbers and not one amount",
+     "next": "draw both on strips of the same length"
+    },
+    {
+     "see": "has a right reason of another kind, such as money or time",
+     "means": "good",
+     "next": "use it on one more"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which of two fractions is more": "comparing-fractions",
+  "adding": "adding-fractions-like-denominators"
+ },
+ "sources": [
+  "https://par.nsf.gov/biblio/10320061",
+  "https://ies.ed.gov/ncee/WWC/PracticeGuide/15",
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf"
+ ],
+ "lines": {
+  "same": "Are the two fractions the same amount?",
+  "same.yes": "top and bottom shrink to the same smallest fraction, so the amount is the same",
+  "same.no": "they do not shrink to the same smallest fraction, so the amounts differ",
+  "same.add": "the same number was added to top and bottom; here that changes the amount: they do not shrink to the same smallest fraction"
+ }
+}

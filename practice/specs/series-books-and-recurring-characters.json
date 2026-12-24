@@ -1,0 +1,539 @@
+{
+ "topic": "series-books-and-recurring-characters",
+ "understand": {
+  "what": "a series is a group of books that belong together: the same people, the same place or world, or one long story",
+  "order": "some series can be read in any order, others tell one long story; the back or the first page often shows which",
+  "again": "people who come back have habits, wishes and fears that you get to know",
+  "grow": "in some series they grow and change, in others they stay the same; both can be good",
+  "spoil": "a later book can give away an earlier one; ask before you tell",
+  "free": "you may read them all, one of them, the same one again, or stop",
+  "other": "comics, cartoons and stories told at home can have people who come back, too"
+ },
+ "can": {
+  "start": {
+   "claim": "recognize",
+   "does": "says if a series can be begun anywhere"
+  },
+  "stay": {
+   "claim": "recognize",
+   "does": "finds what stayed, what changed and what an earlier book explains"
+  },
+  "hero": {
+   "claim": "produce",
+   "does": "makes up somebody who comes back in three small stories"
+  },
+  "new": {
+   "claim": "explain",
+   "does": "helps a newcomer into the middle of a series without spoiling it"
+  },
+  "would": {
+   "claim": "transfer",
+   "does": "puts somebody from a series into a new place and says what they would do"
+  }
+ },
+ "errors": {
+  "must-start-at-one": {
+   "looks": "thinks one has to begin with book 1",
+   "suggests": "careful; it is only needed in some",
+   "next": "ask: does each book finish its own story?"
+  },
+  "any-order-will-do": {
+   "looks": "thinks any order will do",
+   "suggests": "so it is in many series, but not here",
+   "next": "ask: what would you not understand?"
+  },
+  "sees-only-the-same": {
+   "looks": "sees the same scene and not the change",
+   "suggests": "may look at the thing that comes back",
+   "next": "ask: what does the person do this time?"
+  },
+  "takes-the-words": {
+   "looks": "believes the words and passes over the sign",
+   "suggests": "may have forgotten what book 1 told",
+   "next": "ask: when does he do that?"
+  },
+  "mixes-up-the-people": {
+   "looks": "mixes up who is who",
+   "suggests": "names are easy to lose",
+   "next": "say what we know about each one"
+  },
+  "all-heroes-grow": {
+   "looks": "thinks that every hero gets older",
+   "suggests": "that is so in some series",
+   "next": "read the second sentence again"
+  },
+  "one-hero-only": {
+   "looks": "looks for one hero",
+   "suggests": "may expect one hero, as many series have",
+   "next": "ask: what is in all three books?"
+  },
+  "overlooks-a-small-word": {
+   "looks": "reads past a small word such as again",
+   "suggests": "small words are easy to miss",
+   "next": "ask: which word tells you about earlier?"
+  },
+  "gives-it-away": {
+   "looks": "tells what the friend wants to find out",
+   "suggests": "may be full of it",
+   "next": "ask: what would you have liked to know before?"
+  },
+  "must-finish": {
+   "looks": "thinks one has to finish a series",
+   "suggests": "may take reading for a duty",
+   "next": "say: a series is there for you, not you for it"
+  },
+  "does-not-use-the-earlier-books": {
+   "looks": "guesses without using what is known",
+   "suggests": "may go by own taste",
+   "next": "ask: what has she done every time before?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-to-begin",
+   "can": "start",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "start",
+    "groups": {
+     "a": "with any of the books",
+     "b": "best with the first book"
+    },
+    "items": [
+     {
+      "t": "Book 1: a lost cat, found. Book 2: a lost goat, found.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "Book 1 ends with a door. Book 2 begins behind it.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "Every book has a case of its own, solved at the end.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "The search for the ring goes on through five books.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "Ten books, ten vacations of the same family.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "Book 3 starts: “After what happened to Finn ...”",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "Each book is about another child in the class.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "Who the masked man is comes out in the last book.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "The clown has a new job in every book.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "The war goes on from the first book to the last.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "On the back it says: read them in any order.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "Every book stops in the middle of a chase.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "Book 4 has nine short jokes about Bob the bear, like book 3.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "The egg from the start is a grown dragon later on.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "Every book tells of one day at the zoo.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "In book 2 the town is gone. Book 1 tells why.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "Book 6: the twins visit a farm and go home again.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "Each book picks up the day after the last one ends.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     },
+     {
+      "t": "A new town and a new trouble, solved by the last page.",
+      "g": "a",
+      "e": {
+       "b": "must-start-at-one"
+      }
+     },
+     {
+      "t": "In book 1 they set sail. In book 5 they reach land.",
+      "g": "b",
+      "e": {
+       "a": "any-order-will-do"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-stays-what-changes",
+   "can": "stay",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "stay",
+    "items": [
+     {
+      "id": "bell",
+      "show": "Book 1: The doorbell rang, and Dot hid under the bed. Book 5: The doorbell rang. Dot counted to three and opened the door.",
+      "a": "Dot dares to open the door",
+      "no": {
+       "Dot does not hear the bell": "not-in-the-text",
+       "nothing, the bell rings again": "sees-only-the-same"
+      }
+     },
+     {
+      "id": "buttons",
+      "show": "Book 1: When Gus was nervous, he counted his buttons. Book 3: “It is only a test,” said Gus. He had reached button nine.",
+      "a": "nervous",
+      "no": {
+       "quite calm": "takes-the-words",
+       "proud": "not-in-the-text"
+      }
+     },
+     {
+      "id": "plum",
+      "show": "Book 1: Mr. Plum shouted at everybody who came near his gate. Book 3: When he was ten, his dog ran out through that gate and never came back.",
+      "a": "a reason for his shouting",
+      "no": {
+       "the end of his shouting": "not-in-the-text",
+       "another Mr. Plum with a dog": "mixes-up-the-people"
+      }
+     },
+     {
+      "id": "grow",
+      "show": "Kit is in second grade in book 1 and in fourth grade in book 6. Rolf is eight in all forty books about him.",
+      "a": "only Kit",
+      "no": {
+       "only Rolf": "mixes-up-the-people",
+       "both": "all-heroes-grow"
+      }
+     },
+     {
+      "id": "town",
+      "show": "Book 1 is about Mia, book 2 about her uncle, and book 3 about the mayor. All of it happens in Orr.",
+      "a": "the town of Orr",
+      "no": {
+       "Mia and her problems": "one-hero-only",
+       "the uncle’s adventures": "one-hero-only"
+      }
+     },
+     {
+      "id": "cellar",
+      "show": "You open book 3 first and read: “Not the cellar again!” cried Tess.",
+      "a": "something happened there before",
+      "no": {
+       "Tess has never been in a cellar": "overlooks-a-small-word",
+       "the cellar is brand new": "overlooks-a-small-word"
+      }
+     },
+     {
+      "id": "secret",
+      "show": "Your friend is about to start book 2. You have read them all. In book 2 it comes out who stole the crown.",
+      "a": "a secret comes out in it",
+      "no": {
+       "it was the king’s own brother": "gives-it-away",
+       "the thief is caught in the last book": "gives-it-away"
+      }
+     },
+     {
+      "id": "bored",
+      "show": "Omar loved books 1 to 3. Book 4 bores him, and there are nine more.",
+      "a": "stop, or try another one",
+      "no": {
+       "read all nine, he has begun": "must-finish",
+       "say that he never liked them": "not-in-the-text"
+      }
+     },
+     {
+      "id": "guess",
+      "show": "In five books Ada always gives her food to somebody who is hungrier. In book 6 she has one apple left. A thin horse looks over the fence.",
+      "a": "give the horse her apple",
+      "no": {
+       "eat it before the horse can": "does-not-use-the-earlier-books",
+       "sell it at the market": "does-not-use-the-earlier-books"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "here-they-come-again",
+   "can": "hero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a taxi driver with a talking map",
+      "first": "the map is wrong for the first time"
+     },
+     {
+      "who": "a girl who mends things",
+      "first": "somebody brings her a thing that nobody knows the name of"
+     },
+     {
+      "who": "a dog who guards a lighthouse",
+      "first": "a visitor comes in the fog"
+     },
+     {
+      "who": "two cousins who run a very small circus",
+      "first": "the tent has blown away"
+     }
+    ]
+   },
+   "materials": "paper for notes",
+   "setup": "child makes up somebody who will come back three times: {who} | three things stay the same: something they always carry, something they always say, something they are afraid of",
+   "ask": "today child tells the first small story: {first} | on two other days two more, each with a new trouble | you listen for the three things that stay | after the third ask: did they change, or stay just as they were? which do you want? | ask: could somebody begin with the third story? what would they not understand?",
+   "watch": [
+    {
+     "see": "the three things come back and matter",
+     "means": "may see how one gets to know somebody over many books",
+     "next": "child draws the cover of the fourth one"
+    },
+    {
+     "see": "it is somebody else each time",
+     "means": "new ideas are pushing in",
+     "next": "read the notes aloud before you begin"
+    },
+    {
+     "see": "the same thing happens again",
+     "means": "like some real series",
+     "next": "ask: what if this time what they always carry were lost?"
+    },
+    {
+     "see": "wants somebody from a show they love",
+     "means": "fine; many begin like that",
+     "next": "ask for one thing that is new and their own"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "getting-in-at-the-middle",
+   "can": "new",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a series of books that your child knows",
+      "a cartoon or a show with many parts",
+      "a comic",
+      "the stories that are told again and again at your home"
+     ],
+     "time": [
+      "four sentences",
+      "the time it takes to put on two shoes",
+      "as long as you both like"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "choose {from} | you are new, and want to start in the middle",
+   "ask": "child has {time} to tell you what you need: who are they, what do they want, what must you know from before? | rule: no secrets given away; if there is one, child may say only that there is one | then you ask two questions | child decides which can be answered without spoiling | ask: what did you leave out, and why?",
+   "watch": [
+    {
+     "see": "says just enough and guards the secret",
+     "means": "may know what a newcomer needs",
+     "next": "do the same for something that you know and child does not"
+    },
+    {
+     "see": "tells everything from the beginning",
+     "means": "it is all dear to them",
+     "next": "ask: if I had only one minute before it starts?"
+    },
+    {
+     "see": "gives the secret away",
+     "means": "hard to hold back",
+     "next": "laugh; ask: how could one hint at it?"
+    },
+    {
+     "see": "says that you must begin with book 1",
+     "means": "may be right for this one",
+     "next": "ask: what would I miss if I did not?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-would-they-do",
+   "can": "would",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "at your table, and the soup is too salty",
+      "in a shop, and they have found a wallet",
+      "on a bus that has broken down",
+      "at a party where they know nobody"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "choose somebody who comes back in many stories, from a book, a comic, a show or your own tales | now they are here: {place}",
+   "ask": "child says what they would do, and what they would say | after each ask: how do you know? what did they do before that was like it? | you say something they would never do; child tells you why not | then ask: what would surprise you, and would you still believe it?",
+   "watch": [
+    {
+     "see": "gives a proof from an earlier story",
+     "means": "may know the person, not only the name",
+     "next": "let two people from different series meet there"
+    },
+    {
+     "see": "says what child would do",
+     "means": "easy to slip into",
+     "next": "ask: and is that how they are?"
+    },
+    {
+     "see": "knows only how they look",
+     "means": "has perhaps seen few stories",
+     "next": "choose somebody child knows better"
+    },
+    {
+     "see": "you disagree",
+     "means": "good; both look for proof",
+     "next": "whoever finds two proofs may go on"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which series is best": "taste",
+  "naming real series in a game": "it would test which books a home has",
+  "collecting or buying all of them": "costs money; libraries and stories told at home will do"
+ },
+ "sources": [
+  "https://www.readingrockets.org/blogs/page-by-page/series-books",
+  "https://www.scholastic.com/parents/books-and-reading/raise-a-reader-blog/the-magic-tree-house-kids.print.html",
+  "https://en.wikipedia.org/wiki/Percy_Jackson_%26_the_Olympians",
+  "https://en.wikipedia.org/wiki/Wings_of_Fire_(novel_series)",
+  "https://daily.jstor.org/do-series-books-turn-kids-off-adult-approved-novels"
+ ],
+ "lines": {
+  "start": "this is what you know about a series. where can you begin?",
+  "start.a": "each book has its own story and finishes it, so you can begin where you like",
+  "start.b": "one story goes on from book to book; if you begin later, you miss what came before",
+  "stay.bell": "what has changed?",
+  "stay.bell.why": "the same bell, another Dot; writers often repeat a scene to show a change",
+  "stay.buttons": "how does Gus feel in book 3?",
+  "stay.buttons.why": "book 1 told us what the counting means; readers of a series know such signs",
+  "stay.plum": "what does book 3 give us?",
+  "stay.plum.why": "he is the same man; now we know more about him, so he looks different to us",
+  "stay.grow": "who gets older?",
+  "stay.grow.why": "in some series the people grow up, and in others time stands still; both are common",
+  "stay.town": "what holds this series together?",
+  "stay.town.why": "the hero changes, but the place stays; a series can also share a world and not a hero",
+  "stay.cellar": "what can you guess?",
+  "stay.cellar.why": "again tells you that there was an earlier time, most likely in book 1 or 2",
+  "stay.secret": "what can you say without spoiling it?",
+  "stay.secret.why": "your friend can still find out alone; the other two take that away",
+  "stay.bored": "what can Omar do?",
+  "stay.bored.why": "you may leave a series at any time and come back later, or not",
+  "stay.guess": "what will Ada most likely do?",
+  "stay.guess.why": "she has done so five times; but a writer may surprise you"
+ }
+}

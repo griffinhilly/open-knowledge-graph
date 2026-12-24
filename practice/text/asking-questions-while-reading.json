@@ -1,0 +1,158 @@
+{
+ "title": "Asking questions while reading",
+ "intro": "Your child is learning that a question gives a reader something to look for, and shows what they have not understood yet.",
+ "errors": {
+  "misses-a-clue": {
+   "means": "Your child may look only for the exact words.",
+   "next": "Find a clue together and ask what it tells, such as what a wet umbrella says about the weather."
+  },
+  "makes-it-up": {
+   "means": "Your child may fill the gap from their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "misses-the-words": {
+   "means": "Your child may have read past it.",
+   "next": "Read the text again and stop at the words that answer the question."
+  },
+  "grabs-a-word": {
+   "means": "Your child may look for a word seen before, not for the answer.",
+   "next": "Read the question again, then the whole sentence around that word."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all the choices, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be reading only the first word of each question.",
+   "next": "Ask the question aloud, give the answer and ask if it sounds right."
+  }
+ },
+ "tasks": {
+  "answer-from-the-text": {
+   "title": "Answer from the text",
+   "about": "Your child answers from the words or clues, and sees when the text does not tell."
+  },
+  "what-was-the-question": {
+   "title": "What was the question",
+   "about": "Your child matches a question to its answer."
+  },
+  "stop-and-wonder": {
+   "title": "Stop and wonder",
+   "materials": "Paper and a pencil.",
+   "setup": "Read the story aloud in three parts, or let your child read it. Part 1: {p1} Part 2: {p2} Part 3: {p3}",
+   "say": "After part 1 ask, \"What do you want to know?\" Your child says or writes one or two questions. Do the same after part 2. At the end ask of each, \"Did the words answer it, can we work it out, or is it still open?\" Still open here is {open}. Ask, \"Which question made you listen hardest?\"",
+   "watch": [
+    {
+     "see": "Asks about something the next part might tell.",
+     "means": "Your child may be thinking ahead and listening for it.",
+     "next": "Do it with a chapter of a real book, with one stop on each page or two."
+    },
+    {
+     "see": "Asks questions that are already answered.",
+     "means": "Your child may be asking because a question was wanted.",
+     "next": "Say, \"I do not know why he did that. What puzzles you?\""
+    },
+    {
+     "see": "Says they have no questions.",
+     "means": "Your child may have understood it all, or may not be used to asking.",
+     "next": "Offer a start, \"I wonder why ...\", or go on and ask at the next stop."
+    },
+    {
+     "see": "Asks one that nobody can answer.",
+     "means": "Those can be the best ones.",
+     "next": "Make up two answers that would fit."
+    },
+    {
+     "see": "Answers the questions and does not ask.",
+     "means": "Your child likes to work things out.",
+     "next": "Change places. Your child asks and you must find the answer."
+    }
+   ]
+  },
+  "lost-in-the-text": {
+   "title": "Lost in the text",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {text}",
+   "say": "Your child reads it. Say, \"Something here is not clear, or is easy to miss. Which question would you ask?\" Then, \"Read it again. Can you find the answer, or what would the writer have to add?\" One good question for you: {q} What can be said: {fix}. Ask, \"Is being lost a sign of a bad reader?\" No, good readers notice it and go back.",
+   "watch": [
+    {
+     "see": "Finds the unclear place and goes back to it.",
+     "means": "Your child may be checking their own understanding while reading.",
+     "next": "Ask your child to mark one such place in their own book today."
+    },
+    {
+     "see": "Says all is clear.",
+     "means": "Your child may have settled on one reading without noticing.",
+     "next": "Ask the question for them, then ask, \"How do you know?\""
+    },
+    {
+     "see": "Asks another good question.",
+     "means": "That is fine, since there is more than one.",
+     "next": "Follow that one first."
+    },
+    {
+     "see": "Knows it is unclear and wants to stop.",
+     "means": "Being lost is no fun.",
+     "next": "Read it aloud together, one sentence at a time."
+    }
+   ]
+  },
+  "ask-the-facts": {
+   "title": "Ask the facts",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the text, or read it aloud: {text}",
+   "say": "Ask, \"Write two questions this text gives you that it does not answer.\" Some that people ask: {more} Then ask, \"Where could you find out? How would you know the answer is good?\" Good signs are a source that says who wrote it and how they know, and two sources that agree. Choose one question and look for the answer together.",
+   "watch": [
+    {
+     "see": "Asks something the text leaves open and knows where to look.",
+     "means": "Your child may be using questions to learn more.",
+     "next": "Keep a page of questions for the library."
+    },
+    {
+     "see": "Asks something the text tells.",
+     "means": "Your child may have missed it, or wants to check.",
+     "next": "Find the words together, then ask, \"What does it not say?\""
+    },
+    {
+     "see": "Wants to ask a phone or a computer.",
+     "means": "That is a start, but it can be wrong.",
+     "next": "Find a second source that says who wrote it."
+    },
+    {
+     "see": "Finds an answer that disagrees with the text.",
+     "means": "This is well worth it.",
+     "next": "Ask, \"How could we decide?\""
+    }
+   ],
+   "safety": "For an online search, an adult sits beside your child. Type no names or addresses."
+  }
+ },
+ "lines": {
+  "where.boot": "Where is the house key now? Tap one. Then tap the check mark.",
+  "where.boot.why": "The words say it. He dropped it into an old boot.",
+  "where.game": "Why did the game stop? Tap one. Then tap the check mark.",
+  "where.game.why": "The lights went out just before. Nothing says it rained or that noise mattered.",
+  "where.soup": "How many people came? Tap one. Then tap the check mark.",
+  "where.soup.why": "The words say only six came. Nine is the number he cooked for.",
+  "where.goat": "Why did Ana feed the goat? Tap one. Then tap the check mark.",
+  "where.goat.why": "The word because leads to the reason. Ben had forgotten it.",
+  "where.umbrella": "What was the weather like? Tap one. Then tap the check mark.",
+  "where.umbrella.why": "No word says rain, but a dripping umbrella, a puddle and boots point to it.",
+  "where.candles": "What day was it for Rosa? Tap one. Then tap the check mark.",
+  "where.candles.why": "Singing, and candles that she blows out, point to a birthday.",
+  "where.street": "What time of day was it? Tap one. Then tap the check mark.",
+  "where.street.why": "It was getting dark, the lights came on and people cooked supper.",
+  "where.ladder": "How did Dad feel about the ladder? Tap one. Then tap the check mark.",
+  "where.ladder.why": "Shaking hands and a step back are clues that he was afraid.",
+  "where.cello": "Why was the man going to the harbor? Tap one. Then tap the check mark.",
+  "where.cello.why": "Both could be true, but no word points to either.",
+  "where.coin": "Who lost the coin? Tap one. Then tap the check mark.",
+  "where.coin.why": "The text tells where it lay, and nothing about who dropped it.",
+  "where.ship": "How old is the captain? Tap one. Then tap the check mark.",
+  "where.ship.why": "Forty is the number of years at sea. The age itself is not told.",
+  "where.hut": "How long did it take to build the hut? Tap one. Then tap the check mark.",
+  "where.hut.why": "The text tells that the hut was good, not how long the work took.",
+  "question": "This is the answer. What was the question? Tap one. Then tap the check mark.",
+  "question.why": "Ask each question aloud and give this answer. Only one of them makes sense."
+ }
+}

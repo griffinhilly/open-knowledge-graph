@@ -1,0 +1,480 @@
+{
+ "topic": "asking-questions-while-reading",
+ "understand": {
+  "why": "a question gives you something to look for, and it shows you what you have not understood",
+  "when": "before, during and after reading",
+  "both": "a question can come from wonder or from being lost; both are useful, and when you are lost the next step is to read that part again",
+  "where": "some answers stand in the text | some you work out from clues and what you know | some the text never gives",
+  "back": "go back to your questions: a question you never look at again does little",
+  "facts": "works for stories and for texts about real things"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "answers from the words or the clues of a text, and sees when the text does not tell"
+  },
+  "word": {
+   "claim": "recognize",
+   "does": "matches a question to its answer"
+  },
+  "wonder": {
+   "claim": "produce",
+   "does": "asks own questions at stops in a story and follows them up"
+  },
+  "stuck": {
+   "claim": "explain",
+   "does": "uses a question to mend a muddle"
+  },
+  "facts": {
+   "claim": "transfer",
+   "does": "asks questions of a text about real things and says where to look"
+  }
+ },
+ "errors": {
+  "misses-a-clue": {
+   "looks": "says there is no way to tell, or something the clues speak against",
+   "suggests": "may look only for the exact words",
+   "next": "ask: what does the wet umbrella tell you?"
+  },
+  "makes-it-up": {
+   "looks": "gives an answer that nothing in the text supports",
+   "suggests": "may fill the gap from own ideas",
+   "next": "ask: which words say so?"
+  },
+  "misses-the-words": {
+   "looks": "says there is no way to tell where the words say it",
+   "suggests": "may have read past it",
+   "next": "read the text again and stop at the words that answer the question"
+  },
+  "grabs-a-word": {
+   "looks": "picks something named in the text that does not answer the question",
+   "suggests": "may look for a word seen before, not for the answer",
+   "next": "read the question again, then the whole sentence around that word"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a question the answer does not fit",
+   "suggests": "may be reading only the first word",
+   "next": "ask the question aloud and give the answer; does it sound right?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "answer-from-the-text",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "where",
+    "silent": true,
+    "items": [
+     {
+      "id": "boot",
+      "a": "in an old boot",
+      "no": {
+       "on its hook": "grabs-a-word",
+       "no way to tell": "misses-the-words"
+      },
+      "show": "Tom came home with the house key. The dog looked up. Tom did not hang the key on its hook. He dropped it into an old boot and closed the cupboard."
+     },
+     {
+      "id": "game",
+      "a": "it got too dark",
+      "no": {
+       "it rained": "makes-it-up",
+       "the crowd was too loud": "grabs-a-word"
+      },
+      "show": "The game had just begun. The crowd was loud and the grass was dry. Then the lights went out, and everyone was sent home."
+     },
+     {
+      "id": "soup",
+      "a": "six",
+      "no": {
+       "nine": "grabs-a-word",
+       "no way to tell": "misses-the-words"
+      },
+      "show": "Grandpa cooked soup for nine people. Only six came. He gave what was left to the neighbors."
+     },
+     {
+      "id": "goat",
+      "a": "Ben forgot to do it",
+      "no": {
+       "it was her job": "makes-it-up",
+       "she had fed the hens": "grabs-a-word"
+      },
+      "show": "Ana fed the hens at six. Then she gave the goat some hay, because Ben had forgotten it."
+     },
+     {
+      "id": "umbrella",
+      "a": "it was rainy",
+      "no": {
+       "it was hot": "misses-a-clue",
+       "no way to tell": "misses-a-clue"
+      },
+      "show": "Lena stopped at the door and shook her umbrella. A small puddle grew on the mat. \"Keep your boots on,\" she called to Max."
+     },
+     {
+      "id": "candles",
+      "a": "her birthday",
+      "no": {
+       "her first day at school": "makes-it-up",
+       "no way to tell": "misses-a-clue"
+      },
+      "show": "Rosa took a deep breath. Everyone stopped singing and looked at her. With one blow all nine candles went out."
+     },
+     {
+      "id": "street",
+      "a": "evening",
+      "no": {
+       "early morning": "misses-a-clue",
+       "noon": "misses-a-clue"
+      },
+      "show": "Kim could hardly see the path now. One by one the streetlights came on, and the smell of supper came from the windows."
+     },
+     {
+      "id": "ladder",
+      "a": "afraid",
+      "no": {
+       "bored": "misses-a-clue",
+       "proud of himself": "misses-a-clue"
+      },
+      "show": "Dad looked up at the roof. He put one foot on the ladder and took it off again. His hands were shaking. \"Maybe tomorrow,\" he said."
+     },
+     {
+      "id": "cello",
+      "a": "no way to tell",
+      "no": {
+       "to play in a concert": "makes-it-up",
+       "to sell it": "makes-it-up"
+      },
+      "show": "A man got on the bus with a cello. There was no seat for it, so he stood and held it all the way to the harbor."
+     },
+     {
+      "id": "coin",
+      "a": "no way to tell",
+      "no": {
+       "a teacher": "makes-it-up",
+       "one of her friends": "makes-it-up"
+      },
+      "show": "Nia found a coin on the path behind the school. She turned it over twice and put it in her pocket."
+     },
+     {
+      "id": "ship",
+      "a": "no way to tell",
+      "no": {
+       "forty years old": "grabs-a-word",
+       "just sixty": "makes-it-up"
+      },
+      "show": "The ship left at dawn. The captain had sailed for forty years and knew each rock by name."
+     },
+     {
+      "id": "hut",
+      "a": "no way to tell",
+      "no": {
+       "one whole afternoon": "makes-it-up",
+       "two weeks": "makes-it-up"
+      },
+      "show": "Two boys built a hut of branches. When it rained they sat inside, and not one drop came through."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-the-question",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "question",
+    "pairs": [
+     {
+      "q": "Because the bridge was closed.",
+      "a": "Why did they turn back?",
+      "near": [
+       "How did they open the box?",
+       "Where was the lamp?"
+      ]
+     },
+     {
+      "q": "At the back of the barn.",
+      "a": "Where was the lamp?",
+      "near": [
+       "When did they arrive?"
+      ]
+     },
+     {
+      "q": "Last Tuesday, just before noon.",
+      "a": "When did they arrive?",
+      "near": [
+       "How often do they meet?",
+       "Where was the lamp?"
+      ]
+     },
+     {
+      "q": "My aunt and her neighbor.",
+      "a": "Who baked the bread?",
+      "near": [
+       "What did they find?"
+      ]
+     },
+     {
+      "q": "With a spoon and a lot of patience.",
+      "a": "How did they open the box?",
+      "near": [
+       "Why did they turn back?"
+      ]
+     },
+     {
+      "q": "An old green umbrella.",
+      "a": "What did they find?",
+      "near": [
+       "Who baked the bread?"
+      ]
+     },
+     {
+      "q": "About two hundred.",
+      "a": "How many people came?",
+      "near": [
+       "How often do they meet?"
+      ]
+     },
+     {
+      "q": "Twice a week.",
+      "a": "How often do they meet?",
+      "near": [
+       "When did they arrive?",
+       "How many people came?"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "stop-and-wonder",
+   "can": "wonder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p1": "Every evening Mr. Lund put two cups on the table. He lived alone.",
+      "p2": "At seven he poured the tea, one cup for himself and one for the empty chair. Then he turned the radio up, and he talked and laughed.",
+      "p3": "On Friday there was a knock. \"I hear you through the wall every night,\" said the new neighbor. \"I would like to know how the story ends.\" Mr. Lund pulled out the empty chair.",
+      "open": "who the cup was for before that evening"
+     },
+     {
+      "p1": "On Monday there was a ladder against the library wall. On Tuesday it was gone.",
+      "p2": "On Wednesday the clock on the roof, which had stood still for ten years, struck nine.",
+      "p3": "On Thursday Bea saw oil on her teacher's sleeve. She looked up at the clock, then at her teacher, and said nothing at all.",
+      "open": "why the teacher kept it secret, if it was the teacher"
+     },
+     {
+      "p1": "Nour found a map inside a library book. It showed her own street.",
+      "p2": "There was a red cross on the old pear tree. She dug there after school and found a tin.",
+      "p3": "In the tin was a note: \"Well done. Now hide something for the next reader.\" Nour ran home to look for something good.",
+      "open": "who wrote the note, and how many people had found it before"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you read the story aloud in three parts, or child reads it | write the parts on paper if child reads: 1: {p1} | 2: {p2} | 3: {p3}",
+   "ask": "after part 1 stop: what do you want to know? | child says or writes one or two questions | the same after part 2 | at the end look at each question: did the words answer it, can we work it out, or is it still open? | still open here: {open} | ask: which question made you listen hardest?",
+   "watch": [
+    {
+     "see": "asks about something the next part might tell",
+     "means": "may be thinking ahead and listening for it",
+     "next": "do it with a chapter of a real book, one stop on each page or two"
+    },
+    {
+     "see": "asks questions that are already answered",
+     "means": "may be asking because a question was wanted",
+     "next": "say: I do not know why he did that. what puzzles you?"
+    },
+    {
+     "see": "says: I have no questions",
+     "means": "may have understood it all, or may not be used to asking",
+     "next": "offer a start: I wonder why ... ; or go on, and ask at the next stop"
+    },
+    {
+     "see": "asks one that nobody can answer",
+     "means": "those can be the best ones",
+     "next": "make up two answers that would fit"
+    },
+    {
+     "see": "answers the questions, does not ask",
+     "means": "likes to work things out",
+     "next": "change places: child asks, you must find it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "lost-in-the-text",
+   "can": "stuck",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Omar gave Ben his coat, because he was leaving. From the train he waved.",
+      "q": "who was leaving, Omar or Ben?",
+      "fix": "the text does not make it clear; he can be either of them"
+     },
+     {
+      "text": "The ferry was late. They had left the lamp on, so the cat was not in the dark. At last they saw the lights of the harbor.",
+      "q": "where was the cat?",
+      "fix": "probably at home; the lamp was left on there while the people were traveling"
+     },
+     {
+      "text": "Pia put the letter in her bag. When she opened it, sand ran out.",
+      "q": "what did she open, the letter or the bag?",
+      "fix": "the text does not make it clear; both would work"
+     },
+     {
+      "text": "Jo counted the sheep twice. Nineteen, then twenty. The last one barked.",
+      "q": "what was number twenty?",
+      "fix": "a dog; sheep do not bark, so a dog had joined them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {text}",
+   "ask": "child reads it | say: something in here is not clear, or is easy to miss | ask: which question would you ask? | then: read it again; can you find the answer, or what would the writer have to add? | one good question: {q} | what can be said: {fix} | last: is being lost a sign of a bad reader? | no; good readers notice it, and go back",
+   "watch": [
+    {
+     "see": "finds the unclear place and goes back to it",
+     "means": "may be checking own understanding while reading",
+     "next": "ask child to mark one such place in own book today"
+    },
+    {
+     "see": "says all is clear",
+     "means": "may have settled on one reading without noticing",
+     "next": "ask the question for them, then: how do you know?"
+    },
+    {
+     "see": "asks another good question",
+     "means": "fine; there is more than one",
+     "next": "follow that one first"
+    },
+    {
+     "see": "knows it is unclear and wants to stop",
+     "means": "being lost is no fun",
+     "next": "read it aloud together, one sentence at a time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-the-facts",
+   "can": "facts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "A camel can go for days without drinking. Its humps do not hold water. They hold fat.",
+      "more": "How long exactly? What is the fat for?"
+     },
+     {
+      "text": "Honeybees tell each other where flowers are by dancing. The dance shows which way to fly and about how far.",
+      "more": "How do the others see it in a dark hive? How did people find out?"
+     },
+     {
+      "text": "The moon has no wind and no rain. Footprints left there by people more than fifty years ago are very likely still there.",
+      "more": "Could anything rub them out? How do we know?"
+     },
+     {
+      "text": "Long ago, many people wrote on clay. They pressed marks into it while it was wet. Fire made some of these letters last.",
+      "more": "What did they write about? How do we read it today?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the text, or read it aloud: {text}",
+   "ask": "ask: write two questions this text gives you that it does not answer | some that people ask: {more} | then: where could you find out? how would you know the answer is good? | good signs: the source says who wrote it and how they know; two sources agree | choose one question and look for the answer together",
+   "watch": [
+    {
+     "see": "asks something the text leaves open and knows where to look",
+     "means": "may be using questions to learn more",
+     "next": "keep a page of questions for the library"
+    },
+    {
+     "see": "asks something the text tells",
+     "means": "may have missed it, or wants to check",
+     "next": "find the words together, then ask: and what does it not say?"
+    },
+    {
+     "see": "wants to ask a phone or a computer",
+     "means": "a start; it can be wrong",
+     "next": "find a second source that says who wrote it"
+    },
+    {
+     "see": "finds an answer that disagrees with the text",
+     "means": "well worth it",
+     "next": "ask: how could we decide?"
+    }
+   ],
+   "safety": "online search: an adult sits beside child; no names or addresses typed in"
+  }
+ ],
+ "left_out": {
+  "counting questions": "more is not better",
+  "asking about a story told aloud to a small child": "asking-questions-about-stories covers it"
+ },
+ "sources": [
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf",
+  "https://ies.ed.gov/sites/default/files/rel-west/document/2025/01/Improving%20Reading%20Comprehension%20in%20Kindergarten%20Through%203rd%20Grade.pdf"
+ ],
+ "lines": {
+  "where.boot": "where is the house key now?",
+  "where.boot.why": "the words say it: he dropped it into an old boot",
+  "where.game": "why did the game stop?",
+  "where.game.why": "the lights went out just before; nothing says that it rained or that the noise mattered",
+  "where.soup": "how many people came?",
+  "where.soup.why": "the words say it: only six came; nine is the number he cooked for",
+  "where.goat": "why did Ana feed the goat?",
+  "where.goat.why": "the word because leads to the reason: Ben had forgotten it",
+  "where.umbrella": "what was the weather like?",
+  "where.umbrella.why": "no word says rain, but a dripping umbrella, a puddle and boots point to it",
+  "where.candles": "what day was it for Rosa?",
+  "where.candles.why": "singing, and candles that she blows out, point to a birthday",
+  "where.street": "what time of day was it?",
+  "where.street.why": "it was getting dark, the lights came on and people cooked supper",
+  "where.ladder": "how did Dad feel about the ladder?",
+  "where.ladder.why": "shaking hands and a step back are clues that he was afraid",
+  "where.cello": "why was the man going to the harbor?",
+  "where.cello.why": "both could be true, but no word points to either",
+  "where.coin": "who lost the coin?",
+  "where.coin.why": "the text tells where it lay, and nothing about who dropped it",
+  "where.ship": "how old is the captain?",
+  "where.ship.why": "forty is the number of years at sea; the age itself is not told",
+  "where.hut": "how long did it take to build the hut?",
+  "where.hut.why": "the text tells that the hut was good, not how long the work took",
+  "question": "this is the answer. what was the question?",
+  "question.why": "ask each question aloud and give this answer; with only one of them does it make sense"
+ }
+}

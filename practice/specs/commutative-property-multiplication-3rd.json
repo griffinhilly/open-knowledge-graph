@@ -1,0 +1,507 @@
+{
+ "topic": "commutative-property-multiplication-3rd",
+ "understand": {
+  "swap": "the two numbers in × can change places; the product stays",
+  "why": "rows and columns: the same dots, read across or down",
+  "also-plus": "it is so for + too, but not for − and ÷",
+  "use": "choose the order that is easier for you, and learn two facts as one",
+  "story": "3 bags of 5 and 5 bags of 3 have the same total and are not the same thing"
+ },
+ "can": {
+  "use": {
+   "claim": "produce",
+   "does": "types products, whichever number stands first"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "tells pairs with the same answer from pairs without"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "says what is the same and what differs in two stories"
+  },
+  "half": {
+   "claim": "explain",
+   "does": "finds how many facts of a table are left to learn, and why not exactly half"
+  },
+  "always": {
+   "claim": "explain",
+   "does": "says when a swap is allowed and how to be sure"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 5 is 8",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 5 dots in each: is that 8 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "swaps-with-every-sign": {
+   "looks": "says that a − or ÷ pair has the same answer",
+   "suggests": "may think that numbers can always change places",
+   "next": "try it with 6 pancakes for 2 people and 2 pancakes for 6 people"
+  },
+  "does-not-trust-the-swap": {
+   "looks": "says different for a pair that is only turned round",
+   "suggests": "may think that a new order makes a new amount",
+   "next": "draw the first one as rows of dots, then turn the paper"
+  },
+  "overlooks-a-change": {
+   "looks": "says the same though a number or a sign changed",
+   "suggests": "may look at the shape of the pair only",
+   "next": "work out both sides"
+  },
+  "works-out-too-little": {
+   "looks": "says different because the numbers differ, as with 4 × 6 and 3 × 8",
+   "suggests": "may go by the numbers, not by the answers",
+   "next": "work out both sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "times-in-any-order",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-same-answer-or-not",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "swap",
+    "groups": {
+     "same": "the same answer",
+     "other": "different answers"
+    },
+    "items": [
+     {
+      "t": "3 × 8 and 8 × 3",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "7 × 4 and 4 × 7",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "6 × 9 and 9 × 6",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "5 + 9 and 9 + 5",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "17 + 8 and 8 + 17",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "12 × 5 and 5 × 12",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "30 × 2 and 2 × 30",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "46 + 3 and 3 + 46",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "25 × 4 and 4 × 25",
+      "g": "same",
+      "e": {
+       "other": "does-not-trust-the-swap"
+      }
+     },
+     {
+      "t": "4 × 6 and 3 × 8",
+      "g": "same",
+      "w": "both",
+      "e": {
+       "other": "works-out-too-little"
+      }
+     },
+     {
+      "t": "2 × 6 and 3 × 4",
+      "g": "same",
+      "w": "both",
+      "e": {
+       "other": "works-out-too-little"
+      }
+     },
+     {
+      "t": "1 × 10 and 2 × 5",
+      "g": "same",
+      "w": "both",
+      "e": {
+       "other": "works-out-too-little"
+      }
+     },
+     {
+      "t": "12 ÷ 3 and 3 ÷ 12",
+      "g": "other",
+      "w": "order",
+      "e": {
+       "same": "swaps-with-every-sign"
+      }
+     },
+     {
+      "t": "9 − 4 and 4 − 9",
+      "g": "other",
+      "w": "order",
+      "e": {
+       "same": "swaps-with-every-sign"
+      }
+     },
+     {
+      "t": "20 ÷ 5 and 5 ÷ 20",
+      "g": "other",
+      "w": "order",
+      "e": {
+       "same": "swaps-with-every-sign"
+      }
+     },
+     {
+      "t": "15 − 6 and 6 − 15",
+      "g": "other",
+      "w": "order",
+      "e": {
+       "same": "swaps-with-every-sign"
+      }
+     },
+     {
+      "t": "8 ÷ 2 and 2 ÷ 8",
+      "g": "other",
+      "w": "order",
+      "e": {
+       "same": "swaps-with-every-sign"
+      }
+     },
+     {
+      "t": "18 − 9 and 9 − 18",
+      "g": "other",
+      "w": "order",
+      "e": {
+       "same": "swaps-with-every-sign"
+      }
+     },
+     {
+      "t": "3 × 22 and 23 × 2",
+      "g": "other",
+      "e": {
+       "same": "overlooks-a-change"
+      },
+      "w": "digits"
+     },
+     {
+      "t": "6 × 7 and 7 × 7",
+      "g": "other",
+      "e": {
+       "same": "overlooks-a-change"
+      },
+      "w": "sevens"
+     },
+     {
+      "t": "3 × 8 and 3 + 8",
+      "g": "other",
+      "e": {
+       "same": "overlooks-a-change"
+      },
+      "w": "sign38"
+     },
+     {
+      "t": "5 × 4 and 5 × 5",
+      "g": "other",
+      "e": {
+       "same": "overlooks-a-change"
+      },
+      "w": "fives"
+     },
+     {
+      "t": "13 × 2 and 12 × 3",
+      "g": "other",
+      "e": {
+       "same": "overlooks-a-change"
+      },
+      "w": "digits2"
+     },
+     {
+      "t": "2 × 9 and 2 + 9",
+      "g": "other",
+      "e": {
+       "same": "overlooks-a-change"
+      },
+      "w": "sign29"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "same-total-other-story",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "2 boxes with 9 cakes in each",
+      "y": "9 boxes with 2 cakes in each",
+      "t": "18 cakes",
+      "q": "which boxes would have to be bigger?",
+      "a": "the 2 boxes with 9 cakes",
+      "d": "the number of boxes and how full each one is"
+     },
+     {
+      "x": "3 teams of 8 players",
+      "y": "8 teams of 3 players",
+      "t": "24 players",
+      "q": "in which game do you have more teammates?",
+      "a": "in teams of 8",
+      "d": "the number of teams and the size of a team"
+     },
+     {
+      "x": "5 trips with 4 bags each time",
+      "y": "4 trips with 5 bags each time",
+      "t": "20 bags",
+      "q": "in which story do you walk more often? in which do you carry more at once?",
+      "a": "5 trips: more often; 5 bags: more at once",
+      "d": "the number of trips and the load"
+     },
+     {
+      "x": "6 tables for 2 people each",
+      "y": "2 tables for 6 people each",
+      "t": "12 people",
+      "q": "where could a family of 5 sit together?",
+      "a": "at a table for 6",
+      "d": "the number of tables and the size of a table"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say and write: {x} | then: {y}",
+   "ask": "ask: what is the same? what is different? | then: {q} | ask: can you draw one picture of dots that fits both? | answer: the same: {t} | different: {d} | {a} | rows of dots: read across, then down",
+   "watch": [
+    {
+     "see": "names the same total and a real difference",
+     "means": "may keep the product and the story apart",
+     "next": "say: make up a pair like this for me"
+    },
+    {
+     "see": "says that both are just the same",
+     "means": "true about the total",
+     "next": "draw both: what would you see?"
+    },
+    {
+     "see": "says that they cannot be the same, since the stories differ",
+     "means": "right about the stories",
+     "next": "count both, or draw rows and turn the paper"
+    },
+    {
+     "see": "writes the numbers in another order than you would",
+     "means": "fine | people read the order in two ways",
+     "next": "ask: what does each number stand for?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-are-left-to-learn",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 4,
+      "all": 16,
+      "left": 10,
+      "p": 6,
+      "half": "8"
+     },
+     {
+      "n": 5,
+      "all": 25,
+      "left": 15,
+      "p": 10,
+      "half": "12 and a half"
+     },
+     {
+      "n": 6,
+      "all": 36,
+      "left": 21,
+      "p": 15,
+      "half": "18"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | crayon",
+   "setup": "draw a times table from 1 × 1 to {n} × {n}: {n} rows, {n} columns, {all} boxes | your child fills in the products",
+   "ask": "say: 2 × 3 and 3 × 2 have the same answer, so color one of the two: you get it for free | do that with every such pair | ask: how many boxes are not colored, so left to learn? is it half of {all}? why not? | answer: {left} | {p} pairs, so {p} boxes fall away | the {n} boxes such as 2 × 2 have no twin",
+   "watch": [
+    {
+     "see": "sees that boxes such as 2 × 2 have no twin",
+     "means": "may know why it is a little more than half",
+     "next": "ask: where do they lie in the table?"
+    },
+    {
+     "see": "says half, {half}",
+     "means": "close | forgets the boxes without a twin",
+     "next": "ask: which box is the twin of 3 × 3?"
+    },
+    {
+     "see": "looks for each twin one by one",
+     "means": "safe",
+     "next": "ask: fold the table from corner to corner; what lands on what?"
+    },
+    {
+     "see": "finds equal products such as 4 and 4 in 1 × 4 and 2 × 2 and crosses both out",
+     "means": "good eye | the same product, not the same two numbers",
+     "next": "say: twins have the same two numbers"
+    }
+   ],
+   "safety": "crayon bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "is-it-always-so",
+   "can": "always",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "17 × 6 = 6 × 17",
+      "a": "true",
+      "r": "17 rows of 6 dots, seen from the side, are 6 rows of 17; you need not work it out"
+     },
+     {
+      "c": "20 − 8 = 8 − 20",
+      "a": "not true",
+      "r": "20 take away 8 is 12; from 8 you cannot even take 20 things"
+     },
+     {
+      "c": "12 ÷ 4 = 4 ÷ 12",
+      "a": "not true",
+      "r": "12 pancakes for 4 people are 3 each; 4 pancakes for 12 people are less than 1 each"
+     },
+     {
+      "c": "25 + 8 = 8 + 25",
+      "a": "true",
+      "r": "two heaps put together: it does not matter which one comes first"
+     },
+     {
+      "c": "9 × 0 = 0 × 9",
+      "a": "true",
+      "r": "9 empty bags or no bags with 9: nothing both times"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {c}",
+   "ask": "ask: is it true? how can you know without working it out? | then: with which signs may the two numbers always change places? | answer: {a} | {r} | with + and × always, with − and ÷ only when both numbers are the same",
+   "watch": [
+    {
+     "see": "gives a reason with rows, heaps or a story",
+     "means": "may see why, not only that",
+     "next": "ask: is there a − or ÷ where the swap is fine after all? such as 5 − 5"
+    },
+    {
+     "see": "works out both sides",
+     "means": "a sure way for this one",
+     "next": "ask: how do you know for numbers you have not tried?"
+    },
+    {
+     "see": "says that you can always swap",
+     "means": "may carry the rule for × over to every sign",
+     "next": "act out the − or ÷ with a story"
+    },
+    {
+     "see": "says that you can never swap",
+     "means": "may be careful after a mistake",
+     "next": "draw rows of dots and turn the paper"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "turning rows of dots and counting again": "arrays-2nd-grade",
+  "three numbers": "associative-property-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-1/lesson-20/preparation.html",
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf"
+ ],
+ "lines": {
+  "swap": "Do these two have the same answer?",
+  "swap.same": "the same two numbers in another order; with + and × that changes nothing",
+  "swap.both": "other numbers, but both give the same answer when you work them out",
+  "swap.order": "with − and ÷ the order matters: the first number is the one that is taken from or shared",
+  "swap.digits": "3 × 22 = 66 and 23 × 2 = 46; the digits changed places, not the numbers",
+  "swap.sevens": "6 × 7 = 42 and 7 × 7 = 49; the second has one more seven",
+  "swap.sign38": "3 × 8 = 24 and 3 + 8 = 11; the sign is not the same",
+  "swap.fives": "5 × 4 = 20 and 5 × 5 = 25; the second has one more five",
+  "swap.digits2": "13 × 2 = 26 and 12 × 3 = 36; the digits changed places, not the numbers",
+  "swap.sign29": "2 × 9 = 18 and 2 + 9 = 11; the sign is not the same"
+ }
+}

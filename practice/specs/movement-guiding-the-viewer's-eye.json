@@ -1,0 +1,372 @@
+{
+ "topic": "movement-guiding-the-viewer's-eye",
+ "understand": {
+  "actual": "actual line: a line that is there, such as a road or a river bank",
+  "implied": "implied line: nobody drew it; the eye makes it from things in a row, from a pointing hand or from a look",
+  "look": "people tend to look where a painted face looks",
+  "limit": "pictures invite the eye; they do not control it, and each viewer goes a bit differently"
+ },
+ "can": {
+  "line": {
+   "claim": "recognize",
+   "does": "tells a line that is there from one the eye makes"
+  },
+  "gaze": {
+   "claim": "explain",
+   "does": "tests what a turned look does to a viewer"
+  },
+  "cover": {
+   "claim": "explain",
+   "does": "finds what pulls the eye by covering one part"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "changes a picture that leads the eye out of the page"
+  }
+ },
+ "errors": {
+  "needs-ink-for-a-line": {
+   "looks": "calls a gaze or a row of things a line that is there",
+   "suggests": "the eye joins them so well that a line seems to be drawn",
+   "next": "ask: could you run a finger along it without crossing empty paper?"
+  },
+  "overlooks-the-drawn-one": {
+   "looks": "calls a road, a rope or an edge a line made by the eye",
+   "suggests": "may think that only thin pen strokes are lines",
+   "next": "ask: is there something all the way along it?"
+  }
+ },
+ "lines": {
+  "there-or-not": "a line leads your eye here. is it there in the picture, or does your eye make it?",
+  "there-or-not.act": "something runs all the way along it, without a gap",
+  "there-or-not.imp": "there are gaps or empty space on the way; your eye builds the line"
+ },
+ "tasks": [
+  {
+   "id": "is-the-line-there",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "there-or-not",
+    "groups": {
+     "act": "It is there",
+     "imp": "My eye makes it"
+    },
+    "items": [
+     {
+      "t": "A road winds up to a castle.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A river runs down to the sea.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A dog pulls on a tight leash.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A long wall leads to a gate.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A garden hose lies curled across the grass.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "Railway tracks run into the distance.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A kite string goes up from a hand.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A handrail leads down the stairs.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A trail of smoke rises from a chimney.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A rope hangs from a tree to the ground.",
+      "g": "act",
+      "e": {
+       "imp": "overlooks-the-drawn-one"
+      }
+     },
+     {
+      "t": "A girl looks up at a balloon.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "Five birds sit in a slanting row, far apart.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "A man points at a ship.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "Three hats lie one behind the other on the sand.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "A cat stares at a mouse hole.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "Lanterns float one after the other on a lake.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "Two friends look at each other across a table.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "Stepping stones lead to a small island.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "A crowd turns to look at one window.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     },
+     {
+      "t": "Red spots go up the gray wall, step by step.",
+      "g": "imp",
+      "e": {
+       "act": "needs-ink-for-a-line"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "where-is-she-looking",
+   "can": "gaze",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "a star and a boat",
+      "a tree and a cat",
+      "a cake and a hat"
+     ]
+    },
+    "rows": [
+     {
+      "turn": "the eyes: dark dots at one side of each eye"
+     },
+     {
+      "turn": "the whole head, seen from the side"
+     },
+     {
+      "turn": "an arm that points"
+     }
+    ]
+   },
+   "materials": "two sheets | a pencil or pen",
+   "setup": "your child draws a big simple figure in the middle of each sheet, with the same two things, one at each side: {things} | no other differences | on the first sheet the figure faces straight at us; on the second only one thing is different, and it goes toward one side: {turn}",
+   "ask": "show each sheet to a different person for as long as three slow breaths, then turn it over | ask them: what did you see? say it in the order it comes to mind | ask your child: which thing did they name first? did the turned one make a difference? | with so few people it can go either way: try two more",
+   "watch": [
+    {
+     "see": "sees that one change was tested and all else stayed the same",
+     "means": "plans a fair test",
+     "next": "ask: what if the figure looks out of the page?"
+    },
+    {
+     "see": "the viewer names the figure first",
+     "means": "most people see a face first",
+     "next": "look only at which of the two things comes next"
+    },
+    {
+     "see": "the turned look changes nothing",
+     "means": "it happens with one or two people, or the other thing is bigger or darker",
+     "next": "make the two things equally big and dark, ask again"
+    },
+    {
+     "see": "the drawing is judged by how well it is done",
+     "means": "the test needs only a clear look",
+     "next": "dots for eyes are enough"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cover-and-look-again",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "Hunters in the Snow by Pieter Bruegel the Elder, 1565: a grown-up opens it, or a library book"
+     },
+     {
+      "pic": "a poster, a book cover or a cereal box"
+     },
+     {
+      "pic": "a photo of people doing something"
+     }
+    ]
+   },
+   "materials": "{pic} | a small piece of plain paper",
+   "setup": "look at it together for half a minute first",
+   "ask": "ask: what does your eye keep going back to? | cover just that with the paper | ask: and now, where does it go? | uncover it, cover something else: a line, a face, the brightest spot | ask: which part did the most work? how do you know? | then swap roles: is it the same for you? | two people may differ, and both are right",
+   "watch": [
+    {
+     "see": "covers one part at a time and compares",
+     "means": "tests an idea about the picture",
+     "next": "ask: what one thing would you add, and where?"
+    },
+    {
+     "see": "names what the picture is about, not what pulls the eye",
+     "means": "the story is strong",
+     "next": "ask: with nearly shut eyes, what is still there?"
+    },
+    {
+     "see": "says it changes nothing",
+     "means": "another part pulls as strongly",
+     "next": "cover two parts"
+    },
+    {
+     "see": "agrees with whatever you say",
+     "means": "may wait for the right answer",
+     "next": "your child goes first, and you answer after"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "bring-the-eye-back",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "out": "a road that runs off the right side of the page"
+     },
+     {
+      "out": "a runner at the right edge who runs out of the page"
+     },
+     {
+      "out": "a big arrow that points to a corner"
+     },
+     {
+      "out": "a face at the left edge that looks out to the left"
+     }
+    ]
+   },
+   "materials": "paper and a pencil | loose paper scraps to try things out | crayons",
+   "setup": "you or your child draws {out}, with much empty space elsewhere | five lines are enough",
+   "ask": "say: here the eye may fall off the page. the thing itself stays as it is. what can you add so that an eye comes back in? | lay scraps first, draw later | two ways at least | then ask somebody to show with a finger how they looked | some ways that may work: something big or dark on the other side; a second figure that looks in; a line that bends back; a tree at the edge | ask: when would you want an eye to leave the page?",
+   "watch": [
+    {
+     "see": "tries two ways and says what each one does",
+     "means": "chooses, not only adds",
+     "next": "ask: which one is quieter?"
+    },
+    {
+     "see": "takes away the thing that leads out",
+     "means": "solves it, though the job was to keep it",
+     "next": "say: good for next time. now with it still there"
+    },
+    {
+     "see": "puts a wall or a frame at the edge",
+     "means": "that stops the eye; one good way",
+     "next": "ask: and where does it go after the wall?"
+    },
+    {
+     "see": "says it is better when it goes out",
+     "means": "a real choice; some artists do that",
+     "next": "ask: what does the viewer think about then?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "the one right path through a picture": "studies: composition pulls the eye to strong places, the order differs",
+  "diagonals are lively, level lines are calm": "a common feeling, not a test item",
+  "rhythm": "movement-and-rhythm"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://bop.unibe.ch/JEMR/article/view/6922",
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178912",
+  "https://canon.codart.nl/artwork/hunters-in-the-snow/"
+ ]
+}

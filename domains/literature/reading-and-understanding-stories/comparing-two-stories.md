@@ -21,54 +21,66 @@ status: draft
 # Comparing Two Stories
 
 ## Core Idea
-When you compare two stories, you look at what is the same and what is different about them. You might compare the characters, the settings, the problems, or the lessons. Comparing helps you notice things about each story that you might have missed on its own and helps you understand how stories work at a deeper level.
+When you compare two stories, you look at what is the same and what is different about them. You might compare the characters, the settings, the problems, or the lessons. Comparing helps you notice things about each story that you might have missed on its own.
 
 ## How It's Best Learned
-Read two stories that share something in common -- maybe the same author, a similar topic, or a similar kind of character. Use a Venn diagram to list what is the same in the middle and what is different on the sides. Discuss which story you liked better and why, pointing to specific differences.
+Take two stories you know well. Two tellings of one old tale are a good start. Films and family stories count.
+
+1. Make a small table with who, wish, trouble, tries and end, and one column for each story.
+2. Fill it in with a few words.
+3. Go line by line: same, nearly the same, or different.
+4. Write three sentences: both ..., but ...
+5. Check that the first half is true of both. Show it in each story.
+6. Ask which difference changes the story most.
+7. Last, if you like, say which one you prefer, and why.
+
+If all seems different, leave out names and places. What does each one want or fear? If all seems the same, look at the end, and at how it is told.
 
 ## Common Misconceptions
-- Thinking comparing means deciding which story is better; comparison is about understanding, not ranking.
-- Believing you can only compare two stories that seem similar; you can learn a lot from comparing very different stories too.
-- Assuming there is one correct way to compare; different readers might focus on different elements and that leads to richer discussions.
+- You may think comparing means choosing the better one. Say what is the same and different first.
+- You may think that if it is true of one, it will do. Find it in both.
+- Two stories with a fox may look alike. Ask what each fox wants and does.
+- A pilot and a snail may seem to have nothing in common. Leave out who they are and look at the trouble.
+- You may think one version of an old tale is the right one. Ask what each teller made of it.
 
 ## Questions
 
 ```yaml
-- question: "What is one reason to compare two stories?"
+- question: "Which sentence compares two stories?"
   type: multiple-choice
-  options: ["To prove one story is better than the other", "To notice how they are similar and different, and learn more from both", "To avoid reading one of them", "There is no reason to compare stories"]
-  answer: 1
-  explanation: "Comparing stories helps you notice patterns, learn about storytelling, and deepen your understanding."
+  options: ["“Both girls get lost, but only one asks for help.”", "“The first story has nine pages.”", "“I liked the story with the snail best of all.”", "“A girl gets lost in the snow and finds a hut.”"]
+  answer: 0
+  explanation: "It says what is the same and what is different. The others tell about one story, or say which one is liked."
 
-- question: "Two stories can have similar characters but different endings."
-  type: true-false
-  answer: true
-  explanation: "True. Stories can share elements like a hero character but tell very different tales about what happens to them."
-
-- question: "What is something you could compare between two stories?"
-  type: multiple-choice
-  options: ["The author's first name only", "Characters, settings, themes, how problems are solved, the author's style", "Nothing—all stories are unique", "Only the length"]
-  answer: 1
-  explanation: "You can compare many elements: plot, characters, settings, lessons, tone, and how each author writes."
-
-- question: "Comparing stories is only useful in school assignments."
+- question: "If something is true of one of the two stories, you can write it under both."
   type: true-false
   answer: false
-  explanation: "False. Comparing stories helps you become a better reader and notice things you might otherwise miss."
+  explanation: "Check it in each story. What fits only one is a difference."
 
-- question: "Pick two stories with similar themes. How are they the same? How are they different?"
+- question: "A pilot will not ask the way and lands in the wrong country. A snail will not ask the way and is still in the garden. What do they share?"
+  type: multiple-choice
+  options: ["They can both fly", "They reach their goal", "They will not ask", "They live in a garden"]
+  answer: 2
+  explanation: "Who they are and where they are is different. The trouble is the same."
+
+- question: "There can be two very different tellings of the same old tale."
+  type: true-false
+  answer: true
+  explanation: "Cinderella loses a glass slipper at a ball. In an old telling from China, Ye Xian loses a golden shoe at a festival. Each of them is found through her shoe."
+
+- question: "Choose two stories you know. Write one sentence with both and but."
   type: short-answer
-  answer: "Example: Both are about courage. Story A shows courage as facing scary enemies. Story B shows courage as standing up for beliefs. Similar theme, different meanings."
-  explanation: "Good responses identify a real similarity and a real difference, showing thoughtful analysis."
+  answer: "Example: both hares laugh at somebody slow and lose the race, but one falls asleep and the other is tricked."
+  explanation: "The first half must be true of each story, and the second half must show a difference that you can find in them."
 
 ```
 
 ## Explainer
 
-**Comparing two stories** means looking at how they are the same and how they are different. Maybe you read two books with a similar character—both about a brave girl, or both about a magical creature—but they are very different stories. Or maybe the stories are in the same genre, like two mystery books, but solve their puzzles in different ways. Comparing helps you see **patterns in storytelling** and understand why stories affect you the way they do.
+**Comparing** means saying what is the same and what is different. Max cannot reach an apple and shakes the tree. Ida cannot reach an apple and asks her tall aunt. The wish and the trouble are the same. How they solve it is different. You can use one sentence for both: both want an apple, but ...
 
-You can compare many things: the characters and how they change, the settings and their importance, the problems the characters face and how they solve them, the lessons the story teaches, or the author's style and voice. Maybe one story is funny and one is serious, but both teach about friendship. Maybe both are adventure stories, but one happens in a real modern world and one in a fantasy world. These **similarities and differences** tell you something about each story and about storytelling itself.
+Take one point at a time: who, where, wish, trouble, tries, end, funny or serious. Some stories look alike and are not. One fox eats the hen, and the other carries her home. Some look different and share the heart, like a pilot and a snail who are both too proud to ask. Check that it is true of each story before you say both.
 
-When you compare, you might notice that many stories follow similar patterns. A hero faces a problem, tries to solve it, fails at first, learns something important, tries again, and finally succeeds. Understanding this pattern (called a **story structure**) helps you predict what might happen next in a new story. It also helps you appreciate when an author breaks the pattern and surprises you.
+Many stories are built in a similar way. Somebody wants something, something is in the way, they try, and it ends well or not. When you see how two stories are built, you notice where one of them surprises you.
 
-Comparing stories makes you a **stronger, more thoughtful reader**. You start to notice the author's choices—why they used certain words, why they made the character feel a certain way, how they created suspense. You think about what stories have in common across time and cultures. Maybe a story from Japan has similar lessons to a story from America, even though they were written in different places. This kind of thinking deepens your love of reading and helps you understand yourself and your world better.
+Old tales travel and change. In a tale written down in China more than 1,100 years ago, Ye Xian is helped by the bones of a fish and loses a golden shoe at a festival. In the French Cinderella of 1697, a fairy godmother helps, and the slipper is of glass, lost at a ball. Both have a stepmother, hard work, a lost shoe and being found. Neither is the right one. Ask what each teller made of it. Which one you like better is a question for the end.

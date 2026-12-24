@@ -1,0 +1,492 @@
+{
+ "topic": "exclamatory-sentences",
+ "understand": {
+  "two": "two things share one name: sentences built with what or how (What a tall tree that is!), and any statement said with strong feeling (We won!)",
+  "order": "in What a tall tree that is, the subject stands before the verb; in What tree is that, the verb comes first: a question",
+  "mark": "the mark shows strong feeling or a loud voice; it does not make the kind of sentence: Stop that bus! is still a command",
+  "books": "books and schools name these differently; some keep the word exclamation for the what and how kind only",
+  "few": "one mark is strong, ten are not; reports and notices mostly do without"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "tells a what or how exclamation from a question by the order of words"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells order, exclamation and statement apart when all end with the same mark"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "turns a plain statement into a what or how exclamation"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says the same words with different feelings and writes the mark that fits"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "decides which sentence deserves the mark, and why"
+  }
+ },
+ "errors": {
+  "what-or-how-means-question": {
+   "looks": "calls What a tall tree that is a question",
+   "suggests": "may go by the first word only",
+   "next": "say both aloud: does the speaker want an answer?"
+  },
+  "misses-the-question": {
+   "looks": "calls How tall is that tree an exclamation",
+   "suggests": "may not have looked at the order of the words",
+   "next": "try to answer it: if there is an answer to give, it is a question"
+  },
+  "mark-makes-the-kind": {
+   "looks": "takes an order or a statement for a what or how exclamation",
+   "suggests": "may go by the mark at the end",
+   "next": "cover the mark: what does the sentence do?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "answer-or-wow",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "endmark",
+    "groups": {
+     "q": "question mark ?",
+     "e": "exclamation mark !"
+    },
+    "items": [
+     {
+      "t": "What a tall tree that is",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "How tall that tree is",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "What big teeth it has",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "How quickly she runs",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "What a mess you made",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "How loud this music is",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "What strange shoes he wears",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "How brave you are",
+      "g": "e",
+      "e": {
+       "q": "what-or-how-means-question"
+      }
+     },
+     {
+      "t": "What tree is that",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     },
+     {
+      "t": "How tall is your brother",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     },
+     {
+      "t": "What does it eat",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     },
+     {
+      "t": "How quickly does she run",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     },
+     {
+      "t": "What did you make",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     },
+     {
+      "t": "How loud can you sing",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     },
+     {
+      "t": "What shoes does he wear",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     },
+     {
+      "t": "How old are you",
+      "g": "q",
+      "e": {
+       "e": "misses-the-question"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-mark-three-kinds",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "cmd": "tells somebody to do something",
+     "what": "a what or how exclamation",
+     "st": "states something, with feeling"
+    },
+    "items": [
+     {
+      "t": "Stop that bus!",
+      "g": "cmd",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "Look how high it flies!",
+      "g": "cmd",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "Guess what I found!",
+      "g": "cmd",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "Hold on tight!",
+      "g": "cmd",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "Wait for me!",
+      "g": "cmd",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "What a fast bus!",
+      "g": "what"
+     },
+     {
+      "t": "How blue the sky is!",
+      "g": "what"
+     },
+     {
+      "t": "What a kind gift!",
+      "g": "what"
+     },
+     {
+      "t": "How lucky we are!",
+      "g": "what"
+     },
+     {
+      "t": "What a noise they make!",
+      "g": "what"
+     },
+     {
+      "t": "We missed the bus!",
+      "g": "st",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "That is how I won!",
+      "g": "st",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "You came back!",
+      "g": "st",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "I know what it is!",
+      "g": "st",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     },
+     {
+      "t": "That dog can dance!",
+      "g": "st",
+      "e": {
+       "what": "mark-makes-the-kind"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-it-wow",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The soup is very hot.",
+      "a": "How hot the soup is! What hot soup this is!",
+      "q": "How hot is the soup?"
+     },
+     {
+      "line": "That is a very big pumpkin.",
+      "a": "What a big pumpkin that is! How big that pumpkin is!",
+      "q": "How big is that pumpkin?"
+     },
+     {
+      "line": "You run very fast.",
+      "a": "How fast you run! What a fast runner you are!",
+      "q": "How fast do you run?"
+     },
+     {
+      "line": "Your story was very funny.",
+      "a": "How funny your story was! What a funny story that was!",
+      "q": "How funny was your story?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line}",
+   "ask": "ask: can you say it with What or How at the start, so that it shows feeling? | two good answers: {a} | then: now make it a question that begins with How | answer: {q} | ask: the words are nearly the same; what moved?",
+   "watch": [
+    {
+     "see": "makes both and points to the word that moved",
+     "means": "may see that the order makes the difference",
+     "next": "child gives you a statement to change"
+    },
+    {
+     "see": "makes the question when asked for feeling",
+     "means": "the two look very much alike",
+     "next": "say both aloud with the right voice; which one waits for an answer?"
+    },
+    {
+     "see": "says a short one, such as What soup! or How funny!",
+     "means": "people say it like that; it is right in talk",
+     "next": "ask for the long form too"
+    },
+    {
+     "see": "says such sentences sound old",
+     "means": "fair: people use them less than So hot! or That is so hot!",
+     "next": "ask how child would say it to a friend, and where the long one would fit"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-line-many-voices",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "one": [
+      "as plain news",
+      "as if it is boring"
+     ],
+     "two": [
+      "with joy",
+      "in alarm",
+      "in anger",
+      "in great surprise"
+     ]
+    },
+    "rows": [
+     {
+      "line": "You came back"
+     },
+     {
+      "line": "It is snowing"
+     },
+     {
+      "line": "That is my shoe"
+     },
+     {
+      "line": "There is only one left"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the words without a mark at the end: {line}",
+   "ask": "child says it {one}, then {two} | you say what you heard | then child writes it twice, with the end mark that fits each voice | ask: what did the writer lose by using only a mark? how else can a writer show the feeling? | for example: tell what the face or the hands did",
+   "watch": [
+    {
+     "see": "changes the voice and picks marks to match",
+     "means": "may link the mark with the voice",
+     "next": "write one line of a story around it that shows the feeling"
+    },
+    {
+     "see": "sounds the same both times",
+     "means": "may feel shy, or may not hear the difference yet",
+     "next": "you do both, child guesses"
+    },
+    {
+     "see": "puts a mark with a question, such as ?!",
+     "means": "people write that in messages; not in school reports",
+     "next": "ask what it is meant to show"
+    },
+    {
+     "see": "uses three or more marks",
+     "means": "wants to be sure it is noticed",
+     "next": "ask: what would you use for something even bigger?"
+    }
+   ],
+   "safety": "not close to an ear"
+  },
+  {
+   "id": "which-one-earns-it",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "a school report on owls",
+      "text": "Owls hunt at night! Many eat mice! Their feathers are soft! They fly without much noise!",
+      "tip": "most reports would use none; the facts are strong enough"
+     },
+     {
+      "kind": "a message to a friend",
+      "text": "I found your keys! They were in my bag! I am on the bus! See you at six!",
+      "tip": "perhaps the first, since that is the big news"
+     },
+     {
+      "kind": "a story",
+      "text": "Mira opened the door! The room was dark! Something moved! It was her own coat!",
+      "tip": "perhaps Something moved; if all shout, that moment is lost"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "copy this for child: {text} | it is {kind}",
+   "ask": "say: the writer used the mark every time. you may keep one, or none | ask: which one stays? why? | child writes the rest with periods and reads it aloud | no single right answer; one view: {tip}",
+   "watch": [
+    {
+     "see": "chooses and gives a reason about the reader or the moment",
+     "means": "may be thinking as a writer",
+     "next": "look at an advertisement or a message: which marks earn their place?"
+    },
+    {
+     "see": "keeps them all",
+     "means": "may like the energy",
+     "next": "read it aloud exactly as marked, shouting each one; how does it feel?"
+    },
+    {
+     "see": "takes all out",
+     "means": "a good choice for a report; a story or a message may lose something",
+     "next": "ask if there is a moment that is bigger than the rest"
+    },
+    {
+     "see": "chooses another one than the tip",
+     "means": "fine, with a reason",
+     "next": "ask how the text changes"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a game that asks for a period or an exclamation mark": "both can be right for the same words",
+  "naming all four kinds of sentence": "sentence-types covers them"
+ },
+ "sources": [
+  "https://aceseditors.org/news/2019/how-wrong-everyone-is-about-exclamatives"
+ ],
+ "lines": {
+  "endmark": "read the words to yourself. the mark at the end is missing. which one belongs there?",
+  "endmark.q": "the speaker wants an answer, so it is a question",
+  "endmark.e": "the speaker does not wait for an answer; after what or how with its words come the subject and then the verb",
+  "kind": "all of these end with the same mark. what does this sentence do?",
+  "kind.cmd": "it tells somebody to do something; the mark only makes it stronger",
+  "kind.what": "it starts with what or how and shows a feeling about something; it asks for no answer",
+  "kind.st": "without the mark it would be plain news; the mark adds the feeling"
+ }
+}

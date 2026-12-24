@@ -1,0 +1,147 @@
+{
+ "title": "Right angles in shapes",
+ "intro": "Your child is learning to test each corner of a shape with a square corner of paper. The number of right angles helps to name a shape: a rectangle has four, and a triangle has at most one. Turning a shape changes none of its angles.",
+ "errors": {
+  "counts-every-corner": {
+   "means": "Your child may take every corner for a right angle.",
+   "next": "Test each corner with a paper corner and mark the ones that fit."
+  },
+  "counts-the-others": {
+   "means": "Your child may have counted the corners that are not right angles, or may be one off.",
+   "next": "Mark each corner that fits the paper corner. Then count the marks."
+  },
+  "one-off": {
+   "means": "Your child may miss a turned corner, or take one that is only close.",
+   "next": "Go around once more with the paper corner and mark each right angle."
+  },
+  "mixes-two-names": {
+   "means": "Your child may mix up two names, or two rules.",
+   "next": "Say the rule aloud and check sides and corners one by one."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may be going by the look.",
+   "next": "Hold a paper corner in the shape's corners and compare its sides."
+  }
+ },
+ "tasks": {
+  "count-the-right-angles": {
+   "title": "Count right angles",
+   "about": "This checks whether your child can count the right angles in a drawn, turned shape."
+  },
+  "four-right-angles": {
+   "title": "Four right angles",
+   "about": "This checks whether your child can use four right angles to find the rectangle, which may be a square."
+  },
+  "exactly-that-many": {
+   "title": "Exactly that many",
+   "materials": "Paper, a pencil, a ruler and a paper corner.",
+   "setup": "Start with a blank sheet.",
+   "say": "\"Draw a shape with {sides} straight sides and exactly {n}. If you think it cannot be done, show me why.\" Test each corner with the paper corner. The answer: it {ans}.",
+   "watch": [
+    {
+     "see": "Uses the paper corner to draw as well as to test.",
+     "means": "Your child may be planning with right angles.",
+     "next": "Ask for another one that looks quite different."
+    },
+    {
+     "see": "Says it cannot be done, after trying.",
+     "means": "{no}",
+     "next": "{non}"
+    },
+    {
+     "see": "Makes more or fewer than asked, and does not notice.",
+     "means": "Your child may not be testing each corner.",
+     "next": "Go around with the paper corner and mark each right angle with a small square."
+    },
+    {
+     "see": "Draws a rectangle first and changes it.",
+     "means": "That is a good way.",
+     "next": "Ask, \"Which corners change when you move one side?\""
+    }
+   ],
+   "values": {
+    "one right angle": "one right angle",
+    "two right angles": "two right angles",
+    "three right angles": "three right angles",
+    "can be done: a right triangle, thin or wide": "can be done, for example as a right triangle, thin or wide",
+    "cannot be done: two of its sides would run beside each other and never meet": "cannot be done, because two of its sides would run beside each other and never meet",
+    "can be done: a rectangle with one end cut off at a slant": "can be done, for example as a rectangle with one end cut off at a slant",
+    "cannot be done: when three are right angles, the fourth is one too": "cannot be done, because when three are right angles, the fourth is one too",
+    "can be done: a square with one corner snipped off": "can be done, for example as a square with one corner snipped off",
+    "it can be done": "It can be done, so there is still a way to find.",
+    "right: they never meet": "Your child is right: the two sides never meet.",
+    "right: the fourth comes by itself": "Your child is right: the fourth comes by itself.",
+    "start with the paper corner: draw along both its edges, then join the ends": "Start with the paper corner: draw along both its edges, then join the ends.",
+    "ask: what happens if I make the sides longer? still never": "Ask, \"What happens if I make the sides longer?\" They still never meet.",
+    "start with two square corners at the ends of one side, then close it with a slanting line": "Start with two square corners at the ends of one side, then close it with a slanting line.",
+    "ask: so what do you need to test, to be sure of a rectangle?": "Ask, \"So what do you need to test, to be sure of a rectangle?\"",
+    "draw a square, then cut off one corner with a line": "Draw a square, then cut off one corner with a line."
+   }
+  },
+  "who-put-the-marks": {
+   "title": "Check the marks",
+   "materials": "Paper, a pencil and a paper corner.",
+   "setup": "Draw {drawn}.",
+   "say": "\"A small square in a corner means this is a right angle. {claim}. Which ones are right? Which are missing?\" Your child tests, crosses out and adds. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tests every corner, also the unmarked ones.",
+     "means": "Your child may trust the test more than the marks.",
+     "next": "Ask your child to draw one for you to mend."
+    },
+    {
+     "see": "Checks only the marked corners.",
+     "means": "Missing marks are easy to forget.",
+     "next": "Ask, \"Is there one that nobody marked?\""
+    },
+    {
+     "see": "Goes by the look and is right for the plain ones.",
+     "means": "That works until a corner is close.",
+     "next": "Lay the paper corner in."
+    },
+    {
+     "see": "Finds that your own drawing is a little off.",
+     "means": "That is good testing.",
+     "next": "Say what it was meant to be and draw it again with the paper corner."
+    }
+   ],
+   "values": {
+    "a leaning shape with four sides and no square corner, a small square in each corner": "a leaning shape with four sides and no square corner, and put a small square in each corner",
+    "a rectangle standing on one corner, no marks": "a rectangle standing on one corner, with no marks",
+    "a square with one corner cut off, small squares in all five corners": "a square with one corner cut off, and put small squares in all five corners",
+    "one is right; a triangle cannot have two": "one is right, and a triangle cannot have two",
+    "three are right; the two beside the cut are too wide": "three are right, and the two beside the cut are too wide",
+    "a triangle with one right angle, and put one small square in the right angle and one in another corner": "a triangle with one right angle. Put one small square in the right angle and one in another corner"
+   }
+  },
+  "how-builders-test": {
+   "title": "How builders test",
+   "materials": "A paper corner, a long strip of paper or a tape measure, and {thing}.",
+   "setup": "Choose one with sharp corners.",
+   "say": "\"Are all corners of {thing} right angles? Test them with the paper corner.\" Then show the builder's way. Sides across from each other must be the same length. Measure from corner to corner across the middle, both ways. If those two match as well, all four corners are square. Ask, \"Do both tests agree?\" Go by your measuring; a tiny difference is only the measuring.",
+   "watch": [
+    {
+     "see": "Measures, then says what it means for the corners.",
+     "means": "Your child may be joining two tests to one idea.",
+     "next": "Ask, \"Which test is better for something very large? Why?\""
+    },
+    {
+     "see": "Measures the sides only.",
+     "means": "Equal sides across do not settle it.",
+     "next": "Ask, \"Could it lean and keep the same sides?\""
+    },
+    {
+     "see": "Gets two lengths across that are clearly different.",
+     "means": "Then it is not a true rectangle, or the strip slipped.",
+     "next": "Measure once more, then test the corners again."
+    },
+    {
+     "see": "Is sure from the look.",
+     "means": "People who build check all the same.",
+     "next": "Ask, \"Would you see one inch on a wall?\""
+    }
+   ],
+   "safety": "Stay on the floor, with no climbing on tables or chairs."
+  }
+ }
+}

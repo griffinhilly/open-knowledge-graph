@@ -1,0 +1,163 @@
+{
+ "title": "Matching numbers to amounts",
+ "intro": "Your child is learning that a written number stands for an amount, whatever the things are. Groups that look quite different can share one number, and 5 means just five.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have missed a dot, or not know this written number yet.",
+   "next": "Ask how many aloud first, then find that number."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have counted a dot twice, or not know this written number yet.",
+   "next": "Ask how many aloud first, then find that number."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or not know these written numbers yet.",
+   "next": "Use fewer things and two number cards, and say each name."
+  }
+ },
+ "tasks": {
+  "listen-then-find-the-card": {
+   "title": "Listen and find",
+   "materials": "Four number cards, big and dark, with a line under each to show which way up: {cards}. A cardboard box, if you tap on one.",
+   "setup": "Put the cards in front of your child, mixed and the right way up for your child.",
+   "say": "\"Listen to the end. Then find the card that tells how many.\" Slowly, with a breath between each, make {n} {on}. Look at your child and not at the cards. The answer is {n}.",
+   "watch": [
+    {
+     "see": "Finds {n}.",
+     "means": "Your child may link what was heard with the written number.",
+     "next": "Swap: your child makes the sounds and you find the card."
+    },
+    {
+     "see": "Puts up a finger for each sound.",
+     "means": "It is a good way to keep count.",
+     "next": "Ask, \"Which card says as many as your fingers?\""
+    },
+    {
+     "see": "Says the right number, and takes another card.",
+     "means": "The count is fine, and this sign may be new.",
+     "next": "Say its name and find it together."
+    },
+    {
+     "see": "Takes a card one away.",
+     "means": "Your child may have missed a sound, or counted one too many.",
+     "next": "Do it again while your child drops a sock in a box for each sound."
+    },
+    {
+     "see": "Joins in with the sounds.",
+     "means": "Making them is fun.",
+     "next": "Do one round together, then ask your child to listen again."
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things. Do not make the sounds close to an ear."
+  },
+  "one-card-two-groups": {
+   "title": "One card, two groups",
+   "materials": "{p1}, {p2} and {p3}. Two cards with a line under each number to show which way up: {n} and {spare}.",
+   "setup": "Put the three groups on the floor, apart from each other. Put card {n} in front of your child and the other card face down.",
+   "say": "\"This card belongs to two of the groups, not to all three.\" Ask, \"Which two? How do you know?\" Then ask, \"What card does the third group need?\" Turn the other card over and see. The odd one out is {out}.",
+   "watch": [
+    {
+     "see": "Counts, and finds the two that share {n}.",
+     "means": "Your child may know that the number does not depend on the things.",
+     "next": "Ask, \"Can you make one more group that belongs to {n}?\""
+    },
+    {
+     "see": "Picks two groups that take up about as much room.",
+     "means": "Your child may go by the look.",
+     "next": "Count one of them together, put the card beside it, then try the next."
+    },
+    {
+     "see": "Finds one group and stops.",
+     "means": "Your child has found a true one.",
+     "next": "Say, \"Yes, that one. There is another.\""
+    },
+    {
+     "see": "Counts right, and is unsure what the card says.",
+     "means": "The sign may be new.",
+     "next": "Say its name, then go on."
+    }
+   ],
+   "safety": "Use things too big to swallow. Small objects are a choking risk for a child under 3 or one who mouths things. Paper cards are not for a child who mouths things."
+  },
+  "the-number-machine": {
+   "title": "The number machine",
+   "materials": "12 {things} and a number card with {n}, with a line under it to show which way up.",
+   "setup": "You are a machine that reads a card and gives out things, and sometimes it makes a mistake. Keep the things behind you.",
+   "say": "Your child puts the card into your hand and says nothing. Hum, put out {g} and give the card back. Say, \"Here is your order.\" Ask, \"What do you want to tell the machine?\" The answer is: {truth}.",
+   "watch": [
+    {
+     "see": "Counts, looks at the card and says what is so.",
+     "means": "Your child may check an amount against a written number.",
+     "next": "Swap: your child is the machine."
+    },
+    {
+     "see": "Takes the things and does not check.",
+     "means": "Your child may trust the machine.",
+     "next": "Ask, \"What did your card ask for? What did you get?\""
+    },
+    {
+     "see": "Counts {g} rightly, but does not see how that fits the card.",
+     "means": "The sign may be new, or not yet mean an exact amount.",
+     "next": "Count out {n} together beside the card and compare."
+    },
+    {
+     "see": "{saw}",
+     "means": "{hint}",
+     "next": "{then}"
+    },
+    {
+     "see": "Wants the machine to make a mistake.",
+     "means": "Being the one who checks is fun.",
+     "next": "Give a silly amount."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. Paper cards are not for a child who mouths things.",
+   "values": {
+    "says it is wrong, not how to mend it": "Says it is wrong, but not how to mend it.",
+    "says that something is wrong": "Says that something is wrong.",
+    "seeing it is the first step": "Seeing it is the first step.",
+    "may expect a mistake every time, or have slipped in the count": "Your child may expect a mistake every time, or have slipped in the count.",
+    "ask: too many or not enough?": "Ask, \"Too many, or not enough?\"",
+    "count them together, one finger for each, then look at the card": "Count them together, one finger for each, then look at the card."
+   }
+  },
+  "the-oddest-way-to-show-it": {
+   "title": "The oddest way",
+   "materials": "A card with {n}, with a line under it to show which way up. Paper, a crayon and anything in the room.",
+   "setup": "Put the card in the middle. Go first and put up {n} fingers.",
+   "say": "\"Let's take turns to show what the card says. Each time another way, with no number words.\" Then ask, \"What is the oddest way that still shows it? How can we check?\" Anything with just {n} in it is right, such as jumps, dots, buttons on a coat or legs of toys.",
+   "watch": [
+    {
+     "see": "Finds many ways, each with just {n}.",
+     "means": "Your child may know that the number is in all of them.",
+     "next": "Ask, \"Is there a way we could only hear?\""
+    },
+    {
+     "see": "Draws something with the shape of the sign.",
+     "means": "Your child is going by the look of the sign, not the amount.",
+     "next": "Ask, \"Where can I count {n} in it?\""
+    },
+    {
+     "see": "Stays with one kind, such as dots.",
+     "means": "It is one sure way.",
+     "next": "Do a way with your feet, then it is your child's turn."
+    },
+    {
+     "see": "Comes out one too many or too few.",
+     "means": "It may be a slip in the count.",
+     "next": "Check it together with one finger for each."
+    },
+    {
+     "see": "Joins two amounts, such as some fingers on each hand.",
+     "means": "Putting amounts together is a fine way.",
+     "next": "Ask, \"Where are the two parts?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Clear the floor for jumping. Use things to count that are too big to swallow."
+  },
+  "dots-to-written-number": {
+   "title": "Count the dots",
+   "about": "Your child counts dots, then picks the written number that matches."
+  }
+ }
+}

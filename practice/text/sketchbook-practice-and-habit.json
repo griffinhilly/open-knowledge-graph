@@ -1,0 +1,142 @@
+{
+ "title": "A sketchbook habit",
+ "intro": "Your child is learning that a sketchbook is a place to try and notice things, that short and often is easier to keep up, and that the owner decides who may look.",
+ "errors": {},
+ "tasks": {
+  "five-minutes-after": {
+   "title": "Five minutes after",
+   "materials": "You need a cheap notebook or folded paper, a pencil that stays with it and a small calendar.",
+   "setup": "Keep the book and the pencil always in one place, for example {spot}.",
+   "say": "Say, \"Choose a moment that comes every day. One idea is {hook}. Draw for five minutes, one small thing you can see from there, and more only if you like.\" Make a dot on the calendar after each time. After a week ask, \"Which days worked? What got in the way?\" Change the moment or the place, and do not blame anybody. After a missed day, just go on the next day, with nothing to catch up.",
+   "watch": [
+    {
+     "see": "Draws on most days.",
+     "means": "The moment fits.",
+     "next": "Ask, \"Do you want to keep it, or find a better one?\""
+    },
+    {
+     "see": "Forgets often.",
+     "means": "The book may be out of sight.",
+     "next": "Put it where the hand goes at that moment."
+    },
+    {
+     "see": "Is upset about a gap in the dots.",
+     "means": "The dots have become the goal.",
+     "next": "Stop the dots. The drawing counts, not the row."
+    },
+    {
+     "see": "Does not want to any more.",
+     "means": "Your child may need another way in.",
+     "next": "Leave the book lying about, and draw in your own beside your child."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about."
+  },
+  "a-page-that-may-go-wrong": {
+   "title": "A page that may go wrong",
+   "materials": "You need the sketchbook, pencils and something small to draw.",
+   "setup": "Say, \"This page is for trying. Nobody will look unless you ask them to.\"",
+   "say": "Say, \"Draw it {odd}. What does the pencil do that you never do? Fill the page, and stop when you like.\" You do one too, in your own book. Nobody says good or bad. If your child wants to talk, ask, \"What surprised you?\"",
+   "watch": [
+    {
+     "see": "Laughs and tries more.",
+     "means": "The page is free.",
+     "next": "Let your child invent the next odd way."
+    },
+    {
+     "see": "Rubs out or tears out the page.",
+     "means": "Your child may fear being judged.",
+     "next": "Show your own odd page. Leave the book alone for today."
+    },
+    {
+     "see": "Hides the page.",
+     "means": "It is a private page.",
+     "next": "Do not ask to see it."
+    }
+   ],
+   "safety": "Sit down, also with eyes closed. Keep pencil points away from eyes, with nobody close by. Pencils and pens point down when walking about."
+  },
+  "jar-of-small-tasks": {
+   "title": "A jar of small tasks",
+   "materials": "You need slips of paper, a jar or box, a pencil and the sketchbook.",
+   "setup": "Your child writes or draws ten tasks for days without an idea.",
+   "say": "Say, \"Write some for looking, such as {k1}. Write some for inventing, such as {k2}. Write some for trying out, such as {k3}.\" Fold them, and draw one out when no idea comes. You may put it back once.",
+   "watch": [
+    {
+     "see": "Writes tasks that make you want to begin.",
+     "means": "Your child knows what starts a drawing.",
+     "next": "Ask for two for yourself."
+    },
+    {
+     "see": "Writes only names of things.",
+     "means": "That is fine too.",
+     "next": "Add \"from above\", \"very small\" or \"in the dark\"."
+    },
+    {
+     "see": "Puts every slip back.",
+     "means": "None fits today.",
+     "next": "Draw the jar."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down."
+  },
+  "page-one-again": {
+   "title": "Page one again",
+   "materials": "You need a sketchbook with at least ten pages used and a pencil.",
+   "setup": "Do this {gap}. Ask first whether you may look along.",
+   "say": "Say, \"Find an early page with something that is still here. Draw the same thing again, without looking at the old page.\" Then compare. Ask, \"What do you see now that you did not draw then? What did you do better the first time?\" Your child may put a small mark on three pages to come back to: one idea, one question, and one that went wrong in an interesting way.",
+   "watch": [
+    {
+     "see": "Names something exact, such as a shadow or how it stands.",
+     "means": "Your child sees more now.",
+     "next": "Ask, \"What will you look at next time?\""
+    },
+    {
+     "see": "Finds the old one better.",
+     "means": "It may well be. Drawings go up and down.",
+     "next": "Ask, \"What does it have?\" Borrow it."
+    },
+    {
+     "see": "Sees no difference.",
+     "means": "It may be too soon.",
+     "next": "Compare one small part only."
+    },
+    {
+     "see": "Does not want you to look.",
+     "means": "The book is private.",
+     "next": "Your child compares alone."
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about."
+  },
+  "is-daily-really-better": {
+   "title": "Is daily really better?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read your child this claim: {claim}.",
+   "say": "Say, \"Someone says so. How could we find out?\" Your child plans who does what, for how long, what stays the same, what you compare at the end, and who judges without knowing which is which. A fair plan has at least this: {fair}. Ask, \"If it works for you, does it work for everybody?\" You need not carry it out. If you want to, do it for two weeks.",
+   "watch": [
+    {
+     "see": "Keeps the total time or the task the same.",
+     "means": "Your child knows what makes a test fair.",
+     "next": "Ask, \"How many people would you need?\""
+    },
+    {
+     "see": "Says that the claim must be true, since grown-ups say it.",
+     "means": "Your child trusts the speaker.",
+     "next": "Ask, \"How would they know?\""
+    },
+    {
+     "see": "Lets each person judge their own drawings.",
+     "means": "Your child may not see the trouble.",
+     "next": "Say, \"Mix the drawings, put names on the back, and let somebody else sort them.\""
+    },
+    {
+     "see": "Says that liking it also counts.",
+     "means": "That is a good point.",
+     "next": "Ask, \"How would you measure that?\""
+    }
+   ],
+   "safety": "Pencils and pens point down when walking about."
+  }
+ }
+}

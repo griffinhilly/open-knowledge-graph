@@ -1,0 +1,389 @@
+{
+ "topic": "number-recognition-11-20",
+ "understand": {
+  "one_number": "two digits side by side are read as one number",
+  "left": "11 to 19 all begin with a 1, the ten; 20 begins with a 2, two tens",
+  "right": "the digit on the right tells which of them it is",
+  "names": "thirteen to nineteen say the small part first; eleven, twelve and twenty have to be learned by heart",
+  "sound": "thirteen and thirty sound alike; the end of the word tells them apart",
+  "order": "each number is one more than the one before it"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a number from 11 to 20 aloud"
+  },
+  "trail": {
+   "claim": "recognize",
+   "does": "finds the numbers one after another"
+  },
+  "first_digit": {
+   "claim": "explain",
+   "does": "says what one digit tells and what is still open"
+  },
+  "fingers": {
+   "claim": "explain",
+   "does": "joins ten and some more with the written number"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "puts a number together from single digit cards, with no writing"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "whose-turn-is-it",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "set": [
+      "11, 13, 16, 20",
+      "12, 14, 15, 19",
+      "12, 13, 17, 20",
+      "11, 15, 16, 18"
+     ]
+    }
+   },
+   "materials": "four soft toys | paper | a dark crayon | a bowl",
+   "setup": "write each of {set} on two pieces of paper, with a line under the number; show child that the line goes at the bottom (16, 18 and 19 look like other numbers upside down): one lies in front of a toy, the other goes folded into the bowl | adult sits where the numbers can be seen",
+   "ask": "say: the toys are waiting in a line, each has a number; you call them | child draws a paper, opens it and calls the number aloud | adult moves the toy with the number that was called, also if it is not the one on the paper; if no toy has that number, none moves: nobody here has that one | then look together: do the two papers match?",
+   "watch": [
+    {
+     "see": "calls the right number",
+     "means": "may read it well",
+     "next": "mix in one from below ten"
+    },
+    {
+     "see": "says a ty word for a teen, such as thirty",
+     "means": "the two endings sound alike",
+     "next": "say both slowly; show ten fingers and some more for the teen"
+    },
+    {
+     "see": "reads the digits one by one, such as one, three",
+     "means": "sees two numbers side by side",
+     "next": "say: together they have one name; say it, child says it after you"
+    },
+    {
+     "see": "counts up in a whisper to get to the name",
+     "means": "may know it by its place in the count | a good way",
+     "next": "give time; ask the same number again a little later"
+    },
+    {
+     "see": "knows some, stops at others",
+     "means": "eleven, twelve and twenty give no clue in their names",
+     "next": "say the name; put that paper back into the bowl"
+    },
+    {
+     "see": "shows the number and says nothing",
+     "means": "may know it and not like to say it",
+     "next": "child points to the toy, you do the calling"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "number-trail",
+   "can": "trail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "range": "11 to 15",
+      "first": "11"
+     },
+     {
+      "range": "13 to 17",
+      "first": "13"
+     },
+     {
+      "range": "16 to 20",
+      "first": "16"
+     }
+    ]
+   },
+   "materials": "paper | a dark crayon | tape",
+   "setup": "write the numbers {range}, big, one on each paper | stick them round the room, not in order, at child's eye height, right way up",
+   "ask": "say: follow the trail; start at {first}, then find the one that comes next, and say each as you touch it | adult stays put and does not look at the next one | at the end, on another round: the same trail backwards",
+   "watch": [
+    {
+     "see": "goes from one to the next and says them",
+     "means": "may know the order and how they look",
+     "next": "take one paper down: which one is gone?"
+    },
+    {
+     "see": "says the next word, looks for a long time",
+     "means": "knows the count; the look may be newer",
+     "next": "ask: what will it begin with? and on the right?"
+    },
+    {
+     "see": "goes to any paper and says the next word there",
+     "means": "may be saying the count only",
+     "next": "hold your finger under the number: does this one say it?"
+    },
+    {
+     "see": "does not know which word comes next",
+     "means": "the count past ten may be new",
+     "next": "say the count together from ten, then look"
+    },
+    {
+     "see": "runs about and touches them all",
+     "means": "moving is the fun",
+     "next": "call one number at a time: run to it"
+    }
+   ],
+   "safety": "clear floor, no furniture to climb | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | tape not for a child who mouths things"
+  },
+  {
+   "id": "what-could-it-be",
+   "can": "first_digit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "13",
+      "could": "any number from ten to nineteen fits",
+      "no": "thirty-one",
+      "name": "thirteen"
+     },
+     {
+      "n": "17",
+      "could": "any number from ten to nineteen fits",
+      "no": "seventy",
+      "name": "seventeen"
+     },
+     {
+      "n": "11",
+      "could": "any number from ten to nineteen fits",
+      "no": "twenty",
+      "name": "eleven"
+     },
+     {
+      "n": "20",
+      "could": "any number from twenty to twenty-nine fits",
+      "no": "twelve",
+      "name": "twenty"
+     },
+     {
+      "n": "12",
+      "could": "any number from ten to nineteen fits",
+      "no": "twenty-one",
+      "name": "twelve"
+     }
+    ]
+   },
+   "materials": "a card with {n} on it, big, with a little space between the two digits | a sock",
+   "setup": "lay the sock over the right digit before child looks",
+   "ask": "say: a number with two digits is hiding; you see the first one | ask: which numbers could it be? tell me some | {could} | then: can it be {no}? why not? | child makes a bet and lifts the sock | ask: so which is it? | answer: {name}",
+   "watch": [
+    {
+     "see": "names some that fit",
+     "means": "may know that the first digit narrows it down",
+     "next": "swap: child hides, you guess"
+    },
+    {
+     "see": "says only the digit that shows",
+     "means": "is reading what is there",
+     "next": "say: yes, and there is one more under the sock; what might that make?"
+    },
+    {
+     "see": "names one that does not fit",
+     "means": "may not use the first digit yet",
+     "next": "write it beside the card: do they begin alike?"
+    },
+    {
+     "see": "lifts the sock at once",
+     "means": "wants to know",
+     "next": "fine; read it, then hide another"
+    },
+    {
+     "see": "says {name} at once",
+     "means": "lucky, or saw it",
+     "next": "ask: what else could it have been?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things | sock not over a face"
+  },
+  {
+   "id": "my-ten-and-your-some",
+   "can": "fingers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ones": "3",
+      "n": "13",
+      "name": "thirteen",
+      "cards": "13, 31, 15"
+     },
+     {
+      "ones": "4",
+      "n": "14",
+      "name": "fourteen",
+      "cards": "14, 41, 12"
+     },
+     {
+      "ones": "6",
+      "n": "16",
+      "name": "sixteen",
+      "cards": "16, 61, 18"
+     },
+     {
+      "ones": "7",
+      "n": "17",
+      "name": "seventeen",
+      "cards": "17, 71, 13"
+     },
+     {
+      "ones": "8",
+      "n": "18",
+      "name": "eighteen",
+      "cards": "18, 81, 16"
+     }
+    ]
+   },
+   "materials": "three cards, big and dark: {cards}",
+   "setup": "sit side by side, cards in front of both, right way up | adult holds up all ten fingers and keeps them up",
+   "ask": "say: I am ten; you put up {ones} | ask: how many are we together? | then: which card says that? | then: which part of the card is me, and which is you? | answer: {n}, {name}; the 1 is the ten, the {ones} is the {ones} more",
+   "watch": [
+    {
+     "see": "says {name} without counting mine, finds the card",
+     "means": "may use ten as a whole",
+     "next": "ask: and one finger more?"
+    },
+    {
+     "see": "counts all the fingers from one",
+     "means": "a safe way",
+     "next": "say: I am ten already; go on from ten"
+    },
+    {
+     "see": "takes a card with the same digits the other way round",
+     "means": "may know the digits, not their places",
+     "next": "say: the ten stands first; the more comes after it"
+    },
+    {
+     "see": "knows the card, says the 1 is just one",
+     "means": "what the 1 stands for takes longer",
+     "next": "hold your ten fingers over the 1 on the card"
+    },
+    {
+     "see": "finds it hard to put up {ones} fingers",
+     "means": "small hands take time",
+     "next": "use {ones} spoons in place of fingers"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "build-it-from-two-cards",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "fourteen",
+      "n": "14",
+      "swap": "41",
+      "long": "104",
+      "ones": "4",
+      "digits": "0, 1, 2, 4, 7"
+     },
+     {
+      "name": "sixteen",
+      "n": "16",
+      "swap": "61",
+      "long": "106",
+      "ones": "6",
+      "digits": "0, 1, 3, 5, 6"
+     },
+     {
+      "name": "seventeen",
+      "n": "17",
+      "swap": "71",
+      "long": "107",
+      "ones": "7",
+      "digits": "0, 1, 2, 4, 7"
+     },
+     {
+      "name": "eighteen",
+      "n": "18",
+      "swap": "81",
+      "long": "108",
+      "ones": "8",
+      "digits": "0, 1, 3, 6, 8"
+     },
+     {
+      "name": "nineteen",
+      "n": "19",
+      "swap": "91",
+      "long": "109",
+      "ones": "9",
+      "digits": "0, 1, 5, 8, 9"
+     }
+    ]
+   },
+   "materials": "five small cards with one digit each: {digits}, a line under each so that it stays the right way up",
+   "setup": "cards mixed in front of child, right way up | do not show the number anywhere",
+   "ask": "say: make {name} | child lays cards side by side | ask: how did you know which goes first? | answer: {n} | then child makes one of the others for you to read",
+   "watch": [
+    {
+     "see": "lays {n}",
+     "means": "may know how the number is put together",
+     "next": "ask for one that differs only on the right"
+    },
+    {
+     "see": "lays {swap}",
+     "means": "may put first what is heard first | common",
+     "next": "say: every teen begins with the 1, the ten; swap the two and read it"
+    },
+    {
+     "see": "lays {long}",
+     "means": "may be writing all of ten, then the rest | a real step",
+     "next": "say: ten and {ones}; the {ones} sits where the 0 was"
+    },
+    {
+     "see": "lays the {ones} only",
+     "means": "may have heard the first part of the word",
+     "next": "say both names, one after the other; what is missing?"
+    },
+    {
+     "see": "makes other numbers for fun",
+     "means": "trying out",
+     "next": "read aloud whatever comes; big ones too"
+    }
+   ],
+   "safety": "small cards not for a child who mouths things | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "hear a number and pick it, filling a ten, mending what a toy wrote, numbers on real things, both screen games": "numeral-recognition-11-20 has them",
+  "writing the numbers": "number-writing-1-20 is a later topic",
+  "rods and ones past twenty": "tens-and-ones-place-value has them",
+  "any screen task": "the two games for hearing and picking 11 to 20 are on numeral-recognition-11-20"
+ }
+}

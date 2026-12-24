@@ -1,0 +1,157 @@
+{
+ "title": "Patterns that come back",
+ "intro": "Your child is learning to find the piece that comes back in a pattern, called the motif. It may return exactly or with changes.",
+ "errors": {
+  "misses-the-changes": {
+   "means": "Your child may see only what comes back.",
+   "next": "Compare the first one and the third one, side by side."
+  },
+  "misses-what-comes-back": {
+   "means": "Your child may need an exact copy to call it a repeat.",
+   "next": "Ask, \"What kind of thing do you see again and again?\""
+  },
+  "sees-a-repeat-everywhere": {
+   "means": "Your child may take things side by side for a pattern.",
+   "next": "Ask, \"Which one comes back?\""
+  },
+  "cuts-the-piece-short": {
+   "means": "Your child may stop at the first change.",
+   "next": "Say, \"Lay copies of your piece side by side. Do you get the whole row?\""
+  },
+  "takes-too-much": {
+   "means": "Your child may not have found where it begins again.",
+   "next": "Find the first thing again, then the one after it."
+  },
+  "repeats-the-last-one": {
+   "means": "Your child may look only at the end of the row.",
+   "next": "Say the row aloud from the beginning."
+  },
+  "looks-for-a-change": {
+   "means": "Your child may take two different things in the piece for a change, or may have guessed.",
+   "next": "Find the whole piece, then compare it with the next one and ask, \"What is different?\""
+  }
+ },
+ "tasks": {
+  "exact-loose-or-none": {
+   "title": "Exact, changed or none",
+   "about": "Your child sorts things by whether something comes back, and how."
+  },
+  "find-the-motif": {
+   "title": "Find the motif",
+   "about": "Your child finds the smallest piece that repeats and says what comes next."
+  },
+  "strict-and-then-loose": {
+   "title": "Strict, then loose",
+   "materials": "You need {motif}, two sheets, washable paint or a pencil, and a ruler.",
+   "setup": "Use the same piece on both sheets.",
+   "say": "Say, \"On the first sheet follow a strict rule: same gap, same way up, straight rows. On the second use the same piece again and again, but change {change} each time.\" Hang both up and ask somebody, \"On which sheet could you tell what comes next?\" Cover one spot on each with a hand and ask, \"What is under it?\" Ask your child, \"Which was harder to make? Where would you use each one?\" Any answer is right.",
+   "watch": [
+    {
+     "see": "The second sheet still looks like one family.",
+     "means": "The same piece holds it together.",
+     "next": "Ask, \"What else could change before it falls apart?\""
+    },
+    {
+     "see": "The gaps on the first sheet slip.",
+     "means": "The hand gets tired.",
+     "next": "Draw light lines with the ruler first."
+    },
+    {
+     "see": "Says that the second is not a pattern.",
+     "means": "Some people use the word that way.",
+     "next": "Say, \"Call it a loose repeat. What still comes back?\""
+    },
+    {
+     "see": "The cover test works on both.",
+     "means": "The loose one was nearly strict.",
+     "next": "Make the changes bigger."
+    }
+   ],
+   "safety": "Washable, child-safe paint with the AP seal and no warning on the label, not for eating. Brush never in the mouth. No food or drink on the table. Wash hands after. Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "heap-or-rows": {
+   "title": "Heap or rows?",
+   "materials": "You need {n} buttons, pasta pieces or bits of paper, and a cloth to cover them.",
+   "setup": "The viewer looks away while you spread the {n} things in a loose heap.",
+   "say": "Uncover the heap for one breath and ask the viewer, \"How many?\" Write down the guess. Your child lays the same things in {rows} and does the same with the viewer. Do not say that the number is the same. Ask, \"Which guess was closer? Why?\" Take one away from the heap and one from the middle of the rows. Ask, \"Where is it noticed? Where at home are things in rows for that reason?\" An egg box, a calendar and drawers are places to look.",
+   "watch": [
+    {
+     "see": "Says that rows let you count by groups.",
+     "means": "Your child sees what order is good for.",
+     "next": "Ask, \"Which other way of laying them would help?\""
+    },
+    {
+     "see": "The guess for the heap was closer.",
+     "means": "It may be luck, or a good eye.",
+     "next": "Ask two more people."
+    },
+    {
+     "see": "The viewer knows the number by now.",
+     "means": "The trick is out.",
+     "next": "Change the number secretly by one or two."
+    },
+    {
+     "see": "Lays rows of different lengths.",
+     "means": "It is not a regular pattern yet.",
+     "next": "Ask, \"Could you count them fast now?\""
+    }
+   ],
+   "safety": "Small things: choking risk for a child under 3 or one who mouths things; count them back in."
+  },
+  "tell-the-rule-by-phone": {
+   "title": "Tell it by phone",
+   "materials": "You need {thing}, and paper and a pencil for each of you.",
+   "setup": "Sit back to back. Only your child sees the pattern.",
+   "say": "Say, \"Tell me how to draw a part of it: which piece, which gap, which way up and how the next row begins.\" Draw exactly what you hear, then compare. Ask, \"Which word was missing? Can you tell it again, shorter, in one sentence? Could you tell a heap of leaves in one sentence too? Why not?\"",
+   "watch": [
+    {
+     "see": "Names the piece first and then the rule.",
+     "means": "Your child thinks in motif and rule.",
+     "next": "Ask, \"How many words did you save?\""
+    },
+    {
+     "see": "Tells one thing after the other to the end.",
+     "means": "Your child has not used the repeat yet.",
+     "next": "Ask, \"When does it begin again?\""
+    },
+    {
+     "see": "The second row goes wrong.",
+     "means": "The start of the row was not told.",
+     "next": "Ask, \"Does it begin under the first one, or half a step over?\""
+    },
+    {
+     "see": "The drawing fits.",
+     "means": "The rule was complete.",
+     "next": "Swap, and now you tell."
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about."
+  }
+ },
+ "lines": {
+  "rule": "Does something come back here? Is it exactly the same each time? Tap one. Then tap the check mark.",
+  "rule.exact": "The same piece comes back with the same gap. You could tell someone on the phone how to go on.",
+  "rule.loose": "One kind of piece comes back, but its size, color, turn or gap changes.",
+  "rule.none": "Nothing comes back. Each thing is there only once.",
+  "motif.lls": "What is the smallest piece that makes the leaf and star row? Tap one. Then tap the check mark.",
+  "motif.lls.why": "Lay leaf, leaf, star three times and you have the row.",
+  "motif.sm": "What is the smallest piece that makes the sun and moon row? Tap one. Then tap the check mark.",
+  "motif.sm.why": "Lay sun, moon four times and you have the row.",
+  "motif.ffb": "What is the smallest piece that makes the fish and boat row? Tap one. Then tap the check mark.",
+  "motif.ffb.why": "It begins again only after both boats.",
+  "motif.next1": "What comes next after the last dash? Tap one. Then tap the check mark.",
+  "motif.next1.why": "The piece is dot, dash, dash. One dash is still missing.",
+  "motif.next2": "Which color comes next? Tap one. Then tap the check mark.",
+  "motif.next2.why": "The piece red, blue, blue is complete, so it begins again.",
+  "motif.next3": "What comes next, a ring or a cross? Tap one. Then tap the check mark.",
+  "motif.next3.why": "The piece is ring, ring, cross. The cross is still missing.",
+  "motif.wrong": "A crab has been left out once. Which place should have the crab? Tap one. Then tap the check mark.",
+  "motif.wrong.why": "Count along. Places 2, 4 and 8 have a crab, so place 6 should too, but it has a shell.",
+  "motif.ten": "What is in place 10? Tap one. Then tap the check mark.",
+  "motif.ten.why": "Every even place has down, and 10 is even.",
+  "motif.square": "Which color are you on? Tap one. Then tap the check mark.",
+  "motif.square.why": "Each step changes the color, so two steps bring you back to black.",
+  "motif.three": "How many things are in the smallest piece? Tap one. Then tap the check mark.",
+  "motif.three.why": "After plum, pear, fig it begins again."
+ }
+}

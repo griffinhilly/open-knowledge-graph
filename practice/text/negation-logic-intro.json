@@ -1,0 +1,177 @@
+{
+ "title": "Saying \"not\"",
+ "intro": "Your child is learning that \"not\" says only that the first sentence is false. One exception is enough to make an \"all\" sentence false, and that is different from \"none\".",
+ "errors": {
+  "opposite-for-not": {
+   "means": "Your child may think that there are only two ends.",
+   "next": "Ask, \"Could it be something in between?\" Then \"not\" is wider than the opposite."
+  },
+  "none-for-not-all": {
+   "means": "Your child may think that \"all\" must turn into its other end.",
+   "next": "Ask, \"How many do you have to change to make all false?\" One."
+  },
+  "says-more-than-not": {
+   "means": "Your child may want to say what is there instead.",
+   "next": "Ask, \"Does the first sentence tell us that?\" If not, leave it out."
+  },
+  "keeps-the-claim": {
+   "means": "Your child may not be testing the two sentences against each other.",
+   "next": "Ask, \"Can both be true at once?\" Then it is not the not."
+  },
+  "not-all-with-all": {
+   "means": "Your child may listen to \"all\" and miss \"not\".",
+   "next": "Ask, \"Where is the one that does not fit?\""
+  },
+  "all-with-most": {
+   "means": "Your child may take \"all\" for \"most\".",
+   "next": "Check them one by one."
+  },
+  "none-with-some": {
+   "means": "Your child may take \"none\" for \"few\".",
+   "next": "Look for a single one. Ask, \"Is there one?\""
+  },
+  "not-all-sounds-like-none": {
+   "means": "Your child may hear \"not all\" as \"none\".",
+   "next": "Say it in other words: at least one is different."
+  },
+  "does-not-see-none": {
+   "means": "Your child may have lost the word \"none\".",
+   "next": "Count how many fit. Zero is what \"none\" says."
+  }
+ },
+ "tasks": {
+  "say-exactly-not": {
+   "title": "Say exactly not",
+   "about": "This checks whether your child can find the sentence that says exactly not."
+  },
+  "all-not-all-or-none": {
+   "title": "All, not all, none",
+   "about": "This checks whether your child can tell all, not all and none apart."
+  },
+  "make-it-false": {
+   "title": "Make it false",
+   "materials": "You need {m}.",
+   "setup": "Lay them out so that this is true: \"{s}\"",
+   "say": "Say the sentence. Say, \"Make it false, and change as little as you can.\" One change is enough, such as {c}. Then say, \"Now make this true: not a single one is as the sentence says.\" Ask, \"How many did you have to change this time?\" All six, with the one from before. Ask, \"What is the difference between not all and none?\"",
+   "watch": [
+    {
+     "see": "Changes one and stops.",
+     "means": "Your child may see that one exception is enough.",
+     "next": "Ask, \"How would you say it now?\" Not all. At least one is different."
+    },
+    {
+     "see": "Changes all of them.",
+     "means": "The sentence is false then too, with more work than needed.",
+     "next": "Put one back and ask, \"Is it still false?\" Go on until it is true again."
+    },
+    {
+     "see": "Asks if \"not all\" is still right when none is left.",
+     "means": "It is a sharp question. In logic yes, since there is an exception. In daily talk people then say none.",
+     "next": "Say, \"Say the one that tells more.\""
+    },
+    {
+     "see": "Says, \"Some are, some are not.\"",
+     "means": "That is right for the first change.",
+     "next": "Ask, \"And does all still hold?\""
+    }
+   ],
+   "safety": "Slips of paper: keep them away from a child under 3 or one who mouths things."
+  },
+  "what-is-left-open": {
+   "title": "What is left open?",
+   "materials": "You need nothing, or paper and a pencil.",
+   "setup": "Say one sentence: \"{s}\"",
+   "say": "Ask, \"What could it be? How many different things can you find?\" Then say, \"Somebody hears this and says: So it is {w}. What do you answer?\" What is open: {o}.",
+   "watch": [
+    {
+     "see": "Finds many that are quite different.",
+     "means": "Your child may see how wide \"not\" is.",
+     "next": "Swap: your child says a not sentence, and you ask questions until you know."
+    },
+    {
+     "see": "Names one opposite and stops.",
+     "means": "Your child may hear \"not\" as the other end.",
+     "next": "Ask, \"Could it be something in between, or something else again?\""
+    },
+    {
+     "see": "Says that a not sentence tells nothing.",
+     "means": "It tells a little: one thing is ruled out.",
+     "next": "Think of a number from 1 to 10. Let your child rule some out with each question."
+    },
+    {
+     "see": "Names the thing itself.",
+     "means": "Your child may have lost the \"not\".",
+     "next": "Say it once more, with weight on \"not\"."
+    }
+   ]
+  },
+  "two-nots": {
+   "title": "Two nots",
+   "materials": "You need {m}.",
+   "setup": "Begin {b}, so that something has to be done.",
+   "say": "Say slowly, \"{s}\" Then say, \"Make it so.\" Answer: {a}. Ask, \"How could one say it with no not at all?\" One way: {d}. Then your child makes one for you.",
+   "watch": [
+    {
+     "see": "Takes the nots off one at a time.",
+     "means": "This is a sound way.",
+     "next": "Ask, \"What happens with three nots?\""
+    },
+    {
+     "see": "Does the opposite.",
+     "means": "Your child may have dropped one of the two.",
+     "next": "Say only the inner part first. Then say, \"And that is not true.\""
+    },
+    {
+     "see": "Says that nobody talks like that.",
+     "means": "People do, in softer form, such as not bad or not impossible. There the two often do not cancel fully.",
+     "next": "Ask, \"Is not bad the same as good?\""
+    },
+    {
+     "see": "Gets tangled.",
+     "means": "Two nots are hard for grown-ups too.",
+     "next": "Write the sentence, and cover the first part with a hand."
+    }
+   ],
+   "values": {
+    "the cup is empty: take the cloths out": "the cup is empty, so take the cloths out",
+    "the book is open: open it": "the book is open, so open it",
+    "the spoon is on the table: put it there": "the spoon is on the table, so put it there"
+   }
+  }
+ },
+ "lines": {
+  "exact-not.cup": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.cup.why": "A half-full cup is not full and not empty. Full and not empty can both be true.",
+  "exact-not.ball": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.ball.why": "Not red leaves every other color open.",
+  "exact-not.swim": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.swim.why": "One who cannot swim is enough to make all false. \"At least one can swim\" is true as well when all can.",
+  "exact-not.doors": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.doors.why": "One door that is not locked is enough. And not all open can be true while all are locked.",
+  "exact-not.none": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.none.why": "One lamp that is on is enough to make none false.",
+  "exact-not.hot": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.hot.why": "Lukewarm water is not hot and not cold.",
+  "exact-not.monday": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.monday.why": "Some other day leaves six days open. Tuesday is only one of them.",
+  "exact-not.more": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.more.why": "10 itself is not more than 10, so it must be let in.",
+  "exact-not.some": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.some.why": "A sharp pencil and a blunt one can lie side by side. Only \"no pencil is sharp\" makes \"at least one\" false.",
+  "exact-not.first": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.first.why": "She may have come second or third.",
+  "exact-not.every": "Which sentence says exactly that this is false? Tap one. Then tap the check mark.",
+  "exact-not.every.why": "A single box without a lid is enough.",
+  "five": "Look at the row. Is the sentence about it true or false? Tap one. Then tap the check mark.",
+  "five.true": "It fits the row.",
+  "five.false": "It does not fit the row.",
+  "five.nas": "At least one does not fit, and that is all that not all says.",
+  "five.no0": "Not a single one fits.",
+  "five.all": "Every one fits.",
+  "five.one": "One is enough for at least one.",
+  "five.nal": "Every one fits, so there is no exception.",
+  "five.alm": "One that does not fit is enough to make all false.",
+  "five.nos": "There is one, so none is false.",
+  "five.zer": "Not a single one fits."
+ }
+}

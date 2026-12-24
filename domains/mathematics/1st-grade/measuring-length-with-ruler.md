@@ -26,10 +26,16 @@ status: validated
 Using a ruler with standard units (inches or centimeters) introduces precise, conventional measurement. Students learn to align the zero mark and read the correct ending point accurately.
 
 ## How It's Best Learned
-Have the learner build a paper ruler first: lay 1-inch tiles along a strip, trace each one, and write 1, 2, 3 at the end of each tile. This shows that each number counts the spaces before it. Then measure a crayon with the paper ruler and a real ruler side by side, with the crayon's end at 0 on both.
+1. Make a paper ruler. Cut a few paper pieces, each 1 inch long, with blunt scissors while sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things. Lay them end to end along a paper strip and draw a mark at each end.
+2. Write 0 at the first mark, 1 at the end of the first piece and 2 at the end of the second. Each number tells how many pieces came before it.
+3. Measure a crayon with it. Put one end at the 0, read the number at the other end and say it with the word "inches."
+4. Now take a real ruler and find the 0 first. On many rulers it is a little way in from the edge.
+5. Put the crayon at the 2 on purpose. Ask, "How long is it now?" Count the spaces from start to end.
+
+If your child is stuck, or gets one too many, have them put a finger in the first space and hop from space to space. Count the hops instead of the marks.
 
 ## Common Misconceptions
-- You line up the end of the ruler with the object. (Many rulers have extra plastic or wood before the 0 mark. Line up the 0 mark, not the edge.)
+- Your child lines up the end of the ruler with the object. (Many rulers have extra plastic or wood before the 0 mark. Line up the 0 mark, not the edge.)
 - The length is the number where the object ends, wherever it starts. (That is true only when the object starts at 0. If it starts at 2 and ends at 6, it is 4 units long.)
 - The numbers count the tick marks. (Each number tells how many whole units lie between 0 and that mark, so the length is in the spaces.)
 - Inches and centimeters give the same number for one object. (A centimeter is shorter than an inch, so the centimeter number is larger.)
@@ -45,7 +51,7 @@ Have the learner build a paper ruler first: lay 1-inch tiles along a strip, trac
     - "8 inches — she should add 2 + 6"
     - "2 inches — she needs to restart from the physical edge of the ruler"
   answer: 1
-  explanation: "When you don't start at the zero mark, the number at the far end is not the length — it includes extra space before zero. Length is calculated as (end mark) minus (start mark): 6 − 2 = 4 inches. The correct rule is always to align the zero mark with one end of the object, so the far-end reading directly gives the length without subtraction."
+  explanation: "When you don't start at the zero mark, the number at the far end is not the length — it also counts the space from 0 to 2, where there is no crayon. Length is calculated as (end mark) minus (start mark): 6 − 2 = 4 inches. The correct rule is always to align the zero mark with one end of the object, so the far-end reading directly gives the length without subtraction."
 
 - question: "Why do we use standard units like inches and centimeters instead of non-standard units like paper clips?"
   type: multiple-choice
@@ -60,7 +66,7 @@ Have the learner build a paper ruler first: lay 1-inch tiles along a strip, trac
 - question: "To measure an object with a ruler, you should place the physical left edge of the ruler at one end of the object and read the number at the other end."
   type: true-false
   answer: false
-  explanation: "The physical edge of the ruler is not necessarily at the zero mark — there is often extra material (plastic or wood) before the scale begins. If you start at the physical edge instead of the zero mark, your reading at the far end will be inflated by however far the edge is from zero. Always align the zero mark, not the edge, with one end of the object."
+  explanation: "The physical edge of the ruler is not necessarily at the zero mark — there is often extra material (plastic or wood) before the scale begins. With the edge of the ruler at one end of the object, the object begins before the 0. The bit from the edge to the 0 is not counted, so the number read is too small, not too large. For example, if the edge is half an inch before the 0, a 5-inch crayon reads 4 and a half. Always align the zero mark, not the edge, with one end of the object."
 
 - question: "A pencil is placed on a ruler so that one end is at the 3-inch mark and the other end is at the 7-inch mark. The pencil is 4 inches long."
   type: true-false
@@ -69,7 +75,7 @@ Have the learner build a paper ruler first: lay 1-inch tiles along a strip, trac
 
 - question: "Why is it important to start measuring from the zero mark on a ruler rather than from the physical edge?"
   type: short-answer
-  answer: "The numbers on a ruler start counting at zero. If you start from the physical edge (which may extend past zero), the number you read at the far end will include that extra space and will be larger than the object's actual length. Starting at zero ensures that the number you read directly equals the number of units spanning the object."
+  answer: "The numbers on a ruler start counting at zero. With the edge of the ruler at one end of the object, the object begins before the 0. The bit from the edge to the 0 is not counted, so the number read is too small, not too large. Starting at zero ensures that the number you read directly equals the number of units spanning the object."
   explanation: "This is the most common ruler error for beginners. The ruler is a counting tool — it counts units from zero. If you don't start the count at zero, you are counting from some other starting point, and the reading at the end reflects that offset, not the true length."
 ```
 
@@ -77,7 +83,7 @@ Have the learner build a paper ruler first: lay 1-inch tiles along a strip, trac
 
 Before this, you measured length with non-standard units — maybe paper clips, or cubes, or your hand. You would line them up end to end and count how many fit. That worked! But there was a problem: if you used your paper clips and your friend used their paper clips, and they are a different size, you would get different answers for the same object. That is why people invented **standard units** — units that are always the same size, everywhere, for everyone.
 
-A **ruler** is a tool with those standard units already marked on it. The marks are called **inches** or **centimeters**, depending on which side you use. Every inch is the exact same length as every other inch. So if you say something is 5 inches long and your friend measures it and also gets 5 inches, you know you got the same answer because you used the same-sized units.
+A **ruler** is a tool with those standard units already marked on it. The spaces from one numbered mark to the next are the units: **inches** or **centimeters**. Many rulers have one on each edge. Every inch is the exact same length as every other inch. So if you say something is 5 inches long and your friend measures it and also gets 5 inches, you know you got the same answer because you used the same-sized units.
 
 The most important rule when using a ruler is: **line up the zero mark with one end of the object**. The ruler starts counting at zero, not at the edge of the plastic or wood. If you start at the wrong place, your whole measurement will be off. Put the 0 right at the very start of what you are measuring. Then look at where the other end of the object lines up with the numbers. That number is the length.
 

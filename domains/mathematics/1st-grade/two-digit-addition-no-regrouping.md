@@ -32,12 +32,24 @@ status: validated
 Adding two-digit numbers without regrouping means adding tens to tens and ones to ones separately. For example, 23 + 15 becomes (20+10) + (3+5) = 38. No carrying is needed.
 
 ## How It's Best Learned
-Build both numbers with base-ten blocks on a mat with a tens side and a ones side. For 23 + 15, push the 3 and 5 unit cubes together to get 8 ones, then the 2 and 1 rods together to get 3 tens, and read 38. Then write the same problem stacked, with ones under ones, so each column of digits matches a pile of blocks.
+You need paper strips of ten squares and single squares. You can also draw a long line for ten and a dot for one.
+
+1. Draw 42 and 25 side by side. Ask, "How many lines altogether? How many dots?" That is 6 tens and 7 ones, 67.
+2. Add in parts, aloud: forty and twenty is sixty, two and five is seven, sixty-seven.
+3. Add in one go: start at 42, add 20 to get 62, then add 5 to get 67. Both ways are good.
+4. Write 42 with 25 under it, ones under ones. A line under each number helps to keep the places.
+5. Try one short number, 42 + 5. Ask where the 5 goes. It goes under the 2.
+6. Last, have your child look at the ones of 27 + 15 before adding. 7 and 5 make 12, a new ten. Leave such sums for later or solve them with the strips.
+
+The small paper squares are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach.
+
+If your child is stuck, go back to the drawing. Do the tens first, say the number so far, then add the ones. Counting all by ones is also right.
 
 ## Common Misconceptions
-- You add all the digits together, so 23 + 15 is 2 + 3 + 1 + 5 = 11. (Each digit has a place value. The 2 and 1 are tens and the 3 and 5 are ones, so they are added in separate groups.)
-- It does not matter how you line up the numbers, so 32 + 5 can be stacked with the 5 under the 3. (The 5 is 5 ones and belongs under the 2. Stacking it under the 3 adds 5 tens and gives 82 instead of 37.)
-- You have to start with the tens because they come first when you read. (Without regrouping, either order gives the same answer. Starting with the ones gets you ready for regrouping later.)
+- Adds all the digits, so 23 + 15 comes out as 11. Draw both numbers and ask, "Which marks are tens?"
+- Puts a short number under the wrong digit, so 32 + 5 comes out as 82. Ask, "Is that possible, if only 5 were added?" It is 37, and the 5 goes under the 2.
+- Finds the tens and stops, so 23 + 15 is 30. Ask, "And the single ones?"
+- Thinks one must begin with the ones, or with the tens. Show that here both give the same total. Beginning with the ones helps later, when a new ten turns up.
 
 ## Questions
 
@@ -80,7 +92,7 @@ Build both numbers with base-ten blocks on a mat with a tens side and a ones sid
 
 ## Explainer
 
-You already know from place value that a two-digit number like 34 means 3 tens and 4 ones — not 34 separate objects but a structured bundle. Two-digit addition without regrouping builds directly on that idea: because tens are separate from ones, you can add the parts in each "column" independently, then combine the results.
+You already know from place value that a two-digit number like 34 is 34 things, and it is also 3 tens and 4 ones. Two-digit addition without regrouping builds directly on that idea: because tens are separate from ones, you can add the parts in each "column" independently, then combine the results.
 
 Take 23 + 15. Rather than counting all the way up from 23 to 38, you can think: the tens column has 2 tens + 1 ten = 3 tens, and the ones column has 3 ones + 5 ones = 8 ones. Put them together: 3 tens and 8 ones = 38. You didn't need to count by ones at all — place value did the organizing for you.
 

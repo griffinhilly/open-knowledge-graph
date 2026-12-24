@@ -1,0 +1,124 @@
+{
+ "title": "Fractions as division",
+ "intro": "Your child is learning that 3/4 and 3 ÷ 4 are the same number: 3 things shared equally by 4. The top number (numerator) is what gets shared, and the bottom number (denominator) tells into how many parts.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work this one out together on paper."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have turned the division round, or slipped in dividing.",
+   "next": "Ask, \"Is the first number smaller than the second?\" If it is, the answer is less than 1. Check by going back: the answer times the second number."
+  },
+  "leaves-what-can-be-cut": {
+   "means": "Your child may think that a leftover always stays.",
+   "next": "Ask, \"Could a knife or a cup make it fair?\""
+  },
+  "cuts-what-must-stay-whole": {
+   "means": "Your child may be working with the numbers and forgetting the thing.",
+   "next": "Ask, \"What would you do with half of it?\""
+  }
+ },
+ "tasks": {
+  "which-decimal-is-it": {
+   "title": "Which decimal is it?",
+   "about": "This checks whether your child can find the decimal for a division, also a smaller number by a larger one."
+  },
+  "can-the-leftover-be-shared": {
+   "title": "Can the leftover be shared?",
+   "about": "This checks whether your child can tell whether a leftover can be shared out as a fraction."
+  },
+  "share-it-two-ways": {
+   "title": "Share it two ways",
+   "materials": "{n} paper bars of the same size, a pencil, scissors and {p} toys.",
+   "setup": "Put the bars and toys on the table, with nothing cut.",
+   "say": "Say, \"Share {n} bars among {p} toys. Use them all up, and give everybody the same. How much of one bar does each toy get?\" Then say, \"Find another way to cut that is fair too.\" Answer: {f} of a bar each. One way: cut every bar into {q} and give each toy one part from each bar. Another way: {v}.",
+   "watch": [
+    {
+     "see": "Cuts, deals out, then says {f} of a bar.",
+     "means": "Your child may see the division and the fraction as one thing.",
+     "next": "Write {n} ÷ {p} = {f} under it."
+    },
+    {
+     "see": "Counts the parts out of all the {all} parts.",
+     "means": "That is true for all the bars together, but the question was about one bar.",
+     "next": "Lay one toy's pieces along a whole bar and ask, \"What part of one bar do they make, or do they make more than one?\""
+    },
+    {
+     "see": "Says it cannot be done, or divides the larger number by the smaller.",
+     "means": "Your child may think that the larger number always comes first.",
+     "next": "Ask, \"Does each one get more than a bar, or less?\""
+    },
+    {
+     "see": "Shares differently, but fairly.",
+     "means": "That is right.",
+     "next": "Ask, \"Is that as much as the first way? How can you show it?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "where-would-you-sit": {
+   "title": "Where would you sit?",
+   "materials": "Paper and pencil.",
+   "setup": "Draw two tables. The first has {a}, the second {b}. All pies are the same size, and you are already counted among the people.",
+   "say": "Say, \"You want as much pie as you can get. At which table do you sit? How much does each person get here, and there?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Works out the share for one person at each table.",
+     "means": "Your child may be comparing amounts.",
+     "next": "Ask, \"Can you make up a third table where each person gets as much as at the first?\""
+    },
+    {
+     "see": "Goes by the number of pies alone, or the number of people alone.",
+     "means": "Your child may be looking at one number only.",
+     "next": "Ask, \"How much does one person get?\""
+    },
+    {
+     "see": "Goes by how many pies are missing for one each.",
+     "means": "That works at times, but not always.",
+     "next": "Try 1 pie for 2 people against 9 pies for 10. One pie is missing at both."
+    },
+    {
+     "see": "Compares each share with one half or one whole.",
+     "means": "That is a very good way.",
+     "next": "Ask, \"Does that settle it here, or do you need more?\""
+    }
+   ]
+  },
+  "bet-before-you-press": {
+   "title": "Bet before you press",
+   "materials": "A calculator, paper and pencil.",
+   "setup": "Write {n}/{d}. Keep the calculator covered.",
+   "say": "Ask, \"About how large is this number: less than one half, more than one half, or more than 1? Why? Which keys will show it as a decimal, and in which order?\" Press and compare. Answer: {n} ÷ {d}. It is {z}: {dec}.",
+   "watch": [
+    {
+     "see": "Bets by comparing top and bottom.",
+     "means": "Your child may see the size before working it out.",
+     "next": "Ask your child to write a fraction that is a tiny bit larger."
+    },
+    {
+     "see": "Presses the numbers the other way round.",
+     "means": "Your child may think the larger number goes first, or may be mixing up the order.",
+     "next": "Ask, \"Does that fit your bet? Which number gets shared?\""
+    },
+    {
+     "see": "Has no bet.",
+     "means": "Your child may see two numbers, and not one amount.",
+     "next": "Draw a bar and color about that much."
+    },
+    {
+     "see": "Works it out on paper.",
+     "means": "That is just as good.",
+     "next": "Compare it with the calculator."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "value": "Which number is it? Tap one. Then tap the check mark.",
+  "value.why": "The first number is shared. The second tells into how many parts. If the first is smaller, the answer is less than 1.",
+  "cut": "These are shared equally. Can what is left over be cut or poured into fair parts? Tap one. Then tap the check mark.",
+  "cut.yes": "It can be cut or poured into equal parts. Every part is still useful.",
+  "cut.no": "Cut in pieces, it is no use, or it is alive. So something stays over."
+ }
+}

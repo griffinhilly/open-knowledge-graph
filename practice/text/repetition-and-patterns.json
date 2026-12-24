@@ -1,0 +1,147 @@
+{
+ "title": "Stories that repeat",
+ "intro": "Your child is learning that some words, events or beats in a story come back. Once a child knows the part, they can say it too, and listening is also fine. In many stories something stays the same while one thing changes each time, and the teller does this on purpose to help people remember.",
+ "errors": {},
+ "tasks": {
+  "the-line-comes-back": {
+   "title": "The line comes back",
+   "materials": "Nothing. You tell the story, with no book needed.",
+   "setup": "Sit close. Tell a very short story in your own words about {who} on the way home. Along the way come {first}, then {second}, then {third}.",
+   "say": "At each meeting, say in the same voice and with the same beat, \"{line}\" Say all of it the first two times. The third time, say only the beginning, stop and wait about five seconds. Then finish it and bring your traveler home.",
+   "watch": [
+    {
+     "see": "Says the rest of the line.",
+     "means": "Your child caught the line and knew when it was due.",
+     "next": "Tell it again and let your child say the whole line."
+    },
+    {
+     "see": "Says part of it, or the beat without the words.",
+     "means": "Your child has the rhythm first, and that counts.",
+     "next": "Say it together and clap the beat."
+    },
+    {
+     "see": "Joins in from the second time.",
+     "means": "Your child was quick to catch it.",
+     "next": "Let your child choose who or what comes next."
+    },
+    {
+     "see": "Listens and smiles.",
+     "means": "Listening is taking part.",
+     "next": "Finish the line yourself, and tell the same story another day."
+    }
+   ]
+  },
+  "one-more-round": {
+   "title": "One more round",
+   "materials": "Nothing is needed. You can use {props} if you like.",
+   "setup": "Tell this beginning: \"{start}\"",
+   "say": "\"And then? Your turn. Who or what comes next?\" Your child tells one more round. For you to know, here is an example of an answer that fits: {fits}.",
+   "watch": [
+    {
+     "see": "Brings in someone new, and the same kind of thing happens again.",
+     "means": "Your child may see the pattern of the story.",
+     "next": "Let your child tell two rounds, and you end it."
+    },
+    {
+     "see": "Ends the story.",
+     "means": "Your child has had enough rounds. An ending is a good idea too.",
+     "next": "Agree. Next time, ask before the end."
+    },
+    {
+     "see": "Repeats the last one.",
+     "means": "Your child is holding on to what was said.",
+     "next": "Ask, \"Who has not come yet?\""
+    },
+    {
+     "see": "Goes off into another story.",
+     "means": "Your child has ideas of their own.",
+     "next": "Follow it, and listen for a part that comes back."
+    }
+   ]
+  },
+  "spot-the-slip": {
+   "title": "Spot the slip",
+   "materials": "A story or song your child knows well, with a line that comes back.",
+   "setup": "Read or sing it as usual until the line has come twice.",
+   "say": "The next time the line comes, {change}. Go on as if nothing happened, then stop and wait. If nothing happens, ask, \"How does that line go?\"",
+   "watch": [
+    {
+     "see": "Stops you, laughs or says the right words.",
+     "means": "Your child knows the line well enough to expect it.",
+     "next": "Let your child change the line while you spot it."
+    },
+    {
+     "see": "Looks up and says nothing.",
+     "means": "Your child may have noticed.",
+     "next": "Say, \"Something was odd. What was it?\""
+    },
+    {
+     "see": "Joins in with the line the way you said it.",
+     "means": "Your child may be following you, or may like the new way.",
+     "next": "Say both ways and ask, \"Which one do we always hear?\""
+    },
+    {
+     "see": "Is annoyed.",
+     "means": "Your child likes it the way it goes.",
+     "next": "Say sorry and read or sing it right."
+    }
+   ]
+  },
+  "same-or-new": {
+   "title": "Same or new",
+   "materials": "You need {source}.",
+   "setup": "Start right after the story or song ends.",
+   "say": "Ask, \"What was the same every time?\" Then, \"What was different each time?\" Then clap or tap one line together. For you to know: look back and listen again. The part that stays may be words, something that happens or a beat.",
+   "watch": [
+    {
+     "see": "Tells something that stayed and something that changed.",
+     "means": "Your child may see how the story is built.",
+     "next": "Look for the same thing in another story."
+    },
+    {
+     "see": "Tells only the repeated words.",
+     "means": "The words are the easiest part to hear.",
+     "next": "Ask, \"And what was new the next time?\""
+    },
+    {
+     "see": "Tells the ending or the best part.",
+     "means": "Your child remembers what mattered to them.",
+     "next": "Say yes, then go back to the first two rounds."
+    },
+    {
+     "see": "Wants it again.",
+     "means": "That is a good reason to hear it again.",
+     "next": "Before you start, choose one thing to listen for."
+    }
+   ]
+  },
+  "our-own-refrain": {
+   "title": "Our own repeating line",
+   "materials": "Nothing, or toys if you like.",
+   "setup": "Think of something you did together: {what}.",
+   "say": "Tell it as a story in short steps. Your child makes up a line to say after each step, in words or just sounds. Say it together each time.",
+   "watch": [
+    {
+     "see": "Makes up a line and keeps it.",
+     "means": "Your child has made the pattern their own.",
+     "next": "Tell it to someone else, line and all."
+    },
+    {
+     "see": "Changes it each time.",
+     "means": "Your child is playing with it.",
+     "next": "Ask, \"Which one shall we keep?\" You can also keep them all."
+    },
+    {
+     "see": "Makes a noise or a move.",
+     "means": "A repeated part does not have to be words.",
+     "next": "Everyone joins in with the noise."
+    },
+    {
+     "see": "Has no idea.",
+     "means": "Your child may want to hear one first.",
+     "next": "Offer a silly one, such as \"And off we went, bump bump.\""
+    }
+   ]
+  }
+ }
+}

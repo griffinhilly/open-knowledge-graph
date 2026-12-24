@@ -24,15 +24,30 @@ status: draft
 # Predictable Books
 
 ## Core Idea
-Predictable books follow a clear pattern that lets you guess what comes next. Maybe each page adds one more animal, or each page repeats the same question with a different answer. Once you catch the pattern, you can "read" along even before you know the words. Predictable books build confidence because they let you feel like a reader.
+Predictable books follow a clear pattern that lets you guess what comes next. Maybe each page adds one more animal, or each page repeats the same question with a different answer. Once you catch the pattern, you can "read" along even before you know the words. Joining in like this is a way to take part in reading. Saying the words by heart comes first, and looking at the printed words comes bit by bit.
 
 ## How It's Best Learned
-Read a predictable book and pause before each repeated part, letting the child fill in the words. Talk about the pattern: "What do you think will happen on the next page?" After finishing, go back and see if the pattern held all the way through or changed at the end.
+Choose a book where a line or a kind of thing comes back on each page. You can also tell one yourself: Bear wore one hat, two hats ...
+
+1. Read it through once or twice while your child listens.
+2. Pause before the part that comes back, wait about five seconds, then say it.
+3. Before you turn the page, ask, what is next? Then, how did you know?
+4. Turn the page and look. A wrong guess is fine, since books play tricks.
+5. At the end, ask what was the same each time. Did the last page break the pattern?
+6. Your child reads it by heart to you or to a toy.
+7. Later, put a finger under the line that comes back, and find the same word on another page.
+8. Make a folded-paper book with your own line: under the bed there is a ... Use no staples or pins, only folds. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+If no guess comes, offer two, one that fits the pattern and one that does not, or say your own guess, even a wrong one. A child who only points at pictures is fine. Show once that the marks tell you what to say.
 
 ## Common Misconceptions
-- Thinking that knowing what comes next spoils the story; in predictable books, anticipation is the fun.
-- Believing predictable books are too easy to learn from; they build crucial skills like pattern recognition and confidence with print.
-- Assuming predictable means boring; many predictable books have surprising endings that break the pattern in a delightful way.
+- Your child says the whole book by heart and says, I read it. That is a good start, and reading the print comes later. Put a finger under the words now and then.
+- Your child says, I cannot read it. Say, you know this one by heart, say it with me.
+- Your child guesses something that does not fit the pattern. Ask, what happened on the other pages?
+- Your child is upset when the last page is different. Say, it was a trick; what did you think would come?
+- Your child thinks the picture tells you the words. Show that you look at the marks.
+- Your child wants the same book again and again. Knowing what comes can be part of the fun.
+- A guess from the pattern is good for following a story. To read a word, a child has to look at its letters.
 
 ## Questions
 
@@ -43,36 +58,36 @@ Read a predictable book and pause before each repeated part, letting the child f
   answer: 1
   explanation: "A predictable book has a pattern that repeats, so once you catch on, you can guess what happens next."
 
-- question: "Knowing what comes next in a predictable book spoils the fun and makes it boring."
+- question: "When you guess the next page of a predictable book, your guess is always right."
   type: true-false
   answer: false
-  explanation: "In predictable books, the fun IS guessing what comes next! The anticipation is what makes it exciting."
+  explanation: "The pattern gives you a good idea, but the book can change. Turn the page and see."
 
 - question: "Tell me about a pattern you have seen in a predictable book. What repeated?"
   type: short-answer
   answer: "Example: Each page added one more animal, or each page asked the same question with a different answer."
   explanation: "A good answer shows you understand that patterns repeat in predictable books."
 
-- question: "Why are predictable books good for people learning to read?"
+- question: "How can a predictable book help someone who is starting to read?"
   type: multiple-choice
-  options: ["Because they are too easy", "Because the pattern helps you predict words, notice patterns, and feel confident", "Because they have no words", "Because they teach you nothing"]
+  options: ["It has no words", "The same words come back, so you can join in and begin to look at how they are printed", "It reads itself", "You never have to look at the words"]
   answer: 1
-  explanation: "Predictable books help you build reading confidence and learn about patterns, which are important reading skills!"
+  explanation: "You know what the line says, so you can point to its words and find them again on the next page."
 
 - question: "All predictable books keep the same pattern all the way to the end without any surprises."
   type: true-false
   answer: false
-  explanation: "Many predictable books have fun surprise endings where the pattern breaks in a delightful way!"
+  explanation: "Many predictable books have surprise endings where the pattern breaks."
 ```
 
 ## Explainer
 
 A **predictable book** is one where you can guess what comes next because it follows a **pattern**. Maybe each page adds one more animal to the story. Or each page asks the same question with a different answer. Or each page repeats a funny phrase that you start to recognize. Once you catch the **pattern**, you can "read" along with the story, even before you read the actual words!
 
-The cool thing about **predictable books** is that they make you feel like a **reader** from the very beginning. You might not be able to read every word yet, but because of the pattern, you can **predict** what comes next and say the words out loud together with a grown-up. You feel smart and capable! This builds your **confidence** and makes you want to read more.
+With a **predictable book** you can join in before you can read the words. You know the **pattern**, so you can say the next part with a grown-up, or tell the book to a toy. That is saying it by heart. Later you can look at the words while you say them.
 
-Some people think that knowing what comes next spoils the fun, but that is **not** how predictable books work. The **fun** is in the **anticipation**! You are excited to see if your guess is right. You are eager to turn the page and predict the next part. The pattern makes you an **active participant** in the story, not just someone listening.
+Many people like knowing what comes next: they can wait for it, say it and see if they were right. Some like the surprise more. Either way you take part. You guess, turn the page and look.
 
-**Predictable books** help your brain learn to **recognize patterns**. Understanding patterns is a **crucial reading skill**. When you notice that similar things happen on each page, your brain is building the power to look for structure and meaning in words and stories.
+With **predictable books**, ask what is the same on each page and what is new. The same might be a line, a question or one more animal. The new part might be who comes, what color it is or how many there are. When the same line comes back, you can look for the same word on each page. To read a word, look at its letters and join their sounds. The pattern can help you check whether it makes sense.
 
-And here is a secret: many **predictable books** have **surprise endings** where the pattern suddenly changes! Just when you think you know what comes next, the author surprises you in a wonderful way. This twist makes the whole story even more fun and memorable!
+Many **predictable books** have **surprise endings** where the pattern suddenly changes. You think you know what comes next, and the page shows something else.

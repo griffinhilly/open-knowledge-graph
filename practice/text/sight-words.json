@@ -1,0 +1,214 @@
+{
+ "title": "Sight words",
+ "intro": "Your child is learning to know common words at once, such as the, and, was and said, by looking at every letter. Most odd words are only partly odd, and any word can become one your child knows at once.",
+ "errors": {},
+ "tasks": {
+  "usual-or-odd": {
+   "title": "Usual or odd?",
+   "materials": "Paper, and a pen or crayon.",
+   "setup": "Sit side by side. Use a word that has already turned up in a book you read.",
+   "say": "Say the word in a sentence: \"{line}\" Then say, \"Let's say {word} slowly.\" Listen to it together. Write it big, one letter at a time. Ask, \"Which letters do what we expect?\" Put a dot under them. Ask, \"Which part is odd?\" Draw a loop round it. For you, the usual letters: {usual}. The odd part: {odd}. Then your child says the word once more, pointing along it.",
+   "watch": [
+    {
+     "see": "Finds the odd part.",
+     "means": "Your child may be matching letters with sounds, not just looking.",
+     "next": "Ask, \"How would you help somebody remember that part?\""
+    },
+    {
+     "see": "{miss}.",
+     "means": "Your child may not be sure of the usual sounds of these letters yet.",
+     "next": "Tell the word again and take one letter at a time."
+    },
+    {
+     "see": "Asks why it is written like that.",
+     "means": "It is a good question.",
+     "next": "Say, \"People said some words differently long ago. The spelling stayed.\""
+    },
+    {
+     "see": "Says it another way than written here.",
+     "means": "People speak differently.",
+     "next": "Go by how your family says it, and look for the odd part again."
+    },
+    {
+     "see": "Is cross that it is not fair.",
+     "means": "It is a fair complaint.",
+     "next": "{fair}"
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "ai: here it sounds like the e in bed; most often it sounds as in rain": "ai, which here sounds like the e in bed (most often it sounds as in rain)",
+    "a: in most American speech it sounds like the u in up; and s sounds like the start of zoo": "a, which in most American speech sounds like the u in up, and s, which sounds like the start of zoo",
+    "both: o sounds like the u in up, and f sounds like the start of van": "both, as o sounds like the u in up and f sounds like the start of van",
+    "o: said clearly, it sounds like the end of zoo; in quick talk it is only a short uh": "o, which sounds like the end of zoo when said clearly and only a short uh in quick talk",
+    "ey: sounds like the end of day": "ey, which sounds like the end of day",
+    "o: sounds like the u in up; and e at the end says nothing": "o, which sounds like the u in up, and the e at the end, which says nothing",
+    "ou: sounds like the end of zoo, as it does in soup": "ou, which sounds like the end of zoo, as it does in soup",
+    "h, a and v: h as in hat, a as in apple, v as at the end of five": "h as in hat, a as in apple, and v as at the end of five",
+    "e at the end: it says nothing": "the e at the end, which says nothing",
+    "says every letter is odd, or none is": "Says every letter is odd, or none is",
+    "says that one of the two letters does its usual job": "Says that one of the two letters does its usual job",
+    "say: yes. and look: some letters still help": "Say, \"Yes. And look, some letters still help.\"",
+    "say: yes. both letters are odd here, and it is only two letters to learn": "Say, \"Yes. Both letters are odd here. It is only two to learn.\""
+   }
+  },
+  "toy-reads-every-letter": {
+   "title": "Toy reads every letter",
+   "materials": "A soft toy, and a paper slip with the word {word}.",
+   "setup": "Lay the slip in front of the toy. The toy reads every letter just as it usually sounds.",
+   "say": "The toy reads a sentence, and the dots are where the word goes: \"{line}\" In that place the toy says {said}. Ask, \"What word does Toy mean?\" Your child says it. For you, it is {word}. Then ask, \"Which letters tricked Toy?\" For you: {trick}. Your child reads the sentence for the toy.",
+   "watch": [
+    {
+     "see": "Says {word} and points to the tricky part.",
+     "means": "Your child may be using the sounds first and then the sense, which works for many odd words.",
+     "next": "Your child is the toy with another word."
+    },
+    {
+     "see": "Says {word}, but not which letters.",
+     "means": "The ear found it. The letters come next.",
+     "next": "Say it slowly with a finger under each letter."
+    },
+    {
+     "see": "Says another word that fits, such as {fits}.",
+     "means": "Your child goes by the sense, which is good thinking. The letters come next.",
+     "next": "Say, \"That would fit. Now look at the letters. Which word is written here?\""
+    },
+    {
+     "see": "Thinks the toy is right.",
+     "means": "The word may be new in print, or your child trusts the toy.",
+     "next": "Say the sentence in your own voice, stop before the word and ask, \"What comes here?\""
+    },
+    {
+     "see": "Laughs and copies the toy.",
+     "means": "Enjoying funny words is good listening.",
+     "next": "Let the toy say two more, then ask."
+    },
+    {
+     "see": "Says nothing, or looks at your face.",
+     "means": "It may be new, or your child may be tired or hoping for a hint.",
+     "next": "Look at the paper yourself, wait about five seconds, then do it together."
+    }
+   ],
+   "safety": "Make the slips too big to swallow.",
+   "values": {
+    "the a: in most American speech it sounds like the u in up": "the a, which in most American speech sounds like the u in up"
+   }
+  },
+  "mixed-up-letters": {
+   "title": "Mixed-up letters",
+   "materials": "Paper slips with these small letters: {slips}. Also paper and a pen.",
+   "setup": "Write {word} on the paper and read it. Look at every letter together and ask, \"What is odd?\" Then turn the paper over.",
+   "say": "Mix the slips. Say, \"Build {word}. Use what you remember.\" Then turn the paper back and compare letter by letter. Left over will be {spare}, because {why}. Then your child writes it once, any size.",
+   "watch": [
+    {
+     "see": "Builds it from memory.",
+     "means": "Your child may hold every letter in mind, not only the look.",
+     "next": "Cover it and let your child write it in a message."
+    },
+    {
+     "see": "Uses one of these: {spare}.",
+     "means": "Your child spelled it the way it sounds, which is good listening.",
+     "next": "Say, \"That is how it sounds. This word does it differently.\" Look at the odd part."
+    },
+    {
+     "see": "Has all the letters, in another order.",
+     "means": "Your child knows which letters, but not yet where.",
+     "next": "Read what it says now with a finger, then mend it."
+    },
+    {
+     "see": "Peeks.",
+     "means": "Your child needs one more look.",
+     "next": "That is fine. Look again, then cover it."
+    },
+    {
+     "see": "Wants to use up all the slips.",
+     "means": "Your child thinks that every slip must go in.",
+     "next": "Say, \"Some are left over on purpose.\""
+    }
+   ],
+   "safety": "Make the slips too big to swallow. Sit down to use the pen."
+  },
+  "turn-one-over": {
+   "title": "Turn one over",
+   "materials": "Eight paper slips of the same size and color, with no pictures. Write each of these words twice by hand, once small and once big: {words}.",
+   "setup": "Use only words you have looked at together before. Mix the slips face down.",
+   "say": "Say, \"Turn one over and read it.\" Then, \"Now use it. Say a few words.\" Put it aside and take the next. Take all the time you need, because nobody is counting. The words that are easy to mix up here: {twins}.",
+   "watch": [
+    {
+     "see": "Reads it at once, small and big.",
+     "means": "Your child may know this word by heart.",
+     "next": "Look for it in a book today, and ask again another day."
+    },
+    {
+     "see": "Sounds it out, then says it.",
+     "means": "It is a good way to get there.",
+     "next": "Do it the same way next time. Knowing it at once comes from that."
+    },
+    {
+     "see": "Swaps two of these: {twins}.",
+     "means": "The words share letters.",
+     "next": "Put the two side by side. A tip: {help}."
+    },
+    {
+     "see": "Says any common word.",
+     "means": "Your child may be guessing.",
+     "next": "Use two slips only, and look at the odd part again."
+    },
+    {
+     "see": "Knows it here and not in a book.",
+     "means": "A new place makes it harder.",
+     "next": "Find it together on a page."
+    },
+    {
+     "see": "Has had enough.",
+     "means": "A few words are plenty.",
+     "next": "Stop, and read a book together."
+    }
+   ],
+   "safety": "Make the slips too big to swallow.",
+   "values": {
+    "look at both letters: at and it differ at the start, it and is at the end": "look at both letters, since at and it differ at the start, and it and is differ at the end"
+   }
+  },
+  "word-on-a-real-page": {
+   "title": "Find it on a page",
+   "materials": "You need {page}, a slip with the word {word}, and paper for tally marks.",
+   "setup": "Choose a page where the word {word} is there at least twice. Read the page aloud first, for the story.",
+   "say": "Say, \"Here is our word: {word}. Where is it?\" Your child points, and you make a mark for each one. Then read one of the sentences together. Your child reads {word} and you read the rest. A tip for you: {note}. Ask, \"Does it make sense if we leave it out?\"",
+   "watch": [
+    {
+     "see": "Finds it and reads it in the sentence.",
+     "means": "Your child may know it outside the game too.",
+     "next": "Let your child look for it in another book, with other letters."
+    },
+    {
+     "see": "Points to a word with the same first letter.",
+     "means": "Your child uses the start only.",
+     "next": "Put the slip under it and ask, \"Is every letter the same?\""
+    },
+    {
+     "see": "Points into the middle of a longer word.",
+     "means": "Sharp eyes. The letters are there.",
+     "next": "Say, \"Yes, hiding! Now find one that stands alone.\""
+    },
+    {
+     "see": "Misses the one with a capital letter.",
+     "means": "It does look different.",
+     "next": "Put the two side by side."
+    },
+    {
+     "see": "Wants the story instead.",
+     "means": "The story is what words are for.",
+     "next": "Read on, stop at {word} once and let your child say it."
+    }
+   ],
+   "safety": "Keep paper slips and pages out of the mouth.",
+   "values": {
+    "it also hides inside sand and hand; here we want it alone": "it also hides inside sand and hand, and here we want it alone",
+    "it also hides inside this; here we want it alone": "it also hides inside this, and here we want it alone",
+    "it also hides inside into and today; here we want it alone": "it also hides inside into and today, and here we want it alone",
+    "it also hides inside your; here we want it alone": "it also hides inside your, and here we want it alone"
+   }
+  }
+ }
+}

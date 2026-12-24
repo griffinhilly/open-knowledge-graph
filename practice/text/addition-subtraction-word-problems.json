@@ -1,0 +1,125 @@
+{
+ "title": "Adding and subtracting story problems",
+ "intro": "Your child is learning that every story has three numbers that belong together, and any one of them can be the unknown. The answer has to fit the story.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may go by a word such as more or left and not by the story.",
+   "next": "Draw the story as bars. Ask, \"Which part is not known?\""
+  },
+  "other-way-round": {
+   "means": "Your child may not have followed what happens in the story.",
+   "next": "Ask your child to tell the story again. Then ask, \"Do we look for all, a part, or a difference?\""
+  },
+  "one-off": {
+   "means": "Your child may have the right sum and a slip in counting.",
+   "next": "Count it again with drawn dots."
+  },
+  "repeats-a-number": {
+   "means": "Your child may not have caught the question.",
+   "next": "Read only the question again."
+  }
+ },
+ "tasks": {
+  "hear-a-hard-one": {
+   "title": "Hear a story problem",
+   "about": "This checks whether your child can find the number asked for in stories of many kinds, also when the start, the change or the other amount is not known."
+  },
+  "can-that-answer-be-true": {
+   "title": "Can that be true?",
+   "materials": "Paper and pencil, if wanted.",
+   "setup": "Read this twice: {st}",
+   "say": "Say, \"Someone says {x}. Do not work it out yet. Can that be? How can you tell from the story? How could you make sure?\" Answer: {v}. The number is {t}.",
+   "watch": [
+    {
+     "see": "Tells from the story whether it can be, with a reason.",
+     "means": "Your child may be checking an answer against the story.",
+     "next": "Ask, \"Without working it out, what is the {z} number it could be?\""
+    },
+    {
+     "see": "Works it out at once and compares.",
+     "means": "That is right, and a good check too.",
+     "next": "Ask, \"Could you also have seen it without working it out?\""
+    },
+    {
+     "see": "Says yes or no, with no reason.",
+     "means": "Your child may be guessing.",
+     "next": "Act the story out up to the question."
+    },
+    {
+     "see": "Goes by one word, such as more or left.",
+     "means": "That word does not decide it.",
+     "next": "Ask, \"Who has more?\" or \"Was there more at first, or at the end?\""
+    }
+   ],
+   "values": {
+    "no: Ben cannot eat more than the 14 there were": "no, Ben cannot eat more than the 14 there were",
+    "no: Rosa had more at first than the 5 left": "no, Rosa had more at first than the 5 left",
+    "no: Mia has fewer than Sam": "no, Mia has fewer than Sam",
+    "yes: 9 and the 6 that came are 15": "yes, 9 and the 6 that came are 15",
+    "no: Omar has more than Lina": "no, Omar has more than Lina",
+    "yes: 7 hens and 6 ducks are 13": "yes, 7 hens and 6 ducks are 13"
+   }
+  },
+  "one-story-three-questions": {
+   "title": "One story, three questions",
+   "materials": "Paper and pencil, and three slips of paper to cover a number.",
+   "setup": "Write the story's numbers as you say it: {st}",
+   "say": "Say, \"Now we hide one number, and somebody has to find it.\" Your child hides a number, tells the story so that it asks for it, and says which sum finds it. Do this for each number. In any order and words: {s1} {r1}. {s2} {r2}. {s3} {r3}.",
+   "watch": [
+    {
+     "see": "Tells a story that asks for the hidden number, and a sum that finds it.",
+     "means": "Your child may see how the three numbers belong together.",
+     "next": "Ask, \"Which of the three was the hardest to tell? Why?\""
+    },
+    {
+     "see": "Tells the story and lets the hidden number slip out.",
+     "means": "That is easy to do.",
+     "next": "Say, \"Now I know it already. How can you tell it so that I do not?\""
+    },
+    {
+     "see": "Finds it with the other sum, such as counting up in place of taking away.",
+     "means": "That is right. There is more than one way.",
+     "next": "Ask, \"How would you write what you did?\""
+    },
+    {
+     "see": "Uses the same sign for all three.",
+     "means": "Your child may tie one kind of story to one sign.",
+     "next": "Play it with fingers or drawn dots. Ask, \"Are you looking for all of them, or for a part?\""
+    },
+    {
+     "see": "Cannot begin.",
+     "means": "This is a hard thing to do.",
+     "next": "Cover the last number yourself and tell that story first."
+    }
+   ]
+  },
+  "a-question-from-this-room": {
+   "title": "A story from this room",
+   "materials": "Things you can see from where you sit, paper and pencil.",
+   "setup": "Look around for things you can count, up to 20.",
+   "say": "Say, \"Make up a story problem about real things here, for me to solve. It should ask {k}.\" Answer it, and be wrong once on purpose. Ask, \"Is my answer right? How can we check with the real things?\" An example: {ex}.",
+   "watch": [
+    {
+     "see": "Asks a question that fits, and checks it with the things.",
+     "means": "Your child may know what such a story needs.",
+     "next": "Ask for one about the same things with another question."
+    },
+    {
+     "see": "Tells the numbers and asks nothing.",
+     "means": "Your child may be leaving the question to you.",
+     "next": "Ask, \"What do you want me to find out?\""
+    },
+    {
+     "see": "Asks something else than what you wanted.",
+     "means": "It is still a good story problem.",
+     "next": "Answer it, then ask again for the other kind."
+    },
+    {
+     "see": "Says the answer in the story.",
+     "means": "That is easy to do.",
+     "next": "Say, \"Now I know it already. What could you leave out?\""
+    }
+   ]
+  }
+ }
+}

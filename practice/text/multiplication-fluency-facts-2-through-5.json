@@ -1,0 +1,121 @@
+{
+ "title": "Times facts for 2 to 5",
+ "intro": "Your child is learning facts with 2, 3, 4 and 5, and how a known fact leads to one that is not known yet. Understanding comes first, then short practice often.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be adding the two numbers on the page.",
+   "next": "Draw 3 circles with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the count for each group in a row, then count the groups."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may do the sign without asking what is missing, so ? × 6 = 24 gives 144.",
+   "next": "Read it aloud and ask, \"How many sixes make 24?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in the count.",
+   "next": "Put the number in and work out the left side together."
+  }
+ },
+ "tasks": {
+  "twos-and-threes": {
+   "title": "Twos and threes",
+   "about": "This checks whether your child can work out facts with 2 and 3."
+  },
+  "fours-and-fives": {
+   "title": "Fours and fives",
+   "about": "This checks whether your child can work out facts with 4 and 5."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks whether your child can find the missing number in a fact."
+  },
+  "you-forgot-one": {
+   "title": "You forgot one",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {f} = ? on the paper.",
+   "say": "\"Imagine you forgot this one.\" Ask, \"Which fact do you know that is close to it? How can it help?\" Then ask, \"Is there a second way?\" Answer: {t}. One way: {way}.",
+   "watch": [
+    {
+     "see": "Starts from a known fact and says what to add, take away, double or halve.",
+     "means": "Your child may see how facts hang together.",
+     "next": "Ask for a fact that can be found from this one."
+    },
+    {
+     "see": "Says {t} at once.",
+     "means": "Your child knows it by heart.",
+     "next": "Ask, \"How would you prove it to someone who does not believe you?\""
+    },
+    {
+     "see": "Counts in jumps from the start.",
+     "means": "It is right and sure, though slower.",
+     "next": "Ask, \"Is there a fact near it where you could start?\""
+    },
+    {
+     "see": "Starts from a near fact, then adds or takes away the wrong amount.",
+     "means": "It is a good start. Your child may lose what one group is.",
+     "next": "Draw the groups and ring the ones your child knows."
+    }
+   ]
+  },
+  "three-piles": {
+   "title": "Three piles",
+   "materials": "Ten small paper cards and a pencil.",
+   "setup": "Write ten facts from {table} on the cards, one on each, without the answer.",
+   "say": "\"Make three piles: I know it at once, I can work it out, I am not sure.\" Your child chooses three cards from the last two piles, works them out and says how. Practice those three for a few minutes: look, say, check. Do the same tomorrow. A card moves when your child knows it. No clock and no race.",
+   "watch": [
+    {
+     "see": "Sorts honestly, with some in each pile, or nearly all in one.",
+     "means": "That is useful. The piles only show where to practice.",
+     "next": "Ask, \"What helps you with this one?\""
+    },
+    {
+     "see": "Puts a card under known, then gives a wrong answer.",
+     "means": "This happens to everyone. Close answers get in the way.",
+     "next": "Work it out together and put it with the other two."
+    },
+    {
+     "see": "Wants to do all the cards at once.",
+     "means": "Your child is keen. Three new ones at a time stay better.",
+     "next": "Mix in some known ones."
+    },
+    {
+     "see": "Gets upset or tired.",
+     "means": "It was too long or too many.",
+     "next": "Stop. Try two cards tomorrow."
+    }
+   ],
+   "safety": "Paper cards and squares are a choking risk for a child under 3 or one who mouths things."
+  },
+  "can-that-be-right": {
+   "title": "Can that be right?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {claim} on the paper.",
+   "say": "\"Someone wrote this.\" Ask, \"Is it right? How can you find out by yourself?\" Then, if it is wrong, ask, \"What may they have done?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Checks with a drawing, jumps or a near fact, then decides.",
+     "means": "Your child may have a way to check any fact.",
+     "next": "Write one for each other: right or wrong?"
+    },
+    {
+     "see": "Decides at once, with no reason.",
+     "means": "Your child may know it, or may guess, as there are only two answers.",
+     "next": "Ask, \"How would you show it?\""
+    },
+    {
+     "see": "Finds the right number, but cannot say what went wrong.",
+     "means": "The fact is there. Finding the slip is a second skill.",
+     "next": "Make the drawing for both answers."
+    },
+    {
+     "see": "Thinks that it must be wrong because you ask.",
+     "means": "That is fair, as many such questions are tricks.",
+     "next": "Say, \"Some are right and some are wrong.\""
+    }
+   ]
+  }
+ }
+}

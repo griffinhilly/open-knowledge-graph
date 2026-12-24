@@ -1,0 +1,511 @@
+{
+ "topic": "points-lines-rays-segments",
+ "understand": {
+  "point": "a point is a place; it has no size",
+  "ends": "count the endpoints: segment 2, ray 1, line 0",
+  "length": "only a segment has a length you can measure",
+  "names": "for a ray the first letter is the endpoint; for lines and segments the order does not matter",
+  "drawing": "a drawing is only a picture of it: arrows mean that it goes on"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names a drawn segment, ray or line with its letters"
+  },
+  "names": {
+   "claim": "explain",
+   "does": "uses names such as ray AB, and what follows from them"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws from a name, with dots, arrows and letters"
+  },
+  "claims": {
+   "claim": "explain",
+   "does": "judges claims about length, slant and names"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "finds how many segments join a number of points"
+  }
+ },
+ "errors": {
+  "stops-or-runs-on": {
+   "looks": "stops a ray or a line, or lets a segment run on",
+   "suggests": "may take the drawing for the whole thing",
+   "next": "draw it, then ask what the arrow means"
+  },
+  "order-does-not-matter": {
+   "looks": "takes ray AB and ray BA for the same",
+   "suggests": "may read the letters like those of a segment",
+   "next": "put a finger on the first letter, move through the second"
+  },
+  "mixes-up-the-three": {
+   "looks": "mixes up segment, ray and line",
+   "suggests": "may not keep the names apart yet",
+   "next": "count endpoints: 2, 1, 0"
+  },
+  "counts-named-points": {
+   "looks": "goes by the letters it sees",
+   "suggests": "may think every named point is an end",
+   "next": "ask: does it stop there?"
+  },
+  "mixes-up-the-ends": {
+   "looks": "mixes up segment, ray and line in a drawing",
+   "suggests": "may not know what an arrow and a dot mean",
+   "next": "ask at each end: does it stop here or go on?"
+  },
+  "starts-at-the-wrong-end": {
+   "looks": "names a ray from the arrow end",
+   "suggests": "may not know that the first letter is the start",
+   "next": "put a finger on the dot where it starts: that letter comes first"
+  },
+  "looks-at-the-first-letter-only": {
+   "looks": "picks ray BA as another name for ray BC",
+   "suggests": "may look at the start only, not at the direction",
+   "next": "finger on the first letter, move toward the second: do both rays run the same way?"
+  },
+  "leaves-the-line": {
+   "looks": "picks a line through the point that is not on it",
+   "suggests": "may match the word line, not the points",
+   "next": "draw the line with its four points, E beside it; ruler through the two points named"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-what-you-see",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "lineKind",
+   "params": {},
+   "items": 8
+  },
+  {
+   "id": "what-the-letters-tell",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "abc",
+    "items": [
+     {
+      "id": "n1",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray AC",
+      "no": {
+       "ray BA": "order-does-not-matter",
+       "segment AB": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "n2",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray AB",
+      "no": {
+       "ray CA": "order-does-not-matter",
+       "segment AC": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "n3",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray AB",
+      "no": {
+       "ray DA": "order-does-not-matter",
+       "segment AD": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "n4",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray BD",
+      "no": {
+       "ray BA": "looks-at-the-first-letter-only",
+       "ray CB": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n5",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray BC",
+      "no": {
+       "ray BA": "looks-at-the-first-letter-only",
+       "ray DB": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n6",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray CB",
+      "no": {
+       "ray CD": "looks-at-the-first-letter-only",
+       "ray AC": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n7",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray DA",
+      "no": {
+       "ray CD": "order-does-not-matter",
+       "segment DC": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "n8",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray DC",
+      "no": {
+       "ray BD": "order-does-not-matter",
+       "segment DB": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "n9",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray AB",
+      "no": {
+       "segment AB": "stops-or-runs-on",
+       "ray BA": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray BC",
+      "no": {
+       "segment BC": "stops-or-runs-on",
+       "ray CB": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray AC",
+      "no": {
+       "segment AC": "stops-or-runs-on",
+       "ray CA": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray DC",
+      "no": {
+       "segment DC": "stops-or-runs-on",
+       "ray CD": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray CB",
+      "no": {
+       "segment CB": "stops-or-runs-on",
+       "ray BC": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "ray DB",
+      "no": {
+       "segment DB": "stops-or-runs-on",
+       "ray BD": "order-does-not-matter"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "segment CA",
+      "no": {
+       "ray AC": "mixes-up-the-three",
+       "segment AB": "counts-named-points"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "segment DB",
+      "no": {
+       "ray BD": "mixes-up-the-three",
+       "segment BC": "counts-named-points"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "Points A, B, C and D lie on a line, in this order.",
+      "a": "segment AD",
+      "no": {
+       "ray DA": "mixes-up-the-three",
+       "segment DB": "counts-named-points"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "Points A, B, C and D lie on a line, in this order. Point E does not lie on it.",
+      "a": "line BD",
+      "no": {
+       "line AE": "leaves-the-line",
+       "segment AB": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "Points A, B, C and D lie on a line, in this order. Point E does not lie on it.",
+      "a": "line DA",
+      "no": {
+       "line DE": "leaves-the-line",
+       "segment CD": "mixes-up-the-three"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "Points A, B, C and D lie on a line, in this order. Point E does not lie on it.",
+      "a": "line CD",
+      "no": {
+       "line CE": "leaves-the-line",
+       "segment BC": "mixes-up-the-three"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "draw-what-it-says",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "order": "ray AB, pointing to the left",
+      "ans": "dot at A on the right side, B farther left, arrow at the left end"
+     },
+     {
+      "order": "segment CD, slanting",
+      "ans": "dots at both ends, no arrows"
+     },
+     {
+      "order": "line EF, straight up and down",
+      "ans": "arrows at both ends, E and F somewhere on it"
+     },
+     {
+      "order": "ray GH and ray GK, not on one line",
+      "ans": "one shared dot at G, two arrows: together they make an angle"
+     },
+     {
+      "order": "segment MN that crosses line PQ",
+      "ans": "MN has two dots at its ends; PQ has two arrows; they meet in one point"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "nothing drawn yet",
+   "ask": "say: draw {order}, with dots, arrows and letters where they belong | then look at it together: where does it stop? where does it go on? | answer: {ans}",
+   "watch": [
+    {
+     "see": "puts dots at the ends and arrows where it goes on",
+     "means": "may know what the signs mean",
+     "next": "ask your child to give you one to draw"
+    },
+    {
+     "see": "puts the dot at the arrow end of a ray, or the letters the wrong way round",
+     "means": "may not see that a ray is read from its start",
+     "next": "ask: where does it start? write the first letter there"
+    },
+    {
+     "see": "draws everything level",
+     "means": "may think that lines lie flat",
+     "next": "turn the paper: is it still the same thing?"
+    },
+    {
+     "see": "draws it right without a ruler",
+     "means": "the idea counts",
+     "next": "use the ruler next time, for straightness"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "true-of-every-one",
+   "can": "claims",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "drawn": "two rays, one drawn twice as long as the other",
+      "says": "This ray is longer than that one",
+      "ans": "not true: both go on for ever; only the drawings differ"
+     },
+     {
+      "drawn": "a slanting line with two arrows",
+      "says": "That is no line, because it is not level",
+      "ans": "not true: a line can go in any direction"
+     },
+     {
+      "drawn": "two points A and B",
+      "says": "Ray AB and ray BA are the same",
+      "ans": "not true: they start at different points and run opposite ways; they share only the part between A and B"
+     },
+     {
+      "drawn": "two points A and B",
+      "says": "Segment AB and segment BA are the same",
+      "ans": "true: the same two endpoints, the same length"
+     },
+     {
+      "drawn": "a thick dot and a tiny dot",
+      "says": "The thick dot is a bigger point",
+      "ans": "not true: a point has no size; both dots only show a place"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw {drawn}",
+   "ask": "say: {says} | ask: is that true? why? | answer: {ans}",
+   "watch": [
+    {
+     "see": "talks about what the drawing stands for",
+     "means": "may see past the drawing",
+     "next": "ask for a true sentence about rays, and a false one"
+    },
+    {
+     "see": "measures the drawing and answers from that",
+     "means": "right for the drawing, not for what it stands for",
+     "next": "ask: what does the arrow mean?"
+    },
+    {
+     "see": "says true or false with no reason",
+     "means": "one of two answers",
+     "next": "ask: how would you show it?"
+    },
+    {
+     "see": "asks how anything can go on for ever",
+     "means": "a real question, and nobody has seen it",
+     "next": "say: we can think it, not draw it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "join-them-all",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "ans": "6",
+      "sum": "3 + 2 + 1 = 6"
+     },
+     {
+      "n": "5",
+      "ans": "10",
+      "sum": "4 + 3 + 2 + 1 = 10"
+     },
+     {
+      "n": "6",
+      "ans": "15",
+      "sum": "5 + 4 + 3 + 2 + 1 = 15"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw {n} dots spread like corners of a shape, no three on one straight line",
+   "ask": "say: join every dot to every other dot with a segment | ask before: how many segments will there be? | draw and count | ask: how can you be sure that none is missing? | answer: {ans}, since {sum} | then: guess for one dot more",
+   "watch": [
+    {
+     "see": "works dot by dot, does not count any twice",
+     "means": "may have found an order",
+     "next": "ask: how many new ones does one more dot bring?"
+    },
+    {
+     "see": "draws only the outline",
+     "means": "may think of the shape, not of every pair",
+     "next": "ask: is this dot joined to that one?"
+    },
+    {
+     "see": "counts each segment from both ends",
+     "means": "easy to do: AB and BA are the same segment",
+     "next": "give each segment a small number once it is counted"
+    },
+    {
+     "see": "makes a table or a sum",
+     "means": "a strong idea",
+     "next": "try it on 10 dots without drawing: 45"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "signs written over the letters": "the page tells them; the games use words",
+  "angles": "right-angles-and-classification"
+ },
+ "sources": [
+  "https://dergipark.org.tr/en/download/article-file/90757"
+ ],
+ "lines": {
+  "abc.n1": "Which is another name for ray AB?",
+  "abc.n1.why": "both start at A and run the same way for ever",
+  "abc.n2": "Which is another name for ray AC?",
+  "abc.n2.why": "both start at A and run the same way for ever",
+  "abc.n3": "Which is another name for ray AD?",
+  "abc.n3.why": "both start at A and run the same way for ever",
+  "abc.n4": "Which is another name for ray BC?",
+  "abc.n4.why": "both start at B and run the same way for ever",
+  "abc.n5": "Which is another name for ray BD?",
+  "abc.n5.why": "both start at B and run the same way for ever",
+  "abc.n6": "Which is another name for ray CA?",
+  "abc.n6.why": "both start at C and run the same way for ever",
+  "abc.n7": "Which is another name for ray DC?",
+  "abc.n7.why": "both start at D and run the same way for ever",
+  "abc.n8": "Which is another name for ray DB?",
+  "abc.n8.why": "both start at D and run the same way for ever",
+  "abc.n9": "Which of these passes through point D?",
+  "abc.n9.why": "ray AB starts at A and runs on past B, so it reaches D",
+  "abc.n10": "Which of these passes through point D?",
+  "abc.n10.why": "ray BC starts at B and runs on past C, so it reaches D",
+  "abc.n11": "Which of these passes through point D?",
+  "abc.n11.why": "ray AC starts at A and runs on past C, so it reaches D",
+  "abc.n12": "Which of these passes through point A?",
+  "abc.n12.why": "ray DC starts at D and runs on past C, so it reaches A",
+  "abc.n13": "Which of these passes through point A?",
+  "abc.n13.why": "ray CB starts at C and runs on past B, so it reaches A",
+  "abc.n14": "Which of these passes through point A?",
+  "abc.n14.why": "ray DB starts at D and runs on past B, so it reaches A",
+  "abc.n15": "Which is another name for segment AC?",
+  "abc.n15.why": "it has the same two endpoints; for a segment the order does not matter",
+  "abc.n16": "Which is another name for segment BD?",
+  "abc.n16.why": "it has the same two endpoints; for a segment the order does not matter",
+  "abc.n17": "Which is another name for segment DA?",
+  "abc.n17.why": "it has the same two endpoints; for a segment the order does not matter",
+  "abc.n18": "Which is another name for line AB?",
+  "abc.n18.why": "points A to D lie on one line, so any two of them can name it; E is not on it",
+  "abc.n19": "Which is another name for line CD?",
+  "abc.n19.why": "points A to D lie on one line, so any two of them can name it; E is not on it",
+  "abc.n20": "Which is another name for line BC?",
+  "abc.n20.why": "points A to D lie on one line, so any two of them can name it; E is not on it"
+ }
+}

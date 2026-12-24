@@ -28,12 +28,23 @@ status: validated
 A scaled picture graph uses a key where each symbol represents more than one unit — for example, each star = 2 votes. To find the total for a category, multiply the number of symbols by the scale value. If 5 stars represent votes for pizza and each star = 2, then 10 students voted for pizza. Scaled graphs are used when individual symbols would become too numerous.
 
 ## How It's Best Learned
-Begin by asking students to draw a picture graph where each picture = 1, then show how many symbols it requires for large data sets. Introduce the key concept as a solution. Practice reading, interpreting, and drawing scaled picture graphs with a variety of scales (×2, ×5, ×10).
+1. Take large numbers from the house, such as the number on the last page of three or four books.
+2. Ask, "With one picture for each page, how long would the row get?" So one picture must stand for more.
+3. Begin with easy numbers, 30, 50 and 20, and the key "one picture is 10". That gives 3, 5 and 2 pictures.
+4. Read them back by counting in tens. Then try keys of 2 and 5.
+5. Try a number in between, 45, with a key of 10. 4 pictures make 40. 5 are left, and 5 is half of 10, so draw half a picture, last in the row.
+6. Read a row with a half. 3 and a half pictures at 10 each are 30 and 5, which is 35.
+7. A half is half of what the key says. With a key of 2 birds, half a picture is one whole bird. With a key of 5 people it makes no sense, so choose another key.
+8. Use the real page numbers. Round to the nearest whole or half picture, and say what the graph no longer shows.
+
+If your child is stuck, write 10 under each whole picture and 5 under the half, then add.
 
 ## Common Misconceptions
-- Ignoring the scale key and reading each symbol as 1.
-- Forgetting to account for partial symbols when data doesn't divide evenly.
-- Not writing a key when creating their own scaled picture graphs.
+- Your child counts each picture as 1. Have your child say the key before counting.
+- Your child leaves out the half picture, or counts it as a whole one. 3 and a half pictures at 10 each are 35, not 30 or 40.
+- Your child thinks a half picture always means one half. It is half of the key, so at 10 books each it is 5 books.
+- Your child forgets to write the key on their own graph. Ask somebody else to read it.
+- Your child picks a key that is too small for the largest number. Work out the longest row together before drawing.
 
 ## Questions
 
@@ -46,9 +57,9 @@ Begin by asking students to draw a picture graph where each picture = 1, then sh
     - "15 students — multiply 3 stars × 5 students each"
     - "2 students — subtract 5 minus 3"
   answer: 2
-  explanation: "In a scaled picture graph, each symbol represents the scale value, not 1. So 3 stars × 5 students per star = 15 students. Reading each star as '1 student' is the most common mistake with scaled graphs — it ignores the key entirely and treats the graph like a one-to-one picture graph."
+  explanation: "In a scaled picture graph, each symbol represents the scale value, not 1. So 3 stars × 5 students per star = 15 students. Reading each star as '1 student' is an easy slip to make — it ignores  the key entirely and treats the graph like a one-to-one picture graph."
 
-- question: "A survey of 40 students asks about their favorite season. The most popular season has 20 responses. Which scale would make the most readable picture graph?"
+- question: "A survey of 40 students asks about their favorite season. The counts are 20, 10, 5 and 5. Which scale gives the fewest symbols without cutting any of them?"
   type: multiple-choice
   options:
     - "1 — one symbol per response gives the most accurate picture"
@@ -56,7 +67,7 @@ Begin by asking students to draw a picture graph where each picture = 1, then sh
     - "5 — each symbol represents 5 responses"
     - "20 — each symbol represents 20 responses"
   answer: 2
-  explanation: "A scale of 5 means the largest category uses 20 ÷ 5 = 4 symbols — compact and readable. A scale of 1 requires 20 symbols in one row (crowded and slow to draw). A scale of 20 gives exactly 1 symbol for the largest category and less than 1 for smaller ones — too little detail. A scale is chosen so the graph is accurate and legible; scales of 2, 5, and 10 are most common because they align with skip-counting fluency."
+  explanation: "With 5 the rows have 4, 2, 1 and 1 symbols, all whole. With 1 there are 40 symbols to draw. With 2 the rows for 5 need two and a half symbols. With 20 only the largest season gets a whole symbol. A scale is chosen so the graph is accurate and legible; scales of 2, 5, and 10 are most common because they align with skip-counting fluency."
 
 - question: "If you don't read the key of a scaled picture graph, you cannot correctly interpret the data shown."
   type: true-false
@@ -78,7 +89,7 @@ Begin by asking students to draw a picture graph where each picture = 1, then sh
 
 You already know how to read and make picture graphs where each picture stands for exactly one thing — one vote, one book, one student. That works well for small amounts. But what if you surveyed 60 students about their favorite sport? You'd need to draw 60 symbols. That's slow, crowded, and hard to read. The **scale** solves this problem by letting each symbol stand for more than one item.
 
-The most important piece of any scaled picture graph is the **key** (sometimes called a legend). The key tells you what one symbol is worth — for example, "★ = 5 students." Without the key, the graph is unreadable. When you look at a graph and see 4 stars in the "soccer" row, the key is what tells you that means 4 × 5 = 20 students. This multiplication step is what distinguishes a scaled graph from a simple one-to-one graph.
+The most important piece of any scaled picture graph is the **key** (sometimes called a legend). The key tells you what one symbol is worth — for example, "★ = 5 students." Without the key you can see which row has the most, but not how many. Half a symbol is worth half of what the key says: with a star for 10 students, half a star is 5 students. When you look at a graph and see 4 stars in the "soccer" row, the key is what tells you that means 4 × 5 = 20 students. This multiplication step is what distinguishes a scaled graph from a simple one-to-one graph.
 
 Your skip-counting knowledge is the engine here. If each symbol equals 2, you read the graph by skip-counting by 2s: 2, 4, 6, 8... If each symbol equals 5, you skip-count by 5s: 5, 10, 15, 20... The scale you use is usually chosen to match what you can skip-count easily. That's why scales of 2, 5, and 10 are most common — you already have those sequences memorized.
 

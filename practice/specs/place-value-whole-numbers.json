@@ -1,0 +1,323 @@
+{
+ "topic": "place-value-whole-numbers",
+ "understand": {
+  "ten-times": "each place is worth ten times the place to its right",
+  "zero": "a 0 says that a place is empty and keeps the other digits where they belong",
+  "inside": "320 has 32 tens in it, not only 2",
+  "compare": "first how many digits, then the digits from the left"
+ },
+ "can": {
+  "worth": {
+   "claim": "recognize",
+   "does": "tells the worth of a digit in a number up to ten thousands"
+  },
+  "compare": {
+   "claim": "recognize",
+   "does": "compares numbers up to ten thousands"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a spoken number, also with empty places"
+  },
+  "inside": {
+   "claim": "produce",
+   "does": "finds how many tens or hundreds are in a number"
+  },
+  "pack": {
+   "claim": "transfer",
+   "does": "uses that for packing, with some left over"
+  },
+  "zero": {
+   "claim": "explain",
+   "does": "explains what happens when a 0 is left out"
+  }
+ },
+ "errors": {
+  "one-place-off": {
+   "looks": "ten times too much or too little, tens for hundreds, or 45 for the tens in 4,500",
+   "suggests": "may count the places wrongly, mix up tens and hundreds, or cross off every zero",
+   "next": "write the place names over the digits: which place is asked for?"
+  },
+  "reads-on-to-the-end": {
+   "looks": "reads the marked digit and all after it, so 34 for the 3 in 34",
+   "suggests": "may not split off the one digit",
+   "next": "cover the digits after it: how much is this part alone?"
+  },
+  "drops-the-empty-place": {
+   "looks": "leaves out the 0, so three thousand ninety-four is 394",
+   "suggests": "may not see that an empty place needs a 0",
+   "next": "draw a box for each place; what goes in an empty box?"
+  },
+  "writes-what-it-hears": {
+   "looks": "writes 4000600 for four thousand six hundred",
+   "suggests": "may write each part in full as it is heard",
+   "next": "write the parts under one another, ones under ones, and add"
+  },
+  "mixes-teen-and-ten": {
+   "looks": "mixes up endings such as -teen and -ty: 4,016 and 4,060",
+   "suggests": "may hear the two alike",
+   "next": "say both slowly: which one has six tens?"
+  },
+  "turns-two-digits-round": {
+   "looks": "writes the last two digits the other way round",
+   "suggests": "may be a slip, or may write the ones first",
+   "next": "read aloud what is written: is it what you heard?"
+  },
+  "sign-the-other-way": {
+   "looks": "picks the sign that points the wrong way",
+   "suggests": "may know which is more and mix up the signs, or may compare the wrong digits",
+   "next": "ask first: which number is more? then: the wide end goes there"
+  },
+  "calls-them-equal": {
+   "looks": "says equal for two different numbers",
+   "suggests": "may be guessing, or see the same digits in another order",
+   "next": "compare place by place from the left"
+  },
+  "misses-equal": {
+   "looks": "picks more or less for two equal numbers",
+   "suggests": "may expect a difference",
+   "next": "read both numbers aloud"
+  },
+  "says-the-digit": {
+   "looks": "gives one digit only: 5 for the 5 in 4,527, or 2 tens for 320",
+   "suggests": "may read the digit alone, not its place or what stands before it",
+   "next": "cover the digits to the right; read what is left and its unit"
+  },
+  "repeats-a-number": {
+   "looks": "types the whole number again",
+   "suggests": "may not see what is asked",
+   "next": "ask: how many bundles of ten could you make from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "worth-of-a-digit",
+   "can": "worth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "digitWorth",
+   "params": {
+    "size": [
+     4,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "write-what-you-hear",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "hearNumber",
+   "params": {
+    "size": [
+     4,
+     5
+    ],
+    "zero": 0.7
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-tens-or-hundreds",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "howManyIn",
+   "params": {
+    "units": [
+     "ten",
+     "hundred"
+    ],
+    "max": 9999
+   },
+   "items": 8
+  },
+  {
+   "id": "more-less-or-the-same",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "compareSign",
+   "params": {
+    "size": [
+     3,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-boxes",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "326",
+      "b": 10,
+      "f": "32",
+      "l": "6 left over",
+      "face": "2 boxes",
+      "keep": "cover the ones: 32 tens",
+      "o": 100
+     },
+     {
+      "n": "4,530",
+      "b": 100,
+      "f": "45",
+      "l": "30 left over",
+      "face": "5 boxes",
+      "keep": "cover the tens and ones: 45 hundreds",
+      "o": 10
+     },
+     {
+      "n": "1,267",
+      "b": 10,
+      "f": "126",
+      "l": "7 left over",
+      "face": "6 boxes",
+      "keep": "cover the ones: 126 tens",
+      "o": 100
+     },
+     {
+      "n": "2,075",
+      "b": 100,
+      "f": "20",
+      "l": "75 left over",
+      "face": "0 boxes",
+      "keep": "cover the tens and ones: 20 hundreds",
+      "o": 10
+     },
+     {
+      "n": "5,308",
+      "b": 10,
+      "f": "530",
+      "l": "8 left over",
+      "face": "0 boxes",
+      "keep": "cover the ones: 530 tens",
+      "o": 100
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a story: {n} pencils go into boxes, {b} in each box",
+   "ask": "ask: how many full boxes? how many pencils are left over? | then: can you read it off the number without working it out? | answer: {f} full boxes, {l} | {keep}",
+   "watch": [
+    {
+     "see": "reads it off the number and says why",
+     "means": "may see the tens or hundreds inside the whole number",
+     "next": "ask the same with {o} in each box"
+    },
+    {
+     "see": "says {face}",
+     "means": "may look at one digit only",
+     "next": "ask: the digits before it are boxes too, how many?"
+    },
+    {
+     "see": "divides on paper",
+     "means": "right | a longer way",
+     "next": "look at the number and the answer together: what do you notice?"
+    },
+    {
+     "see": "draws or counts in steps of {b}",
+     "means": "right and slow",
+     "next": "ask: how many boxes for the first thousand, or the first hundred?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "zero-is-nothing-so-leave-it-out",
+   "can": "zero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "405",
+      "m": "45",
+      "less": "360",
+      "a": "400 + 5",
+      "b": "40 + 5"
+     },
+     {
+      "n": "3,052",
+      "m": "352",
+      "less": "2,700",
+      "a": "3,000 + 50 + 2",
+      "b": "300 + 50 + 2"
+     },
+     {
+      "n": "7,008",
+      "m": "78",
+      "less": "6,930",
+      "a": "7,000 + 8",
+      "b": "70 + 8"
+     },
+     {
+      "n": "2,060",
+      "m": "26",
+      "less": "2,034",
+      "a": "2,000 + 60",
+      "b": "20 + 6"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n}",
+   "ask": "say: someone says: zero is nothing, so I can leave it out and write {m} | ask: what do you say to that? what happens to the other digits? how much smaller is it now? | answer: {n} is {a} | {m} is only {b} | {less} less",
+   "watch": [
+    {
+     "see": "says that the digits before the 0 slide to smaller places",
+     "means": "may know what the 0 does",
+     "next": "ask: would a 0 in front, such as 0{m}, change it?"
+    },
+    {
+     "see": "says that it is wrong, no reason",
+     "means": "ask on: a rule is not a reason yet",
+     "next": "take both numbers apart, one under the other"
+    },
+    {
+     "see": "agrees that zero is nothing",
+     "means": "half right: there is nothing of that size, but the place must stay",
+     "next": "read both numbers aloud"
+    },
+    {
+     "see": "cannot find how much smaller it is",
+     "means": "taking away with zeros is a skill of its own",
+     "next": "leave that part, or use a calculator"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tens and ones": "place-value-tens-and-ones-2nd-grade",
+  "rounding": "rounding-whole-numbers",
+  "putting written parts together": "place-value-tens-and-ones-2nd-grade; here the spoken number asks for the same",
+  "columns in sums": "multi-digit-addition"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/feduc.2021.642153",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

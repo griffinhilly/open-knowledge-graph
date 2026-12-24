@@ -23,10 +23,19 @@ status: draft
 # Steady Beat
 
 ## Core Idea
-The steady beat is the constant pulse underlying music, like a heartbeat that keeps going throughout a song. It does not speed up or slow down unless the music intentionally changes tempo. Feeling and keeping a steady beat is the foundation for all rhythmic skills.
+The steady beat is the even pulse in much music, the one you tap or walk to. It goes on under long notes and in short silences. It may be quick or slow, and the gaps between beats are equal. It changes only when the players change the speed, often on purpose. It is not the rhythm of the words. Keeping it helps people play together.
 
 ## How It's Best Learned
-Clap or tap along to familiar songs, focusing on keeping the beat perfectly even. Use a metronome or steady drum track to practice matching the pulse. March around the room to music, stepping exactly on each beat.
+1. Sit with somebody and tap your knees at your own easy speed. They join you.
+2. Walk to a song with clear drums, one step for each beat.
+3. Stay with the beat and sing. Does your foot follow the words? Go back to walking.
+4. Turn the sound down for four beats and go on. Turn it up again, never suddenly. Are you still with it?
+5. Step the beat and clap the words, slowly. Share the two jobs with somebody first.
+6. Try a metronome, a tool or app that clicks evenly.
+
+Keep a volume you can talk over. Clear the floor, and no socks on a slippery floor.
+
+If you are stuck, use big movements, which are easier than a finger. A person is easier to follow than a machine. Go nearer to your own speed.
 
 ## Common Misconceptions
 - Confusing the beat with the rhythm of the words; the beat is steady while the rhythm of the melody changes.
@@ -36,15 +45,15 @@ Clap or tap along to familiar songs, focusing on keeping the beat perfectly even
 ## Questions
 
 ```yaml
-- question: What is the steady beat in music?
+- question: Four friends tap to one song. Who taps the beat?
   type: multiple-choice
   options:
-  - The rhythm of the words
-  - The constant pulse that stays the same throughout a song
-  - The melody you sing
-  - The instruments that play loudly
+  - Ana taps on every word
+  - Ben taps evenly, also in the pauses
+  - Cleo taps on the loud notes
+  - Dev taps when the tune goes up
   answer: 1
-  explanation: The steady beat is the constant pulse underneath the music, like a heartbeat that doesn't change speed.
+  explanation: The beat is an even pulse. It goes on in a pause and under quick or long notes.
 
 - question: When you march or tap your foot to a song, you are usually following the steady beat.
   type: true-false
@@ -61,10 +70,10 @@ Clap or tap along to familiar songs, focusing on keeping the beat perfectly even
   answer: 1
   explanation: The beat continues underneath even when there are rests or quiet moments. The pulse doesn't stop—it just isn't being played at that moment.
 
-- question: Keeping a steady beat is easy if you just listen to the music.
+- question: It is harder for most people to keep a beat alone than along with music.
   type: true-false
-  answer: false
-  explanation: It actually takes focus and practice! Even though it sounds simple, keeping a perfectly steady beat requires concentration and training.
+  answer: true
+  explanation: Alone there is nothing to lean on, so many people get faster. Short tries without music help.
 
 - question: Describe three ways you can practice feeling and keeping a steady beat.
   type: short-answer
@@ -74,8 +83,8 @@ Clap or tap along to familiar songs, focusing on keeping the beat perfectly even
 
 ## Explainer
 
-The **steady beat** is the constant pulse in music that doesn't change speed. Imagine your heartbeat—it goes "thump-thump-thump" at the same speed all the time (unless you're running!). Music has a beat just like that. No matter what the melody does or what the rhythm of the words is, the beat underneath keeps going at the same speed. This beat is like the foundation that holds everything together.
+The **steady beat** is the pulse under the music, with equal gaps, like the ticking of a clock. People often compare it with a heartbeat. A heart changes its speed when you climb stairs or get excited. A steady beat does not, unless the players want it. The tune may have quick and slow notes, and the beat goes on under them.
 
-You feel the steady beat in your body naturally. When you listen to music, you might start tapping your foot, nodding your head, or moving your shoulders. That's your body finding the beat! The beat is the thing that makes you want to move. Every song has a beat, and learning to feel it and keep it is one of the most important skills in music. When you can keep a steady beat, you can play instruments with others and stay together as a group.
+Many people tap a foot or nod without thinking. Others have to look for the beat, and that is fine. Much music has a beat. Some has none you could tap, for example slow singing in which each word lasts as long as the singer likes. When all keep one beat, they can play together.
 
-Practicing the steady beat is fun and not hard to start. Listen to songs you like and clap along, tapping once for each beat. Use a metronome (a tool that clicks at a steady speed) to help you match the pulse. March around the room, stepping down once for each beat. The key is that the beat never speeds up or slows down—it stays constant. At first, you might rush or drag, but with practice, your body learns to feel and keep a perfectly even pulse. This is the foundation for everything else you'll learn in music!
+Walk, tap or sway to songs you like. Most people get faster when they are alone or excited. Notice it and start again. A metronome clicks evenly and helps you check. Musicians also speed up or slow down on purpose, and then the whole group does it together.

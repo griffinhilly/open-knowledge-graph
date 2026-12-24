@@ -1,0 +1,154 @@
+{
+ "title": "Arrays: things in rows",
+ "intro": "Your child is learning that in an array every row has the same number and the things line up in columns. Rows go across, and columns go up and down.",
+ "errors": {
+  "counts-the-groups": {
+   "means": "Your child may be counting the groups, not the dots.",
+   "next": "Touch one group and ask, \"How many dots are in here? How many in all of them?\""
+  },
+  "counts-one-group": {
+   "means": "Your child may be stopping after the first row or group.",
+   "next": "Point to each row or group in turn and ask, \"Does this one count too?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in counting.",
+   "next": "Work it out a second way and compare."
+  },
+  "adds-instead": {
+   "means": "Your child may be adding the two numbers in sight.",
+   "next": "Draw 3 rows with 5 dots in each and ask, \"Is that 8 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may be losing track of the groups while counting on.",
+   "next": "Write the total so far after each group, then count the groups."
+  },
+  "mostly-equal": {
+   "means": "Your child may say yes when most rows are the same.",
+   "next": "Read every number aloud and ask, \"Are they all the same?\""
+  },
+  "goes-by-the-total": {
+   "means": "Your child may take any sum for an array.",
+   "next": "Draw a row of dots for each number, all from the same left edge."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may not know yet what the question means.",
+   "next": "Say in your own words what the question asks, then try one with drawn dots."
+  }
+ },
+ "tasks": {
+  "how-many-in-the-rows": {
+   "title": "How many in rows",
+   "about": "This checks whether your child can find how many there are in rows."
+  },
+  "array-or-not": {
+   "title": "Array or not",
+   "about": "This checks whether your child can tell which rows make an array."
+  },
+  "all-the-arrays": {
+   "title": "All the arrays",
+   "materials": "{n} small things of one kind, such as buttons or paper squares, and paper and a pencil.",
+   "setup": "Put the {n} things in a pile.",
+   "say": "\"Lay all of them in rows, the same number in each row, everything lined up.\" Write down each one you find, then look for another. Ask, \"How do you know you have them all?\" Then ask, \"Why does it not work with {no}?\" Answer: {a}. With {no} you get {rest}.",
+   "watch": [
+    {
+     "see": "Tries 1 row, 2 rows, 3 rows and so on.",
+     "means": "Your child may have a plan that finds them all.",
+     "next": "Ask, \"When can you stop trying?\""
+    },
+    {
+     "see": "Leaves some over, or makes one short row.",
+     "means": "Your child may not be holding on to the same number in every row.",
+     "next": "Ask, \"Is every row full? What could you change?\""
+    },
+    {
+     "see": "Says that a turned one is the same as before.",
+     "means": "That is fair, since turned around one becomes the other.",
+     "next": "Agree together whether turned ones count."
+    },
+    {
+     "see": "Does not think of one long row.",
+     "means": "Your child may think an array needs more than one row.",
+     "next": "Ask, \"Is one row the same in every row, too?\""
+    }
+   ],
+   "safety": "Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "one-row-is-wrong": {
+   "title": "One row is wrong",
+   "materials": "Paper, a pencil and an eraser.",
+   "setup": "Draw rows of dots, one row under another, all starting at the same left edge. The rows have {p} dots.",
+   "say": "Ask, \"Is this an array? How can you see it?\" Then say, \"Change as few dots as you can to make it one.\" Ask, \"Is there another way? How many dots are there now?\" Answer: no, one row does not match. You can {m1}. Or you can {m2}.",
+   "watch": [
+    {
+     "see": "Looks down the columns and finds the one that is not full or sticks out.",
+     "means": "Your child may be seeing rows and columns together.",
+     "next": "Ask, \"Which way needs the fewest changes?\""
+    },
+    {
+     "see": "Says yes, because it looks like a rectangle.",
+     "means": "Your child may be going by the outline.",
+     "next": "Say, \"Count each row out loud.\""
+    },
+    {
+     "see": "Rubs out the whole row that is wrong.",
+     "means": "That is right too, because the rows that are left make an array. It takes more dots.",
+     "next": "Ask, \"How many dots did you change? Can you do it with just one?\""
+    },
+    {
+     "see": "Makes every row equal, then counts all the dots one by one.",
+     "means": "That is right. The total can also come from the rows.",
+     "next": "Ask, \"How many are in one row? How many rows are there?\""
+    }
+   ],
+   "values": {
+    "add 1 to the third row: 16 dots": "add 1 to the third row, which gives 16 dots",
+    "take 1 from each of the others: 12 dots": "take 1 from each of the others, which gives 12 dots",
+    "add 1 to the second row: 15 dots": "add 1 to the second row, which gives 15 dots",
+    "take 1 from the first and the third row: 12 dots": "take 1 from the first and the third row, which gives 12 dots",
+    "take 1 from the third row: 9 dots": "take 1 from the third row, which gives 9 dots",
+    "add 1 to the first and the second row: 12 dots": "add 1 to the first and the second row, which gives 12 dots",
+    "take 1 from the first row: 15 dots": "take 1 from the first row, which gives 15 dots",
+    "add 1 to the second and the third row: 18 dots": "add 1 to the second and the third row, which gives 18 dots"
+   }
+  },
+  "draw-what-i-say": {
+   "title": "Draw what I say",
+   "materials": "20 small things for your child, such as buttons or paper squares, paper and a pencil for you, and a book to stand between you.",
+   "setup": "Your child builds an array {w}, behind the book.",
+   "say": "\"Tell me how to draw yours. I will do just what you say and no more.\" Draw it, then take the book away and compare. Then ask, \"{q}\" Answer: {key}. What is enough to say: {en}.",
+   "watch": [
+    {
+     "see": "Tells the number of rows and how many are in each.",
+     "means": "Your child may know what makes an array.",
+     "next": "Swap: you build and your child draws."
+    },
+    {
+     "see": "Gives two numbers only, such as 3 and 4.",
+     "means": "Your child may not see that you need to know which is which.",
+     "next": "Draw a row of 3 and a row of 4, and compare."
+    },
+    {
+     "see": "Says only how many there are in all.",
+     "means": "Your child may not see that many arrays have that total.",
+     "next": "Ask, \"How many should go in the first row?\""
+    },
+    {
+     "see": "Mixes up the words row and column.",
+     "means": "These two words are easy to swap.",
+     "next": "Slide a hand across and say row. Slide it down and say column."
+    }
+   ],
+   "safety": "Small things such as buttons or dry beans are a choking risk for a child under 3 or one who mouths things. Count them out and back in.",
+   "values": {
+    "how many are there in all?": "How many are there in all?",
+    "what would it be, turned on its side?": "What would it be, turned on its side?",
+    "how many are there, and how many would the full one have?": "How many are there, and how many would the full one have?"
+   }
+  }
+ },
+ "lines": {
+  "array": "Each number tells how many dots are in one row. Do the rows make an array? Tap one. Then tap the check mark.",
+  "array.yes": "Every row has the same number, so the dots line up in columns too.",
+  "array.no": "The rows do not all have the same number, so some columns have a gap."
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "topic": "classifying-2d-shapes",
+ "understand": {
+  "property": "a shape belongs to a kind because of its properties, not its looks",
+  "nest": "kinds lie inside each other: every square is a rectangle, every rectangle a parallelogram, every parallelogram a quadrilateral",
+  "one-way": "it does not work backward: not every rectangle is a square",
+  "pass-on": "what is true of every rectangle is true of every square"
+ },
+ "can": {
+  "sure": {
+   "claim": "recognize",
+   "does": "finds a drawn shape for a name, also when a more special shape is the only one that fits"
+  },
+  "asn": {
+   "claim": "recognize",
+   "does": "decides whether a statement is true always, sometimes or never"
+  },
+  "tree": {
+   "claim": "explain",
+   "does": "builds the order of kinds and reads it both ways"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a shape to order, or shows that there is none"
+  },
+  "convince": {
+   "claim": "explain",
+   "does": "answers somebody who has it wrong"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "gives another of the three words",
+   "suggests": "may be guessing, or may have tried one example only",
+   "next": "draw two examples as different as you can"
+  },
+  "square-is-no-rectangle": {
+   "looks": "says that a square is never, or only sometimes, a rectangle or a rhombus",
+   "suggests": "may think of the kinds as separate boxes",
+   "next": "read the rule for the second shape in the sentence, check it on the first, point by point"
+  },
+  "reads-it-backward": {
+   "looks": "says always for: a rectangle is a square, a rhombus is a square",
+   "suggests": "may turn the sentence round",
+   "next": "take the first shape in the sentence, ask: can you draw one that is not the second?"
+  },
+  "usual-look-only": {
+   "looks": "goes by the usual picture",
+   "suggests": "may take the example in the book for the rule",
+   "next": "draw one that looks odd and keeps the rule"
+  },
+  "mixes-two-names": {
+   "looks": "taps another four-sided shape with a name of its own",
+   "suggests": "may mix up two names, or two rules",
+   "next": "say the rule aloud, check sides and corners one by one"
+  },
+  "goes-by-the-look": {
+   "looks": "taps a shape that only looks a little like it",
+   "suggests": "may go by the look",
+   "next": "hold a paper corner in its corners, compare its sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pick-what-the-name-allows",
+   "can": "sure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "quadPick",
+   "params": {
+    "names": [
+     "parallelogram",
+     "rhombus",
+     "rectangle",
+     "square"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "asn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "asn",
+    "groups": {
+     "always": "always true",
+     "sometimes": "sometimes true",
+     "never": "never true"
+    },
+    "items": [
+     {
+      "t": "A square is a rectangle.",
+      "g": "always",
+      "e": {
+       "never": "square-is-no-rectangle",
+       "sometimes": "square-is-no-rectangle"
+      }
+     },
+     {
+      "t": "A square is a rhombus.",
+      "g": "always",
+      "e": {
+       "never": "square-is-no-rectangle",
+       "sometimes": "square-is-no-rectangle"
+      }
+     },
+     {
+      "t": "A rectangle is a parallelogram.",
+      "g": "always"
+     },
+     {
+      "t": "A rhombus has four equal sides.",
+      "g": "always"
+     },
+     {
+      "t": "A triangle is a polygon.",
+      "g": "always"
+     },
+     {
+      "t": "A rectangle is a square.",
+      "g": "sometimes",
+      "e": {
+       "always": "reads-it-backward",
+       "never": "square-is-no-rectangle"
+      }
+     },
+     {
+      "t": "A rhombus is a square.",
+      "g": "sometimes",
+      "e": {
+       "always": "reads-it-backward",
+       "never": "square-is-no-rectangle"
+      }
+     },
+     {
+      "t": "A parallelogram is a rectangle.",
+      "g": "sometimes",
+      "e": {
+       "always": "reads-it-backward"
+      }
+     },
+     {
+      "t": "A triangle has a right angle.",
+      "g": "sometimes"
+     },
+     {
+      "t": "A hexagon has six equal sides.",
+      "g": "sometimes",
+      "e": {
+       "always": "usual-look-only"
+      }
+     },
+     {
+      "t": "A triangle is a quadrilateral.",
+      "g": "never"
+     },
+     {
+      "t": "A circle is a polygon.",
+      "g": "never",
+      "w": "circle"
+     },
+     {
+      "t": "A pentagon has six sides.",
+      "g": "never"
+     },
+     {
+      "t": "A rhombus has sides of two different lengths.",
+      "g": "never"
+     },
+     {
+      "t": "A square is a parallelogram.",
+      "g": "always",
+      "e": {
+       "never": "square-is-no-rectangle",
+       "sometimes": "square-is-no-rectangle"
+      }
+     },
+     {
+      "t": "A rhombus is a parallelogram.",
+      "g": "always"
+     },
+     {
+      "t": "A quadrilateral is a square.",
+      "g": "sometimes",
+      "e": {
+       "always": "reads-it-backward"
+      }
+     },
+     {
+      "t": "A pentagon has five equal sides.",
+      "g": "sometimes",
+      "e": {
+       "always": "usual-look-only"
+      }
+     },
+     {
+      "t": "A square has an acute angle.",
+      "g": "never"
+     },
+     {
+      "t": "A triangle has four vertices.",
+      "g": "never"
+     },
+     {
+      "t": "A hexagon is a quadrilateral.",
+      "g": "never"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "build-the-family-tree",
+   "can": "tree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "names": "quadrilateral, parallelogram, rectangle, rhombus, square",
+      "tree": "quadrilateral at the top; under it parallelogram; under that rectangle and rhombus side by side; square under both",
+      "say": "every square is a rectangle and a rhombus; every rectangle and every rhombus is a parallelogram; every parallelogram is a quadrilateral",
+      "where": "nowhere on this tree, since it has three sides. It needs a new slip on top: polygon"
+     },
+     {
+      "names": "polygon, quadrilateral, parallelogram, rectangle, square",
+      "tree": "one line from top to bottom in this order",
+      "say": "every square is a rectangle, every rectangle a parallelogram, every parallelogram a quadrilateral, every quadrilateral a polygon",
+      "where": "straight under polygon, beside quadrilateral"
+     },
+     {
+      "names": "polygon, triangle, quadrilateral, rectangle, square",
+      "tree": "polygon at the top; under it triangle and quadrilateral side by side; under quadrilateral rectangle; under rectangle square",
+      "say": "every square is a rectangle, every rectangle a quadrilateral; triangles and quadrilaterals are polygons, and no triangle is a quadrilateral",
+      "where": "under triangle"
+     }
+    ]
+   },
+   "materials": "paper slips with these words: {names} | a large sheet | pencil",
+   "setup": "slips mixed up",
+   "ask": "child lays the slips so that each kind stands above the kinds that belong to it, and draws the lines | then reads each line: every ... is a ... | then ask: read one the other way round. Is that true too? | answer: {tree} | sentences: {say}",
+   "watch": [
+    {
+     "see": "reads every line upward, says that downward it is only sometimes true",
+     "means": "may understand how kinds lie inside each other",
+     "next": "ask: where would a triangle with three equal sides go? | answer: {where}"
+    },
+    {
+     "see": "puts square and rectangle side by side",
+     "means": "may think of them as separate kinds",
+     "next": "read the rule for a rectangle, test a square with it"
+    },
+    {
+     "see": "puts rectangle under square",
+     "means": "may have turned the sentence round",
+     "next": "ask: is every rectangle a square? draw one that is not"
+    },
+    {
+     "see": "order is right, no reason",
+     "means": "may remember a chart",
+     "next": "ask: what must be added to get from this kind to the next?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-it-if-it-can-be",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "order": "a shape with four equal sides and no right angle",
+      "ans": "there is one: a leaning rhombus",
+      "no": "there is one, so there is still a way to find",
+      "non": "think of a square made of four sticks: what happens if you push it sideways?"
+     },
+     {
+      "order": "a rectangle that is not a square",
+      "ans": "there are many: one side longer than the side it meets",
+      "no": "there is one, so there is still a way to find",
+      "non": "ask: must all four sides be equal? what does the rule for a rectangle say?"
+     },
+     {
+      "order": "a square that is not a rhombus",
+      "ans": "there is none: a square has four equal sides, and that makes it a rhombus",
+      "no": "your child is right",
+      "non": "ask for the reason: which rule of the square makes it a rhombus?"
+     },
+     {
+      "order": "a rectangle that is not a parallelogram",
+      "ans": "there is none: four right angles make the sides across from each other parallel",
+      "no": "your child is right",
+      "non": "ask for the reason: what do four right angles do to the sides across from each other?"
+     },
+     {
+      "order": "a hexagon with a right angle",
+      "ans": "there are many, such as a thick letter L: six sides, five of its corners are square inside",
+      "no": "there is one, so there is still a way to find",
+      "non": "start with one square corner, then add four more sides"
+     },
+     {
+      "order": "a triangle with a right angle and two equal sides",
+      "ans": "there is one kind: half of a square, cut corner to corner",
+      "no": "there is one, so there is still a way to find",
+      "non": "start with the paper corner: mark the same length along both its edges, then join the ends"
+     }
+    ]
+   },
+   "materials": "squared paper | ruler | a card with a square corner",
+   "setup": "no shape is shown",
+   "ask": "say: draw {order}. If you think there is none, tell me why | answer: {ans} | then your child gives you an order, possible or not",
+   "watch": [
+    {
+     "see": "works from the properties, tests the drawing",
+     "means": "may use the rules and not a picture in mind",
+     "next": "ask: could you change one word of the order, so that the answer changes?"
+    },
+    {
+     "see": "says that there is none",
+     "means": "{no}",
+     "next": "{non}"
+    },
+    {
+     "see": "draws the usual shape without checking",
+     "means": "may go by the name",
+     "next": "go through the order word by word with the drawing"
+    },
+    {
+     "see": "drawing is a little crooked",
+     "means": "the idea counts, not the hand",
+     "next": "ask: what should this corner be?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "talk-somebody-round",
+   "can": "convince",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "A square is not a rectangle. A rectangle has two long sides and two short ones",
+      "ans": "not right: a rectangle needs four right angles, nothing is said about long and short; a square has them"
+     },
+     {
+      "says": "If I turn this square on its corner, it is a diamond and no longer a square",
+      "ans": "not right: sides and angles stay the same; diamond only tells how it stands"
+     },
+     {
+      "says": "A rhombus has four equal sides, so every rhombus is a square",
+      "ans": "not right: a square also needs right angles; a rhombus may lean"
+     },
+     {
+      "says": "The two diagonals of every rectangle are equally long. So that is true of every square too",
+      "ans": "right: every square is a rectangle, so it has whatever all rectangles have"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you play somebody who is sure",
+   "ask": "say: {says} | ask: am I right? | do not give in at once: ask, but why? | answer: {ans}",
+   "watch": [
+    {
+     "see": "gives the rule and checks it on the shape",
+     "means": "may argue from properties",
+     "next": "change sides: your child claims something false, you argue"
+    },
+    {
+     "see": "says: the teacher or the book says so",
+     "means": "may be right without a reason",
+     "next": "ask: how would you show it to someone without a book?"
+    },
+    {
+     "see": "gives in to you",
+     "means": "you are the grown-up, that is hard",
+     "next": "say: never mind who says it. What does the rule say?"
+    },
+    {
+     "see": "shows it with a drawing or a sheet of paper",
+     "means": "as good as words",
+     "next": "ask for one sentence to go with it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "trapezoid": "it has two definitions, and the answer depends on the book; no question uses it",
+  "kinds of triangles": "classifying-triangles",
+  "parallel sides in detail": "classifying-quadrilaterals"
+ },
+ "sources": [
+  "https://journals.helsinki.fi/lumat/article/download/2979/2427/11983",
+  "https://eprints.soton.ac.uk/49731/1/Fujita_Jones_RME_vol9_2007.pdf (summary only)"
+ ],
+ "lines": {
+  "asn": "Is it true always, sometimes or never?",
+  "asn.always": "each shape of the first kind keeps the rule that the sentence names",
+  "asn.sometimes": "some of them are like that and some are not",
+  "asn.never": "no shape of the first kind can be or have what the sentence says",
+  "asn.circle": "a polygon has only straight sides; a circle has none"
+ }
+}

@@ -28,10 +28,23 @@ status: validated
 Before learning formal addition, children benefit from exploring what happens when two groups are combined. "I have 2 blocks and you have 3 blocks. When we put them together, how many do we have?" This is the foundation for understanding addition.
 
 ## How It's Best Learned
-Use concrete objects (blocks, counters, fingers). Combine groups and count the total. Use both small and large numbers. Ask "How many now?" frequently.
+1. Act it out. 2 soft toys are in the house and 3 want to come in. Guess, bring them in and count. Keep to five in all at first, and go up to ten later. Counting all from one is right, and it is the usual first way.
+2. Hide it. Put 3 blocks under a towel and slide 2 more under while your child watches. Your child puts out as many as are under there. Lift and compare.
+3. Share five socks out into two baskets in many ways. Ask how many here, how many there and how many altogether.
+4. Shut 5 blocks in a box, with 3 outside. Say "five" and go on: six, seven, eight. Keep fingers out from under the lid.
+
+No plus sign is needed yet.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. With the towel and socks, nothing over a face.
+
+If your child is stuck, use 2 and 1. Push them together, draw a finger around all of them and ask, "How many in here?"
 
 ## Common Misconceptions
-Children may recount everything from 1 instead of counting on. They may not understand that combining two groups makes a larger group. Some may lose track of the original groups.
+- Says only the number that came last. Draw a finger around all of them and say, "Everybody in here."
+- Says two and three when asked for all. This is true, since these are the parts. Ask, "And all together, as one group?"
+- Goes on from five by saying five again on the first new one, and ends one short. Say that five is already in the box, and the first one outside is six.
+- Thinks the total changes when the order of the groups changes. Do it both ways and pair the two results one to one.
+- Counts everything from one. This is not a mistake. When it is easy, cover the first group and say its number.
 
 ## Questions
 
@@ -54,7 +67,7 @@ Children may recount everything from 1 instead of counting on. They may not unde
     - "Guess the total without counting"
     - "You must always start from 1 to get the correct answer"
   answer: 1
-  explanation: "Counting on from the larger group — starting at 5 and continuing for 3 more (6, 7, 8) — is faster and uses what you already know. Counting from 1 works but wastes time re-establishing information you already have. Both give the same correct answer, but counting on builds the mental habit that makes later addition fluent."
+  explanation: "Counting on from the larger group — starting at 5 and continuing for 3 more (6, 7, 8) — is faster and uses what you already know. Counting from 1 works, is the usual first way, and takes longer. Both give 8. Counting on uses the number that is already known and helps with bigger sums later."
 
 - question: "When you combine a group of 3 and a group of 4, the result is always 7, no matter how you arrange the objects afterward."
   type: true-false
@@ -76,7 +89,7 @@ Children may recount everything from 1 instead of counting on. They may not unde
 
 You know how to count objects in a group and find its total — the cardinality principle tells you that the last number you say when counting is how many there are. Now we take one step further: what happens when two groups come together? This is the very first idea behind addition, and it starts with physical objects you can touch and move.
 
-Imagine you have a pile of 2 red blocks and a pile of 3 blue blocks. You know each pile's size by counting it. Now push the piles together into one big pile. How many blocks are there? Count them: 1, 2, 3, 4, 5. The key discovery is that this total is reliable — it doesn't matter which block you count first, or how you arrange them, the answer is always 5. **Combining** two groups produces a new, larger group, and its size is completely determined by the sizes of the original groups.
+Imagine you have a pile of 2 red blocks and a pile of 3 blue blocks. You know each pile's size by counting it. Now push the piles together into one big pile. How many blocks are there? Count them: 1, 2, 3, 4, 5. The key discovery is that this total is reliable — it doesn't matter which block you count first, or how you arrange them, the answer is always 5. **Combining** two groups makes one new group, and its size depends only on the sizes of the two groups. It is larger than either one, unless one of them was empty.
 
 What you're learning is the **part-whole** relationship. The two original groups are the **parts**; the combined group is the **whole**. When you know both parts, you can always find the whole by combining and counting. Later, the addition symbol (2 + 3 = 5) will be a shorthand for writing this idea down using numerals instead of physical objects. But right now, the important thing is the experience of combining — pushing groups together, counting the result, and noticing it always works.
 

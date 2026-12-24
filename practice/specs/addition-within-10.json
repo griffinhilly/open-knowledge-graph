@@ -1,0 +1,422 @@
+{
+ "topic": "addition-within-10",
+ "understand": {
+  "join": "plus tells you to put two groups together; the answer counts all of them",
+  "order": "the sum is the same whichever number comes first, so you may start with the bigger one",
+  "from-one": "counting all from one is right; going on from one of the numbers is shorter",
+  "zero": "adding none changes nothing",
+  "known": "some sums come to be known by heart, often doubles first, and help with their neighbors"
+ },
+ "can": {
+  "hidden": {
+   "claim": "recognize",
+   "does": "tells how many are under a cover after more went in"
+  },
+  "signs": {
+   "claim": "produce",
+   "does": "acts out a written sum"
+  },
+  "shorter": {
+   "claim": "explain",
+   "does": "chooses what to count and what to take as known"
+  },
+  "doubles": {
+   "claim": "transfer",
+   "does": "uses a double for the sum next to it"
+  },
+  "practice": {
+   "claim": "produce",
+   "does": "adds small numbers again and again in a game"
+  },
+  "written": {
+   "claim": "recognize",
+   "does": "picks the answer to a written sum"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the answer",
+   "suggests": "may have counted the first number twice, lost one, or counted one twice",
+   "next": "say the bigger number, then put up one finger for each number after it"
+  },
+  "shows-the-start": {
+   "looks": "picks as many as were there at first",
+   "suggests": "may not have followed the ones that slid under",
+   "next": "do it with real blocks, one sliding under at a time: and one more"
+  },
+  "shows-what-moved": {
+   "looks": "picks as many as slid under",
+   "suggests": "may show the ones seen last",
+   "next": "lift: these were in there too; cover, and try again"
+  },
+  "other-way-round": {
+   "looks": "picks how far apart the two numbers are",
+   "suggests": "may have taken away",
+   "next": "act it out: the second group comes in, nobody leaves"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may stop after one group",
+   "next": "lay out both groups and draw a finger round all of them"
+  }
+ },
+ "tasks": [
+  {
+   "id": "slide-more-under",
+   "can": "hidden",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "underCover",
+   "params": {
+    "kinds": [
+     "join"
+    ],
+    "max": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "the-paper-tells-you",
+   "can": "signs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "large blocks",
+      "jumps",
+      "claps",
+      "fingers"
+     ]
+    },
+    "rows": [
+     {
+      "a": 4,
+      "b": 0,
+      "t": 4,
+      "lure": 0,
+      "why": "may think that zero makes everything go away",
+      "next": "say: four are here, and none come; act it out"
+     },
+     {
+      "a": 0,
+      "b": 6,
+      "t": 6,
+      "lure": 0,
+      "why": "may think that zero makes everything go away",
+      "next": "say: none are here, then six come; act it out"
+     },
+     {
+      "a": 3,
+      "b": 5,
+      "t": 8,
+      "lure": 35,
+      "why": "may push the two digits together",
+      "next": "say: this is not one number; three things, and five more"
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "t": 8,
+      "lure": 4,
+      "why": "may have taken away",
+      "next": "say: this sign brings them together; show the second group coming in"
+     },
+     {
+      "a": 2,
+      "b": 4,
+      "t": 6,
+      "lure": 4,
+      "why": "may give a number from the paper",
+      "next": "say: that is one of the groups; now both together"
+     },
+     {
+      "a": 1,
+      "b": 7,
+      "t": 8,
+      "lure": 17,
+      "why": "may push the two digits together",
+      "next": "say: this is not one number; one thing, and seven more"
+     }
+    ]
+   },
+   "materials": "paper, crayon | to show it with: {how} | for blocks: ten of them",
+   "setup": "write big: {a} + {b} | point: this number first, this sign says: put them together, then this number",
+   "ask": "say: the paper tells you what to do. Show it with {how} | ask: how many is that altogether? | then: what did this sign tell you to do? | answer: {t} | next round child makes up the numbers, up to five and five, and you act it out",
+   "watch": [
+    {
+     "see": "does {a}, then {b}, says {t}",
+     "means": "may know what the sign asks for",
+     "next": "write it the other way round: will it be the same?"
+    },
+    {
+     "see": "says {lure}",
+     "means": "{why}",
+     "next": "{next}"
+    },
+    {
+     "see": "counts all of them from one",
+     "means": "the usual first way, and a right one",
+     "next": "fine; ask: how many were there before the second lot?"
+    },
+    {
+     "see": "does both groups, does not say how many",
+     "means": "may be busy with doing",
+     "next": "ask: how many altogether? do it again and count together"
+    },
+    {
+     "see": "cannot read the numbers or the sign",
+     "means": "reading them is another skill",
+     "next": "read it aloud: {a} and {b} more"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things | jumps: clear floor, no socks on a smooth floor | claps not close to an ear"
+  },
+  {
+   "id": "open-just-one-bowl",
+   "can": "shorter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 2,
+      "b": 7,
+      "t": 9,
+      "seq": "8, 9",
+      "off": 8
+     },
+     {
+      "s": 3,
+      "b": 6,
+      "t": 9,
+      "seq": "7, 8, 9",
+      "off": 8
+     },
+     {
+      "s": 2,
+      "b": 6,
+      "t": 8,
+      "seq": "7, 8",
+      "off": 7
+     },
+     {
+      "s": 3,
+      "b": 5,
+      "t": 8,
+      "seq": "6, 7, 8",
+      "off": 7
+     },
+     {
+      "s": 2,
+      "b": 8,
+      "t": 10,
+      "seq": "9, 10",
+      "off": 9
+     },
+     {
+      "s": 3,
+      "b": 7,
+      "t": 10,
+      "seq": "8, 9, 10",
+      "off": 9
+     },
+     {
+      "s": 2,
+      "b": 5,
+      "t": 7,
+      "seq": "6, 7",
+      "off": 6
+     }
+    ]
+   },
+   "materials": "{t} large blocks | two bowls or boxes | two cloths | paper, crayon",
+   "setup": "before child looks: {s} blocks in one bowl, {b} in the other, a cloth over each | a slip of paper on each cloth with its number, a line under a 6 or a 9 to show which way up | bigger one on either side",
+   "ask": "say: the slips tell how many are in each bowl | ask: how many altogether? You may open just one bowl. Which one do you want? | after the answer: why did you choose that one? | then open both and count | answer: {t}; short way: open the {s}, say {b}, go on: {seq}",
+   "watch": [
+    {
+     "see": "opens the {s}, goes on from {b}",
+     "means": "may choose what is less to count",
+     "next": "ask: could you do it with both shut?"
+    },
+    {
+     "see": "opens the {b}, then adds the {s}",
+     "means": "right too, just more to count",
+     "next": "next round ask: which one would be less work?"
+    },
+    {
+     "see": "counts all of them from one, tapping {b} times on the shut bowl",
+     "means": "a good and sure way",
+     "next": "ask: could one tap stand for all of these?"
+    },
+    {
+     "see": "says {off}",
+     "means": "may give the number {b} to the first block as well",
+     "next": "say: {b} are in there already; the first one here is the next number"
+    },
+    {
+     "see": "tells how many are in the open bowl only",
+     "means": "may count what can be seen",
+     "next": "tap the shut one: and these?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | cloth: nothing over a face"
+  },
+  {
+   "id": "copy-my-fingers",
+   "can": "doubles",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": 1,
+      "t": 2,
+      "u": 3
+     },
+     {
+      "d": 2,
+      "t": 4,
+      "u": 5
+     },
+     {
+      "d": 3,
+      "t": 6,
+      "u": 7
+     },
+     {
+      "d": 4,
+      "t": 8,
+      "u": 9
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit facing each other | one hand each | a thumb is a finger here",
+   "ask": "you hold up this many fingers: {d} | say: do the same | ask: how many are up, yours and mine together? | then you put up one more | ask: and now? | answer: {t}, then {u}",
+   "watch": [
+    {
+     "see": "says {t}, then {u} at once",
+     "means": "may use the double: just one more",
+     "next": "ask: what if you put up one more too?"
+    },
+    {
+     "see": "counts all the fingers each time",
+     "means": "the usual first way, and a right one",
+     "next": "ask before the last count: did many come, or just one?"
+    },
+    {
+     "see": "says {d}",
+     "means": "may tell what is on one hand",
+     "next": "hold the two hands side by side: all of these"
+    },
+    {
+     "see": "puts up one more too",
+     "means": "may still be copying",
+     "next": "laugh, count what there is now, then say: this time only mine changes"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-total-wins",
+   "can": "practice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": 4,
+      "k": 8,
+      "hi": 8,
+      "best": 5,
+      "ways": 4,
+      "pairs": "1 and 4, 2 and 3, 3 and 2, 4 and 1"
+     },
+     {
+      "m": 5,
+      "k": 10,
+      "hi": 10,
+      "best": 6,
+      "ways": 5,
+      "pairs": "1 and 5, 2 and 4, 3 and 3, 4 and 2, 5 and 1"
+     }
+    ]
+   },
+   "materials": "{k} slips of paper | two bowls | paper, crayon",
+   "setup": "write the numbers 1 to {m} on slips, twice | one set in each bowl | write the numbers 1 to {hi} in a row, with room above each",
+   "ask": "say: we take one slip from each bowl, add them, and put a mark over the total. The first total with three marks wins | each of you bets on a total | child draws, adds, marks; slips go back and are mixed | when one has won: ask: which totals never came, or came just once? why might that be? | for you to know: {best} can come in the most ways, {ways} of them ({pairs}), but any total can win; 1 can never come",
+   "watch": [
+    {
+     "see": "counts dots or fingers for each sum",
+     "means": "a right way; the game gives many turns",
+     "next": "ask after a while: any sum you just know by now?"
+    },
+    {
+     "see": "knows some sums at once",
+     "means": "may know these by heart",
+     "next": "ask: did that one help with the next?"
+    },
+    {
+     "see": "bets on a total that came before, or on the middle",
+     "means": "may be learning from what happens",
+     "next": "ask: which two slips would make your total?"
+    },
+    {
+     "see": "counts wrong now and then",
+     "means": "happens in a game",
+     "next": "lay out that many blocks or fingers, count again"
+    },
+    {
+     "see": "is sad about losing the bet",
+     "means": "luck is hard",
+     "next": "bet together, on one total each round"
+    }
+   ],
+   "safety": "slips of paper: not in the mouth, child who mouths things needs you close by | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "sums-to-ten",
+   "can": "written",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "add",
+     "double",
+     "near"
+    ],
+    "min": 4,
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "taking the first group as known, a shut box": "combining-sets-pre-addition, the-shut-box",
+  "order does not matter, shown with two bowls": "combining-sets-pre-addition, who-put-more-in",
+  "frame of ten boxes": "ten-frames-for-addition",
+  "partners of ten": "number-bonds-to-10",
+  "speed": "no clock on any task: hurry hides how a child thinks"
+ }
+}

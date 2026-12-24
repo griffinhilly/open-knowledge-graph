@@ -1,0 +1,579 @@
+{
+ "topic": "regular-plural-noun-formation",
+ "understand": {
+  "s": "most nouns add -s: books, trays, oranges",
+  "es": "after a hiss or a buzz, written s, x, z, sh or ch, add -es: buses, boxes, dishes, peaches; you hear one beat more",
+  "y": "consonant and y: change y to i, add -es: berries; vowel and y: just -s: monkeys",
+  "e": "a word that ends in e only adds -s, also when you hear an extra beat: horses",
+  "no-mark": "no apostrophe for more than one: two peaches",
+  "others": "some go their own way: feet, children, sheep; knives, tomatoes: look them up",
+  "talk": "in some ways of speaking English ten mile or five foot needs no -s; school writing adds the plural"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "chooses the ending by the end of the word"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "finds the sign that is spelled right"
+  },
+  "beat": {
+   "claim": "explain",
+   "does": "tells why some plurals have one beat more"
+  },
+  "new": {
+   "claim": "transfer",
+   "does": "makes the plural of a word that nobody has heard before"
+  },
+  "list": {
+   "claim": "produce",
+   "does": "writes a list with plurals and sorts out the odd ones"
+  }
+ },
+ "errors": {
+  "every-y-becomes-ies": {
+   "looks": "changes y in monkey or tray",
+   "suggests": "may remember the rule and not the letter before the y",
+   "next": "put a finger on the letter before the y"
+  },
+  "extra-beat-means-es": {
+   "looks": "chooses -es for horse",
+   "suggests": "has heard the extra beat; the e is there already",
+   "next": "write horse and add one letter"
+  },
+  "letters-not-sound": {
+   "looks": "chooses -es for stomach",
+   "suggests": "has seen ch; here it sounds like k",
+   "next": "say the plural: is there an extra beat?"
+  },
+  "es-everywhere": {
+   "looks": "adds -es to plain words",
+   "suggests": "may play it safe",
+   "next": "say it: do you hear an extra beat?"
+  },
+  "keeps-the-y": {
+   "looks": "writes berrys",
+   "suggests": "may add -s without a look at the end",
+   "next": "which letter stands before the y?"
+  },
+  "forgets-the-e": {
+   "looks": "writes boxs",
+   "suggests": "may add -s to all",
+   "next": "say it slowly: how many beats?"
+  },
+  "apostrophe-for-many": {
+   "looks": "writes peach's for more than one",
+   "suggests": "often seen on real signs",
+   "next": "ask: does something belong to the peach?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-ending",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "groups": {
+     "s": "add -s",
+     "e": "add -es",
+     "y": "change y to i, add -es"
+    },
+    "items": [
+     {
+      "t": "book",
+      "g": "s",
+      "e": {
+       "e": "es-everywhere"
+      }
+     },
+     {
+      "t": "idea",
+      "g": "s",
+      "e": {
+       "e": "es-everywhere"
+      }
+     },
+     {
+      "t": "girl",
+      "g": "s",
+      "e": {
+       "e": "es-everywhere"
+      }
+     },
+     {
+      "t": "monkey",
+      "g": "s",
+      "e": {
+       "y": "every-y-becomes-ies"
+      },
+      "w": "vow"
+     },
+     {
+      "t": "tray",
+      "g": "s",
+      "e": {
+       "y": "every-y-becomes-ies"
+      },
+      "w": "vow"
+     },
+     {
+      "t": "toy",
+      "g": "s",
+      "e": {
+       "y": "every-y-becomes-ies"
+      },
+      "w": "vow"
+     },
+     {
+      "t": "valley",
+      "g": "s",
+      "e": {
+       "y": "every-y-becomes-ies"
+      },
+      "w": "vow"
+     },
+     {
+      "t": "horse",
+      "g": "s",
+      "e": {
+       "e": "extra-beat-means-es"
+      },
+      "w": "ehas"
+     },
+     {
+      "t": "orange",
+      "g": "s",
+      "e": {
+       "e": "extra-beat-means-es"
+      },
+      "w": "ehas"
+     },
+     {
+      "t": "stomach",
+      "g": "s",
+      "e": {
+       "e": "letters-not-sound"
+      },
+      "w": "k"
+     },
+     {
+      "t": "box",
+      "g": "e"
+     },
+     {
+      "t": "bus",
+      "g": "e"
+     },
+     {
+      "t": "glass",
+      "g": "e"
+     },
+     {
+      "t": "dish",
+      "g": "e"
+     },
+     {
+      "t": "peach",
+      "g": "e"
+     },
+     {
+      "t": "church",
+      "g": "e"
+     },
+     {
+      "t": "fox",
+      "g": "e"
+     },
+     {
+      "t": "brush",
+      "g": "e"
+     },
+     {
+      "t": "dress",
+      "g": "e"
+     },
+     {
+      "t": "bench",
+      "g": "e"
+     },
+     {
+      "t": "berry",
+      "g": "y"
+     },
+     {
+      "t": "puppy",
+      "g": "y"
+     },
+     {
+      "t": "city",
+      "g": "y"
+     },
+     {
+      "t": "story",
+      "g": "y"
+     },
+     {
+      "t": "fly",
+      "g": "y"
+     },
+     {
+      "t": "party",
+      "g": "y"
+     },
+     {
+      "t": "penny",
+      "g": "y"
+     },
+     {
+      "t": "lady",
+      "g": "y"
+     },
+     {
+      "t": "country",
+      "g": "y"
+     },
+     {
+      "t": "butterfly",
+      "g": "y"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-right-sign",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "items": [
+     {
+      "id": "peach",
+      "show": "A shop has many of them.",
+      "a": "Fresh peaches",
+      "no": {
+       "Fresh peachs": "forgets-the-e",
+       "Fresh peach's": "apostrophe-for-many"
+      }
+     },
+     {
+      "id": "puppy",
+      "show": "There are three of them.",
+      "a": "Puppies need a home",
+      "no": {
+       "Puppys need a home": "keeps-the-y",
+       "Puppy's need a home": "apostrophe-for-many"
+      }
+     },
+     {
+      "id": "monkey",
+      "show": "A path in the zoo leads to them.",
+      "a": "To the monkeys",
+      "no": {
+       "To the monkies": "every-y-becomes-ies",
+       "To the monkey's": "apostrophe-for-many"
+      }
+     },
+     {
+      "id": "book",
+      "show": "A box is full of them.",
+      "a": "Free books",
+      "no": {
+       "Free bookes": "es-everywhere",
+       "Free book's": "apostrophe-for-many"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "Many of them stop here.",
+      "a": "Buses only",
+      "no": {
+       "Buss only": "forgets-the-e",
+       "Bus's only": "apostrophe-for-many"
+      }
+     },
+     {
+      "id": "key",
+      "show": "A shop makes them while you wait.",
+      "a": "Keys made here",
+      "no": {
+       "Keyes made here": "es-everywhere",
+       "Keies made here": "every-y-becomes-ies"
+      }
+     },
+     {
+      "id": "story",
+      "show": "Somebody reads them aloud at four.",
+      "a": "Stories at four",
+      "no": {
+       "Storys at four": "keeps-the-y",
+       "Storyes at four": "keeps-the-y"
+      }
+     },
+     {
+      "id": "orange",
+      "show": "A crate is full of them.",
+      "a": "Sweet oranges",
+      "no": {
+       "Sweet orangees": "extra-beat-means-es",
+       "Sweet orange's": "apostrophe-for-many"
+      }
+     },
+     {
+      "id": "brush",
+      "show": "A drawer is full of them.",
+      "a": "Clean brushes here",
+      "no": {
+       "Clean brushs here": "forgets-the-e",
+       "Clean brush's here": "apostrophe-for-many"
+      }
+     },
+     {
+      "id": "tray",
+      "show": "Put them on this rack.",
+      "a": "Trays go here",
+      "no": {
+       "Traies go here": "every-y-becomes-ies",
+       "Tray's go here": "apostrophe-for-many"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-beats",
+   "can": "beat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "cat, dish, bag",
+      "ans": "cats 1, dishes 2, bags 1"
+     },
+     {
+      "words": "bus, bike, horse",
+      "ans": "buses 2, bikes 1, horses 2"
+     },
+     {
+      "words": "fox, frog, bench",
+      "ans": "foxes 2, frogs 1, benches 2"
+     },
+     {
+      "words": "judge, dog, rose",
+      "ans": "judges 2, dogs 1, roses 2"
+     }
+    ]
+   },
+   "materials": "none; paper and pencil at the end",
+   "setup": "say each word and clap its beats: {words}",
+   "ask": "now say more than one of each and clap again | answer: {ans} | ask: which ones got a beat more? what do they sound like at the end? | try to say it without the extra beat: why is it hard? | last: write them",
+   "watch": [
+    {
+     "see": "hears that a hiss at the end brings the extra beat",
+     "means": "may see why -es is there",
+     "next": "ask for another word that must get a beat more"
+    },
+    {
+     "see": "claps right and writes horsees",
+     "means": "follows the sound; the e was there already",
+     "next": "write horse, add one letter, read it"
+    },
+    {
+     "see": "claps by letters",
+     "means": "may count what is written",
+     "next": "close eyes and only listen"
+    },
+    {
+     "see": "says two dog, with no ending",
+     "means": "some ways of speaking leave the ending out after a number; in Yorkshire, for one, many say five mile",
+     "next": "say: in school writing we add the -s"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "words-from-nowhere",
+   "can": "new",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "glax",
+      "p": "glaxes",
+      "why": "it ends in a hiss, written x"
+     },
+     {
+      "w": "mibby",
+      "p": "mibbies",
+      "why": "a consonant stands before the y"
+     },
+     {
+      "w": "zock",
+      "p": "zocks",
+      "why": "there is no hiss at the end"
+     },
+     {
+      "w": "droy",
+      "p": "droys",
+      "why": "a vowel stands before the y"
+     },
+     {
+      "w": "trosh",
+      "p": "troshes",
+      "why": "it ends in a hiss, written sh"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "draw a silly animal and write under it: one {w} | draw a second one beside it",
+   "ask": "child writes what the two are called | answer: two {p} | ask: how did you know? you never saw that word before | because: {why} | then child invents one for you",
+   "watch": [
+    {
+     "see": "writes it and gives a reason from the end of the word",
+     "means": "may have a rule, not only words learned by heart",
+     "next": "child explains it to somebody else"
+    },
+    {
+     "see": "writes it right, no reason",
+     "means": "the ear knows it already",
+     "next": "ask: what if it ended in x?"
+    },
+    {
+     "see": "says it right and writes it otherwise",
+     "means": "speaking comes first",
+     "next": "look at the last letters together"
+    },
+    {
+     "see": "makes an odd one, like feet or mice",
+     "means": "some real words do that; a new word mostly takes the rule",
+     "next": "ask: which sounds more like what others would say?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-list-of-many",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "food for a big soup",
+      "odd": "tomatoes, potatoes, loaves; rice and salt stay as they are"
+     },
+     {
+      "what": "animals on a farm and in a forest",
+      "odd": "sheep, geese, mice, wolves, deer"
+     },
+     {
+      "what": "things in a school bag and a kitchen",
+      "odd": "knives, scissors; glue stays as it is"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a dictionary if you have one",
+   "setup": "say: write a list of {what}, at least eight, more than one of each",
+   "ask": "child writes, then marks each: only -s; -es; -ies; goes its own way | look up the ones nobody is sure about | odd ones that may come up: {odd} | ask: which ending came up most?",
+   "watch": [
+    {
+     "see": "sorts them and puts some aside",
+     "means": "may know that the rules do not cover all",
+     "next": "start a list of the odd ones on the wall"
+    },
+    {
+     "see": "writes tomatos or potatos",
+     "means": "words in -o go two ways: tomatoes, pianos",
+     "next": "look it up; there is no safe rule"
+    },
+    {
+     "see": "writes an apostrophe",
+     "means": "seen on many signs",
+     "next": "ask: does something belong to it?"
+    },
+    {
+     "see": "gives rice or milk no ending",
+     "means": "right: we do not count them one by one",
+     "next": "ask: how would you say two of them? two bags of rice"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "feet, children, sheep": "irregular-plural-nouns-common",
+  "quiz to quizzes": "the z doubles; one line in the lesson",
+  "names: two Kennedys": "rare for the age"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_plurals",
+  "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2A509D2565C9AF8EBAC4247C8A2ABE86/S0142716417000042a.pdf (summary only)",
+  "https://varieng.helsinki.fi/series/volumes/04/chapter6.html (summary only)",
+  "https://en.wikipedia.org/wiki/Yorkshire_dialect",
+  "https://en.wiktionary.org/wiki/quizzes",
+  "https://en.wiktionary.org/wiki/tomato",
+  "https://en.wiktionary.org/wiki/piano",
+  "https://ewave-atlas.org/parameters/56"
+ ],
+ "lines": {
+  "end": "how do you write more than one of these?",
+  "end.s": "no hiss or buzz at the end, and no y after a consonant: just add -s",
+  "end.e": "the word ends in a hiss or a buzz, so -es adds a beat you can say",
+  "end.y": "a consonant stands before the y",
+  "end.vow": "a vowel stands before the y, so the y stays: just add -s",
+  "end.ehas": "you hear an extra beat, and the e is there already: just add -s",
+  "end.k": "here ch sounds like k, so there is no hiss: just add -s",
+  "sign.peach": "which sign is right?",
+  "sign.peach.why": "peach ends in a hiss: add -es; no apostrophe for more than one",
+  "sign.puppy": "which sign is right?",
+  "sign.puppy.why": "a consonant stands before the y: change y to i and add -es",
+  "sign.monkey": "which sign is right?",
+  "sign.monkey.why": "e stands before the y, a vowel: just add -s",
+  "sign.book": "which sign is right?",
+  "sign.book.why": "no hiss at the end: just add -s",
+  "sign.bus": "which sign is right?",
+  "sign.bus.why": "bus ends in a hiss: add -es",
+  "sign.key": "which sign is right?",
+  "sign.key.why": "e stands before the y, a vowel: just add -s",
+  "sign.story": "which sign is right?",
+  "sign.story.why": "a consonant stands before the y: change y to i and add -es",
+  "sign.orange": "which sign is right?",
+  "sign.orange.why": "the e is there already: add -s",
+  "sign.brush": "which sign is right?",
+  "sign.brush.why": "brush ends in a hiss: add -es",
+  "sign.tray": "which sign is right?",
+  "sign.tray.why": "a vowel stands before the y: just add -s"
+ }
+}

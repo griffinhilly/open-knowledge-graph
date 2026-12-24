@@ -1,0 +1,163 @@
+{
+ "title": "Books without words",
+ "intro": "Your child is learning that pictures in order can carry a story and that the reader finds the words. More than one telling can fit, as long as it agrees with the pictures, and part of the story happens between two pictures.",
+ "errors": {},
+ "tasks": {
+  "you-read-to-me": {
+   "title": "You read to me",
+   "materials": "A wordless picture book from a library, or a picture book with its words covered by strips of paper.",
+   "setup": "Your child holds the book and turns the pages. This time {first}.",
+   "say": "\"There are no words, so you are the one who reads it.\" Listen and do not correct. If your child stops, ask, \"What is happening here?\" If it is all names of things, ask, \"What are they doing now?\"",
+   "watch": [
+    {
+     "see": "Tells what happens, page after page.",
+     "means": "Your child may be following one story through the pictures.",
+     "next": "Ask what the most important page was."
+    },
+    {
+     "see": "Names things: a dog, a tree, a ball.",
+     "means": "Your child may be taking each picture by itself. This is usual at first.",
+     "next": "Pick one character and follow only that one."
+    },
+    {
+     "see": "Turns the pages fast.",
+     "means": "Your child may be finding out how it ends first, which is a good way in.",
+     "next": "Go back to the start together, more slowly."
+    },
+    {
+     "see": "Asks you to read it.",
+     "means": "Your child may be used to grown-ups having the words.",
+     "next": "Tell the first page, then hand it over."
+    },
+    {
+     "see": "Tells a story that is not in the pictures.",
+     "means": "Your child tells with ease.",
+     "next": "Ask, \"Where can I see that?\""
+    }
+   ],
+   "values": {
+    "look all the way through once, saying nothing, then start": "your child looks all the way through once, saying nothing, then starts telling",
+    "start at once, find out as you go": "your child starts at once and finds out along the way",
+    "you tell the first two pages, your child goes on": "you tell the first two pages and your child goes on"
+   }
+  },
+  "what-are-they-saying": {
+   "title": "What are they saying?",
+   "materials": "A wordless book, or any page with its words covered.",
+   "setup": "Find a page with {who}.",
+   "say": "Point and ask, \"{q}\" You can do one voice and your child another. Then ask, \"What in the picture makes you think so?\" Anything that fits the picture is right.",
+   "watch": [
+    {
+     "see": "Says something that fits the face, the body or what is going on.",
+     "means": "Your child may be reading the picture for what someone wants or feels.",
+     "next": "Turn the page and ask what they would say now."
+    },
+    {
+     "see": "Tells what they are doing and not what they say.",
+     "means": "Your child follows the picture. The voice is a new step.",
+     "next": "Say a line in a funny voice and let your child answer it."
+    },
+    {
+     "see": "Says something that has nothing to do with the picture.",
+     "means": "Your child may be playing with voices.",
+     "next": "Ask what is happening to them on this page."
+    },
+    {
+     "see": "Makes a sound only, such as woof.",
+     "means": "It fits, if it is a dog.",
+     "next": "Ask, \"What does that woof mean?\""
+    }
+   ]
+  },
+  "four-small-drawings": {
+   "title": "Four small drawings",
+   "materials": "Four sheets of paper, or one folded in four, and a dark crayon or pencil.",
+   "setup": "Draw four plain pictures in a row from your child's left to right. Stick figures are fine. Draw {draw}. If a drawing is hard to make out, say what it is, without saying what happens.",
+   "say": "\"Tell me the story.\" Then point between {gap} pictures and ask, \"What happened here, where there is no picture?\" One answer is that {link}. Anything that fits both pictures is right.",
+   "watch": [
+    {
+     "see": "Tells one story and fills the gap.",
+     "means": "Your child may be joining the pictures by what caused what.",
+     "next": "Take one picture away and ask whether the story still works."
+    },
+    {
+     "see": "Tells four separate pictures.",
+     "means": "Your child may not see that it is one story. This is common.",
+     "next": "Follow one character from sheet to sheet with a finger."
+    },
+    {
+     "see": "Tells it and skips the gap.",
+     "means": "Your child may think only pictures count.",
+     "next": "Ask, \"How did it get from here to there?\""
+    },
+    {
+     "see": "Tells it from right to left, or starts in the middle.",
+     "means": "Your child may not know which way pictures run.",
+     "next": "Put a finger on the first one and move along together."
+    },
+    {
+     "see": "Wants to draw a fifth.",
+     "means": "Your child is carrying the story on.",
+     "next": "Give them a sheet."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-teller-who-did-not-look": {
+   "title": "Toy did not look",
+   "materials": "A wordless book, or any page with its words covered, and a sock or soft toy to be Toy.",
+   "setup": "Choose a page that plainly shows the thing Toy will get wrong. Toy holds up the page and tells it without looking.",
+   "say": "Toy tells the page in two sentences: one true, and one where {slip}. \"What in Toy's story does not go with this picture? How can you tell?\" Then your child tells Toy how it could go.",
+   "watch": [
+    {
+     "see": "Finds what does not fit and points to it.",
+     "means": "Your child may be checking the telling against the picture.",
+     "next": "Toy tells something that is not shown but could be so. Ask whether that one fits."
+    },
+    {
+     "see": "Says it is wrong and does not say what.",
+     "means": "Your child sees a clash.",
+     "next": "Let Toy say one sentence at a time."
+    },
+    {
+     "see": "Accepts all of it.",
+     "means": "Your child may enjoy Toy's story, or may think any story will do.",
+     "next": "Make the slip bigger."
+    },
+    {
+     "see": "Says Toy is wrong about something nobody can see, such as a name.",
+     "means": "Your child may think there is only one right telling.",
+     "next": "Say, \"The picture does not tell us that, so Toy may choose.\""
+    }
+   ]
+  },
+  "now-the-mouse-tells-it": {
+   "title": "Someone else tells it",
+   "materials": "A wordless book your child has told at least once.",
+   "setup": "Use the same book on another day. Choose who tells it this time: {teller}.",
+   "say": "\"Last time you told it. Now they tell it, and they say I.\" Start your child off: \"I was there when...\" Then ask, \"What did this one see that you did not tell last time?\"",
+   "watch": [
+    {
+     "see": "Tells it as that one, with something new.",
+     "means": "Your child may see that one set of pictures holds more than one telling.",
+     "next": "Take another teller yourself."
+    },
+    {
+     "see": "Tells it just as last time.",
+     "means": "Your child knows it well. The change of teller is hard.",
+     "next": "Take one page only and ask where this one is and what they can see."
+    },
+    {
+     "see": "Starts as that one and slips back.",
+     "means": "This is usual, because it is hard to keep up.",
+     "next": "Hold up a toy for the teller."
+    },
+    {
+     "see": "Says that is not how it goes.",
+     "means": "Your child may think there is one right telling.",
+     "next": "Tell one page two ways and ask whether both fit the picture."
+    }
+   ]
+  }
+ }
+}

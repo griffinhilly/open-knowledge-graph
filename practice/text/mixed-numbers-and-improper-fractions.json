@@ -1,0 +1,125 @@
+{
+ "title": "Mixed numbers and fractions above 1",
+ "intro": "Your child is learning that 7/4 and 1 3/4 are two names for one number. As many parts as the bottom number (denominator) make 1, and the top number (numerator) counts the parts.",
+ "errors": {
+  "counts-the-marks": {
+   "means": "Your child may be counting the marks, 0 included, and not the steps.",
+   "next": "Hop from mark to mark with a finger and count the hops."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "Your child may be starting at the nearer end.",
+   "next": "Ask, \"Where does the line begin?\""
+  },
+  "gives-the-count-only": {
+   "means": "Your child may be counting the steps and forgetting their size.",
+   "next": "Ask, \"How many steps make 1?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work this one out together on paper."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or worked too fast.",
+   "next": "Say the reason for each group aloud, then try again."
+  },
+  "takes-the-whole-line-as-one": {
+   "means": "Your child may be taking the whole line for 1.",
+   "next": "Ask, \"Where is 1?\" Count the steps up to there."
+  },
+  "starts-again-at-the-whole": {
+   "means": "Your child may be starting to count again at 1.",
+   "next": "Ask, \"Is the dot before 1 or after it?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be swapping the wholes and the rest, or may have slipped in dividing.",
+   "next": "Go back: wholes times the bottom number, plus the top."
+  }
+ },
+ "tasks": {
+  "past-one-on-the-line": {
+   "title": "Past 1 on the line",
+   "about": "This checks whether your child can read a fraction off a number line that goes past 1."
+  },
+  "two-names-for-one-number": {
+   "title": "Two names, one number",
+   "about": "This checks whether your child can join the two names of a number."
+  },
+  "between-which-numbers": {
+   "title": "Between which numbers?",
+   "about": "This checks whether your child can tell between which whole numbers a fraction lies."
+  },
+  "draw-it-as-long-as-that": {
+   "title": "Draw it that long",
+   "materials": "A ruler with inches, paper and a pencil.",
+   "setup": "Find on the ruler which marks show one {p} of an inch.",
+   "say": "Say, \"Draw a line {f} inches long.\" Ask, \"How did you find the end? How would a carpenter say that length?\" Answer: {m} inches, which is {k} steps of one {p} from 0. Then your child draws a line, and you name it both ways.",
+   "watch": [
+    {
+     "see": "Goes to the whole inches first, then the rest.",
+     "means": "Your child may see the wholes inside the fraction.",
+     "next": "Ask, \"Which form was easier to draw? Why?\""
+    },
+    {
+     "see": "Counts {k} small steps from 0.",
+     "means": "That is right, and it shows what the top number means.",
+     "next": "Ask, \"Did you pass any whole inches? How many?\""
+    },
+    {
+     "see": "Draws less than one inch.",
+     "means": "Your child may think a fraction is always less than 1.",
+     "next": "Ask, \"How many parts make one inch? How many have we got?\""
+    },
+    {
+     "see": "Counts the wrong kind of mark.",
+     "means": "Rulers have many small marks.",
+     "next": "Count together how many of these steps fill one inch."
+    }
+   ]
+  },
+  "mend-the-slip": {
+   "title": "Mend the slip",
+   "materials": "Paper and pencil.",
+   "setup": "Write it down as if somebody handed it in.",
+   "say": "Say, \"Somebody wrote: {says}. Is it right? Show it with a drawing or on a number line.\" If not, ask, \"What would you write?\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Checks by going back the other way.",
+     "means": "Your child has a way to be sure alone.",
+     "next": "Ask your child to hide a slip for you to find."
+    },
+    {
+     "see": "Finds it wrong, but cannot say why.",
+     "means": "Your child may remember a rule without its reason.",
+     "next": "Draw the wholes and cut them into parts."
+    },
+    {
+     "see": "Agrees with a wrong one, or calls a right one wrong.",
+     "means": "These are the usual slips.",
+     "next": "Draw it or find it on a number line, then ask, \"About how much is it? More than 1, more than 2?\""
+    },
+    {
+     "see": "Gives an equal form you did not expect, such as 1 7/4 for 2 3/4.",
+     "means": "That is right in amount, only not finished.",
+     "next": "Ask, \"Is there another whole hidden in it?\""
+    }
+   ],
+   "values": {
+    "not right: the 3 wholes go in front, the 2 left over go on top: 3 2/3": "Not right. The 3 wholes go in front, the 2 left over go on top: 3 2/3",
+    "not right: it means 1 and 3/4 more, which is 7/4": "Not right. It means 1 and 3/4 more, which is 7/4",
+    "not right: 2 wholes are 16 eighths, and 5 more make 21/8": "Not right. 2 wholes are 16 eighths, and 5 more make 21/8",
+    "right: 4 fourths make 1, and 2 fourths are one half": "Right. 4 fourths make 1, and 2 fourths are one half",
+    "not right: 7 sevenths are all the parts, exactly 1": "Not right. 7 sevenths are all the parts, exactly 1",
+    "right: 12/4 is just 3": "Right. 12/4 is just 3"
+   }
+  }
+ },
+ "lines": {
+  "names": "What is another name for this number? Tap one. Then tap the check mark.",
+  "names.why": "See how many wholes fit into it. What is left goes on top.",
+  "names.flip": "What is another name for this number? Tap one. Then tap the check mark.",
+  "between": "Between which whole numbers is it? Tap one. Then tap the check mark.",
+  "between.a": "The parts make one whole, but not two.",
+  "between.b": "The parts make two wholes, but not three.",
+  "between.c": "The parts make three wholes, but not four."
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "topic": "print-concepts",
+ "understand": {
+  "print-talks": "a reader says the words that are printed | the picture shows, the print is what gets read",
+  "path": "English print starts at the left, runs to the right, then drops to the start of the next line",
+  "gaps": "a gap shows where one word stops and the next begins | a long word is still one word",
+  "word-letter": "a word is made of letters | a few words have only one letter: I, a",
+  "stays": "a written word says the same thing wherever it is put"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "shows where to read, where to start and where to go next"
+  },
+  "match": {
+   "claim": "produce",
+   "does": "touches one printed word for each word spoken"
+  },
+  "word-letter": {
+   "claim": "recognize",
+   "does": "shows one word, and one letter"
+  },
+  "stays": {
+   "claim": "explain",
+   "does": "says a written word is unchanged after it is moved"
+  },
+  "next-spot": {
+   "claim": "transfer",
+   "does": "shows where the next written word should go"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "be-my-pointer",
+   "can": "where",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "text": [
+      "a picture book page with two or more lines of words",
+      "a note of two lines that you write in large print under a small drawing",
+      "a greeting card with a picture and two or more printed lines of words"
+     ]
+    }
+   },
+   "materials": "{text}",
+   "setup": "sit side by side | {text} where both can see | keep your own finger away",
+   "ask": "say: I will read, you show me where | ask: where do I start? | then: which way do I go? | at the end of the first line stop and ask: where now? | then read it, following child's finger | answer: first word on the left, along to the right, then down to the left end of the next line",
+   "watch": [
+    {
+     "see": "points to the first word, moves right, drops to the next line",
+     "means": "may know the path of print",
+     "next": "try another page with the words in a different place"
+    },
+    {
+     "see": "points to the picture",
+     "means": "may think the picture is what gets read",
+     "next": "say: I love that picture; the words I say are here; slide a finger under them"
+    },
+    {
+     "see": "starts at the right or the bottom",
+     "means": "the starting place is still new",
+     "next": "lay a scrap of paper beside the first word, then go together"
+    },
+    {
+     "see": "goes back along the second line from right to left",
+     "means": "a sensible guess, eyes are already there",
+     "next": "show the jump: lift the finger, back to the left"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "touch-each-word",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "My rabbit can hop",
+      "long": "rabbit",
+      "n": "four"
+     },
+     {
+      "line": "We see a little bird",
+      "long": "little",
+      "n": "five"
+     },
+     {
+      "line": "The water is cold",
+      "long": "water",
+      "n": "four"
+     },
+     {
+      "line": "Put the pillow on the bed",
+      "long": "pillow",
+      "n": "six"
+     }
+    ]
+   },
+   "materials": "paper | a thick pen",
+   "setup": "write in large print with wide gaps: {line} | read it once, sliding your finger under it",
+   "ask": "say it together at an even, slow pace, your hands still: child touches one word for each word you say | answer: {n} words, so {n} touches; {long} gets only one",
+   "watch": [
+    {
+     "see": "touches {n} words, ends as the voice ends",
+     "means": "may match spoken words to printed ones",
+     "next": "try a line in a book with smaller gaps"
+    },
+    {
+     "see": "touches twice for {long}",
+     "means": "hears its two beats | a careful ear, and very common",
+     "next": "say: this whole word says {long}; put a finger at each end of it"
+    },
+    {
+     "see": "slides along without stopping",
+     "means": "may not use the gaps yet",
+     "next": "cut the line into words, spread them out, read again"
+    },
+    {
+     "see": "runs out of words, or has some left, and goes back",
+     "means": "noticed it did not fit | good checking",
+     "next": "say: let us try that again, slowly"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": "scissors: you cut"
+  },
+  {
+   "id": "paper-doors",
+   "can": "word-letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "print": [
+      "a headline from a newspaper or flyer",
+      "a line from a book with large print",
+      "a line you write in large print"
+     ]
+    }
+   },
+   "materials": "two plain pieces of card or paper | {print}",
+   "setup": "two pieces of paper are sliding doors | lay them over one line of print, then open them to show how they work",
+   "ask": "ask child to slide the doors until only one word shows | then until only one letter shows | answer: a word has a gap on both sides; I and a are words with one letter",
+   "watch": [
+    {
+     "see": "shows one word, then one letter",
+     "means": "may know the two apart",
+     "next": "ask for the longest word on the line, then the shortest"
+    },
+    {
+     "see": "shows one letter when asked for a word",
+     "means": "the two names may be mixed",
+     "next": "find the gaps together: from gap to gap is one word"
+    },
+    {
+     "see": "shows two words together",
+     "means": "may not see the gap yet",
+     "next": "use bigger print; press a finger into each gap"
+    },
+    {
+     "see": "plays with the doors",
+     "means": "finding out how they work",
+     "next": "play along; say what shows: a word! half a word!"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "wandering-label",
+   "can": "stays",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "cup",
+      "two": "spoon"
+     },
+     {
+      "one": "sock",
+      "two": "book"
+     },
+     {
+      "one": "hat",
+      "two": "shoe"
+     }
+    ],
+    "swap": [
+     "one",
+     "two"
+    ]
+   },
+   "materials": "a slip of paper | a pen | a {one} | a {two}",
+   "setup": "write {one} on the slip | read it to child, lay it beside the {one} | let child say what it says",
+   "ask": "slide the slip across to the {two}, as if by accident | ask: what does the paper say now? | then: how do you know? | answer: still {one}; the letters did not change",
+   "watch": [
+    {
+     "see": "says {one}",
+     "means": "may know that print keeps its word | could also be repeating what you read out",
+     "next": "slide it to a third thing, ask how child knows; then write a new slip that says {two}"
+    },
+    {
+     "see": "says {two}",
+     "means": "goes by what the paper is next to | very common before children read",
+     "next": "slide it back and forth, read it each time; look, the same letters"
+    },
+    {
+     "see": "says there is no word, or asks you",
+     "means": "may not be sure that marks say something",
+     "next": "write child's name, read it, carry it around the room; it still says the name"
+    },
+    {
+     "see": "moves the slip back",
+     "means": "wants the label to fit | good sense",
+     "next": "say: yes, it belongs there; what does it say while it is lost?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "helper-writer",
+   "can": "next-spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "a message to someone in the family",
+      "a thank-you to someone",
+      "something funny that happened today",
+      "what your child wants to say about a drawing"
+     ]
+    }
+   },
+   "materials": "paper | a pen",
+   "setup": "child tells you what to write: {what} | you write it large, in full sentences, on two or more lines",
+   "ask": "stop after a word, pen in the air: where does the next word go? | ask again when a line is full | answer: just to the right of the last word, with a gap; when the line is full, at the left end, below the line | read it back with a finger under the words | put it to use",
+   "watch": [
+    {
+     "see": "points just to the right with a gap, or, when the line is full, to the left end below it",
+     "means": "may know which way print runs",
+     "next": "let child draw a small line for each word before you write it"
+    },
+    {
+     "see": "points right up against the last letter",
+     "means": "the gap may not matter to child yet",
+     "next": "write it so, read the squashed words together, then leave a gap"
+    },
+    {
+     "see": "points somewhere else where there is room, such as the far corner or above",
+     "means": "thinks of paper as for drawing, may not know print has a path",
+     "next": "say aloud what you do: next to it, then down to the start"
+    },
+    {
+     "see": "tells a long story",
+     "means": "has a lot to say",
+     "next": "write one sentence; say you will keep the rest for the next page"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "no generator shows a line of print; a real page tests more",
+  "holding the book and turning pages": "holding-a-book covers it",
+  "title and author": "cover-title-author covers it",
+  "naming letters": "letter-recognition covers it",
+  "full stops and capitals": "punctuation-basics covers them",
+  "print in other languages": "Arabic and Hebrew run right to left; use the path of the language you read together"
+ }
+}

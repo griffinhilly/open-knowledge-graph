@@ -28,10 +28,26 @@ status: validated
 Children use ordinal numbers (first, second, third, ..., tenth) to describe position in a sequence or line. Ordinal numbers extend counting to indicate order or rank.
 
 ## How It's Best Learned
-Line up children or objects and identify their position ("You are first, you are second"). Race games where you identify places. Read books with position language.
+Always say or show where the line starts: a box as a bus, a cup, a door.
+
+1. Put three to five toys in line for the bus. Who is first? Who is last?
+2. Add second, third and fourth. Keep away from the middle one, which has the same place from both ends.
+3. Move the bus to the other end. Who is first now?
+4. With six or more toys, say, "Give me the third one." Put it back, then say, "Give me three."
+5. March toys past and say the words: first, second, third, up to tenth.
+6. Let your child boss you: first the bear, second the cup.
+7. Hide something under one of ten sheets of paper. Your child tells you which, and from which end.
+
+Use the words during the day, for who gets the first turn or the second page. Second, third and fifth do not sound like two, three and five, so practice them more. If your child is stuck, use three toys and touch each from the front while saying first, second, third.
+
+Use things too big to swallow, on a clear floor. Papers slip, so no running or stepping on them. Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons.
 
 ## Common Misconceptions
-Mixing up ordinal and cardinal numbers (saying 'first' means 1 item rather than position). Struggling with teen ordinals (11th, 12th).
+- Gives three things for "the third one". Touch from the front, saying first, second, third, then say "only this one".
+- Counts from the wrong end. Name the front again, then move the front and play again.
+- Knows fourth and sixth but not second, third or fifth. This is usual, since these words do not sound like the numbers. Practice them in a parade.
+- Says "threeth" or "fiveth". Your child has heard how the words are built; say the usual word.
+- Thinks a toy keeps its place when the line changes. Move one and name the places again from the front.
 
 ## Questions
 
@@ -76,8 +92,8 @@ Mixing up ordinal and cardinal numbers (saying 'first' means 1 item rather than 
 
 You already know how to count: one, two, three, four... up to ten. Counting tells you **how many** things there are. But sometimes you don't want to know how many — you want to know **which one**. If five friends are standing in a line, you might want to know "who is at the front?" That is where ordinal numbers come in. Ordinal numbers tell you about position or order: first, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth.
 
-Every counting number has a matching ordinal. One goes with **first**, two goes with **second**, three goes with **third**. After third, the pattern gets more regular: four → fourth, five → fifth, six → sixth, and so on to ten → tenth. When you are in a race and you cross the finish line before everyone else, you come in **first**. The next person comes in **second**. The last person in a group of ten comes in **tenth**. The ordinal tells you where you are in the sequence, measured from the front.
+Every counting number has a matching ordinal. One goes with **first**, two goes with **second**, three goes with **third**. After third, most words add a sound at the end: four, fourth and six, sixth. Fifth changes a little: five, fifth. Then on to ten, tenth. When you are in a race and you cross the finish line before everyone else, you come in **first**. The next person comes in **second**. The last person in a group of ten comes in **tenth**. The ordinal tells you where you are in the sequence, measured from the front.
 
-An easy way to remember the difference: if you ask "how many apples are in the bowl?" the answer is a counting number — maybe five apples. If you ask "which apple did I pick up first?" the answer is an ordinal — the first one, or the third one from the left. Counting numbers (1, 2, 3...) tell you quantity. Ordinal numbers (first, second, third...) tell you position or rank.
+An easy way to remember the difference: if you ask "how many apples are in the bowl?" the answer is a counting number — maybe five apples. If you ask "which apple in the row do you want?" the answer can be an ordinal, such as the third one from the left. You have to say where to start. Counting numbers (1, 2, 3...) tell you quantity. Ordinal numbers (first, second, third...) tell you position or rank.
 
 You use ordinal numbers every day without noticing. When someone reads a story and says "turn to the third page," that is an ordinal. When a game says "Player 1 goes first," that is an ordinal. When you line up for lunch, knowing you are second in line means one person is ahead of you. As you keep learning, ordinal numbers will help you understand sequences, rankings, and the order that things happen — all ideas that grow from the simple idea of knowing your place in a line.

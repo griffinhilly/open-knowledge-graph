@@ -1,0 +1,334 @@
+{
+ "topic": "addition-subtraction-relationship",
+ "understand": {
+  "undo": "taking away just as many as were put in brings back the number from the start; putting back undoes taking away",
+  "any": "this holds for any start number, also one nobody knows",
+  "use": "a known adding sum can answer a take-away sum, and can check it"
+ },
+ "can": {
+  "undo": {
+   "claim": "explain",
+   "does": "tells what brings back the number from the start, without knowing that number"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "answers a take-away from an adding sum that is already on paper"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "tests a take-away answer by putting back"
+  },
+  "sums": {
+   "claim": "recognize",
+   "does": "picks the number that fits an adding sum, a take-away sum or a sum with a gap, up to 10"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "answer one too many or one too few",
+   "suggests": "may have counted the first number itself, lost one, or counted one twice",
+   "next": "same sum with blocks: say the first number, then count on from the next one"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "may take a number that was heard for the answer, or not know yet what is asked",
+   "next": "lay out the blocks and ask: which ones are we looking for?"
+  },
+  "other-way-round": {
+   "looks": "adds in a take-away, or takes away in an adding sum",
+   "suggests": "may have missed the sign or the words",
+   "next": "say it as a tiny story: did some come, or did some go?"
+  },
+  "adds-what-it-sees": {
+   "looks": "adds both numbers when one part is missing",
+   "suggests": "may see a plus sign and add, without looking at where the gap is",
+   "next": "lay out the first number, then add blocks one by one until the total is there; how many came?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "secret-box",
+   "can": "undo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": 4,
+      "o": 4,
+      "m": 12,
+      "res": "as many as at the start",
+      "fix": "nothing has to be done"
+     },
+     {
+      "i": 3,
+      "o": 3,
+      "m": 11,
+      "res": "as many as at the start",
+      "fix": "nothing has to be done"
+     },
+     {
+      "i": 4,
+      "o": 3,
+      "m": 12,
+      "res": "one more than at the start",
+      "fix": "take 1 out"
+     },
+     {
+      "i": 3,
+      "o": 4,
+      "m": 11,
+      "res": "one fewer than at the start",
+      "fix": "put 1 in"
+     },
+     {
+      "i": 5,
+      "o": 3,
+      "m": 13,
+      "res": "two more than at the start",
+      "fix": "take 2 out"
+     },
+     {
+      "i": 2,
+      "o": 4,
+      "m": 10,
+      "res": "two fewer than at the start",
+      "fix": "put 2 in"
+     }
+    ]
+   },
+   "materials": "{m} large blocks | a box with a lid | nothing to write with",
+   "setup": "put 8 blocks in the box while your child is not looking, shut the lid | keep {i} blocks outside | say: there are some blocks in here; I will not tell you how many",
+   "ask": "child puts {i} blocks in, counting them aloud | then child reaches in and takes {o} out, without counting the rest | ask: are there more in the box now than at the start, fewer, or just as many? how do you know? | then: what can we do to have as many as at the start? | answer: {res}; {fix} | at the end say: there were 8 at the start; do it, then count",
+   "watch": [
+    {
+     "see": "gets it right and speaks of both: what went in and what came out",
+     "means": "may know that taking away undoes putting in",
+     "next": "ask: would that still be so with a hundred blocks in the box?"
+    },
+    {
+     "see": "says: I cannot know, you did not tell me how many",
+     "means": "a sensible thought; may feel that a number is needed",
+     "next": "say: let us pretend there were 5; now pretend there were 6; what do you notice?"
+    },
+    {
+     "see": "speaks only of the blocks that went in, or only of those that came out",
+     "means": "may keep one of the two steps in mind",
+     "next": "lay the blocks that go in and the blocks that come out side by side, in pairs, outside the box"
+    },
+    {
+     "see": "wants to look in and count",
+     "means": "counting is a sure way",
+     "next": "a guess first, then open the box"
+    },
+    {
+     "see": "says the right word, but not why",
+     "means": "may know it, or may have guessed: there are only three answers",
+     "next": "play again with other numbers"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | no fingers under the lid"
+  },
+  {
+   "id": "the-paper-knows",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 6,
+      "b": 3,
+      "n": 9
+     },
+     {
+      "a": 7,
+      "b": 2,
+      "n": 9
+     },
+     {
+      "a": 5,
+      "b": 3,
+      "n": 8
+     },
+     {
+      "a": 6,
+      "b": 4,
+      "n": 10
+     },
+     {
+      "a": 4,
+      "b": 3,
+      "n": 7
+     },
+     {
+      "a": 5,
+      "b": 2,
+      "n": 7
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "{n} large blocks | a box and a towel to cover it | paper, crayon",
+   "setup": "child puts {a} blocks in the box, then {b} more, and counts them all | write: {a} + {b} = {n} | leave the paper where both can see it | cover the box",
+   "ask": "child takes {b} out from under the towel | ask: how many are still in the box? can the paper help you? | answer: {a}; look and count | put all of them back, cover the box | child takes {a} out | ask again | answer: {b}",
+   "watch": [
+    {
+     "see": "looks at the paper or says the adding sum, then answers",
+     "means": "may use what is known about adding to take away",
+     "next": "next time turn the paper over before asking"
+    },
+    {
+     "see": "counts back, or uses fingers, and gets there",
+     "means": "a right way too",
+     "next": "ask afterwards: where is your number on the paper?"
+    },
+    {
+     "see": "says the number that was just taken out",
+     "means": "may tell what can be seen",
+     "next": "point to the towel: and the ones still under here?"
+    },
+    {
+     "see": "says {n}",
+     "means": "may think of the full box",
+     "next": "hold up the ones that came out: these are not in there any more"
+    },
+    {
+     "see": "lifts the towel",
+     "means": "seeing is surer",
+     "next": "fine; next time a guess first"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | towel: nothing over a face | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "put-them-back-and-see",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 9,
+      "k": 3,
+      "says": 6,
+      "m": 9,
+      "big": 9,
+      "v": "so Toy is right"
+     },
+     {
+      "n": 10,
+      "k": 4,
+      "says": 7,
+      "m": 11,
+      "big": 11,
+      "v": "that is not 10, so Toy is wrong; 10 take away 4 is 6"
+     },
+     {
+      "n": 8,
+      "k": 5,
+      "says": 3,
+      "m": 8,
+      "big": 8,
+      "v": "so Toy is right"
+     },
+     {
+      "n": 9,
+      "k": 4,
+      "says": 6,
+      "m": 10,
+      "big": 10,
+      "v": "that is not 9, so Toy is wrong; 9 take away 4 is 5"
+     },
+     {
+      "n": 10,
+      "k": 3,
+      "says": 7,
+      "m": 10,
+      "big": 10,
+      "v": "so Toy is right"
+     },
+     {
+      "n": 8,
+      "k": 2,
+      "says": 5,
+      "m": 7,
+      "big": 8,
+      "v": "that is not 8, so Toy is wrong; 8 take away 2 is 6"
+     }
+    ]
+   },
+   "materials": "{big} large blocks | a soft toy",
+   "setup": "blocks in a pile | hold Toy",
+   "ask": "say: Toy says: {n} take away {k} is {says}. Toy wants to know if that is right | say: {says} should be left and {k} went away. Let us put them together again | child lays out {says} blocks, then {k} more | ask: how many should there be now, if Toy is right? how many are there? | answer: there should be {n}; {says} and {k} make {m}, {v}",
+   "watch": [
+    {
+     "see": "says there should be {n}, compares, and decides",
+     "means": "may see that putting back tests a take-away",
+     "next": "child gives Toy a new sum; test it in the same way"
+    },
+    {
+     "see": "works out {n} take away {k} alone, then says if Toy is right",
+     "means": "a right way too",
+     "next": "ask: and how could the blocks show it to Toy?"
+    },
+    {
+     "see": "counts the blocks but does not know what that says about Toy",
+     "means": "may not link the two sums yet",
+     "next": "say: at the start Toy had {n}; if everything comes back, how many must there be?"
+    },
+    {
+     "see": "says Toy is right, or wrong, before trying, cannot say why",
+     "means": "may guess, or trust or mistrust Toy",
+     "next": "ask: how can we find out?"
+    },
+    {
+     "see": "gets another number than {m}",
+     "means": "may have missed or doubled a block",
+     "next": "put them in a row and touch each one"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "sum-with-a-gap",
+   "can": "sums",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "add",
+     "take",
+     "missing"
+    ],
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "the four sentences of one family": "fact-families",
+  "taking away with groups up to ten, as a story": "separating-sets-pre-subtraction",
+  "the red and blue train": "in the lesson",
+  "4 and 4, 5 and 5 on the paper card": "both parts are the same number, so a mix-up would not show",
+  "screen game": "shows right or wrong sums, not whether a child used one sum to find another; the cards show that"
+ }
+}

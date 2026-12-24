@@ -1,0 +1,165 @@
+{
+ "title": "Pronouns",
+ "intro": "Your child is learning that a pronoun stands in for a person, a thing or a group of words, and that a reader must be able to tell whom or what it means.",
+ "errors": {
+  "takes-the-nearest-noun": {
+   "means": "Taking the noun that stands closest often works, but not here.",
+   "next": "Put that noun in place of the pronoun and read it again."
+  },
+  "takes-the-first-noun": {
+   "means": "Taking the first noun often works, but not here.",
+   "next": "Put that noun in place of the pronoun and read it again."
+  },
+  "they-must-be-many": {
+   "means": "Your child may think they can only mean two or more. They has done both jobs for hundreds of years.",
+   "next": "Say, \"Somebody left their hat.\" Ask, \"How many people?\""
+  },
+  "sure-where-it-is-open": {
+   "means": "Your child may be reading past the doubt.",
+   "next": "Put in the other one and ask, \"Does it fit too?\""
+  },
+  "doubts-where-it-is-clear": {
+   "means": "That is a careful thought, but here the rest of the sentence decides.",
+   "next": "Put each one in and read it. Ask, \"Which makes sense?\""
+  },
+  "leaves-one-out": {
+   "means": "Your child may be thinking of the name only.",
+   "next": "Ask, \"Who does I mean?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may see part of the clue only.",
+   "next": "Put the two words side by side and say how they differ."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know the word yet, or may be guessing.",
+   "next": "Talk about the right one and use it in a sentence."
+  }
+ },
+ "tasks": {
+  "who-or-what": {
+   "title": "Who or what?",
+   "about": "This checks whether your child can find what a pronoun stands for, or see that it is not clear."
+  },
+  "a-small-word-for-a-group": {
+   "title": "One small word",
+   "about": "This checks whether your child can find the pronoun that can replace a group of words."
+  },
+  "too-many-names": {
+   "title": "Too many names",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this or read it aloud: {line}",
+   "say": "Ask, \"What is wrong with it?\" Then say, \"Mend it, so it is easy to read and nobody has to wonder who is meant.\" One way, {ex}. Read both aloud and ask, \"Which would you rather hear?\"",
+   "watch": [
+    {
+     "see": "Mends it, and it stays clear.",
+     "means": "Your child may be keeping the reader in mind.",
+     "next": "Ask, \"Where did you keep the name, and why?\""
+    },
+    {
+     "see": "Changes every name into a pronoun.",
+     "means": "One sort of trouble became the other.",
+     "next": "Read it to somebody who does not know the story and ask who did what."
+    },
+    {
+     "see": "Leaves some names in.",
+     "means": "Names are fine, and a few make it clear.",
+     "next": "Ask, \"Which could go?\""
+    },
+    {
+     "see": "Asks who the people are.",
+     "means": "That is just the right question for the text full of pronouns.",
+     "next": "Say, \"Make somebody up.\""
+    },
+    {
+     "see": "Uses another pronoun than the example, such as they for Kwame.",
+     "means": "That is right too, since the text does not say which one Kwame uses.",
+     "next": "Ask, \"Is it still clear who is meant?\""
+    }
+   ]
+  },
+  "someone-you-do-not-know": {
+   "title": "Someone new",
+   "materials": "Paper and a pencil.",
+   "setup": "You will picture a person your child has not got to know.",
+   "say": "Say, \"Picture this: {scene}. Write two or three sentences about that person.\" For example: \"{ex}.\" Ask, \"How did you choose the small words for the person? What could you do if you were not sure?\" Three good ways: use the name, use they, or ask kindly which pronoun the person uses.",
+   "watch": [
+    {
+     "see": "Uses they or the name.",
+     "means": "Your child may know that one person can be they.",
+     "next": "Ask, \"What if you learn later which pronoun they use?\""
+    },
+    {
+     "see": "Uses he or she straight away.",
+     "means": "That is a guess from a name, a job or a picture, and guesses can be wrong.",
+     "next": "Ask, \"How do you know? What could you write until you know?\""
+    },
+    {
+     "see": "Says they is only for many.",
+     "means": "Your child was taught so, as many were. Dictionaries and style guides list both.",
+     "next": "Say, \"Somebody forgot their hat.\""
+    },
+    {
+     "see": "Says it is odd to say they for a person.",
+     "means": "New habits take practice.",
+     "next": "Practice with the made-up person. The person decides, and we go along."
+    }
+   ]
+  },
+  "follow-it-back": {
+   "title": "Follow the arrows",
+   "materials": "Paper and pencils in two colors.",
+   "setup": "Write this: {line}",
+   "say": "Say, \"Put a ring around each pronoun and draw an arrow to what it stands for.\" The answer: {ans}. Then do the same with five lines of a story book. Ask, \"Was there one with nowhere to go?\"",
+   "watch": [
+    {
+     "see": "Finds one that comes before its name, or stands for nothing.",
+     "means": "Your child may be looking at the meaning, not only backward.",
+     "next": "Find another in a book."
+    },
+    {
+     "see": "Draws every arrow to the nearest noun.",
+     "means": "That works often.",
+     "next": "Put the noun in and read it aloud."
+    },
+    {
+     "see": "Passes over my, his or their.",
+     "means": "Books differ on what to call them. They stand for somebody too.",
+     "next": "Ask, \"Whose?\""
+    },
+    {
+     "see": "Says I has no name.",
+     "means": "That is right: I is the one who speaks.",
+     "next": "Ask, \"How can we find out who that is?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who.cat": "What ran? Tap one. Then tap the check mark.",
+  "who.cat.why": "A lamp has no paw.",
+  "who.umbrella": "Who are they? Tap one. Then tap the check mark.",
+  "who.umbrella.why": "Someone is one person. Their is right when you do not know who it is.",
+  "who.alex": "Who took a nap? Tap one. Then tap the check mark.",
+  "who.alex.why": "They is the pronoun Alex chose, so it stands for one person here.",
+  "who.boxes": "What was too big? Tap one. Then tap the check mark.",
+  "who.boxes.why": "They were goes with the boxes. One shelf would be it was.",
+  "who.shelf": "What was too small? Tap one. Then tap the check mark.",
+  "who.shelf.why": "It was goes with one thing: the shelf. Boxes would be they were.",
+  "who.cup": "What broke? Tap one. Then tap the check mark.",
+  "who.cup.why": "Both can break. A clear sentence names it: and the plate broke.",
+  "who.won": "Who won? Tap one. Then tap the check mark.",
+  "who.won.why": "Ben may bring good news about himself or about Omar.",
+  "who.keybag": "What did Lena lose? Tap one. Then tap the check mark.",
+  "who.keybag.why": "It fits the ring and the bag. A clear sentence names one.",
+  "who.rosa": "Who heard the news? Tap one. Then tap the check mark.",
+  "who.rosa.why": "They stands for the twins, who told. Her stands for Aunt Rosa.",
+  "who.bread": "Who burned the bread? Tap one. Then tap the check mark.",
+  "who.bread.why": "We stands for the one who speaks and somebody else.",
+  "who.ball": "What went flat? Tap one. Then tap the check mark.",
+  "who.ball.why": "A ball goes flat when the air leaves it.",
+  "who.puppy": "Who or what was out of breath? Tap one. Then tap the check mark.",
+  "who.puppy.why": "Only the puppy breathes.",
+  "swap": "Which small word can stand in for the words in capitals, in school writing? Tap one. Then tap the check mark.",
+  "swap.why": "Put the small word in and read the sentence. It must mean the same ones and fit its place."
+ }
+}

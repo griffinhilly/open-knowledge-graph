@@ -1,0 +1,202 @@
+{
+ "title": "Equal groups",
+ "intro": "Your child is learning that equal groups have the same number in each, whatever their size, kind, color, spacing or container. Two numbers tell the story, how many groups and how many in each, so one group tells you about all of them.",
+ "errors": {
+  "nearly-equal": {
+   "means": "Your child may look without counting every plate.",
+   "next": "Count each plate aloud and say its number. Ask, \"Are all the numbers the same?\""
+  },
+  "any-groups": {
+   "means": "Your child may have compared only two of the plates, may take equal to mean things in groups, or may be guessing.",
+   "next": "Count all three plates aloud. Then use two plates only. Give each the same number, add one to a plate and ask, \"What changed?\""
+  }
+ },
+ "tasks": {
+  "boss-of-the-bowls": {
+   "title": "Boss of the bowls",
+   "materials": "16 {things} and 4 bowls.",
+   "setup": "Start with the bowls empty and the {things} in a pile. Your child is the boss and only talks.",
+   "say": "\"Tell me how many bowls: two, three or four. How many {things} in each? Two, three or four. Every bowl gets the same.\" Say both numbers back and fill the bowls, putting one too few in the last bowl without a word. Wait to see whether the boss notices. Only then ask, \"Is that what you ordered? Show me.\"",
+   "watch": [
+    {
+     "see": "Checks each bowl and mends the short one.",
+     "means": "Your child may use the same number for every group.",
+     "next": "Ask, \"How many {things} are there altogether?\""
+    },
+    {
+     "see": "Counts the bowls and not what is in them.",
+     "means": "Your child may be thinking of one of the two numbers.",
+     "next": "Ask, \"What did you order for each bowl?\""
+    },
+    {
+     "see": "Gives a different number for each bowl.",
+     "means": "It is a real order, though the groups are not equal yet.",
+     "next": "Fill it as told, then ask for one number for all the bowls."
+    },
+    {
+     "see": "Does not notice the short bowl.",
+     "means": "Your child may trust you, or be watching the filling.",
+     "next": "Tip out the last bowl and one other, and lay the {things} side by side."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "which-group-has-to-change": {
+   "title": "Which group changes?",
+   "materials": "{all}, and two spares of each kind.",
+   "setup": "Set out three groups, in any order: {g1}; {g2}; {g3}.",
+   "say": "\"Two groups have the same number. One does not. Which one would you change? What would you do?\" The answer: {ans}. Changing the other two to match it is right too.",
+   "watch": [
+    {
+     "see": "Counts or matches, then changes the number.",
+     "means": "Your child may go by how many, whatever the look.",
+     "next": "Cover one group and have your child make a new one to match the others."
+    },
+    {
+     "see": "Wants to change {lure}.",
+     "means": "Your child may be looking at {why}.",
+     "next": "Say, \"Only how many counts,\" then touch and count each group."
+    },
+    {
+     "see": "Changes things until all three look alike.",
+     "means": "Your child is being careful and has another meaning of the same.",
+     "next": "Ask, \"How many are in each now?\""
+    },
+    {
+     "see": "Points without counting.",
+     "means": "Your child may see small numbers at a glance, or be guessing.",
+     "next": "Ask, \"How do you know?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "move-until-equal": {
+   "title": "Make them equal",
+   "materials": "{t} {things} and {g} plates that do not break.",
+   "setup": "Put these numbers on the plates: {start}.",
+   "say": "\"Make them equal groups. Move {things} from plate to plate. No new ones, and none go away.\" Then ask, \"How many on each? How do you know they are equal?\" The answer is {each} on each plate: {how}.",
+   "watch": [
+    {
+     "see": "Moves from the fullest plate to the emptiest.",
+     "means": "Your child may be planning ahead.",
+     "next": "Ask, \"Were there more before, after, or the same?\""
+    },
+    {
+     "see": "Tips them all out and deals them around.",
+     "means": "It is a way that works every time.",
+     "next": "Ask, \"Move just one at a time. Which plate gives first?\""
+    },
+    {
+     "see": "Stops when the plates look about the same.",
+     "means": "Your child may be judging by eye.",
+     "next": "Lay each group in a row, side by side."
+    },
+    {
+     "see": "Takes some {things} away to make it work.",
+     "means": "That makes them equal too, though without all of them.",
+     "next": "Say, \"All of them want a place.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "equal-groups-hunt": {
+   "title": "Hunt for equal groups",
+   "materials": "Nothing.",
+   "setup": "Look {place}, the two of you. Show one example: two hands with five fingers on each, or another matching pair of your own.",
+   "say": "\"Find things that come in equal groups.\" For each one ask, \"How many groups? How many in each?\" Many answers are right: chairs with the same number of legs, shirts with the same number of sleeves, shoes in pairs.",
+   "watch": [
+    {
+     "see": "Tells both numbers.",
+     "means": "Your child may see the groups and what is in them.",
+     "next": "Ask, \"How many altogether?\" Count and see."
+    },
+    {
+     "see": "Tells only the total.",
+     "means": "Your child may see one big group.",
+     "next": "Cover all but one group with a hand and ask, \"How many here?\""
+    },
+    {
+     "see": "Finds one group.",
+     "means": "It is a start. Equal needs at least two.",
+     "next": "Ask, \"Is there another with just as many?\""
+    },
+    {
+     "see": "Finds groups that are not equal.",
+     "means": "It is useful to have one of these.",
+     "next": "Ask, \"What would have to change?\""
+    }
+   ],
+   "safety": "No climbing on furniture.",
+   "values": {
+    "at home, standing in one room": "around one room at home while standing"
+   }
+  },
+  "open-only-one": {
+   "title": "Open just one",
+   "materials": "{all} {things}, {g} bowls and {g} cloths.",
+   "setup": "Before your child looks, put {n} {things} in each of the {g} bowls and cover each with a cloth. Leave the spare ones in a pile, not counted aloud.",
+   "say": "\"Every bowl holds the same number.\" Your child lifts one cloth and finds {n}. Ask, \"How many {things} in all the bowls?\" Your child may use the pile, fingers or a drawing. Then open them all and count. The answer is {t}: {count}.",
+   "watch": [
+    {
+     "see": "Says {t} and tells how.",
+     "means": "Your child may use one group to stand for every group.",
+     "next": "Ask, \"Would it work if the bowls were not equal?\""
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may count only what can be seen.",
+     "next": "Point to a closed bowl and ask, \"How many in this one? How do you know?\""
+    },
+    {
+     "see": "Says {g}.",
+     "means": "Your child may count the bowls.",
+     "next": "Ask, \"Does a bowl hold just one?\""
+    },
+    {
+     "see": "Says {sum}.",
+     "means": "Your child may have added the two numbers.",
+     "next": "Draw {g} circles and put {n} dots in each."
+    },
+    {
+     "see": "Lifts the next cloth.",
+     "means": "Your child wants to be sure.",
+     "next": "Say, \"Guess first, then look.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Keep cloths off faces."
+  },
+  "turn-the-numbers-round": {
+   "title": "Swap the numbers",
+   "materials": "Two sheets of paper and a crayon.",
+   "setup": "Put the sheets side by side.",
+   "say": "On one sheet: \"Draw {g} big circles with {n} dots in each.\" On the other: \"Now {n} big circles with {g} dots in each.\" Before counting, ask, \"Which sheet has more dots? Or the same?\" Count. Then ask, \"What is different?\" The answer: {t} dots on both, and the two numbers have changed places.",
+   "watch": [
+    {
+     "see": "Expects the same, or finds it out and wonders.",
+     "means": "Your child may begin to see how the two numbers work together.",
+     "next": "Try it with two other numbers."
+    },
+    {
+     "see": "Expects more where there are more circles.",
+     "means": "Your child may go by the number of groups.",
+     "next": "Count the dots and write the total on each sheet."
+    },
+    {
+     "see": "Expects more where the circles are fuller.",
+     "means": "Your child may go by the number in each.",
+     "next": "Count the dots and write the total on each sheet."
+    },
+    {
+     "see": "Mixes up circles and dots.",
+     "means": "Two numbers are a lot to hold.",
+     "next": "Draw the circles yourself and let your child put in the dots."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "which-tray-is-equal": {
+   "title": "Which tray is equal?",
+   "about": "This checks whether your child can find the tray where every plate has the same number, even when the dots are turned another way on some plates."
+  }
+ }
+}

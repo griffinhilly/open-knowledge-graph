@@ -1,0 +1,152 @@
+{
+ "title": "Skip counting and times tables",
+ "intro": "Your child is learning that a count by 6s that starts at 6 lists the answers for 6, so the seventh number is 7 sixes. Any number can be counted in skips.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones.",
+   "next": "Ask, \"How much is it from each number to the next?\" Then add that again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the size of the jump and stopped there.",
+   "next": "Say, \"That is the jump. Now use it once.\""
+  },
+  "uses-one-row-only": {
+   "means": "Your child may be checking a rule on one row only.",
+   "next": "Try the rule on every row."
+  },
+  "runs-it-the-wrong-way": {
+   "means": "Your child may find the rule, then lose which side is missing.",
+   "next": "Ask, \"Is the gap before the machine or after it?\""
+  },
+  "looks-down-the-column": {
+   "means": "Your child may be looking down one column, not across.",
+   "next": "Cover all rows but one and ask, \"What happened from left to right?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in counting.",
+   "next": "Work it out a second way and compare."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may have slipped in a long count.",
+   "next": "Count aloud together by that number, until you reach it or pass it."
+  },
+  "goes-by-the-last-digit": {
+   "means": "Your child may be carrying over what works for 5s and 10s, so 13 looks right for 3s.",
+   "next": "Count aloud by that number and listen: 3, 6, 9, 12, 15."
+  }
+ },
+ "tasks": {
+  "steps-of-three-to-nine": {
+   "title": "Steps of 3 to 9",
+   "about": "This checks whether your child can find the missing number in a count by 3s to 9s."
+  },
+  "place-in-the-count": {
+   "title": "Place in the count",
+   "about": "This checks whether your child can link the place in a count with the number there."
+  },
+  "will-it-land-there": {
+   "title": "Will it land there?",
+   "about": "This checks whether your child can tell if a count will reach a number."
+  },
+  "one-skip-too-many": {
+   "title": "One skip too many?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {k} skips of {s}. Under it write: {said}.",
+   "say": "\"Someone counted this to find {k} × {s} and took the last number.\" Ask, \"Is it the right one? How can you check without counting all over? How do people get one too many?\" Answer: {a}. A common way to get one too many is to say the first number, then go on {k} more times.",
+   "watch": [
+    {
+     "see": "Counts how many numbers are in the row.",
+     "means": "Your child may link the place in the row with the number of groups.",
+     "next": "Ask, \"What would the next one tell?\""
+    },
+    {
+     "see": "Only checks that each step is right.",
+     "means": "Each step can be right and the number of skips still wrong.",
+     "next": "Ask, \"How many skips were there?\""
+    },
+    {
+     "see": "Knows {n} by heart and compares.",
+     "means": "That is a good check.",
+     "next": "Ask, \"What did the other person do? How would you explain it?\""
+    },
+    {
+     "see": "Reads {k} × {s} as {s} skips of {k}.",
+     "means": "That is fine. The total is the same, and the row looks different.",
+     "next": "Ask, \"What would that count look like?\""
+    }
+   ],
+   "values": {
+    "one too many: that is eight numbers; 7 sixes are 42": "it is one too many. That is eight numbers, and 7 sixes are 42",
+    "right: six numbers, 24": "it is right: six numbers, 24",
+    "one too few: that is four numbers; 5 sevens are 35": "it is one too few. That is four numbers, and 5 sevens are 35",
+    "one too many: that is nine numbers; 8 threes are 24": "it is one too many. That is nine numbers, and 8 threes are 24",
+    "right: six numbers, 54": "it is right: six numbers, 54"
+   }
+  },
+  "stripes-on-the-chart": {
+   "title": "Stripes on the chart",
+   "materials": "A hundreds chart, 1 to 100 in rows of ten, drawn by hand or printed, and a crayon.",
+   "setup": "Your child colors the count by {s}, starting at {s}, up to 40, then stops.",
+   "say": "Ask, \"What will it look like further down? Show it with a finger.\" Then your child colors on to 100 and compares. Ask, \"Why does it look like that?\" Answer: {a}. The reason: {why}.",
+   "watch": [
+    {
+     "see": "Says where it goes next and why.",
+     "means": "Your child may be using the ten in each row.",
+     "next": "Ask, \"How would it look with rows of nine?\""
+    },
+    {
+     "see": "Sees the pattern but has no reason.",
+     "means": "Your child may need to look at one step.",
+     "next": "Ask, \"How much more is the number {st}? How many skips is that?\""
+    },
+    {
+     "see": "Misses a number, so the pattern breaks.",
+     "means": "The picture shows the slip.",
+     "next": "Ask, \"Does this one fit?\" Then count there again."
+    },
+    {
+     "see": "Goes on coloring by the look and does not count.",
+     "means": "A pattern can help and can fool.",
+     "next": "Check two of them by counting."
+    }
+   ],
+   "safety": "Crayon bits are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "slanted lines: a row down and one place back each time; each row starts one place earlier, or two later": "slanted lines, a row down and one place back each time; each row starts one place earlier, or two later",
+    "one slanted line: a row down and one place back each time, 9 to 81; then 90 at the end of the same row, and 99": "one slanted line, a row down and one place back each time from 9 to 81; then 90 at the end of the same row, and 99",
+    "one slanted line: a row down and one place on each time, 11 to 99": "one slanted line, a row down and one place on each time, from 11 to 99"
+   }
+  }
+ },
+ "lines": {
+  "land": "Count from 0 by the first number. Will you land on the other number? Tap one. Then tap the check mark.",
+  "land.by3to18": "6 skips of 3 make 18, so the count lands there.",
+  "land.by3to33": "11 skips of 3 make 33, so the count lands there.",
+  "land.by4to40": "10 skips of 4 make 40, so the count lands there.",
+  "land.by4to16": "4 skips of 4 make 16, so the count lands there.",
+  "land.by6to30": "5 skips of 6 make 30, so the count lands there.",
+  "land.by6to36": "6 skips of 6 make 36, so the count lands there.",
+  "land.by7to35": "5 skips of 7 make 35, so the count lands there.",
+  "land.by7to49": "7 skips of 7 make 49, so the count lands there.",
+  "land.by8to16": "2 skips of 8 make 16, so the count lands there.",
+  "land.by8to56": "7 skips of 8 make 56, so the count lands there.",
+  "land.by9to63": "7 skips of 9 make 63, so the count lands there.",
+  "land.by9to18": "2 skips of 9 make 18, so the count lands there.",
+  "land.by3to13": "4 skips of 3 make 12. 5 skips make 15. The count jumps over 13.",
+  "land.by3to20": "6 skips of 3 make 18. 7 skips make 21. The count jumps over 20.",
+  "land.by4to14": "3 skips of 4 make 12. 4 skips make 16. The count jumps over 14.",
+  "land.by4to30": "7 skips of 4 make 28. 8 skips make 32. The count jumps over 30.",
+  "land.by6to16": "2 skips of 6 make 12. 3 skips make 18. The count jumps over 16.",
+  "land.by6to33": "5 skips of 6 make 30. 6 skips make 36. The count jumps over 33.",
+  "land.by7to27": "3 skips of 7 make 21. 4 skips make 28. The count jumps over 27.",
+  "land.by7to40": "5 skips of 7 make 35. 6 skips make 42. The count jumps over 40.",
+  "land.by8to18": "2 skips of 8 make 16. 3 skips make 24. The count jumps over 18.",
+  "land.by8to50": "6 skips of 8 make 48. 7 skips make 56. The count jumps over 50.",
+  "land.by9to19": "2 skips of 9 make 18. 3 skips make 27. The count jumps over 19.",
+  "land.by9to56": "6 skips of 9 make 54. 7 skips make 63. The count jumps over 56."
+ }
+}

@@ -1,0 +1,516 @@
+{
+ "topic": "steady-beat",
+ "understand": {
+  "what": "the beat is the even pulse you can walk or tap to; it goes on in silence and under long notes",
+  "not": "beat is not the rhythm of the words: that follows long and short",
+  "change": "the beat can be quick or slow; on purpose it can speed up, slow down or stop, and then all go along",
+  "free": "much music has a beat; some music has none that you could tap",
+  "together": "steady and together are two things; staying together needs listening",
+  "practice": "keeping it alone is harder than going along; it grows with practice"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells tapping the beat from tapping the words"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "works out what the beat does in rests, long notes and quick notes"
+  },
+  "alone": {
+   "claim": "produce",
+   "does": "keeps the beat going while the music is silent"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "keeps the beat with the feet and claps the words"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "hears what is wrong with a beat and shows it right"
+  }
+ },
+ "errors": {
+  "claps-the-words": {
+   "looks": "takes the rhythm of the words for the beat",
+   "suggests": "the words are what one hears first",
+   "next": "walk while you sing: the feet show the beat"
+  },
+  "beat-stops-in-silence": {
+   "looks": "lets the beat stop when the sound stops",
+   "suggests": "goes by what can be heard",
+   "next": "count the silent beats in a whisper"
+  },
+  "quick-notes-quick-beat": {
+   "looks": "thinks quick notes make the beat quicker",
+   "suggests": "many notes feel fast",
+   "next": "tap slowly and say: wa-ter-mel-on on one tap"
+  },
+  "steady-means-never-changes": {
+   "looks": "thinks that the beat can never change, or that all music has one",
+   "suggests": "steady is often explained like that",
+   "next": "listen to a song that slows down at the end"
+  },
+  "steady-is-together": {
+   "looks": "mixes steady with together",
+   "suggests": "both sound right when it works",
+   "next": "tap two different speeds, each one even"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "beat-or-words",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "tap",
+    "groups": {
+     "b": "the beat",
+     "w": "the rhythm of the words"
+    },
+    "items": [
+     {
+      "t": "Her foot goes down evenly through the whole song.",
+      "g": "b",
+      "e": {
+       "w": "claps-the-words"
+      }
+     },
+     {
+      "t": "He marches left, right, left, right.",
+      "g": "b",
+      "e": {
+       "w": "claps-the-words"
+      }
+     },
+     {
+      "t": "The claps go on while the singer takes a breath.",
+      "g": "b",
+      "e": {
+       "w": "beat-stops-in-silence"
+      }
+     },
+     {
+      "t": "The singer holds one long word, and the hand taps four times.",
+      "g": "b",
+      "e": {
+       "w": "beat-stops-in-silence"
+      }
+     },
+     {
+      "t": "Two quick words fall on one tap.",
+      "g": "b",
+      "e": {
+       "w": "quick-notes-quick-beat"
+      }
+     },
+     {
+      "t": "Grandpa nods evenly, also between the verses.",
+      "g": "b",
+      "e": {
+       "w": "beat-stops-in-silence"
+      }
+     },
+     {
+      "t": "Her claps are like a clock under the tune.",
+      "g": "b",
+      "e": {
+       "w": "claps-the-words"
+      }
+     },
+     {
+      "t": "They sway from side to side, always at the same speed.",
+      "g": "b",
+      "e": {
+       "w": "claps-the-words"
+      }
+     },
+     {
+      "t": "The singer hurries over ten short words, and the claps stay as they were.",
+      "g": "b",
+      "e": {
+       "w": "quick-notes-quick-beat"
+      }
+     },
+     {
+      "t": "These claps fit any song that goes at this speed.",
+      "g": "b",
+      "e": {
+       "w": "claps-the-words"
+      }
+     },
+     {
+      "t": "Her foot taps once for each part of each word.",
+      "g": "w",
+      "e": {
+       "b": "claps-the-words"
+      }
+     },
+     {
+      "t": "His steps come closer together where the words come quickly.",
+      "g": "w",
+      "e": {
+       "b": "claps-the-words"
+      }
+     },
+     {
+      "t": "Her taps stop each time the singing stops.",
+      "g": "w",
+      "e": {
+       "b": "beat-stops-in-silence"
+      }
+     },
+     {
+      "t": "You can guess the song from the taps alone.",
+      "g": "w",
+      "e": {
+       "b": "claps-the-words"
+      }
+     },
+     {
+      "t": "He holds still as long as the last word is held.",
+      "g": "w",
+      "e": {
+       "b": "beat-stops-in-silence"
+      }
+     },
+     {
+      "t": "For “strawberry jam” he claps four times.",
+      "g": "w",
+      "e": {
+       "b": "claps-the-words"
+      }
+     },
+     {
+      "t": "The taps go: long, short, short, long.",
+      "g": "w",
+      "e": {
+       "b": "claps-the-words"
+      }
+     },
+     {
+      "t": "A new verse with other words gets other taps.",
+      "g": "w",
+      "e": {
+       "b": "claps-the-words"
+      }
+     },
+     {
+      "t": "She claps “hot cross buns” with three claps and then waits.",
+      "g": "w",
+      "e": {
+       "b": "beat-stops-in-silence"
+      }
+     },
+     {
+      "t": "Two verses, and in each the claps bunch up in another place.",
+      "g": "w",
+      "e": {
+       "b": "claps-the-words"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-beat-do",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "beat",
+    "items": [
+     {
+      "id": "rest",
+      "show": "A song goes: clap, clap, silence, clap. Each has the same length.",
+      "a": "four",
+      "no": {
+       "three": "beat-stops-in-silence",
+       "one": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "long",
+      "show": "The singer holds one note for four beats.",
+      "a": "four times",
+      "no": {
+       "once": "beat-stops-in-silence",
+       "not at all": "beat-stops-in-silence"
+      }
+     },
+     {
+      "id": "melon",
+      "show": "Tap slowly. Say “watermelon” so that the whole word fits on one tap.",
+      "a": "It stayed the same.",
+      "no": {
+       "It went four times as fast.": "quick-notes-quick-beat",
+       "It stopped for the word.": "beat-stops-in-silence"
+      }
+     },
+     {
+      "id": "quick",
+      "show": "In the middle of the song the flute plays many quick notes. The drum goes on as before.",
+      "a": "stayed as it was",
+      "no": {
+       "got quicker with the flute": "quick-notes-quick-beat",
+       "moved from drum to flute": "claps-the-words"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "At the end of a march the leader makes the steps slower and slower. The band goes along.",
+      "a": "The beat slows down on purpose.",
+      "no": {
+       "They lost the beat, all of them.": "steady-means-never-changes",
+       "A beat can never slow down.": "steady-means-never-changes"
+      }
+     },
+     {
+      "id": "free",
+      "show": "A singer stays on each word as long as she likes. Nobody could march to it.",
+      "a": "Some music has no even beat.",
+      "no": {
+       "She does not know how to sing.": "steady-means-never-changes",
+       "Each word is one beat.": "claps-the-words"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ben and Lea both tap evenly. Ben taps faster than Lea.",
+      "a": "Each is steady, but not together.",
+      "no": {
+       "Only Lea is steady.": "steady-is-together",
+       "They keep one beat.": "steady-is-together"
+      }
+     },
+     {
+      "id": "drift",
+      "show": "Mia claps well along with a song. When the music is off, her claps slowly get faster.",
+      "a": "going on alone for a few beats at a time",
+      "no": {
+       "clapping louder": "does-not-know-it-yet",
+       "always having the music on": "steady-means-never-changes"
+      }
+     },
+     {
+      "id": "verse",
+      "show": "Verse one has few words, verse two has many. The song keeps its speed.",
+      "a": "the beat",
+      "no": {
+       "the claps for the words": "claps-the-words",
+       "the number of notes": "quick-notes-quick-beat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-music-disappears",
+   "can": "alone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "move": [
+      "tap your knees",
+      "walk on the spot",
+      "sway from side to side"
+     ],
+     "long": [
+      "about four beats",
+      "about eight beats",
+      "one line of the song"
+     ]
+    }
+   },
+   "materials": "a song with a clear beat, on a phone or radio with a volume button",
+   "setup": "both {move} to the beat until it feels easy",
+   "ask": "an adult turns the sound right down for {long}, then up again | go on moving in the silence | when the music is back: are you still with it? | three tries, then swap: child works the volume | close counts",
+   "watch": [
+    {
+     "see": "still with it, or nearly",
+     "means": "carries the beat inside",
+     "next": "make the silence longer"
+    },
+    {
+     "see": "ahead of the music",
+     "means": "most people hurry when alone",
+     "next": "whisper the numbers one to four in the silence"
+    },
+    {
+     "see": "stops when the sound stops",
+     "means": "may need the sound to lean on",
+     "next": "leave the sound on very softly"
+    },
+    {
+     "see": "was never with it",
+     "means": "the beat may be hard to find in this song",
+     "next": "sit beside each other and tap child’s own speed, or take a song with drums"
+    }
+   ],
+   "safety": "turn the sound down, never suddenly up; volume you can talk over | clear floor, no socks on a slippery floor"
+  },
+  {
+   "id": "feet-and-hands",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Twinkle, twinkle, little star",
+      "feet": "TWIN-kle, TWIN-kle, LIT-tle, STAR: four steps",
+      "claps": "seven"
+     },
+     {
+      "line": "Row, row, row your boat",
+      "feet": "ROW, ROW, ROW your, BOAT: four steps",
+      "claps": "five"
+     },
+     {
+      "line": "Mary had a little lamb",
+      "feet": "MA-ry, HAD a, LIT-tle, LAMB: four steps",
+      "claps": "seven"
+     },
+     {
+      "line": "Hot cross buns",
+      "feet": "HOT, CROSS, BUNS, and one more step in silence: four steps",
+      "claps": "three"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit or stand side by side | the line: {line}",
+   "ask": "say it together in a slow, even way | feet step on these parts: {feet} | then feet stop, and hands clap every part of every word: {claps} claps | now feet and hands together, slowly | if it is hard: one of you does the feet, the other the hands, then swap | ask: which one goes evenly? which one tells the song?",
+   "watch": [
+    {
+     "see": "does both",
+     "means": "keeps two layers apart",
+     "next": "do it faster, or whisper the words"
+    },
+    {
+     "see": "feet start to follow the hands",
+     "means": "very common, also with grown-ups",
+     "next": "one job each, then swap"
+    },
+    {
+     "see": "claps only on the steps",
+     "means": "has the beat, not yet the words",
+     "next": "say the line and clap each part of a word"
+    }
+   ],
+   "safety": "step softly; clear floor, shoes or bare feet, not socks"
+  },
+  {
+   "id": "beat-doctor",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "flaw": "start slowly and get a little faster all the time",
+      "name": "it speeds up"
+     },
+     {
+      "flaw": "tap evenly at first, then get slower and slower",
+      "name": "it slows down"
+     },
+     {
+      "flaw": "stop now and then for as long as you like",
+      "name": "it stops and starts"
+     },
+     {
+      "flaw": "tap one long and one short gap in turn, like limping",
+      "name": "it limps; the gaps are not equal"
+     }
+    ]
+   },
+   "materials": "a pot turned upside down on a towel, or a table | a wooden spoon or a flat hand",
+   "setup": "an adult practices it first, out of hearing",
+   "ask": "say: I tap for a march; what is wrong with it? | tap about sixteen beats: {flaw} | child says what is wrong and taps it as it should be | answer: {name} | then once with nothing wrong | then child plays the patient and you are the doctor",
+   "watch": [
+    {
+     "see": "names it and shows it right",
+     "means": "hears and does it",
+     "next": "make the flaw smaller"
+    },
+    {
+     "see": "hears that something is off, not what",
+     "means": "ear is ahead of the words",
+     "next": "walk to it: where do your feet stumble?"
+    },
+    {
+     "see": "hears it, but taps the same flaw",
+     "means": "ear and hand are two skills",
+     "next": "tap together at child’s own speed"
+    },
+    {
+     "see": "finds a flaw in the good one",
+     "means": "no hand is a machine; may be right",
+     "next": "say: show me where"
+    }
+   ],
+   "safety": "tap softly, not close to an ear"
+  }
+ ],
+ "left_out": {
+  "a mark for tapping on the screen": "a tablet reacts late, and many children keep time better with a person",
+  "echo a clapped pattern": "rhythm-with-body has it",
+  "rocking together": "moving-to-music has it",
+  "strong and weak beats": "later topic on meter"
+ },
+ "sources": [
+  "https://www.thenational.academy/teachers/programmes/music-primary-ks1/units/start-with-singing-changing-tempo-and-dynamics-in-our-songs/lessons/learning-about-rhythm",
+  "https://pressbooks.pub/vasil/chapter/chapter-4-how-do-children-learn-music/ (summary only)",
+  "practice/research/science-art-music.md section 4.3"
+ ],
+ "lines": {
+  "tap": "what is this person tapping, clapping or stepping?",
+  "tap.b": "it comes evenly, whatever the voice does",
+  "tap.w": "it follows the words, sometimes close together and sometimes far apart",
+  "beat.rest": "how many beats is that?",
+  "beat.rest.why": "the silent beat counts too",
+  "beat.long": "how many times does your foot tap in that time?",
+  "beat.long.why": "the note is one, the beat goes on under it",
+  "beat.melon": "what happened to the beat?",
+  "beat.melon.why": "four quick parts of a word can fit on one beat",
+  "beat.quick": "what did the beat do?",
+  "beat.quick.why": "more notes to a beat do not make the beat quicker",
+  "beat.slow": "what is true?",
+  "beat.slow.why": "a leader may change the speed; the skill is to do it together",
+  "beat.free": "what is true?",
+  "beat.free.why": "much music has a beat you can tap, but not all",
+  "beat.two": "what is true?",
+  "beat.two.why": "steady means even; together means at the same time",
+  "beat.drift": "what would help her most?",
+  "beat.drift.why": "keeping it alone is a skill of its own; short bits are the way to it",
+  "beat.verse": "what is the same in both?",
+  "beat.verse.why": "the words change, the pulse does not"
+ }
+}

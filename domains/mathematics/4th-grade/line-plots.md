@@ -20,17 +20,29 @@ status: validated
 A line plot (also called a dot plot) displays data along a number line, with an X or dot above each value for each occurrence. In fourth grade, line plots frequently use fractional measurements (lengths measured to the nearest 1/4 or 1/2 inch), connecting data analysis to fraction understanding. Students learn to create line plots from raw data, read information from existing plots, and answer questions about the data: "What is the most common measurement?" "How many items are longer than 3/4 inch?" "What is the difference between the longest and shortest?"
 
 ## How It's Best Learned
-Collect real measurement data: measure objects to the nearest 1/4 inch and record on a class line plot. Start by interpreting pre-made plots before creating their own. Practice answering "how many more" and "how many in all" questions. Use line plots to motivate adding and subtracting fractions in context.
+1. Tear ten strips of paper, each as close to 4 inches long as your eye can judge, with no ruler.
+2. Now measure each one to the nearest quarter inch and write the ten lengths down.
+3. Draw a number line from a bit below your shortest strip to a bit above your longest. Make a mark at every quarter inch, all the same distance apart, also where you have nothing.
+4. Put one X above its length for each strip. Equal lengths go one on top of another. Make all the X the same size.
+5. Count the X. There must be ten.
+6. Read the plot. Along the line is how long, and up the stack is how many.
+7. Ask yourself: Which length comes most often? How many are longer than 4 inches? How far is it from the shortest to the longest?
+8. Say what you see. Do the X crowd together? Is one alone? Are your strips too long or too short?
+
+If you are stuck, lay the real strips above their places on the line, then swap each for an X.
 
 ## Common Misconceptions
-- Not spacing the number line evenly.
-- Missing data points when reading crowded line plots.
-- Confusing line plots with line graphs (which show change over time).
+- You mark only the lengths that came up. Then 2 1/4 and 2 3/4 stand side by side as if nothing lay between. Keep the empty 2 1/2.
+- You put one X for a length that comes three times. Every thing gets its own X, so count the X at the end.
+- You mix up how long and how many. If the highest stack is above 4 1/4 and has 3 X, the most common length is 4 1/4, not 3.
+- You count those at the limit. Longer than 4 does not include 4.
+- You join the stacks with a line. A line belongs to a line graph, which shows one thing changing over time. A line plot shows many things, each measured once.
+- You put names on a line plot. Names of groups, such as favorite fruits, belong in a bar graph. Measured numbers go on a line plot.
 
 ## Questions
 
 ```yaml
-- question: "A class measures pencil lengths to the nearest 1/4 inch and gets these values: 5, 5 1/4, 5 1/4, 5 1/2, 5 3/4, 6. On a line plot, how many X's are stacked above 5 1/4?"
+- question: "Six pencils measure 5, 5 1/4, 5 1/4, 5 1/2, 5 3/4 and 6 inches. How many X stand above 5 1/4 on a line plot?"
   type: multiple-choice
   options:
     - "1"
@@ -38,40 +50,48 @@ Collect real measurement data: measure objects to the nearest 1/4 inch and recor
     - "3"
     - "4"
   answer: 1
-  explanation: "On a line plot, you place one X above a value for each time that value appears in the data. The value 5 1/4 appears exactly twice in the data set, so 2 X's are stacked above that position. Taller stacks show more frequent values — that visual feature lets you identify the mode at a glance."
+  explanation: "Each pencil gets its own X. Two pencils are 5 1/4 inches long, so two X stand there."
 
-- question: "A student records daily temperatures for one week (Monday through Sunday), plots one dot for each day, then connects all the dots with a line. What type of display has this student accidentally created?"
+- question: "Sam writes down the temperature every day for a week, puts one dot for each day and joins the dots. What did Sam make?"
   type: multiple-choice
   options:
-    - "A line plot — connecting the dots is the correct way to complete the display"
-    - "A bar graph — the dots and connecting line together act as bars"
-    - "A line graph — which shows change over time, not the distribution of a measurement set"
-    - "A pictograph — each dot represents one data point symbolically"
+    - "A line plot"
+    - "A bar graph"
+    - "A line graph"
+    - "A picture graph"
   answer: 2
-  explanation: "When points are placed for each day and connected in sequence, the result is a LINE GRAPH, which shows how something changes over time. A line plot never connects the X's — doing so would imply a time trend that isn't there. The two displays are easy to confuse by name: line plots show the distribution of a single measurement set; line graphs show change over time."
+  explanation: "The joined dots show how one thing changed from day to day, and that is a line graph. In a line plot nothing is joined."
 
-- question: "On a line plot, stacks with more X's indicate values that appear more frequently in the data."
+- question: "On a line plot, the highest stack stands above the most common value."
   type: true-false
   answer: true
-  explanation: "This is the fundamental reading principle of a line plot. Each X represents one data point. When multiple data points share the same value, X's stack vertically above that position on the number line. Taller stacks mean more frequent values — you can identify the mode (most common value) instantly by finding the tallest stack."
+  explanation: "Every X is one thing. More X above a number means that it came up more often. 4 X above 6 1/2 means that four things measured 6 1/2."
 
-- question: "A line plot and a line graph display the same kind of information and can be used interchangeably."
+- question: "A line plot and a line graph show the same kind of thing."
   type: true-false
   answer: false
-  explanation: "These are fundamentally different displays. A LINE PLOT shows the distribution of a set of values — it has no time axis and the X's are never connected. A LINE GRAPH shows how a value changes over time — the points are connected to reveal a trend. Confusing them is one of the most common errors in data analysis. Always check: am I showing the spread of a collection of measurements (line plot) or change over time (line graph)?"
+  explanation: "A line plot shows many things, each measured once. A line graph shows one thing that changes over time, with the points joined."
 
-- question: "When creating a line plot for measurements taken to the nearest 1/4 inch, why must the number line include every 1/4-inch interval, even ones where no data appears?"
+- question: "You measure to the nearest quarter inch. Why does the line need a mark at every quarter inch, even where there is no X?"
   type: short-answer
-  answer: "The number line must show every equal interval between the minimum and maximum values because spacing represents actual numerical distance. Skipping intervals with no data would make the gaps between values look equal when they are not, distorting the shape of the distribution. A value of 5 and 5 1/2 need a visible 5 1/4 gap between them even if nothing was measured at 5 1/4. Equal spacing ensures the plot accurately represents the data."
-  explanation: "Even spacing is what makes a line plot an accurate representation rather than a misleading one. If you only mark positions where data exists, you lose the ability to see the true spread and clustering of values. In fractional line plots especially, the equal spacing at every 1/4 unit connects the display to students' understanding of fractions as equally-spaced points on a number line."
+  answer: "So that the steps stay even and the distances are true. If 5 1/4 is left out, 5 and 5 1/2 look only one step apart, although they are two quarter inches apart."
+  explanation: "An empty mark tells something as well: nothing had that length."
 ```
 
 ## Explainer
 
-A **line plot** is the simplest way to see the shape of a data set at a glance. You draw a number line, then place an X (or dot) above a number every time that value appears in your data. Stack multiple X's if a value repeats. When you're done, taller stacks show more frequent values and you can instantly spot where most of the data clusters.
+A line plot has a number line. It has an X above a number for each thing that was measured or counted.
 
-In fourth grade, line plots often use fractional measurements. Imagine measuring the lengths of pencils in your class to the nearest 1/4 inch and getting values like 4 1/4, 4 1/2, 5, 5 1/4, 5 1/4, and 5 3/4. You'd draw a number line from 4 to 6, marking every 1/4-inch interval, then place an X above each measurement. The two X's stacked above 5 1/4 tell you that length appeared twice — it's the most common, or **mode**. This visual connects directly to your work with fractions: you need to understand fraction values to space the number line correctly and place X's accurately.
+Say you measure eight ribbons, in inches: 6, 6 1/4, 6 1/4, 6 1/2, 6 1/2, 6 1/2, 6 1/2 and 7 1/4. Mark every quarter inch: 6, 6 1/4, 6 1/2, 6 3/4, 7, 7 1/4. Nothing stands above 6 3/4 or 7, but keep those marks so that the steps are even.
 
-Once the plot is built, you can answer questions about the data without sorting through a list. "How many pencils are longer than 5 inches?" Count the X's above every value greater than 5. "What is the difference between the longest and shortest?" Subtract the leftmost value from the rightmost — that's the **range**. "How many pencils were measured in all?" Count every X on the entire plot.
+Now stack the X. Put one above 6, two above 6 1/4, four above 6 1/2 and one above 7 1/4. That is 1 + 2 + 4 + 1 = 8, one X for each ribbon.
 
-One important distinction: a line plot is not the same as a line graph. A **line graph** connects points with a line to show how something changes over time (temperature across a week, plant growth over days). A **line plot** shows the distribution of a single set of measurements — there is no time involved, and the X's are never connected. Mixing them up is one of the most common errors in data analysis, so always check: am I showing change over time (line graph) or the spread of a set of values (line plot)?
+Along the line is how long. Up the stack is how many. The highest stack is above 6 1/2, so the most common length is 6 1/2 inches, not 4. The most common value is also called the mode.
+
+How many ribbons are longer than 6 1/4 inches? 4 + 1 = 5. Those at 6 1/4 do not count. How many are shorter than 6 1/2? 1 + 2 = 3.
+
+From the shortest to the longest is 7 1/4 − 6 = 1 1/4 inches. This is called the range. The two ribbons of 6 1/4 inches make 12 1/2 inches together.
+
+For fractions on a line, count hops from 0, not marks. If each whole is cut into 3 parts, the fifth hop ends at 5/3, which is 1 2/3.
+
+Which graph fits? For many things each measured once, use a line plot. For names of groups, such as favorite sports, use a bar graph. For one thing measured again and again, such as the length of a shadow every hour, use a line graph, where a line joins the points. The names line plot and line graph sound alike, but in a line plot no line joins the X.

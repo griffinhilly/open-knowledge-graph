@@ -1,0 +1,407 @@
+{
+ "topic": "two-digit-number-composition-1st",
+ "understand": {
+  "build": "tens and ones put together make a number; one more ten changes the number by ten, one more single by one",
+  "ways": "the same number can be made with fewer tens and more ones",
+  "write": "more than nine ones cannot be written in the ones place: 2 tens and 14 ones is 34, not 214"
+ },
+ "can": {
+  "change": {
+   "claim": "produce",
+   "does": "turns one built number into another with few moves"
+  },
+  "team": {
+   "claim": "transfer",
+   "does": "makes the rest of a number when fewer tens are given"
+  },
+  "pay": {
+   "claim": "explain",
+   "does": "finds all ways to make a number from tens and ones, tells when there are no more"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "reads tens and more than nine ones as one number"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "tells the number shown by rods and more than ten single blocks"
+  }
+ },
+ "errors": {
+  "each-ten-as-one": {
+   "looks": "counts each rod as one, so 2 tens 12 ones is 14",
+   "suggests": "may count pieces, not blocks",
+   "next": "count the blocks in one rod together"
+  },
+  "counts-ones-by-ten": {
+   "looks": "counts the single blocks by tens too, so 2 tens 12 ones is 140",
+   "suggests": "may carry on with the tens when the ones begin",
+   "next": "say: twenty, stop; now ones: twenty-one"
+  },
+  "swaps-the-digits": {
+   "looks": "picks 122 for 2 tens and 12 ones",
+   "suggests": "may write the two counts side by side, the ones first",
+   "next": "swap ten of the ones for a ten, then read it again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "change-it-in-few-moves",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 24,
+      "b": 44,
+      "mv": "2 strips more",
+      "na": "2 strips and 4 squares"
+     },
+     {
+      "a": 35,
+      "b": 32,
+      "mv": "3 squares away",
+      "na": "3 strips and 5 squares"
+     },
+     {
+      "a": 13,
+      "b": 43,
+      "mv": "3 strips more",
+      "na": "1 strip and 3 squares"
+     },
+     {
+      "a": 52,
+      "b": 32,
+      "mv": "2 strips away",
+      "na": "5 strips and 2 squares"
+     },
+     {
+      "a": 21,
+      "b": 26,
+      "mv": "5 squares more",
+      "na": "2 strips and 1 square"
+     },
+     {
+      "a": 43,
+      "b": 34,
+      "mv": "1 strip away and 1 square more",
+      "na": "4 strips and 3 squares"
+     }
+    ]
+   },
+   "materials": "5 paper strips, each ten squares long, squares marked | 9 single paper squares of the same size",
+   "setup": "adult builds {a}: {na} | the rest lies beside it",
+   "ask": "say: this is {a}. Change it into {b}, and move as few pieces as you can | ask: what did you do? why those? | answer: {mv}",
+   "watch": [
+    {
+     "see": "moves just those pieces: {mv}",
+     "means": "may see which part of the number has to change",
+     "next": "now child builds a number and tells you what to change it into"
+    },
+    {
+     "see": "clears it all away, builds {b} from the start",
+     "means": "right number | may not yet see what the two have in common",
+     "next": "draw both numbers with lines and dots, one under the other: what is different?"
+    },
+    {
+     "see": "moves the wrong kind of piece",
+     "means": "may mix up tens and ones",
+     "next": "read out what lies there now, by tens, then ones"
+    },
+    {
+     "see": "gets to {b} with more moves than needed, such as pieces taken off and put back",
+     "means": "right too",
+     "next": "ask: is there a way with fewer moves?"
+    }
+   ],
+   "safety": "paper squares: choking risk under 3 or if child mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "flash-ten-fingers",
+   "can": "team",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 36,
+      "f": "3 times",
+      "got": 30,
+      "c": 6,
+      "how": "6 fingers",
+      "odd": "shows all ten fingers again",
+      "oddm": "may go on with the tens",
+      "oddn": "count: we have 30 already; would ten more be too many?"
+     },
+     {
+      "n": 36,
+      "f": "twice",
+      "got": 20,
+      "c": 16,
+      "how": "all ten once, then 6",
+      "odd": "shows only 6 fingers",
+      "oddm": "may go by the last digit of 36",
+      "oddn": "count by tens up to 20, then add those: have we got 36?"
+     },
+     {
+      "n": 24,
+      "f": "twice",
+      "got": 20,
+      "c": 4,
+      "how": "4 fingers",
+      "odd": "shows all ten fingers again",
+      "oddm": "may go on with the tens",
+      "oddn": "count: we have 20 already; would ten more be too many?"
+     },
+     {
+      "n": 24,
+      "f": "once",
+      "got": 10,
+      "c": 14,
+      "how": "all ten once, then 4",
+      "odd": "shows only 4 fingers",
+      "oddm": "may go by the last digit of 24",
+      "oddn": "start with ten, then add those: have we got 24?"
+     },
+     {
+      "n": 45,
+      "f": "4 times",
+      "got": 40,
+      "c": 5,
+      "how": "5 fingers",
+      "odd": "shows all ten fingers again",
+      "oddm": "may go on with the tens",
+      "oddn": "count: we have 40 already; would ten more be too many?"
+     },
+     {
+      "n": 45,
+      "f": "3 times",
+      "got": 30,
+      "c": 15,
+      "how": "all ten once, then 5",
+      "odd": "shows only 5 fingers",
+      "oddm": "may go by the last digit of 45",
+      "oddn": "count by tens up to 30, then add those: have we got 45?"
+     }
+    ]
+   },
+   "materials": "hands",
+   "setup": "sit facing each other | agree: all ten fingers open, then shut, is ten",
+   "ask": "say: together we make {n} | adult opens all ten fingers {f} | say: my turn is over | ask: how many have we got so far? what do you have to show so that it makes {n}? | answer: {got} so far; child shows {c}: {how}",
+   "watch": [
+    {
+     "see": "shows {c}, tells how many we have so far",
+     "means": "may put a number together from parts",
+     "next": "swap: child flashes the tens and is the boss, you make the rest"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "counts on by ones from {got} to {n} with fingers",
+     "means": "a good way",
+     "next": "ask: how many fingers was that?"
+    },
+    {
+     "see": "counts each flash as one",
+     "means": "may not hold on to: one flash is ten",
+     "next": "count aloud with each flash: ten, twenty, and so on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "every-way-to-pay",
+   "can": "pay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "ways": "1 ten and 2 ones | no tens and 12 ones",
+      "k": "two"
+     },
+     {
+      "n": 21,
+      "ways": "2 tens and 1 one | 1 ten and 11 ones | no tens and 21 ones",
+      "k": "three"
+     },
+     {
+      "n": 23,
+      "ways": "2 tens and 3 ones | 1 ten and 13 ones | no tens and 23 ones",
+      "k": "three"
+     },
+     {
+      "n": 24,
+      "ways": "2 tens and 4 ones | 1 ten and 14 ones | no tens and 24 ones",
+      "k": "three"
+     },
+     {
+      "n": 30,
+      "ways": "3 tens and no ones | 2 tens and 10 ones | 1 ten and 20 ones | no tens and 30 ones",
+      "k": "four"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "agree: a big ring is a coin worth ten, a dot is a coin worth one | a drawn shop, no real coins",
+   "ask": "say: something costs {n}. How can you pay with tens and ones, just the right amount? draw it | then: is there another way? find them all | then: how do you know that there are no more? | answer, {k} ways: {ways}",
+   "watch": [
+    {
+     "see": "changes one ten into ten ones each time until no ten is left",
+     "means": "may see how all the ways hang together",
+     "next": "ask: how many ways would there be for 41? (five)"
+    },
+    {
+     "see": "finds one way, says that this is the only one",
+     "means": "may know the way that the digits show",
+     "next": "ask: you have one ten less in your purse and plenty of ones; how do you pay now?"
+    },
+    {
+     "see": "takes away a ten, adds fewer than ten ones",
+     "means": "may see that ones are needed, not how many",
+     "next": "count what is drawn: is it still {n}?"
+    },
+    {
+     "see": "gets tired of drawing dots",
+     "means": "many dots are a lot of work",
+     "next": "child tells you what to draw, or writes the number of ones"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-the-toy-wrote",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a soft toy",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "t": 1,
+      "o": 15,
+      "x": "115",
+      "ans": "it is 25: ten of the dots make one more line, so 2 lines and 5 dots",
+      "odd": "agrees with 115",
+      "oddm": "may write the two counts side by side",
+      "oddn": "count aloud: the lines by tens, then on with each dot"
+     },
+     {
+      "t": 4,
+      "o": 11,
+      "x": "411",
+      "ans": "it is 51: ten of the dots make one more line, so 5 lines and 1 dot",
+      "odd": "agrees with 411",
+      "oddm": "may write the two counts side by side",
+      "oddn": "count aloud: the lines by tens, then on with each dot"
+     },
+     {
+      "t": 2,
+      "o": 18,
+      "x": "218",
+      "ans": "it is 38: ten of the dots make one more line, so 3 lines and 8 dots",
+      "odd": "agrees with 218",
+      "oddm": "may write the two counts side by side",
+      "oddn": "count aloud: the lines by tens, then on with each dot"
+     },
+     {
+      "t": 2,
+      "o": 4,
+      "x": "6",
+      "ans": "it is 24: each line is ten, not one",
+      "odd": "agrees with 6",
+      "oddm": "may count each line as one",
+      "oddn": "count aloud: the lines by tens, then on with each dot"
+     },
+     {
+      "t": 3,
+      "o": 16,
+      "x": "46",
+      "ans": "Toy is right: 46",
+      "odd": "says it should be 316",
+      "oddm": "may write the two counts side by side",
+      "oddn": "count aloud: the lines by tens, then on with each dot"
+     }
+    ]
+   },
+   "materials": "{who} | paper and pencil",
+   "setup": "agree: a long line is ten, a dot is one | adult draws lines: {t}, dots: {o} | toy has written {x} beside it",
+   "ask": "toy says: I counted, and it is {x} | ask: what do you tell the toy? how can you show it? | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells the right number, shows it on the drawing",
+     "means": "may count each line as ten and go on with the dots",
+     "next": "child draws a tricky one for the toy"
+    },
+    {
+     "see": "{odd}",
+     "means": "{oddm}",
+     "next": "{oddn}"
+    },
+    {
+     "see": "counts every dot and every line as one",
+     "means": "may count marks, not what they are worth",
+     "next": "draw ten dots beside one line: these are the same amount"
+    },
+    {
+     "see": "is not sure, asks what the toy means",
+     "means": "the toy may be hard to follow",
+     "next": "cover what the toy wrote: how many do you count?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "many-single-blocks",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "tensOnes",
+   "params": {
+    "tens": [
+     1,
+     4
+    ],
+    "ones": [
+     11,
+     14
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "the digits and what they are worth, writing a number": "tens-and-ones-base-ten",
+  "splits that are not tens and ones, such as 25 and 12": "decomposing-two-digit-numbers",
+  "grouping a loose pile": "tens-and-ones-place-value",
+  "real coins and their names": "coin-recognition",
+  "taking away by opening a ten": "later topic"
+ }
+}

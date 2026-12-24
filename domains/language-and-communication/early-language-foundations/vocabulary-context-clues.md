@@ -25,14 +25,31 @@ status: validated
 # Vocabulary - Context Clues
 
 ## Core Idea
-Context clues are hints within a text that help a reader figure out the meaning of an unfamiliar word. When you encounter a word you don't know, you can look at the surrounding words and sentences for clues. Types of context clues include definition clues (the author defines the word), example clues (the author gives examples), synonym clues (the author uses a similar word), and inference clues (you figure out the meaning from the situation). Learning to use context clues helps readers become independent word learners who don't need to stop and ask for definitions constantly.
+Context clues are hints within a text that help a reader figure out the meaning of an unfamiliar word. When you encounter a word you don't know, you can look at the surrounding words and sentences for clues. Types of context clues include definition clues (the author defines the word), example clues (the author gives examples), synonym clues (the author uses a similar word), contrast clues (the author shows the opposite), and inference clues (you figure out the meaning from the situation). Context often gives a part of the meaning, and sometimes none. You can also look at the parts of the word, ask somebody or use a dictionary. You read the printed word itself by its letters, and use the context for its meaning.
 
 ## How It's Best Learned
-Model using context clues by thinking aloud with unfamiliar or rare words in texts. Have children point to clue words. Create anchor charts showing different types of context clues with examples. Use guided reading to practice with children, asking "What clues help you figure out what this word means?" Have children identify context clues in familiar texts. Practice predicting word meanings before looking them up. Create activities matching words to their context clues. Celebrate independent word learning through context.
+When you meet a new word, do this:
+
+1. Read the new word itself, all its letters.
+2. Read the whole sentence, and the sentences before and after it.
+3. Say what it could mean, and which words make you think so.
+4. Put your meaning in place of the word. Does the sentence still work?
+5. Decide if you know enough to go on. If not, ask or look it up. For an online dictionary, an adult opens the page and stays near.
+
+Begin with sentences that tell the meaning. Then try ones with an example or an opposite, and then ones where you must think about what is happening.
+
+Practice with sentences that help and sentences that do not. "The shop sold a brass astrolabe" tells very little. Working out many words helps more than learning the names of the clues.
+
+Use the new word again the same day, because one meeting is seldom enough.
+
+If you are stuck, act or draw the scene in the sentence. Look inside the word for a part you know. If nothing helps, ask somebody or use a dictionary.
 
 ## Common Misconceptions
 - Thinking that context clues always work — some words have no helpful context, so context clues are a strategy among other strategies, not a guaranteed solution.
-- Assuming children automatically use context clues — explicit instruction and guided practice are necessary.
+- You stop at the first idea, a meaning that fits half of the sentence. Read to the end and test it.
+- You think the sentence always tells. Some sentences mislead, such as one where people laugh at a forlorn (sad and lonely) puppy.
+- You use the sentence to guess which word is printed. Read the letters first, then ask what it means.
+- You think that asking or using a dictionary is cheating. Good readers use both.
 
 ## Questions
 
@@ -40,10 +57,10 @@ Model using context clues by thinking aloud with unfamiliar or rare words in tex
 - question: "In the sentence 'The old castle was a fortress, a strong building made to protect people from enemies,' what are the context clues that help you understand what a 'fortress' is?"
   type: multiple-choice
   options:
-    - "The word 'old' tells you it's old"
-    - "The words 'strong building made to protect people from enemies' define what a fortress is"
-    - "The word 'castle' is nearby"
-    - "The sentence is long"
+    - "The word 'old', which tells about its age"
+    - "The words after the comma, which say what it is"
+    - "The word 'enemies', which tells who lived there"
+    - "The word 'was', which shows it is in the past"
   answer: 1
   explanation: "The definition clue is the phrase 'a strong building made to protect people from enemies,' which explains what a fortress is. This is an explicit definition clue — the author directly states the meaning. The other options don't clarify the meaning of 'fortress.'"
 
@@ -60,12 +77,12 @@ Model using context clues by thinking aloud with unfamiliar or rare words in tex
 - question: "When a reader encounters an unfamiliar word while reading, the best strategy is always to stop and look it up in a dictionary."
   type: true-false
   answer: false
-  explanation: "Looking up every unfamiliar word interrupts reading flow and is unnecessary. Instead, try using context clues first. In many cases, the context provides enough meaning to continue reading. If context clues don't help and the word seems important to the story, then a dictionary is appropriate. But constant interruptions for lookups is not an efficient strategy."
+  explanation: "Not always. First look at the sentences around the word and at the parts of the word. If you can follow the text, read on. If the word matters and you are not sure, ask or look it up. That is good reading too."
 
-- question: "Using context clues to figure out word meanings helps children become independent readers who can learn new words without always asking an adult for definitions."
+- question: "The words around a new word always tell you what it means."
   type: true-false
-  answer: true
-  explanation: "True. Context clue strategy builds independence. A reader who can figure out meanings from context doesn't need constant adult help. This is a powerful skill that makes reading more enjoyable and productive. Independent word learning through context supports fluency and comprehension."
+  answer: false
+  explanation: "Sometimes they tell it, sometimes they give a part, sometimes nothing, and now and then they mislead. 'The shop sold lamps, rugs and a brass astrolabe' tells only that it is a thing made of brass. Then look inside the word, ask or use a dictionary."
 
 - question: "Explain why explicitly teaching context clue strategies is important, rather than assuming children will discover how to use context clues on their own."
   type: short-answer
@@ -75,7 +92,7 @@ Model using context clues by thinking aloud with unfamiliar or rare words in tex
 
 ## Explainer
 
-Every reader — child and adult — encounters unfamiliar words while reading. When you see a word you don't know, what do you do? You could stop and look it up, but that interrupts your reading and flow. A better strategy is to look around the unfamiliar word for clues to its meaning. **Context clues** are hints in the surrounding text that help you figure out what a word means.
+Every reader — child and adult — encounters unfamiliar words while reading. When you see a word you don't know, what do you do? A good first step is to look around the unfamiliar word for clues to its meaning. If that is not enough and the word matters, ask or look it up. **Context clues** are hints in the surrounding text that help you figure out what a word means.
 
 There are several types of context clues:
 
@@ -83,14 +100,14 @@ There are several types of context clues:
 
 **Example clues**: The author gives examples that show what the word means. "Mammals have fur or hair and feed milk to their young. Dogs, cats, and whales are mammals." The examples show what a mammal is.
 
-**Synonym clues**: The author uses a similar word or explains with a synonym. "The old, dilapidated house was falling apart." "Dilapidated" means falling apart; you understand from context.
+**Synonym clues**: The author uses a similar word or explains with a synonym. "The house was dilapidated, or run-down." The word "or" often brings in a word with nearly the same meaning.
 
-**Inference clues**: You figure out the meaning from the situation and your background knowledge. "The cat crouched low, watching the bird intently, ready to pounce." You infer that the cat is hunting; it's focused and waiting.
+**Inference clues**: You work out the meaning from what is happening and what you already know. "The cat watched the bird intently. It did not move and did not look away." So "intently" must mean with great attention.
 
-**Contrast clues**: The author shows what something is NOT, implying what it IS. "Unlike the graceful swan, the duck waddled awkwardly." This contrasts graceful with awkward.
+**Contrast clues**: The author shows the opposite. "Unlike the graceful swan, the duck waddled awkwardly." If you know "awkwardly," you can tell that "graceful" means moving in a smooth, easy way. Words such as "unlike" and "but" tell you to look for this kind of clue.
 
-Learning to use context clues requires explicit teaching. A teacher models by thinking aloud: "I don't know the word 'flourish.' Let me look at the context. The sentence says 'Plants flourish in sunlight.' I know plants grow well in sunlight, so 'flourish' must mean 'grow well.'" Children practice with teacher support, then independently. Over time, using context clues becomes automatic — you read, encounter an unfamiliar word, glance at context, and keep reading without a pause.
+An adult can show how to use context clues by thinking aloud: "The bean plants flourished. By July they were taller than the fence. So 'flourish' must mean 'grow well.'" Then you try it with new sentences, some that help and some that do not. Many readers get better with practice.
 
-Why is this skill important? Because **context clues make you an independent reader**. You don't have to stop and interrupt reading every time you encounter a new word. You can continue reading, figuring out meanings as you go, which maintains flow and comprehension. This independence is empowering and makes reading enjoyable rather than frustrating.
+Why is this skill useful? You can often go on reading with a rough idea of a word, and make the idea better when the word comes again. It does not replace asking somebody or using a dictionary.
 
-An important caveat: **context clues don't always work**. Some words have no helpful context. When context clues fail and the word seems important to understanding, then a dictionary is appropriate. But for many words, especially in narrative texts where context is rich, context clues are a sufficient and efficient strategy. Teaching children to try context clues first, before reaching for a dictionary, develops strategic, independent readers.
+Remember that **context clues don't always work**. Some words have no helpful clue. Many sentences give only a hint, and some mislead. Then look at the parts of the word, ask somebody or use a dictionary. One review of 20 experiments looked at unknown words in normal reading. It estimated that readers pick up about 15 of every 100. So meeting a word again, and using it, matters.

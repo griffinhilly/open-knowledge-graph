@@ -20,61 +20,79 @@ status: validated
 # Rounding to the Nearest Ten
 
 ## Core Idea
-Rounding to the nearest ten replaces a number with the closest multiple of 10. Numbers ending in 0–4 round down; 5–9 round up. A number line visually shows which ten is nearest: 34 is closer to 30, but 37 is closer to 40.
+Rounding to the nearest ten means swapping a number for the closest multiple of 10, such as 20, 30 or 40. A round number like that is easier to work with. The ones digit is the last digit of the number, and it shows which way to go. A number that ends in 0 is a ten already, so it stays. With 1, 2, 3 or 4, the lower ten is nearer. With 6, 7, 8 or 9, the higher ten is nearer. A number that ends in 5 is in the middle, and people agreed to go up.
 
 ## How It's Best Learned
-Have learners mark 34 and 37 on a number line from 30 to 40, with 35 marked as the halfway point, and count the hops to each end. After several numbers, they state the ones-digit rule from what they saw. Include 35 to discuss the round-up convention, and 96, where rounding up lands on 100.
+1. Draw a line from 20 to 30 with ten small steps. Mark 23 and 28. Count the steps from each one to both ends. You will see that 23 is nearer to 20, and 28 is nearer to 30.
+2. Now mark 25. It is 5 steps each way. People agreed to go up, so you say 30.
+3. With any number, first say which two tens it lies between. For example, 82 is between 80 and 90.
+4. Find all the numbers that round to 30. They go from 25 to 34.
+5. Try larger numbers, which work the same way. 146 is between 140 and 150, so it goes to 150. 398 is between 390 and 400, so it goes to 400. Small numbers work too: 3 is between 0 and 10, so it goes to 0.
+6. Use it in a shop. Say 2 toys cost $13 each. That is about 10 + 10 = 20 dollars. The real total is 26 dollars. Both prices went down when you rounded, so 20 dollars is not enough.
+
+Stuck? Start at a ten below your number. Count by tens until you pass it. The last two tens you said are your two tens.
 
 ## Common Misconceptions
-- Rounding means changing the ones digit to 0, so 37 rounds to 30. (That only works when rounding down. 37 is 3 away from 40 and 7 away from 30, so it rounds up to 40.)
-- The tens digit decides, so 45 rounds to 40 because 4 is small. (The tens digit tells you which two tens the number lies between. The ones digit decides the direction, and 5 rounds up, so 45 rounds to 50.)
-- Rounding 97 up keeps it in the nineties. (Rounding up goes to the next ten, and the ten after 90 is 100.)
+- You just change the last digit to 0, so 37 becomes 30. That works for 32, but not for 37. Count the steps from 37 to 30 and to 40.
+- You go by the tens digit and think 47 cannot round to 50. Mark 47 on a line from 40 to 50.
+- You keep 97 in the nineties. Ask yourself: which ten comes after 90?
+- You think 35 is nearer to 40. Count the steps: there are 5 each way. Going up is an agreement.
+- You round 146 to 100. Ask yourself: am I looking for the nearest ten or the nearest hundred?
+- You trust a rounded sum when your money has to be enough. Ask yourself: did I round down or up?
 
 ## Questions
 
 ```yaml
-- question: "A student rounds 75 to 70, reasoning that '7 is the tens digit so 75 stays near 70.' What is the error?"
+- question: "A student rounds 75 to 70 and says: '7 is the tens digit, so 75 stays near 70.' What is the mistake?"
   type: multiple-choice
   options:
-    - "The student should have looked at the tens digit, not the ones digit"
-    - "When the ones digit is exactly 5, the convention is to round UP — so 75 rounds to 80, not 70"
-    - "75 is exactly halfway, so there is no correct answer"
+    - "The student should have looked only at the tens digit to choose the way"
+    - "The student should have gone up to 80, as people agreed to do with a 5"
+    - "75 should stay 75, because a number that ends in 5 cannot be rounded"
     - "The student should have rounded 75 to the nearest hundred instead"
   answer: 1
-  explanation: "The ones digit of 75 is 5. The convention for a ones digit of 5 is always to round UP to the higher ten — this is a human convention, not a mathematical necessity, because 5 sits exactly halfway. So 75 rounds to 80. The tens digit tells you where you are; the ones digit tells you which direction to go. The student confused these roles."
+  explanation: "The ones digit of 75 is 5. 75 is 5 steps from 70 and 5 steps from 80, so neither ten is nearer. At school people agreed to go up from the middle, so 75 rounds to 80. The tens digit helps you find the two tens. The ones digit tells you which one to take."
 
 - question: "What does the ones digit '3' in the number 53 tell you when rounding to the nearest ten?"
   type: multiple-choice
   options:
     - "53 rounds up to 60 because 3 is odd"
-    - "53 rounds down to 50 because the ones digit 3 is in the range 0–4"
+    - "53 rounds down to 50 because 3 is less than 5"
     - "53 rounds down to 50 because the tens digit is 5"
     - "53 rounds up to 60 because there are 5 tens"
   answer: 1
-  explanation: "The ones digit is the only decision-maker when rounding to the nearest ten. A ones digit of 3 falls in the range 0–4, which means 53 is closer to 50 than to 60 (only 3 steps away from 50, and 7 steps from 60). Options C and D confuse the role of the tens digit — the tens digit tells you which ten you are near, but the ones digit tells you which direction to round."
+  explanation: "53 lies between 50 and 60. The 3 tells you that it is only 3 steps from 50, and 7 steps from 60. So it goes down to 50. Options C and D look at the tens digit. The tens digit helps you find the two tens, but the ones digit tells you which one to take."
 
-- question: "A number's ones digit — and only the ones digit — determines whether you round up or down when rounding to the nearest ten."
+- question: "When you round to the nearest ten, only the ones digit tells you whether to go up or down."
   type: true-false
   answer: true
-  explanation: "Correct. When rounding to the nearest ten, the tens digit tells you which two multiples of ten the number falls between, but the ones digit is the sole decision-maker for direction. Ones digits 0–4 → round down (stay at the lower ten); ones digits 5–9 → round up (go to the higher ten). No other digit is consulted."
+  explanation: "Correct. When rounding to the nearest ten, the other digits tell you which two tens the number lies between. The ones digit alone tells you which way to go. With 1 to 4 you go down, and with 5 to 9 you go up. With 0 the number is a ten already, so it stays."
 
-- question: "When a number's ones digit is exactly 5, there is no single correct answer because the number is perfectly halfway between two tens."
+- question: "45 rounds to 50 because 45 is nearer to 50 than to 40."
   type: true-false
   answer: false
-  explanation: "By mathematical convention, a ones digit of 5 always rounds UP to the higher ten. This is a convention — a human decision made for consistency — not a logical necessity, because the number is indeed equidistant. But the rule is fixed: 35 → 40, 45 → 50, 75 → 80. Knowing it is a convention (not a law of nature) helps you remember it without wondering why."
+  explanation: "45 is 5 steps from 40 and 5 steps from 50, so it is not nearer to either one. At school we round up from the middle because people agreed on it: 35 to 40, 45 to 50, 75 to 80. Some computer programs use another rule for the middle."
 
 - question: "Explain how you would use a number line to decide whether 63 rounds to 60 or 70."
   type: short-answer
-  answer: "On a number line, mark the multiples of ten: 60 and 70. Place 63 between them. Count the distance: 63 is 3 steps from 60 and 7 steps from 70. Since 63 is closer to 60, it rounds down to 60. This matches the rule: ones digit 3 is in the range 0–4, so round down."
-  explanation: "The number line makes the concept visual — rounding asks 'which ten is nearest?' and the answer is literally the shorter distance. The ones digit rule is just a shortcut for what the number line shows directly: ones digits 0–4 place the number in the lower half of the gap (closer to the bottom ten); ones digits 5–9 place it in the upper half (closer or equal to the top ten)."
+  answer: "On a number line, mark the multiples of ten: 60 and 70. Place 63 between them. Count the distance: 63 is 3 steps from 60 and 7 steps from 70. Since 63 is closer to 60, it rounds down to 60. This matches the rule: with a ones digit of 1 to 4, go down."
+  explanation: "Rounding asks which ten is nearest, and the number line shows the shorter way. The ones digit is a shortcut for the same thing. With 1 to 4 the lower ten is nearer. With 6 to 9 the higher ten is nearer. With 5 both are just as far, and people agreed to go up."
 ```
 
 ## Explainer
 
-You already understand place value — that a number like 47 is made of 4 tens and 7 ones. Rounding uses that structure to replace a precise number with a nearby "round" number that is easier to work with. When you round to the nearest ten, you are asking: "Is this number closer to the ten below it or the ten above it?"
+You already know that 47 is made of 4 tens and 7 ones. Rounding uses those tens. You ask: is my number closer to the ten below it, or to the ten above it?
 
-Picture a number line with the multiples of 10 marked: 30, 40, 50, and so on. Every other number lives between two of these markers. The number 34 sits between 30 and 40. Is it closer to 30 or 40? It is 4 steps away from 30 and 6 steps away from 40 — so it rounds down to 30. The number 37 is 7 steps from 30 and only 3 steps from 40 — so it rounds up to 40. The **ones digit** tells you which ten is closer: ones digits 0–4 mean round down (stay at the lower ten), ones digits 5–9 mean round up (go to the higher ten).
+Picture a long line of numbers, like a ruler. The tens stand out as big marks: 30, 40, 50 and so on. All the other numbers live between two of these marks.
 
-The rule for 5 is a convention worth knowing: when the ones digit is exactly 5, the number sits perfectly halfway between two tens. Mathematicians chose to round up in this case — it is a decision, not a mathematical necessity. So 35 rounds to 40, and 45 rounds to 50.
+Find 34. It lives between 30 and 40. Walk back to 30 and you take 4 steps. Walk on to 40 and you take 6 steps. The walk to 30 is shorter, so 34 rounds to **30**.
 
-To round any number in your head: look only at the ones digit, ignore everything else. If the ones digit is 0, 1, 2, 3, or 4, replace it with 0 (round down). If it is 5, 6, 7, 8, or 9, add 1 to the tens digit and replace the ones with 0 (round up). So 73 → 70, and 78 → 80. This skill is the direct foundation for estimating multiplication and division, which you will use immediately in the next topic.
+Now find 37. It lives between the same two tens. This time it is 7 steps back to 30 and only 3 steps on to 40. So 37 rounds to **40**.
+
+What about 35? It is 5 steps each way. Neither ten is closer. In school we round up from the middle, so 35 goes to 40 and 45 goes to 50. This is an agreement, so that everyone gets the same answer. Other rules for the middle exist. Some computer programs use one, for example.
+
+After a while you do not need to draw the line. Look at the **ones digit**, the last digit of the number. With 1 to 4 go down, and with 5 to 9 go up. In 73 it is 3, so 73 becomes 70. In 78 it is 8, so 78 becomes 80. In 70 it is 0. That is a ten already, so 70 stays 70.
+
+Watch out with 96. It lives between 90 and 100, because the next ten after 90 is 100. The 6 tells you to go up, so 96 rounds to **100**.
+
+Rounding also helps you estimate, which means finding an answer that is about right. You will use it when you estimate answers to multiplication and division.

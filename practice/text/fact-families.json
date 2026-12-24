@@ -1,0 +1,139 @@
+{
+ "title": "Fact families",
+ "intro": "The facts of one family are one picture said in different ways: two parts and a whole. A fact belongs when it uses the same three numbers in the same roles, and two equal parts give only two facts.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the first number itself, or lost one while counting.",
+   "next": "Do the same sum with blocks. Say the first number, then count on from the next one."
+  },
+  "repeats-a-number": {
+   "means": "Your child may take a number they heard for the answer, or may not know yet what is asked.",
+   "next": "Lay out the blocks and ask, \"Which ones are we looking for?\""
+  },
+  "other-way-round": {
+   "means": "Your child may have missed the sign or the words.",
+   "next": "Tell it as a tiny story. Ask, \"Did some come, or did some go?\""
+  },
+  "adds-what-it-sees": {
+   "means": "Your child may see a plus sign and add, without looking at where the gap is.",
+   "next": "Lay out the first number, then add blocks one by one until the total is there. Ask, \"How many came?\""
+  }
+ },
+ "tasks": {
+  "one-picture-many-sums": {
+   "title": "One picture, many sums",
+   "materials": "A sheet of paper and a crayon.",
+   "setup": "Draw a line down the middle. Make {a} big dots on the left and {b} on the right. Sit side by side, so that you both see it the same way up.",
+   "say": "Ask, \"What adding sum does the picture tell?\" Turn the sheet around and ask, \"And now?\" Your child counts them all, {n}. Lay a hand over one side and ask, \"Which take-away is that?\" Then cover the other side. Write down each one. The four are {a} + {b} = {n}, {b} + {a} = {n}, {n} − {a} = {b} and {n} − {b} = {a}, in any order.",
+   "watch": [
+    {
+     "see": "Finds all four, or nearly all.",
+     "means": "Your child may see one picture in several ways.",
+     "next": "Let your child draw a new picture and ask you."
+    },
+    {
+     "see": "Says the same adding sum after the turn.",
+     "means": "This is right too. Read from the other side it is the same sum.",
+     "next": "Ask, \"What comes first now, if you start on the left?\""
+    },
+    {
+     "see": "Says only how many dots can be seen.",
+     "means": "That is the end of the sum.",
+     "next": "Ask, \"How many were there before I put my hand down? How many are hidden?\""
+    },
+    {
+     "see": "Starts the take-away with the covered number.",
+     "means": "Your child may be telling it in the order it happened.",
+     "next": "Ask, \"How many dots are on the whole sheet? Start with that.\""
+    },
+    {
+     "see": "Counts the dots again each time.",
+     "means": "This is still a sure way.",
+     "next": "Ask, \"Did any dot come or go?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-visitor": {
+   "title": "The visitor",
+   "materials": "Five paper strips, a crayon, and {n} large blocks if you want them.",
+   "setup": "Write one of these on each strip: {all}. Lay the strips out, mixed.",
+   "say": "Read all five out loud. Say, \"All five are true. Four are one family, and one is only visiting.\" Ask, \"Who is the visitor? How can you tell?\" The visitor is {vis}, because {why}. Then ask, \"Can you say another fact from the visitor's family?\"",
+   "watch": [
+    {
+     "see": "Finds {vis}, and says why.",
+     "means": "Your child may look at which number is the whole and which are the parts.",
+     "next": "Let your child make five strips with a visitor for you."
+    },
+    {
+     "see": "Looks for a mistake in one of the sums.",
+     "means": "Your child may think that the visitor must be wrong.",
+     "next": "Say, \"They are all right. Look at who is in it.\""
+    },
+    {
+     "see": "Takes a take-away strip that is part of the family.",
+     "means": "Your child may think that a family has only one kind of sum.",
+     "next": "Lay out {a} blocks and {b} blocks. Take one of the two groups away and ask, \"Which strips tell about that?\""
+    },
+    {
+     "see": "Finds it, but cannot say why.",
+     "means": "Your child may have seen that it looks different.",
+     "next": "Say, \"The other four all have {a}, {b} and {n}. And this one?\""
+    },
+    {
+     "see": "Takes a strip at random.",
+     "means": "Five sums are a lot to read.",
+     "next": "Lay out only three: two of the family and the visitor."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "how-many-in-this-family": {
+   "title": "How big a family",
+   "materials": "{n} large blocks, eight spoons, paper and a crayon.",
+   "setup": "Lay out {a} blocks and {b} blocks, with a gap between.",
+   "say": "Say, \"Soon we write every adding and take-away fact for these blocks. We write each one only once.\" Ask, \"How many different ones will there be? Lay down that many spoons.\" Then your child says the facts and you write them. Ask, \"Do the spoons fit? Why?\" There are {c}: {sent}.",
+   "watch": [
+    {
+     "see": "Finds {c} and can say why.",
+     "means": "Your child may see what equal or different parts do to a family.",
+     "next": "Ask, \"Which other blocks would give just as many?\""
+    },
+    {
+     "see": "Says one fact twice.",
+     "means": "This is easy to do. With equal parts, turning them around changes nothing on paper.",
+     "next": "Find the two on the paper and ask, \"Is there any difference?\""
+    },
+    {
+     "see": "Says that every family has four.",
+     "means": "This is true for two different parts.",
+     "next": "{all4}"
+    },
+    {
+     "see": "Stops too early.",
+     "means": "Some facts may not come to mind yet.",
+     "next": "Take one group away with your hand and ask, \"What is that called?\""
+    },
+    {
+     "see": "Turns a fact around, such as {n} = {a} + {b}.",
+     "means": "This is true. It is the same fact written from the other end.",
+     "next": "Say so, and do not count it again."
+    },
+    {
+     "see": "Says a fact with 0, such as {n} − 0 = {n}.",
+     "means": "This is true, but it is about other parts, all and nothing.",
+     "next": "Say, \"That is another family. What does it have in it?\""
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "write them down and look for twins": "Write them down and look for twins.",
+    "write them down and count; next time lay out 4 blocks and 4 blocks": "Write them down and count. Next time lay out 4 blocks and 4 blocks."
+   }
+  },
+  "sum-with-a-gap": {
+   "title": "Find the number",
+   "about": "Your child picks the number that fits a take-away sum or a sum with a gap, with numbers up to 10."
+  }
+ }
+}

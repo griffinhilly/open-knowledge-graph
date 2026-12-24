@@ -1,0 +1,149 @@
+{
+ "title": "Reading bar graphs",
+ "intro": "Your child is learning to read and compare bar graphs, and to tell what a graph shows and what it leaves open. The first job is to find out what one step at the side is worth.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "Your child may be taking each line for 1.",
+   "next": "Have your child say what the first line above 0 is worth, then count up by that."
+  },
+  "one-line-off": {
+   "means": "Your child may slip while going across from the top of the bar.",
+   "next": "Lay a ruler from the top of the bar to the numbers."
+  },
+  "adds-instead": {
+   "means": "Your child may be following the word \"more\".",
+   "next": "Ask, \"How far is it from the top of one bar to the top of the other?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may be stopping after the first number.",
+   "next": "Ask, \"And the other one?\""
+  },
+  "takes-unknown-for-false": {
+   "means": "Your child may think that what is not shown is wrong.",
+   "next": "Ask, \"Which bar would prove it wrong?\""
+  },
+  "reads-more-into-it": {
+   "means": "Your child may be using what they know or like and not the bars.",
+   "next": "Ask, \"Which bar shows that?\""
+  },
+  "compares-wrongly": {
+   "means": "Your child may have slipped in the sum.",
+   "next": "Write down the numbers and work it out together."
+  },
+  "does-not-work-it-out": {
+   "means": "Your child may expect to find the answer printed.",
+   "next": "Ask, \"Could you find out with a sum?\""
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may lose track of which bar is asked for.",
+   "next": "Have your child put a finger on the name first, then go from there to the end of the bar."
+  }
+ },
+ "tasks": {
+  "bars-with-large-steps": {
+   "title": "Bars with big steps",
+   "about": "This checks whether your child can read and compare bars with steps of 5, 10, 20 and 50."
+  },
+  "shown-wrong-or-open": {
+   "title": "True, false or not told",
+   "about": "This checks whether your child can tell what a graph shows, what it shows to be wrong, and what it leaves open."
+  },
+  "the-side-does-not-start-at-zero": {
+   "title": "The side starts high",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw two bars: {n}. Start the numbers at the side at {s}, not at 0, and go up in steps of {k}.",
+   "say": "Ask at once, \"How many times as high does the second bar look?\" Then ask, \"What do the numbers say? Why does it look so different?\" Your child draws it again with a side that starts at 0. Answer: it looks {t} as high, but it is only {d} more. Then ask, \"Who might like the first graph better? Why?\"",
+   "watch": [
+    {
+     "see": "Says that the bottom part is cut off.",
+     "means": "Your child may know what to check before comparing bars.",
+     "next": "Look together for such a graph in an ad or in the news."
+    },
+    {
+     "see": "Trusts the picture.",
+     "means": "The cut does that to nearly everyone.",
+     "next": "Ask, \"How much of each bar is missing below the paper?\""
+    },
+    {
+     "see": "Says that the first graph lies.",
+     "means": "The numbers on it are right, and the look misleads.",
+     "next": "Ask, \"What is true on it? What would you write beside it as a warning?\""
+    },
+    {
+     "see": "Says that the second graph is boring because the bars look alike.",
+     "means": "That is just what the numbers say.",
+     "next": "Ask, \"When is a small difference worth showing? How could one show it honestly?\""
+    }
+   ]
+  },
+  "can-you-guess-the-next-bar": {
+   "title": "Can you guess the next bar?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw the bars: {b}.",
+   "say": "Say, \"{q}\" Ask, \"Can you say how high it will be? How sure are you? Why?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Asks whether there is a reason for the pattern.",
+     "means": "Your child may see that a pattern in the picture is not enough.",
+     "next": "Ask, \"What else would you need to know?\""
+    },
+    {
+     "see": "Goes on with the steps, whatever the bars are about.",
+     "means": "Your child may think that every graph has a pattern to be found.",
+     "next": "Swap the first two bars. Ask, \"Is it still a graph? What about the pattern now?\""
+    },
+    {
+     "see": "Says that it is not on the graph, so nobody can know.",
+     "means": "That is safe, but sometimes a good guess is possible.",
+     "next": "Ask, \"Would you be surprised by 1000?\""
+    },
+    {
+     "see": "Gives a rough guess and says so.",
+     "means": "That is a good way to talk about what comes next.",
+     "next": "Ask, \"Between which two numbers do you expect it?\""
+    }
+   ],
+   "values": {
+    "The next bar is city D:": "The next bar is city D.",
+    "The next bar is week four:": "The next bar is week four.",
+    "The next bar is yellow:": "The next bar is yellow.",
+    "The next bar is April:": "The next bar is April."
+   }
+  },
+  "which-bar-is-which": {
+   "title": "Which bar is which?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw four bars without names, with a side from 0 to 40 in steps of 10: {b}. Give these clues one at a time: {c}.",
+   "say": "Ask, \"Which bar is which? Which clue helped most?\" Answer: {a}. Then say, \"Now you draw four bars and make up clues for me.\"",
+   "watch": [
+    {
+     "see": "Uses each clue to rule something out.",
+     "means": "Your child may be reasoning from the heights and not only reading them.",
+     "next": "Ask, \"Could you do without one of the clues?\""
+    },
+    {
+     "see": "Guesses after the first clue.",
+     "means": "More than one bar may still fit.",
+     "next": "Ask, \"Which bars could it still be?\""
+    },
+    {
+     "see": "Works out sums or halves with the numbers.",
+     "means": "That is right.",
+     "next": "Ask, \"Could you have seen that without the numbers, by the heights alone?\""
+    },
+    {
+     "see": "Makes up clues that fit two bars.",
+     "means": "This happens to everyone who makes puzzles.",
+     "next": "Solve it aloud, so that your child hears where it gets stuck."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "graph-says": "The first part tells what the bars show. What about the last sentence? Tap one. Then tap the check mark.",
+  "graph-says.true": "The numbers show it. Read, compare or add, and it comes out right.",
+  "graph-says.false": "The numbers show that it is wrong. Read, compare or add, and it comes out differently.",
+  "graph-says.open": "The bars tell how many. They do not tell why, what is better, or what comes next.",
+  "graph-says.no-bar": "There is no bar for city C. Nothing says that the cities go up by the same step."
+ }
+}

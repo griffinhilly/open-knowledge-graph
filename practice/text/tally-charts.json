@@ -1,0 +1,198 @@
+{
+ "title": "Tally charts",
+ "intro": "Your child is learning to make one line for each thing or each time, as it happens, with each kind in its own row. The fifth line goes across the four to make a bundle of 5, and a chart is read by fives and then singles, however wide the marks are.",
+ "errors": {
+  "bundle-as-one": {
+   "means": "Your child may see a bundle as one mark.",
+   "next": "Lay five sticks, the fifth across. Count the sticks in it, then say five for the whole bundle."
+  },
+  "skips-the-crossing-line": {
+   "means": "Your child may not count the line that lies across.",
+   "next": "Make a bundle together and count each stick as it goes down, with the crossing one as five."
+  },
+  "crossing-line-is-extra": {
+   "means": "Your child may count the crossing line twice, or as one on top of five.",
+   "next": "Count the lines of one bundle, touching each once."
+  }
+ },
+ "tasks": {
+  "in-or-out": {
+   "title": "In or out?",
+   "materials": "You need {target}, one rolled-up pair of socks, paper and a crayon.",
+   "setup": "Draw two rows, each with a small picture: one for in and one for out. The throwing place is {far}. Show once how the fifth line in a row goes across the four.",
+   "say": "First ask, \"Will more go in, or out?\" Your child throws ten times and makes one line in the right row after each throw. You keep count of the throws. Then ask, \"How many in? How many out? Was your guess right?\" The two rows together make 10.",
+   "watch": [
+    {
+     "see": "Makes one line after each throw, in the right row.",
+     "means": "Your child may see that each line stands for one throw.",
+     "next": "Add a row for throws that touch the edge."
+    },
+    {
+     "see": "Throws again before making the line.",
+     "means": "The throwing is the fun part.",
+     "next": "Swap: you throw and your child marks."
+    },
+    {
+     "see": "Draws the fifth line standing like the others.",
+     "means": "The count is still right.",
+     "next": "Say, \"The fifth one ties them up.\" Try it on the next five."
+    },
+    {
+     "see": "Has two rows that do not make 10.",
+     "means": "A line may be missing, or one too many. This happens easily.",
+     "next": "Do five throws only and look at the chart after each."
+    }
+   ],
+   "safety": "Throw soft socks only, on a clear floor with nothing breakable near. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "is-this-a-five": {
+   "title": "Is this a five?",
+   "materials": "Paper, a crayon and a soft toy.",
+   "setup": "Draw one good bundle: four lines standing side by side and one across them. Beside it, draw the toy's bundle: {drawn}.",
+   "say": "In the toy's voice: \"Mine is a bundle of five too.\" Ask, \"How many lines did the toy make? What has to change?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Counts {n} and tells what to change.",
+     "means": "Your child may know that the crossing line is one of the five.",
+     "next": "Your child makes a bundle with a slip for you to find."
+    },
+    {
+     "see": "Counts only the standing lines and says {st}.",
+     "means": "Your child may think the crossing line is not one to count.",
+     "next": "Count with one clap for each line, the one across too."
+    },
+    {
+     "see": "Says 5 at once.",
+     "means": "Your child may know the picture and not count the lines.",
+     "next": "Touch and count each line, the crossing one too."
+    },
+    {
+     "see": "Says the crossing line is worth five.",
+     "means": "Your child may take the line for the whole bundle.",
+     "next": "Build one from five craft sticks and ask, \"How many sticks?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Craft sticks are not for a child who mouths things."
+  },
+  "go-on-with-the-row": {
+   "title": "Add to the row",
+   "materials": "Paper and a crayon.",
+   "setup": "Pretend you are counting {what}. Draw the row so far, which is {s}: {row}. A bundle is four lines standing side by side and one across them.",
+   "say": "\"Now {k} more come.\" Your child puts in the lines. Then ask, \"How many altogether?\" The answer: {end}, which is {t}. To get there, {how}.",
+   "watch": [
+    {
+     "see": "Fills up the group, crosses it and starts a new one.",
+     "means": "Your child may see what a bundle needs.",
+     "next": "Name another number of {what} to put in."
+    },
+    {
+     "see": "Starts a new group at once.",
+     "means": "The count can still be right, though the bundles will not all be five.",
+     "next": "Point to the single lines that were there before and ask, \"Is that group full? How many are in it?\""
+    },
+    {
+     "see": "Makes the right lines, then counts them all from one.",
+     "means": "It is a sure way.",
+     "next": "Cover the bundle, say it is five and go on from there."
+    },
+    {
+     "see": "Puts too many or too few.",
+     "means": "Your child may lose count while drawing.",
+     "next": "Say them one at a time: \"Here comes one.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "does-the-chart-tell-the-truth": {
+   "title": "Check the chart",
+   "materials": "{pile}, with the socks single, paper and a crayon.",
+   "setup": "Mix the things in one pile. Draw the chart with a small picture at the start of each row, like this: {chart}.",
+   "say": "\"This chart should tell about our pile. There is a slip in it. How can you find it?\" Your child checks and mends the chart. The answer: {fix}.",
+   "watch": [
+    {
+     "see": "Sorts and counts the things, then counts the lines.",
+     "means": "Your child may see that lines stand for things.",
+     "next": "Your child makes a chart with a slip for you."
+    },
+    {
+     "see": "Puts one thing on each line.",
+     "means": "It is a good way: one line, one thing.",
+     "next": "Ask, \"What if a line is left over? Or a thing?\""
+    },
+    {
+     "see": "Looks only at the chart.",
+     "means": "Your child may forget that it tells about the pile.",
+     "next": "Point to one row and ask, \"Where are the things these lines stand for?\" Then do the other row."
+    },
+    {
+     "see": "Changes the pile to fit the chart.",
+     "means": "That makes them match too.",
+     "next": "Say, \"These are all our things. Can the chart change?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "wide-marks-close-marks": {
+   "title": "Wide marks, close marks",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw two rows, one below the other, about {pet}. Draw the top row big and far apart, so it is the longer row: {wr}. Draw the bottom row small and close: {tr}.",
+   "say": "\"This chart is about {pet}. One kind in each row.\" Ask, \"Which row has more? How do you know?\" Then, \"How many more?\" The answer: the bottom, {t} against {w}, so {d} more.",
+   "watch": [
+    {
+     "see": "Counts by fives and singles and says the bottom.",
+     "means": "Your child may read the marks and not the length.",
+     "next": "Ask, \"How could the longer row really have more?\""
+    },
+    {
+     "see": "Says the top.",
+     "means": "Your child may go by how long the row looks.",
+     "next": "Count each row and write the number beside it."
+    },
+    {
+     "see": "Says {t} for how many more.",
+     "means": "Your child may hear a question about how many are in the bigger row.",
+     "next": "Join each line of the top row to one below and count those left."
+    },
+    {
+     "see": "Says the bottom without counting.",
+     "means": "It is right, but with two choices it may be a guess.",
+     "next": "Ask, \"How many in each?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "loose-or-bundled": {
+   "title": "Loose or bundled",
+   "materials": "Two sheets of paper and a crayon.",
+   "setup": "Before your child looks, draw {a} lines in one long row on sheet one, none across. On sheet two draw {br}. Show one sheet at a time.",
+   "say": "\"How many lines on this sheet?\" Then show the other. Ask, \"Which was easier to read? Why draw the fifth across?\" The answer: {a} on sheet one and {b} on sheet two. A bundle can be read as 5 without counting every line.",
+   "watch": [
+    {
+     "see": "Counts the bundles as 5 and tells why it helps.",
+     "means": "Your child may see what the bundles are for.",
+     "next": "Your child shows a friend how to read one."
+    },
+    {
+     "see": "Counts every line on both sheets.",
+     "means": "It is right too, only slower.",
+     "next": "Cover a bundle and ask, \"How many are hiding here?\""
+    },
+    {
+     "see": "Gets lost on sheet one.",
+     "means": "Long rows of the same thing are hard to keep track of. That is the point.",
+     "next": "Ask, \"What could we draw to make it easier?\""
+    },
+    {
+     "see": "Counts each bundle as one.",
+     "means": "Your child may see one thing where there are five lines.",
+     "next": "Touch the five lines of one bundle, then say 5."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "how-many-marks": {
+   "title": "How many marks?",
+   "about": "This checks whether your child can read one row of tally marks, with bundles of five and single lines, and tap the number it shows."
+  }
+ }
+}

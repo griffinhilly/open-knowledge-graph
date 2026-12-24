@@ -1,0 +1,535 @@
+{
+ "topic": "copular-and-linking-verbs",
+ "understand": {
+  "what": "a linking verb joins the subject to a word that tells what it is or what it is like",
+  "more": "not only is and was: become, seem, stay, turn, grow, get, go, look, sound, smell, taste and feel can link",
+  "test": "put in is or was: the leaves were yellow; if that still fits and tells about the subject, the verb links",
+  "two": "the same verb can link or not: the sky turned gray; Leo turned the page",
+  "after": "the word after a link tells about the subject; mostly it is an adjective or a noun: the bear smells bad",
+  "sure": "each link says something of its own: is, seems, became, stayed"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds the word that a linking verb joins to the subject"
+  },
+  "link": {
+   "claim": "recognize",
+   "does": "tells a link from another use of the same verb"
+  },
+  "differ": {
+   "claim": "explain",
+   "does": "shows how one ending changes the meaning"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "chooses a link for what it says"
+  }
+ },
+ "errors": {
+  "takes-the-subject": {
+   "looks": "taps the subject itself",
+   "suggests": "may answer who or what it is about",
+   "next": "ask: and what is it like, or what is it?"
+  },
+  "takes-the-verb": {
+   "looks": "taps the linking verb",
+   "suggests": "has found the link; the question asks what it joins to",
+   "next": "ask: the milk went ... what?"
+  },
+  "takes-when-or-where": {
+   "looks": "taps a word that tells when, where or how",
+   "suggests": "may take any last word",
+   "next": "ask: does it tell what the subject is like?"
+  },
+  "link-taken-for-doing": {
+   "looks": "says that turned in the sky turned gray is no link",
+   "suggests": "may know turn and grow as things one does",
+   "next": "put in was: the sky was gray"
+  },
+  "doing-taken-for-link": {
+   "looks": "says that turned in Leo turned the page is a link",
+   "suggests": "may have a list of linking verbs in mind",
+   "next": "put in was: Leo was the page?"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the test yet",
+   "next": "say the test for each word in turn"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-like",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "find",
+    "items": [
+     {
+      "s": "The leaves turned yellow in October.",
+      "a": "yellow",
+      "no": {
+       "leaves": "takes-the-subject",
+       "turned": "takes-the-verb",
+       "October": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "My uncle became a nurse.",
+      "a": "nurse",
+      "no": {
+       "uncle": "takes-the-subject",
+       "became": "takes-the-verb"
+      }
+     },
+     {
+      "s": "The bread tasted stale after a week.",
+      "a": "stale",
+      "no": {
+       "bread": "takes-the-subject",
+       "tasted": "takes-the-verb",
+       "week": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "The lake stayed calm all night.",
+      "a": "calm",
+      "no": {
+       "lake": "takes-the-subject",
+       "stayed": "takes-the-verb",
+       "night": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "Our street seems quiet today.",
+      "a": "quiet",
+      "no": {
+       "street": "takes-the-subject",
+       "seems": "takes-the-verb",
+       "today": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "The milk went sour on Monday.",
+      "a": "sour",
+      "no": {
+       "milk": "takes-the-subject",
+       "went": "takes-the-verb",
+       "Monday": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "Amara is the captain this year.",
+      "a": "captain",
+      "no": {
+       "Amara": "takes-the-subject",
+       "is": "takes-the-verb",
+       "year": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "The grass felt cold under my feet.",
+      "a": "cold",
+      "no": {
+       "grass": "takes-the-subject",
+       "felt": "takes-the-verb",
+       "feet": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "Grandma grew tired after lunch.",
+      "a": "tired",
+      "no": {
+       "Grandma": "takes-the-subject",
+       "grew": "takes-the-verb",
+       "lunch": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "At last my answer proved wrong.",
+      "a": "wrong",
+      "no": {
+       "answer": "takes-the-subject",
+       "proved": "takes-the-verb",
+       "last": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "The soup got cold fast.",
+      "a": "cold",
+      "no": {
+       "soup": "takes-the-subject",
+       "got": "takes-the-verb",
+       "fast": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "At noon our kitchen went dark.",
+      "a": "dark",
+      "no": {
+       "kitchen": "takes-the-subject",
+       "went": "takes-the-verb",
+       "noon": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "In summer this river becomes a stream.",
+      "a": "stream",
+      "no": {
+       "river": "takes-the-subject",
+       "becomes": "takes-the-verb",
+       "summer": "takes-when-or-where"
+      }
+     },
+     {
+      "s": "Those boots look new.",
+      "a": "new",
+      "no": {
+       "boots": "takes-the-subject",
+       "look": "takes-the-verb"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "link-or-not",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "l": "it links: tells what the subject is or is like",
+     "n": "no link: nothing tells what the subject is or is like"
+    },
+    "items": [
+     {
+      "t": "The sky TURNED gray.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "Leo GOT hungry.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "The soup WENT cold.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "The shop STAYED open.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "The shy boy GREW brave.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "The map PROVED useful.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "That coat LOOKS warm.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "The stranger APPEARED friendly.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "Fatima BECAME a doctor.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "This sauce TASTES spicy.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "His voice SOUNDED strange.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "The wet dog SMELLED awful.",
+      "g": "l",
+      "e": {
+       "n": "link-taken-for-doing"
+      }
+     },
+     {
+      "t": "Leo TURNED the page.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "Mina GOT a letter.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "We WENT to the lake.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "My aunt GROWS tomatoes.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "She PROVED it with a ruler.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "The doctor LOOKED into my ear.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "The cook TASTED the sauce.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "Yusuf SOUNDED the horn.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "He FELT the wall for the switch.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "I SMELLED the milk first.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "The owl TURNED its head.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      }
+     },
+     {
+      "t": "A deer APPEARED at the gate.",
+      "g": "n",
+      "e": {
+       "l": "doing-taken-for-link"
+      },
+      "w": "deer"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-ending-two-pictures",
+   "can": "differ",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The bear smells bad.",
+      "b": "The bear smells badly.",
+      "d": "in the first the bear stinks; in the second its nose works poorly",
+      "n": "bear"
+     },
+     {
+      "a": "The dog looked hungry.",
+      "b": "The dog looked hungrily at the pie.",
+      "d": "in the first you see that the dog is hungry; in the second it stares at the pie",
+      "n": "dog"
+     },
+     {
+      "a": "The witch turned green.",
+      "b": "The witch turned quickly.",
+      "d": "in the first the witch changes color; in the second the witch spins or turns around fast",
+      "n": "witch"
+     },
+     {
+      "a": "The cat felt soft.",
+      "b": "The cat felt softly for the step.",
+      "d": "in the first its fur is soft; in the second it feels its way with a paw",
+      "n": "cat"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} | {b}",
+   "ask": "child draws or acts both, without saying which is which; you guess | the difference: {d} | ask: which word made the change? which one tells about the {n}?",
+   "watch": [
+    {
+     "see": "makes two clearly different pictures",
+     "means": "may see that one word tells about the subject and the other about the doing",
+     "next": "ask for a pair of their own"
+    },
+    {
+     "see": "draws the same picture twice",
+     "means": "the words look so alike that this is common",
+     "next": "put in was: does it still say the same?"
+    },
+    {
+     "see": "laughs at one of them",
+     "means": "has very likely seen the difference",
+     "next": "ask: what is funny about it?"
+    },
+    {
+     "see": "says: at home we use the one for the other",
+     "means": "many people do when they talk",
+     "next": "say: people understand it; school writing keeps the two apart"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-seems-became-stayed",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The dog is friendly.",
+      "links": "seems, became, stayed",
+      "ex": "seems: it looks so, and we may be wrong; became: it was not so before; stayed: it was so before, and it did not change"
+     },
+     {
+      "line": "The house is empty.",
+      "links": "looks, became, stayed",
+      "ex": "looks: somebody may still be in there; became: people moved out; stayed: nobody came to live there"
+     },
+     {
+      "line": "The king is angry.",
+      "links": "sounds, grew, remained",
+      "ex": "sounds: we go by his voice; grew: it came little by little; remained: he did not calm down"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line} | under it: {links}",
+   "ask": "child puts each verb in place of is, one at a time | ask each time: what do we know now? how sure is the speaker? was it always so? | for example: {ex} | then ask: which one would you use to begin a story, and why?",
+   "watch": [
+    {
+     "see": "tells how two of them differ",
+     "means": "may see that each link says something of its own",
+     "next": "look for seems or became in a book"
+    },
+    {
+     "see": "says they all mean is",
+     "means": "true in part: they all join the same two things",
+     "next": "ask: which one says it may not be so?"
+    },
+    {
+     "see": "finds that one does not fit",
+     "means": "may well be right",
+     "next": "ask what would have to change"
+    },
+    {
+     "see": "uses another verb, such as remained or looked",
+     "means": "good, if it joins the two",
+     "next": "put it on the list"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sense verbs only": "verbs-intro plays that game; here come turn, get, go, stay, prove",
+  "is with where, as in she is at home": "books name it in different ways",
+  "the word copular": "named once in the lesson, asked nowhere"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Linking_verb",
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/link-verbs",
+  "https://owl.purdue.edu/owl/general_writing/grammar/adjective_or_adverb/index.html",
+  "https://web.mit.edu/21.guide/badly.htm"
+ ],
+ "lines": {
+  "find": "the verb is a link. tap the word that tells what the subject is, or what it is like",
+  "find.why": "the linking verb works like an equals sign; ask: what is the subject, or what is it like?",
+  "link": "what does the verb in capitals do here?",
+  "link.l": "put in is or was and the sentence still tells what the subject is, or what it is like",
+  "link.n": "nothing here tells what the subject is or is like; put in is or was and the sentence turns silly or breaks",
+  "link.deer": "the deer came into sight; at the gate tells where, not what the deer is like"
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "title": "Ways to put a picture together",
+ "intro": "Your child is learning seven principles, which are ways to arrange a picture. Other books name other ones, and nobody needs all of them at once.",
+ "errors": {
+  "mixes-balance-and-unity": {
+   "means": "Your child may use one word for \"it looks good\".",
+   "next": "Ask, \"Is it about left and right, or about one family?\""
+  },
+  "mixes-contrast-and-emphasis": {
+   "means": "The two often come together.",
+   "next": "Ask, \"Is one thing seen first now, or are two sorts of things clearer to tell apart?\""
+  },
+  "mixes-pattern-and-rhythm": {
+   "means": "The two often come together.",
+   "next": "Clap the row and ask, \"Do the gaps change?\""
+  },
+  "mixes-movement-and-rhythm": {
+   "means": "Both speak of moving.",
+   "next": "Ask, \"Does it lead somewhere?\""
+  },
+  "far-off": {
+   "means": "Your child may not know the word yet.",
+   "next": "Say, \"Tell me in your own words what is different now.\""
+  }
+ },
+ "tasks": {
+  "what-did-the-change-bring": {
+   "title": "What did the change bring?",
+   "about": "Your child names the principle that one change has brought in."
+  },
+  "two-dials-up": {
+   "title": "Two dials up",
+   "materials": "You need paper, and crayons or colored scraps.",
+   "setup": "Think of seven dials, as on a music box. Each can be turned up or down.",
+   "say": "Say, \"Make a picture of {for}. Turn up {up} and turn down {down}. Before you begin, say in one sentence how one will see that.\" Halfway, ask, \"At arm's length, are the two dials up?\" Show it to somebody, read out all seven words (balance, contrast, emphasis, movement, pattern, rhythm, unity) and ask which two are loud. Ask your child, \"Did one of them get in the way of the other?\"",
+   "watch": [
+    {
+     "see": "Has a plan before starting and checks it.",
+     "means": "Your child uses the words as tools.",
+     "next": "Ask, \"What if you turned one more dial down?\""
+    },
+    {
+     "see": "The viewer hears other dials.",
+     "means": "That is a finding, not a failure.",
+     "next": "Ask, \"Where did you see that?\""
+    },
+    {
+     "see": "Wants all seven at full power.",
+     "means": "Your child may think more is better.",
+     "next": "Try it on a small scrap and ask, \"What is seen first?\""
+    },
+    {
+     "see": "Asks what movement was again.",
+     "means": "The words are many.",
+     "next": "Say, \"Something that leads the eye.\""
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  },
+  "set-the-table-by-a-word": {
+   "title": "Arrange by a secret word",
+   "materials": "You need {place}, with only the things that are there.",
+   "setup": "Use nothing breakable and nothing hot. Clear a space first.",
+   "say": "Say, \"Arrange it by one secret word, {p1} or {p2}.\" Before you guess, say what you see: things that come back, one main thing, or a way that leads somewhere. Guess. Then your child does the other word with the same things. Ask, \"What did you move? Which way would be handy every day? Is it the same as the one that looks best?\"",
+   "watch": [
+    {
+     "see": "Moves only a few things, and the word is clear.",
+     "means": "Your child sees what does the work.",
+     "next": "Ask, \"Could a third word be done too?\""
+    },
+    {
+     "see": "You guess a different word.",
+     "means": "The two often come together.",
+     "next": "Ask, \"What should I have looked at?\""
+    },
+    {
+     "see": "Makes it neat both times.",
+     "means": "Neat is a word of its own.",
+     "next": "Ask, \"What does neat have more of, pattern or unity?\""
+    },
+    {
+     "see": "The handy way is another one.",
+     "means": "That is good thinking.",
+     "next": "Ask, \"When does looking good matter more?\""
+    }
+   ],
+   "safety": "Nothing sharp and nothing that can break. Nothing on the floor where people walk."
+  },
+  "which-one-does-the-most": {
+   "title": "Which one does the most?",
+   "materials": "You need {pic} and the seven words on slips: balance, contrast, emphasis, movement, pattern, rhythm, unity.",
+   "setup": "Lay the slips face up.",
+   "say": "Say, \"Each of us secretly takes the word that does the most work in this picture.\" Take turns. Say the word, point to the proof and say what would happen without it. The other may ask, \"Where do you see that?\" You may change your mind. Ask at the end, \"Could both be right? Which word has nothing to do here at all?\" This time your child begins, next time you.",
+   "watch": [
+    {
+     "see": "Points and says what would be lost.",
+     "means": "Your child argues from the picture.",
+     "next": "Ask, \"What is the best proof against your word?\""
+    },
+    {
+     "see": "Says only that it looks nice.",
+     "means": "Your child has not looked for a cause yet.",
+     "next": "Ask, \"What would you cover up to spoil it?\""
+    },
+    {
+     "see": "Takes your word.",
+     "means": "Your child may want to be right.",
+     "next": "Next time write the words down before talking."
+    },
+    {
+     "see": "Changes sides.",
+     "means": "Your child is open to reasons.",
+     "next": "Ask, \"What convinced you?\""
+    }
+   ],
+   "safety": "Small pieces: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "ch.size": "What does this one photo have now? Tap one. Then tap the check mark.",
+  "ch.size.why": "One place is seen before the others now.",
+  "ch.colors": "What has grown on the poster? Tap one. Then tap the check mark.",
+  "ch.colors.why": "The parts look like one family now.",
+  "ch.border": "What has the edge of the page got? Tap one. Then tap the check mark.",
+  "ch.border.why": "Two things come back again and again in the same order.",
+  "ch.shift": "What does this help most? Tap one. Then tap the check mark.",
+  "ch.shift.why": "She wants left and right to weigh about the same.",
+  "ch.drums": "You could clap it. What does the row have? Tap one. Then tap the check mark.",
+  "ch.drums.why": "Gaps in a row work like the beat in music.",
+  "ch.ground": "What has grown between letters and wall? Tap one. Then tap the check mark.",
+  "ch.ground.why": "Light and dark are far apart now.",
+  "ch.steps": "What do the footprints give the eye? Tap one. Then tap the check mark.",
+  "ch.steps.why": "They lead the eye along a way.",
+  "ch.spot": "What does the lamp have? Tap one. Then tap the check mark.",
+  "ch.spot.why": "The eye goes there before it goes anywhere else.",
+  "ch.frame": "What have the drawings gained? Tap one. Then tap the check mark.",
+  "ch.frame.why": "The same frame makes one set of the four.",
+  "ch.all": "What is the poster missing? Tap one. Then tap the check mark.",
+  "ch.all.why": "The principles are tools. You take the ones that help your plan."
+ }
+}

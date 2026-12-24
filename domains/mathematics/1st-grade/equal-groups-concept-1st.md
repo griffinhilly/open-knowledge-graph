@@ -25,12 +25,21 @@ status: validated
 Groups are equal when they have the same number of objects. Three groups of 2 apples each is 'equal groups.' Seeing 2 + 2 + 2 as 'three groups of 2' introduces the idea that repeated equal groups lead to multiplication, a bridge from addition.
 
 ## How It's Best Learned
-Start with 12 counters and paper plates. The learner sorts the counters onto plates in different ways: 4 plates of 3, then 3 plates of 4, then 6 plates of 2. For each sort, they say the description ("4 groups of 3") and write the matching sentence (3 + 3 + 3 + 3 = 12). Then add a mixed set, such as 2, 4, 2 and 4, to show what unequal groups look like.
+Use dried beans, buttons or blocks as counters. Small things such as beans or paper squares are a choking risk for a child under 3 or one who mouths things.
+
+1. Put 3 counters on each of two plates. Ask your child, "How many plates? How many on each?" Say, "2 groups of 3."
+2. Take 12 counters and make 4 plates of 3. Say, "4 groups of 3." Only then write 3 + 3 + 3 + 3 = 12, one number for each plate.
+3. Move them to 3 plates of 4: 3 groups of 4, 4 + 4 + 4 = 12. Ask what stayed the same (12) and what changed (the groups).
+4. Make a set that is not equal: 2, 4, 2 and 4. It is also 12, but these are not equal groups.
+5. Go the other way. Write 5 + 5 and let your child draw the groups.
+
+If your child is stuck, go back to two plates. Point to one plate and write its number, then the next.
 
 ## Common Misconceptions
-- Any set of groups that adds up to a nice total is equal groups. (Every group must have the same number. 2 + 4 + 2 + 4 makes 12, but the groups are not equal.)
-- "3 groups of 4" and "4 groups of 3" mean the same thing. (They have the same total, 12, but the number of groups and the size of each group are switched.)
-- The number of groups tells you the total. (The total comes from adding the group size once for each group. 4 groups of 3 is 3 + 3 + 3 + 3 = 12, not 4.)
+- Your child calls 2, 4, 2 and 4 equal groups since they make 12. Have your child say the number on each plate aloud, and ask, "Are they all the same?"
+- Your child says that 3 groups of 4 and 4 groups of 3 are just the same. Draw both. The total is 12 both times, but the groups are not the same.
+- Your child writes 4 + 4 + 4 for 4 groups of 3. Point to one group and ask how many are in it. Write that number once for each group.
+- Your child gives the number of groups as the total, such as 4 for 4 groups of 3. Count what is in the groups, not the plates.
 
 ## Questions
 
@@ -39,7 +48,7 @@ Start with 12 counters and paper plates. The learner sorts the counters onto pla
   type: multiple-choice
   options:
     - "4 + 3 = 7 — because there are 4 apples and 3 bags"
-    - "4 + 4 + 4 = 12 — because the same group size (4) is repeated once for each of the 3 groups"
+    - "4 + 4 + 4 = 12 — because each of 3 bags holds 4"
     - "3 + 3 + 3 + 3 = 12 — because we add the number of bags four times"
     - "12 ÷ 3 = 4 — because division reveals the group size"
   answer: 1
@@ -49,7 +58,7 @@ Start with 12 counters and paper plates. The learner sorts the counters onto pla
   type: multiple-choice
   options:
     - "There is no mathematical difference — both describe the same 12 objects"
-    - "Seeing equal groups reads the mathematical structure (same-size units) rather than just the total quantity"
+    - "Seeing groups shows that the 12 is made of equal parts"
     - "Seeing groups is only useful when the groups are different colors or shapes"
     - "Seeing 12 counters is more accurate because you count every object individually"
   answer: 1

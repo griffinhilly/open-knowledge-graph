@@ -1,0 +1,592 @@
+{
+ "topic": "counting-to-100-2nd-grade",
+ "understand": {
+  "round": "one to nine come round again after every tens word from twenty on",
+  "few": "28 words are enough for the whole count",
+  "chart": "with 1 to 10 in the top row, one row down is 10 more, one step right is 1 more",
+  "cross": "the hard places are where a new ten or a new hundred starts, forward and back"
+ },
+ "can": {
+  "go": {
+   "claim": "produce",
+   "does": "goes on by ones, forward and back, above all across a new ten and past 100"
+  },
+  "chart": {
+   "claim": "recognize",
+   "does": "finds the neighbors of a number in a number chart"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "finds and mends a slip where a ten or hundred is crossed"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains how so few words make so many numbers"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts how many pages there are from one page to another"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types 1, the size of the step",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks another neighbor of the same number",
+   "suggests": "may mix up rows and steps, or up and down",
+   "next": "draw the top two rows of the chart and point: what changes when you go down?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a number far away",
+   "suggests": "may be guessing",
+   "next": "find the number in a chart first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-number-is-missing",
+   "can": "go",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     1,
+     1
+    ],
+    "max": 120,
+    "missing": true,
+    "turn": 0.8
+   },
+   "items": 8
+  },
+  {
+   "id": "around-a-number-in-the-chart",
+   "can": "chart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "chart",
+    "pairs": [
+     {
+      "q": "one row below 14",
+      "a": "24",
+      "near": [
+       "4",
+       "15",
+       "13"
+      ]
+     },
+     {
+      "q": "one row above 14",
+      "a": "4",
+      "near": [
+       "24",
+       "15",
+       "13"
+      ]
+     },
+     {
+      "q": "next, to the right of 14",
+      "a": "15",
+      "near": [
+       "24",
+       "4",
+       "13"
+      ]
+     },
+     {
+      "q": "next, to the left of 14",
+      "a": "13",
+      "near": [
+       "24",
+       "4",
+       "15"
+      ]
+     },
+     {
+      "q": "one row below 25",
+      "a": "35",
+      "near": [
+       "15",
+       "26",
+       "24"
+      ]
+     },
+     {
+      "q": "one row above 25",
+      "a": "15",
+      "near": [
+       "35",
+       "26",
+       "24"
+      ]
+     },
+     {
+      "q": "next, to the right of 25",
+      "a": "26",
+      "near": [
+       "35",
+       "15",
+       "24"
+      ]
+     },
+     {
+      "q": "next, to the left of 25",
+      "a": "24",
+      "near": [
+       "35",
+       "15",
+       "26"
+      ]
+     },
+     {
+      "q": "one row below 36",
+      "a": "46",
+      "near": [
+       "26",
+       "37",
+       "35"
+      ]
+     },
+     {
+      "q": "one row above 36",
+      "a": "26",
+      "near": [
+       "46",
+       "37",
+       "35"
+      ]
+     },
+     {
+      "q": "next, to the right of 36",
+      "a": "37",
+      "near": [
+       "46",
+       "26",
+       "35"
+      ]
+     },
+     {
+      "q": "next, to the left of 36",
+      "a": "35",
+      "near": [
+       "46",
+       "26",
+       "37"
+      ]
+     },
+     {
+      "q": "one row below 47",
+      "a": "57",
+      "near": [
+       "37",
+       "48",
+       "46"
+      ]
+     },
+     {
+      "q": "one row above 47",
+      "a": "37",
+      "near": [
+       "57",
+       "48",
+       "46"
+      ]
+     },
+     {
+      "q": "next, to the right of 47",
+      "a": "48",
+      "near": [
+       "57",
+       "37",
+       "46"
+      ]
+     },
+     {
+      "q": "next, to the left of 47",
+      "a": "46",
+      "near": [
+       "57",
+       "37",
+       "48"
+      ]
+     },
+     {
+      "q": "one row below 58",
+      "a": "68",
+      "near": [
+       "48",
+       "59",
+       "57"
+      ]
+     },
+     {
+      "q": "one row above 58",
+      "a": "48",
+      "near": [
+       "68",
+       "59",
+       "57"
+      ]
+     },
+     {
+      "q": "next, to the right of 58",
+      "a": "59",
+      "near": [
+       "68",
+       "48",
+       "57"
+      ]
+     },
+     {
+      "q": "next, to the left of 58",
+      "a": "57",
+      "near": [
+       "68",
+       "48",
+       "59"
+      ]
+     },
+     {
+      "q": "one row below 62",
+      "a": "72",
+      "near": [
+       "52",
+       "63",
+       "61"
+      ]
+     },
+     {
+      "q": "one row above 62",
+      "a": "52",
+      "near": [
+       "72",
+       "63",
+       "61"
+      ]
+     },
+     {
+      "q": "next, to the right of 62",
+      "a": "63",
+      "near": [
+       "72",
+       "52",
+       "61"
+      ]
+     },
+     {
+      "q": "next, to the left of 62",
+      "a": "61",
+      "near": [
+       "72",
+       "52",
+       "63"
+      ]
+     },
+     {
+      "q": "one row below 73",
+      "a": "83",
+      "near": [
+       "63",
+       "74",
+       "72"
+      ]
+     },
+     {
+      "q": "one row above 73",
+      "a": "63",
+      "near": [
+       "83",
+       "74",
+       "72"
+      ]
+     },
+     {
+      "q": "next, to the right of 73",
+      "a": "74",
+      "near": [
+       "83",
+       "63",
+       "72"
+      ]
+     },
+     {
+      "q": "next, to the left of 73",
+      "a": "72",
+      "near": [
+       "83",
+       "63",
+       "74"
+      ]
+     },
+     {
+      "q": "one row below 87",
+      "a": "97",
+      "near": [
+       "77",
+       "88",
+       "86"
+      ]
+     },
+     {
+      "q": "one row above 87",
+      "a": "77",
+      "near": [
+       "97",
+       "88",
+       "86"
+      ]
+     },
+     {
+      "q": "next, to the right of 87",
+      "a": "88",
+      "near": [
+       "97",
+       "77",
+       "86"
+      ]
+     },
+     {
+      "q": "next, to the left of 87",
+      "a": "86",
+      "near": [
+       "97",
+       "77",
+       "88"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-count-that-slipped",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "88, 89, 90, 100",
+      "w": "after 90 comes 91; it went on by tens",
+      "r": "91"
+     },
+     {
+      "s": "98, 99, 100, 200",
+      "w": "after 100 comes 101; it jumped a whole hundred",
+      "r": "101"
+     },
+     {
+      "s": "108, 109, 200, 201",
+      "w": "after 109 comes 110; a new ten starts, not a new hundred",
+      "r": "110"
+     },
+     {
+      "s": "73, 72, 71, 69",
+      "w": "after 71, going back, comes 70; it was left out",
+      "r": "70"
+     },
+     {
+      "s": "102, 101, 100, 90",
+      "w": "after 100, going back, comes 99; it went back a whole ten",
+      "r": "99"
+     },
+     {
+      "s": "62, 61, 60, 69",
+      "w": "after 60, going back, comes 59; it began again with the sixties",
+      "r": "59"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the numbers as you say them: {s}",
+   "ask": "say: someone counted by ones, and this came out | ask: is each step just one? where does it go wrong? what should come there? | then: go on from there with four more | answer: {w}",
+   "watch": [
+    {
+     "see": "finds the place and says {r}",
+     "means": "may know how the count crosses a ten",
+     "next": "ask: where in the count to 100 does this happen again?"
+    },
+    {
+     "see": "feels that it is wrong, cannot say what comes",
+     "means": "may lack the word for the next ten or hundred",
+     "next": "count toward that place together, slowly, the same way as the row runs"
+    },
+    {
+     "see": "finds nothing wrong",
+     "means": "may go by the sound",
+     "next": "write the numbers in a row: how far is it from each one to the next?"
+    },
+    {
+     "see": "mends it, then goes the other way",
+     "means": "may have lost the direction",
+     "next": "ask: were the numbers getting larger or smaller?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-few-words-are-enough",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "guess first: 100 words, 50, or fewer?",
+      "guess first: how many words would you have to teach someone who speaks no English?"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "two lists: words that are new, words made from old ones",
+   "ask": "say: we count to one hundred and write down each number word only when it brings a new word. {start} | go through: one, two, three ... | ask at twenty-one: is this a new word? | ask at the end: where did new words stop coming so fast? why? | answer: 28 words: 19 for one to nineteen, 8 for twenty, thirty ... ninety, and hundred",
+   "watch": [
+    {
+     "see": "sees that from twenty on only the tens words are new",
+     "means": "may see how the count is built",
+     "next": "ask: how many more words to count to 999? answer: none"
+    },
+    {
+     "see": "gets 27 or 29",
+     "means": "close | 27: one word was left out, often hundred | 29: one was written twice, or zero was counted",
+     "next": "ask: which word did you leave out, or write twice?"
+    },
+    {
+     "see": "gets 21 or 22, since thirteen to nineteen are heard as made of parts",
+     "means": "fair | thirteen is three and ten; one to twelve, the tens words and hundred are 21, and -teen may count as one more",
+     "next": "ask: which two parts do you hear in sixteen?"
+    },
+    {
+     "see": "writes twenty-one as a new word",
+     "means": "fair, it is one written word | here it is made from two old ones",
+     "next": "ask: which two words do you hear in it?"
+    },
+    {
+     "see": "asks why eleven and twelve are so odd",
+     "means": "a good question: they are old words that once meant one left and two left, after ten",
+     "next": "say thirteen slowly: which two parts do you hear?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-pages-is-that",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 38,
+      "b": 52,
+      "d": 14,
+      "n": 15,
+      "s": 40
+     },
+     {
+      "a": 27,
+      "b": 41,
+      "d": 14,
+      "n": 15,
+      "s": 29
+     },
+     {
+      "a": 65,
+      "b": 83,
+      "d": 18,
+      "n": 19,
+      "s": 67
+     },
+     {
+      "a": 49,
+      "b": 60,
+      "d": 11,
+      "n": 12,
+      "s": 51
+     },
+     {
+      "a": 86,
+      "b": 104,
+      "d": 18,
+      "n": 19,
+      "s": 88
+     }
+    ]
+   },
+   "materials": "a book with at least 110 numbered pages | paper and pencil",
+   "setup": "open the book at page {a}",
+   "ask": "say: you read from page {a} to page {b}, both of them too | ask: how many pages do you read? guess first | then: how can you be sure? turn the pages and count, if you like: both sides of each sheet | then try a small one: from page {a} to page {s} | answer: {n} | page {a} to {s}: 3 pages",
+   "watch": [
+    {
+     "see": "counts the pages and says {n}",
+     "means": "may keep the count apart from the page numbers",
+     "next": "ask: how could you find it without turning the pages?"
+    },
+    {
+     "see": "says {d}",
+     "means": "may take one number from the other and leave out the first page",
+     "next": "try {a} to {s}: count them on your fingers"
+    },
+    {
+     "see": "says {b}",
+     "means": "may give the last number seen",
+     "next": "ask: did you read the pages before {a} too?"
+    },
+    {
+     "see": "loses the count where a new ten starts",
+     "means": "a common place to stumble",
+     "next": "say the last three numbers together and go on"
+    },
+    {
+     "see": "says about half of {n}",
+     "means": "may count sheets or turns, not pages",
+     "next": "look at one sheet: which page number is on the front? which on the back?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "first count to 100, rows of ten": "counting-to-100",
+  "counting by tens": "skip-counting-by-10s",
+  "what the digits are worth": "place-value-tens-and-ones-2nd-grade"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10506169",
+  "https://portal.ct.gov/-/media/sde/ct-core-standards/2014/07/ctdt_gr2_nbt_2.pdf"
+ ],
+ "lines": {
+  "chart": "A number chart has ten numbers in each row. The top row is 1 to 10. Which number is it?",
+  "chart.why": "one row down is 10 more, one row up is 10 less; one step right is 1 more, one step left is 1 less"
+ }
+}

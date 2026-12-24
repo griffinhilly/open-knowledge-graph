@@ -22,60 +22,80 @@ status: validated
 # Transitive and Intransitive Verbs
 
 ## Core Idea
-Transitive verbs require a direct object to complete their meaning ("She wrote a letter"), while intransitive verbs are complete without an object ("The cat slept"). Some verbs function as both—"read" is transitive in "I read the book" and intransitive in "I read." Understanding transitivity helps clarify whether a verb can take an object.
+In Ana rang the bell, the bell is the object, so the verb is used transitively. In the bell rang at noon there is no object, so the verb is used intransitively. Many verbs work both ways, such as eat, read, sing, break and open. Some mostly need an object, like fix and carry. Some mostly take none, like sleep and arrive. Look at the sentence, not only at the verb. To check, ask what or whom after the verb and see whether the sentence itself answers. A linking verb has no object: in Fatima became a doctor, doctor tells what Fatima is, not somebody else.
 
 ## How It's Best Learned
-Test a verb by asking "What?" or "Whom?" after it. If the question needs an answer, the verb is transitive. "She wrote what?" (a letter) = transitive; "The cat slept what?" (no answer) = intransitive.
+Find the verb. Then ask what or whom right after it. Ana rang what? The bell. The answer must stand in the sentence, so we ate at six gives none.
+
+Check by putting it or them in its place: Ana rang it.
+
+Watch for words that tell when, where or how. She runs every morning does not mean what she runs it means.
+
+Collect verbs that go both ways, as in the glass broke and Tom broke the glass. Act verbs out too: stir needs a thing, and sneeze does not.
+
+If you are stuck, cross out all the words for when, where and how. What is left after the verb?
 
 ## Common Misconceptions
-- Assuming all action verbs are transitive (many actions are intransitive: "run," "sit," "laugh").
-- Not recognizing that the same verb can be transitive in one sentence and intransitive in another depending on context.
+- You think each verb has one kind. Compare they sang all day with they sang two songs.
+- You take when or where for the object. In we slept all day, all day tells how long.
+- You think verbs always have an object. Laugh, run and sneeze need none.
+- You think a sentence without an object is unfinished. The bell rang is whole.
 
 ## Questions
 
 ```yaml
-- question: "In the sentence 'She runs every morning,' is 'runs' transitive or intransitive — and how can you tell?"
+- question: "She runs every morning. What does every morning tell us?"
   type: multiple-choice
   options:
-    - "Transitive — running is an action verb, and all action verbs require a direct object"
-    - "Intransitive — asking 'Runs what?' yields no meaningful answer; the verb is complete without an object"
-    - "Transitive — 'every morning' is the direct object of 'runs'"
-    - "It is impossible to determine without knowing whether she runs fast or slow"
+    - "what she runs"
+    - "when she runs"
+    - "who runs then"
+    - "where she runs"
   answer: 1
-  explanation: "The test for transitivity is: ask 'What?' or 'Whom?' after the verb. 'She runs what?' has no sensible answer — the action is self-contained. So 'runs' is intransitive here. Option A states the common misconception that all action verbs are transitive; many actions (run, sit, laugh, arrive, sleep) are intransitive. Option C misidentifies a time adverbial ('every morning') as a direct object."
+  explanation: "It tells when, so it is no object. In she runs a shop, a shop is the object."
 
-- question: "Which of the following sentences uses its verb as TRANSITIVE?"
+- question: "In which sentence does the verb have an object?"
   type: multiple-choice
   options:
-    - "The baby laughed."
-    - "She reads every night."
-    - "He ate the entire pizza."
-    - "The stars shone."
+    - "The door opened slowly."
+    - "The door opened at six."
+    - "Luis opened the door."
+    - "The old door opened."
   answer: 2
-  explanation: "In 'He ate the entire pizza,' asking 'Ate what?' gives a clear answer: the entire pizza. The pizza is the direct object, making 'ate' transitive. In all the other sentences — 'laughed,' 'reads' (with no object specified), 'shone' — asking 'What?' or 'Whom?' after the verb yields no required answer, so those verbs are intransitive in those sentences."
+  explanation: "Opened what? The door. In the others, nothing in the sentence answers what."
 
-- question: "A verb like 'eat' is permanently either transitive or intransitive — its category does not change from one sentence to another."
-  type: true-false
-  answer: false
-  explanation: "Many verbs can be both transitive and intransitive depending on context. 'She eats' (intransitive — no object needed) versus 'She eats salad' (transitive — 'salad' is the direct object). Transitivity is a property of the verb *in a particular sentence*, not of the verb in isolation. This is why the 'What? / Whom?' test must be applied sentence by sentence."
-
-- question: "In a transitive sentence, removing the direct object makes the sentence feel incomplete or raises an immediate question."
+- question: "Eat can be used with an object or without one."
   type: true-false
   answer: true
-  explanation: "This incompleteness is the diagnostic test. 'She threw.' immediately invites 'Threw what?' — the action feels unfinished without a receiver. By contrast, 'She arrived.' is perfectly complete: 'Arrived what?' makes no sense. The felt incompleteness signals that the verb is transitive and requires an object."
+  explanation: "We eat at six has none. We eat soup has one."
 
-- question: "How would you determine whether a verb is transitive or intransitive in a given sentence? Explain the test and why it works."
+- question: "If you take the object away, a sentence is always broken."
+  type: true-false
+  answer: false
+  explanation: "Take she reads long books: she reads is still whole. Take he fixed the bike: with he fixed, something is missing."
+
+- question: "How do you find out whether a verb has an object in a sentence?"
   type: short-answer
-  answer: "Ask 'What?' or 'Whom?' immediately after the verb. If the question demands an answer for the sentence to feel complete, the verb is transitive — it transfers the action to a direct object. If the question produces no meaningful answer and the sentence is already complete, the verb is intransitive. The test works because transitive verbs by definition require a receiver; the felt incompleteness without one is the signal."
-  explanation: "For example: 'She built ___?' — something is clearly missing; 'built' is transitive. 'He slept ___?' — no answer is needed; 'slept' is intransitive. Applying this test sentence-by-sentence handles verbs that can be both (like 'read' or 'eat'), because the context determines whether an object is present and required."
+  answer: "Ask what or whom after the verb. If the sentence itself gives the answer, that is the object. Check with it or them."
+  explanation: "Ana rang the bell: rang what? The bell: Ana rang it. The bell rang at noon gives no answer to what."
 ```
 
 ## Explainer
 
-From your study of verbs, you know that a verb expresses an action or state. **Transitivity** describes whether that action reaches out and touches something else — whether it requires a receiver, or whether it is complete in itself. This distinction shapes sentence structure in ways that matter for writing clearly and for understanding grammar concepts ahead, like direct objects and passive voice.
+Read these two: Ana rang the bell. The bell rang.
 
-A **transitive verb** carries its action across to an object. Think of it as a transfer: the action moves from the subject through the verb to something on the other side. "She threw the ball." The throwing doesn't just happen — it happens *to* the ball. The ball is the **direct object**, the thing that receives the action. If you remove it ("She threw."), the sentence feels unfinished — you want to ask "Threw what?" That incompleteness is the signal that the verb is transitive.
+In the first one, the verb reaches something. Rang what? The bell. That is the object. A verb with an object is used transitively. The part trans means across.
 
-An **intransitive verb** completes its action without needing a receiver. "The baby laughed." Laughed what? The question doesn't make sense — the action is entirely contained within the verb. "She arrived." "He slept." "The stars shone." These verbs describe events that happen without transferring to an object. The sentence is complete as it stands.
+The second one has no object. There the verb is used intransitively. Other words can follow a verb like that. In the bell rang at noon, at noon tells when. It does not tell what was rung. Words for when and where are no objects, so she runs every morning has none, and neither does we slept all day.
 
-The most important nuance is that **many verbs can be both**, depending on context. Consider "read": "She reads every night" (intransitive — no object, the reading is self-contained) versus "She reads mysteries" (transitive — mysteries is the object). The verb hasn't changed; the structure around it has. "Eat," "grow," "run," and dozens of other common verbs work this way. The same verb can be transitive in one sentence and intransitive in another, which is why transitivity is always a property of the verb *in a particular sentence*, not the verb in isolation. The test remains the same: ask "What?" or "Whom?" after the verb. If an answer is required for the sentence to feel complete, the verb is transitive. If no answer is needed, it's intransitive.
+Here is a test. Put it or them in. Ana rang it sounds fine. Take we slept all day. We slept it does not work.
+
+Many verbs go both ways. We ate, and we ate six eggs. She reads, and she reads long books.
+
+Some change who stands in front. With break, open and sink, the same thing can stand before or after the verb. Tom broke the glass. The glass broke. The second one does not say who did it.
+
+Some verbs nearly always want an object. If someone says he fixed, you ask: what? Some hardly ever take one: he arrived; she sneezed.
+
+Many dictionaries mark this. Look for the words transitive and intransitive, or a short form of them. The front of the dictionary explains it.
+
+Why does this help? You notice when something is missing. You also notice when somebody leaves out who did it.

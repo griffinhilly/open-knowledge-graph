@@ -1,0 +1,164 @@
+{
+ "title": "Talking things through",
+ "intro": "Your child is learning to think together with others, so that each reply uses what someone else said. Useful moves are adding, asking what was meant, disagreeing with a reason and summing up.",
+ "errors": {
+  "agree-word": {
+   "means": "Your child may be listening to the first words only.",
+   "next": "Ask, \"What does the rest have to do with the wolf?\""
+  },
+  "question-as-attack": {
+   "means": "Your child may hear every question as doubt.",
+   "next": "Ask, \"Does it say she is wrong, or does it want to know more?\""
+  },
+  "disagree-is-off-topic": {
+   "means": "Your child may think that a good reply must agree.",
+   "next": "Ask, \"Is it still about the wolf?\""
+  },
+  "one-voice-only": {
+   "means": "Your child may remember the last or loudest speaker.",
+   "next": "Ask, \"Would the others say that is what we talked about?\""
+  },
+  "adds-own-idea": {
+   "means": "Your child may be mixing their own ideas into the summary.",
+   "next": "Ask, \"Who said that?\""
+  },
+  "talks-past-it": {
+   "means": "Your child may be thinking about the topic, not about the talk.",
+   "next": "Ask, \"What is going wrong here?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "what-does-the-reply-do": {
+   "title": "What the reply does",
+   "about": "Your child tells whether a reply adds, asks, disagrees or starts something else."
+  },
+  "what-now": {
+   "title": "What would help",
+   "about": "Your child picks a fair summary or what would help a group now."
+  },
+  "use-what-they-said": {
+   "title": "Build on it",
+   "materials": "About ten spoons or strips of paper.",
+   "setup": "You need two or more people. Nobody has to agree. Here is the question: {q}",
+   "say": "\"Say what you think and why.\" After that, each speaker first uses something the other just said: \"I want to add ...\", \"What do you mean by ...?\" or \"I see it differently, because ...\" Each such reply gets a spoon in the chain. After five spoons, your child sums up, including where you don't agree.",
+   "watch": [
+    {
+     "see": "Takes up your point, for it or against it.",
+     "means": "Your child may be listening in order to answer you.",
+     "next": "Try it with a third person."
+    },
+    {
+     "see": "Waits and then says their own next point.",
+     "means": "That is common, with grown-ups too.",
+     "next": "Ask, \"What did I say just before? Use a bit of it.\""
+    },
+    {
+     "see": "Agrees with everything.",
+     "means": "Your child may want to be nice.",
+     "next": "Say, \"Now find one thing that does not convince you.\""
+    },
+    {
+     "see": "Looks away or moves while you speak, then uses what you said.",
+     "means": "Your child was listening. People do it in different ways.",
+     "next": "There is nothing to mend."
+    },
+    {
+     "see": "The summary holds only one side.",
+     "means": "Your own side is easier to remember.",
+     "next": "Ask, \"And what would I say we talked about?\""
+    }
+   ]
+  },
+  "mend-the-talk": {
+   "title": "Mend the talk",
+   "materials": "Nothing needed.",
+   "setup": "Read this with different voices, or let your child read a part: {talk}",
+   "say": "\"Where does it go wrong?\" One view: {wrong}. \"Change one line so the talk gets better.\" Carry the talk on together from there. One way: {fix}",
+   "watch": [
+    {
+     "see": "Changes one line and the talk goes on.",
+     "means": "Your child may see what a reply can do.",
+     "next": "Have your child write a bad talk for you to mend."
+    },
+    {
+     "see": "Says who is bad.",
+     "means": "Your child may look at the people first.",
+     "next": "Ask, \"Which sentence made it hard?\""
+    },
+    {
+     "see": "Mends it so that everybody agrees.",
+     "means": "That is one way, and there are others.",
+     "next": "Ask, \"Can they disagree and still get on?\""
+    },
+    {
+     "see": "Mends a different line from the one shown here.",
+     "means": "That is fine if the talk gets better.",
+     "next": "Play it with that line."
+    }
+   ],
+   "values": {
+    "B goes against the person, and gives no reason about beans": "B goes against the person and gives no reason about beans",
+    "B says: I would like something that grows faster, because I hate waiting. What about cress?": "B says, \"I would like something that grows faster, because I hate waiting. What about cress?\"",
+    "B says: lonely? yes, he sets the table for two": "B says, \"Lonely? Yes, he sets the table for two.\"",
+    "B asks: what makes you think it is unsafe? then they look at it together": "B asks, \"What makes you think it is unsafe?\" Then they look at it together.",
+    "C says: wait, A was not finished; what did you want to start with?": "C says, \"Wait, A was not finished. What did you want to start with?\""
+   }
+  },
+  "swap-sides": {
+   "title": "Swap sides",
+   "materials": "Paper, a pencil and a coin.",
+   "setup": "The claim: {claim} Your child writes one line on what they think now. Then toss a coin for who speaks for it and who against.",
+   "say": "Talk for a few minutes. Each gives reasons and answers the other's best one. If stuck, ideas for: {p}. Ideas against: {c}. Then swap sides. Last, \"Look at your first line and write, 'Now I think ... because ...' or 'I still think ... though ...'\"",
+   "watch": [
+    {
+     "see": "Names a reason from the other side that made them think.",
+     "means": "Your child may be weighing reasons.",
+     "next": "Ask, \"What would you have to know to be surer?\""
+    },
+    {
+     "see": "Keeps the same view and says why.",
+     "means": "That is just as good as changing it.",
+     "next": "Ask, \"Which reason against it was the strongest?\""
+    },
+    {
+     "see": "Cannot speak for a side they do not like.",
+     "means": "That is hard to do.",
+     "next": "Say, \"Tell me what somebody who thinks so would say.\""
+    },
+    {
+     "see": "It turns into a quarrel.",
+     "means": "It may matter a lot to them.",
+     "next": "Stop, name what you both agree on and take a lighter claim."
+    }
+   ],
+   "safety": "The coin is a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "reply": "Maya says the wolf was the cleverest. What does this reply do? Tap one. Then tap the check mark.",
+  "reply.a": "It takes up what Maya said and adds something that fits.",
+  "reply.q": "It asks Maya to say what she meant, or why.",
+  "reply.d": "It goes against her idea and says why. It is not against Maya.",
+  "reply.n": "Nothing in it takes up Maya's idea. It starts something new.",
+  "now.park": "Which sentence sums up what they said? Tap one. Then tap the check mark.",
+  "now.park.why": "It holds something from each of the three.",
+  "now.robot": "What happened here? Tap one. Then tap the check mark.",
+  "now.robot.why": "Ana showed a place in the book. Then Lee said he agreed.",
+  "now.pet": "Which sentence sums it up? Tap one. Then tap the check mark.",
+  "now.pet.why": "Both agree in the end, if they take turns. Nobody named an animal.",
+  "now.moon": "Which sentence sums it up? Tap one. Then tap the check mark.",
+  "now.moon.why": "Jo would go and Al would not. A summary may say people disagree.",
+  "now.fair": "What would help most now? Tap one. Then tap the check mark.",
+  "now.fair.why": "They only repeat. Nobody has said what unfair means here.",
+  "now.quiet": "What would help most now? Tap one. Then tap the check mark.",
+  "now.quiet.why": "Eli tried twice to speak. A question gives him a chance, and he may still pass.",
+  "now.away": "What would help most now? Tap one. Then tap the check mark.",
+  "now.away.why": "The question leads back to what they have to decide.",
+  "now.same": "What probably went wrong? Tap one. Then tap the check mark.",
+  "now.same.why": "Raj says the same thing as if it were new. He may not have heard."
+ }
+}

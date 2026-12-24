@@ -1,0 +1,308 @@
+{
+ "topic": "mental-math-strategies-subtraction-1st",
+ "understand": {
+  "stop": "what goes can be taken in two parts, with a stop at ten",
+  "known": "a sum with plus tells two sums with minus",
+  "near": "taking one fewer leaves one more",
+  "ways": "taking away with blocks, counting back, counting up, stopping at ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "stop": {
+   "claim": "produce",
+   "does": "takes a number away in two parts"
+  },
+  "known": {
+   "claim": "explain",
+   "does": "tells which minus sums a known plus sum gives"
+  },
+  "near": {
+   "claim": "transfer",
+   "does": "uses take away ten for take away nine"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "show it with blocks and count what is left, or what is missing"
+  },
+  "other-way-round": {
+   "looks": "picks the two numbers added together",
+   "suggests": "may have mixed up minus and plus",
+   "next": "act it out: some go away; can there be more than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the numbers already in the problem",
+   "suggests": "may have kept one number in mind and not finished, or be guessing",
+   "next": "lay it out with blocks: which part do we know, which part do we want?"
+  },
+  "adds-what-it-sees": {
+   "looks": "picks the two numbers added together where a part is missing",
+   "suggests": "may read every sum as: add what you see",
+   "next": "say it as a story: there are 8, there should be 13; how many still have to come?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "first-down-to-ten",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 13,
+      "k": 5,
+      "o": 3,
+      "s": 2,
+      "r": 8
+     },
+     {
+      "n": 14,
+      "k": 6,
+      "o": 4,
+      "s": 2,
+      "r": 8
+     },
+     {
+      "n": 15,
+      "k": 8,
+      "o": 5,
+      "s": 3,
+      "r": 7
+     },
+     {
+      "n": 16,
+      "k": 9,
+      "o": 6,
+      "s": 3,
+      "r": 7
+     },
+     {
+      "n": 12,
+      "k": 5,
+      "o": 2,
+      "s": 3,
+      "r": 7
+     },
+     {
+      "n": 14,
+      "k": 5,
+      "o": 4,
+      "s": 1,
+      "r": 9
+     }
+    ]
+   },
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards",
+   "setup": "two groups: a row of ten blocks and {o} more beside it | child counts all: {n}",
+   "ask": "say: {k} have to go | ask: how would you do it? how many will be left? how did you find out? | if child has not stopped at ten, ask now: what if the {o} beside the row go first? how many still have to go then? | answer: {r}; one way: {o} go, ten are left, then {s} more go",
+   "watch": [
+    {
+     "see": "takes the {o}, then {s} from the ten, says {r}",
+     "means": "may break up a number to stop at ten",
+     "next": "next time without blocks: tell me what you think of"
+    },
+    {
+     "see": "takes {k} away one by one, counts what is left",
+     "means": "right | a sure way with more counting",
+     "next": "ask: was there a moment when just ten were left?"
+    },
+    {
+     "see": "takes all {k} from the row of ten, then puts what is left with the {o}: {r}",
+     "means": "right | another good way to use the ten",
+     "next": "ask: would it come to the same if the {o} went first? try it"
+    },
+    {
+     "see": "takes the {o}, then says 10",
+     "means": "may forget that more have to go",
+     "next": "ask: how many have gone? how many had to go?"
+    },
+    {
+     "see": "takes the {o}, then {k} more",
+     "means": "may start again with the whole number",
+     "next": "lay the ones that went in a row: how many went?"
+    },
+    {
+     "see": "says {r} at once",
+     "means": "may know it, or work it out in the head",
+     "next": "ask: how did you know?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "what-else-do-you-know-now",
+   "can": "known",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 5,
+      "t": 13,
+      "no": 14
+     },
+     {
+      "a": 9,
+      "b": 6,
+      "t": 15,
+      "no": 16
+     },
+     {
+      "a": 7,
+      "b": 8,
+      "t": 15,
+      "no": 16
+     },
+     {
+      "a": 7,
+      "b": 5,
+      "t": 12,
+      "no": 13
+     },
+     {
+      "a": 9,
+      "b": 8,
+      "t": 17,
+      "no": 18
+     }
+    ]
+   },
+   "materials": "{t} large blocks: {a} of one color, {b} of another; or two kinds of socks",
+   "setup": "lay {a} and {b} in one long row | say: {a} and {b} is {t}; that is a present, you need not work it out",
+   "ask": "ask: which take-away sums do you know now, without working them out? | if child is stuck, cover the {b}: {t} take away {b}? | then: and {no} take away {b}? how did you find it? | answer: {t} take away {a} is {b}; {t} take away {b} is {a}; {no} take away {b} is one more than {a}; the present can help, and just knowing it is right too",
+   "watch": [
+    {
+     "see": "gives both take-away sums, points to the parts",
+     "means": "may see two parts and a whole",
+     "next": "child gives you a sum as a present"
+    },
+    {
+     "see": "gives one of them",
+     "means": "half of it is there",
+     "next": "cover the other part: and now?"
+    },
+    {
+     "see": "gives {b} and {a} is {t}",
+     "means": "true | the plus sum turned round",
+     "next": "say: and if some go away?"
+    },
+    {
+     "see": "counts back to find it",
+     "means": "right | a way without the present",
+     "next": "show the whole row: can you see it here too?"
+    },
+    {
+     "see": "says {a} take away {b}, or the other way round",
+     "means": "may use the two parts and leave out the whole",
+     "next": "ask: how many are there before any go?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "nine-go-and-not-ten",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 13,
+      "x": 3,
+      "r": 4,
+      "wrong": 2
+     },
+     {
+      "n": 14,
+      "x": 4,
+      "r": 5,
+      "wrong": 3
+     },
+     {
+      "n": 15,
+      "x": 5,
+      "r": 6,
+      "wrong": 4
+     },
+     {
+      "n": 16,
+      "x": 6,
+      "r": 7,
+      "wrong": 5
+     },
+     {
+      "n": 17,
+      "x": 7,
+      "r": 8,
+      "wrong": 6
+     }
+    ]
+   },
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards, kept back at first",
+   "setup": "say: {n} take away 10 is {x}; check it if child likes",
+   "ask": "ask: and {n} take away 9? how can the first one help? | then show it with the blocks: take ten away, give one back | answer: {r}; one fewer goes, so one more stays",
+   "watch": [
+    {
+     "see": "says {r}, tells why",
+     "means": "may see what taking less does to what is left",
+     "next": "ask: and {n} take away 11?"
+    },
+    {
+     "see": "says {wrong}",
+     "means": "may think: one less to take, one less left",
+     "next": "do it with blocks: when are more left, after ten go or after nine go?"
+    },
+    {
+     "see": "works it out in another way, gets {r}",
+     "means": "right | the help was not needed",
+     "next": "ask: is it more or less than {x}? why?"
+    },
+    {
+     "see": "says {x}",
+     "means": "may not have heard that the number changed",
+     "next": "say both slowly, one after the other"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "back-past-ten-or-find-the-part",
+   "can": "known",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "back",
+     "missing"
+    ],
+    "max": 20,
+    "min": 11
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "counting back and when it is short": "subtraction-strategies-counting-back",
+  "stories for take away and compare": "subtraction-within-20; the two pages overlap and could be one",
+  "a timer": "speed does not show how the child thinks",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

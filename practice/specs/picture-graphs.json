@@ -1,0 +1,456 @@
+{
+ "topic": "picture-graphs",
+ "understand": {
+  "read": "the label tells what, the pictures tell how many",
+  "questions": "how many, how many more and how many altogether are three different questions",
+  "turn": "rows or columns: the same graph",
+  "key": "a note may say that one picture stands for two: then every picture counts two"
+ },
+ "can": {
+  "turn": {
+   "claim": "recognize",
+   "does": "reads most and fewest from a graph, whichever way it lies"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the graph to get something ready"
+  },
+  "story": {
+   "claim": "explain",
+   "does": "says what a graph could be about"
+  },
+  "clue": {
+   "claim": "transfer",
+   "does": "finds the row that fits a clue about more, fewer or together"
+  },
+  "key": {
+   "claim": "produce",
+   "does": "reads a graph in which one picture stands for two"
+  },
+  "more": {
+   "claim": "recognize",
+   "does": "tells how many more one row of a graph has than another, on the screen"
+  }
+ },
+ "errors": {
+  "says-the-bigger-number": {
+   "looks": "gives the number in the longer row",
+   "suggests": "may hear how many more as how many",
+   "next": "lay two rows of real things side by side; pair them; count only the ones with no partner"
+  },
+  "says-the-smaller-number": {
+   "looks": "gives the number in the shorter row",
+   "suggests": "may tell how many are in the shorter row, or count the pairs, instead of the ones left over",
+   "next": "pair the two rows with a finger; take the pairs away; count what is left"
+  },
+  "one-off-count": {
+   "looks": "gives one more or one less than the right number",
+   "suggests": "may understand the question but lose a picture while matching or counting, or look at the wrong row",
+   "next": "point to the two rows together first; then touch each leftover picture once while counting"
+  }
+ },
+ "tasks": [
+  {
+   "id": "turn-the-page",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "turn": [
+      "a quarter of the way round, so that the rows stand up as columns",
+      "halfway round, so that everything is upside down"
+     ]
+    },
+    "rows": [
+     {
+      "g": "3 hats, 6 shoes, 1 scarf",
+      "most": "shoes, 6",
+      "few": "scarves, 1"
+     },
+     {
+      "g": "5 cats, 4 dogs, 2 birds",
+      "most": "cats, 5",
+      "few": "birds, 2"
+     },
+     {
+      "g": "2 suns, 7 clouds, 4 umbrellas",
+      "most": "clouds, 7",
+      "few": "suns, 2"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph with three rows: {g} | same start line, same size, same spacing | a small picture at the start of each row, away from the line, as its name",
+   "ask": "ask: which row has the most? which has the fewest? how many? | then turn the page {turn} | ask: what is different now? which has the most now? | answer: the pictures lie another way, and how many is still the same; most {most}; fewest {few}; turning changes nothing about how many",
+   "watch": [
+    {
+     "see": "says the rows stand up, or the pictures lie on their side or upside down, and how many is still the same",
+     "means": "may read the graph, not its place on the page",
+     "next": "ask: which way round is easier to read? any answer is fine"
+    },
+    {
+     "see": "counts again after the turn, gets the same",
+     "means": "a sure way to find out",
+     "next": "next time ask for a guess before counting"
+    },
+    {
+     "see": "picks another row after the turn",
+     "means": "may go by what is on top or nearest",
+     "next": "lay a finger along each row, then count them"
+    },
+    {
+     "see": "gives a number one too high",
+     "means": "may count the name picture too",
+     "next": "cover the name pictures: these only tell what the row is about"
+    },
+    {
+     "see": "names the most when asked for the fewest",
+     "means": "fewest is a harder word than most",
+     "next": "say both in one turn: this row has the most, this one the fewest"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "get-the-table-ready",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": 6,
+      "n": 4,
+      "d": 2,
+      "s": 10
+     },
+     {
+      "m": 7,
+      "n": 2,
+      "d": 5,
+      "s": 9
+     },
+     {
+      "m": 8,
+      "n": 5,
+      "d": 3,
+      "s": 13
+     },
+     {
+      "m": 6,
+      "n": 2,
+      "d": 4,
+      "s": 8
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph with two rows, one cup for each guest: {m} want water, {n} want milk | water on top, one cup right below another, same start line | a drop at the start of the water row, a cow at the start of the milk row, away from the line, as names; say which is which | say: pretend guests; each one gets one drink",
+   "ask": "ask: how many cups do we need altogether? | then: how many more cups of water than cups of milk? | listen for two different answers | answer: {s} altogether; {d} more",
+   "watch": [
+    {
+     "see": "{s}, then {d}",
+     "means": "may hear that these are two different questions",
+     "next": "child asks the next question about the graph"
+    },
+    {
+     "see": "says {m} for how many more",
+     "means": "may hear: how many in the bigger row",
+     "next": "cross off one water with one milk until the milk is gone; count what is left"
+    },
+    {
+     "see": "says {s} both times",
+     "means": "may put the rows together whenever two rows are named",
+     "next": "ask: which waters have no milk below them?"
+    },
+    {
+     "see": "says {m} or {n} for altogether",
+     "means": "may have counted one row only",
+     "next": "sweep a hand over the whole graph: every guest"
+    },
+    {
+     "see": "counts wrong by one",
+     "means": "easy to do in a row",
+     "next": "touch each cup as you count"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "what-could-it-be-about",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "6 suns, 3 clouds, 1 umbrella",
+      "n": 10,
+      "eg": "what ten days were like",
+      "bad": "what people had for lunch"
+     },
+     {
+      "g": "5 shoes, 4 bicycles, 2 buses",
+      "n": 11,
+      "eg": "how eleven people came to a party",
+      "bad": "which animals live in a park"
+     },
+     {
+      "g": "3 cats, 5 dogs, 1 fish",
+      "n": 9,
+      "eg": "which pets nine people would like",
+      "bad": "what the weather was like"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph with three rows: {g} | same start line, same size | say: somebody forgot to write what this graph is about",
+   "ask": "ask: what could somebody have asked, or counted? | then: so what does the longest row tell us? and what does one picture stand for? | one that fits: {eg} | many others fit too",
+   "watch": [
+    {
+     "see": "a story that fits all three rows",
+     "means": "may see that a graph answers a question",
+     "next": "ask: how many people, things or days were in your story? count all: {n}"
+    },
+    {
+     "see": "tells about one picture only",
+     "means": "may not see the rows as one graph yet",
+     "next": "ask: and what are these other rows doing in the same graph?"
+    },
+    {
+     "see": "a story about the pictures, like a picture book",
+     "means": "a good story | a graph counts something",
+     "next": "ask: in your story, why are there more of these?"
+    },
+    {
+     "see": "says: I do not know",
+     "means": "an open question can be hard",
+     "next": "offer two: which one fits this graph, {eg}, or {bad}? how can you tell? | the first one fits"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "which-row-am-i",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "clue": "I have more than 4, and I am not the longest",
+      "ans": "the apples: 5",
+      "help": "find all rows with more than 4 first, then leave out the longest",
+      "slip": "picks the longest row at once",
+      "slipm": "may have heard only: more than 4",
+      "slipn": "say the clue again in two parts: more than 4; not the longest"
+     },
+     {
+      "clue": "I have 3 fewer than the apples",
+      "ans": "the pears: 2",
+      "help": "cover 3 of the apples: how many are left? which row has that many?",
+      "slip": "picks the apples, or the longest row",
+      "slipm": "may hold on to a word from the clue, not to: fewer",
+      "slipn": "ask: does this row have fewer than the apples? how many fewer?"
+     },
+     {
+      "clue": "I have as many as the apples and the pears together",
+      "ans": "the bananas: 7",
+      "help": "count on from the apples to the pears: which row has that many?",
+      "slip": "picks the apples or the pears",
+      "slipm": "may choose a row that was named in the clue",
+      "slipn": "say: they are two others; I have as many as both of them together"
+     },
+     {
+      "clue": "put me with the pears and you have 6",
+      "ans": "the carrots: 4",
+      "help": "count the pears, then go on to 6: how many more was that?",
+      "slip": "picks the pears, or a row that is near 6",
+      "slipm": "may look for 6 in one row",
+      "slipn": "say: we are 6 when we stand together: the pears and I"
+     },
+     {
+      "clue": "take 1 away from the apples and you have as many as me",
+      "ans": "the carrots: 4",
+      "help": "cover 1 of the apples and count again",
+      "slip": "picks the apples",
+      "slipm": "may choose the row that was named in the clue",
+      "slipn": "say: the apples are someone else; what happens when one of them goes away?"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph with four rows: 5 apples, 2 pears, 7 bananas, 4 carrots | same start line, same size | a small picture at the start of each row, away from the line, as its name",
+   "ask": "say: I am one of the rows. {clue} | which row am I? | then: how did you find out? | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds the row, tells how",
+     "means": "may use the numbers in the graph to work something out",
+     "next": "child makes a riddle for adult"
+    },
+    {
+     "see": "tries the rows one after another",
+     "means": "a good way that always works",
+     "next": "ask: which rows could you leave out at once?"
+    },
+    {
+     "see": "{slip}",
+     "means": "{slipm}",
+     "next": "{slipn}"
+    },
+    {
+     "see": "counts well, stuck on the clue",
+     "means": "the reading is there | the clue has a second step",
+     "next": "{help}"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "one-picture-counts-two",
+   "can": "key",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 5,
+      "sb": "5 stars",
+      "A": 6,
+      "B": 10,
+      "d": 4,
+      "pd": 2,
+      "more": "the slide"
+     },
+     {
+      "a": 4,
+      "b": 1,
+      "sb": "1 star",
+      "A": 8,
+      "B": 2,
+      "d": 6,
+      "pd": 3,
+      "more": "the swings"
+     },
+     {
+      "a": 2,
+      "b": 5,
+      "sb": "5 stars",
+      "A": 4,
+      "B": 10,
+      "d": 6,
+      "pd": 3,
+      "more": "the slide"
+     },
+     {
+      "a": 5,
+      "b": 4,
+      "sb": "4 stars",
+      "A": 10,
+      "B": 8,
+      "d": 2,
+      "pd": 1,
+      "more": "the swings"
+     }
+    ]
+   },
+   "materials": "paper | crayon | about 20 large blocks or spoons, if you need them",
+   "setup": "adult draws a graph with two rows of stars: swings {a} stars, slide {sb} | a small swing and a small slide at the start of the rows, away from the line, as names | above it: one star, and beside it two stick people | say: here one star stands for 2 children",
+   "ask": "ask: how many children chose the swings? how many chose the slide? | then: how many more children chose {more}? | answer: swings {A}, slide {B}; {d} more",
+   "watch": [
+    {
+     "see": "counts by twos, or two for each star",
+     "means": "may read the note before the graph",
+     "next": "ask: what would 7 children look like? half a star is one idea"
+    },
+    {
+     "see": "says {a} and {b}",
+     "means": "may count stars, not children | that is how other graphs work",
+     "next": "put two spoons on each star, count the spoons"
+    },
+    {
+     "see": "says {pd} more",
+     "means": "may compare the stars and forget the note",
+     "next": "ask: how many children is each of those extra stars?"
+    },
+    {
+     "see": "draws or puts two for each star and counts them all",
+     "means": "a sure way",
+     "next": "ask: could you count by twos next time?"
+    },
+    {
+     "see": "asks why one star is not one child",
+     "means": "a very good question",
+     "next": "say: with many children, it saves drawing"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | blocks and spoons: use large ones"
+  },
+  {
+   "id": "how-many-more-on-the-graph",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "pictureGraph",
+   "params": {
+    "things": [
+     {
+      "thing": "apple",
+      "plural": "apples"
+     },
+     {
+      "thing": "star",
+      "plural": "stars"
+     },
+     {
+      "thing": "hat",
+      "plural": "hats"
+     },
+     {
+      "thing": "cup",
+      "plural": "cups"
+     },
+     {
+      "thing": "bear",
+      "plural": "bears"
+     },
+     {
+      "thing": "shoe",
+      "plural": "shoes"
+     }
+    ],
+    "max": 8
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "building a graph with real things, how many more until they are level, rows that only look longer": "picture-graph-simple",
+  "making a graph from marks, labels, start line": "organizing-data-picture-graphs",
+  "sorting and choosing the groups": "data-and-graphs-intro",
+  "a picture for 5 or 10": "later topics"
+ }
+}

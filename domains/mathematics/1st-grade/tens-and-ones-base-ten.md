@@ -29,12 +29,25 @@ status: validated
 In the number 17, the 1 represents one ten (10), and the 7 represents seven ones. Understanding this structure is crucial for multi-digit addition, subtraction, and later multiplication. Numbers are composed of groups of ten and leftover ones.
 
 ## How It's Best Learned
-Use base-ten blocks or bundles of ten sticks with loose ones. Bundle objects to show 'this is one ten' vs. 'these are ten ones.' Repeatedly model and let students physically create two-digit numbers.
+Make paper strips of ten squares, and single squares of the same size.
+
+1. Lay ten squares on one strip. Just as long, just as many: one ten and ten ones are the same amount.
+2. Build 26 with 2 strips and 6 squares. Say it: twenty and six.
+3. Write it from two cards, 20 on a long card and 6 on a short one. Lay the 6 on the 0. It reads 26, not 206.
+4. Build 40 with 4 strips. The 0 says there are no single ones; without it only a 4 is left.
+5. Compare one digit in two places. In 53 the 5 is fifty, and in 35 it is five. Build or draw both.
+6. Teens: fourteen names the four first but is written ten first, 14.
+
+The small paper squares and the paper cards are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach.
+
+If your child calls the 2 in 26 just two, ask how many squares are in the two strips, and count them once. Writing 206 is a good step. Lay the short card on the long one again.
 
 ## Common Misconceptions
-- Seeing digits as separate (the 1 and 7 in 17 are just two numbers, not one ten and seven ones).
-- Not understanding that 10 ones equals 1 ten; they're the same quantity in different forms.
-- Thinking place value is only about position, not about actual quantities.
+- Says the 1 in 17 is just one. This is very common, also in older children. Ask for the squares that belong to it: there are ten of them.
+- Thinks ten single squares are more than one strip, because there are more pieces. Lay them side by side.
+- Writes 304 for thirty-four. Your child knows the parts. Lay the 4 on the 0 of the 30.
+- Writes 41 for fourteen. Build one strip and four squares. The ten is written first.
+- Leaves out the 0 and writes 3 for thirty. Ask, "How do we show that there are three tens and no ones?"
 
 ## Questions
 
@@ -62,7 +75,7 @@ Use base-ten blocks or bundles of ten sticks with loose ones. Bundle objects to 
 - question: "In the number 71, the digit 7 has a smaller value than the digit 7 in the number 17."
   type: true-false
   answer: false
-  explanation: "The 7 in 71 is in the tens place, giving it a value of 70. The 7 in 17 is in the ones place, giving it a value of 7. So the 7 in 71 is actually ten times larger. This illustrates why position matters so much — the same digit 7 can represent 7 or 70 or 700 depending on its place in the number."
+  explanation: "The 7 in 71 is in the tens place, giving it a value of 70. The 7 in 17 is in the ones place, giving it a value of 7. So the 7 in 71 is worth ten times as much as the 7 in 17. This illustrates why position matters so much — the same digit 7 can represent 7 or 70 or 700 depending on its place in the number."
 
 - question: "Ten individual unit blocks can be traded for one ten-rod without changing the total amount."
   type: true-false

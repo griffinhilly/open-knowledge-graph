@@ -1,0 +1,319 @@
+{
+ "topic": "equal-parts-and-whole-shapes",
+ "understand": {
+  "equal": "halves, thirds and quarters are equal parts: 2, 3 or 4 of the same size",
+  "whole": "all the parts together make the whole, no more and no less",
+  "one-to-whole": "one part and its name are enough to build the whole again",
+  "cuts": "the number of cuts is not the number of parts",
+  "look": "equal parts may have another shape than the whole; what counts is the amount"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "finds the shape cut into the right number of equal parts"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "tells what cuts will give, what each part is called, and that the whole stays the same amount"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "folds a strip into three equal parts"
+  },
+  "grow": {
+   "claim": "transfer",
+   "does": "builds the whole from one part"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds out whether drawn parts are equal, and mends the lines"
+  }
+ },
+ "errors": {
+  "counts-the-parts-only": {
+   "looks": "takes a shape with the right number of parts, of different sizes",
+   "suggests": "may count the parts and not compare them",
+   "next": "lay one part on another: do they match?"
+  },
+  "counts-the-cuts": {
+   "looks": "takes the shape with one part too many",
+   "suggests": "may count the cuts, not the parts",
+   "next": "touch each part and count"
+  },
+  "miscounts-the-parts": {
+   "looks": "takes the shape with one part too few",
+   "suggests": "may have gone too fast",
+   "next": "touch each part and count"
+  }
+ },
+ "tasks": [
+  {
+   "id": "cut-into-equal-parts",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "equalCuts",
+   "params": {
+    "parts": [
+     2,
+     4
+    ],
+    "shapes": [
+     "bar",
+     "circle"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fold-it-fair",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a strip of paper, about 11 inches long and 2 wide",
+      "n": "3",
+      "how": "fold it like a letter: one end in, the other end over it, slide until all edges meet, then press",
+      "name": "thirds"
+     },
+     {
+      "thing": "a sheet of printer paper",
+      "n": "3",
+      "how": "fold it like a letter for an envelope, slide until the edges meet, then press",
+      "name": "thirds"
+     },
+     {
+      "thing": "a strip of paper, about 11 inches long and 1 wide",
+      "n": "6",
+      "how": "first fold it in three like a letter, then fold that packet in half",
+      "name": "sixths, a new word: each is half of a third"
+     }
+    ]
+   },
+   "materials": "{thing}, and two spare ones | crayon",
+   "setup": "{thing} in front of your child, nothing folded yet",
+   "ask": "say: fold it so that the lines make {n} equal parts. You may try as often as you like | ask before opening: how many parts will there be? | open it, draw along the folds | ask: are they equal? how can you find out? | one way: {how} | answer: {name}",
+   "watch": [
+    {
+     "see": "folds loosely, slides the paper until the edges meet, then presses",
+     "means": "may be aiming at equal parts from the start",
+     "next": "ask: what is one of these parts called?"
+    },
+    {
+     "see": "folds in half, then in half again",
+     "means": "a good way to 2, 4 or 8 parts; it never gives 3 or 6",
+     "next": "open it, count the parts; ask: what if two ends are folded in at once?"
+    },
+    {
+     "see": "gets the right number of parts, one clearly wider",
+     "means": "the count is there, equal parts not yet",
+     "next": "fold one part over the next: which one is wider?"
+    },
+    {
+     "see": "gives up because it is not exact",
+     "means": "folding in three is hard for grown-ups too",
+     "next": "do the first fold together; a hair of difference is fine"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-will-each-piece-be",
+   "can": "think",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "marks": "one, at 6 inches",
+      "n": "2",
+      "name": "one half"
+     },
+     {
+      "marks": "two, at 4 and 8 inches",
+      "n": "3",
+      "name": "one third"
+     },
+     {
+      "marks": "three, at 3, 6 and 9 inches",
+      "n": "4",
+      "name": "one quarter"
+     }
+    ]
+   },
+   "materials": "two paper strips of the same size, exactly 12 inches long, cut from newspaper or wrapping paper, since printer paper is only 11 | ruler | pencil | scissors",
+   "setup": "mark the cuts on one strip: {marks} | the other strip stays whole",
+   "ask": "say: I will cut on each mark. All the pieces will be the same length | ask before: how many pieces will there be? what is each one called? | cut, count, lay the pieces along the whole strip | ask: is there more paper now, less, or the same? | answer: {n} pieces, each is {name}; the same amount as before",
+   "watch": [
+    {
+     "see": "says the number of pieces before the cut, and names one",
+     "means": "may picture the parts, not the cuts",
+     "next": "ask: how many cuts would six pieces need? five"
+    },
+    {
+     "see": "says as many pieces as cuts",
+     "means": "may count the cuts",
+     "next": "cut, then count together: which is one more?"
+    },
+    {
+     "see": "thinks that there is more paper now, since there are more pieces",
+     "means": "may go by the number",
+     "next": "lay all the pieces on the whole strip, end to end"
+    },
+    {
+     "see": "knows the number, not the name",
+     "means": "the word is still new",
+     "next": "say it together: {name}"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down | small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "here-is-one-part",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "piece": "a square, 2 inches each way",
+      "name": "half",
+      "n": "2",
+      "eg": "side by side they make a rectangle 4 inches long"
+     },
+     {
+      "piece": "a square, 2 inches each way",
+      "name": "quarter",
+      "n": "4",
+      "eg": "for example a square 4 inches each way, or a strip 8 inches long"
+     },
+     {
+      "piece": "a rectangle, 3 inches by 1",
+      "name": "third",
+      "n": "3",
+      "eg": "for example a square 3 inches each way, or a strip 9 inches long"
+     },
+     {
+      "piece": "a triangle, half of a 3-inch square cut corner to corner",
+      "name": "half",
+      "n": "2",
+      "eg": "for example a square, or a bigger triangle"
+     }
+    ]
+   },
+   "materials": "a small paper piece, {piece} | a large sheet | pencil",
+   "setup": "the piece in the middle of the large sheet",
+   "ask": "say: this is one {name} of a shape. The rest got lost. Draw the whole shape | child may draw round the piece as often as needed | ask: how do you know that it is the whole? | answer: {n} pieces in all, counting this one; {eg} | other ways of joining them are right too",
+   "watch": [
+    {
+     "see": "draws {n} pieces in all, joined, no gaps",
+     "means": "may build the whole from its part",
+     "next": "ask: could the whole look different? draw another"
+    },
+    {
+     "see": "draws {n} more beside the given one",
+     "means": "may forget that the given piece counts",
+     "next": "ask: how many parts has your whole? how many should it have?"
+    },
+    {
+     "see": "draws pieces of other sizes",
+     "means": "may know the number, not yet that all are equal",
+     "next": "lay the piece on each one: does it fit?"
+    },
+    {
+     "see": "draws a shape you did not expect",
+     "means": "right if it holds {n} of these pieces and nothing more",
+     "next": "ask your child to show each piece in it"
+    }
+   ],
+   "safety": "small paper pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "are-the-lines-right",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a paper rectangle, about 6 inches by 3",
+      "lines": "one line from one corner to the corner across from it",
+      "name": "halves",
+      "ans": "it did work: the two triangles match when one is turned round"
+     },
+     {
+      "shape": "a paper rectangle, about 6 inches by 3",
+      "lines": "one line from top to bottom, 2 inches from the left end",
+      "name": "halves",
+      "ans": "it did not work: one piece is twice as large; the line belongs in the middle, 3 inches from each end"
+     },
+     {
+      "shape": "a paper circle, about 6 inches across",
+      "lines": "two crossing lines, both clearly off the center",
+      "name": "quarters",
+      "ans": "it did not work: the pieces differ; both lines must go through the center and make square corners there"
+     },
+     {
+      "shape": "a paper square, about 6 inches each way",
+      "lines": "both lines from corner to corner",
+      "name": "quarters",
+      "ans": "it did work: four matching triangles"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors | {shape}, and one more just like it",
+   "setup": "draw on the first one: {lines}",
+   "ask": "say: somebody wanted {name} | ask: did it work? how can we find out? | test: cut along the lines, lay the pieces on each other, turning them if need be | then on the second one: draw lines that do make {name} | answer: {ans}",
+   "watch": [
+    {
+     "see": "says what is right or wrong, then tests it by laying pieces together",
+     "means": "may know that equal means matching",
+     "next": "ask: is there another way to get {name}?"
+    },
+    {
+     "see": "counts the pieces and stops there",
+     "means": "may go by the number only",
+     "next": "ask: would you mind which piece you got?"
+    },
+    {
+     "see": "goes by the look alone",
+     "means": "a good first guess, not yet a test",
+     "next": "cut and compare"
+    },
+    {
+     "see": "new lines are only nearly equal",
+     "means": "drawing by eye is hard; the idea counts",
+     "next": "fold the second one to find the lines"
+    }
+   ],
+   "safety": "scissors: blunt ones, sitting down"
+  }
+ ],
+ "left_out": {
+  "finding halves by folding; pouring fair": "halves-and-quarters",
+  "writing 1/2 and 1/4": "intro-to-fractions"
+ },
+ "sources": [
+  "https://topdrawer.aamt.edu.au/Fractions/Misunderstandings/Number-of-parts-only"
+ ]
+}

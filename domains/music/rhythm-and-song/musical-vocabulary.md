@@ -25,7 +25,16 @@ status: draft
 Musicians use specific words to describe what they hear and what they do. Terms like melody, rhythm, tempo, dynamics, and timbre each refer to a distinct element of music. Building a musical vocabulary lets you communicate clearly about music, whether you are describing a piece you heard, giving feedback to a fellow musician, or following instructions from a teacher.
 
 ## How It's Best Learned
-Create a class word wall with musical terms and their definitions. When listening to or performing music, practice using the correct terms instead of vague descriptions. Play a matching game where students connect terms to sound examples.
+1. Begin with two words: tempo, which is speed, and dynamics, which is loudness. Sing a line and change only one of them.
+2. Add rhythm, the long and short notes, and pitch, high and low.
+3. Then add timbre. Hum a note, then sing it on ah. It is the same note in another color.
+4. Use the words to give orders: somebody hums and does exactly what you say.
+5. Describe a song without its name. Can they guess it?
+6. Write each new word with an example of your own.
+
+Plain words are fine. Use a term once you know what it means.
+
+If you are stuck because two words feel the same, change one thing only and say which it was.
 
 ## Common Misconceptions
 - Thinking musical terms are just fancy labels for things everyone already understands; precise vocabulary reveals distinctions that casual language misses.
@@ -35,21 +44,25 @@ Create a class word wall with musical terms and their definitions. When listenin
 ## Questions
 
 ```yaml
-- question: "Why is it helpful to learn musical vocabulary?"
+- question: "The singer says: 'The tempo is too fast for me.' What should the band do?"
   type: multiple-choice
-  options: ["So you can impress your friends with big words", "So you can communicate clearly about music", "So you can pass a spelling test", "So you can read faster"]
+  options:
+    - "Play more softly"
+    - "Play more slowly"
+    - "Play lower notes"
+    - "Play fewer notes"
   answer: 1
-  explanation: "Musical vocabulary lets you describe what you hear accurately, give helpful feedback, and follow musical instructions, all of which make you a better musician and communicator."
+  explanation: "Tempo is the speed. One word is enough, and all know what to change."
 
 - question: "You need to memorize all musical terms at once before you can use any of them."
   type: true-false
   answer: false
   explanation: "Musical vocabulary grows naturally over time as you encounter new concepts. You learn a few terms at a time and add more as your experience grows."
 
-- question: "Musical vocabulary is only useful when writing about music, not when speaking."
+- question: "Two people sing the same note equally loudly, and you can still tell who is who. The word for this difference is timbre."
   type: true-false
-  answer: false
-  explanation: "Using correct musical terms when speaking improves verbal communication during lessons, rehearsals, and musical discussions."
+  answer: true
+  explanation: "Timbre (TAM-ber) is the color of a sound. Pitch and dynamics are the same here."
 
 - question: "What does the term 'dynamics' refer to in music?"
   type: short-answer
@@ -67,8 +80,8 @@ Create a class word wall with musical terms and their definitions. When listenin
 
 Musicians have their own special **vocabulary** for talking about music, just like scientists have words for talking about experiments and athletes have words for talking about plays. Learning these words helps you describe exactly what you hear and what you want to do when you make music.
 
-Some of the most important musical terms describe the basic building blocks of music. **Melody** is the tune of a song, the part you would hum or whistle. **Rhythm** is the pattern of long and short sounds in time. **Tempo** is how fast or slow the music goes. **Dynamics** describe how loud or soft the music is. And **timbre** (pronounced "TAM-ber") is the special quality that makes one instrument sound different from another, even when they play the same note.
+**Melody** is the line of notes you hum. **Rhythm** is the pattern of long and short sounds, and the **beat** is the even pulse under it. **Tempo** is how fast or slow the beat goes. **Dynamics** is how loud or soft the music is, and growing louder bit by bit is a **crescendo**. **Pitch** is how high or low a note is. **Timbre** (pronounced "TAM-ber") is the color of a sound, which is why a flute and a violin differ on the same note. **Harmony** is other notes at the same time that go with the tune. A **rest** is a silence that lasts a set time. **Form** is the order of the parts, such as verse and chorus.
 
-Using the right words makes a big difference when you talk about music. Instead of saying "that part where it gets loud," you could say "the crescendo in the second verse." Instead of saying "the song feels fast," you could say "the tempo is allegro." These precise terms help other musicians understand exactly what you mean, which is especially important when you are playing in a group and need to communicate quickly.
+Using the right words helps when you talk about music. Instead of "that part where it gets louder", you can say "the crescendo in the second verse". Instead of "the song feels fast", you can say "the tempo is fast". Musicians also write allegro, an Italian word for quick and lively. With such words others know what you mean, above all when you play together.
 
 You do not need to learn every musical term all at once. Your vocabulary will grow naturally as you learn new songs, play new instruments, and listen to new kinds of music. A good way to build your vocabulary is to keep a **word wall** or personal list of musical terms and their meanings. Every time you learn a new term, add it to the list. Before long, you will have a rich collection of words that help you think and talk about music with confidence.

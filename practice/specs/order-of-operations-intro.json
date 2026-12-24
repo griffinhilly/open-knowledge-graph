@@ -1,0 +1,361 @@
+{
+ "topic": "order-of-operations-intro",
+ "understand": {
+  "why": "people agreed on one order, so that everyone reads the same thing",
+  "levels": "parentheses first; then × and ÷; then + and −",
+  "ties": "× and ÷ are on one level, + and − are on one level; within a level go from left to right",
+  "groups": "2 + 3 × 4 is 2 and 3 groups of 4; that is why × holds its two numbers together"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "works out a line with × and + or −, with and without parentheses"
+  },
+  "level": {
+   "claim": "produce",
+   "does": "goes from the left when the signs are on one level"
+  },
+  "shop": {
+   "claim": "transfer",
+   "does": "tells which of two stories fits which line"
+  },
+  "put": {
+   "claim": "produce",
+   "does": "puts in parentheses to reach a number, or sees that none are needed"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "tells someone why their answer differs"
+  }
+ },
+ "errors": {
+  "works-left-to-right": {
+   "looks": "does + or − first, though a × comes after it: 2 + 3 × 4 is 20",
+   "suggests": "may read the line like a sentence",
+   "next": "tell it as a story: 2 single apples and 3 bags of 4"
+  },
+  "adds-or-takes-first": {
+   "looks": "does the + or − first, though the × stands before it: 3 × 4 + 2 is 18",
+   "suggests": "may think that + comes first",
+   "next": "ring the ×, work it out first; then the rest"
+  },
+  "skips-the-parentheses": {
+   "looks": "starts outside the parentheses",
+   "suggests": "may not know what they are for",
+   "next": "ring the part inside, do it first"
+  },
+  "adds-before-it-takes-away": {
+   "looks": "does + before − in 10 − 4 + 3",
+   "suggests": "may think that + always beats −",
+   "next": "they are on one level: go from the left; think of $10, spend 4, get 3"
+  },
+  "multiplies-before-it-divides": {
+   "looks": "does × before ÷ in 12 ÷ 4 × 3",
+   "suggests": "may think that × always beats ÷",
+   "next": "they are on one level: go from the left"
+  }
+ },
+ "tasks": [
+  {
+   "id": "times-and-parentheses",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "expr",
+   "params": {
+    "kinds": [
+     "a+b×c",
+     "a−b×c",
+     "a×b+c",
+     "(a+b)×c",
+     "a×(b+c)",
+     "(a−b)×c"
+    ],
+    "nums": [
+     2,
+     6
+    ],
+    "max": 60
+   },
+   "items": 8
+  },
+  {
+   "id": "signs-on-one-level",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "expr",
+   "params": {
+    "kinds": [
+     "a−b+c",
+     "a÷b×c",
+     "a−(b+c)"
+    ],
+    "nums": [
+     2,
+     6
+    ],
+    "max": 40
+   },
+   "items": 8
+  },
+  {
+   "id": "which-list-is-it",
+   "can": "shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e1": "2 + 3 × 4",
+      "e2": "(2 + 3) × 4",
+      "s1": "one card for $2 and 3 pens for $4 each",
+      "s2": "2 red and 3 blue pens, all $4 each",
+      "v1": 14,
+      "v2": 20,
+      "o1": "first",
+      "o2": "second",
+      "more": "one more pen"
+     },
+     {
+      "e1": "5 + 2 × 6",
+      "e2": "(5 + 2) × 6",
+      "s1": "5 thin and 2 thick books, all $6 each",
+      "s2": "one ball for $5 and 2 books for $6 each",
+      "v1": 17,
+      "v2": 42,
+      "o1": "second",
+      "o2": "first",
+      "more": "one more book for $6"
+     },
+     {
+      "e1": "1 + 4 × 5",
+      "e2": "(1 + 4) × 5",
+      "s1": "one stamp for $1 and 4 cups for $5 each",
+      "s2": "1 white and 4 green cups, all $5 each",
+      "v1": 21,
+      "v2": 25,
+      "o1": "first",
+      "o2": "second",
+      "more": "one more cup"
+     },
+     {
+      "e1": "6 + 2 × 3",
+      "e2": "(6 + 2) × 3",
+      "s1": "6 gray and 2 red pairs of socks, all $3 a pair",
+      "s2": "one hat for $6 and 2 pairs of socks for $3 each",
+      "v1": 12,
+      "v2": 24,
+      "o1": "second",
+      "o2": "first",
+      "more": "one more pair of socks"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both lines: {e1} and {e2}",
+   "ask": "say: here are two shopping stories: first: {s1}; second: {s2} | ask: which line goes with which story? what does each one cost? | then: make up a story of your own for one of them | answer: {o1} story: {e1} = {v1} | {o2} story: {e2} = {v2}",
+   "watch": [
+    {
+     "see": "matches both, says what belongs together",
+     "means": "may read the line as a story",
+     "next": "ask: what would the first line cost with {more}?"
+    },
+    {
+     "see": "matches both, works out one of them wrong",
+     "means": "the meaning is there, a step slipped",
+     "next": "write the first step under each line"
+    },
+    {
+     "see": "thinks that both cost the same",
+     "means": "may not see what the parentheses do",
+     "next": "draw both stories, with the price on each thing"
+    },
+    {
+     "see": "works out the money from the story, not from the line",
+     "means": "sensible | that is how you can check",
+     "next": "ask: where is that step in the line?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-it-true",
+   "can": "put",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "2 + 3 × 4",
+      "v": 20,
+      "ans": "(2 + 3) × 4",
+      "without": "without them it is 14",
+      "lr": "works from left to right, says it is true as it stands",
+      "lm": "the usual slip: × goes first here",
+      "ln": "ask: which sign goes first when there are no parentheses?"
+     },
+     {
+      "e": "10 − 4 + 3",
+      "v": 3,
+      "ans": "10 − (4 + 3)",
+      "without": "without them it is 9",
+      "lr": "works from left to right, gets 9",
+      "lm": "right: that is what the line gives without parentheses",
+      "ln": "ask: what would have to go first to make 3?"
+     },
+     {
+      "e": "2 × 5 + 1",
+      "v": 12,
+      "ans": "2 × (5 + 1)",
+      "without": "without them it is 11",
+      "lr": "works from left to right, gets 11",
+      "lm": "right: that is what the line gives without parentheses",
+      "ln": "ask: what would have to go first to make 12?"
+     },
+     {
+      "e": "3 + 4 × 2",
+      "v": 11,
+      "ans": "3 + 4 × 2",
+      "without": "it is right as it stands",
+      "lr": "works from left to right, gets 14, says it is not true",
+      "lm": "the usual slip: × goes first here",
+      "ln": "ask: which sign goes first when there are no parentheses?"
+     },
+     {
+      "e": "12 ÷ 2 + 4",
+      "v": 2,
+      "ans": "12 ÷ (2 + 4)",
+      "without": "without them it is 10",
+      "lr": "works from left to right, gets 10",
+      "lm": "right: that is what the line gives without parentheses",
+      "ln": "ask: what would have to go first to make 2?"
+     },
+     {
+      "e": "8 − 2 × 3",
+      "v": 18,
+      "ans": "(8 − 2) × 3",
+      "without": "without them it is 2",
+      "lr": "works from left to right, says it is true as it stands",
+      "lm": "the usual slip: × goes first here",
+      "ln": "ask: which sign goes first when there are no parentheses?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {e} = {v}",
+   "ask": "say: is it true as it stands? if not, put in one pair of parentheses to make it true | ask: how do you know? | answer: {ans} = {v} | {without}",
+   "watch": [
+    {
+     "see": "works out the line first, then tries places for the parentheses",
+     "means": "may see what they change",
+     "next": "ask: which numbers can you get by moving the parentheses?"
+    },
+    {
+     "see": "puts them somewhere and does not check",
+     "means": "may be guessing",
+     "next": "work out the part inside first: what do you get?"
+    },
+    {
+     "see": "{lr}",
+     "means": "{lm}",
+     "next": "{ln}"
+    },
+    {
+     "see": "puts them where they change nothing",
+     "means": "they stand where the usual order goes first anyway, so the result is the same as without them",
+     "next": "ask: what does the line give now? is it {v}?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-answers-one-line",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "12 ÷ 4 × 3",
+      "a": 9,
+      "b": 1,
+      "why": "× and ÷ are on one level, so from the left: 3 × 3; 1 comes from doing 4 × 3 first",
+      "said": "Sam says 9, Ana says 1"
+     },
+     {
+      "e": "10 − 4 + 3",
+      "a": 9,
+      "b": 3,
+      "why": "+ and − are on one level, so from the left: 6 + 3; 3 comes from doing 4 + 3 first",
+      "said": "Sam says 3, Ana says 9"
+     },
+     {
+      "e": "3 + 4 × 2",
+      "a": 11,
+      "b": 14,
+      "why": "× first: 3 + 8; 14 comes from doing 3 + 4 first",
+      "said": "Sam says 11, Ana says 14"
+     },
+     {
+      "e": "20 − 8 ÷ 4",
+      "a": 18,
+      "b": 3,
+      "why": "÷ first: 20 − 2; 3 comes from doing 20 − 8 first",
+      "said": "Sam says 3, Ana says 18"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {e} | beside it: {said}",
+   "ask": "ask: who read it as people have agreed? what did the other one do? | then: tell Sam or Ana kindly, so that it is clear | then: why is it good that there is one order for everyone? | answer: {a} | {why} | the order is an agreement; without it one line could mean two things",
+   "watch": [
+    {
+     "see": "finds both ways, gives the reason",
+     "means": "may know the rule and what it is for",
+     "next": "ask: how could we write it so that {b} is right?"
+    },
+    {
+     "see": "says that {b} is right",
+     "means": "{b} is what comes out in another order",
+     "next": "do it step by step together, name the level of each sign"
+    },
+    {
+     "see": "says that both are right",
+     "means": "each worked carefully | but one line needs one meaning",
+     "next": "ask: what if a shop and a customer read it differently?"
+    },
+    {
+     "see": "remembers a saying or a string of letters for the order",
+     "means": "can help | often makes people put × before ÷ and + before −",
+     "next": "ask: which signs are on the same level?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "÷ next to + or − on the screen": "only in the card with two answers",
+  "powers, brackets inside brackets": "order-of-operations",
+  "lines such as 6 × 4 ÷ 2": "either order gives the same, so they show nothing"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10591633"
+ ]
+}

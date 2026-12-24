@@ -1,0 +1,489 @@
+{
+ "topic": "extending-patterns-logic",
+ "understand": {
+  "rule": "to go on you need a rule; the rule and a start give the whole row",
+  "back": "the rule can be run backward: undo the step",
+  "middle": "a repeating row may stop in the middle of its part; go on from there",
+  "check": "after a mistake the later steps can look right and still be wrong",
+  "more": "a start alone can go on in more than one way, so say the rule"
+ },
+ "can": {
+  "gap": {
+   "claim": "produce",
+   "does": "finds a missing number, also past a ten or a hundred"
+  },
+  "wrong": {
+   "claim": "explain",
+   "does": "finds the first wrong step in a longer row"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "goes backward, and goes on from the middle of a part"
+  },
+  "phone": {
+   "claim": "produce",
+   "does": "gives a rule and a start so that somebody else gets the same row"
+  },
+  "ways": {
+   "claim": "explain",
+   "does": "goes on in two ways and names both rules"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "gives the next counting number",
+   "suggests": "may not look for a rule yet",
+   "next": "write the step between each pair of numbers"
+  },
+  "goes-the-wrong-way": {
+   "looks": "steps in the wrong direction",
+   "suggests": "may have turned plus and minus around",
+   "next": "ask: does the row get larger or smaller? and which way are we going now?"
+  },
+  "adds-the-first-step-again": {
+   "looks": "goes on adding in a row that doubles",
+   "suggests": "may check only the first step",
+   "next": "compare the second step with the first"
+  },
+  "gives-the-step": {
+   "looks": "gives the step, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: right, that is the step; now take it"
+  },
+  "slips-at-one-step": {
+   "looks": "picks a place that is right by the rule",
+   "suggests": "may have made a slip in the check",
+   "next": "say the rule at each step and point"
+  },
+  "picks-the-first-that-looks-odd": {
+   "looks": "picks a later wrong one, or the last",
+   "suggests": "may look for what stands out, not step by step",
+   "next": "begin at the start; stop at the first step that breaks the rule"
+  },
+  "goes-on-forward": {
+   "looks": "gives what comes after, not what comes before",
+   "suggests": "may read before as next",
+   "next": "point to the empty place left of the row"
+  },
+  "repeats-the-last": {
+   "looks": "repeats the last one",
+   "suggests": "may look only at the last thing",
+   "next": "read the row aloud from the start with a beat"
+  },
+  "leaves-one-out": {
+   "looks": "skips one that is due",
+   "suggests": "may think that each kind comes once",
+   "next": "say the part aloud with a beat for each: red, red, blue"
+  },
+  "starts-the-part-again": {
+   "looks": "starts the part again though it is not finished",
+   "suggests": "may think that every row stops after a whole part",
+   "next": "mark each whole part; what is left over at the end?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "past-a-ten",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     3,
+     12
+    ],
+    "max": 300,
+    "missing": true,
+    "turn": 0.7
+   },
+   "items": 8
+  },
+  {
+   "id": "first-wrong-step",
+   "can": "wrong",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "slip",
+    "items": [
+     {
+      "id": "four",
+      "show": "Rule: add 4. 3, 7, 11, 15, 18, 22, 26",
+      "a": "18",
+      "no": {
+       "15": "slips-at-one-step",
+       "22": "picks-the-first-that-looks-odd"
+      }
+     },
+     {
+      "id": "six",
+      "show": "Rule: add 6. 5, 11, 17, 24, 30, 36",
+      "a": "24",
+      "no": {
+       "30": "picks-the-first-that-looks-odd",
+       "36": "picks-the-first-that-looks-odd"
+      }
+     },
+     {
+      "id": "seven",
+      "show": "Rule: take away 7. 60, 53, 46, 38, 31, 24",
+      "a": "38",
+      "no": {
+       "24": "picks-the-first-that-looks-odd",
+       "31": "picks-the-first-that-looks-odd"
+      }
+     },
+     {
+      "id": "nine",
+      "show": "Rule: add 9. 9, 18, 27, 36, 46, 55, 64",
+      "a": "46",
+      "no": {
+       "27": "slips-at-one-step",
+       "36": "slips-at-one-step"
+      }
+     },
+     {
+      "id": "double",
+      "show": "Rule: double it. 3, 6, 12, 18, 36, 72",
+      "a": "18",
+      "no": {
+       "36": "picks-the-first-that-looks-odd",
+       "72": "picks-the-first-that-looks-odd"
+      }
+     },
+     {
+      "id": "half",
+      "show": "Rule: take half. 80, 40, 20, 0",
+      "a": "0",
+      "no": {
+       "20": "slips-at-one-step",
+       "40": "slips-at-one-step"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Rule: take away 3. 31, 28, 25, 21, 18, 15",
+      "a": "21",
+      "no": {
+       "15": "picks-the-first-that-looks-odd",
+       "18": "picks-the-first-that-looks-odd"
+      }
+     },
+     {
+      "id": "colors",
+      "show": "Rule: red, blue, blue comes again and again. Place 1 red, 2 blue, 3 blue, 4 red, 5 blue, 6 red, 7 blue",
+      "a": "place 6",
+      "no": {
+       "place 5": "slips-at-one-step",
+       "place 7": "picks-the-first-that-looks-odd"
+      }
+     },
+     {
+      "id": "claps",
+      "show": "Rule: clap, stamp, snap comes again and again. Place 1 clap, 2 stamp, 3 snap, 4 clap, 5 snap, 6 stamp",
+      "a": "place 5",
+      "no": {
+       "place 3": "slips-at-one-step",
+       "place 4": "slips-at-one-step"
+      }
+     },
+     {
+      "id": "twelve",
+      "show": "Rule: add 12. 10, 22, 34, 46, 58, 60, 72",
+      "a": "60",
+      "no": {
+       "58": "slips-at-one-step",
+       "72": "picks-the-first-that-looks-odd"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "before-and-in-the-middle",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "way",
+    "items": [
+     {
+      "id": "a4",
+      "show": "Rule: add 4. The row: 11, 15, 19, 23",
+      "a": "7",
+      "no": {
+       "15": "goes-the-wrong-way",
+       "27": "goes-on-forward"
+      }
+     },
+     {
+      "id": "t5",
+      "show": "Rule: take away 5. The row: 40, 35, 30, 25",
+      "a": "45",
+      "no": {
+       "20": "goes-on-forward",
+       "35": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "d",
+      "show": "Rule: double it. The row: 6, 12, 24, 48",
+      "a": "3",
+      "no": {
+       "12": "goes-the-wrong-way",
+       "96": "goes-on-forward"
+      }
+     },
+     {
+      "id": "t8",
+      "show": "Rule: take away 8. The row: 50, 42, 34, 26",
+      "a": "58",
+      "no": {
+       "18": "goes-on-forward",
+       "42": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "a9",
+      "show": "Rule: add 9. The row: 20, 29, 38, 47",
+      "a": "11",
+      "no": {
+       "29": "goes-the-wrong-way",
+       "56": "goes-on-forward"
+      }
+     },
+     {
+      "id": "m1",
+      "show": "Sun, moon, moon comes again and again. The row: sun, moon, moon, sun, moon",
+      "a": "moon, then sun",
+      "no": {
+       "sun, then moon": "starts-the-part-again",
+       "moon, then moon": "repeats-the-last"
+      }
+     },
+     {
+      "id": "m2",
+      "show": "Red, red, blue comes again and again. The row: red, red, blue, red",
+      "a": "red, then blue",
+      "no": {
+       "blue, then red": "leaves-one-out",
+       "red, then red": "repeats-the-last"
+      }
+     },
+     {
+      "id": "m3",
+      "show": "A, B, C comes again and again. The row: A, B, C, A, B",
+      "a": "C, then A",
+      "no": {
+       "A, then B": "starts-the-part-again",
+       "C, then B": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "b1",
+      "show": "Cup, spoon, fork comes again and again. The row begins with a whole part: cup, spoon, fork, cup",
+      "a": "fork",
+      "no": {
+       "spoon": "goes-the-wrong-way",
+       "cup": "repeats-the-last"
+      }
+     },
+     {
+      "id": "b2",
+      "show": "High, high, low comes again and again. The row begins with a whole part: high, high, low, high",
+      "a": "low",
+      "no": {
+       "high": "repeats-the-last",
+       "high, high": "starts-the-part-again"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-row-on-the-phone",
+   "can": "phone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "7, 12, 17, 22, 27",
+      "a": "start at 7, add 5 each time, five numbers"
+     },
+     {
+      "r": "50, 46, 42, 38, 34",
+      "a": "start at 50, take away 4 each time, five numbers"
+     },
+     {
+      "r": "1, 3, 9, 27, 81",
+      "a": "start at 1, times 3 each time, five numbers"
+     },
+     {
+      "r": "star, dot, dot, star, dot, dot, star, dot",
+      "a": "the part is star, dot, dot; again and again; stop after eight"
+     },
+     {
+      "r": "up, up, down, up, up, down, up",
+      "a": "the part is up, up, down; again and again; stop after seven"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "sit back to back | give your child this row on a slip; you have an empty sheet: {r}",
+   "ask": "your child may not read out the row, only tell how to make it: the start, the rule, and where to stop | you write exactly what was said, no more | compare | one way to say it: {a}",
+   "watch": [
+    {
+     "see": "tells the start, the rule and the end",
+     "means": "may see what a rule can do and what it cannot do alone",
+     "next": "ask: how would you tell somebody the row of a hundred places?"
+    },
+    {
+     "see": "forgets the start",
+     "means": "the rule alone fits many rows",
+     "next": "begin somewhere else, keep to the rule, and show your row; what was missing?"
+    },
+    {
+     "see": "forgets where to stop",
+     "means": "a rule goes on without end",
+     "next": "go on writing until your child stops you"
+    },
+    {
+     "see": "reads the row out bit by bit",
+     "means": "may not have looked for the rule yet",
+     "next": "ask: how could you say it so short that it would also do for a hundred places?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-on",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "circle, square, square",
+      "a": "circle, square, square comes again: next is a circle",
+      "b": "one circle, two squares, then three triangles, one more of each new shape: next is a triangle"
+     },
+     {
+      "s": "red, blue",
+      "a": "red, blue comes again: next is red",
+      "b": "red, blue, blue comes again: next is blue"
+     },
+     {
+      "s": "5, 10",
+      "a": "add 5: next is 15",
+      "b": "double it: next is 20"
+     },
+     {
+      "s": "big, small, big",
+      "a": "big, small comes again: next is small",
+      "b": "big, small, big comes again: next is big"
+     }
+    ]
+   },
+   "materials": "paper | crayons or a pencil",
+   "setup": "draw or write only this start: {s}",
+   "ask": "each of you goes on, for at least six more places, without looking at the other’s sheet | then: tell your rule | ask: do both fit the start? | if you both had the same: find another rule together | two that fit: {a}; or: {b} | ask: which one is right? | answer: both; with no rule given, the start does not settle it",
+   "watch": [
+    {
+     "see": "names a rule that fits the start and keeps to it",
+     "means": "may see that the rule makes the row",
+     "next": "ask: how much of the row would I have to show so that everybody goes on as you did?"
+    },
+    {
+     "see": "says that only one is right",
+     "means": "most puzzles have one in mind and do not say so",
+     "next": "test the other rule on every place of the start"
+    },
+    {
+     "see": "goes on nicely, with no rule",
+     "means": "a free design; that is fine too",
+     "next": "ask: could you tell me on the phone how it goes on? if not, it is no pattern yet"
+    },
+    {
+     "see": "changes the rule on the way",
+     "means": "easy to do in a long row",
+     "next": "say the rule aloud at each place"
+    }
+   ],
+   "safety": "crayon bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "a place far ahead, which kind of pattern": "recognizing-patterns",
+  "patterns that grow in shape": "shape-patterns"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1187436.pdf",
+  "https://link.springer.com/10.1007/s10649-026-10495-4 (summary only)"
+ ],
+ "lines": {
+  "slip.four": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.four.why": "15 + 4 = 19; after 18 the steps are right again, but the numbers stay wrong",
+  "slip.six": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.six.why": "17 + 6 = 23",
+  "slip.seven": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.seven.why": "46 − 7 = 39",
+  "slip.nine": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.nine.why": "36 + 9 = 45",
+  "slip.double": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.double.why": "double 12 is 24; 18 is 12 and 6 more",
+  "slip.half": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.half.why": "half of 20 is 10; taking away 20 is another rule",
+  "slip.three": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.three.why": "25 − 3 = 22",
+  "slip.colors": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.colors.why": "after red and one blue, a second blue is due",
+  "slip.claps": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.claps.why": "after clap comes stamp",
+  "slip.twelve": "Somebody went on with this row by the rule. Which is the first wrong one?",
+  "slip.twelve.why": "58 + 12 = 70",
+  "way.a4": "Which one stands just before the row begins?",
+  "way.a4.why": "going back undoes the step: 11 − 4 = 7",
+  "way.t5": "Which one stands just before the row begins?",
+  "way.t5.why": "going back undoes the step: 40 + 5 = 45",
+  "way.d": "Which one stands just before the row begins?",
+  "way.d.why": "undo doubling by taking half: half of 6 is 3",
+  "way.t8": "Which one stands just before the row begins?",
+  "way.t8.why": "50 + 8 = 58, and 58 − 8 = 50",
+  "way.a9": "Which one stands just before the row begins?",
+  "way.a9.why": "20 − 9 = 11, and 11 + 9 = 20",
+  "way.m1": "What are the next two?",
+  "way.m1.why": "the part is not finished: it has had one moon and needs one more; then sun",
+  "way.m2": "What are the next two?",
+  "way.m2.why": "one red has come; the second is due, then blue",
+  "way.m3": "What are the next two?",
+  "way.m3.why": "the part is not finished; C ends it, and A begins the next",
+  "way.b1": "What would stand just before the first cup?",
+  "way.b1.why": "before a part begins, the one before it ends, and it ends with fork",
+  "way.b2": "What would stand just before the first high?",
+  "way.b2.why": "before a part begins, the one before it ends, and it ends with low"
+ }
+}

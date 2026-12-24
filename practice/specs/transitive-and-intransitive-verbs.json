@@ -1,0 +1,568 @@
+{
+ "topic": "transitive-and-intransitive-verbs",
+ "understand": {
+  "what": "a verb with an object is used transitively: Ana rang the bell; without one, intransitively: the bell rang",
+  "both": "many verbs do both: eat, read, sing, break, open, sink; some mostly need an object: fix, carry; some mostly take none: sleep, arrive, sneeze",
+  "test": "ask what or whom after the verb; the answer must be in the sentence; then try it, him, her or them in its place; after a linking verb the test misleads: in Fatima became a doctor, doctor is no object, it tells what Fatima is",
+  "trap": "when and where are no objects: she runs every morning; we slept all day",
+  "who": "with break, open and sink the same thing can stand before or after the verb: the glass broke; Tom broke the glass"
+ },
+ "can": {
+  "use": {
+   "claim": "recognize",
+   "does": "tells whether the verb has an object in this sentence"
+  },
+  "object": {
+   "claim": "recognize",
+   "does": "finds the object"
+  },
+  "mime": {
+   "claim": "produce",
+   "does": "acts a verb and finds out whether it needs a thing"
+  },
+  "time": {
+   "claim": "explain",
+   "does": "shows why every morning is no object"
+  },
+  "hide": {
+   "claim": "transfer",
+   "does": "sees what a speaker leaves out"
+  }
+ },
+ "errors": {
+  "when-or-where-as-object": {
+   "looks": "takes a word for when, where or how for an object: at noon, away, quietly",
+   "suggests": "may take whatever follows the verb",
+   "next": "put in it: she runs it? then it is no object"
+  },
+  "one-verb-one-kind": {
+   "looks": "gives sang the same label both times",
+   "suggests": "may think each verb has one kind",
+   "next": "ask: is there an answer to what in this sentence?"
+  },
+  "overlooks-the-object": {
+   "looks": "says there is no object, though there is",
+   "suggests": "may not ask the question",
+   "next": "ask: rang what?"
+  },
+  "takes-the-doer": {
+   "looks": "taps the one who does it",
+   "suggests": "may look for the most important noun",
+   "next": "ask: who does it? and what is it done to?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  },
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not know the test yet",
+   "next": "say the test for each word in turn"
+  }
+ },
+ "tasks": [
+  {
+   "id": "with-or-without",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "use",
+    "groups": {
+     "t": "with an object (transitive)",
+     "i": "without an object (intransitive)"
+    },
+    "items": [
+     {
+      "t": "Ana RANG the bell.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "We ATE six eggs.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "The storm SANK the boat.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "She READS long books at night.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "Tom BROKE the glass.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "Mei RUNS a small shop.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "Luis OPENED the door slowly.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "They SANG two songs.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "We FLY kites on the beach.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "Dad WALKS our dog.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "My aunt GROWS beans.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "I ROLLED the ball away.",
+      "g": "t",
+      "e": {
+       "i": "overlooks-the-object"
+      }
+     },
+     {
+      "t": "The bell RANG at noon.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "We ATE at six.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "The boat SANK in the lake.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "She READS every night.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "The glass BROKE.",
+      "g": "i",
+      "e": {
+       "t": "one-verb-one-kind"
+      }
+     },
+     {
+      "t": "Mei RUNS every morning.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "The door OPENED slowly.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "They SANG all day.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "Birds FLY high.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "Dad WALKS to work.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "The beans GROW fast.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     },
+     {
+      "t": "The ball ROLLED away.",
+      "g": "i",
+      "e": {
+       "t": "when-or-where-as-object"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-object",
+   "can": "object",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "obj",
+    "items": [
+     {
+      "s": "The cook peeled six onions today.",
+      "a": "onions",
+      "no": {
+       "cook": "takes-the-doer",
+       "today": "when-or-where-as-object"
+      }
+     },
+     {
+      "s": "Every night Zara feeds the goats.",
+      "a": "goats",
+      "no": {
+       "Zara": "takes-the-doer",
+       "night": "when-or-where-as-object"
+      }
+     },
+     {
+      "s": "My uncle fixes old bikes at night.",
+      "a": "bikes",
+      "no": {
+       "night": "when-or-where-as-object",
+       "uncle": "takes-the-doer"
+      }
+     },
+     {
+      "s": "The wind blew my hat away.",
+      "a": "hat",
+      "no": {
+       "wind": "takes-the-doer",
+       "away": "when-or-where-as-object"
+      }
+     },
+     {
+      "s": "Two boys carried a ladder upstairs.",
+      "a": "ladder",
+      "no": {
+       "upstairs": "when-or-where-as-object",
+       "boys": "takes-the-doer"
+      }
+     },
+     {
+      "s": "In spring we plant corn.",
+      "a": "corn",
+      "no": {
+       "we": "takes-the-doer",
+       "spring": "when-or-where-as-object"
+      }
+     },
+     {
+      "s": "The baby dropped her spoon again.",
+      "a": "spoon",
+      "no": {
+       "baby": "takes-the-doer",
+       "again": "when-or-where-as-object"
+      }
+     },
+     {
+      "s": "Kwame wrote a long letter yesterday.",
+      "a": "letter",
+      "no": {
+       "Kwame": "takes-the-doer",
+       "yesterday": "when-or-where-as-object"
+      }
+     },
+     {
+      "s": "Some birds eat small fish.",
+      "a": "fish",
+      "no": {
+       "birds": "takes-the-doer"
+      }
+     },
+     {
+      "s": "After school Lin cleaned the stove.",
+      "a": "stove",
+      "no": {
+       "Lin": "takes-the-doer",
+       "school": "when-or-where-as-object"
+      }
+     },
+     {
+      "s": "That truck carries sand daily.",
+      "a": "sand",
+      "no": {
+       "daily": "when-or-where-as-object",
+       "truck": "takes-the-doer"
+      }
+     },
+     {
+      "s": "Our teacher closed the window quietly.",
+      "a": "window",
+      "no": {
+       "teacher": "takes-the-doer",
+       "quietly": "when-or-where-as-object"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mime-it",
+   "can": "mime",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "stir",
+      "q": "stir what?",
+      "ans": "something: soup, paint, tea"
+     },
+     {
+      "w": "sneeze",
+      "q": "sneeze what?",
+      "ans": "nothing: one just sneezes"
+     },
+     {
+      "w": "eat",
+      "q": "eat what?",
+      "ans": "both work: we eat at six; we eat soup"
+     },
+     {
+      "w": "carry",
+      "q": "carry what?",
+      "ans": "something: a box, a baby, a bag"
+     },
+     {
+      "w": "draw",
+      "q": "draw what?",
+      "ans": "both work: she draws well; she draws horses"
+     },
+     {
+      "w": "fall",
+      "q": "fall what?",
+      "ans": "nothing: one just falls; act it slowly and sit down"
+     }
+    ]
+   },
+   "materials": "clear floor; pencil and paper",
+   "setup": "whisper one verb to child: {w}",
+   "ask": "child acts it without a word; you guess, and ask each time: {q} | answer: {ans} | then trade places | keep three lists: always something with it; nothing with it; both",
+   "watch": [
+    {
+     "see": "says whether a thing belongs to it",
+     "means": "may feel what the verb needs",
+     "next": "ask for a verb that can go on both lists"
+    },
+    {
+     "see": "finds a thing for a verb that you put with nothing",
+     "means": "English is full of such surprises: laugh a loud laugh",
+     "next": "write it down with its sentence"
+    },
+    {
+     "see": "does not know how to act it",
+     "means": "some verbs are hard to show",
+     "next": "let child draw it, or take another"
+    },
+    {
+     "see": "asks what the lists are for",
+     "means": "a fair question",
+     "next": "say: a sentence with fix and no thing sounds unfinished"
+    }
+   ],
+   "safety": "clear the floor; act slowly, no real falling, nothing hot or sharp"
+  },
+  {
+   "id": "is-that-an-object",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "She runs every morning.",
+      "claim": "every morning is the object",
+      "ans": "no: it tells when; she runs it makes another sentence"
+     },
+     {
+      "line": "They waited two hours.",
+      "claim": "two hours is the object",
+      "ans": "no: it tells how long; they waited them is no English"
+     },
+     {
+      "line": "He walked home.",
+      "claim": "home is the object",
+      "ans": "no: it tells where to; he walked it does not mean the same"
+     },
+     {
+      "line": "We painted the whole house.",
+      "claim": "the whole house is the object",
+      "ans": "yes: we painted it; the house gets the paint"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line} | say: somebody told me: {claim}",
+   "ask": "ask: are they right? how can you show it? | answer: {ans} | a way to show it: put in it or them for those words and read the sentence aloud | child makes a sentence that would fool somebody",
+   "watch": [
+    {
+     "see": "shows it by putting in it or them",
+     "means": "may have a test and not only a feeling",
+     "next": "try: we walked the dog all day; which is the object?"
+    },
+    {
+     "see": "goes by the place after the verb",
+     "means": "the object does stand there; other words can too",
+     "next": "ask: does it tell when, or what it is done to?"
+    },
+    {
+     "see": "says two miles is hard to tell",
+     "means": "it is: people who study grammar argue about he ran two miles",
+     "next": "keep to plain ones"
+    },
+    {
+     "see": "sees that one of them is an object after all",
+     "means": "checks each one, does not guess",
+     "next": "ask what made the difference"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-is-left-out",
+   "can": "hide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The vase broke.",
+      "b": "Sam broke the vase.",
+      "ex": "honest if nobody knows how; a way out if Sam says it"
+     },
+     {
+      "a": "The milk spilled.",
+      "b": "I spilled the milk.",
+      "ex": "honest if the cat was alone in the kitchen; a way out if I did it"
+     },
+     {
+      "a": "The gate opened.",
+      "b": "The wind opened the gate.",
+      "ex": "honest if you only saw the gate; the second one gives the cause"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: {a} | then: {b}",
+   "ask": "ask: what do you learn from the second one that the first one hides? | when is the first one honest, and when is it a way out? | for example: {ex} | child looks for another verb that works both ways: open, burn, stop, spill",
+   "watch": [
+    {
+     "see": "says that the first one leaves out who did it",
+     "means": "may see how a verb can hide the doer",
+     "next": "ask: how could you say it kindly and honestly?"
+    },
+    {
+     "see": "says the first one is a lie",
+     "means": "not always: a window can break in a storm, or nobody knows",
+     "next": "ask: when would it be true?"
+    },
+    {
+     "see": "says both are the same",
+     "means": "the thing ends up the same",
+     "next": "ask: who should sweep it up?"
+    },
+    {
+     "see": "tells of something that happened",
+     "means": "it is a common thing to say",
+     "next": "listen, do not ask further; go on with the made-up one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "he ran two miles": "grammars differ on it",
+  "gave her a book": "direct-and-indirect-objects",
+  "is, seems and other links": "they take no object; copular-and-linking-verbs"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Transitive_verb",
+  "https://en.wikipedia.org/wiki/Ambitransitive_verb",
+  "https://en.wikipedia.org/wiki/Linking_verb",
+  "https://www.ldoceonline.com/dictionary/arrive"
+ ],
+ "lines": {
+  "use": "how is the verb in capitals used in this sentence?",
+  "use.t": "ask what or whom after the verb: the sentence gives the answer",
+  "use.i": "the sentence gives no answer to what or whom; anything after the verb tells when, where, how or how often",
+  "obj": "tap the main word of the object: what or whom does the verb reach?",
+  "obj.why": "find the verb and ask what or whom after it; words for when, where and how are no objects"
+ }
+}

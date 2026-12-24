@@ -1,0 +1,156 @@
+{
+ "title": "Stories with songs",
+ "intro": "Your child is learning that some songs tell a story and some only play with words and sounds. Many songs stay the same in one part and change in another, so you can add to them. A tune can belong to someone in a story. Any voice will do, and so will hands.",
+ "errors": {},
+ "tasks": {
+  "hands-first": {
+   "title": "Hands first",
+   "materials": "Nothing needed.",
+   "setup": "First, {place}. The song is \"{song}.\" Say the words if you do not know the tune.",
+   "say": "Sing it with this movement: {move}. Sing it again and leave the movement to your child. The third time, {twist}.",
+   "watch": [
+    {
+     "see": "Moves and does not sing.",
+     "means": "Hands often come first.",
+     "next": "Go on singing. There is no need to ask for words."
+    },
+    {
+     "see": "Sings some words.",
+     "means": "Your child is joining in. Knowing a song by heart does not show that each word is understood.",
+     "next": "Sing it again tomorrow."
+    },
+    {
+     "see": "Makes up another movement.",
+     "means": "It is your child's own idea.",
+     "next": "Copy it."
+    },
+    {
+     "see": "Only listens, or walks off.",
+     "means": "Listening is fine too.",
+     "next": "Hum it later, while you do something else."
+    }
+   ],
+   "safety": "Stay seated or stand on a clear floor. Pull no arms. Sing softly close to ears."
+  },
+  "news-from-the-song": {
+   "title": "News from the song",
+   "materials": "Nothing needed. Use a toy or your fingers to act with.",
+   "setup": "Sing it, or say it, slowly: \"{words}\"",
+   "say": "Ask, \"What happened?\" Your child can tell it or act it. If your child is stuck, ask, \"{q1}\" The answer: {a1}. Then ask, \"{q2}\" The answer: {a2}. When you give an answer, say it in plain words and do not sing it back.",
+   "watch": [
+    {
+     "see": "Tells or acts what happened.",
+     "means": "Your child may be hearing the story in the song.",
+     "next": "Ask, \"What could happen the next day?\""
+    },
+    {
+     "see": "Sings the song back.",
+     "means": "Your child has the words. What they mean may still be coming.",
+     "next": "Say, \"Show me with your fingers what happened.\""
+    },
+    {
+     "see": "Tells one bit.",
+     "means": "That bit stood out.",
+     "next": "Ask, \"What came before that?\""
+    },
+    {
+     "see": "Asks what a word means.",
+     "means": "Your child is listening for sense.",
+     "next": "Tell them, then sing that line again."
+    }
+   ],
+   "values": {
+    "what made the spider come down?": "What made the spider come down?",
+    "what did it do when it was dry?": "What did it do when it was dry?",
+    "where did the lamb go?": "Where did the lamb go?",
+    "what did the children do?": "What did the children do?",
+    "why did the bear go?": "Why did the bear go?",
+    "what did he find?": "What did he find?"
+   }
+  },
+  "new-verse": {
+   "title": "A new verse",
+   "materials": "Nothing needed.",
+   "setup": "Sing or say one round the usual way: \"Old MacDonald had a farm, and on that farm he had a cow, with a moo, moo here.\"",
+   "say": "Then sing, \"Old MacDonald had a {place}, and in that {place} he had a ...\" Stop and wait. Your child names something. Ask, \"What sound does it make?\" Sing the round with it. One idea: {idea}.",
+   "watch": [
+    {
+     "see": "Gives a thing and a sound for it.",
+     "means": "Your child may see which part of the song can change.",
+     "next": "Let your child do a whole round."
+    },
+    {
+     "see": "Gives a thing but no sound.",
+     "means": "Half of it is there.",
+     "next": "Ask, \"What would you hear? Any sound will do.\""
+    },
+    {
+     "see": "Gives an animal again.",
+     "means": "Animals are what the song usually has.",
+     "next": "Sing it that way. A cow can be in a {place}."
+    },
+    {
+     "see": "Sings the usual words.",
+     "means": "The song is firm in your child's head.",
+     "next": "Do one new round yourself, then stop again."
+    }
+   ]
+  },
+  "whose-song-is-it": {
+   "title": "Whose song is it?",
+   "materials": "Nothing needed.",
+   "setup": "Sing each one twice, to any tune. {a} has this song: \"{song_a}.\" {b} has this song: \"{song_b}.\"",
+   "say": "Say, \"When someone comes, you sing for them.\" Tell the story and stop at each dot-dot-dot: \"{story}\" The order is {order}. Do not begin the song yourself.",
+   "watch": [
+    {
+     "see": "Sings or hums the one that fits.",
+     "means": "Your child may be linking the song to the character.",
+     "next": "Next time you sing first, and your child says who is coming."
+    },
+    {
+     "see": "Sings the same one each time.",
+     "means": "Your child may like that one, or has mixed them.",
+     "next": "Sing both again with a movement for each."
+    },
+    {
+     "see": "Moves like the character and does not sing.",
+     "means": "Your child knows who it is.",
+     "next": "Sing while your child moves."
+    },
+    {
+     "see": "Waits for you.",
+     "means": "Two new songs may be a lot.",
+     "next": "Use one character and one song today."
+    }
+   ]
+  },
+  "song-of-today": {
+   "title": "A song about today",
+   "materials": "Nothing needed.",
+   "setup": "Use a tune your child knows, such as \"{tune}.\" Hum it once.",
+   "say": "Say, \"Let us sing about {what}.\" Sing one line of what really happened. The words need not rhyme or fit. Your child adds a line, a word or a sound. Sing it all once more.",
+   "watch": [
+    {
+     "see": "Adds words of their own.",
+     "means": "It is your child's own song.",
+     "next": "Sing it to someone else today."
+    },
+    {
+     "see": "Adds sounds.",
+     "means": "Sounds make songs too.",
+     "next": "Put them at the end of each line."
+    },
+    {
+     "see": "Keeps going back to the old words.",
+     "means": "The tune brings them along.",
+     "next": "Make up a tune that nobody knows and use that."
+    },
+    {
+     "see": "Wants to stop.",
+     "means": "That is enough singing.",
+     "next": "Hum it again another day."
+    }
+   ]
+  }
+ }
+}

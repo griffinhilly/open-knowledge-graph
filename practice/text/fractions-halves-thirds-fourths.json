@@ -1,0 +1,143 @@
+{
+ "title": "Equal parts: halves, thirds and fourths",
+ "intro": "Your child is learning that parts must hold the same amount, and that a fraction has a place between 0 and 1. In 1/3 the bottom number (denominator) says 3 equal parts, and the top number (numerator) says 1 of them.",
+ "errors": {
+  "counts-the-marks": {
+   "means": "Your child may be counting the marks, 0 included, and not the steps.",
+   "next": "Hop from mark to mark with a finger and count the hops."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "Your child may be starting at the nearer end.",
+   "next": "Ask, \"Where does the line begin?\""
+  },
+  "gives-the-count-only": {
+   "means": "Your child may be counting the steps and forgetting their size.",
+   "next": "Ask, \"How many steps make 1?\""
+  },
+  "bigger-bottom-is-bigger": {
+   "means": "Your child may be going by the size of the bottom number.",
+   "next": "Cut one strip into 3 and an equal one into 4, and compare one part of each."
+  },
+  "counts-the-parts-only": {
+   "means": "Your child may be counting the pieces and not comparing them.",
+   "next": "Lay the pieces on each other."
+  },
+  "compares-the-two-parts": {
+   "means": "Your child may be setting one part against the other parts.",
+   "next": "Count all the parts first."
+  },
+  "forgets-the-rest": {
+   "means": "Your child may have read too fast, and mixed up the part taken with the part left.",
+   "next": "Draw the parts and cross out the ones that are gone."
+  },
+  "counts-the-cuts": {
+   "means": "Your child may think that 4 parts need 4 cuts, or may not have pictured the cuts or folds.",
+   "next": "Cut or fold a paper strip and count the parts."
+  },
+  "mixes-up-the-names": {
+   "means": "Your child may be mixing up half, third and fourth.",
+   "next": "Say: thirds, 3 equal parts; fourths, 4 equal parts."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may think that a different shape is a different amount.",
+   "next": "Cut one half and lay it on the other."
+  },
+  "forgets-the-whole": {
+   "means": "Your child may not be looking at the size of the whole or of the parts.",
+   "next": "Draw both and compare."
+  }
+ },
+ "tasks": {
+  "where-on-the-line": {
+   "title": "Where on the line?",
+   "about": "This checks whether your child can read halves, thirds and fourths off a line from 0 to 1."
+  },
+  "what-happened-here": {
+   "title": "What happened here?",
+   "about": "This checks whether your child can find what is wrong or right in a small story about parts."
+  },
+  "the-strangest-part": {
+   "title": "The strangest part",
+   "materials": "Squared paper, a pencil and two colors.",
+   "setup": "Draw three frames, each {grid}.",
+   "say": "Say, \"Color {f} of the first frame. Color {f} of the next one so that it looks quite different. Now make the strangest one you can that is still {f}. How can you prove it?\" Answer: {n} of the {all} squares each time, in any shape. The squares need not touch.",
+   "watch": [
+    {
+     "see": "Counts the squares and shares them into {p} equal groups.",
+     "means": "Your child may be looking at the amount, not at the shape.",
+     "next": "Ask, \"May I cut squares in two as well?\""
+    },
+    {
+     "see": "Colors only neat blocks.",
+     "means": "Your child may think that the part needs a certain shape.",
+     "next": "Color a wild one yourself and ask, \"Is this {f} too?\""
+    },
+    {
+     "see": "Colors {p} squares.",
+     "means": "Your child may be taking the name of the part for the number of squares.",
+     "next": "Ask, \"How many groups of the same size do we need? How many squares in each?\""
+    },
+    {
+     "see": "Uses half squares.",
+     "means": "That is right, if the total comes to {n}.",
+     "next": "Ask your child to show how the halves add up."
+    }
+   ]
+  },
+  "walk-part-of-the-way": {
+   "title": "Walk part of the way",
+   "materials": "Masking tape and a clear floor.",
+   "setup": "Tape a path as long as 12 of your child's own steps, heel to toe. Put tape at the start and at the end.",
+   "say": "Say, \"The path is 12 steps long. Stand where {f} of the path is done.\" Ask, \"How did you find the place? How many steps is that?\" Then your child walks it to check. Answer: after {s} steps. Then ask, \"How much of the path is still to go?\"",
+   "watch": [
+    {
+     "see": "Shares the 12 steps into {b} equal groups.",
+     "means": "Your child may be using the fraction on a number.",
+     "next": "Ask, \"And if the path had 24 steps?\""
+    },
+    {
+     "see": "Goes to a place by eye.",
+     "means": "That is a fair start.",
+     "next": "Ask, \"How could you check with steps?\""
+    },
+    {
+     "see": "Walks {b} steps.",
+     "means": "Your child may be taking the name of the part for the number of steps.",
+     "next": "Lay a bit of tape at each of the {b} equal pieces of the path."
+    },
+    {
+     "see": "Starts from the other end.",
+     "means": "That is just as right, if the steps are counted from there.",
+     "next": "Mark the start together."
+    }
+   ],
+   "safety": "Use a clear floor, with no socks on a slippery floor. Tape bits are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "story.torn": "What is wrong? Tap one. Then tap the check mark.",
+  "story.torn.why": "Thirds are 3 parts of the same size.",
+  "story.left3": "How much of the bar is left? Tap one. Then tap the check mark.",
+  "story.left3.why": "There are 3 parts in all and 2 are left. That is two thirds.",
+  "story.left4": "How much of the pie is left? Tap one. Then tap the check mark.",
+  "story.left4.why": "There are 4 parts in all and 1 is left. That is one fourth.",
+  "story.cuts": "How many cuts does Leo need? Tap one. Then tap the check mark.",
+  "story.cuts.why": "The first cut makes 2 parts, and each new cut makes one more. So 3 cuts make 4 parts.",
+  "story.color": "How much of the flag is red? Tap one. Then tap the check mark.",
+  "story.color.why": "Count all the stripes: there are 3. One of them is red.",
+  "story.same": "Which half is bigger? Tap one. Then tap the check mark.",
+  "story.same.why": "The squares are the same size. So their halves are the same amount.",
+  "story.whole": "How much of the pizza is left? Tap one. Then tap the check mark.",
+  "story.whole.why": "Three thirds are all the parts: the whole pizza.",
+  "story.small": "Who eats more? Tap one. Then tap the check mark.",
+  "story.small.why": "Both eat one half. The giant cookie is bigger, so its half is more.",
+  "story.fold": "How much of the strip is each part? Tap one. Then tap the check mark.",
+  "story.fold.why": "The second fold cuts each half in two. That makes 4 equal parts.",
+  "story.two": "What is another name for two fourths? Tap one. Then tap the check mark.",
+  "story.two.why": "Two of the four equal parts cover as much as one half.",
+  "story.more": "Which strip has the bigger parts? Tap one. Then tap the check mark.",
+  "story.more.why": "The same length is in fewer parts, so each part is bigger.",
+  "story.need": "How many more parts like it make the whole strip? Tap one. Then tap the check mark.",
+  "story.need.why": "Four fourths make the whole. Omar has one, so 3 more."
+ }
+}

@@ -1,0 +1,500 @@
+{
+ "topic": "skip-counting-by-5s-fluency",
+ "understand": {
+  "anywhere": "the count can start partway, go forward or back",
+  "fives": "each number stands for five more",
+  "mixed": "after the fives, go on by ones for what is left",
+  "ending": "starting at 5, the last digits take turns: 5, 0, 5, 0"
+ },
+ "can": {
+  "tally": {
+   "claim": "transfer",
+   "does": "counts tally marks by fives, then by ones"
+  },
+  "clock": {
+   "claim": "transfer",
+   "does": "reads the minutes at a clock number by counting fives"
+  },
+  "gaps": {
+   "claim": "produce",
+   "does": "fills in missing numbers, forward and back"
+  },
+  "coins": {
+   "claim": "transfer",
+   "does": "finds a total in 5s and changes it by one 5"
+  },
+  "land": {
+   "claim": "explain",
+   "does": "tells which number a count will reach from its last digits"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks the next number by 5s from partway"
+  }
+ },
+ "errors": {
+  "said-the-last-word": {
+   "looks": "picks the number just heard",
+   "suggests": "may be repeating, not going on",
+   "next": "take turns: adult says one number, child says the next"
+  },
+  "went-back": {
+   "looks": "picks the number before the last one",
+   "suggests": "may be unsure which way the count goes",
+   "next": "say the last two numbers again, then wait for the next"
+  },
+  "skipped-one": {
+   "looks": "picks the number after the next one",
+   "suggests": "may leave out a number here",
+   "next": "say the three numbers around the gap together"
+  },
+  "far-off": {
+   "looks": "picks a number much too far on",
+   "suggests": "may be guessing",
+   "next": "use a shorter part of the count"
+  },
+  "back-to-ones": {
+   "looks": "picks the number one more than the last",
+   "suggests": "may have gone back to counting by ones",
+   "next": "add a whole group at once, ask for the new total"
+  },
+  "started-again": {
+   "looks": "picks 5",
+   "suggests": "may know the count only from the start",
+   "next": "give three numbers before the stop"
+  },
+  "skips-the-gap": {
+   "looks": "picks the number that comes after the row, or before it",
+   "suggests": "may be going on from the end instead of filling the space",
+   "next": "say the row aloud together and clap at the empty space"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-tallies",
+   "can": "tally",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "2",
+      "o": "3",
+      "n": "13",
+      "count": "5, 10, then 11, 12, 13"
+     },
+     {
+      "b": "3",
+      "o": "2",
+      "n": "17",
+      "count": "5, 10, 15, then 16, 17"
+     },
+     {
+      "b": "4",
+      "o": "3",
+      "n": "23",
+      "count": "5, 10, 15, 20, then 21, 22, 23"
+     },
+     {
+      "b": "5",
+      "o": "2",
+      "n": "27",
+      "count": "5, 10, 15, 20, 25, then 26, 27"
+     },
+     {
+      "b": "3",
+      "o": "4",
+      "n": "19",
+      "count": "5, 10, 15, then 16, 17, 18, 19"
+     }
+    ]
+   },
+   "materials": "paper | crayon or pencil",
+   "setup": "adult draws tally marks: {b} bundles of five and {o} single lines | one bundle: four lines standing up and one across them | show one bundle: count its five lines together",
+   "ask": "ask: how many lines altogether? count the bundles by 5s | answer: {count}, so {n}",
+   "watch": [
+    {
+     "see": "counts by 5s, then goes on by ones, says {n}",
+     "means": "may know when to change the size of the step",
+     "next": "child draws tallies for something: birds, cars, steps"
+    },
+    {
+     "see": "goes on by 5s for the single lines",
+     "means": "may keep the chant going without looking",
+     "next": "cover the bundles: how many in here? now one single line: how many?"
+    },
+    {
+     "see": "counts every line from one",
+     "means": "sound | slower",
+     "next": "do that once, then by 5s: same number?"
+    },
+    {
+     "see": "counts four for a bundle, or six",
+     "means": "the line across may be missed or taken as its own group",
+     "next": "draw one slowly: one, two, three, four, and five goes across"
+    }
+   ],
+   "safety": "pencil: not for a child who mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "round-the-clock",
+   "can": "clock",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "3",
+      "m": "15",
+      "count": "5, 10, 15"
+     },
+     {
+      "k": "4",
+      "m": "20",
+      "count": "5, 10, 15, 20"
+     },
+     {
+      "k": "6",
+      "m": "30",
+      "count": "5, 10, 15, 20, 25, 30"
+     },
+     {
+      "k": "7",
+      "m": "35",
+      "count": "5, 10, 15, 20, 25, 30, 35"
+     },
+     {
+      "k": "8",
+      "m": "40",
+      "count": "5, 10, 15, 20, 25, 30, 35, 40"
+     },
+     {
+      "k": "9",
+      "m": "45",
+      "count": "5, 10, 15, 20, 25, 30, 35, 40, 45"
+     },
+     {
+      "k": "11",
+      "m": "55",
+      "count": "5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55"
+     }
+    ]
+   },
+   "materials": "a paper plate clock with numbers 1 to 12, four small marks between 12 and 1, one long hand | no short hand needed",
+   "setup": "12 at the top | say: the long hand counts minutes, five for each number it passes, starting from the top",
+   "ask": "point the long hand to the {k} | ask: how many minutes past is that? how did you find out? | answer: {m}; {count}",
+   "watch": [
+    {
+     "see": "says {m}",
+     "means": "may know it, or count it fast",
+     "next": "the next number round; the one before"
+    },
+    {
+     "see": "counts by 5s round from the 1, gets {m}",
+     "means": "works each time",
+     "next": "move the hand on by one number: only one more step to add"
+    },
+    {
+     "see": "says {k}",
+     "means": "may read the printed number | common",
+     "next": "count the five small steps from 12 to 1 together: four small marks, then the 1"
+    },
+    {
+     "see": "starts with 5 at the 12",
+     "means": "one number out",
+     "next": "at the top, no minutes yet; the first 5 comes at the 1"
+    }
+   ],
+   "safety": "the hand: a paper strip held in place, no pin"
+  },
+  {
+   "id": "what-is-under-the-spot",
+   "can": "gaps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "spots": [
+      "big buttons",
+      "small pieces of paper"
+     ]
+    },
+    "rows": [
+     {
+      "row": "25, 30, (hidden), 40",
+      "ans": "35",
+      "hand": "from the number before the gap, add a hand",
+      "near": "start only one number before the gap"
+     },
+     {
+      "row": "40, (hidden), (hidden), 55",
+      "ans": "45 and 50",
+      "hand": "from the number before the gap, add a hand",
+      "near": "start only one number before the gap"
+     },
+     {
+      "row": "60, 55, (hidden), 45",
+      "ans": "50",
+      "hand": "from the number before the gap, take a hand away",
+      "near": "start only one number before the gap"
+     },
+     {
+      "row": "90, 95, (hidden), 105",
+      "ans": "100",
+      "hand": "from the number before the gap, add a hand",
+      "near": "start only one number before the gap"
+     },
+     {
+      "row": "(hidden), 20, 25, 30",
+      "ans": "15",
+      "hand": "take a hand away from 20",
+      "near": "start at 20 and count back one step"
+     },
+     {
+      "row": "35, 30, (hidden), 20",
+      "ans": "25",
+      "hand": "from the number before the gap, take a hand away",
+      "near": "start only one number before the gap"
+     }
+    ]
+   },
+   "materials": "paper and pencil | {spots} to cover numbers",
+   "setup": "before child looks, write in a row and cover the hidden ones: {row} | then read the row aloud, saying hm for each covered one",
+   "ask": "ask: what is hidden? how do you know? | then uncover | answer: {ans}",
+   "watch": [
+    {
+     "see": "says {ans} without starting from 5",
+     "means": "may be able to join the count anywhere",
+     "next": "child covers a number for adult"
+    },
+    {
+     "see": "says the count from 5 to find it",
+     "means": "works | takes longer",
+     "next": "{near}"
+    },
+    {
+     "see": "gives a number that is one more or one less than its neighbor",
+     "means": "may have gone back to ones",
+     "next": "five fingers for each step: {hand}"
+    },
+    {
+     "see": "mixes up the direction",
+     "means": "may not have seen which way this row goes",
+     "next": "look at two numbers side by side: more or less?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "five-cent-shop",
+   "can": "coins",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "4",
+      "n": "20",
+      "change": "you put in one more",
+      "then": "25"
+     },
+     {
+      "k": "5",
+      "n": "25",
+      "change": "you take one away",
+      "then": "20"
+     },
+     {
+      "k": "6",
+      "n": "30",
+      "change": "you put in one more",
+      "then": "35"
+     },
+     {
+      "k": "7",
+      "n": "35",
+      "change": "you take one away",
+      "then": "30"
+     },
+     {
+      "k": "9",
+      "n": "45",
+      "change": "you put in one more",
+      "then": "50"
+     }
+    ]
+   },
+   "materials": "{k} coins worth 5 cents each (nickels in the US), and 2 spare | or as many big paper circles marked 5",
+   "setup": "{k} coins in a row, the 2 spare ones to the side | tell child: each one is worth 5 cents",
+   "ask": "ask: how many cents is this? | cover the row | then: {change} | how many now? | answer: {n} cents, then {then}",
+   "watch": [
+    {
+     "see": "says {n}, then {then} without counting all again",
+     "means": "may go up or down by one five from anywhere",
+     "next": "two coins at once"
+    },
+    {
+     "see": "says {k}",
+     "means": "may count coins, not cents | common",
+     "next": "five fingers beside each coin, count again"
+    },
+    {
+     "see": "starts again from 5 for the new total",
+     "means": "sound | not yet from partway",
+     "next": "say the first total together, then only one step"
+    },
+    {
+     "see": "says one more or one less than {n}",
+     "means": "may add or take one, not one five",
+     "next": "put the coin in the hand: how much is it worth?"
+    }
+   ],
+   "safety": "coins: choking risk under 3 or if child mouths things | wash hands after coins"
+  },
+  {
+   "id": "which-will-we-say",
+   "can": "land",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "5, 10, 15, 20",
+      "nums": "42, 65, 58",
+      "ans": "65",
+      "why": "from 5, the numbers end in 5 or 0",
+      "off": "picks 42 or 58",
+      "five": "may be guessing, or not looking at the last digits",
+      "fivenext": "say only the last digits of the count: five, zero, five, zero"
+     },
+     {
+      "start": "5, 10, 15, 20",
+      "nums": "71, 54, 80",
+      "ans": "80",
+      "why": "from 5, the numbers end in 5 or 0",
+      "off": "picks 71 or 54",
+      "five": "may be guessing, or not looking at the last digits",
+      "fivenext": "say only the last digits of the count: five, zero, five, zero"
+     },
+     {
+      "start": "2, 7, 12, 17",
+      "nums": "35, 27, 40",
+      "ans": "27",
+      "why": "from 2, the numbers end in 2 or 7",
+      "off": "picks 35 or 40",
+      "five": "may know one pattern, the one from 5",
+      "fivenext": "look at the numbers written: what do they end in?"
+     },
+     {
+      "start": "1, 6, 11, 16",
+      "nums": "30, 45, 36",
+      "ans": "36",
+      "why": "from 1, the numbers end in 1 or 6",
+      "off": "picks 30 or 45",
+      "five": "may know one pattern, the one from 5",
+      "fivenext": "look at the numbers written: what do they end in?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "adult writes and says the start: {start} | then writes these three: {nums}",
+   "ask": "ask: keep adding 5. Which of the three will we say? how can you tell? | then count and see | answer: {ans}; {why}",
+   "watch": [
+    {
+     "see": "picks {ans}, talks about the last digits",
+     "means": "may use the pattern, not only the count",
+     "next": "child makes one for adult"
+    },
+    {
+     "see": "counts on to find out",
+     "means": "sound",
+     "next": "write the count in a column, look down the last digits"
+    },
+    {
+     "see": "{off}",
+     "means": "{five}",
+     "next": "{fivenext}"
+    },
+    {
+     "see": "picks {ans}, cannot say why",
+     "means": "may feel the pattern before telling it",
+     "next": "ask why one of the others will not come"
+    }
+   ],
+   "safety": "pencil: not for a child who mouths things"
+  },
+  {
+   "id": "by-fives-from-anywhere",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "nextNumber",
+   "params": {
+    "min": 25,
+    "max": 75,
+    "step": 5,
+    "run": 2
+   },
+   "items": 6
+  },
+  {
+   "id": "by-fives-past-one-hundred",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "nextNumber",
+   "params": {
+    "min": 80,
+    "max": 130,
+    "step": 5,
+    "run": 2
+   },
+   "items": 6
+  },
+  {
+   "id": "fill-the-gap",
+   "can": "gaps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "gapNumber",
+   "params": {
+    "step": 5,
+    "min": 5,
+    "max": 100
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "first count by 5s, hands": "skip-counting-by-5s",
+  "a jump of the wrong size, where counts meet": "number-patterns-skip-counting-1st",
+  "telling the time": "telling-time-to-5-minutes",
+  "a timer or speed score": "speed alone does not show understanding",
+  "counting back, on screen": "a row with a gap can be read from either end, so it would not show counting back; the cards do"
+ }
+}

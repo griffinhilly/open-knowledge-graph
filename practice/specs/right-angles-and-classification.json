@@ -1,0 +1,412 @@
+{
+ "topic": "right-angles-and-classification",
+ "understand": {
+  "open": "an angle is how far two sides open, not how long they are",
+  "right": "a right angle is exactly 90 degrees, whichever way it is turned",
+  "compare": "smaller than a right angle is acute; larger, but less than a straight line, is obtuse",
+  "straight": "a straight angle is 180 degrees: two right angles"
+ },
+ "can": {
+  "wide": {
+   "claim": "recognize",
+   "does": "finds the largest or smallest angle although the sides mislead"
+  },
+  "see": {
+   "claim": "recognize",
+   "does": "names an angle by sight, turned and with sides of any length"
+  },
+  "reckon": {
+   "claim": "recognize",
+   "does": "names an angle from its size or from how it is made"
+  },
+  "sides": {
+   "claim": "explain",
+   "does": "shows that long sides do not make a larger angle"
+  },
+  "stop": {
+   "claim": "produce",
+   "does": "opens an angle until it is the kind asked for"
+  },
+  "letters": {
+   "claim": "transfer",
+   "does": "finds and names the angles in written words"
+  }
+ },
+ "errors": {
+  "misses-the-square-corner": {
+   "looks": "does not see a right angle",
+   "suggests": "may know it only as a letter L",
+   "next": "turn a paper corner until it fits"
+  },
+  "calls-it-square": {
+   "looks": "calls another angle a right angle",
+   "suggests": "may go by a rough look",
+   "next": "hold a paper corner in it"
+  },
+  "mixes-the-two-names": {
+   "looks": "mixes up acute with obtuse, or acute with straight",
+   "suggests": "may know the difference, not yet the words",
+   "next": "hold a paper corner in it: acute is narrower, obtuse is wider but still bent, straight has no bend"
+  },
+  "wrong-group": {
+   "looks": "gives another name",
+   "suggests": "may not have compared with 90 degrees",
+   "next": "ask: more or less than 90?"
+  },
+  "near-is-not-exact": {
+   "looks": "calls 88 or 92 degrees a right angle",
+   "suggests": "may think that close is enough",
+   "next": "ask: is 88 less than 90?"
+  },
+  "goes-by-the-side-length": {
+   "looks": "takes the angle with the longest or shortest sides",
+   "suggests": "may go by the length of the sides",
+   "next": "cover the ends of the sides, look only at the opening"
+  },
+  "picks-another-angle": {
+   "looks": "takes another angle",
+   "suggests": "may have missed the word largest or smallest, or two looked close",
+   "next": "compare two at a time with a folded paper corner"
+  },
+  "goes-by-the-gap": {
+   "looks": "picks the angle whose ends are farthest apart, or nearest",
+   "suggests": "may look at the gap between the ends of the sides, not at the turn at the corner",
+   "next": "cover the far ends with a sheet of paper: is the opening at the corner still the same?"
+  },
+  "takes-straight-for-obtuse": {
+   "looks": "calls a straight angle obtuse, or an obtuse one straight",
+   "suggests": "may not know that a straight angle makes one line",
+   "next": "hold a ruler along one side: does the other side lie along it too?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-angle",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleKind",
+   "params": {
+    "gap": 15,
+    "straight": true
+   },
+   "items": 8
+  },
+  {
+   "id": "which-opens-widest",
+   "can": "wide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleMore",
+   "params": {
+    "gap": 20
+   },
+   "items": 8
+  },
+  {
+   "id": "more-or-less-than-ninety",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "a": "acute",
+     "r": "right",
+     "o": "obtuse"
+    },
+    "items": [
+     {
+      "t": "88 degrees",
+      "g": "a",
+      "e": {
+       "r": "near-is-not-exact"
+      }
+     },
+     {
+      "t": "65 degrees",
+      "g": "a"
+     },
+     {
+      "t": "12 degrees",
+      "g": "a"
+     },
+     {
+      "t": "half of a right angle",
+      "g": "a"
+     },
+     {
+      "t": "a right angle with 10 degrees taken away",
+      "g": "a"
+     },
+     {
+      "t": "two angles of 40 degrees put together",
+      "g": "a"
+     },
+     {
+      "t": "angles of 30 and 45 degrees put together",
+      "g": "a"
+     },
+     {
+      "t": "90 degrees",
+      "g": "r"
+     },
+     {
+      "t": "two angles of 45 degrees put together",
+      "g": "r"
+     },
+     {
+      "t": "half of a straight angle",
+      "g": "r"
+     },
+     {
+      "t": "three angles of 30 degrees put together",
+      "g": "r"
+     },
+     {
+      "t": "angles of 60 and 30 degrees put together",
+      "g": "r"
+     },
+     {
+      "t": "a straight angle with 90 degrees taken away",
+      "g": "r"
+     },
+     {
+      "t": "100 degrees with 10 degrees taken away",
+      "g": "r"
+     },
+     {
+      "t": "92 degrees",
+      "g": "o",
+      "e": {
+       "r": "near-is-not-exact"
+      }
+     },
+     {
+      "t": "135 degrees",
+      "g": "o"
+     },
+     {
+      "t": "178 degrees",
+      "g": "o"
+     },
+     {
+      "t": "a right angle and 20 degrees more",
+      "g": "o"
+     },
+     {
+      "t": "two angles of 60 degrees put together",
+      "g": "o"
+     },
+     {
+      "t": "a straight angle with 30 degrees taken away",
+      "g": "o"
+     },
+     {
+      "t": "angles of 70 and 50 degrees put together",
+      "g": "o"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "do-long-sides-win",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "short": "trace the unfolded corner",
+      "long": "trace the folded corner",
+      "ans": "the short one is larger: a right angle against half of one"
+     },
+     {
+      "short": "trace the folded corner",
+      "long": "trace the folded corner",
+      "ans": "both the same: half a right angle"
+     },
+     {
+      "short": "trace the unfolded corner",
+      "long": "trace the unfolded corner",
+      "ans": "both the same: right angles"
+     },
+     {
+      "short": "trace the folded corner",
+      "long": "trace the unfolded corner",
+      "ans": "the long one is larger, because it opens farther, not because of its sides"
+     }
+    ]
+   },
+   "materials": "paper | ruler | a sheet corner | the same corner folded in half, edge to edge: half a right angle",
+   "setup": "draw two angles by tracing | short one, sides 1 inch long: {short} | long one, sides 5 inches long: {long} | draw them turned different ways",
+   "ask": "ask: which angle is larger, or are they the same? how can you find out? | test with the paper corner and the folded corner | answer: {ans} | then: make the sides of one angle longer with the ruler. Did the angle change? | answer: no",
+   "watch": [
+    {
+     "see": "lays the paper corner in both",
+     "means": "may compare how far they open",
+     "next": "ask: what would make the angle larger?"
+    },
+    {
+     "see": "picks the one with the long sides because they are long",
+     "means": "very common, and no reason, even when the answer happens to be right",
+     "next": "lay the same folded or unfolded corner in both"
+    },
+    {
+     "see": "says the same because both are angles, or guesses",
+     "means": "may not know what is being compared",
+     "next": "open and close two pencils: this is what grows"
+    },
+    {
+     "see": "is right by eye alone",
+     "means": "a good eye",
+     "next": "test it all the same: is it exact?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "say-stop",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "turned": [
+      "the first strip level",
+      "the first strip slanting"
+     ]
+    },
+    "rows": [
+     {
+      "kind": "a right angle",
+      "ans": "the paper corner fits exactly"
+     },
+     {
+      "kind": "an acute angle",
+      "ans": "any place before the right angle; the paper corner is too wide for it"
+     },
+     {
+      "kind": "an obtuse angle",
+      "ans": "any place after the right angle and before a straight line"
+     },
+     {
+      "kind": "a straight angle",
+      "ans": "both strips make one straight line; two paper corners side by side fit"
+     }
+    ]
+   },
+   "materials": "two rulers or two strips of stiff paper | a sheet of paper",
+   "setup": "lay one strip on the other, one end of both together | {turned}",
+   "ask": "you hold the first strip still and turn the other slowly from closed | your child says stop when it is {kind} | then: how can we check? | answer: {ans} | close it, then turn it slowly to a straight line; name each kind as you pass it",
+   "watch": [
+    {
+     "see": "stops well, checks with a paper corner",
+     "means": "may use the right angle to compare",
+     "next": "ask: what will it be if I turn a little more?"
+    },
+    {
+     "see": "stops a little early or late for the right angle",
+     "means": "the eye is not exact",
+     "next": "slide the paper corner in, move the strip until it fits"
+    },
+    {
+     "see": "mixes up acute and obtuse",
+     "means": "may mix the words only",
+     "next": "ask: is it smaller or larger than the paper corner?"
+    },
+    {
+     "see": "wants to go past a straight line",
+     "means": "a good question",
+     "next": "say: those are called reflex angles, more than 180 degrees"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "angles-in-a-word",
+   "can": "letters",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "HEY",
+      "ans": "H and E: right angles only; Y: acute at the top, obtuse at the sides"
+     },
+     {
+      "word": "LAZY",
+      "ans": "L: one right angle; A: acute ones, and obtuse ones below the bar; Z: two acute; Y: acute and obtuse"
+     },
+     {
+      "word": "TILE",
+      "ans": "right angles only, however it is turned; an I without bars has none"
+     },
+     {
+      "word": "WAVE",
+      "ans": "W and V: acute; A: acute and obtuse; E: right angles only"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler | a paper corner",
+   "setup": "your child writes {word} in large capitals with straight strokes",
+   "ask": "ask: what angles are hiding in it? mark acute ones with one color, right ones with another, obtuse ones with a third | look where two strokes meet | answer: {ans} | drawings differ: go by the letter on the paper, tested with the corner | then your child tries another word or a name",
+   "watch": [
+    {
+     "see": "tests the close ones with the paper corner",
+     "means": "may know when the eye is not enough",
+     "next": "ask: which letter has the most right angles?"
+    },
+    {
+     "see": "finds only the L-shaped right angles",
+     "means": "may look for one position",
+     "next": "turn the paper round, look again"
+    },
+    {
+     "see": "counts both sides where two strokes cross or meet",
+     "means": "right: there is an angle on each side",
+     "next": "ask: what do the two make together? often a straight angle"
+    },
+    {
+     "see": "leaves a curved letter out",
+     "means": "sensible: this is about straight strokes",
+     "next": "go on"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading a protractor": "measuring angles, later",
+  "right angles in shapes": "right-angles-in-shapes-3rd"
+ },
+ "sources": [
+  "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.568388/full",
+  "https://csapps.norfolk.gov.uk/csshared/ecourier2/getfile.asp?id=46757"
+ ],
+ "lines": {
+  "size": "Which kind of angle is it?",
+  "size.a": "it comes to less than 90 degrees",
+  "size.r": "it comes to exactly 90 degrees",
+  "size.o": "it comes to more than 90 degrees and less than 180"
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "topic": "verbs-intro",
+ "understand": {
+  "what": "a verb tells what somebody or something does, has or is",
+  "small": "the most used verbs are easy to miss: am, is, are, was, have",
+  "time": "a good test: say it about yesterday, or about tomorrow if it is already past; the word that changes is the main verb: she wants to run, she wanted to run",
+  "link": "a linking verb joins the subject to a word that tells what it is or what it is like: the soup tastes salty",
+  "job": "the same word can be a verb in one sentence and a noun in the next: we water the plants, the water is cold",
+  "limits": "a few verbs look the same in the past, such as hit and put; try tomorrow: will hit"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "finds the main verb in a sentence"
+  },
+  "link": {
+   "claim": "recognize",
+   "does": "tells an action from a link"
+  },
+  "time": {
+   "claim": "produce",
+   "does": "finds the verb by changing the time"
+  },
+  "calm": {
+   "claim": "explain",
+   "does": "shows somebody the verb in a sentence where nothing happens"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "uses one word as a verb and as a noun"
+  }
+ },
+ "errors": {
+  "taps-another-word": {
+   "looks": "taps some other word",
+   "suggests": "may be guessing, or may not have tried a test",
+   "next": "say the test for each word in turn"
+  },
+  "to-word-as-main-verb": {
+   "looks": "taps run in she wants to run",
+   "suggests": "may look for the action; the main verb is wants",
+   "next": "say it about another time, yesterday for now or tomorrow for the past: she wants to run, she wanted to run; run stays the same"
+  },
+  "only-doing-words": {
+   "looks": "passes over is, were, have or know",
+   "suggests": "may think a verb is always an action you can see",
+   "next": "say it about another time, yesterday for now or tomorrow for the past: the word that changes is the verb"
+  },
+  "fixed-label": {
+   "looks": "taps sleep or water where it names something",
+   "suggests": "may remember one job for the word",
+   "next": "ask: what does the word do here? does it name something?"
+  },
+  "action-in-the-meaning": {
+   "looks": "taps race or laugh where it names an event",
+   "suggests": "may go by the meaning, since something is moving",
+   "next": "look for my, the or a in front of it"
+  },
+  "sense-verb-as-action": {
+   "looks": "calls tastes in the soup tastes salty an action",
+   "suggests": "may know the word as something people do",
+   "next": "put in is: the soup is salty. it still works, so it is a link"
+  },
+  "action-as-link": {
+   "looks": "calls tastes in the cook tastes the soup a link",
+   "suggests": "may have learned a list of linking verbs",
+   "next": "put in is: the cook is the soup. that is silly, so it is an action"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-verb",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tapWord",
+   "items": 10,
+   "params": {
+    "ask": "verb",
+    "items": [
+     {
+      "s": "The dogs sleep all day.",
+      "a": "sleep",
+      "no": {}
+     },
+     {
+      "s": "We water the garden daily.",
+      "a": "water",
+      "no": {}
+     },
+     {
+      "s": "Birds fly south in winter.",
+      "a": "fly",
+      "no": {}
+     },
+     {
+      "s": "We plant beans in May.",
+      "a": "plant",
+      "no": {}
+     },
+     {
+      "s": "I need more sleep.",
+      "a": "need",
+      "no": {
+       "sleep": "fixed-label"
+      }
+     },
+     {
+      "s": "The water is very cold.",
+      "a": "is",
+      "no": {
+       "The": "only-doing-words",
+       "water": "fixed-label",
+       "very": "only-doing-words",
+       "cold": "only-doing-words"
+      }
+     },
+     {
+      "s": "A fly sat on my cup.",
+      "a": "sat",
+      "no": {
+       "fly": "fixed-label"
+      }
+     },
+     {
+      "s": "This plant needs more sun.",
+      "a": "needs",
+      "no": {
+       "plant": "fixed-label"
+      }
+     },
+     {
+      "s": "She is my aunt.",
+      "a": "is",
+      "no": {
+       "She": "only-doing-words",
+       "my": "only-doing-words",
+       "aunt": "only-doing-words"
+      }
+     },
+     {
+      "s": "They have two cats.",
+      "a": "have",
+      "no": {
+       "They": "only-doing-words",
+       "two": "only-doing-words",
+       "cats": "only-doing-words"
+      }
+     },
+     {
+      "s": "I know her brother.",
+      "a": "know",
+      "no": {
+       "I": "only-doing-words",
+       "her": "only-doing-words",
+       "brother": "only-doing-words"
+      }
+     },
+     {
+      "s": "The boys were late again.",
+      "a": "were",
+      "no": {
+       "The": "only-doing-words",
+       "boys": "only-doing-words",
+       "late": "only-doing-words",
+       "again": "only-doing-words"
+      }
+     },
+     {
+      "s": "This box belongs to Ana.",
+      "a": "belongs",
+      "no": {
+       "This": "only-doing-words",
+       "box": "only-doing-words",
+       "to": "only-doing-words",
+       "Ana": "only-doing-words"
+      }
+     },
+     {
+      "s": "The race was very long.",
+      "a": "was",
+      "no": {
+       "The": "only-doing-words",
+       "race": "action-in-the-meaning",
+       "very": "only-doing-words",
+       "long": "only-doing-words"
+      }
+     },
+     {
+      "s": "She gave a loud laugh.",
+      "a": "gave",
+      "no": {
+       "laugh": "action-in-the-meaning"
+      }
+     },
+     {
+      "s": "The fight ended at noon.",
+      "a": "ended",
+      "no": {
+       "fight": "action-in-the-meaning"
+      }
+     },
+     {
+      "s": "She wants to run home.",
+      "a": "wants",
+      "no": {
+       "run": "to-word-as-main-verb"
+      }
+     },
+     {
+      "s": "Leo likes to swim.",
+      "a": "likes",
+      "no": {
+       "swim": "to-word-as-main-verb"
+      }
+     },
+     {
+      "s": "We hoped to win.",
+      "a": "hoped",
+      "no": {
+       "win": "to-word-as-main-verb"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-or-link",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "act": "an action",
+     "link": "a link"
+    },
+    "items": [
+     {
+      "t": "The cook TASTES the soup.",
+      "g": "act",
+      "e": {
+       "link": "action-as-link"
+      }
+     },
+     {
+      "t": "Mia SMELLS the rose.",
+      "g": "act",
+      "e": {
+       "link": "action-as-link"
+      }
+     },
+     {
+      "t": "Dad LOOKS through the window.",
+      "g": "act",
+      "e": {
+       "link": "action-as-link"
+      }
+     },
+     {
+      "t": "The farmer GROWS corn.",
+      "g": "act",
+      "e": {
+       "link": "action-as-link"
+      }
+     },
+     {
+      "t": "She FEELS the cloth with her fingers.",
+      "g": "act",
+      "e": {
+       "link": "action-as-link"
+      }
+     },
+     {
+      "t": "The driver SOUNDS the horn.",
+      "g": "act",
+      "e": {
+       "link": "action-as-link"
+      }
+     },
+     {
+      "t": "The soup in the big pot TASTES salty.",
+      "g": "link",
+      "e": {
+       "act": "sense-verb-as-action"
+      }
+     },
+     {
+      "t": "The rose SMELLS sweet.",
+      "g": "link",
+      "e": {
+       "act": "sense-verb-as-action"
+      }
+     },
+     {
+      "t": "Dad LOOKS tired after his long walk.",
+      "g": "link",
+      "e": {
+       "act": "sense-verb-as-action"
+      }
+     },
+     {
+      "t": "The sky GROWS dark.",
+      "g": "link",
+      "e": {
+       "act": "sense-verb-as-action"
+      }
+     },
+     {
+      "t": "She FEELS sad.",
+      "g": "link",
+      "e": {
+       "act": "sense-verb-as-action"
+      }
+     },
+     {
+      "t": "The bell in the tower SOUNDS loud.",
+      "g": "link",
+      "e": {
+       "act": "sense-verb-as-action"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-it-in-time",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The cook tastes the soup.",
+      "past": "The cook tasted the soup.",
+      "v": "tastes"
+     },
+     {
+      "line": "My shoes are wet.",
+      "past": "My shoes were wet.",
+      "v": "are"
+     },
+     {
+      "line": "Leo has a cold.",
+      "past": "Leo had a cold.",
+      "v": "has"
+     },
+     {
+      "line": "She wants to run.",
+      "past": "She wanted to run.",
+      "v": "wants"
+     },
+     {
+      "line": "Two birds sit on the wire.",
+      "past": "Two birds sat on the wire.",
+      "v": "sit"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {line} | leave space above it",
+   "ask": "say: now make it about yesterday, and change as little as you can | child writes or says it | answer: {past} | ask: which word had to change? | answer: {v}; that is the main verb | then child tries it with a sentence from a book; if it is already past, say it about tomorrow",
+   "watch": [
+    {
+     "see": "changes one word and points to it",
+     "means": "may have a test that works for any sentence",
+     "next": "try one with is or am in it"
+    },
+    {
+     "see": "puts yesterday in front and changes nothing",
+     "means": "yesterday helps; the verb must change too",
+     "next": "say both aloud: which sounds right?"
+    },
+    {
+     "see": "says goed, runned or sitted",
+     "means": "has found the verb and the rule; this one has a form of its own",
+     "next": "say the form you use: {past}"
+    },
+    {
+     "see": "changes the verb in the way your family or town says it",
+     "means": "people speak in different ways; the test still worked",
+     "next": "write the form that school uses beside it"
+    },
+    {
+     "see": "changes other words too",
+     "means": "may be telling a new story",
+     "next": "ask: which change was needed?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "nothing-is-happening",
+   "can": "calm",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The cat is on the roof.",
+      "v": "is"
+     },
+     {
+      "line": "I have two brothers.",
+      "v": "have"
+     },
+     {
+      "line": "Those boots belong to Ana.",
+      "v": "belong"
+     },
+     {
+      "line": "This box contains nails.",
+      "v": "contains"
+     },
+     {
+      "line": "The soup smells good.",
+      "v": "smells"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody told me: a verb is a doing word. nobody is doing anything here, so there is no verb: {line}",
+   "ask": "ask: are they right? how would you show them? | answer: the verb is {v} | a way to show it: say it about last year; which word changes? | ask: what would be a better way to say what a verb is? | one way: it tells what somebody or something does, has or is",
+   "watch": [
+    {
+     "see": "finds the verb and shows it by changing the time",
+     "means": "may understand verbs as more than actions",
+     "next": "child finds a page with many calm verbs"
+    },
+    {
+     "see": "says there is no verb",
+     "means": "learned doing word, as most of us did",
+     "next": "try to say the sentence without {v}; what is missing?"
+    },
+    {
+     "see": "picks a noun",
+     "means": "may be looking for the most important word",
+     "next": "ask: which word changes if it was last year?"
+    },
+    {
+     "see": "finds the verb, gives no reason",
+     "means": "a good ear",
+     "next": "ask how a friend could find it too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-word-two-jobs",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "water",
+      "a": "We water the beans.",
+      "b": "The water is cold."
+     },
+     {
+      "w": "paint",
+      "a": "They paint the door.",
+      "b": "The paint is dry."
+     },
+     {
+      "w": "cook",
+      "a": "I cook on Fridays.",
+      "b": "The cook is tired."
+     },
+     {
+      "w": "ride",
+      "a": "We ride to town.",
+      "b": "The ride was bumpy."
+     },
+     {
+      "w": "play",
+      "a": "You play well.",
+      "b": "The play had three parts."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the word at the top of the page: {w}",
+   "ask": "child writes or says two sentences: in one it is a verb, in the other it names something | for example: {a} and {b} | ask: how do you know which is which? | two checks: change the time; put the or my in front | then child finds another word with two jobs",
+   "watch": [
+    {
+     "see": "makes both and explains",
+     "means": "may look at the job, not the word",
+     "next": "ask for a word with only one job; hard to find?"
+    },
+    {
+     "see": "makes two sentences with the same job",
+     "means": "may not see the other use yet",
+     "next": "start one for them: The {w} ..."
+    },
+    {
+     "see": "uses a form such as painted or cooking",
+     "means": "it is the same word in another form; count it",
+     "next": "ask for the plain word next"
+    },
+    {
+     "see": "says it is always a verb",
+     "means": "may remember a label",
+     "next": "read your two examples: which one tells what somebody does?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sentences with a helping verb, such as is running": "two words share the job, so tapping one is not a fair test",
+  "lists of verb forms to learn": "verb-tense covers them"
+ },
+ "sources": [
+  "https://theconversation.com/improving-kids-literacy-a-little-knowledge-can-go-a-long-way-26838",
+  "https://en.wikipedia.org/wiki/Linking_verb",
+  "https://news-archive.exeter.ac.uk/2017/december/title_629925_en.html"
+ ],
+ "lines": {
+  "verb": "tap the main verb of this sentence",
+  "verb.why": "say it about another time; if it is about now, try yesterday; if it is about the past, try tomorrow; the main verb is the word that changes; it can be small, such as is or have",
+  "link": "is the word in capitals an action here, or does it only link two parts?",
+  "link.act": "the subject does something here; put in is, and the sentence turns silly or breaks",
+  "link.link": "nobody does anything here; the word links the subject to what it is like. put in is, and the sentence still works"
+ }
+}

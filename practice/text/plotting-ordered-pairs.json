@@ -1,0 +1,150 @@
+{
+ "title": "Plotting points",
+ "intro": "Your child is learning to place a point from two numbers, the first across and the second up. (3, 7) and (7, 3) are different places.",
+ "errors": {
+  "up-before-across": {
+   "means": "Your child may be going up first.",
+   "next": "Say it while a finger moves: across 3, then up 7."
+  },
+  "one-line-off": {
+   "means": "Your child may have started counting at 1, or counted spaces.",
+   "next": "Start at 0 and count the steps."
+  },
+  "mixes-up-the-axes": {
+   "means": "Your child may see the 0 and not ask which number it is.",
+   "next": "Ask, \"How far across? How far up?\""
+  },
+  "overlooks-the-zero": {
+   "means": "Your child may not treat 0 as a place.",
+   "next": "Start at (0, 0) and walk the pair with a finger."
+  },
+  "wrong-group": {
+   "means": "Your child may be going by a 1 or a 10.",
+   "next": "Ask, \"How far across? How far up?\""
+  },
+  "does-not-line-up": {
+   "means": "Your child may be using one of the two numbers.",
+   "next": "Draw the three corners, then finish the rectangle."
+  },
+  "uses-one-row-only": {
+   "means": "Your child may not be checking the other rows.",
+   "next": "Try the rule on every row."
+  },
+  "looks-down-the-column": {
+   "means": "Your child may be looking for a pattern in the answers alone.",
+   "next": "Ask, \"What happens from left to right?\""
+  },
+  "runs-it-the-wrong-way": {
+   "means": "Your child may be mixing up the two columns.",
+   "next": "Ask, \"Which number goes in?\""
+  },
+  "one-off": {
+   "means": "Your child may have the rule and have slipped in the sum.",
+   "next": "Work it out once more."
+  }
+ },
+ "tasks": {
+  "name-the-dot": {
+   "title": "Name the dot",
+   "about": "This checks whether your child can find the pair that names a dot."
+  },
+  "on-an-axis-or-not": {
+   "title": "On an axis or not?",
+   "about": "This checks whether your child can tell whether a point lies on an axis, and on which."
+  },
+  "the-fourth-corner": {
+   "title": "The fourth corner",
+   "about": "This checks whether your child can find the missing corner of a rectangle from three pairs."
+  },
+  "the-rule-in-the-table": {
+   "title": "The rule in the table",
+   "about": "This checks whether your child can find the rule in a table of pairs."
+  },
+  "send-a-picture-in-numbers": {
+   "title": "Send a picture in numbers",
+   "materials": "Squared paper for both of you, a pencil and a ruler.",
+   "setup": "You both draw axes from 0 to 10 and number the lines, not the spaces. Sit so that you cannot see each other's sheet.",
+   "say": "Read out, one pair at a time: {pts}. Your child sets the dots and joins them in order. Ask, \"What is it?\" Answer: {pic}. Then your child draws a picture of straight lines and sends it to you in pairs. Lay the two sheets side by side and see whether they match.",
+   "watch": [
+    {
+     "see": "Goes across for the first number and up for the second, every time.",
+     "means": "Your child may be using the pair as directions.",
+     "next": "Ask, \"What would the picture look like if I swapped every pair?\""
+    },
+    {
+     "see": "Gets a picture lying on its side, as in a mirror.",
+     "means": "Your child may have gone up first.",
+     "next": "Find one pair that differs and walk it with a finger."
+    },
+    {
+     "see": "Starts from the last dot instead of from 0.",
+     "means": "Your child may take the pair for a step, not for a place.",
+     "next": "Say, \"Every pair starts again at (0, 0).\""
+    },
+    {
+     "see": "Reads the dots in the wrong order when sending.",
+     "means": "Reading and setting are two skills.",
+     "next": "Say it with words: across 3, up 7."
+    }
+   ]
+  },
+  "guess-the-next-dot": {
+   "title": "Guess the next dot",
+   "materials": "Squared paper, a pencil and a ruler.",
+   "setup": "Draw axes from 0 to 10. Write the rule: {rule}.",
+   "say": "Say, \"Make some pairs that keep the rule, and plot them.\" For example: {pts}. Ask, \"What do you see?\" Then ask, \"Without reckoning, where will the dot with first number {far} be? Put a finger there.\" Work it out and check. Answer: {ans}; {look}.",
+   "watch": [
+    {
+     "see": "Uses the picture to guess and the rule to check.",
+     "means": "Your child may see that both show the same thing.",
+     "next": "Say, \"Find a dot that does not keep the rule. Where does it lie?\""
+    },
+    {
+     "see": "Makes dots that do not fit the pattern.",
+     "means": "It may be a slip in reckoning or a swapped pair.",
+     "next": "Ask, \"Which dot looks out of place?\" Check that pair."
+    },
+    {
+     "see": "Joins the dots with a wavy line.",
+     "means": "Your child may not be looking for a pattern.",
+     "next": "Lay a ruler along the dots and ask, \"One straight line, or an even curve?\""
+    },
+    {
+     "see": "Expects a straight line for every rule.",
+     "means": "This is a natural guess, since many rules give one.",
+     "next": "Try the first number times itself."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "corner.r0": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r0.why": "Each first number comes twice, and each second number comes twice. The missing corner is (1, 2).",
+  "corner.r1": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r1.why": "Each first number comes twice, and each second number comes twice. The missing corner is (6, 1).",
+  "corner.r2": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r2.why": "Each first number comes twice, and each second number comes twice. The missing corner is (8, 5).",
+  "corner.r3": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r3.why": "Each first number comes twice, and each second number comes twice. The missing corner is (0, 3).",
+  "corner.r4": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r4.why": "Each first number comes twice, and each second number comes twice. The missing corner is (2, 3).",
+  "corner.r5": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r5.why": "Each first number comes twice, and each second number comes twice. The missing corner is (7, 4).",
+  "corner.r6": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r6.why": "Each first number comes twice, and each second number comes twice. The missing corner is (9, 3).",
+  "corner.r7": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r7.why": "Each first number comes twice, and each second number comes twice. The missing corner is (3, 8).",
+  "corner.r8": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r8.why": "Each first number comes twice, and each second number comes twice. The missing corner is (2, 5).",
+  "corner.r9": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r9.why": "Each first number comes twice, and each second number comes twice. The missing corner is (6, 2).",
+  "corner.r10": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r10.why": "Each first number comes twice, and each second number comes twice. The missing corner is (9, 5).",
+  "corner.r11": "Where is the fourth corner of the rectangle? Its sides run along the grid lines. Tap one. Then tap the check mark.",
+  "corner.r11.why": "Each first number comes twice, and each second number comes twice. The missing corner is (5, 9).",
+  "axis": "Where does this point lie? Tap one. Then tap the check mark.",
+  "axis.x": "The second number is 0, so you don't go up at all. You stay on the axis that goes across.",
+  "axis.y": "The first number is 0, so you don't go across at all. You stay on the axis that goes up.",
+  "axis.n": "Neither number is 0. So you go across and up, away from both axes."
+ }
+}

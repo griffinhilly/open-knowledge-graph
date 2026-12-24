@@ -1,0 +1,418 @@
+{
+ "topic": "separating-sets-pre-subtraction",
+ "understand": {
+  "parts": "when some go, there are two parts: the ones that went and the ones that stay; together they make the first number",
+  "back": "as many as went have to come back to have the first number again",
+  "less": "when some go and none come, what stays cannot be more than before",
+  "ten": "the same holds for bigger groups, up to ten"
+ },
+ "can": {
+  "three": {
+   "claim": "recognize",
+   "does": "tells how many went, how many stay and how many there are in all"
+  },
+  "body": {
+   "claim": "produce",
+   "does": "takes away from ten on the fingers"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "tells how many must come back"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "says why a number cannot be right"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "marks beforehand how many will stay"
+  },
+  "screen": {
+   "claim": "recognize",
+   "does": "finds how many stay under a cover when some come out, on the screen"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one too big or one too small",
+   "suggests": "may have slipped by one, or tell how many there were first or how many moved",
+   "next": "do it again with real things, and touch each one once"
+  },
+  "shows-the-start": {
+   "looks": "picks as many dots as there were at first",
+   "suggests": "may not have counted what moved",
+   "next": "watch one move together with blocks and a towel, and say what changed"
+  },
+  "shows-what-moved": {
+   "looks": "picks as many dots as moved",
+   "suggests": "may tell what moved and not what is there now",
+   "next": "ask first how many were there, then how many moved, then how many now"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sock-bowling",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "far": [
+      "two",
+      "three"
+     ]
+    }
+   },
+   "materials": "{n} light paper or plastic cups | one rolled-up pair of socks",
+   "setup": "cups stand the right way up, on the narrow end, close together on the floor | adult tries one toss first: if nothing falls, stand nearer | child stands {far} big steps away and counts the cups",
+   "ask": "child slides the sock along the floor or tosses it low, underarm | before anyone tidies up, ask: how many fell over? how many still stand? | then: how many cups are there altogether, lying and standing? | right: the two parts make {n}; none and {n} is possible too",
+   "watch": [
+    {
+     "see": "tells both parts, knows there are still {n} in all",
+     "means": "may see the two parts of one whole",
+     "next": "next turn: ask only how many fell; can you tell how many stand without counting?"
+    },
+    {
+     "see": "counts all of them again for the last question",
+     "means": "a sure way",
+     "next": "ask first: did any cup come or go?"
+    },
+    {
+     "see": "gives the standing ones when asked for all",
+     "means": "may hear: all, as: all that are left",
+     "next": "draw a finger round every cup, lying and standing"
+    },
+    {
+     "see": "stands them up again at once",
+     "means": "setting up is part of the fun",
+     "next": "ask as they are set up: how many did you have to pick up?"
+    },
+    {
+     "see": "misses every time",
+     "means": "aiming is hard",
+     "next": "one step nearer"
+    }
+   ],
+   "safety": "clear floor | slide or toss only soft socks | no glass | throw away cracked cups | cups on the floor: slipping, pick them up after"
+  },
+  {
+   "id": "ten-birds-on-a-fence",
+   "can": "body",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": 2,
+      "r": 8
+     },
+     {
+      "k": 3,
+      "r": 7
+     },
+     {
+      "k": 4,
+      "r": 6
+     },
+     {
+      "k": 6,
+      "r": 4
+     },
+     {
+      "k": 7,
+      "r": 3
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "both hold up all ten fingers | say: ten birds on a fence",
+   "ask": "say: {k} fly away. Fold down {k} fingers | ask: how many birds are still on the fence? | then: they all come back: how many now? | answer: {r}, then 10",
+   "watch": [
+    {
+     "see": "tells it, by counting the ones that are up or at a glance",
+     "means": "may see what stays as one part of ten",
+     "next": "another time with hands behind the back"
+    },
+    {
+     "see": "says {k}",
+     "means": "may be counting the ones that flew off",
+     "next": "wiggle the ones that are up: who is here?"
+    },
+    {
+     "see": "fingers will not stay down",
+     "means": "single fingers are hard to fold",
+     "next": "press them on a table, or use your ten fingers and let child fold them"
+    },
+    {
+     "see": "counts all ten again when they come back",
+     "means": "still finding out that nothing was lost",
+     "next": "ask next time before the fingers go up: how many will it be?"
+    },
+    {
+     "see": "is one off",
+     "means": "may have missed a finger, or folded one too many",
+     "next": "tap each raised finger on the table, one word for each"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "bring-them-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "large blocks",
+      "rolled-up pairs of socks"
+     ]
+    },
+    "rows": [
+     {
+      "n": 7,
+      "k": 3,
+      "r": 4
+     },
+     {
+      "n": 8,
+      "k": 3,
+      "r": 5
+     },
+     {
+      "n": 6,
+      "k": 2,
+      "r": 4
+     },
+     {
+      "n": 9,
+      "k": 4,
+      "r": 5
+     },
+     {
+      "n": 7,
+      "k": 2,
+      "r": 5
+     },
+     {
+      "n": 8,
+      "k": 2,
+      "r": 6
+     }
+    ]
+   },
+   "materials": "{n} {things} | a basket",
+   "setup": "{n} in the basket, child counts them | child takes out {k} and gives them to you; hide them behind your back",
+   "ask": "say: the basket had {n}. I want it to be {n} again | ask: how many do I have to give back? how do you know? | child holds out a hand, you give just that many | count what is in the basket | answer: {k}",
+   "watch": [
+    {
+     "see": "says {k}, and why",
+     "means": "may know that what went is just what has to come back",
+     "next": "ask: how many are in the basket until then?"
+    },
+    {
+     "see": "says {r}",
+     "means": "may tell what is in the basket now",
+     "next": "say: {r} are in there; how many more until it is {n}?"
+    },
+    {
+     "see": "says {n}",
+     "means": "may think of the whole basket",
+     "next": "give one back at a time, ask after each: enough?"
+    },
+    {
+     "see": "tries it out one by one",
+     "means": "a good way",
+     "next": "ask at the end: so how many came back?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | socks: nothing over a face"
+  },
+  {
+   "id": "that-cannot-be-toy",
+   "can": "sense",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 7,
+      "k": 2,
+      "says": 9,
+      "r": 5,
+      "why": "9 is more than at the start, and nothing came in"
+     },
+     {
+      "n": 6,
+      "k": 2,
+      "says": 2,
+      "r": 4,
+      "why": "2 is how many went"
+     },
+     {
+      "n": 8,
+      "k": 3,
+      "says": 8,
+      "r": 5,
+      "why": "8 is how many there were at the start"
+     },
+     {
+      "n": 9,
+      "k": 2,
+      "says": 11,
+      "r": 7,
+      "why": "11 is more than at the start, and nothing came in"
+     },
+     {
+      "n": 7,
+      "k": 3,
+      "says": 3,
+      "r": 4,
+      "why": "3 is how many went"
+     }
+    ]
+   },
+   "materials": "a soft toy | {n} large blocks, kept back at first",
+   "setup": "nothing on the table yet | tell the story with Toy in your hand",
+   "ask": "say: Toy had {n} blocks and gave away {k}. Toy says: now I have {says}! | ask: what do you tell Toy? what makes you think so? | then act it out with the blocks and see | answer: {r} | why Toy's number cannot be right: {why}",
+   "watch": [
+    {
+     "see": "sees that {says} does not fit, says why",
+     "means": "may think about what happens in the story",
+     "next": "child tells a story in which Toy goes wrong"
+    },
+    {
+     "see": "works out {r}, does not say what Toy did",
+     "means": "has the number",
+     "next": "ask: where could Toy have got {says} from?"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "may trust Toy, or have lost the story",
+     "next": "act it out, count what is left"
+    },
+    {
+     "see": "wants the blocks at once",
+     "means": "things are surer than words",
+     "next": "bring them out, tell the story again"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "put-the-spoon-in-the-gap",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 7,
+      "k": 2,
+      "r": 5
+     },
+     {
+      "n": 8,
+      "k": 3,
+      "r": 5
+     },
+     {
+      "n": 6,
+      "k": 2,
+      "r": 4
+     },
+     {
+      "n": 9,
+      "k": 3,
+      "r": 6
+     },
+     {
+      "n": 9,
+      "k": 2,
+      "r": 7
+     },
+     {
+      "n": 10,
+      "k": 4,
+      "r": 6
+     }
+    ]
+   },
+   "materials": "{n} large blocks | a spoon",
+   "setup": "blocks in one row, a little space between them | child counts them",
+   "ask": "say: soon {k} of these will go, from this end | point to one end | ask: put the spoon in the gap, so that just those {k} are on the far side of it | then: how many will stay? tell me before I take them | adult takes {k} away from that end | ask: was the spoon in the right place? | answer: {k} on one side, {r} on the other",
+   "watch": [
+    {
+     "see": "puts it in the right gap, says {r}",
+     "means": "may see both parts before anything moves",
+     "next": "ask: and if they went from the other end?"
+    },
+    {
+     "see": "puts it one gap off",
+     "means": "may count gaps, or start one too late",
+     "next": "touch each block that will go: one word for each"
+    },
+    {
+     "see": "right gap, says {k} for the ones that stay",
+     "means": "may have the two parts mixed up",
+     "next": "lay a hand over the ones that will go: who is still here?"
+    },
+    {
+     "see": "cannot say before they are gone",
+     "means": "seeing it ahead is hard",
+     "next": "take them away, count, put them back, ask again"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "some-come-out",
+   "gen": "underCover",
+   "params": {
+    "kinds": [
+     "leave"
+    ],
+    "max": 7
+   },
+   "can": "screen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "groups up to five: getting off a bus, blocks under a towel, how many went off to hide, a story of one's own": "separating-small-groups; the two pages could be one",
+  "minus sign and number sentences": "subtraction-within-10",
+  "how many more, comparing": "picture-graph-simple",
+  "4 take away 2, 8 take away 4, 10 take away 5 on the cards": "the two parts are the same number, so a mix-up would not show",
+  "food to take away": "whole grapes and nuts can choke; blocks and socks do the same job"
+ }
+}

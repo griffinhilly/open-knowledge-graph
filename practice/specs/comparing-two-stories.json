@@ -1,0 +1,468 @@
+{
+ "topic": "comparing-two-stories",
+ "understand": {
+  "what": "comparing is saying what is the same and what is different, and what that shows",
+  "both": "a thing they share must be true of each; check it in both",
+  "deep": "stories can look alike and be very different, or look different and share the heart: a wish, a trouble, a choice",
+  "point": "choose one point at a time: who, where, trouble, tries, end, how it is told",
+  "one": "a good sentence holds both: both ..., but ...",
+  "rank": "which one you like better is another question; you may answer it after, with a reason",
+  "old": "old tales are told in many places and change on the way"
+ },
+ "can": {
+  "share": {
+   "claim": "recognize",
+   "does": "finds what two very different stories share"
+  },
+  "two": {
+   "claim": "recognize",
+   "does": "tells what is true of both, of one, and what matters most"
+  },
+  "tale": {
+   "claim": "explain",
+   "does": "compares two tales that are built alike"
+  },
+  "grid": {
+   "claim": "produce",
+   "does": "builds sentences that hold both stories"
+  },
+  "odd": {
+   "claim": "transfer",
+   "does": "finds a link between two stories that seem to have none"
+  }
+ },
+ "errors": {
+  "true-of-one": {
+   "looks": "picks something that fits only one of them",
+   "suggests": "may have checked just one story",
+   "next": "put a finger on A and find it, then on B"
+  },
+  "same-taken-for-different": {
+   "looks": "names something that is the same as the difference",
+   "suggests": "may be reading only one of them closely",
+   "next": "ask: what is it in A? and in B?"
+  },
+  "mixes-up-the-two": {
+   "looks": "has the two stories the wrong way around",
+   "suggests": "may have lost track of A and B",
+   "next": "read the last words of each again"
+  },
+  "tells-one-only": {
+   "looks": "retells one story",
+   "suggests": "may not know yet what comparing asks for",
+   "next": "begin with: both ..."
+  },
+  "ranks-instead": {
+   "looks": "says which is better",
+   "suggests": "may take comparing for a contest",
+   "next": "say: first what is the same, then what is different"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-do-they-share",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "share",
+    "pairs": [
+     {
+      "q": "A king searches for his ring. A boy searches for his left shoe.",
+      "a": "something is lost",
+      "w": "lost"
+     },
+     {
+      "q": "A mouse chews a lion out of a net. A girl ties a giant’s shoe.",
+      "a": "the small one helps the big one",
+      "w": "small",
+      "near": [
+       "an enemy becomes a friend"
+      ]
+     },
+     {
+      "q": "A cook blames the cat until crumbs fall from his beard. A boy’s wet boots show that he was out.",
+      "a": "a lie comes to light",
+      "w": "lie",
+      "near": [
+       "somebody plays a part"
+      ]
+     },
+     {
+      "q": "After years of chasing, the cat lets the mouse sleep on her tail. Two angry bakers end up with one shop.",
+      "a": "an enemy becomes a friend",
+      "w": "enemy",
+      "near": [
+       "the small one helps the big one"
+      ]
+     },
+     {
+      "q": "A princess works as a maid, and nobody knows her. A fox puts on the shepherd’s coat.",
+      "a": "somebody plays a part",
+      "w": "part",
+      "near": [
+       "a lie comes to light"
+      ]
+     },
+     {
+      "q": "“Not on the ice,” says Grandpa, but Jo goes. “Leave the jar shut,” says the witch, but he lifts the lid.",
+      "a": "a warning is not heard",
+      "w": "warning",
+      "near": [
+       "somebody wants too much"
+      ]
+     },
+     {
+      "q": "She comes back after seven years, as she said. He gives his only fish away, as he had sworn.",
+      "a": "a promise is kept",
+      "w": "promise",
+      "near": [
+       "somebody waits and waits"
+      ]
+     },
+     {
+      "q": "A man asks for a house, then a palace, then the sun. A dog drops his bone to grab the one in the water.",
+      "a": "somebody wants too much",
+      "w": "much",
+      "near": [
+       "a warning is not heard"
+      ]
+     },
+     {
+      "q": "She goes down into the dark with shaking knees. He sings to the crowd, though his voice trembles.",
+      "a": "fear does not win",
+      "w": "fear"
+     },
+     {
+      "q": "A dog sits at the station every evening. A keeper looks out for one ship all his life.",
+      "a": "somebody waits and waits",
+      "w": "wait",
+      "near": [
+       "a promise is kept"
+      ]
+     },
+     {
+      "q": "A dusty stone opens the hidden door. The old book that nobody wanted holds the map.",
+      "a": "a plain thing turns out to matter",
+      "w": "plain",
+      "near": [
+       "something is lost"
+      ]
+     },
+     {
+      "q": "A drummer moves in, and the quiet street starts to dance. A clown takes over the bank, and the clerks hum.",
+      "a": "a newcomer changes a place",
+      "w": "new"
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-or-different",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "two",
+    "items": [
+     {
+      "id": "rich",
+      "show": "A: A hen found corn and hid it. That night she had nobody to talk to. B: A man owned nine houses. He ate his supper alone and listened to the clock.",
+      "a": "both have a lot and are lonely",
+      "no": {
+       "both of them are about birds and corn": "true-of-one",
+       "both give their things away": "not-in-the-text"
+      }
+     },
+     {
+      "id": "apple",
+      "show": "A: Max could not reach the apple, so he shook the tree. B: Ida could not reach the apple, so she asked her tall aunt.",
+      "a": "the way they solve it",
+      "no": {
+       "the thing they want": "same-taken-for-different",
+       "the trouble they have": "same-taken-for-different"
+      }
+     },
+     {
+      "id": "mill",
+      "show": "A: Tom heard a crack in the old mill and ran. B: Ana heard a crack in the old mill. “Hello, mouse,” she said, and sat down.",
+      "a": "how they take the noise",
+      "no": {
+       "the place where they are": "same-taken-for-different",
+       "the sound they hear": "same-taken-for-different"
+      }
+     },
+     {
+      "id": "fox",
+      "show": "A: A red fox takes a hen from a farm and eats well. B: A red fox takes a hen from a farm. She weeps so much that he carries her home.",
+      "a": "what the fox does later",
+      "no": {
+       "the color of the fox": "same-taken-for-different",
+       "the kind of bird he takes": "same-taken-for-different"
+      }
+     },
+     {
+      "id": "proud",
+      "show": "A: A pilot will not ask the way and lands in the wrong country. B: A snail will not ask the way and is still in the same garden in June.",
+      "a": "they are too proud to ask",
+      "no": {
+       "they fly to other countries": "true-of-one",
+       "they get there in time": "not-in-the-text"
+      }
+     },
+     {
+      "id": "truth",
+      "show": "A: Lea says, “I broke the window,” and Mr. Fox forgives her. B: Jon says, “I broke the window,” and he has to pay for it.",
+      "a": "they own up to it",
+      "no": {
+       "they are forgiven": "true-of-one",
+       "they have to pay": "true-of-one"
+      }
+     },
+     {
+      "id": "end",
+      "show": "A: They all sat down to a feast. B: She waited at the harbor. The boat never came back. A reader says: “Both stories end happily.”",
+      "a": "no, only A ends happily",
+      "no": {
+       "yes, both of them do": "true-of-one",
+       "no, only B ends happily": "mixes-up-the-two"
+      }
+     },
+     {
+      "id": "best",
+      "show": "A: Nia teaches her dog to open the door. B: Bo teaches his crow to open the door.",
+      "a": "both teach an animal, but only Bo’s can fly",
+      "no": {
+       "Nia has a clever dog, and it can open the door now": "tells-one-only",
+       "story B with the crow is much better than story A": "ranks-instead"
+      }
+     },
+     {
+      "id": "later",
+      "show": "A: Old Sara plants a tree that she will never see grow tall. B: A boy hides a letter in a wall for somebody who is not yet born.",
+      "a": "a gift for a later time",
+      "no": {
+       "an old person with a tree": "true-of-one",
+       "a boy with a secret letter": "true-of-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-tale-two-tellers",
+   "can": "tale",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "A girl must work hard for her stepmother. A fairy godmother turns a pumpkin into a coach, and she goes to the ball. She runs off and loses a glass slipper. Through the slipper she is found.",
+      "b": "Ye Xian must work hard for her stepmother. Her only friend is a fish. When it dies, she keeps its bones, and the bones give her what she wishes for. She goes to the festival, runs off and loses a golden shoe. Through the shoe she is found.",
+      "same": "a stepmother, hard work, magic help, a great party, a lost shoe, being found",
+      "diff": "a godmother or the bones of a fish; a ball or a festival; glass or gold. A was written down in France in 1697, B in China more than 1,100 years ago"
+     },
+     {
+      "a": "A hare laughs at a slow tortoise, and they run a race. The hare is so sure of winning that he lies down to sleep. The tortoise walks on and on, and is first.",
+      "b": "A hare laughs at a hedgehog’s crooked legs, and they run a race. The hedgehog’s wife, who looks just like him, waits at the far end. Wherever the hare arrives, a hedgehog stands up and calls: “I am here already!” The hare runs back and forth until he gives up.",
+      "same": "a hare who laughs at somebody, a race, a hare who loses to somebody slow",
+      "diff": "how he loses. In A he sleeps, and the tortoise keeps going; in B two hedgehogs trick him. A is an old Greek fable, B was told in northern Germany and printed in 1840. In the old print the hare runs himself to death; this telling stops before that"
+     },
+     {
+      "a": "A mother had one loaf and two sons. She cut it and gave the big piece to the one who had worked. The other learned to work.",
+      "b": "A mother had one loaf and two sons. She let one of them cut it and the other one choose. Never were two pieces so alike.",
+      "same": "a mother, one loaf, two sons, the question of what is fair",
+      "diff": "in A she decides and rewards work; in B she finds a rule, and the two make it fair themselves"
+     }
+    ]
+   },
+   "materials": "none; paper for notes",
+   "setup": "read or tell both | A: {a} | B: {b}",
+   "ask": "ask: what is the same in both? find three things | what is different? find three things | then: which difference changes the story most, and why? | same: {same} | different: {diff} | last: which would you tell to somebody, and what would you change?",
+   "watch": [
+    {
+     "see": "says what a difference does to the story",
+     "means": "may be past making lists",
+     "next": "ask: why might the teller have wanted it that way?"
+    },
+    {
+     "see": "lists small things only",
+     "means": "sees well; now weigh them",
+     "next": "ask: if you could keep only one difference, which one is it?"
+    },
+    {
+     "see": "says that one of them is wrong",
+     "means": "may know just one of them",
+     "next": "say: neither is wrong; each teller made a story of it"
+    },
+    {
+     "see": "likes neither",
+     "means": "fine",
+     "next": "ask: what would it need?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "both-and-but",
+   "can": "grid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pair": [
+      "two you have read or heard this month",
+      "a story and the film made from it",
+      "two episodes of the same cartoon",
+      "two true stories that somebody in your family tells"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "choose two stories: {pair} | draw a table: two columns for the stories, and lines for who, wish, trouble, tries, end",
+   "ask": "child fills it with a few words each | then child makes three sentences: both ..., but ... | one about the people, one about the trouble, one about the end | check each one: is the first half true of both? | only then ask: which one did you like better, and which line of the table is the reason?",
+   "watch": [
+    {
+     "see": "the sentences hold both stories and say something that matters",
+     "means": "may be able to compare without help",
+     "next": "try it with how they are told: funny, slow, scary"
+    },
+    {
+     "see": "the first half fits only one",
+     "means": "may have the stronger story in mind",
+     "next": "ask: where do you see it in the other one?"
+    },
+    {
+     "see": "stays with names and colors",
+     "means": "easy to see",
+     "next": "ask: what do the two people want?"
+    },
+    {
+     "see": "writing is slow",
+     "means": "the thinking is what counts here",
+     "next": "child says it, you write"
+    }
+   ],
+   "safety": "film: you choose it with your child"
+  },
+  {
+   "id": "the-odd-pair",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "time": [
+      "as long as it takes to set the table",
+      "as long as one song",
+      "no limit, and you work as a team"
+     ]
+    }
+   },
+   "materials": "slips of paper",
+   "setup": "each of you writes three stories on slips, one on each: books, films, songs that tell a story, family stories | mix them and draw two",
+   "ask": "the two on the table seem to have nothing in common | you have {time} to find three things they share | rule: animals in it or it has words do not count; it has to be about what somebody wants, fears, does or learns | then find the one difference that matters most | draw again",
+   "watch": [
+    {
+     "see": "finds a link in a wish or a choice",
+     "means": "may see the heart of a story",
+     "next": "ask: what other story belongs to these two?"
+    },
+    {
+     "see": "finds only outside things",
+     "means": "the inside is harder",
+     "next": "ask: what is the worst moment in each?"
+    },
+    {
+     "see": "finds a link that surprises you",
+     "means": "the best part of the game",
+     "next": "ask child to show it in both"
+    },
+    {
+     "see": "one of you does not know a story",
+     "means": "happens",
+     "next": "the other tells it in three sentences"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which story is better, as an answer": "taste",
+  "families of stories by name": "understanding-genres"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cinderella",
+  "https://en.wikipedia.org/wiki/Ye_Xian",
+  "https://en.wikipedia.org/wiki/The_Hare_and_the_Hedgehog",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf",
+  "https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare"
+ ],
+ "lines": {
+  "share": "here are two stories in short. what do they share?",
+  "share.why": "leave out the names and places, and look at what happens",
+  "share.lost": "a ring and a shoe: both are gone, and somebody looks for them",
+  "share.small": "the mouse and the girl are small, and still the big ones need them",
+  "share.lie": "crumbs and boots show what really happened",
+  "share.enemy": "they start against each other and end together",
+  "share.part": "both let others take them for somebody else",
+  "share.warning": "somebody is told not to, and does it",
+  "share.promise": "both do what they had said, though it is hard",
+  "share.much": "both had something good and reached for more",
+  "share.fear": "both are afraid and do it anyway",
+  "share.wait": "both hope that somebody will come",
+  "share.plain": "nobody looked twice at the stone or the book",
+  "share.new": "somebody arrives, and the place is not the same again",
+  "two.rich": "what do A and B share most?",
+  "two.rich.why": "the hen has corn and the man has houses, and both are alone at night",
+  "two.apple": "what is different in A and B?",
+  "two.apple.why": "both want an apple that is too high; one shakes, the other asks",
+  "two.mill": "what is different in A and B?",
+  "two.mill.why": "same mill, same crack; one is afraid and the other is not",
+  "two.fox": "what is different in A and B?",
+  "two.fox.why": "they begin alike; the end makes two very different foxes",
+  "two.proud": "what do A and B share most?",
+  "two.proud.why": "pilot and snail look very different, but the trouble is the same: neither will ask",
+  "two.truth": "what is true of both?",
+  "two.truth.why": "forgiven fits only A, and paying fits only B; both say what they did",
+  "two.end": "is the reader right?",
+  "two.end.why": "a feast is happy; a boat that never comes back is not; check a claim against each story",
+  "two.best": "which sentence compares A and B?",
+  "two.best.why": "it says what is the same and what is different; the others tell one story or give a mark",
+  "two.later": "what do A and B share most?",
+  "two.later.why": "the tree and the letter are both for people they will never meet"
+ }
+}

@@ -31,7 +31,13 @@ status: validated
 Skip counting by 10s (10, 20, 30, 40, ...) is fundamental to understanding place value and quickly counting large quantities. This pattern forms the backbone of the base-10 number system.
 
 ## How It's Best Learned
-Use tens bundles, ten-frames in rows, and number charts that show the tens. Emphasize that only the tens digit changes in a predictable way.
+Have the child open all ten fingers, close them and open them again, counting 10, 20, 30. Ask how many fingers and how many tens. Then say 10 to 100 to a slow, steady beat, one number for each clap.
+
+When that goes well, start in the middle, such as at 40. Go past 100: 80, 90, 100, 110, 120. Count backward from 60. Then start from a number such as 7: 7, 17, 27, 37.
+
+Look at a number chart together to see what changes. The ones digit stays the same and the tens go up by one. After 90, ten tens make 100. Also ask how many tens are in 60, so the count is more than a chant.
+
+Smooth counting comes from short, frequent practice. Do not race or use timers. Pausing to work it out is fine; use a slower beat and a shorter stretch. If the child gets stuck near 100, practice only 80, 90, 100, 110. If they slip to ones (40, 41), flash ten fingers for each number.
 
 ## Common Misconceptions
 - After 90 comes 200, or a made-up word like "tenty." (Ten tens make 100, so after 90 comes 100, and after 100 comes 110.)
@@ -51,7 +57,7 @@ Use tens bundles, ten-frames in rows, and number charts that show the tens. Emph
   answer: 1
   explanation: "Fluency requires both accuracy AND automaticity — the ability to produce the sequence quickly without stopping to figure out each step. A student who can get correct answers with effort has the concept but not yet the fluency. Fluency means the pattern runs like reciting the alphabet: no pauses, no calculation needed."
 
-- question: "When skip counting by 10s starting from 0, which digit changes with each step?"
+- question: "When you count by 10s from 10 up to 90, which digit changes with each step?"
   type: multiple-choice
   options:
     - "The ones digit — it changes to a new number each time"
@@ -59,7 +65,7 @@ Use tens bundles, ten-frames in rows, and number charts that show the tens. Emph
     - "The tens digit — it increases by 1 while the ones digit stays at 0"
     - "Both digits change in equal amounts"
   answer: 2
-  explanation: "In the sequence 10, 20, 30, 40... only the tens digit changes (1, 2, 3, 4...) while the ones digit stays at 0 every time. This is because skip counting by 10 means adding one ten — you are not adding any ones, so the ones digit never changes. This is the place value pattern that makes the sequence so predictable."
+  explanation: "After 90 comes 100: ten tens make one hundred, so a new digit appears. From 10 to 90, only the tens digit changes, from 1 to 9, and the ones digit stays 0. This is because skip counting by 10 means adding one ten — you are not adding any ones, so the ones digit never changes. This is the place value pattern that makes the sequence so predictable."
 
 - question: "Being fluent at skip counting by 10s means you can say the next number (like 80 after 70) instantly, without stopping to figure it out."
   type: true-false
@@ -69,12 +75,12 @@ Use tens bundles, ten-frames in rows, and number charts that show the tens. Emph
 - question: "When skip counting by 10s, both the tens digit and the ones digit change with each step."
   type: true-false
   answer: false
-  explanation: "Only the tens digit changes. In 10, 20, 30, 40, 50 — the ones digit is always 0. Since each step adds exactly one ten (and zero ones), the ones place never changes. Recognizing this is the place value insight: the sequence is really 1 ten, 2 tens, 3 tens — the tens digit is just counting how many tens you have."
+  explanation: "The ones digit never changes, because each step adds one ten and no ones. From 10 to 90 only the tens digit changes, and at 100 a hundreds digit appears too. 10, 20, 30 is 1 ten, 2 tens, 3 tens, and 100 is 10 tens."
 
-- question: "Why does skip counting by 10s always leave the ones digit at zero?"
+- question: "When you start at 10 and count by 10s, why does the ones digit always stay at zero?"
   type: short-answer
   answer: "Because each step adds exactly one ten and zero ones. Since you're never adding any ones, the ones digit has no reason to change — it stays at 0 every time."
-  explanation: "This connects directly to place value: the ones column only changes when you add ones. Skip counting by 10 adds only to the tens column. So 10, 20, 30 are really 1 ten, 2 tens, 3 tens — the ones place is untouched. Understanding this makes the pattern logical rather than just a memorized chant."
+  explanation: "This connects directly to place value: the ones column only changes when you add ones. Skip counting by 10 adds only to the tens column. So 10, 20, 30 are really 1 ten, 2 tens, 3 tens, and the ones place is untouched. Start at 7 and the ones digit stays 7: 7, 17, 27. Understanding this makes the pattern logical rather than just a memorized chant."
 ```
 
 ## Explainer

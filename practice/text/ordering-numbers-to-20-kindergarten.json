@@ -1,0 +1,167 @@
+{
+ "title": "Number order to 20",
+ "intro": "Your child is learning that numbers have a fixed order, the one we count in, and that a number we reach later is more. Every number has a neighbor just before it and just after it, and how big or wide it looks on paper does not matter.",
+ "errors": {
+  "skips-the-gap": {
+   "means": "Your child may be going on from the end of the row, and not looking at the gap.",
+   "next": "Read the row aloud together and clap once for the gap."
+  },
+  "repeats-a-neighbor": {
+   "means": "Your child may be reading the row and not yet saying what is missing.",
+   "next": "Put a finger on the number before the gap and say what comes then."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or going the wrong way along the row.",
+   "next": "Try a shorter row on paper, with three numbers and one gap."
+  }
+ },
+ "tasks": {
+  "two-changed-places": {
+   "title": "Two swapped cards",
+   "materials": "Five number cards: {shown}. Draw a line under each number to show which way up it goes.",
+   "setup": "Before your child looks, lay them in just this order, from your child's left to right: {shown}.",
+   "say": "\"Toy laid these the way we count.\" Then, \"But two of them changed places.\" Ask, \"Which two? Can you put them right?\" Then ask, \"How can we check the whole row?\" The cards {pair} changed places. The right row is {right}.",
+   "watch": [
+    {
+     "see": "Finds the two, changes them back and reads the row to check.",
+     "means": "Your child may know the order of the count.",
+     "next": "Your child mixes up two for you to find."
+    },
+    {
+     "see": "Says every number from one up to find the place.",
+     "means": "It is a sure way.",
+     "next": "Ask, \"Could we start at the smallest card?\""
+    },
+    {
+     "see": "Reads the row just as it lies and is content.",
+     "means": "Your child may be reading the cards, not listening to the count.",
+     "next": "Say the count aloud together and touch a card for each word."
+    },
+    {
+     "see": "Takes the whole row apart and lays it again.",
+     "means": "It is a longer way that works too.",
+     "next": "Say, \"Yes, now it is right. Which two had moved?\""
+    },
+    {
+     "see": "Does not know the name of one of the numbers.",
+     "means": "Reading it is a skill of its own.",
+     "next": "Say its name, then go on."
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "next-door-numbers": {
+   "title": "Next-door numbers",
+   "materials": "Five number cards: {n}, and also {cards}. Draw a line under each number to show which way up it goes.",
+   "setup": "Sit on the same side as your child. Put {n} in the middle and the others below, mixed.",
+   "say": "\"This is the house of {n}.\" Sweep your hand from left to right. \"When we count, the numbers go this way.\" Ask, \"Who lives just before {n}? Who lives just after?\" Then, \"Put them next door.\" Ask, \"Which of the three is the most? How do you know?\" The answer is {l} before and {r} after, and {r} is the most. The cards left over are {over}.",
+   "watch": [
+    {
+     "see": "Puts {l} and {r} in their places without counting from one.",
+     "means": "Your child may know the neighbors of a number.",
+     "next": "Ask, \"Where would the two left over live?\""
+    },
+    {
+     "see": "Puts {r} before and {l} after.",
+     "means": "Your child may be mixing up the words before and after.",
+     "next": "Count slowly up to {n} and stop. Ask, \"Which word came just before?\""
+    },
+    {
+     "see": "Puts a card there that comes earlier or later, but not next door.",
+     "means": "Your child may know the direction, and not yet the step of one.",
+     "next": "Take that card and {n}. Count together from the smaller one up to the other and ask, \"Do we meet anyone on the way?\""
+    },
+    {
+     "see": "Counts from one each time.",
+     "means": "It is a sure way.",
+     "next": "Start the count for your child two numbers before {n}."
+    },
+    {
+     "see": "Finds the neighbors, but is not sure which is the most.",
+     "means": "The order may be there, and its meaning not yet.",
+     "next": "Ask, \"Which one do we reach last when we count?\""
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "bet-before-the-count": {
+   "title": "Bet, then count",
+   "materials": "Three number cards: {mix}. Draw a line under each number to show which way up it goes.",
+   "setup": "Mix the cards up in front of your child. Nobody counts aloud yet.",
+   "say": "\"Soon I will count from one.\" Then, \"Which card will I call first? Next? Last?\" Say, \"Lay them in that order.\" When your child is ready, count slowly from one to {last}. Your child lifts each card when you call its number. Ask, \"Did your order hold?\" Then, \"Which is the most? How do you know?\" The answer is {ord}, and the last one called, {last}, is the most.",
+   "watch": [
+    {
+     "see": "Lays them right before the count and says why.",
+     "means": "Your child may carry the order of the count in mind.",
+     "next": "Add a fourth card of your choice."
+    },
+    {
+     "see": "{swap}.",
+     "means": "Your child may go by the first digit.",
+     "next": "Count from one together and stop at the first of these two. Ask, \"Which did we say first?\""
+    },
+    {
+     "see": "Lays the first card, then is stuck.",
+     "means": "Two are easier to judge than three.",
+     "next": "Take one card away. Ask, \"Which of these two is called first?\""
+    },
+    {
+     "see": "Whispers the count first, then lays them.",
+     "means": "It is a good way to find out.",
+     "next": "Ask, \"Which card was hard to place?\""
+    },
+    {
+     "see": "Changes the cards during the count.",
+     "means": "Your child notices that something does not fit.",
+     "next": "Say, \"Good eyes.\" Then try a new set."
+    }
+   ],
+   "values": {
+    "puts 12 before 3 or 5": "Puts 12 before 3 or 5",
+    "puts 14 before 6 or 9": "Puts 14 before 6 or 9",
+    "puts 11 before 2 or 8": "Puts 11 before 2 or 8",
+    "puts 10 or 17 before 7": "Puts 10 or 17 before 7",
+    "puts 13 or 20 before 4": "Puts 13 or 20 before 4"
+   },
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "earlier-or-later": {
+   "title": "Hidden number",
+   "materials": "A long strip of paper with the numbers 1 to 20 in a row, at least as far apart as a block is wide, two large blocks, and a folded paper with {n} written inside. Draw a line under {n} to show which way up it goes.",
+   "setup": "Put the strip in front of your child, with 1 at your child's left. Set one block before the 1 and one after the 20. You keep the folded paper.",
+   "say": "\"My number is hiding between the two blocks. Guess one.\" Answer only, \"Mine comes earlier,\" \"Mine comes later,\" or \"That is it.\" Your child moves the block: if it comes later, the left block onto the guess, and if it comes earlier, the right block onto the guess. Ask, \"Where can it still be?\" Go on until it is found. Every new guess should lie between the blocks. The hidden number is {n}.",
+   "watch": [
+    {
+     "see": "Keeps each new guess between the blocks.",
+     "means": "Your child may use earlier and later to leave numbers out.",
+     "next": "Next time use no strip, only words."
+    },
+    {
+     "see": "Guesses a number outside the blocks.",
+     "means": "Your child may be playing favorite numbers, or not using the clue.",
+     "next": "Slide a finger between the blocks and say, \"It is somewhere in here.\""
+    },
+    {
+     "see": "Moves the wrong block.",
+     "means": "Your child may be mixing up earlier and later.",
+     "next": "Count on from the guess and say, \"Later is this way.\""
+    },
+    {
+     "see": "Guesses one number after the other along the row.",
+     "means": "Your child gets there in the end.",
+     "next": "Ask, \"Can one guess leave fewer places to hide?\""
+    },
+    {
+     "see": "Finds it at the first guess.",
+     "means": "It was luck.",
+     "next": "Let your child hide a number while you guess."
+    }
+   ],
+   "safety": "Use blocks too big to swallow. Paper is a choking risk for a child under 3 or one who mouths things."
+  },
+  "gap-past-ten": {
+   "title": "Gap past ten",
+   "about": "Your child picks the number missing from a short written row between 7 and 16."
+  }
+ }
+}

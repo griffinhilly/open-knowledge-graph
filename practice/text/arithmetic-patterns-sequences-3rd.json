@@ -1,0 +1,145 @@
+{
+ "title": "Number patterns that add or take away",
+ "intro": "Your child is learning about rows of numbers where the same amount is added or taken away at every step. Every jump you can see needs checking, not only the first.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones.",
+   "next": "Ask how much it is from each number to the next. Add that again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That is the rule. Now use it once.\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip in taking one number from the next.",
+   "next": "Write each jump between its two numbers."
+  },
+  "trusts-the-first-jumps": {
+   "means": "Your child may be looking at the first jump or two only.",
+   "next": "Write down every jump, up to the last."
+  },
+  "takes-any-rule-for-the-same-jump": {
+   "means": "Your child may think that any rule means equal jumps.",
+   "next": "Write the jumps: 2, 4, 8 has jumps of 2 and 4."
+  }
+ },
+ "tasks": {
+  "find-the-missing-number": {
+   "title": "Find the missing number",
+   "about": "This checks whether your child can find the missing number in a row."
+  },
+  "is-every-jump-the-same": {
+   "title": "Are the jumps equal?",
+   "about": "This checks whether your child can tell if every jump in a row is the same."
+  },
+  "one-number-is-wrong": {
+   "title": "One number is wrong",
+   "materials": "Paper and pencil for each of you.",
+   "setup": "Each of you secretly makes a row of six numbers: {rule}. Then change one number in the middle so that it is wrong.",
+   "say": "Swap papers. Ask, \"Which number is wrong? What should it be? How do you know it is not its neighbor?\" Then ask, \"What is the rule? Where does the row start?\" A wrong number spoils two jumps, the one before it and the one after it.",
+   "watch": [
+    {
+     "see": "Writes the jumps between the numbers and finds two that do not fit.",
+     "means": "Your child may know how to test a row.",
+     "next": "Ask, \"What if the first or the last number were wrong?\""
+    },
+    {
+     "see": "Finds the place but blames the neighbor.",
+     "means": "That is easy to do when only one jump was looked at.",
+     "next": "Ask, \"If you change that one, do all the jumps fit?\""
+    },
+    {
+     "see": "Finds a slip in the row that nobody planned.",
+     "means": "It happens. Then there are two to find.",
+     "next": "Find the rule from the jumps that agree."
+    },
+    {
+     "see": "Looks at the first two numbers only.",
+     "means": "Your child may be trusting one jump.",
+     "next": "Ask, \"Does the same jump work all the way along?\""
+    }
+   ]
+  },
+  "the-tenth-without-the-others": {
+   "title": "Jump to the tenth",
+   "materials": "Paper and pencil.",
+   "setup": "Write {r}. Say, \"Start at {a}, add {s} each time.\"",
+   "say": "Ask, \"What is the 10th number? Can you find it without writing them all?\" Write them all to check. Then ask, \"What is the 100th? How do you know?\" Nine jumps lead to the 10th: 9 × {s} = {g}, and {a} + {g} = {n}. For the 100th: 99 × {s} = {gh}, and {a} + {gh} = {h}.",
+   "watch": [
+    {
+     "see": "Counts nine jumps, multiplies and adds the start.",
+     "means": "Your child may see how the row is built.",
+     "next": "Ask, \"Which place in the row has the number {w2}?\" It is the 11th."
+    },
+    {
+     "see": "Says {w2}.",
+     "means": "Your child may be counting ten jumps. The first number needs none.",
+     "next": "Ask, \"How many jumps to the 2nd number? To the 3rd?\""
+    },
+    {
+     "see": "Says {w1}.",
+     "means": "Your child may be forgetting where the row starts.",
+     "next": "Check with a place you can see: \"What is the 4th?\""
+    },
+    {
+     "see": "Doubles the 5th number and says {dbl}.",
+     "means": "Your child may expect twice the place to give twice the number.",
+     "next": "Write out the row up to the 10th and compare."
+    },
+    {
+     "see": "Writes all ten and gets {n}.",
+     "means": "That is right, but too long for the 100th.",
+     "next": "Ask, \"How many times did you add {s}?\""
+    }
+   ]
+  },
+  "will-it-land-on-zero": {
+   "title": "Will it land on 0?",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a}.",
+   "say": "Say, \"We take away {s} again and again. Will we land exactly on 0? Say what you think and why.\" Then do it. Ask, \"From which number near {a} would it be different?\" Answer: {v}. The row is {r}. {w}. A number that would be different: {nt}.",
+   "watch": [
+    {
+     "see": "Uses the {s} times table to tell.",
+     "means": "Your child may be linking a row of jumps with multiplying.",
+     "next": "Ask, \"How many jumps will it take?\""
+    },
+    {
+     "see": "Tries it out and finds the right answer.",
+     "means": "That is right.",
+     "next": "Ask, \"Could you have known before the first jump?\""
+    },
+    {
+     "see": "Says that every row going down lands on 0.",
+     "means": "Your child may not be looking at what is left at the end.",
+     "next": "Try 5, taking 2 each time."
+    },
+    {
+     "see": "Goes wrong on the way.",
+     "means": "It is a slip in taking away.",
+     "next": "Check from the end by adding {s} again and again."
+    }
+   ],
+   "values": {
+    "no, it stops at 1": "no, it stops at 1",
+    "from 49 it would": "from 49 it would land on 0",
+    "from 49 it would not": "from 49 it would not land on 0",
+    "from 56 it would": "from 56 it would land on 0",
+    "from 73 it would not": "from 73 it would not land on 0",
+    "from 46 it would not": "from 46 it would not land on 0"
+   }
+  }
+ },
+ "lines": {
+  "jumps": "Is every jump from one number to the next the same size? Tap one. Then tap the check mark.",
+  "jumps.yes": "The same amount is added, or taken away, at every step.",
+  "jumps.no": "The jumps are not all the same size.",
+  "jumps.one-jump": "All the jumps but one are the same.",
+  "jumps.growing": "Each jump is 1 larger than the one before.",
+  "jumps.times": "Each number is multiplied to give the next, so the jumps get larger."
+ }
+}

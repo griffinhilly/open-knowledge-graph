@@ -1,0 +1,451 @@
+{
+ "topic": "combining-sets-pre-addition",
+ "understand": {
+  "all": "when two groups come together, altogether means all of them, those that were there and those that came",
+  "fixed": "the total does not depend on which group came first or how the things lie",
+  "parts": "one total can be made of parts in several ways",
+  "on": "if the first number is known, counting can go on from there; counting all from one is right too"
+ },
+ "can": {
+  "join": {
+   "claim": "recognize",
+   "does": "joins two groups and tells how many altogether"
+  },
+  "hidden": {
+   "claim": "produce",
+   "does": "shows the total when the things cannot be seen"
+  },
+  "parts": {
+   "claim": "explain",
+   "does": "makes one total from different parts"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "tells that the order of the two groups does not change the total"
+  },
+  "on": {
+   "claim": "transfer",
+   "does": "finds the total when one group stays shut in a box"
+  },
+  "screen": {
+   "claim": "recognize",
+   "does": "finds the total of two groups that are covered, on the screen"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one too big or one too small",
+   "suggests": "may have slipped by one, or tell how many there were first or how many moved",
+   "next": "do it again with real things, and touch each one once"
+  },
+  "shows-the-start": {
+   "looks": "picks as many dots as there were at first",
+   "suggests": "may not have counted what moved",
+   "next": "watch one move together with blocks and a towel, and say what changed"
+  },
+  "shows-what-moved": {
+   "looks": "picks as many dots as moved",
+   "suggests": "may tell what moved and not what is there now",
+   "next": "ask first how many were there, then how many moved, then how many now"
+  }
+ },
+ "tasks": [
+  {
+   "id": "more-friends-come-in",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "soft toys",
+      "rolled-up pairs of socks"
+     ],
+     "home": [
+      "a towel as their house",
+      "a big box as their bus",
+      "a blanket as their boat"
+     ]
+    },
+    "rows": [
+     {
+      "a": 2,
+      "b": 3,
+      "t": 5
+     },
+     {
+      "a": 4,
+      "b": 2,
+      "t": 6
+     },
+     {
+      "a": 4,
+      "b": 3,
+      "t": 7
+     },
+     {
+      "a": 5,
+      "b": 2,
+      "t": 7
+     },
+     {
+      "a": 5,
+      "b": 3,
+      "t": 8
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "{t} {who} | {home}",
+   "setup": "{a} are in already, child counts them | {b} wait outside, child counts them",
+   "ask": "say: {a} are in, and {b} want to come in | ask for a guess: how many will be in altogether? | child brings them in | ask: how many now? how did you find out? | answer: {t}",
+   "watch": [
+    {
+     "see": "counts them all from one",
+     "means": "the usual first way, and a right one",
+     "next": "next round: say how many are in already, then point to the first new one"
+    },
+    {
+     "see": "starts at {a} and goes on",
+     "means": "may use the number that is known",
+     "next": "ask: could you start with the others instead?"
+    },
+    {
+     "see": "says: {a} and {b}",
+     "means": "true: these are the two parts",
+     "next": "ask: and all of them together, as one group?"
+    },
+    {
+     "see": "says {b}",
+     "means": "may be counting those that came",
+     "next": "draw a finger round them all: everybody in here"
+    },
+    {
+     "see": "the guess is far off, the count is right",
+     "means": "guessing is newer than counting",
+     "next": "fine; guess again with one or two coming in"
+    }
+   ],
+   "safety": "things too big to swallow: small objects are a choking risk under 3 or if child mouths things | towel and blanket: nothing over a face"
+  },
+  {
+   "id": "slide-them-under",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 2,
+      "t": 5
+     },
+     {
+      "a": 4,
+      "b": 2,
+      "t": 6
+     },
+     {
+      "a": 2,
+      "b": 4,
+      "t": 6
+     },
+     {
+      "a": 5,
+      "b": 2,
+      "t": 7
+     },
+     {
+      "a": 2,
+      "b": 3,
+      "t": 5
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "t": 7
+     }
+    ]
+   },
+   "materials": "{t} large blocks for you | ten large blocks for your child | a towel",
+   "setup": "child counts {a} of yours, you cover them | keep {b} beside the towel",
+   "ask": "while child watches, slide {b} under the towel, one at a time, saying nothing | ask: put out as many as are under there now | then: how do you know? | lift and compare | answer: {t}",
+   "watch": [
+    {
+     "see": "puts out {t}",
+     "means": "may keep both groups in mind",
+     "next": "ask: what if one more goes under?"
+    },
+    {
+     "see": "puts out {b}",
+     "means": "may show the ones seen last",
+     "next": "lift: these were there too; cover, try again"
+    },
+    {
+     "see": "puts out {a}",
+     "means": "may show the ones that were there first",
+     "next": "slide them under once more, saying: and one more"
+    },
+    {
+     "see": "is one off",
+     "means": "may have lost one in mind or while putting out",
+     "next": "use {a} and just one more"
+    },
+    {
+     "see": "uses fingers to keep track",
+     "means": "a good way",
+     "next": "ask: which fingers are the first group?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | towel: nothing over a face"
+  },
+  {
+   "id": "how-many-ways-to-make-it",
+   "can": "parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "ways": "0 and 4, 1 and 3, 2 and 2",
+      "k": "three"
+     },
+     {
+      "n": "5",
+      "ways": "0 and 5, 1 and 4, 2 and 3",
+      "k": "three"
+     },
+     {
+      "n": "6",
+      "ways": "0 and 6, 1 and 5, 2 and 4, 3 and 3",
+      "k": "four"
+     },
+     {
+      "n": "7",
+      "ways": "0 and 7, 1 and 6, 2 and 5, 3 and 4",
+      "k": "four"
+     }
+    ]
+   },
+   "materials": "{n} rolled-up pairs of socks | two baskets, boxes or paper circles | paper, crayon",
+   "setup": "socks in a pile | all of them have to go into the two baskets | agree: one rolled-up pair counts as one",
+   "ask": "child shares them out in any way at all | ask: how many here? how many there? how many altogether? | adult draws each way as dots | then: is there another way? what is the strangest one? | {k} ways: {ways}, and the same ones the other way round",
+   "watch": [
+    {
+     "see": "finds several ways, knows the total stays {n}",
+     "means": "may see how parts make a whole",
+     "next": "cover one basket: how many must be in there?"
+    },
+    {
+     "see": "counts all of them again every time",
+     "means": "still finding out that the total stays",
+     "next": "move one pair across: ask for a guess before counting"
+    },
+    {
+     "see": "puts all of them in one basket",
+     "means": "right: none and {n} make {n} too",
+     "next": "ask: how many are in the empty one?"
+    },
+    {
+     "see": "finds one way and stops",
+     "means": "one is a start",
+     "next": "move one pair from here to there: what do we have now?"
+    },
+    {
+     "see": "begins to throw the socks in",
+     "means": "a good way to share them out as well",
+     "next": "count what landed in each"
+    }
+   ],
+   "safety": "socks: nothing over a face | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "who-put-more-in",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 5,
+      "t": 7,
+      "tt": 14
+     },
+     {
+      "a": 1,
+      "b": 6,
+      "t": 7,
+      "tt": 14
+     },
+     {
+      "a": 4,
+      "b": 2,
+      "t": 6,
+      "tt": 12
+     },
+     {
+      "a": 3,
+      "b": 5,
+      "t": 8,
+      "tt": 16
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "t": 7,
+      "tt": 14
+     }
+    ]
+   },
+   "materials": "{tt} large blocks | two bowls | a soft toy",
+   "setup": "one bowl for child, one for Toy",
+   "ask": "child puts in {a}, then {b} more | adult moves Toy: Toy puts in {b}, then {a} more | say: Toy thinks these cannot be the same, because the numbers came the other way round | ask: what do you tell Toy? how can we show it? | answer: {t} in each bowl",
+   "watch": [
+    {
+     "see": "says they are the same, and why",
+     "means": "may know that the order does not change the total",
+     "next": "ask: and if we put them in one at a time?"
+    },
+    {
+     "see": "counts both bowls to find out",
+     "means": "a sure way",
+     "next": "ask for a guess first next time"
+    },
+    {
+     "see": "says that one bowl has more",
+     "means": "may go by the last number heard, or by the look",
+     "next": "tip both out, pair them one to one"
+    },
+    {
+     "see": "gets two different totals by counting",
+     "means": "may be a slip",
+     "next": "lay both out in rows, count again"
+    }
+   ],
+   "safety": "large blocks, too big to swallow"
+  },
+  {
+   "id": "the-shut-box",
+   "can": "on",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 5,
+      "b": 3,
+      "t": 8,
+      "seq": "6, 7, 8",
+      "off": "7"
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "t": 8,
+      "seq": "7, 8",
+      "off": "7"
+     },
+     {
+      "a": 4,
+      "b": 3,
+      "t": 7,
+      "seq": "5, 6, 7",
+      "off": "6"
+     },
+     {
+      "a": 6,
+      "b": 3,
+      "t": 9,
+      "seq": "7, 8, 9",
+      "off": "8"
+     },
+     {
+      "a": 7,
+      "b": 2,
+      "t": 9,
+      "seq": "8, 9",
+      "off": "8"
+     }
+    ]
+   },
+   "materials": "{t} large blocks | a box with a lid",
+   "setup": "child counts {a} blocks into the box, shuts the lid | {b} lie beside it",
+   "ask": "say: {a} are in the box, and it stays shut | ask: how many blocks altogether, with the ones out here? how can you find out? | then open and check | answer: {t}; one way: say {a}, then touch the ones outside: {seq}",
+   "watch": [
+    {
+     "see": "says {a}, then goes on over the ones outside",
+     "means": "may let the known number stand for the box",
+     "next": "ask: what if two more came?"
+    },
+    {
+     "see": "taps {a} times on the lid, then goes on",
+     "means": "a clever way to count the hidden ones",
+     "next": "ask: could one tap stand for the whole box?"
+    },
+    {
+     "see": "says {off}",
+     "means": "may give the number {a} to the first block outside",
+     "next": "say: {a} is already in the box; the first one out here is the next number"
+    },
+    {
+     "see": "says {b}",
+     "means": "may count what can be seen",
+     "next": "knock on the box: and these?"
+    },
+    {
+     "see": "wants to open it and count all",
+     "means": "seeing is surer",
+     "next": "a guess first, then open"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | no fingers under the lid"
+  },
+  {
+   "id": "more-slide-under",
+   "gen": "underCover",
+   "params": {
+    "kinds": [
+     "join"
+    ],
+    "max": 6
+   },
+   "can": "screen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "plus sign and number sentences": "addition-within-10",
+  "parts of five by heart": "number-bonds-within-5",
+  "taking away": "separating-sets-pre-subtraction",
+  "two groups up to five, seen at a glance": "subitizing-to-five",
+  "2 and 2, or 3 and 3, on the hidden cards": "a child who shows only one part could not be told from one who mixes them up"
+ }
+}

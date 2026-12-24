@@ -1,0 +1,665 @@
+{
+ "topic": "adjectives-and-adverbs",
+ "understand": {
+  "adj": "an adjective tells about a person, animal or thing: a hard chair, the chair is hard",
+  "adv": "an adverb tells about a verb, an adjective, another adverb or a whole sentence: how, when, where, how often, how much",
+  "test": "ask what the word goes with; the ending is only a clue",
+  "same": "hard, fast, early, high and straight do both jobs",
+  "link": "after is, seems, sounds, smells, tastes and feels, the word that tells what the thing is like is an adjective: the milk tastes sour",
+  "place": "move a word such as only and the meaning may change"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "tells by the job in the sentence whether a word is an adjective or an adverb"
+  },
+  "form": {
+   "claim": "recognize",
+   "does": "chooses the form that school writing uses"
+  },
+  "ending": {
+   "claim": "explain",
+   "does": "shows with examples why -ly does not decide"
+  },
+  "add": {
+   "claim": "produce",
+   "does": "adds a word about the thing and a word about the doing, and sees what changes"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "explains how the place of only changes the meaning"
+  }
+ },
+ "errors": {
+  "one-word-one-label": {
+   "looks": "gives hard, fast or early the same label in both sentences",
+   "suggests": "may go by the word, not by its job",
+   "next": "ask: hard chair or works hard: what does it tell about?"
+  },
+  "ly-means-adverb": {
+   "looks": "calls lovely or lonely an adverb",
+   "suggests": "may go by the ending",
+   "next": "ask: lovely what? a voice, so it tells about a thing"
+  },
+  "adjective-after-a-doing-word": {
+   "looks": "picks the adjective form where the word tells how something is done",
+   "suggests": "may use the form heard at home or with friends; school writing often wants the other",
+   "next": "ask: does it tell how it is done?"
+  },
+  "adverb-after-a-link": {
+   "looks": "picks the -ly form after sounds, tastes, feels or seems",
+   "suggests": "may think every verb takes an adverb",
+   "next": "put in is: the milk is sour"
+  },
+  "takes-the-naming-word": {
+   "looks": "picks the noun, such as beauty or danger",
+   "suggests": "may know the word family and not the form",
+   "next": "say the whole sentence aloud"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  },
+  "adds-ly-by-habit": {
+   "looks": "picks hardly, lately, highly or fastly",
+   "suggests": "may add -ly to every word that goes with a verb",
+   "next": "say: he hardly worked. ask: did he work a lot?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-tell-about",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "what",
+    "groups": {
+     "a": "adjective: tells about a person, animal or thing",
+     "d": "adverb: tells how, where, when or how much"
+    },
+    "items": [
+     {
+      "t": "This chair is HARD.",
+      "g": "a",
+      "e": {
+       "d": "one-word-one-label"
+      }
+     },
+     {
+      "t": "We caught an EARLY bus.",
+      "g": "a",
+      "e": {
+       "d": "one-word-one-label"
+      }
+     },
+     {
+      "t": "The new train is FAST.",
+      "g": "a",
+      "e": {
+       "d": "one-word-one-label"
+      }
+     },
+     {
+      "t": "That shelf is HIGH.",
+      "g": "a",
+      "e": {
+       "d": "one-word-one-label"
+      }
+     },
+     {
+      "t": "Draw a STRAIGHT line.",
+      "g": "a",
+      "e": {
+       "d": "one-word-one-label"
+      }
+     },
+     {
+      "t": "This lake is DEEP.",
+      "g": "a",
+      "e": {
+       "d": "one-word-one-label"
+      }
+     },
+     {
+      "t": "Amina has a LOVELY voice.",
+      "g": "a",
+      "e": {
+       "d": "ly-means-adverb"
+      }
+     },
+     {
+      "t": "The LONELY giant sat down.",
+      "g": "a",
+      "e": {
+       "d": "ly-means-adverb"
+      }
+     },
+     {
+      "t": "That joke was SILLY.",
+      "g": "a",
+      "e": {
+       "d": "ly-means-adverb"
+      }
+     },
+     {
+      "t": "Omar told a LIVELY story.",
+      "g": "a",
+      "e": {
+       "d": "ly-means-adverb"
+      }
+     },
+     {
+      "t": "The soup was SALTY.",
+      "g": "a"
+     },
+     {
+      "t": "Our QUIET neighbor waved.",
+      "g": "a"
+     },
+     {
+      "t": "Mateo works HARD.",
+      "g": "d",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "We woke up EARLY on Monday.",
+      "g": "d",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "The horse ran FAST.",
+      "g": "d",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "The ball flew HIGH over the fence.",
+      "g": "d",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "Please go STRAIGHT home.",
+      "g": "d",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "They dug DEEP.",
+      "g": "d",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "Kenji OFTEN sings.",
+      "g": "d"
+     },
+     {
+      "t": "She read the note ALOUD.",
+      "g": "d"
+     },
+     {
+      "t": "The boat SLOWLY sank.",
+      "g": "d"
+     },
+     {
+      "t": "We will eat SOON.",
+      "g": "d"
+     },
+     {
+      "t": "The soup is VERY hot.",
+      "g": "d",
+      "w": "much"
+     },
+     {
+      "t": "I am TOO tired.",
+      "g": "d",
+      "w": "much"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-form-fits",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "items": [
+     {
+      "id": "sang",
+      "show": "The choir sang ___.",
+      "a": "beautifully",
+      "no": {
+       "beautiful": "adjective-after-a-doing-word",
+       "beauty": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "sounds",
+      "show": "The music sounds ___.",
+      "a": "beautiful",
+      "no": {
+       "beautifully": "adverb-after-a-link",
+       "beauty": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "The bread smells ___.",
+      "a": "good",
+      "no": {
+       "well": "adverb-after-a-link",
+       "goodness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "swims",
+      "show": "Priya swims ___.",
+      "a": "well",
+      "no": {
+       "good": "adjective-after-a-doing-word",
+       "goodness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "spoke",
+      "show": "The nurse spoke ___.",
+      "a": "gently",
+      "no": {
+       "gentle": "adjective-after-a-doing-word",
+       "gentleness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "road",
+      "show": "The icy road looks ___.",
+      "a": "dangerous",
+      "no": {
+       "dangerously": "adverb-after-a-link",
+       "danger": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "box",
+      "show": "Diego opened the box ___.",
+      "a": "carefully",
+      "no": {
+       "careful": "adjective-after-a-doing-word",
+       "care": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "The milk tastes ___.",
+      "a": "sour",
+      "no": {
+       "sourly": "adverb-after-a-link",
+       "sourness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "stop",
+      "show": "The bus stopped ___.",
+      "a": "suddenly",
+      "no": {
+       "sudden": "adjective-after-a-doing-word",
+       "suddenness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "seem",
+      "show": "Grandpa seemed ___.",
+      "a": "angry",
+      "no": {
+       "angrily": "adverb-after-a-link",
+       "anger": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "were",
+      "show": "The singers were ___.",
+      "a": "nervous",
+      "no": {
+       "nervously": "adverb-after-a-link",
+       "nerves": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "slept",
+      "show": "The baby slept ___.",
+      "a": "peacefully",
+      "no": {
+       "peaceful": "adjective-after-a-doing-word",
+       "peace": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "hard",
+      "show": "Mateo worked ___ all day, and now he is tired.",
+      "a": "hard",
+      "no": {
+       "hardly": "adds-ly-by-habit",
+       "hardness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Our bus came an hour ___.",
+      "a": "late",
+      "no": {
+       "lately": "adds-ly-by-habit",
+       "lateness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The kite flew ___ above the trees.",
+      "a": "high",
+      "no": {
+       "highly": "adds-ly-by-habit",
+       "height": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "The horse ran ___ and won the race.",
+      "a": "fast",
+      "no": {
+       "fastly": "adds-ly-by-habit",
+       "fastness": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "lucky",
+      "show": "___, nobody was hurt.",
+      "a": "Luckily",
+      "no": {
+       "Lucky": "adjective-after-a-doing-word",
+       "Luck": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "greedy",
+      "show": "The dog ate ___.",
+      "a": "greedily",
+      "no": {
+       "greedy": "adjective-after-a-doing-word",
+       "greed": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "noisy",
+      "show": "The children played ___.",
+      "a": "noisily",
+      "no": {
+       "noisy": "adjective-after-a-doing-word",
+       "noise": "takes-the-naming-word"
+      }
+     },
+     {
+      "id": "thirsty",
+      "show": "The horse was ___ after the race.",
+      "a": "thirsty",
+      "no": {
+       "thirstily": "adverb-after-a-link",
+       "thirst": "takes-the-naming-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-the-ending",
+   "can": "ending",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "a word with -ly at the end is an adverb",
+      "ex": "friendly, as in a friendly dog; it tells about the dog"
+     },
+     {
+      "claim": "an adverb always ends in -ly",
+      "ex": "soon, as in we eat soon; it tells when"
+     },
+     {
+      "claim": "fast is an adjective, and never anything else",
+      "ex": "fast, as in she runs fast; here it tells how"
+     },
+     {
+      "claim": "an adjective always stands in front of its noun",
+      "ex": "hot, as in the soup is hot; it stands after the verb"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: somebody told me: {claim}",
+   "ask": "ask: is that always so? find a word that breaks the rule | one that does: {ex} | child makes a sentence with it and says what the word tells about | then ask: how could we say the rule so that it is true?",
+   "watch": [
+    {
+     "see": "finds a word and tells what it goes with",
+     "means": "may look at the job, not the ending",
+     "next": "ask for one more from a book"
+    },
+    {
+     "see": "says the rule is right",
+     "means": "it fits many words, and not all",
+     "next": "show your example: what does the word tell about there?"
+    },
+    {
+     "see": "says: it is mostly true",
+     "means": "a good answer",
+     "next": "ask: what else must you check?"
+    },
+    {
+     "see": "finds a word you did not think of",
+     "means": "may well be right",
+     "next": "put it in a sentence and see what it goes with; a dictionary can settle it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "add-one-act-it",
+   "can": "add",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "A dog walked by.",
+      "n": "dog",
+      "v": "walked",
+      "ex": "A sleepy dog walked by; A sleepy dog walked by slowly"
+     },
+     {
+      "line": "The king sat down.",
+      "n": "king",
+      "v": "sat",
+      "ex": "The angry king sat down; The angry king sat down heavily"
+     },
+     {
+      "line": "A robot waved.",
+      "n": "robot",
+      "v": "waved",
+      "ex": "A tiny robot waved; A tiny robot waved wildly"
+     },
+     {
+      "line": "The cat ate.",
+      "n": "cat",
+      "v": "ate",
+      "ex": "The greedy cat ate; The greedy cat ate noisily"
+     }
+    ]
+   },
+   "materials": "paper and pencil; clear floor",
+   "setup": "write: {line}",
+   "ask": "child adds one word that tells about the {n}, and you act or draw it | then child adds one word that tells how, when or how much it {v}, and you act or draw it again | for example: {ex} | ask: which word changed the picture more?",
+   "watch": [
+    {
+     "see": "adds one of each and says which is which",
+     "means": "may know what each kind of word goes with",
+     "next": "swap: child acts, you add"
+    },
+    {
+     "see": "adds two words about the {n}",
+     "means": "may find words for things easier",
+     "next": "ask: and how does it happen?"
+    },
+    {
+     "see": "changes the verb instead, such as rushed or crept",
+     "means": "a strong choice that many writers would make",
+     "next": "say so, then ask for a word that goes with it"
+    },
+    {
+     "see": "adds a whole group of words, such as in the rain",
+     "means": "it does the same job with more words",
+     "next": "take it, then ask for one single word"
+    }
+   ],
+   "safety": "clear the floor before anybody acts; no running"
+  },
+  {
+   "id": "where-does-only-go",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Mei ate the red apple.",
+      "ans": "Only Mei ate the red apple: nobody else did. Mei ate only the red apple: she ate nothing else"
+     },
+     {
+      "line": "Tunde feeds the cat on Monday.",
+      "ans": "Only Tunde feeds the cat on Monday: nobody else does. Tunde feeds the cat only on Monday: on no other day"
+     },
+     {
+      "line": "Grandma sings songs at home.",
+      "ans": "Only Grandma sings songs at home: nobody else does. Grandma sings songs only at home: in no other place"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors with round tips",
+   "setup": "write the sentence large and cut it into words: {line} | write only on one more slip",
+   "ask": "child puts only in different places and reads each aloud | ask: what does each one say? who or what is left out? | answer: {ans} | then ask: does a small word have a best place?",
+   "watch": [
+    {
+     "see": "explains two places by what is left out",
+     "means": "may see that place carries meaning",
+     "next": "try the word almost: almost all came; all almost came"
+    },
+    {
+     "see": "says they all mean the same",
+     "means": "in talk the voice does the work, so this is a fair thought",
+     "next": "read one aloud with no stress and ask: could it mean something else?"
+    },
+    {
+     "see": "finds a place that sounds odd",
+     "means": "some places do",
+     "next": "ask: what would make it sound right?"
+    },
+    {
+     "see": "explains with a drawing or toys",
+     "means": "a full answer",
+     "next": "let the drawing stand beside the sentence"
+    }
+   ],
+   "safety": "scissors: sit down to cut"
+  }
+ ],
+ "left_out": {
+  "words for good and bad style, such as cut every adverb": "a matter of taste",
+  "this, my, two as adjectives": "books count them in different ways; see determiners-and-articles",
+  "yesterday and tomorrow": "grammars differ on what to call them",
+  "slow and slowly after a verb": "both are used, so slow is in no game"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/grammar/adjective_or_adverb/index.html",
+  "https://en.wikipedia.org/wiki/Adverb",
+  "https://web.mit.edu/21.guide/badly.htm",
+  "https://news-archive.exeter.ac.uk/2017/december/title_629925_en.html",
+  "https://en.wiktionary.org/wiki/hardly"
+ ],
+ "lines": {
+  "what": "what does the word in capitals tell about in this sentence?",
+  "what.a": "it tells which person, animal or thing, or what it is like",
+  "what.d": "it tells how, where, when or how often something is done",
+  "what.much": "it tells how much, and goes with the adjective next to it: very hot, too tired",
+  "form.sang": "which word fits in school writing?",
+  "form.sang.why": "it tells how they sang; sang is something they did",
+  "form.sounds": "which word fits in school writing?",
+  "form.sounds.why": "it tells what the music is like; put in is: the music is beautiful",
+  "form.bread": "which word fits in school writing?",
+  "form.bread.why": "it tells what the bread is like; bread has no nose to smell well with",
+  "form.swims": "which word fits in school writing?",
+  "form.swims.why": "it tells how Priya swims; many people say swims good when they talk; school writing uses well",
+  "form.spoke": "which word fits in school writing?",
+  "form.spoke.why": "it tells how the nurse spoke",
+  "form.box": "which word fits in school writing?",
+  "form.box.why": "it tells how Diego opened it",
+  "form.milk": "which word fits in school writing?",
+  "form.milk.why": "it tells what the milk is like; put in is: the milk is sour",
+  "form.stop": "which word fits in school writing?",
+  "form.stop.why": "it tells how the bus stopped",
+  "form.seem": "which word fits in school writing?",
+  "form.seem.why": "it tells what Grandpa was like; put in was: Grandpa was angry",
+  "form.were": "which word fits in school writing?",
+  "form.were.why": "it tells what the singers were like",
+  "form.slept": "which word fits in school writing?",
+  "form.slept.why": "it tells how the baby slept",
+  "form.hard": "which word fits in school writing?",
+  "form.hard.why": "hard has no -ly here: it tells how he worked; hardly means almost not",
+  "form.late": "which word fits in school writing?",
+  "form.late.why": "late has no -ly here: it tells when; lately means in the last days or weeks",
+  "form.high": "which word fits in school writing?",
+  "form.high.why": "high has no -ly here: it tells where; highly means very, as in highly unusual",
+  "form.fast": "which word fits in school writing?",
+  "form.fast.why": "fast has the same form in both jobs: a fast horse, it runs fast",
+  "form.road": "which word fits in school writing?",
+  "form.road.why": "it tells what the road is like; put in is: the road is dangerous",
+  "form.lucky": "which word fits in school writing?",
+  "form.lucky.why": "it tells about the whole sentence: it was lucky that nobody was hurt",
+  "form.greedy": "which word fits in school writing?",
+  "form.greedy.why": "it tells how the dog ate",
+  "form.noisy": "which word fits in school writing?",
+  "form.noisy.why": "it tells how they played",
+  "form.thirsty": "which word fits in school writing?",
+  "form.thirsty.why": "it tells what the horse was like"
+ }
+}

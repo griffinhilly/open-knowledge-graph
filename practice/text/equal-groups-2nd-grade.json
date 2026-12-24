@@ -1,0 +1,146 @@
+{
+ "title": "Equal groups",
+ "intro": "Your child is learning to ask how many groups and how many in each, and to find the total by adding or counting in jumps. Equal means every group has the same number.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be adding the number of plates and the number on one plate, or may have miscounted.",
+   "next": "Draw 3 circles with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the count for each group in a row, then count the groups."
+  },
+  "counts-one-group": {
+   "means": "Your child may stop after the first group.",
+   "next": "Point to each group in turn and ask, \"Does this one count too?\""
+  },
+  "one-off": {
+   "means": "Your child may have missed a dot or counted one twice.",
+   "next": "Count each plate aloud, write its number beside it, then add."
+  },
+  "nearly-equal": {
+   "means": "Your child may accept it when most groups are the same.",
+   "next": "Ask for the number in every group, one by one."
+  },
+  "sees-two-numbers": {
+   "means": "Your child may take any story with groups for equal groups.",
+   "next": "Draw a circle for each group and put the things in."
+  },
+  "wrong-group": {
+   "means": "It may be a slip, or a guess between two choices.",
+   "next": "Draw the story."
+  },
+  "counts-the-groups": {
+   "means": "Your child gave the number of plates or rows, and may be counting the groups and not the dots.",
+   "next": "Touch one group and ask, \"How many dots are in here? How many in all of them?\""
+  }
+ },
+ "tasks": {
+  "is-every-group-the-same": {
+   "title": "Is every group the same?",
+   "about": "This checks whether your child can tell from a short story if the groups are equal."
+  },
+  "how-many-dots": {
+   "title": "How many dots?",
+   "about": "This checks whether your child can find the total of equal groups in a picture."
+  },
+  "how-many-altogether": {
+   "title": "How many altogether?",
+   "materials": "Paper and a pencil, if wanted.",
+   "setup": "Nothing to set up. Tell the story, or look at the real things if you have them.",
+   "say": "Say, \"{what}.\" Ask, \"How many {of} altogether? Find it without counting every one.\" Then ask, \"Can you find it in another way, to check?\" Answer: {t}. Add {sum}, or count in jumps: {count}.",
+   "watch": [
+    {
+     "see": "Finds {t} in two ways.",
+     "means": "Your child may be able to choose a way and check it.",
+     "next": "Ask, \"What if there were one more group?\""
+    },
+    {
+     "see": "Says {s}.",
+     "means": "Your child may have added the two numbers.",
+     "next": "Draw one group and what is in it, then the next."
+    },
+    {
+     "see": "Counts in jumps, and ends one jump too early or too late.",
+     "means": "Your child knows the way, but may lose track of the groups.",
+     "next": "Put up a finger for each jump."
+    },
+    {
+     "see": "Counts every single one.",
+     "means": "It is right and slow.",
+     "next": "Draw the groups and cover all but one. Ask, \"How many here? And with the next?\""
+    },
+    {
+     "see": "Makes jumps of the other number and gets {t}.",
+     "means": "That is right too.",
+     "next": "Ask, \"What does each jump stand for?\""
+    }
+   ]
+  },
+  "one-more-group-or-one-more-in-each": {
+   "title": "One more group, or one more in each",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {g} circles with {n} dots in each.",
+   "say": "Ask, \"How many dots?\" Say, \"I can draw one more circle like these, or one more dot in every circle.\" Before drawing, ask, \"Which makes more dots, or is it the same? Why?\" Then draw both and count. Answer: {t} dots now. One more circle makes {a}, one more dot in each makes {b}, so {ans}.",
+   "watch": [
+    {
+     "see": "Tells how many each change adds, before drawing.",
+     "means": "Your child may see what the two numbers do.",
+     "next": "{nx}"
+    },
+    {
+     "see": "Says both add just one.",
+     "means": "Your child may think of one dot, not of one in every circle, or of a circle as one.",
+     "next": "Draw both changes in another color and count the new dots."
+    },
+    {
+     "see": "Guesses, then finds out by counting.",
+     "means": "That is what trying is for.",
+     "next": "Ask, \"Why did it come out that way?\""
+    },
+    {
+     "see": "Makes the new circle a different size.",
+     "means": "Your child may forget that the groups stay equal.",
+     "next": "Ask, \"Is it still equal groups?\""
+    }
+   ],
+   "values": {
+    "ask: with which numbers would it be the other way round?": "Ask, \"With which numbers would it be the other way round?\"",
+    "ask: change one number so that one more circle makes more": "Ask, \"Can you change one number so that one more circle makes more?\""
+   }
+  },
+  "what-went-wrong-here": {
+   "title": "What went wrong here?",
+   "materials": "Paper and a pencil.",
+   "setup": "You play someone who is mixed up.",
+   "say": "Say, \"There are {g} bags with {n} apples in each, so there are {s} apples.\" Ask, \"Am I right? Show me with a drawing.\" Then ask, \"What story would {g} + {n} really fit?\" Answer: there are {t}, since {sum}. {g} + {n} fits one bag of {g} and one bag of {n}, or any two groups like that.",
+   "watch": [
+    {
+     "see": "Draws {g} bags with {n} in each and explains.",
+     "means": "Your child may see why adding the two numbers does not work.",
+     "next": "Ask, \"What does the {g} count? What does the {n} count?\""
+    },
+    {
+     "see": "Says it is wrong and gives {t}, with no reason.",
+     "means": "The total is clear, the reason not yet.",
+     "next": "Ask, \"Where are my {s} apples in your drawing?\""
+    },
+    {
+     "see": "Agrees with {s}.",
+     "means": "Your child may add any two numbers in a story.",
+     "next": "Act it out. Fill one bag, then the next."
+    },
+    {
+     "see": "Finds no story for {g} + {n}.",
+     "means": "Making a story is harder than checking one.",
+     "next": "Start it: \"One bag has {g} apples …\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "same": "Does every group have the same number? Tap one. Then tap the check mark.",
+  "same.yes": "Every group has the same number in it.",
+  "same.no": "At least one group has a different number."
+ }
+}

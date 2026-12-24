@@ -19,62 +19,77 @@ status: validated
 # Compound Nouns and Noun Compounds
 
 ## Core Idea
-Compound nouns are formed from two or more words that together create a single noun with a specific meaning. They can be written as one word ("basketball"), hyphenated ("mother-in-law"), or two words ("high school"). The meaning of a compound often differs from simply combining the individual word meanings: "blackboard" doesn't necessarily have to be black.
+A compound noun is the name of one kind of thing, made from two or more words: raincoat, bus stop, mother-in-law. Mostly the last word tells what it is, so a houseboat is a boat and a raincoat is a coat. The first word tells which kind: a house to live in, or a coat for rain. Some names mislead: a jellyfish is not a fish. A compound may be written together, apart or with a hyphen. To know which, look it up.
 
 ## How It's Best Learned
-Notice that compounds often represent a single concept that would be harder to express with a single, simple word. Learn conventions for whether to write them as one word, hyphenated, or separate by consulting dictionaries.
+Take raincoat. What is it? A coat. Which kind? One for rain.
+
+Turn a pair around: houseboat and boathouse, horse race and racehorse. Say what each one is.
+
+Collect names that mislead: jellyfish, starfish, seahorse, hedgehog, pineapple, butterfly, dragonfly, guinea pig, sea lion, hot dog, buttercup and cupboard. Find out what each really is.
+
+Say greenhouse and green house aloud, and draw both. Some people say both nearly alike, and that is no mistake.
+
+Guess how a compound is written, then look it up. Last, make a name for something nobody has built.
+
+If you are stuck on what a compound means, begin with the last word. Then use the rest of the sentence, and look it up.
 
 ## Common Misconceptions
-- Assuming the meaning is always predictable from the individual words (many compounds have meanings distinct from their parts).
-- Not recognizing stress patterns that distinguish compounds from adjective + noun phrases (a BLACKboard vs. a black BOARD).
+- You read it from the front. A boathouse is not a boat, so begin with the last word.
+- You always trust the parts. A sea lion is not a lion, so check what the thing really is.
+- You never trust the parts. Most names do tell you something: a teapot is a pot for tea.
+- You look for a rule for writing them. None always works, so use a dictionary.
+- You put the -s at the end of all of them. Write two raincoats, but two mothers-in-law.
 
 ## Questions
 
 ```yaml
-- question: "Someone hears 'a HOTdog' (the food) and 'a hot DOG' (a warm dog) and wonders why the stress is in different places. Which explanation is correct?"
+- question: "What is the difference between a greenhouse and a green house?"
   type: multiple-choice
   options:
-    - "American English stresses the first word; British English stresses the second"
-    - "In compound nouns, primary stress falls on the first element (HOTdog); in adjective-noun phrases, stress falls on the noun (hot DOG) — the stress difference signals a difference in grammatical category and meaning"
-    - "Stress placement is random and varies by speaker"
-    - "The stress difference is cosmetic — both expressions mean the same thing"
+    - "none, they are two ways to write one thing"
+    - "the first is for plants, the second is painted green"
+    - "the first is new, and the second is an older building"
+    - "the first is British, and the second is American"
   answer: 1
-  explanation: "Stress is a reliable diagnostic: compound nouns receive primary stress on the first element (HOTdog, BLACKbird, WINDmill), while adjective-noun phrases stress the noun or both elements (hot DOG, black BIRD, wind MILL). The stress difference reflects a deeper difference: the compound is a single lexical item naming one thing; the adjective-noun phrase is a description. They can have the same words in the same order and still mean entirely different things."
+  explanation: "A greenhouse is a name for one kind of building. In a green house, green only describes the house. Many people also say them differently: GREENhouse, green HOUSE."
 
-- question: "A student encounters the compound noun 'deadline' and reasons: 'dead' means inactive and 'line' means a mark — so a deadline must be an inactive line. What is wrong with this approach?"
+- question: "You read a new word: boathouse. What is a good first guess?"
   type: multiple-choice
   options:
-    - "Nothing — this is exactly the right way to decode compound nouns"
-    - "Compound nouns are often semantically opaque; their current meaning is not reliably derivable from the parts. 'Deadline' should be treated as a new word to learn, not a phrase to parse"
-    - "The student should look at context clues rather than word parts"
-    - "Compound noun meanings are always logical, but the student looked up the wrong definition of 'dead'"
-  answer: 1
-  explanation: "Compound nouns are frequently semantically opaque — the meaning has shifted, narrowed, or specialized beyond what the parts suggest. 'Deadline' originally referred to a literal line that, if crossed, meant death; its current meaning (a time limit) is not derivable from 'dead' + 'line.' Similarly, 'blackboard' no longer requires blackness. Treating a compound as a phrase to parse will regularly mislead you."
+    - "a boat that is as big as a house"
+    - "a boat that has a house painted on it"
+    - "a building that has to do with boats"
+    - "a house that can float like a boat"
+  answer: 2
+  explanation: "Begin with the last word: it is a house, a building. Boat tells which kind. Then see whether the sentence fits."
 
-- question: "The meaning of a compound noun can always be determined by combining the definitions of its individual parts."
+- question: "A jellyfish is a kind of fish, because the last word of the name is fish."
   type: true-false
   answer: false
-  explanation: "Many compound nouns are semantically opaque — their meaning has specialized or drifted beyond what the parts suggest. 'Blackboard' doesn't have to be black; 'laptop' makes sense only once you know the convention; 'deadline' has nothing to do with death in modern usage. The parts may offer clues, but they are not definitions. Treat each compound as a new vocabulary item."
+  explanation: "The last word is a good clue, and here it misleads. A jellyfish has no bones, gills or fins."
 
-- question: "Stress placement can help identify whether a two-word expression is a compound noun or an adjective-noun phrase, even when the same words are used in both."
+- question: "A chocolate milk and a milk chocolate are two different things."
   type: true-false
   answer: true
-  explanation: "Yes — the stress test is a practical tool. Compare 'a GREENhouse' (compound noun: a building for plants, stress on GREEN) with 'a green HOUSE' (adjective-noun phrase: a house that is green, stress on HOUSE). The same two words, in the same order, carry different grammatical status and different meanings — and the stress difference reveals which is which."
+  explanation: "The last word tells what it is: milk to drink, chocolate to eat."
 
-- question: "Why should you treat an unfamiliar compound noun as a new word to learn, rather than figuring out its meaning from its parts?"
+- question: "How can you work out what a new compound noun means? When does that go wrong?"
   type: short-answer
-  answer: "Compound nouns are often semantically opaque — their meaning has shifted or specialized beyond what the individual words suggest. The parts are clues at best, not definitions. Because a compound is treated as a single lexical item with its own established meaning, the reliable strategy is to look it up or learn it from context, not to parse it as a phrase."
-  explanation: "This is the key conceptual feature of compound nouns: once two words fuse into a compound, the compound takes on a life of its own semantically. Its meaning can drift, narrow, or become entirely idiomatic. Understanding this saves learners from the frustration of confidently deducing a wrong meaning from transparent-seeming parts."
+  answer: "Begin with the last word: that is mostly what it is. The word before it tells which kind. It goes wrong with names such as hedgehog or pineapple."
+  explanation: "A hedgehog is not a hog. So check the guess against the sentence, and look the word up when it does not fit."
 ```
 
 ## Explainer
 
-You already know that nouns name people, places, things, and ideas, and that noun phrases can be built up with adjectives and other modifiers. Compound nouns take a different route: instead of modifying a noun, English simply fuses two or more words together to name a single, unified concept. The result is a new lexical item — not a description, but a name. "Toothbrush" doesn't mean "a brush that is tooth"; it means one specific thing. That semantic unity is what distinguishes a compound noun from a noun phrase.
+Put tooth and brush together, and you get a new name: toothbrush. English makes many names this way. Each one names one kind of thing.
 
-One of the most useful signals that a two-word expression has become a compound is **stress**. Compare the stress in "a HOT dog" (an adjective-noun phrase meaning a warm dog) versus "a HOTdog" (the compound noun meaning the food). In English, compound nouns typically receive primary stress on the first element, while adjective-noun phrases stress both elements or stress the noun. This stress test can help you identify which category a word belongs to when the writing form isn't clear.
+Here is the trick: read it from the back. A toothbrush is a brush. Which kind? One for teeth. Turn the words around and the meaning changes. A houseboat is a boat to live in, but a boathouse is a house for boats. Chocolate milk is a drink, but milk chocolate is candy.
 
-**Written form** varies across three conventions: closed (one word: "bedroom"), hyphenated ("mother-in-law"), or open (two words: "high school"). These conventions are not fixed by rule — they are usage-based conventions that stabilize over time and vary between dialects. When in doubt, a current dictionary is the authoritative source, because the same compound might be written differently in British and American English, or might be in transition between forms as it becomes more established.
+So the parts are good clues, most of the time. Some names fool you. A jellyfish has no bones or gills, and it is not a fish. A hedgehog is not a hog. A butterfly has four wings and is not a fly. A cupboard is no board. In mother-in-law, the main word comes first. When your clue does not fit the sentence, look the word up.
 
-The most important conceptual feature of compound nouns is **semantic opacity** — the meaning of the compound is often not fully predictable from the sum of its parts. A "blackboard" was historically black, but the compound no longer requires it. A "deadline" was originally a literal line that, if crossed, meant death. A "laptop" has a transparent meaning today but only because we've learned the convention. When you encounter an unfamiliar compound, treat it as a new word to learn, not a phrase to parse — the individual words are clues at best, not definitions.
+There are three ways to write these names: together (bedroom), apart (bus stop) or with hyphens (mother-in-law). You will notice some habits, but no rule is safe. Even two dictionaries may differ.
 
-The productivity of compound formation is one of English's key **lexical creativity** mechanisms. When new technologies, concepts, or objects emerge, English frequently names them with compounds: "smartphone," "cloud storage," "inbox." Understanding how compounds work lets you decode new ones and coin them yourself with confidence, knowing that what makes a compound a compound is its treatment as a single unit — phonologically, semantically, and eventually orthographically.
+Now listen. A GREENhouse is for plants. A green HOUSE is painted green. Many names have the weight on the first part, but not all of them do. You can often test with very. A very green house sounds fine. A very greenhouse does not. The test helps with words such as green, dark or black, not with all.
+
+New things need names, like smartphone and skateboard. You can make one yourself.

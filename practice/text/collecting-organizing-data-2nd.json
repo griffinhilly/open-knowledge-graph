@@ -1,0 +1,167 @@
+{
+ "title": "Collecting and organizing data",
+ "intro": "Your child is learning to ask a clear question, count the answers and put them into a list, a tally chart or a table. A tally chart is a row of marks for each kind of answer.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be taking the numbers and adding them.",
+   "next": "Ask, \"What happens here?\" Act it out or draw it."
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong key.",
+   "next": "Count again, with a finger on each."
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be slipping a row up or down on the way across.",
+   "next": "Put a finger under the row and go across."
+  },
+  "bundle-as-one": {
+   "means": "Your child may not see the five marks in a bundle.",
+   "next": "Touch the four and the one across."
+  },
+  "skips-the-crossing-line": {
+   "means": "Your child may not see the line across as a mark.",
+   "next": "Touch the four and then the one across, to make five."
+  },
+  "reads-one-row": {
+   "means": "Your child may stop after reading one row.",
+   "next": "Read the other row too, then compare."
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be skipping a row.",
+   "next": "Tick each row when it is added."
+  },
+  "swaps-two-rows": {
+   "means": "The total fits, so the table looks right.",
+   "next": "Cross off each word in the list while you count its kind."
+  },
+  "misses-one": {
+   "means": "Your child may have counted, but not checked the total.",
+   "next": "Count the answers in the list and ask, \"Does the table have as many?\""
+  }
+ },
+ "tasks": {
+  "four-rows-of-marks": {
+   "title": "Read the marks",
+   "about": "This checks whether your child can read a tally chart with four rows, compare rows and find the total."
+  },
+  "from-list-to-table": {
+   "title": "List to table",
+   "about": "This checks whether your child can find the table that belongs to a list."
+  },
+  "list-against-marks": {
+   "title": "A list against marks",
+   "materials": "You need two sheets of paper, two pencils and, if you like, a clock with seconds.",
+   "setup": "Say, \"Twenty people were asked: {q}\" You read out: {l}. Say about one word every two seconds. You write the words as a list. Your child makes a mark in the right row for each word, the fifth one across.",
+   "say": "When all is read, ask, \"Which got the most? How many each?\" You search in your list and your child looks at the marks. Who is ready first? Then swap: your child writes the list, you make the marks. Ask, \"What can you see in the marks that you cannot see in the list? Do the numbers add up to 20?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Reads the bundles by fives and is ready first.",
+     "means": "Your child may see why people sort answers as they come.",
+     "next": "Ask, \"When would a list still be better?\""
+    },
+    {
+     "see": "Makes all the marks at the end, from memory.",
+     "means": "Your child may see the rows as a drawing, not as a tool.",
+     "next": "Read more slowly: one word, one mark."
+    },
+    {
+     "see": "The numbers do not add up to 20.",
+     "means": "One word was missed or marked twice. It happens to everybody.",
+     "next": "Ask, \"How could we find out where?\" Read it again and check."
+    },
+    {
+     "see": "Draws five marks side by side.",
+     "means": "The number is right, but slower to read.",
+     "next": "Ask, \"How could I see at once that this is five?\""
+    }
+   ]
+  },
+  "what-got-lost": {
+   "title": "What got lost?",
+   "materials": "You need two pieces of paper.",
+   "setup": "Write the list on one piece and this table on the other: {t}. The list is: {l}. Show the table only. The list lies face down.",
+   "say": "Ask, \"{y}\" Then ask, \"{x}\" Your child sees that the table cannot tell. Ask, \"Could you make the list again from the table?\" Turn the list over and ask, \"What does the table show better? What did it drop?\" Answer: the table tells how many. Who, when and where are only in the list.",
+   "watch": [
+    {
+     "see": "Says that the table tells how many, not who or when.",
+     "means": "Your child may see that sorting keeps one thing and drops another.",
+     "next": "Ask, \"Which would you keep if you could keep only one? For what?\""
+    },
+    {
+     "see": "Makes up an answer to the second question.",
+     "means": "Your child may think that a table must know.",
+     "next": "Ask, \"Which part of the table says so?\""
+    },
+    {
+     "see": "Says the table is worse, because something is missing.",
+     "means": "Your child is right that something is missing.",
+     "next": "Ask, \"With 200 answers, which one would you rather read?\""
+    },
+    {
+     "see": "Tries to work the list out from the table.",
+     "means": "This is a good try. Many lists have the same table.",
+     "next": "Ask, \"Could the days or names stand in another order and still give this table?\""
+    }
+   ],
+   "values": {
+    "what was the weather on Thursday?": "What was the weather on Thursday?",
+    "how many sunny days were there?": "How many sunny days were there?",
+    "what does Mia want?": "What does Mia want?",
+    "which food should there be most of?": "Which food should there be most of?",
+    "on which page is the bird?": "On which page is the bird?",
+    "which animal is in the book most often?": "Which animal is in the book most often?"
+   }
+  },
+  "open-or-with-choices": {
+   "title": "Open or with choices",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write two headings: \"{o}\" and \"{c}\" Think of five or more people you know, at home, next door or by phone with a grown-up. Soft toys can answer too.",
+   "say": "Your child asks everybody the first question, then the second, and writes or marks each answer. Ask, \"Which answers could you put into a table quickly? Why? What did the first question find out that the second did not?\" Then your child makes a question with choices about something else.",
+   "watch": [
+    {
+     "see": "The first question brings many different answers, the second only a few.",
+     "means": "Your child may see why surveys give choices.",
+     "next": "Ask, \"What if somebody likes none of the choices?\""
+    },
+    {
+     "see": "Likes the first question better, because the answers are more fun.",
+     "means": "That is a good reason. It depends on what you want to know.",
+     "next": "Ask, \"How would you tell a friend the result in one sentence?\""
+    },
+    {
+     "see": "Asks somebody twice, or forgets their own answer.",
+     "means": "This is easy to do with a small group.",
+     "next": "Ask, \"How many people? How many marks?\""
+    },
+    {
+     "see": "Shows people the answer most liked, so that they join in.",
+     "means": "Then the answers are no longer their own.",
+     "next": "Ask each one before they hear the others."
+    }
+   ],
+   "safety": "Ask only people you know. Do not write the names of others on something you share."
+  }
+ },
+ "lines": {
+  "list.l1": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l2": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l3": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l4": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l5": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l6": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l7": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l8": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l9": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l10": "Which table goes with this list? Tap one. Then tap the check mark.",
+  "list.l1.why": "There are 8 answers, so the table must have 8 too. Then count one kind after another.",
+  "list.l2.why": "There are 7 answers, so the table must have 7 too. Then count one kind after another.",
+  "list.l3.why": "There are 9 answers, so the table must have 9 too. Then count one kind after another.",
+  "list.l4.why": "There are 8 answers, so the table must have 8 too. Then count one kind after another.",
+  "list.l5.why": "There are 9 answers, so the table must have 9 too. Then count one kind after another.",
+  "list.l6.why": "There are 7 answers, so the table must have 7 too. Then count one kind after another.",
+  "list.l7.why": "There are 8 answers, so the table must have 8 too. Then count one kind after another.",
+  "list.l8.why": "There are 8 answers, so the table must have 8 too. Then count one kind after another.",
+  "list.l9.why": "There are 9 answers, so the table must have 9 too. Then count one kind after another.",
+  "list.l10.why": "There are 7 answers, so the table must have 7 too. Then count one kind after another."
+ }
+}

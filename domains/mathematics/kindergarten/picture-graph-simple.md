@@ -26,10 +26,23 @@ status: validated
 Children create and read simple picture graphs where each picture or symbol represents one object. Picture graphs are the first way children represent and interpret data.
 
 ## How It's Best Learned
-Ask a simple question ("What's your favorite fruit?") and have children place a sticker or draw to show their choice, creating a graph. Count and compare columns.
+1. On big paper, draw two columns of boxes from one bottom line. Put spoons in one, rolled socks in the other, one per box.
+2. Ask how many, which has most, and how your child can see it.
+3. Ask family, or soft toys your child speaks for, a question with two answers: apples or bananas?
+4. Each gets one same-size picture in their answer's column. Count pictures and people.
+5. How many more? Match pictures and count the leftovers.
+6. Ask something the graph cannot tell, such as who chose bananas. There are no names on it.
+
+Nobody has the right favorite. If stuck, use three or fewer per column, touch a picture and ask whose answer it is.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use socks, spoons or large blocks, not buttons, beads, coins or small counters. Paper pieces are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-Placing pictures randomly rather than in organized columns. Double-counting when reading the graph. Misunderstanding that each picture = one response.
+- Puts pictures anywhere or leaves gaps. Draw a box for each picture and start at the line.
+- Says the longer column has more when its pictures are only spread out or bigger. Count both, then line them up.
+- Gives a second picture to someone who likes it a lot. Count the people, then count the pictures.
+- Counts one picture twice. Touch each picture from the bottom up.
+- Says the bigger number when you ask how many more. Match pictures side by side and count the ones left over.
 
 ## Questions
 
@@ -50,16 +63,16 @@ Placing pictures randomly rather than in organized columns. Double-counting when
     - "Yes — she should be able to show how strongly she feels about her choice"
     - "No — each person gets exactly one picture, so a second sticker breaks the one-to-one rule"
     - "Yes — adding more pictures makes the graph more accurate"
-    - "No — she should erase the first sticker and start over"
+    - "Yes — as long as both stickers go in the same column"
   answer: 1
   explanation: "Each person gets exactly one picture — this is the one-to-one correspondence that makes the graph valid. If a student places two stickers, the graph shows 2 votes for that student instead of 1, which makes the count wrong. The graph only works because each picture stands for exactly one response. Adding a second sticker breaks the rule and makes the data inaccurate."
 
 - question: "If pictures in a graph are scattered randomly instead of organized in columns, the graph still works just as well — you just have to count more carefully."
   type: true-false
   answer: false
-  explanation: "Organization is what makes a picture graph work. When pictures are lined up in columns, you can count each column reliably and compare column heights at a glance. Scattered pictures are easy to miss, hard to count accurately, and impossible to compare visually. The whole point of a picture graph is to make data easy to read — randomness defeats that purpose."
+  explanation: "Organization is what makes a picture graph work. When pictures are lined up in columns, you can count each column reliably and compare column heights at a glance. Scattered pictures are easy to miss, easy to count twice, and hard to compare by looking. Lining them up is what makes the graph easy to read."
 
-- question: "Each picture in a picture graph stands for exactly one person's response."
+- question: "In a simple picture graph where each child answers once, each picture stands for one child's answer."
   type: true-false
   answer: true
   explanation: "This one-to-one rule is the foundation of a picture graph. Every respondent contributes exactly one picture placed in the correct category column. This is the same one-to-one correspondence from counting applied to data display: one person, one picture, one category. When this rule holds, counting the pictures in a column tells you exactly how many people made that choice."
@@ -76,4 +89,4 @@ You have already learned about **one-to-one correspondence** — matching each o
 
 Imagine the class is asked "What is your favorite fruit: apples, bananas, or grapes?" As each child answers, they place one sticker in the column for their fruit. When everyone is done, you can see all the answers at once — the pictures are lined up in neat columns so you can count them easily. Counting the pictures in a column tells you how many children chose that fruit. This is using counting, which you already know how to do, to answer a new kind of question: "Which fruit did most children like best?"
 
-What makes a picture graph work is the organization. If pictures were scattered randomly, you couldn't count them reliably. By lining them up in columns, each column tells one clear story. You can compare columns just by looking — a taller column means more people chose that option. Later you will learn about other kinds of graphs with numbers and labels, but a picture graph is the simplest and most direct: one picture, one person, one answer.
+What makes a picture graph work is the organization. If pictures were scattered randomly, you couldn't count them reliably. By lining them up in columns, each column tells one clear story. When the pictures are the same size and start at the same line, with no gaps, a taller column means that more people chose it. If not, count them. Later you will learn about other kinds of graphs with numbers and labels, but a picture graph is the simplest and most direct: one picture, one person, one answer.

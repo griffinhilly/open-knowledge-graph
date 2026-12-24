@@ -1,0 +1,318 @@
+{
+ "topic": "making-10-addition-strategy",
+ "understand": {
+  "fill": "one number can be filled up to ten with a piece of the other",
+  "left": "only what is left over is added to ten",
+  "same": "moving things from one group to the other does not change the total",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "fill": {
+   "claim": "produce",
+   "does": "moves just enough to fill the ten, tells ten and the rest"
+  },
+  "body": {
+   "claim": "transfer",
+   "does": "tells how many fingers have to come over"
+  },
+  "past": {
+   "claim": "explain",
+   "does": "tells before adding whether two numbers go past ten"
+  }
+ },
+ "errors": {
+  "counts-the-full-ones": {
+   "looks": "picks how many boxes are full when asked how many are missing",
+   "suggests": "may count what is there and not what is still to come",
+   "next": "point to the empty boxes only: these are waiting; how many?"
+  },
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have lost one count, or counted the starting number again",
+   "next": "lay it out on a ten frame with blocks and touch each one once"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "put out both piles, move a finger round all of them: how many in all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fill-the-ten",
+   "can": "fill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 5,
+      "g": 2,
+      "r": 3,
+      "t": 13
+     },
+     {
+      "a": 9,
+      "b": 4,
+      "g": 1,
+      "r": 3,
+      "t": 13
+     },
+     {
+      "a": 8,
+      "b": 6,
+      "g": 2,
+      "r": 4,
+      "t": 14
+     },
+     {
+      "a": 9,
+      "b": 6,
+      "g": 1,
+      "r": 5,
+      "t": 15
+     },
+     {
+      "a": 7,
+      "b": 5,
+      "g": 3,
+      "r": 2,
+      "t": 12
+     }
+    ]
+   },
+   "materials": "{t} large blocks, all alike | paper with two rows of five boxes, each box big enough for a block",
+   "setup": "{a} blocks in the boxes, one in each | {b} blocks beside the paper | child counts both groups",
+   "ask": "say: {a} are in the boxes, {b} are outside | ask: how many altogether? find out in any way you like | then: how did you work it out? | if child has not filled the boxes, ask now: what happens if we fill the empty boxes first? | answer: {t}; {g} go in, the boxes hold 10, {r} stay outside",
+   "watch": [
+    {
+     "see": "fills the boxes, then says ten and {r}, that is {t}",
+     "means": "may use the full ten as a stopping place",
+     "next": "next time ask before any block is moved: how many will stay outside?"
+    },
+    {
+     "see": "counts everything from one, gets {t}",
+     "means": "right | a sure way with more counting",
+     "next": "fill the boxes together; ask: is there a part that you do not have to count again?"
+    },
+    {
+     "see": "fills the boxes, then says {r}",
+     "means": "may tell only what is outside",
+     "next": "sweep a hand over the boxes and the ones outside: all of these"
+    },
+    {
+     "see": "fills the boxes, then says ten and {b}",
+     "means": "may add the whole second group again",
+     "next": "ask: are all {b} still outside? look"
+    },
+    {
+     "see": "knows ten and {r}, but not the name of the number",
+     "means": "the idea may be there and the number name not yet",
+     "next": "count on from ten together: touch each one outside"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "lend-me-some-fingers",
+   "can": "body",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 5,
+      "g": 2,
+      "r": 3,
+      "t": 13
+     },
+     {
+      "a": 9,
+      "b": 5,
+      "g": 1,
+      "r": 4,
+      "t": 14
+     },
+     {
+      "a": 8,
+      "b": 3,
+      "g": 2,
+      "r": 1,
+      "t": 11
+     },
+     {
+      "a": 7,
+      "b": 4,
+      "g": 3,
+      "r": 1,
+      "t": 11
+     },
+     {
+      "a": 9,
+      "b": 7,
+      "g": 1,
+      "r": 6,
+      "t": 16
+     },
+     {
+      "a": 8,
+      "b": 7,
+      "g": 2,
+      "r": 5,
+      "t": 15
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sit facing each other | you hold up {a} fingers, child holds up {b}",
+   "ask": "say: I want all ten of mine up. For every finger I put up, you fold one down | ask before anyone moves: how many do I need from you? how many will you have left? | do it | then: how many are up altogether? how do you know? | answer: you need {g}, child keeps {r}, altogether {t}",
+   "watch": [
+    {
+     "see": "says {g} and {r} before anyone moves",
+     "means": "may see both parts of the smaller job at once",
+     "next": "change places: child has the {a} fingers"
+    },
+    {
+     "see": "can say how many you need, not how many are left",
+     "means": "may hold one part in mind at a time",
+     "next": "fold them down one by one, then look at child's own hands"
+    },
+    {
+     "see": "looks at your folded fingers and counts them",
+     "means": "a good way to see what is missing",
+     "next": "another time hold the folded ones out of sight"
+    },
+    {
+     "see": "counts every finger that is up, gets {t}",
+     "means": "right | a sure way with more counting",
+     "next": "ask: how many are up on my two hands? do we have to count those again?"
+    },
+    {
+     "see": "fingers will not stay up or down",
+     "means": "single fingers are hard to move",
+     "next": "press them on the table, or use blocks"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "does-it-go-past-ten",
+   "can": "past",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "6 and 3",
+      "y": "8 and 5",
+      "z": "1 and 9",
+      "ans": "6 and 3 stops before ten, 1 and 9 lands on ten, 8 and 5 goes past",
+      "why": "8 needs only 2, and 5 is more than 2"
+     },
+     {
+      "x": "7 and 5",
+      "y": "8 and 2",
+      "z": "5 and 4",
+      "ans": "5 and 4 stops before ten, 8 and 2 lands on ten, 7 and 5 goes past",
+      "why": "7 needs only 3, and 5 is more than 3"
+     },
+     {
+      "x": "2 and 8",
+      "y": "7 and 2",
+      "z": "7 and 6",
+      "ans": "7 and 2 stops before ten, 2 and 8 lands on ten, 7 and 6 goes past",
+      "why": "7 needs only 3, and 6 is more than 3"
+     },
+     {
+      "x": "8 and 4",
+      "y": "5 and 3",
+      "z": "9 and 1",
+      "ans": "5 and 3 stops before ten, 9 and 1 lands on ten, 8 and 4 goes past",
+      "why": "8 needs only 2, and 4 is more than 2"
+     }
+    ]
+   },
+   "materials": "three slips of paper | pencil",
+   "setup": "write one pair of numbers on each slip and read them out: {x}; {y}; {z}",
+   "ask": "say: put each pair together in your head | ask: which one stops before ten, which lands right on ten, which goes past ten? | then: how can you tell without finding the whole answer? | check with fingers or blocks | answer: {ans}; {why}",
+   "watch": [
+    {
+     "see": "asks what is missing to ten, compares",
+     "means": "may use the partners of ten",
+     "next": "child makes up three pairs for you"
+    },
+    {
+     "see": "works out all three sums first",
+     "means": "right | a longer road to the same place",
+     "next": "ask: which one could you have told without adding?"
+    },
+    {
+     "see": "finds the last one because it is the only one left",
+     "means": "cannot tell from this whether child knows it",
+     "next": "ask how child knows that one too"
+    },
+    {
+     "see": "calls the pair with the biggest number the one past ten",
+     "means": "may look at one number only",
+     "next": "put it on the ten frame: does it fill up? is any left over?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil: sitting down, not for a child who mouths things"
+  },
+  {
+   "id": "how-many-to-fill-ten",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tenFrame",
+   "params": {
+    "asks": [
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "sums-past-ten",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "cross"
+    ],
+    "max": 20
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "breaking up either number, writing it as ten and some more, mending a slip": "making-ten-strategy-1st; the two pages teach one strategy and should be one",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask",
+  "partners of ten by heart": "number-bonds-to-10"
+ }
+}

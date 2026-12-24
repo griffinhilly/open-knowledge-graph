@@ -1,0 +1,494 @@
+{
+ "topic": "two-digit-addition-no-regrouping",
+ "understand": {
+  "kinds": "strips go with strips, squares with squares; two easy sums make the big one",
+  "line": "when written one under the other, ones stand under ones",
+  "swap": "the ones of the two numbers can change places and the total stays the same",
+  "when": "if the ones make ten or more, there is a new ten to look after"
+ },
+ "can": {
+  "join": {
+   "claim": "produce",
+   "does": "tells the total from tens and ones before counting"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "finds a number written in the wrong place and tells what it does to the total"
+  },
+  "foresee": {
+   "claim": "recognize",
+   "does": "tells from the ones whether a new ten will be made"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "tells why two sums with swapped ones have the same total"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "adds two numbers from a story in the head or on paper"
+  },
+  "screen": {
+   "claim": "recognize",
+   "does": "finds the total of two amounts shown in rods of ten and single blocks"
+  }
+ },
+ "errors": {
+  "one-ten-off": {
+   "looks": "picks a number ten too big or ten too small",
+   "suggests": "may have slipped while counting the rods",
+   "next": "count the rods again by tens, touching each one"
+  },
+  "loses-the-ones": {
+   "looks": "picks the tens only",
+   "suggests": "may have stopped after the rods",
+   "next": "ask what the single blocks still add"
+  },
+  "adds-all-the-digits": {
+   "looks": "picks the sum of all the digits",
+   "suggests": "may count rods and single blocks alike as ones",
+   "next": "lay ten single blocks beside a rod, and count the rods by tens"
+  },
+  "swaps-the-digits": {
+   "looks": "picks the right digits in the wrong places",
+   "suggests": "may not yet be sure which place is for the tens",
+   "next": "build the picked number too, and compare"
+  }
+ },
+ "tasks": [
+  {
+   "id": "your-pile-and-mine",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 21,
+      "b": 14,
+      "pa": "2 strips and 1 square",
+      "pb": "1 strip and 4 squares",
+      "t": 3,
+      "o": 5,
+      "s": 35,
+      "c": 8,
+      "r": 53
+     },
+     {
+      "a": 32,
+      "b": 25,
+      "pa": "3 strips and 2 squares",
+      "pb": "2 strips and 5 squares",
+      "t": 5,
+      "o": 7,
+      "s": 57,
+      "c": 12,
+      "r": 75
+     },
+     {
+      "a": 13,
+      "b": 24,
+      "pa": "1 strip and 3 squares",
+      "pb": "2 strips and 4 squares",
+      "t": 3,
+      "o": 7,
+      "s": 37,
+      "c": 10,
+      "r": 73
+     },
+     {
+      "a": 42,
+      "b": 16,
+      "pa": "4 strips and 2 squares",
+      "pb": "1 strip and 6 squares",
+      "t": 5,
+      "o": 8,
+      "s": 58,
+      "c": 13,
+      "r": 85
+     },
+     {
+      "a": 31,
+      "b": 27,
+      "pa": "3 strips and 1 square",
+      "pb": "2 strips and 7 squares",
+      "t": 5,
+      "o": 8,
+      "s": 58,
+      "c": 13,
+      "r": 85
+     }
+    ]
+   },
+   "materials": "paper strips, each ten squares long, squares marked | single paper squares of the same size | for {a}: {pa} | for {b}: {pb}",
+   "setup": "child builds {a} | adult builds {b} | the two piles stay apart",
+   "ask": "ask: if we put them together, how many strips will there be? how many squares? so which number is it? | child says it first, then push the piles together and check | answer: {t} strips, {o} squares: {s}",
+   "watch": [
+    {
+     "see": "tells strips and squares, says {s}",
+     "means": "may add tens to tens and ones to ones",
+     "next": "do the next one with the piles behind a book"
+    },
+    {
+     "see": "says {c}",
+     "means": "may count every piece as one",
+     "next": "ask: how many squares are on one strip?"
+    },
+    {
+     "see": "says {r}",
+     "means": "may tell the squares as tens",
+     "next": "ask: which are the tens, the strips or the squares? say those first"
+    },
+    {
+     "see": "counts all from one, or counts on",
+     "means": "right, and slow",
+     "next": "ask: could you count the strips by tens first?"
+    }
+   ],
+   "safety": "paper squares: choking risk under 3 or if child mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "it-slipped-over",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a soft toy",
+      "a sock puppet"
+     ]
+    },
+    "rows": [
+     {
+      "a": 32,
+      "b": 5,
+      "t": 3,
+      "o": 2,
+      "x": 82,
+      "s": 37
+     },
+     {
+      "a": 14,
+      "b": 3,
+      "t": 1,
+      "o": 4,
+      "x": 44,
+      "s": 17
+     },
+     {
+      "a": 23,
+      "b": 4,
+      "t": 2,
+      "o": 3,
+      "x": 63,
+      "s": 27
+     },
+     {
+      "a": 61,
+      "b": 2,
+      "t": 6,
+      "o": 1,
+      "x": 81,
+      "s": 63
+     },
+     {
+      "a": 52,
+      "b": 4,
+      "t": 5,
+      "o": 2,
+      "x": 92,
+      "s": 56
+     }
+    ]
+   },
+   "materials": "{who} | paper and pencil",
+   "setup": "adult writes {a}, and under it a {b} in the wrong place: right under the {t} | toy adds and writes {x}",
+   "ask": "toy says: {a} and {b} make {x} | ask: can that be right? what happened? | then child writes it so that it works | answer: {a} and {b} make {s}; the {b} is ones, it belongs under the {o}",
+   "watch": [
+    {
+     "see": "moves the {b} under the {o}, tells why",
+     "means": "may know what each place is for",
+     "next": "child writes one with a slip for you to find"
+    },
+    {
+     "see": "says that {x} is too much, not why",
+     "means": "may have a good feel for how big it should be",
+     "next": "draw {a} with lines and dots; what do you draw for {b}?"
+    },
+    {
+     "see": "finds nothing wrong",
+     "means": "may look at the digits, not at their places",
+     "next": "start at {a}, count on {b}: where do you land?"
+    },
+    {
+     "see": "says {s} without looking at the paper",
+     "means": "right | the head was quicker",
+     "next": "ask: so what did the toy do?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "will-there-be-a-new-ten",
+   "can": "foresee",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "34 + 52",
+      "q": "25 + 17",
+      "r": "41 + 38",
+      "yes": "25 + 17",
+      "why": "4 and 2 make 6; 5 and 7 make 12; 1 and 8 make 9"
+     },
+     {
+      "p": "13 + 24",
+      "q": "62 + 27",
+      "r": "36 + 28",
+      "yes": "36 + 28",
+      "why": "3 and 4 make 7; 2 and 7 make 9; 6 and 8 make 14"
+     },
+     {
+      "p": "47 + 15",
+      "q": "21 + 54",
+      "r": "33 + 46",
+      "yes": "47 + 15",
+      "why": "7 and 5 make 12; 1 and 4 make 5; 3 and 6 make 9"
+     },
+     {
+      "p": "45 + 31",
+      "q": "29 + 14",
+      "r": "12 + 67",
+      "yes": "29 + 14",
+      "why": "5 and 1 make 6; 9 and 4 make 13; 2 and 7 make 9"
+     }
+    ]
+   },
+   "materials": "three papers, one sum on each: {p}, {q}, {r}",
+   "setup": "sums face up | say: you do not have to work them out",
+   "ask": "say: in one of these the single ones make ten or more, so there will be a new ten. In the others there is none | ask: which one is it? where do you have to look? | answer: {yes} | the ones: {why}",
+   "watch": [
+    {
+     "see": "looks only at the ones, finds {yes}",
+     "means": "may know what decides it",
+     "next": "child writes a sum with a new ten, and one without"
+    },
+    {
+     "see": "works out all three",
+     "means": "a sure way, more work",
+     "next": "ask: which part told you that there is a new ten?"
+    },
+    {
+     "see": "picks the sum with the biggest numbers",
+     "means": "may go by size",
+     "next": "cover the left digits: what do the ones make?"
+    },
+    {
+     "see": "points to the left digits when asked where to look",
+     "means": "may mix up the two places",
+     "next": "draw the ones as dots: can you ring ten of them?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-ones-change-places",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 23,
+      "b": 15,
+      "c": 25,
+      "d": 13,
+      "s": 38,
+      "t": 30,
+      "o": 8
+     },
+     {
+      "a": 41,
+      "b": 26,
+      "c": 46,
+      "d": 21,
+      "s": 67,
+      "t": 60,
+      "o": 7
+     },
+     {
+      "a": 34,
+      "b": 52,
+      "c": 32,
+      "d": 54,
+      "s": 86,
+      "t": 80,
+      "o": 6
+     },
+     {
+      "a": 12,
+      "b": 45,
+      "c": 15,
+      "d": 42,
+      "s": 57,
+      "t": 50,
+      "o": 7
+     },
+     {
+      "a": 62,
+      "b": 17,
+      "c": 67,
+      "d": 12,
+      "s": 79,
+      "t": 70,
+      "o": 9
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "adult writes {a} + {b} | below it {c} + {d} | no answers yet",
+   "ask": "ask before adding: which one makes more, or is it the same? why do you think so? | then work out both | ask: what is the same in the two sums? | answer: both make {s} | the tens make {t} and the ones make {o} in both; only the ones have changed places",
+   "watch": [
+    {
+     "see": "says the same, and tells that the tens and the ones are still there",
+     "means": "may see a sum as tens and ones",
+     "next": "ask: can you write one more sum with the same total?"
+    },
+    {
+     "see": "picks the one with the bigger-looking number",
+     "means": "may compare one number, not both",
+     "next": "draw both sums with lines and dots, side by side"
+    },
+    {
+     "see": "works out both, is surprised",
+     "means": "the best moment",
+     "next": "ask: what has moved? what has not?"
+    },
+    {
+     "see": "gets two different totals",
+     "means": "a slip in one of them is likely",
+     "next": "add the tens again, then the ones, in both"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-days-of-reading",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "st": "a book: 32 pages are read, then 26 more",
+      "q": "how many pages are read now?",
+      "a": 32,
+      "b": 26,
+      "s": "58 pages",
+      "t": 50,
+      "o": 8
+     },
+     {
+      "st": "a train with 41 people on it, and 35 get on; nobody gets off",
+      "q": "how many people are on it now?",
+      "a": 41,
+      "b": 35,
+      "s": "76 people",
+      "t": 70,
+      "o": 6
+     },
+     {
+      "st": "a walk: 54 steps to the corner, then 23 steps to the door",
+      "q": "how many steps is that?",
+      "a": 54,
+      "b": 23,
+      "s": "77 steps",
+      "t": 70,
+      "o": 7
+     },
+     {
+      "st": "a garden: 25 bulbs in one bed, 63 in the other",
+      "q": "how many bulbs are there?",
+      "a": 25,
+      "b": 63,
+      "s": "88 bulbs",
+      "t": 80,
+      "o": 8
+     }
+    ]
+   },
+   "materials": "none | paper and pencil within reach",
+   "setup": "tell it slowly: {st}",
+   "ask": "ask: {q} | child may do it in the head, draw or write | then: how did you do it? | answer: {s} | one way: tens {t}, ones {o}",
+   "watch": [
+    {
+     "see": "tells {s} and how",
+     "means": "may choose a way that fits",
+     "next": "child tells a story with two numbers for you"
+    },
+    {
+     "see": "says {t}, stops",
+     "means": "may have added the tens and lost the ones",
+     "next": "ask: what about the single ones?"
+    },
+    {
+     "see": "starts at {a}, adds the tens of {b}, then its ones",
+     "means": "a very good way",
+     "next": "ask: does it work the other way round too?"
+    },
+    {
+     "see": "forgets one of the numbers",
+     "means": "that is memory, not adding",
+     "next": "write down both numbers, tell it once more"
+    },
+    {
+     "see": "does not know what to do with the numbers",
+     "means": "the story may be the hard part",
+     "next": "act it out with small numbers: 3, then 2 more"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rods-and-blocks-together",
+   "can": "screen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "blocksAdd",
+   "params": {
+    "kinds": [
+     "both"
+    ],
+    "max": 99
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "adding only tens": "adding-tens",
+  "working out sums that make a new ten": "later topic",
+  "taking away": "later topic"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "title": "Splitting two-digit numbers",
+ "intro": "Your child is learning that a number can be split at any place, not only into tens and ones, and the two parts together are still the same number. Some splits help, such as splitting a small number to fill up a ten.",
+ "errors": {},
+ "tasks": {
+  "fold-it-anywhere": {
+   "title": "Fold it anywhere",
+   "materials": "A paper strip with {n} small squares in one row and a thicker line after each ten. Also paper and a pencil.",
+   "setup": "Lay the strip flat and count the squares together once: {n}.",
+   "say": "\"Fold it wherever you like, on a line. How many squares on this side of the fold? How many on the other?\" Open it and ask, \"How many altogether now?\" Fold it again in another place and write down each split. Then ask, \"Which is the strangest one you can make?\" Any two parts that make {n} are right, for example {a}, or {b}.",
+   "watch": [
+    {
+     "see": "Makes several splits, and knows without counting that it is still {n}.",
+     "means": "Your child may see that splitting does not change the number.",
+     "next": "Ask, \"Is there a split with the same number on both sides?\" The answer is {half}."
+    },
+    {
+     "see": "Counts the whole strip again after each fold.",
+     "means": "It is a sure way. Your child may not trust the split yet.",
+     "next": "Before unfolding, ask, \"More, fewer, or still {n}?\""
+    },
+    {
+     "see": "Folds only at the thick line.",
+     "means": "Your child may think that tens are the only place to split.",
+     "next": "Fold it yourself at a silly place and ask, \"Does this work too?\""
+    },
+    {
+     "see": "Finds that the two parts do not make {n}.",
+     "means": "Small squares are easy to miss.",
+     "next": "Touch each square with a pencil and count again."
+    },
+    {
+     "see": "Folds it into many small parts.",
+     "means": "Three or more parts work too.",
+     "next": "Ask, \"Do all of them together still make {n}?\""
+    }
+   ],
+   "safety": "Thin paper strips are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach.",
+   "values": {
+    "yes: 9 and 9": "yes, 9 and 9",
+    "no: one square is always left over": "no, one square is always left over"
+   }
+  },
+  "upstairs-on-the-bus": {
+   "title": "Upstairs on the bus",
+   "materials": "Nothing is needed. Use paper to draw on if you like.",
+   "setup": "Tell a story about a bus with an upstairs and a downstairs.",
+   "say": "\"{up} people sit upstairs and {dn} sit downstairs. How many are on the bus?\" Then say, \"One person walks from downstairs to upstairs. How many upstairs now? How many downstairs? How many on the bus?\" There are {n} on the bus. After the walk there are {up2} upstairs and {dn2} downstairs, still {n}.",
+   "watch": [
+    {
+     "see": "Says {n} again at once.",
+     "means": "Your child may know that moving over changes the parts and leaves the total.",
+     "next": "Ask, \"How else could the {n} people sit? Find a funny way.\""
+    },
+    {
+     "see": "Says {dn2} downstairs, but {more} on the bus.",
+     "means": "Your child may think that moving over makes more.",
+     "next": "Ask, \"Did somebody get on? Where did that person come from?\""
+    },
+    {
+     "see": "Changes the upstairs number but not the downstairs one.",
+     "means": "One move changes two numbers, which is easy to miss. The total then comes out as {more}.",
+     "next": "Act it out with fingers or a drawing of two rows."
+    },
+    {
+     "see": "Adds the two numbers up again.",
+     "means": "It is right, and slower.",
+     "next": "Ask, \"Could you know it without adding?\""
+    },
+    {
+     "see": "Cannot find the first total.",
+     "means": "Adding is a skill of its own.",
+     "next": "Tell the total and go on with the story."
+    }
+   ]
+  },
+  "under-the-cloth": {
+   "title": "Under the cloth",
+   "materials": "Paper strips, each ten squares long with the squares marked, and single paper squares of the same size. For this one you need {all}, and a cloth.",
+   "setup": "Lay out {all}. Your child tells the number: {n}. While your child's eyes are shut, hide {hid} under the cloth.",
+   "say": "\"There are still {n} altogether. You can see {s}. How many squares are under the cloth? How do you know?\" Lift the cloth to check. The answer is {h}. If your child tells you the number of strips, ask, \"How many squares is that?\"",
+   "watch": [
+    {
+     "see": "Says {h}, and tells how.",
+     "means": "Your child may see the number as two parts.",
+     "next": "Swap: your child hides and you find out."
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may tell the total again.",
+     "next": "Point to the ones in view and say, \"These are {s}. What is missing up to {n}?\""
+    },
+    {
+     "see": "Says {sum}.",
+     "means": "Your child may add the two numbers heard.",
+     "next": "Draw {n} beside it, a line for each ten and a dot for each one, and ask, \"Is that much hidden?\""
+    },
+    {
+     "see": "Counts up from {s} to {n}.",
+     "means": "This is a good way.",
+     "next": "Ask, \"How did you keep track of how many you had counted?\""
+    },
+    {
+     "see": "Looks at the bump in the cloth.",
+     "means": "It is clever, and not a number yet.",
+     "next": "Let your child guess, then ask how to be sure."
+    }
+   ],
+   "safety": "Paper squares are a choking risk for a child under 3 or one who mouths things. Put nothing over a face with the cloth. You do the cutting. Keep scissors out of reach."
+  },
+  "the-toy-splits-numbers": {
+   "title": "The toy splits numbers",
+   "materials": "You need {who}, paper and a pencil.",
+   "setup": "The toy has split {n}. Under {n} write {p}.",
+   "say": "Make the toy say, \"I split {n} into {p}.\" Ask, \"Do these two make {n}? How can you check?\" If they do not, ask, \"How would you mend it? Is there more than one way?\" {ans}",
+   "watch": [
+    {
+     "see": "Puts the parts together to check, then decides.",
+     "means": "Your child may know that the parts have to make the whole.",
+     "next": "Have your child write one for the toy, right or wrong, and you check it."
+    },
+    {
+     "see": "Says that {n} can be split only into tens and ones.",
+     "means": "Your child may know this one way.",
+     "next": "Draw {n} with lines and dots, and draw a ring around any part of it."
+    },
+    {
+     "see": "Agrees with the toy, or says no, without checking.",
+     "means": "Your child may go by the look of the digits, or by the game, as toys are often wrong.",
+     "next": "Draw both parts with lines and dots and ask, \"Is it {n}?\""
+    },
+    {
+     "see": "Mends it in another way than the answer says.",
+     "means": "That is good, if the two parts make {n}.",
+     "next": "Ask, \"Are there still more ways?\""
+    }
+   ],
+   "values": {
+    "not right: 4 and 6 make 10; 40 and 6 make 46": "The split is not right: 4 and 6 make 10, while 40 and 6 make 46.",
+    "not right: 20 and 7 make 27; 30 and 7 make 37, and so do 20 and 17": "The split is not right: 20 and 7 make 27. You get 37 from 30 and 7, and also from 20 and 17.",
+    "right: 15 and 10 make 25": "The split is right: 15 and 10 make 25.",
+    "not right: 50 and 20 make 70; 50 and 2 make 52": "The split is not right: 50 and 20 make 70, while 50 and 2 make 52.",
+    "right: 35 and 1 make 36": "The split is right: 35 and 1 make 36."
+   }
+  },
+  "fill-up-the-ten": {
+   "title": "Fill up the ten",
+   "materials": "Paper and a pencil.",
+   "setup": "Agree that a long line is ten and a dot is one. Draw {a} in lines and dots. Beside it draw {b} dots of another kind, such as small rings.",
+   "say": "\"How many do we need to fill {a} up to {r}?\" Let your child cross out that many of the {b} rings and draw as many dots beside {a}. Then ask, \"How many of the {b} are left? So how many is it altogether?\" The answer: split {b} into {g} and {l}. Then {a} and {g} make {r}, and {r} and {l} make {s}.",
+   "watch": [
+    {
+     "see": "Splits {b} into {g} and {l}, and says {s}.",
+     "means": "Your child may choose a split because it helps.",
+     "next": "Give the next one without a drawing."
+    },
+    {
+     "see": "Counts on one by one to {s}.",
+     "means": "It is right, and a good way.",
+     "next": "Ask, \"Where did you pass {r}? How many were left then?\""
+    },
+    {
+     "see": "Takes {g}, then adds all {b} again.",
+     "means": "Your child may forget that {g} came out of the {b}.",
+     "next": "Cross out the rings that have moved."
+    },
+    {
+     "see": "Splits {b} in another way.",
+     "means": "That is right too, if the two parts make {b}.",
+     "next": "Ask, \"Does that take us just to {r}?\""
+    }
+   ]
+  }
+ }
+}

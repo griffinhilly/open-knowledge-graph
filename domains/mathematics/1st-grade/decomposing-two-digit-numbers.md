@@ -31,17 +31,26 @@ status: validated
 Students learn to break two-digit numbers into different parts—such as tens and ones, or other combinations—to make calculation easier. For example, 25 can be seen as 20 + 5, or as 15 + 10, or as 24 + 1. This flexibility with numbers is crucial for mental math.
 
 ## How It's Best Learned
-Use visual models like number lines, base-10 blocks, and part-part-whole diagrams. Practice writing different equations that show different decompositions of the same number.
+1. Start with things. Lay 16 socks or paper squares in one long row. Put a pencil somewhere in the row and ask how many are on each side. Move the pencil. It is still 16.
+2. Take a bigger number. Draw 34 as three long lines for the tens and four dots for the ones. Ring any part of it. Ringing one line gives 10 and 24. Ringing two lines and one dot gives 21 and 13.
+3. Write each split, 34 = 10 + 24 and 34 = 21 + 13. Put the parts together again to check.
+4. Move one across, so 21 and 13 become 22 and 12. One part grows by one and the other shrinks by one.
+5. Show a split that helps, in 38 + 6. 38 needs 2 to make 40. Split the 6 into 2 and 4. 40 and 4 is 44.
+
+The small paper squares are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach.
+
+If your child is stuck, use a number under 20 and real things that can be moved. If the total is the trouble, count before and after the split.
 
 ## Common Misconceptions
-- A two-digit number can be split only into its tens and ones, such as 30 + 7 for 37. (37 is also 20 + 17, 25 + 12, or 36 + 1. Each split keeps the same total.)
-- Splitting 46 into its digits gives 4 + 6. (The 4 means 4 tens, so the split is 40 + 6. 4 + 6 is 10, not 46.)
-- Breaking a number into parts changes how much it is worth. (The parts always add back to the same number, which is why you can choose whichever split is easiest.)
+- Splits only into tens and ones, saying that 37 is 30 and 7 and that is all. Ask for a funny split, such as 36 and 1, or 25 and 12.
+- Splits 46 into 4 and 6. Draw both: 4 dots and 6 dots make 10. The 4 stands for forty.
+- Thinks there is more or less after splitting. Put the parts together and count again.
+- Changes one part and forgets the other, so 20 and 14 becomes 21 and 14. Ask, "Where did that one come from?"
 
 ## Questions
 
 ```yaml
-- question: "You want to add 28 + 37 in your head. Which decomposition strategy takes best advantage of the flexibility numbers offer?"
+- question: "You want to add 28 + 37 in your head. Which of these ideas works?"
   type: multiple-choice
   options:
     - "There is only one right way to decompose: always split each number into tens and ones"
@@ -73,8 +82,8 @@ Use visual models like number lines, base-10 blocks, and part-part-whole diagram
 
 - question: "Why is it useful to decompose a number in different ways rather than always using the standard tens-and-ones split?"
   type: short-answer
-  answer: "Different decompositions make different calculations easier. By choosing a split that fits the problem — such as splitting a number to create a round number — you can simplify mental arithmetic. Flexibility with how you see a number is the foundation of number sense."
-  explanation: "The tens-and-ones split is reliable, but not always the fastest route. For instance, adding 38 + 25 is easier if you decompose 38 as 40 − 2 and then compute 40 + 25 − 2 = 63 mentally. The ability to choose the right decomposition for the situation is exactly what number sense means."
+  answer: "Different decompositions make different calculations easier. By choosing a split that fits the problem — such as splitting a number to create a round number — you can simplify mental arithmetic. Flexibility with how you see a number is a part of what teachers call number sense."
+  explanation: "The tens-and-ones split is reliable, but not always the fastest route. For instance, for 38 + 25 you can split the 25 into 2 and 23: 38 + 2 = 40, and 40 + 23 = 63. The ability to choose the right decomposition for the situation is a part of what teachers call number sense."
 ```
 
 ## Explainer
@@ -85,4 +94,4 @@ Think of 37 like a pile of building blocks you can divide however you like. 30 +
 
 This flexibility becomes useful when you want to add or subtract without pencil and paper. Suppose you want to add 37 + 25 in your head. You could decompose both numbers by tens and ones: 30 + 7 + 20 + 5. Then add the tens first: 30 + 20 = 50. Then add the ones: 7 + 5 = 12. Then combine: 50 + 12 = 62. You've turned a two-digit addition problem into two easier additions. The decomposition is the tool that makes this possible.
 
-The key insight is that there is no single "right" way to decompose a number — the right decomposition depends on what makes the calculation easiest. Sometimes you want tens and ones. Sometimes you want to split a number so one part is a round number (like splitting 47 into 40 + 7, or into 50 − 3, if you're subtracting). As you practice, you'll start to notice which splits make problems simpler. That sense of number flexibility — seeing a number as a collection of different possible parts — is exactly what mathematicians call **number sense**, and decomposing is how you build it.
+The key insight is that there is no single "right" way to decompose a number — the right decomposition depends on what makes the calculation easiest. Sometimes you want tens and ones. Sometimes you want to split a number so that you can reach a round number (like splitting the 5 in 28 + 5 into 2 and 3, because 28 and 2 make 30). As you practice, you'll start to notice which splits make problems simpler. That sense of number flexibility — seeing a number as a collection of different possible parts — is a part of what teachers call **number sense**, and splitting numbers is one good way to build it.

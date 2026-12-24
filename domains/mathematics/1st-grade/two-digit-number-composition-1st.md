@@ -31,12 +31,24 @@ status: validated
 The number 24 can be shown as 2 tens and 4 ones, or as 20 + 4, or with 24 objects. Composing means putting tens and ones together to make a number; decomposing means breaking a number apart. This flexibility is essential for addition and subtraction algorithms.
 
 ## How It's Best Learned
-Have the learner build 24 with 2 bundles of ten straws and 4 loose straws, then write it three ways: 24, 2 tens 4 ones, and 20 + 4. Next, untie one bundle and count again: 1 ten and 14 ones is still 24. Recording each new arrangement as an equation, such as 10 + 14 = 24, shows that the parts change while the total stays the same.
+You need cups for the tens and 35 small things, such as cotton swabs, dry pasta or bits of paper, and ten more for step 5. Put ten in each full cup. Or start smaller, with 23.
+
+1. Set out 3 full cups and 5 loose ones. Ask which number it is. Write 35, 3 tens and 5 ones, and 30 + 5.
+2. Tip out one cup, so there are 2 cups and 15 loose. Before anyone counts, ask, "Which number is it now?" It is still 35.
+3. Tip out one more, leaving 1 cup and 25 loose. Write each one: 30 + 5, 20 + 15, 10 + 25.
+4. Go back: ten loose ones fill a cup again.
+5. Change the number. Starting from 35, one cup more makes 45, and one loose one more makes 36.
+6. Last, on paper: 2 tens and 13 ones is 33, not 213.
+
+Small things are a choking risk for a child under 3 or one who mouths things. With such a child, only draw lines and dots, or use 12 socks and a bag for ten. You cut any paper. Keep scissors out of reach.
+
+If your child says the number has changed, count it all once before and once after tipping a cup out. If your child calls 2 cups and 15 loose 17, count what is in one cup.
 
 ## Common Misconceptions
-- The 2 in 24 just means 2, so 24 breaks into 2 + 4. (The 2 is in the tens place and means 2 tens, which is 20. So 24 = 20 + 4.)
-- There is only one correct way to break apart 24, which is 2 tens and 4 ones. (Other ways have the same value, such as 1 ten and 14 ones. You will use this when you subtract with regrouping.)
-- 3 tens and 12 ones is written 312. (12 ones is 1 ten and 2 ones, so 3 tens and 12 ones is 4 tens and 2 ones, or 42.)
+- Breaks 24 into 2 and 4. Ask for the things that belong to the 2: two tens, twenty.
+- Thinks 2 tens and 4 ones is the only way. Open one ten to make 1 ten and 14 ones, then count: still 24.
+- Writes 312 for 3 tens and 12 ones. Swap ten of the ones for a ten: 4 tens and 2 ones, 42.
+- Takes away a ten and puts back fewer than ten ones. Lay ten ones beside a ten and compare.
 
 ## Questions
 
@@ -49,7 +61,7 @@ Have the learner build 24 with 2 bundles of ten straws and 4 loose straws, then 
     - "6 tens and 30 ones"
     - "63 tens and 0 ones"
   answer: 1
-  explanation: "The digit 6 in 63 is in the tens place, meaning 6 tens (which equals 60). The digit 3 is in the ones place, meaning 3 ones. So 63 = 6 tens + 3 ones = 60 + 3. Option A confuses the digit with the number of tens — the digit 6 means 6 tens, not 60 tens."
+  explanation: "The digit 6 in 63 is in the tens place, meaning 6 tens (which equals 60). The digit 3 is in the ones place, meaning 3 ones. So 63 = 6 tens + 3 ones = 60 + 3. Option A mixes up the value of the tens, which is 60, with how many tens there are, which is 6, and 60 tens would be 600."
 
 - question: "A student wants to add 32 + 25 by thinking about tens and ones separately. What should she do first?"
   type: multiple-choice

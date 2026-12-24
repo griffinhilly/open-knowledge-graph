@@ -1,0 +1,398 @@
+{
+ "topic": "sequencing-events-in-order",
+ "understand": {
+  "words": "first, next, last tell the place in an order",
+  "clues": "things and pictures give clues: what must already have happened?",
+  "must-or-may": "some steps must come in one order; for others either order works",
+  "last": "last = nothing comes after it in this set"
+ },
+ "can": {
+  "do": {
+   "claim": "recognize",
+   "does": "does three actions in the order told, however they are said"
+  },
+  "stages": {
+   "claim": "explain",
+   "does": "orders a changed thing by clues and tells how it is known"
+  },
+  "between": {
+   "claim": "transfer",
+   "does": "works out what must have happened in between"
+  },
+  "must": {
+   "claim": "explain",
+   "does": "tells steps that must keep their order from steps that can swap"
+  },
+  "story": {
+   "claim": "produce",
+   "does": "tells a story by first, next, last"
+  },
+  "pictures": {
+   "claim": "recognize",
+   "does": "puts three pictures of a change in order"
+  }
+ },
+ "errors": {
+  "backwards": {
+   "looks": "puts the change in reverse order",
+   "suggests": "may have started from the end, or missed what is happening",
+   "next": "tell what is happening again, ask for the first one only"
+  },
+  "mixed-order": {
+   "looks": "puts one picture out of place",
+   "suggests": "may be holding two and not three | may not have followed the task",
+   "next": "two pictures first, then slide in the third"
+  }
+ },
+ "tasks": [
+  {
+   "id": "first-next-last",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "say": "last sit down, first turn around, next wave",
+      "order": "turn around, wave, sit down"
+     },
+     {
+      "say": "last clap, first touch your toes, next pat your head",
+      "order": "toes, head, clap"
+     },
+     {
+      "say": "next stamp, last clap, but first touch your nose",
+      "order": "nose, stamp, clap"
+     },
+     {
+      "say": "first wave, last jump, next pat your knees",
+      "order": "wave, knees, jump"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear space | warm up once with the words in plain order: first clap, next stamp, last sit down | adult keeps still, says all of it before child starts",
+   "ask": "say: {say} | child does all three | right order: {order} | then child gives adult three things to do",
+   "watch": [
+    {
+     "see": "does them in the right order",
+     "means": "may be using the order words",
+     "next": "child gives a mixed-up one for adult"
+    },
+    {
+     "see": "does them in the order said, not the order told",
+     "means": "may follow the voice, not the words",
+     "next": "say it first to last, then mixed again"
+    },
+    {
+     "see": "does two and forgets one",
+     "means": "three may be a lot to hold",
+     "next": "two actions only: last this, first that"
+    },
+    {
+     "see": "starts as soon as adult starts talking",
+     "means": "may be eager, not mixed up",
+     "next": "say: wait for the word go"
+    }
+   ],
+   "safety": "clear floor space | non-slip feet"
+  },
+  {
+   "id": "it-changed",
+   "can": "stages",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a sheet of paper that was being torn",
+      "one": "a whole sheet",
+      "two": "a sheet torn in two",
+      "three": "a sheet torn into many bits",
+      "clue": "torn paper does not go back to whole; more pieces means later"
+     },
+     {
+      "what": "a face that was being drawn",
+      "one": "a circle",
+      "two": "a circle with two eyes",
+      "three": "a circle with two eyes, a mouth and hair",
+      "clue": "each picture keeps what was there and adds more; more drawn means later"
+     },
+     {
+      "what": "a paper strip that was being snipped",
+      "one": "a strip with no cuts",
+      "two": "a strip with one cut in the edge",
+      "three": "a strip with many cuts in the edge",
+      "clue": "a cut does not close up again; more cuts means later"
+     }
+    ]
+   },
+   "materials": "made by adult beforehand, out of sight: {one} | {two} | {three} | 3 plates or trays, one for each stage",
+   "setup": "three stages of {what} | each on its own plate | in a row, mixed up",
+   "ask": "say what was happening: {what} | ask: which came first? next? last? | then: how can you tell? | order: {one}, {two}, {three} | clue: {clue}",
+   "watch": [
+    {
+     "see": "right order, tells a clue, also by counting or by more and less",
+     "means": "may be reasoning from what must come before",
+     "next": "child makes three stages of something new"
+    },
+    {
+     "see": "right order, no reason",
+     "means": "may see it before having words",
+     "next": "ask: could it go the other way? why not?"
+    },
+    {
+     "see": "exactly backwards",
+     "means": "may know the order, not which end is first",
+     "next": "ask: how did it look before anyone touched it?"
+    },
+    {
+     "see": "orders by which one they like best, or lays them anyhow",
+     "means": "may not have taken it as one thing changing",
+     "next": "do it again live, stop at each stage"
+    }
+   ],
+   "safety": "scissors: adult only | small bits of paper: clear away if child mouths things"
+  },
+  {
+   "id": "what-happened-between",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "show": [
+      "draw the two quickly",
+      "tell the two in words"
+     ]
+    },
+    "rows": [
+     {
+      "start": "a cup full of water",
+      "end": "an empty cup and a puddle on the floor",
+      "eg": "someone knocked it over, or spilled it"
+     },
+     {
+      "start": "a whole banana",
+      "end": "an empty peel",
+      "eg": "someone peeled it and ate it"
+     },
+     {
+      "start": "a muddy sock",
+      "end": "a clean, wet sock",
+      "eg": "someone washed it"
+     },
+     {
+      "start": "a tall tower of blocks",
+      "end": "the same blocks all over the floor",
+      "eg": "someone bumped it, or knocked it down"
+     }
+    ]
+   },
+   "materials": "paper and pencil, if drawing",
+   "setup": "{show}: first, {start}; last, {end}",
+   "ask": "ask: what could have happened in between? | then tell all three: first, next, last | many answers are right if they lead from one to the other | for example: {eg}",
+   "watch": [
+    {
+     "see": "tells something that leads from first to last",
+     "means": "may see how one thing brings about the next",
+     "next": "ask for a second, different way"
+    },
+    {
+     "see": "tells what happens afterward",
+     "means": "may go on with the story",
+     "next": "point to the gap: before this one"
+    },
+    {
+     "see": "tells first and last again",
+     "means": "may not see that something is missing",
+     "next": "act it out, stop in the middle"
+    },
+    {
+     "see": "tells a wild story that still gets there",
+     "means": "good thinking | it fits",
+     "next": "ask what came just before that"
+    }
+   ],
+   "safety": "pencils: not for a child who mouths things"
+  },
+  {
+   "id": "could-we-swap",
+   "can": "must",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "put on a sock",
+      "b": "put on the shoe",
+      "need": "a sock and a shoe",
+      "key": "the order matters: the sock cannot go inside once the shoe is on",
+      "ms": "says it does not matter, without trying",
+      "mm": "may think any order works as long as both get done",
+      "mn": "try it with the real things: what got in the way?"
+     },
+     {
+      "a": "put on a hat",
+      "b": "put on mittens",
+      "need": "a hat and mittens",
+      "key": "either order can be done; mittens first makes the hat harder to pull on, and saying so is right",
+      "ms": "says it has to be this way round",
+      "mm": "the usual way may feel like a rule | if the reason is that mittens make it harder: a good reason",
+      "mn": "do it the other way: was it harder? could it still be done?"
+     },
+     {
+      "a": "open the box",
+      "b": "take out the toy",
+      "need": "a closed box with a toy in it",
+      "key": "the order matters: the toy cannot come out of a closed box",
+      "ms": "says it does not matter, without trying",
+      "mm": "may think any order works as long as both get done",
+      "mn": "try it with the real things: what got in the way?"
+     },
+     {
+      "a": "put a spoon on the table",
+      "b": "put a cup on the table",
+      "need": "a spoon and a cup",
+      "key": "either order works: neither needs the other",
+      "ms": "says it has to be this way round",
+      "mm": "the usual way may feel like a rule",
+      "mn": "do it the other way: did anything go wrong?"
+     },
+     {
+      "a": "fill the cup with water",
+      "b": "drink the water",
+      "need": "an empty cup, and water to fill it",
+      "key": "the order matters: an empty cup has nothing to drink",
+      "ms": "says it does not matter, without trying",
+      "mm": "may think any order works as long as both get done",
+      "mn": "try it with the real things: what got in the way?"
+     },
+     {
+      "a": "pat the floor",
+      "b": "clap your hands",
+      "need": "nothing",
+      "key": "either order works: neither needs the other",
+      "ms": "says it has to be this way round",
+      "mm": "the usual way may feel like a rule",
+      "mn": "do it the other way: did anything go wrong?"
+     }
+    ]
+   },
+   "materials": "{need}",
+   "setup": "two jobs: {a}, then {b} | child does them in this order, then everything goes back as it was | mix the pairs over the days, some where order matters and some where it does not",
+   "ask": "ask: now do the second one first. What happens? | then: does the order matter for these two? why? | answer: {key}",
+   "watch": [
+    {
+     "see": "tries it, tells what happened and why",
+     "means": "may see what makes an order needed",
+     "next": "child thinks of another two jobs of the same kind"
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "finds a funny way round it",
+     "means": "good thinking",
+     "next": "ask if it does the same job"
+    },
+    {
+     "see": "does it, does not say why",
+     "means": "doing comes before telling",
+     "next": "adult gives a silly reason, child fixes it"
+    }
+   ],
+   "safety": "wipe up spilled water: slippery"
+  },
+  {
+   "id": "tell-the-story",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "book": [
+      "a picture book you have just read together",
+      "a story your child knows well"
+     ],
+     "ask": [
+      "what happened first? next? last?",
+      "how did it end? what happened just before that? how did it begin?"
+     ]
+    }
+   },
+   "materials": "{book}",
+   "setup": "no pictures in sight | adult knows three big moments: near the start, in the middle, at the end",
+   "ask": "ask: {ask} | then check together, in the book or by telling it again | child may show with hands or toys",
+   "watch": [
+    {
+     "see": "tells three moments, each in its right place",
+     "means": "may hold the whole story in order",
+     "next": "ask: what had to happen before the end could happen?"
+    },
+    {
+     "see": "tells a favorite part only",
+     "means": "that part matters most | fine",
+     "next": "ask what came just before it, then just after"
+    },
+    {
+     "see": "beginning and end right, middle lost",
+     "means": "the middle may be harder to keep",
+     "next": "go back to one middle moment, ask where it goes"
+    },
+    {
+     "see": "makes up a new ending",
+     "means": "may be playing with the story",
+     "next": "enjoy it, then ask how it ended the first time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "order-the-pictures",
+   "can": "pictures",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "orderPics",
+   "params": {
+    "kinds": [
+     "tower",
+     "cookie",
+     "candle",
+     "glass",
+     "plant",
+     "chick"
+    ]
+   },
+   "items": 6
+  }
+ ],
+ "left_out": {
+  "before and after; own day; muddled everyday jobs": "time-sequencing-daily-events",
+  "first to tenth in a line": "ordinal-position-language",
+  "what a wrong answer on the screen does not show": "ordering pictures is hard for threes: a miss may come from the three-picture task, not from the idea of order",
+  "orders that differ between homes": "no single right answer"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "title": "Even and odd numbers",
+ "intro": "An even number pairs up or splits into two equal groups with none left, an odd number leaves one over, and the two take turns as you count. Only the last digit matters (0, 2, 4, 6, 8 are even; 1, 3, 5, 7, 9 are odd), and zero is even: two groups of zero with none left over.",
+ "errors": {
+  "miscounts-pairs": {
+   "means": "Your child may have lost track while pairing, or mixed up the words even and odd.",
+   "next": "Pair real socks and say, \"Even: none left. Odd: one left.\""
+  },
+  "first-digit-decides": {
+   "means": "Your child may be looking at the tens digit.",
+   "next": "Explain that tens always pair up. Cover the first digit and look at the last."
+  },
+  "any-number": {
+   "means": "Your child may be guessing, or have the two words the wrong way around.",
+   "next": "Go back to pairs of real things under ten."
+  }
+ },
+ "tasks": {
+  "find-a-partner": {
+   "title": "Find a partner",
+   "materials": "You need {n} {things}, all alike, and one more of the same for afterward.",
+   "setup": "Put {n} {things} in a loose pile.",
+   "say": "\"Any two can be partners.\" Then ask, \"When each one gets a partner, how many will be left over?\" Let your child guess, then pair them. Ask, \"Is {n} even or odd?\" and \"How can you tell?\" Answer: {pairs} pairs, {left}, so {n} is {kind}.",
+   "watch": [
+    {
+     "see": "Pairs them up and says {kind} because of what is left over.",
+     "means": "Your child may be using what the words mean.",
+     "next": "Add one more thing and ask what changes."
+    },
+    {
+     "see": "Pairs well but says the other word.",
+     "means": "The idea may be there with the words mixed up.",
+     "next": "Say each time, \"Odd, one left. Even, none left.\""
+    },
+    {
+     "see": "Ends with two or more left over.",
+     "means": "Your child may not see yet that two leftovers make a pair.",
+     "next": "Ask whether the leftovers could be partners."
+    },
+    {
+     "see": "Says {kind} at once without pairing.",
+     "means": "Your child may know the list by heart, or it may be a guess: there are only two words.",
+     "next": "Ask your child to show it with the {things}."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "fair-shares": {
+   "title": "Fair shares",
+   "materials": "{n} {things} and two soft toys.",
+   "setup": "Set the two toys side by side, with {n} {things} in front of your child.",
+   "say": "\"Give both toys the same. Give all you can.\" Whole things only. Ask, \"Is {n} even or odd? How do you know?\" Answer: {each} each, {left}, so {n} is {kind}.",
+   "watch": [
+    {
+     "see": "Shares equally and links the result to {kind}.",
+     "means": "Your child may know even as two equal groups.",
+     "next": "Ask about zero things: zero each, none left, so zero is even."
+    },
+    {
+     "see": "Shares equally but does not link it to even or odd.",
+     "means": "Sharing may be clear while the words are not yet.",
+     "next": "Say it for your child: \"Same for both, {left}, so {n} is {kind}.\""
+    },
+    {
+     "see": "Gives one toy more than the other.",
+     "means": "Your child may care more about using everything up, or have lost count.",
+     "next": "Line the two shares up side by side and compare."
+    },
+    {
+     "see": "Wants to cut one in half.",
+     "means": "It is clever and fair, but even and odd are about whole things.",
+     "next": "Agree, then say, \"Whole ones only this time.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "join-the-leftovers": {
+   "title": "Join the leftovers",
+   "materials": "12 blocks, or 12 paper circles.",
+   "setup": "Line up two sets in pairs, with any leftover sticking out. First set: {a}. Second set: {b}.",
+   "say": "\"Push them together. How many will have no partner?\" Let your child guess, say why, then try it. The answer is {left}, because {why}.",
+   "watch": [
+    {
+     "see": "Predicts {left} and talks about the leftovers.",
+     "means": "Your child may see why as well as what.",
+     "next": "Ask for two other numbers that work the same way."
+    },
+    {
+     "see": "Predicts right but gives no reason.",
+     "means": "It may be a lucky guess.",
+     "next": "Push them together slowly and ask what happened to any leftovers."
+    },
+    {
+     "see": "Adds the numbers first, then decides.",
+     "means": "That works too. It uses the total instead of the leftovers.",
+     "next": "Ask your child to tell without finding the total."
+    },
+    {
+     "see": "Predicts something else.",
+     "means": "Your child may not yet think about leftovers finding each other.",
+     "next": "Move the ends of the two sets next to each other and ask again."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "left-right-steps": {
+   "title": "Which foot lands",
+   "materials": "A sticker or piece of tape for the left shoe or sock.",
+   "setup": "Find room for a dozen steps, indoors or out. The left foot steps first.",
+   "say": "Walk four steps together, counting \"one\" left, \"two\" right, \"three\" left, \"four\" right. Ask, \"Which foot will land on {n}?\" and \"How do you know?\" Then walk and see. The answer is {foot}, because {n} is {kind}.",
+   "watch": [
+    {
+     "see": "Predicts {foot} and gives a reason about even and odd.",
+     "means": "Your child may see that odd and even take turns.",
+     "next": "Ask about a number too far to walk, such as 20."
+    },
+    {
+     "see": "Predicts {foot} with no reason.",
+     "means": "There are only two feet, so it may be a guess.",
+     "next": "Ask two more numbers before walking."
+    },
+    {
+     "see": "Counts it through on fingers or in their head first.",
+     "means": "Your child is working it out, which is a good way.",
+     "next": "Ask which numbers always land on the left foot."
+    },
+    {
+     "see": "Has feet and numbers that do not match.",
+     "means": "Stepping and counting together may be hard.",
+     "next": "Tap knees in place of steps: left knee, right knee."
+    }
+   ],
+   "safety": "Clear the floor space and make sure feet will not slip."
+  },
+  "pair-the-dots": {
+   "title": "Pair the dots",
+   "about": "This checks whether your child can find the group of dots that pairs up with none left, or with one left."
+  },
+  "even-odd-numerals": {
+   "title": "Even or odd numbers",
+   "about": "Here there are no dots. Can your child tell which two-digit number is even or odd?"
+  }
+ }
+}

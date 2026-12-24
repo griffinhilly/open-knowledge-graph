@@ -1,0 +1,465 @@
+{
+ "topic": "story-retelling-and-summary",
+ "understand": {
+  "two": "a retelling follows the story with its good bits; a summary is much shorter and keeps only what the story cannot do without",
+  "test": "take a part out: does the rest still make sense? then a summary can leave it out",
+  "keep": "who, what they wanted or what went wrong, what changed, how it ended",
+  "own": "in your own words, and without saying if you liked it",
+  "end": "a summary tells the end; when you want to make somebody curious, you give a teaser and stop before it",
+  "who": "how much you tell depends on who listens, and why",
+  "spice": "what a summary leaves out can be the best part of the story; it is left out for length, not because it is bad"
+ },
+ "can": {
+  "summ": {
+   "claim": "recognize",
+   "does": "finds the sentence that holds the whole story"
+  },
+  "cut": {
+   "claim": "recognize",
+   "does": "finds the part that can go"
+  },
+  "shrink": {
+   "claim": "produce",
+   "does": "makes a story shorter and shorter without losing it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong with a summary and mends it"
+  },
+  "whom": {
+   "claim": "transfer",
+   "does": "tells the same story for different listeners"
+  }
+ },
+ "errors": {
+  "leaves-out-the-end": {
+   "looks": "picks one that stops before the end",
+   "suggests": "may be used to teasers",
+   "next": "ask: how did it come out? is that in it?"
+  },
+  "gives-an-opinion": {
+   "looks": "picks what somebody thinks of it",
+   "suggests": "opinion and summary are often asked for together",
+   "next": "ask: did that happen, or does somebody think so?"
+  },
+  "one-scene-only": {
+   "looks": "picks one part of the story",
+   "suggests": "may take the first or the clearest scene",
+   "next": "ask: what happened after that?"
+  },
+  "picks-a-detail": {
+   "looks": "picks things that are in it but do not matter",
+   "suggests": "interesting bits stick in the mind",
+   "next": "ask: would the story change without it?"
+  },
+  "too-wide": {
+   "looks": "picks a lesson in place of the story",
+   "suggests": "may mix up what happens and what it shows",
+   "next": "ask: who does what in this sentence?"
+  },
+  "cuts-the-heart": {
+   "looks": "would cut a part that the story needs",
+   "suggests": "may not have tried the story without it",
+   "next": "tell the story without that part and listen"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "best-in-one-line",
+   "can": "summ",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "summ",
+    "items": [
+     {
+      "id": "goat",
+      "show": "Tam’s goat ran up the cliff. It was a sunny Monday. Tam climbed after her, and the path broke away behind him. The goat knew another way and led him home.",
+      "a": "Stuck on a cliff, Tam is led home by his own goat.",
+      "no": {
+       "Tam climbs up a cliff on a sunny Monday to get his goat.": "leaves-out-the-end",
+       "It is an exciting story, and the goat is great.": "gives-an-opinion"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "Mr. Wu forgot the salt, and nobody bought his bread. He gave it to the ducks. More and more ducks came. Now people travel far to see them, and he sells them cake.",
+      "a": "A baker’s mistake brings ducks, and then visitors.",
+      "no": {
+       "A baker forgets to put salt in his bread.": "one-scene-only",
+       "Mr. Wu has more and more ducks, and sells cake with salt.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "kite",
+      "show": "Ana’s garden gate would not open. She pushed with her hands, and then with her back. She ran at it and fell in the mud. Then her small brother came and pulled.",
+      "a": "Ana pushes in vain, and then her brother pulls.",
+      "no": {
+       "Ana has a garden, a gate and a small brother.": "picks-a-detail",
+       "Ana should never run at a gate, that is not clever.": "gives-an-opinion"
+      }
+     },
+     {
+      "id": "king",
+      "show": "The king wanted to be loved. He gave feasts, and people came for the food. One day he fell ill. Only the boy who fed his horses sat with him. The king learned his name.",
+      "a": "A sick king learns who really cares about him.",
+      "no": {
+       "A king gives a lot of big feasts for many people.": "one-scene-only",
+       "A boy feeds the horses of a king every day.": "picks-a-detail"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Ivy trained all winter. On the day of the race her best friend fell. Ivy stopped, helped her up, and they came in last, arm in arm.",
+      "a": "Ivy gives up the race to help her fallen friend.",
+      "no": {
+       "Ivy trains all winter and wins the big race.": "not-in-the-text",
+       "It was very kind of Ivy, and I liked the end best.": "gives-an-opinion"
+      }
+     },
+     {
+      "id": "door",
+      "show": "For years a small door in the school was locked. Everybody told stories about it. Lu found the key. Behind the door stood a broom. She locked it again and told nobody.",
+      "a": "Lu solves a riddle and keeps the secret.",
+      "no": {
+       "A school has a small door and an old broom.": "picks-a-detail",
+       "Lu finds a key and wonders what it opens.": "leaves-out-the-end"
+      }
+     },
+     {
+      "id": "fence",
+      "show": "Two neighbors did not speak because of a fence. A storm blew it down. Each came out with a hammer. They looked at the wide garden, and put the hammers away.",
+      "a": "A storm ends a long quarrel over a fence.",
+      "no": {
+       "Two neighbors each own a hammer and a garden.": "picks-a-detail",
+       "A storm blows down a fence between two gardens.": "leaves-out-the-end"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "Pip wanted to visit the moon. He built a ladder of chairs, then of tables. It was never long enough. That night he saw the moon in a puddle and sat down beside it.",
+      "a": "Pip cannot reach the moon, but finds it near him.",
+      "no": {
+       "Pip piles up chairs and then tables in the yard.": "one-scene-only",
+       "Everybody who wants the moon should look in puddles.": "too-wide"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "Bo wrote to his brother every week and got no answer. He wrote for a year. Then a box came, with all his letters and a note: “I read them every night. I cannot write yet. Teach me.”",
+      "a": "Bo learns why his brother never answered.",
+      "no": {
+       "Bo writes a letter to his brother every week.": "one-scene-only",
+       "Bo’s brother is lazy and does not write.": "gives-an-opinion"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-go",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "cut",
+    "items": [
+     {
+      "id": "bell",
+      "show": "The big bell would not ring. The mayor, who had a cold, called the smith. The smith found a bird’s nest inside. They waited until the young birds had flown, and then it rang.",
+      "a": "that the mayor had a cold",
+      "no": {
+       "that a nest was in the bell": "cuts-the-heart",
+       "that they waited for the birds": "cuts-the-heart"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "A hat blew off a man’s head and over the river. It was brown. A girl on the other side put it on her scarecrow. The next year the man saw it, and let it stay.",
+      "a": "the color of the hat",
+      "no": {
+       "that he let it stay there": "cuts-the-heart",
+       "that the wind took the hat": "cuts-the-heart"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "The queen would eat nothing. Ten cooks failed. Rosa, who came by boat on a Tuesday, asked her what she had liked as a child. “Toast,” said the queen, and ate.",
+      "a": "the day on which Rosa came",
+      "no": {
+       "what Rosa asked": "cuts-the-heart",
+       "that the queen would not eat": "cuts-the-heart"
+      }
+     },
+     {
+      "id": "lamp",
+      "show": "The lighthouse lamp went out in a storm. Old Jan ate an apple and thought. Then he hung a mirror behind his candle. A ship saw the light and turned away from the rocks.",
+      "a": "what Jan ate",
+      "no": {
+       "what Jan hung up": "cuts-the-heart",
+       "what the ship did": "cuts-the-heart"
+      }
+     },
+     {
+      "id": "dog",
+      "show": "Mia wanted a dog. Dad said no. For a month she walked the neighbor’s dog, also in the rain, past the red mailbox. Dad saw it. On Sunday a puppy sat in the hall.",
+      "a": "what she walked past",
+      "no": {
+       "what Mia did for a month": "cuts-the-heart",
+       "what Dad said first": "cuts-the-heart"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "Two goats met on a narrow bridge. One had a white ear. Neither gave way. They pushed, and both fell into the river.",
+      "a": "one goat’s ear",
+      "no": {
+       "where they met": "cuts-the-heart",
+       "how it ended": "cuts-the-heart"
+      }
+     },
+     {
+      "id": "song",
+      "show": "Leo had forgotten the words of his song. The hall was full, and somebody coughed. He hummed the tune. One by one the people sang the words for him.",
+      "a": "that somebody coughed",
+      "no": {
+       "that he forgot the words": "cuts-the-heart",
+       "that the people sang": "cuts-the-heart"
+      }
+     },
+     {
+      "id": "seed",
+      "show": "Ben put one pot of beans in the cupboard and one at the window. It was nearly time for lunch when he looked at them again. The beans in the cupboard were pale and thin. He carried them into the light.",
+      "a": "what time of day it was",
+      "no": {
+       "where the two pots stood": "cuts-the-heart",
+       "what Ben did in the end": "cuts-the-heart"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "smaller-and-smaller",
+   "can": "shrink",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A clockmaker built a clock that went backward, just for fun. People laughed. But old Mrs. Reed came every day to look at it. “For you it is a joke,” she said. “I like to think that somewhere it is getting earlier.” He gave it to her, and built himself another.",
+      "one": "a clockmaker builds a joke clock and gives it to the one person who loves it"
+     },
+     {
+      "story": "The village had one cow and ten families. Each day another family got the milk. In the tenth week the cow was gone. They searched for her for two days, all together, and ate at one table. When she came home, they kept the table.",
+      "one": "when their only cow is lost, ten families learn to eat together"
+     },
+     {
+      "story": "Nour found a bottle on the beach with a note: “Is anybody there?” She wrote “Yes, me,” and threw it back. All summer she looked out for it. In fall a bottle came. The note was in her own hand. She laughed, wrote “Good,” and threw it back again.",
+      "one": "a girl answers a note in a bottle, and gets her own answer back"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or fingers for counting sentences",
+   "setup": "read or tell: {story}",
+   "ask": "first child tells it back with all the good bits | then in three sentences | then in one | after each ask: what did you leave out? is it still the same story? | a one-line way: {one} | ask: what was a pity to lose? put that one thing back",
+   "watch": [
+    {
+     "see": "the one sentence has the trouble and the end",
+     "means": "may be able to weigh what matters",
+     "next": "do it with a whole book or a film"
+    },
+    {
+     "see": "gets shorter by stopping early",
+     "means": "has the start",
+     "next": "ask: and how did it end? something else has to go"
+    },
+    {
+     "see": "one very long sentence with many ands",
+     "means": "clever, and still long",
+     "next": "say: you may use only as many words as you have fingers and toes"
+    },
+    {
+     "see": "wants to keep everything",
+     "means": "loves the story",
+     "next": "say: the story stays whole; this is only its small picture"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-summary",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "On the night of the big concert the owl lost her voice. She could not hoot, so she beat time with one wing on a hollow log. The crickets came in, and then the frogs. Now nobody wants a concert without the log.",
+      "bad": "An owl loses her voice on the night of a big concert.",
+      "fault": "it stops at the start; what she does about it and how it ends are missing"
+     },
+     {
+      "story": "Jo’s boat was the slowest in the harbor. Everybody laughed at it. In the fog all the fast boats ran onto the sand. Jo came in slowly, with all of them on ropes behind her.",
+      "bad": "It is a very good story, and people should not laugh at slow boats.",
+      "fault": "it says what somebody thinks, and not what happens"
+     },
+     {
+      "story": "A man planted a nut on his birthday and measured the tree every year. When he was old, it was taller than the church. A boy asked if he might climb it. “That is what it is for,” said the man.",
+      "bad": "A man measures a tree, the church is tall, and a boy can climb.",
+      "fault": "three small facts without what joins them: a whole life of waiting, and the tree is for the boy"
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "read or tell: {story} | then say: somebody told me it is about this: {bad}",
+   "ask": "ask: is that a good summary? what would you change? | what is wrong with it: {fault} | child mends it | then child makes a bad one on purpose for a story you both know, and you find the fault",
+   "watch": [
+    {
+     "see": "names the fault and mends only that",
+     "means": "may know what a summary needs",
+     "next": "ask: which fault do you make most yourself? you say yours, too"
+    },
+    {
+     "see": "starts again from nothing",
+     "means": "also a way",
+     "next": "ask: what does yours have that the other did not?"
+    },
+    {
+     "see": "says it is fine",
+     "means": "it does have true things in it",
+     "next": "ask: would somebody who had not heard the story know what happened?"
+    },
+    {
+     "see": "finds another fault than the one printed",
+     "means": "may be right",
+     "next": "check it against the story"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-story-other-ears",
+   "can": "whom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a friend who wants to read it",
+      "need": "who and what trouble; stop before the end"
+     },
+     {
+      "who": "somebody who missed the last chapter and wants to go on with you",
+      "need": "what happened there, with its end, and nothing from later"
+     },
+     {
+      "who": "a teacher who wants to know if you have understood it",
+      "need": "the whole of it, short, with the end"
+     },
+     {
+      "who": "a small cousin at bedtime",
+      "need": "the good bits, slowly, and nothing too scary"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "choose a story, a film or a chapter that child knows and enjoys telling | the listener: {who}",
+   "ask": "ask first: what does this listener need? the end, or just a taste? long or short? | child tells it to you as if you were that listener | you ask one question that this listener would ask | then change the listener: what is different now? | good for this one: {need}",
+   "watch": [
+    {
+     "see": "leaves out or adds with the listener in mind",
+     "means": "may see that a summary has a purpose",
+     "next": "let child tell it to a real listener by phone"
+    },
+    {
+     "see": "tells it the same way each time",
+     "means": "the story comes first, the listener later",
+     "next": "be the listener more loudly: I have to go in a minute!"
+    },
+    {
+     "see": "gives the end away to somebody who wants to read it",
+     "means": "happens to everybody",
+     "next": "ask: where could you have stopped so that I want the book?"
+    },
+    {
+     "see": "tells very little",
+     "means": "may not know where to begin",
+     "next": "ask: who is it about, and what went wrong?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "putting events in order": "sequence-of-events covers it",
+  "first retelling with toys": "retelling-a-story covers it",
+  "did you like it": "an opinion; it has its place after the summary"
+ },
+ "sources": [
+  "https://irrc.education.uiowa.edu/node/936",
+  "https://www.readingrockets.org/classroom/classroom-strategies/summarizing",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "summ.goat": "which is the best summary?",
+  "summ.goat.why": "it has the trouble on the cliff and how it ends; the sunny Monday does not matter, and great is what somebody thinks of it",
+  "summ.bread": "which is the best summary?",
+  "summ.bread.why": "it goes from the mistake to what came of it; the forgotten salt alone is only the start",
+  "summ.kite": "which is the best summary?",
+  "summ.kite.why": "the pushing that fails and the pull that works: that is the whole of it in one line",
+  "summ.king": "which is the best summary?",
+  "summ.king.why": "the feasts and the horses are parts; the summary says what they add up to",
+  "summ.race": "which is the best summary?",
+  "summ.race.why": "it holds the choice and the end; she did not win",
+  "summ.door": "which is the best summary?",
+  "summ.door.why": "the riddle, Lu, and what she does in the end",
+  "summ.fence": "which is the best summary?",
+  "summ.fence.why": "they put the hammers away, so the quarrel is over; without that the best part is missing",
+  "summ.moon": "which is the best summary?",
+  "summ.moon.why": "what he wanted, that it failed, and how it ended; the last choice is a lesson, not a summary",
+  "summ.letter": "which is the best summary?",
+  "summ.letter.why": "the question is why no answer comes, and the end tells it",
+  "cut.bell": "which part can a summary leave out?",
+  "cut.bell.why": "the cold changes nothing; without the nest and the waiting there is no story",
+  "cut.hat": "which part can a summary leave out?",
+  "cut.hat.why": "brown or blue, it would be the same story",
+  "cut.cook": "which part can a summary leave out?",
+  "cut.cook.why": "Tuesday does not matter; her question is what solves it",
+  "cut.lamp": "which part can a summary leave out?",
+  "cut.lamp.why": "the mirror saves the ship; the apple only shows that he took his time",
+  "cut.dog": "which part can a summary leave out?",
+  "cut.dog.why": "the mailbox could go; the month of walking is why Dad changed his mind",
+  "cut.bridge": "which part can a summary leave out?",
+  "cut.bridge.why": "the ear changes nothing; on a wide road they would not have had to push",
+  "cut.song": "which part can a summary leave out?",
+  "cut.song.why": "the cough lets us hear how quiet it was; it is good in the story and not needed in a summary",
+  "cut.seed": "which part can a summary leave out?",
+  "cut.seed.why": "the dark cupboard is why the beans were pale, and carrying them into the light is the end; lunch changes nothing"
+ }
+}

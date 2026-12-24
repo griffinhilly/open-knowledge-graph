@@ -1,0 +1,113 @@
+{
+ "title": "Counting equal groups in skips",
+ "intro": "Your child is learning that each number said in a skip count means one more group of the same size. 0 is the start, before any group.",
+ "errors": {
+  "counts-the-groups": {
+   "means": "Your child may be counting the groups, not the dots.",
+   "next": "Touch one group and ask, \"How many dots are in here? How many in all of them?\""
+  },
+  "counts-one-group": {
+   "means": "Your child may be stopping after the first group.",
+   "next": "Point to each group in turn and ask, \"Does this one count too?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in counting.",
+   "next": "Work it out a second way and compare."
+  },
+  "adds-instead": {
+   "means": "Your child may be adding the two numbers in sight, so 3 × 5 gives 8.",
+   "next": "Draw 3 rows with 5 dots in each and ask, \"Is that 8 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may be losing track of the groups while counting on.",
+   "next": "Write the total so far after each group, then count the groups."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be counting the 0 as a group, losing track of the groups, or mixing up how many groups with how many in each.",
+   "next": "Put up one finger for each group, none at 0. Then ask, \"How many are in one group?\""
+  }
+ },
+ "tasks": {
+  "dots-on-plates": {
+   "title": "Dots on plates",
+   "about": "This checks whether your child can find the total of equal groups."
+  },
+  "the-long-sum": {
+   "title": "The long sum",
+   "about": "This checks whether your child can link a count in skips to a long sum."
+  },
+  "how-many-groups-was-that": {
+   "title": "How many groups?",
+   "about": "This checks whether your child can tell how many groups a count went through, also from 0."
+  },
+  "the-sock-counter": {
+   "title": "The sock counter",
+   "materials": "{k} pairs of socks.",
+   "setup": "Lay the {k} pairs in a row. Say, \"Now I count like someone who may still be learning.\"",
+   "say": "Then {how}, giving one number for each touch: {said}. Ask, \"Is that right? If not, what went wrong?\" Then say, \"Show me how to count them.\" Ask, \"How many pairs? How many socks? Which numbers tell you that?\" Answer: it is {ok}; {f}.",
+   "watch": [
+    {
+     "see": "Watches the hand and the numbers together.",
+     "means": "Your child may link each number to one group.",
+     "next": "Do another one, with a new slip or none."
+    },
+    {
+     "see": "Says only what the right count is.",
+     "means": "That is right, but the reason is still missing.",
+     "next": "Ask, \"At which pair did it go wrong?\" If none, ask how they know none was missed."
+    },
+    {
+     "see": "Says the number of socks when asked for the pairs.",
+     "means": "Your child may be mixing up how many groups and how many in all.",
+     "next": "Put up a finger for each pair, then count the fingers."
+    },
+    {
+     "see": "Is not sure.",
+     "means": "Your child may need it slower.",
+     "next": "Say the count again and stop after each pair."
+    }
+   ]
+  },
+  "one-is-different": {
+   "title": "One is different",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw 4 circles with {g} dots.",
+   "say": "Ask, \"Can you count these dots by {s}s?\" Then say, \"Find a quick way to know how many there are, without counting every dot.\" Ask, \"Why does it not work with {s}s all the way?\" Answer: {t}. One way: {h}.",
+   "watch": [
+    {
+     "see": "Counts the equal ones in skips, then adds the other one by itself.",
+     "means": "Your child may know that a skip stands for a group of that size.",
+     "next": "Say, \"Draw one for me with two groups that differ.\""
+    },
+    {
+     "see": "Counts by {s}s four times.",
+     "means": "Your child may be counting the circles without looking into them.",
+     "next": "Ask, \"How many are in this one?\""
+    },
+    {
+     "see": "Counts every dot.",
+     "means": "That is right and slow.",
+     "next": "Cover the one that differs and ask, \"How many are here?\" Now add it."
+    },
+    {
+     "see": "Says it cannot be done with skips.",
+     "means": "That is right for all of them, not for the equal ones.",
+     "next": "Ask, \"Which ones could you count in skips?\""
+    }
+   ],
+   "values": {
+    "count 5, 10, 15 and add the 4: 19; or count as if all were 5, 20, and take 1 off": "count 5, 10, 15 and add the 4, which makes 19; or count as if all were 5, which gives 20, and take 1 off",
+    "count 2, 4, 6 and add the 3: 9; or count as if all were 2, 8, and put 1 on": "count 2, 4, 6 and add the 3, which makes 9; or count as if all were 2, which gives 8, and put 1 on",
+    "count 10, 20, 30 and add the 7: 37": "count 10, 20, 30 and add the 7, which makes 37",
+    "count 5, 10, 15 and add the 6: 21; or count as if all were 5, 20, and put 1 on": "count 5, 10, 15 and add the 6, which makes 21; or count as if all were 5, which gives 20, and put 1 on"
+   }
+  }
+ },
+ "lines": {
+  "sum": "Which long sum goes with this count? Tap one. Then tap the check mark.",
+  "sum.flip": "Which count goes with this sum? Tap one. Then tap the check mark.",
+  "sum.why": "The number after \"by\" is the one you add. The number of times tells how often it stands in the sum.",
+  "groups": "How many groups were counted? Tap one. Then tap the check mark.",
+  "groups.why": "Each number after the start is one more group. 0 is the start and is no group."
+ }
+}

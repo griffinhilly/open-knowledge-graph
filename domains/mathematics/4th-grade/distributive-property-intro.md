@@ -17,14 +17,26 @@ status: validated
 # Introduction to the Distributive Property
 
 ## Core Idea
-The distributive property says that multiplying a sum by a number gives the same result as multiplying each addend separately and then adding: a x (b + c) = a x b + a x c. For example, 7 x 14 = 7 x 10 + 7 x 4 = 70 + 28 = 98. This is not just an abstract rule -- it is the logical engine behind the multi-digit multiplication algorithm and area models. Students who internalize this property can break apart "hard" multiplication facts into easier ones, building both mental math power and algebraic readiness.
+The distributive property says that multiplying a sum by a number gives the same result as multiplying each addend separately and then adding: a × (b + c) = a × b + a × c. For example, 7 × 14 = 7 × 10 + 7 × 4 = 70 + 28 = 98. This is not just an abstract rule -- it is the logical engine behind the multi-digit multiplication algorithm and area models. Students who internalize this property can break apart "hard" multiplication facts into easier ones, building both mental math power and algebraic readiness.
 
 ## How It's Best Learned
-Use arrays and area models: a 7-by-14 array can be split into a 7-by-10 and a 7-by-4 array. Let students discover that the total stays the same. Practice breaking apart single-digit multiplication facts first (6 x 8 = 6 x 5 + 6 x 3), then extend to multi-digit numbers.
+Use blunt scissors, sitting down. Thin paper strips are a choking risk for a child under 3 or one who mouths things.
+
+1. Draw 6 rows of 8 squares on squared paper. Cut or draw a line after 5. You get 6 × 5 and 6 × 3, and 30 + 18 = 48, the same as 6 × 8.
+2. Choose another place for the line. Does the total change?
+3. Try a larger one, 7 rows of 14: 7 × 10 = 70 and 7 × 4 = 28, together 98.
+4. Say why. Picture 7 bags, each with 10 nuts and 4 raisins. Every bag has both, so there are 7 tens and 7 fours.
+5. Now work without a drawing: 6 × 14 = 60 + 24 = 84.
+6. Going a little over works too. 6 × 19 is 6 × 20 less 6: 120 − 6 = 114.
+7. Use it for prices, such as 8 shirts at $15 each.
+
+If you are stuck, draw the rectangle, write the product into each part, then add the parts.
 
 ## Common Misconceptions
-- Distributing only to the first addend (computing 4 x (10 + 3) as 4 x 10 + 3 = 43).
-- Confusing distributive property with other properties (commutative, associative).
+- You may multiply one part only, but 4 × 13 is not 40 + 3. Draw 4 bags with 10 and 3 in each: 40 + 12 = 52.
+- You may split into digits, but 14 is 10 and 4, not 1 and 4. Check that your parts add up to the number.
+- You may think that you must split into tens and ones. 7 × 14 is also 7 × 7 + 7 × 7.
+- You may mix it up with turning round. 7 × 14 = 14 × 7 changes the order. Splitting changes one product into two.
 
 ## Questions
 
@@ -73,4 +85,4 @@ The idea: you can break one of the numbers into a sum, multiply each part separa
 
 The **area model** makes this visible. Draw a rectangle that is 7 units tall and 14 units wide. Draw a vertical line at the 10-unit mark, splitting it into two smaller rectangles: one that is 7 by 10 and one that is 7 by 4. The big rectangle's area equals the combined areas of the two smaller ones: 70 + 28 = 98. Splitting the rectangle does not change its total size — that is exactly what the distributive property says. Area models are especially useful because they make the structure impossible to forget: every part of the rectangle must be counted.
 
-The most common mistake is **distributing to only the first addend**. A student might compute 7 × (10 + 4) as 7 × 10 + 4 = 74 — multiplying 7 by 10 but just carrying the 4 along unchanged. The rule is that the outside multiplier must reach every term inside the parentheses. Think of it as 7 groups of (10 + 4): every group of 10 needs a 7, and every group of 4 needs a 7. Leaving any part without its multiplier means undercounting. Once you have internalized this, multi-digit multiplication and later algebraic simplification (like expanding 3(x + 5) = 3x + 15) are natural extensions of the same idea.
+The most common mistake is **distributing to only the first addend**. A student might compute 7 × (10 + 4) as 7 × 10 + 4 = 74 — multiplying 7 by 10 but just carrying the 4 along unchanged. The rule is that the outside multiplier must reach every term inside the parentheses. Think of it as 7 groups of (10 + 4): each of the 7 groups holds a 10 and a 4, so there are 7 tens and 7 fours: 70 + 28. Leaving any part without its multiplier means undercounting. Once you have internalized this, multi-digit multiplication and later work with letters for numbers are natural extensions of the same idea.

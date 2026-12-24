@@ -1,0 +1,534 @@
+{
+ "topic": "point-of-view",
+ "understand": {
+  "teller": "every story has a teller, called the narrator; the author makes the teller up",
+  "first": "first person: the teller is in the story and says I or we outside the quotation marks",
+  "third": "third person: a voice outside tells it with names, he, she, they",
+  "inside": "a voice outside may know one person’s thoughts, everybody’s, or nobody’s",
+  "limit": "a teller in the story can tell only what they saw, heard, thought or were told",
+  "trust": "a teller can be honest and wrong, or leave something out; compare the words with what happens",
+  "change": "another teller brings other facts and other feelings"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells a teller in the story from a voice outside, also with talk in it"
+  },
+  "knows": {
+   "claim": "recognize",
+   "does": "says what a teller can know, and where a teller is wrong"
+  },
+  "sides": {
+   "claim": "explain",
+   "does": "puts together what two people see from two places"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "tells a scene again with another kind of teller and says what had to go"
+  },
+  "trust": {
+   "claim": "transfer",
+   "does": "checks a teller’s words against the facts of the story"
+  }
+ },
+ "errors": {
+  "i-in-the-talk": {
+   "looks": "takes an I inside the talk for the teller",
+   "suggests": "may look for the word I only",
+   "next": "cover what stands between the quotation marks and look again"
+  },
+  "he-she-decides": {
+   "looks": "takes a teller in the story for a voice outside",
+   "suggests": "may go by he and she, though the teller also says I, my or us",
+   "next": "ask: is there an I, my, we or us outside the talk?"
+  },
+  "feels-close": {
+   "looks": "takes a voice outside for a person in the story",
+   "suggests": "we hear the thoughts, so it feels as if that one were talking",
+   "next": "ask: does the teller say I, or a name?"
+  },
+  "teller-knows-all": {
+   "looks": "thinks that the teller knows everything",
+   "suggests": "may not ask how the teller could know",
+   "next": "ask: did the teller see it, or was the teller told?"
+  },
+  "mixes-up-who-knows": {
+   "looks": "mixes up who can see or know what",
+   "suggests": "may tell from own view of the scene",
+   "next": "draw the place and put each person in it"
+  },
+  "teller-is-the-author": {
+   "looks": "takes the teller for the author",
+   "suggests": "both speak to us, so they are easy to mix up",
+   "next": "ask: can somebody of forty write as a seven-year-old?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the text does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-tells-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "who",
+    "groups": {
+     "i": "somebody in the story",
+     "o": "a voice outside the story"
+    },
+    "items": [
+     {
+      "t": "I slipped on the wet stairs.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "“I am late,” said Tom.",
+      "g": "o",
+      "e": {
+       "i": "i-in-the-talk"
+      },
+      "w": "talk"
+     },
+     {
+      "t": "We heard the bell and ran.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "Rosa hid under the table.",
+      "g": "o",
+      "e": {
+       "i": "feels-close"
+      }
+     },
+     {
+      "t": "My sister climbed the wall, and she waved.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "“My shoe is gone!” cried Bea.",
+      "g": "o",
+      "e": {
+       "i": "i-in-the-talk"
+      },
+      "w": "talk"
+     },
+     {
+      "t": "“Come in,” said Mr. Lee, and he gave me a chair.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "“We did it!” shouted the twins.",
+      "g": "o",
+      "e": {
+       "i": "i-in-the-talk"
+      },
+      "w": "talk"
+     },
+     {
+      "t": "Nobody told us that the bridge was gone.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "The king was afraid, but he told no one.",
+      "g": "o",
+      "e": {
+       "i": "feels-close"
+      }
+     },
+     {
+      "t": "The dog stole my left shoe and hid it.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "“Give me the key,” Ana whispered.",
+      "g": "o",
+      "e": {
+       "i": "i-in-the-talk"
+      },
+      "w": "talk"
+     },
+     {
+      "t": "He looked at my drawing and smiled.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "They ran home through the rain.",
+      "g": "o",
+      "e": {
+       "i": "feels-close"
+      }
+     },
+     {
+      "t": "Our boat was small, but it was fast.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "Leo thought of his boat and felt sad.",
+      "g": "o",
+      "e": {
+       "i": "feels-close"
+      }
+     },
+     {
+      "t": "Tom was tall and loud, and I was neither.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "“Is that our train?” asked Grandpa.",
+      "g": "o",
+      "e": {
+       "i": "i-in-the-talk"
+      },
+      "w": "talk"
+     },
+     {
+      "t": "She never knew that I had seen her.",
+      "g": "i",
+      "e": {
+       "o": "he-she-decides"
+      }
+     },
+     {
+      "t": "She opened the letter and laughed.",
+      "g": "o",
+      "e": {
+       "i": "feels-close"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-knows-what",
+   "can": "knows",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "knows",
+    "items": [
+     {
+      "id": "box",
+      "show": "I shook the box. Something rattled. Mia grinned. “Guess!” she said. I had no idea.",
+      "a": "most likely Mia",
+      "no": {
+       "the one who says I": "teller-knows-all",
+       "both of them": "teller-knows-all"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "The cat crept under the porch. In the kitchen, Ned poured her milk and wondered where she was.",
+      "a": "we do, but not Ned",
+      "no": {
+       "only Ned in the kitchen": "mixes-up-who-knows",
+       "nobody at all, not even we": "mixes-up-who-knows"
+      }
+     },
+     {
+      "id": "fear",
+      "show": "Jo smiled at the big dog. Inside, she wanted to run.",
+      "a": "a voice outside the story",
+      "no": {
+       "Jo herself, who says I in it": "feels-close",
+       "the big dog on the path": "mixes-up-who-knows"
+      }
+     },
+     {
+      "id": "race",
+      "show": "I ran the best race of my life. Everybody was looking at me. Later my brother said, “They were looking at the goose behind you.”",
+      "a": "the teller was wrong",
+      "no": {
+       "the teller lied to the brother": "not-in-the-text",
+       "the teller won because of the goose": "not-in-the-text"
+      }
+     },
+     {
+      "id": "grandma",
+      "show": "The author Paul Reed is forty. His book begins: “I am seven, and my tooth is loose.”",
+      "a": "the one who tells the story",
+      "no": {
+       "the author Paul Reed himself": "teller-is-the-author",
+       "nobody, it must be a mistake": "not-in-the-text"
+      }
+     },
+     {
+      "id": "window",
+      "show": "I sat inside, and the window was shut. Outside, Dad and Mr. Orr moved their mouths. Dad threw up his hands.",
+      "a": "the words they said",
+      "no": {
+       "that Dad moved his hands": "mixes-up-who-knows",
+       "that Mr. Orr was there": "mixes-up-who-knows"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Max: “I shared my cake with Ivy.” Ivy: “Max gave me the piece that had fallen on the floor.”",
+      "a": "each leaves out or adds something",
+      "no": {
+       "they talk of two different cakes": "not-in-the-text",
+       "one must be a story from long ago": "not-in-the-text"
+      }
+     },
+     {
+      "id": "dragon",
+      "show": "First telling: “The dragon burned our barn.” Second telling: “I sneezed. When I opened my eyes, the barn was gone, and people were running.”",
+      "a": "the dragon",
+      "no": {
+       "the farmer": "mixes-up-who-knows",
+       "a voice outside": "he-she-decides"
+      }
+     },
+     {
+      "id": "switch",
+      "show": "Ella: I waited at the gate until six. Ben: I waited at the bridge until six. Why did she not come?",
+      "a": "that both of them waited",
+      "no": {
+       "that Ella had forgotten": "not-in-the-text",
+       "that Ben came much too late": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ends-of-the-table",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "a cup and a sock",
+      "mine": "the cup",
+      "yours": "the sock"
+     },
+     {
+      "things": "a spoon and an apple",
+      "mine": "the spoon",
+      "yours": "the apple"
+     },
+     {
+      "things": "a shoe and a toy",
+      "mine": "the shoe",
+      "yours": "the toy"
+     }
+    ]
+   },
+   "materials": "a box so big that neither of you sees over it, {things}, paper",
+   "setup": "stand the box in the middle of a table, closed on all sides | on your side put {mine}, on child’s side {yours}, so that each sees only one | sit at the two ends and do not move",
+   "ask": "each says I and tells only what can be seen from the chair: I see ... | write both down | ask: who is right? | then a voice from the ceiling tells it: he, she or your names, and both sides at once | ask: what does the voice know that neither of you did? | last: tell it so that the listener thinks there is only one thing on the table",
+   "watch": [
+    {
+     "see": "says what each of you can and cannot see",
+     "means": "may be ready to ask that of a story",
+     "next": "do it with a story: who stands where?"
+    },
+    {
+     "see": "tells what is on your side, too",
+     "means": "knows it is there from before",
+     "next": "change the things in secret and play again"
+    },
+    {
+     "see": "says that both are right",
+     "means": "yes, each for one side",
+     "next": "ask: and who knows the most?"
+    },
+    {
+     "see": "mixes I and he in the ceiling voice",
+     "means": "switching is hard at first",
+     "next": "you begin: on one side sits ..."
+    }
+   ],
+   "safety": "nothing small enough to choke on if a child under 3 or one who mouths things is near; nothing that breaks"
+  },
+  {
+   "id": "from-i-to-she",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "I heard steps behind me. I walked faster. The steps got faster, too. “Miss! Your glove!” somebody called.",
+      "task": "as the one who found the glove",
+      "view": "now we know from the start that there is no danger, and it gets funny: why is she running?"
+     },
+     {
+      "text": "Ada put the letter in the fire. She was sure that nobody had seen it. Behind the curtain, Tom held his breath.",
+      "task": "as Ada, who says I",
+      "view": "Tom has to go, because Ada does not know about him; so the listener does not know either"
+     },
+     {
+      "text": "I told Dad that I liked the soup. He gave me a second plate. I did not dare to say a word.",
+      "task": "as a voice outside that hears nobody’s thoughts",
+      "view": "we can only show it: a slow spoon, a look at the pot; the listener has to guess"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or by voice",
+   "setup": "read or write down: {text}",
+   "ask": "child tells it again: {task} | then ask: which words had to change? | what could you no longer tell? what could you add? | one view: {view} | then ask: which of the two is more exciting here, and why?",
+   "watch": [
+    {
+     "see": "changes the little words and also what is known",
+     "means": "may see that it is about knowing, not only about he and I",
+     "next": "try it with two tellers by turns"
+    },
+    {
+     "see": "changes I to she and nothing else",
+     "means": "a right first step",
+     "next": "ask: how does this teller know what she thinks?"
+    },
+    {
+     "see": "slips back into I",
+     "means": "easy to do",
+     "next": "read it aloud; let the ear find it"
+    },
+    {
+     "see": "makes up new thoughts for somebody",
+     "means": "good; a new teller brings new things",
+     "next": "ask: do they fit what happens?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-we-trust-the-teller",
+   "can": "trust",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "I am not afraid of spiders. I was standing on the chair because the view is better from there. And I screamed to warn the others.",
+      "really": "the teller is afraid; the chair and the scream show it; perhaps the teller does not want to say so"
+     },
+     {
+      "text": "I looked after my little brother all afternoon. He was very quiet. How he got the paint on the cat, I cannot say. My comic was so good.",
+      "really": "the teller was reading and did not look, and gives it away without noticing"
+     },
+     {
+      "text": "Our town does not want strangers. Nobody greeted me when I walked in. It was three in the morning.",
+      "really": "at three in the morning everybody was asleep; the teller has drawn the wrong conclusion"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read it in the voice of the teller: {text}",
+   "ask": "ask: what does the teller want us to think? | what do you think really happened? which words show it? | one view: {really} | ask: is the teller lying, wrong, or leaving something out? | then: who else was there, and how would they tell it? child does it",
+   "watch": [
+    {
+     "see": "uses the teller’s own words against the teller",
+     "means": "may be reading behind the telling",
+     "next": "child makes up a teller who gives himself away"
+    },
+    {
+     "see": "believes every word",
+     "means": "most tellers can be believed",
+     "next": "ask about one odd word in it"
+    },
+    {
+     "see": "says that everybody who says I lies",
+     "means": "too far; many are honest",
+     "next": "ask: what in the text would show it?"
+    },
+    {
+     "see": "laughs",
+     "means": "has most likely caught it",
+     "next": "ask: at which word?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "telling it as a side character": "main-character-vs-supporting covers it",
+  "second person, limited and omniscient as words": "a later topic",
+  "own quarrels told from both sides": "too close; the cards use made-up people"
+ },
+ "sources": [
+  "https://newsela.com/blog/read/point-of-view",
+  "https://en.wikipedia.org/wiki/Unreliable_narrator",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "who": "who tells this?",
+  "who.i": "outside the quotation marks the teller says I, me, my, we or our: the teller is a person in the story",
+  "who.o": "the teller speaks of all of them by name or as he, she and they; an I inside the quotation marks belongs to the one who is speaking",
+  "who.talk": "the I, my or we stands inside the quotation marks, so it belongs to the one who is speaking; the teller calls that one by a name",
+  "knows.box": "who knows what is in the box?",
+  "knows.box.why": "the teller has no idea, and Mia lets the teller guess; so she knows more than the teller",
+  "knows.cat": "who knows where the cat is?",
+  "knows.cat.why": "the teller sees the porch and the kitchen and tells us; Ned sees only the kitchen",
+  "knows.fear": "who tells us that Jo is afraid?",
+  "knows.fear.why": "the teller calls her Jo and she, and still knows what she feels inside; a voice outside can do that",
+  "knows.race": "what do we learn about the teller?",
+  "knows.race.why": "the teller believed it, but the brother saw something else; a teller can be honest and wrong",
+  "knows.grandma": "who is seven?",
+  "knows.grandma.why": "Paul Reed made up somebody to tell it; author and teller are two",
+  "knows.window": "what can the teller not know?",
+  "knows.window.why": "the teller can see them but not hear them, so we do not hear the words",
+  "knows.two": "why do the two stories sound so different?",
+  "knows.two.why": "Max does not say that the piece had fallen; what a teller leaves out changes the story",
+  "knows.dragon": "who tells it the second time?",
+  "knows.dragon.why": "I sneezed, and the barn was gone: only the dragon could say that",
+  "knows.switch": "what do we know that Ella and Ben do not?",
+  "knows.switch.why": "we hear both tellers; each of them knows only one side"
+ }
+}

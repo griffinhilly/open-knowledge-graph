@@ -1,0 +1,406 @@
+{
+ "topic": "skip-counting-multiplication-readiness",
+ "understand": {
+  "each": "each number said means one more group of the same size",
+  "zero": "0 is the start, before any group; it does not count as a group",
+  "sum": "5, 10, 15 is 5 + 5 + 5",
+  "equal": "counting in skips works only as long as every group has the same size; a group that differs is added by itself"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "types the total of equal groups"
+  },
+  "sum": {
+   "claim": "recognize",
+   "does": "links a count to the long sum"
+  },
+  "groups": {
+   "claim": "recognize",
+   "does": "tells how many groups a count went through, also from 0"
+  },
+  "catch": {
+   "claim": "explain",
+   "does": "finds what went wrong when someone counts pairs"
+  },
+  "odd-one": {
+   "claim": "transfer",
+   "does": "counts groups when one is different"
+  }
+ },
+ "errors": {
+  "counts-the-groups": {
+   "looks": "gives the number of plates or rows, 6 for 6 plates of 2",
+   "suggests": "may count the groups and not the dots",
+   "next": "touch one group: how many dots in here? how many in all of them?"
+  },
+  "counts-one-group": {
+   "looks": "gives the number in one row or group",
+   "suggests": "may stop after the first one",
+   "next": "point to each row or group in turn: does this one count too?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may be a slip in counting",
+   "next": "work it out a second way and compare"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 5 is 8",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 5 dots in each: is that 8 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "mixes-up-near-ones": {
+   "looks": "one group too many or too few, or the two numbers swapped",
+   "suggests": "may count the 0 as a group, lose track of the groups, or mix up how many groups with how many in each",
+   "next": "put up one finger for each group, none at 0 | then ask: how many are in one group?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "dots-on-plates",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     2,
+     6
+    ],
+    "each": [
+     2,
+     5
+    ],
+    "as": [
+     "plates"
+    ],
+    "plain": true
+   },
+   "items": 8
+  },
+  {
+   "id": "the-long-sum",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "sum",
+    "fresh": "groupSum",
+    "words": "count by {s}s, {g} times",
+    "max": 6,
+    "flip": true
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-groups-was-that",
+   "can": "groups",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "groups",
+    "pairs": [
+     {
+      "q": "2, 4, 6",
+      "a": "3 twos",
+      "near": [
+       "4 twos",
+       "5 twos"
+      ]
+     },
+     {
+      "q": "0, 2, 4, 6, 8",
+      "a": "4 twos",
+      "near": [
+       "5 twos",
+       "6 twos"
+      ]
+     },
+     {
+      "q": "0, 2, 4, 6, 8, 10",
+      "a": "5 twos",
+      "near": [
+       "6 twos",
+       "4 twos"
+      ]
+     },
+     {
+      "q": "2, 4, 6, 8, 10, 12",
+      "a": "6 twos",
+      "near": [
+       "4 twos",
+       "5 twos"
+      ]
+     },
+     {
+      "q": "0, 3, 6, 9",
+      "a": "3 threes",
+      "near": [
+       "4 threes",
+       "5 threes"
+      ]
+     },
+     {
+      "q": "3, 6, 9, 12",
+      "a": "4 threes",
+      "near": [
+       "3 threes",
+       "5 threes",
+       "6 threes"
+      ]
+     },
+     {
+      "q": "0, 3, 6, 9, 12, 15",
+      "a": "5 threes",
+      "near": [
+       "6 threes",
+       "4 threes"
+      ]
+     },
+     {
+      "q": "3, 6, 9, 12, 15, 18",
+      "a": "6 threes",
+      "near": [
+       "4 threes",
+       "5 threes"
+      ]
+     },
+     {
+      "q": "0, 5, 10, 15",
+      "a": "3 fives",
+      "near": [
+       "4 fives",
+       "5 fives"
+      ]
+     },
+     {
+      "q": "0, 5, 10, 15, 20",
+      "a": "4 fives",
+      "near": [
+       "5 fives",
+       "3 fives"
+      ]
+     },
+     {
+      "q": "5, 10, 15, 20, 25",
+      "a": "5 fives",
+      "near": [
+       "3 fives",
+       "4 fives",
+       "6 fives"
+      ]
+     },
+     {
+      "q": "5, 10, 15, 20, 25, 30",
+      "a": "6 fives",
+      "near": [
+       "4 fives",
+       "5 fives"
+      ]
+     },
+     {
+      "q": "0, 10, 20, 30",
+      "a": "3 tens",
+      "near": [
+       "4 tens",
+       "5 tens"
+      ]
+     },
+     {
+      "q": "10, 20, 30, 40",
+      "a": "4 tens",
+      "near": [
+       "3 tens",
+       "5 tens",
+       "6 tens"
+      ]
+     },
+     {
+      "q": "0, 10, 20, 30, 40, 50",
+      "a": "5 tens",
+      "near": [
+       "6 tens",
+       "3 tens"
+      ]
+     },
+     {
+      "q": "10, 20, 30, 40, 50, 60",
+      "a": "6 tens",
+      "near": [
+       "4 tens",
+       "5 tens"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-sock-counter",
+   "can": "catch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": 4,
+      "how": "leave out the third pair",
+      "said": "2, 4, 6",
+      "ok": "not right",
+      "f": "one pair was left out; there are 8 socks"
+     },
+     {
+      "k": 3,
+      "how": "touch the last pair twice",
+      "said": "2, 4, 6, 8",
+      "ok": "not right",
+      "f": "one pair was counted twice; there are 6 socks"
+     },
+     {
+      "k": 4,
+      "how": "touch the first pair as you say 0, then go on",
+      "said": "0, 2, 4, 6",
+      "ok": "not right",
+      "f": "the first pair got the 0; 0 comes before you touch any pair; there are 8 socks"
+     },
+     {
+      "k": 5,
+      "how": "touch each pair once",
+      "said": "2, 4, 6, 8, 10",
+      "ok": "right",
+      "f": "five pairs, five numbers, 10 socks"
+     },
+     {
+      "k": 3,
+      "how": "touch each pair once",
+      "said": "2, 3, 4",
+      "ok": "not right",
+      "f": "after the first pair the count went on by ones; there are 6 socks"
+     }
+    ]
+   },
+   "materials": "{k} pairs of socks",
+   "setup": "lay the {k} pairs in a row | say: now I count like someone who may still be learning | {how} | one touch for each number: {said}",
+   "ask": "ask: is that right? if not, what went wrong? | then: show how to count them | ask: how many pairs? how many socks? which numbers tell you that? | answer: {ok} | {f}",
+   "watch": [
+    {
+     "see": "watches the hand and the numbers together",
+     "means": "may link each number to one group",
+     "next": "do another one, with a new slip or none"
+    },
+    {
+     "see": "says only what the right count is",
+     "means": "right | the reason is still missing",
+     "next": "ask: at which pair did it go wrong, or how do you know that none was missed?"
+    },
+    {
+     "see": "says the number of socks when asked for the pairs",
+     "means": "may mix up how many groups and how many in all",
+     "next": "put up a finger for each pair, then count the fingers"
+    },
+    {
+     "see": "is not sure",
+     "means": "may need it slower",
+     "next": "say the count again and stop after each pair"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-is-different",
+   "can": "odd-one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "5, 5, 4 and 5",
+      "s": 5,
+      "t": 19,
+      "h": "count 5, 10, 15 and add the 4: 19; or count as if all were 5, 20, and take 1 off"
+     },
+     {
+      "g": "2, 2, 3 and 2",
+      "s": 2,
+      "t": 9,
+      "h": "count 2, 4, 6 and add the 3: 9; or count as if all were 2, 8, and put 1 on"
+     },
+     {
+      "g": "10, 10, 10 and 7",
+      "s": 10,
+      "t": 37,
+      "h": "count 10, 20, 30 and add the 7: 37"
+     },
+     {
+      "g": "5, 5, 5 and 6",
+      "s": 5,
+      "t": 21,
+      "h": "count 5, 10, 15 and add the 6: 21; or count as if all were 5, 20, and put 1 on"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw 4 circles with {g} dots",
+   "ask": "ask: can you count these dots by {s}s? | say: find a quick way to know how many there are, without counting every dot | ask: why does it not work with {s}s all the way? | answer: {t} | {h}",
+   "watch": [
+    {
+     "see": "counts the equal ones in skips, then adds the other one by itself",
+     "means": "may know that a skip stands for a group of that size",
+     "next": "ask: draw one for me with two groups that differ"
+    },
+    {
+     "see": "counts by {s}s four times",
+     "means": "may count the circles without looking into them",
+     "next": "ask: how many are in this one?"
+    },
+    {
+     "see": "counts every dot",
+     "means": "right and slow",
+     "next": "cover the one that differs: how many are here? now add it"
+    },
+    {
+     "see": "says that it cannot be done with skips",
+     "means": "right for all of them | not for the equal ones",
+     "next": "ask: which ones could you count in skips?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the × sign": "skip-counting-as-multiplication",
+  "pairs of children, tallies, coins": "the three fluency pages"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf",
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2004%20Annual%20Conference%20Proceedings/RP222004%20Ell%20Irwin%20McNaughton.pdf"
+ ],
+ "lines": {
+  "sum": "Which long sum goes with this count?",
+  "sum.flip": "Which count goes with this sum?",
+  "sum.why": "the number after \"by\" is the one that is added; the number of times tells how often it stands in the sum",
+  "groups": "How many groups were counted?",
+  "groups.why": "each number after the start is one more group; 0 is the start and is no group"
+ }
+}

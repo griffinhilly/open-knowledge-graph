@@ -29,7 +29,17 @@ status: validated
 Near doubles are facts where one addend is one more than the other, like 5 + 6, 7 + 8, or 3 + 4. Students can use known doubles as a starting point: since 5 + 5 = 10, then 5 + 6 must be one more, or 11. This strategy connects to deeper understanding of number relationships.
 
 ## How It's Best Learned
-Start with known doubles, then show how near-doubles are 'just one more.' Use visual models like ten-frames or number lines to demonstrate this relationship.
+Start with a double your child knows, such as 5 and 5, and check it by building two towers. Put one more block on one tower. Ask, "5 and 6, how many now? How do you know?"
+
+Then show the other neighbor. 6 and 6 is 12. Take one off and you have 5 and 6 again. Both ways give 11.
+
+Next, just say the numbers, such as 7 and 8, and ask which double could help. Do the same with 6 and 7, 8 and 9, and with the bigger number first, such as 8 and 7. For more, try 6 and 8: move one over to make 7 and 7.
+
+Every way that gives the right number is right. Counting all from one only takes more counting. Use no clock: a child who takes long may be working it out.
+
+If your child is stuck on the double, build it, or use one they know better. If they go the wrong way, ask, "Is it more than your double, or less?" Look at the towers together.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks.
 
 ## Common Misconceptions
 - The near-double of 7 + 8 is 7 + 7, so the answer is 14. (The double is only the starting point. Add one more to get 15.)
@@ -67,7 +77,7 @@ Start with known doubles, then show how near-doubles are 'just one more.' Use vi
 - question: "To use the near-doubles strategy, you must first count both addends on your fingers to confirm they are one apart before using the doubles fact."
   type: true-false
   answer: false
-  explanation: "The strategy does not require finger-counting. You recognize from the numbers themselves that they are one apart (e.g., 8 and 9 look like neighbors), recall the doubles fact for the smaller number, and add one. Counting on fingers would be slower and would miss the whole efficiency the strategy provides."
+  explanation: "The strategy does not require finger-counting. You recognize from the numbers themselves that they are one apart (e.g., 8 and 9 look like neighbors), recall the doubles fact for the smaller number, and add one. Counting on fingers is fine as a check, but it is not needed for this step."
 
 - question: "Explain how you would use the near-doubles strategy to solve 9 + 8, and why this is faster than counting up from 1."
   type: short-answer
@@ -79,7 +89,7 @@ Start with known doubles, then show how near-doubles are 'just one more.' Use vi
 
 You already know your doubles facts: 1+1=2, 2+2=4, 3+3=6, 4+4=8, 5+5=10, 6+6=12, 7+7=14, 8+8=16, 9+9=18. Those facts live in your memory, ready to use. The near-doubles strategy is about using what you already know to figure out something you haven't memorized yet — by recognizing that some addition problems are just one step away from a fact you already have.
 
-Here's how it works: "near doubles" are pairs where the two numbers are one apart, like 5 and 6, or 7 and 8. When you see 5 + 6, you can think: "I know 5 + 5 = 10. And 6 is just one more than 5, so 5 + 6 must be one more than 10, which is 11." You don't have to count from zero — you use the **known doubles fact as a launching pad** and take one hop. This is much faster than counting on your fingers or starting over from scratch.
+Here's how it works: "near doubles" are pairs where the two numbers are one apart, like 5 and 6, or 7 and 8. When you see 5 + 6, you can think: "I know 5 + 5 = 10. And 6 is just one more than 5, so 5 + 6 must be one more than 10, which is 11." You don't have to count from zero — you use the **known doubles fact as a launching pad** and take one hop. It takes fewer steps than counting everything from one, though counting gives the right answer too.
 
 Let's try a few. You know 7 + 7 = 14. So what is 7 + 8? Eight is one more than 7, so the answer is one more than 14: it's 15. What about 6 + 7? Six and seven are one apart, and you know 6 + 6 = 12, so 6 + 7 = 13. What about 4 + 5? Four plus four is 8, and five is one more than four, so 4 + 5 = 9. The pattern always works: when two numbers are one apart, use the smaller number's double and add one more.
 

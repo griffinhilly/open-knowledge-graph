@@ -1,0 +1,181 @@
+{
+ "title": "Measuring in inches and centimeters",
+ "intro": "Your child is learning that the smaller the unit, the more of them fit. The same thing has a larger number in centimeters than in inches.",
+ "errors": {
+  "thinks-they-match": {
+   "means": "This may be a guess. Your child may not know yet how the units compare.",
+   "next": "4 inches are about 10 centimeters. Go on from there."
+  },
+  "goes-by-the-number": {
+   "means": "Your child may not be looking at the unit.",
+   "next": "Show one of each unit, then look again."
+  },
+  "one-off": {
+   "means": "Your child may have lost count, or typed the wrong key.",
+   "next": "Count again, with a finger on each."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Draw one large unit filled with small ones."
+  },
+  "overlooks-that-they-match": {
+   "means": "Your child may be going by the numbers, or may not know yet how the units compare.",
+   "next": "An inch is about 2 and a half centimeters, so 2 inches are about 5."
+  },
+  "blames-the-thing": {
+   "means": "This may be a guess.",
+   "next": "Ask, \"Does a book grow?\""
+  },
+  "accepts-two-answers": {
+   "means": "Your child may think that measuring is a matter of opinion.",
+   "next": "Ask, \"The same book, in the same inches: can it be 7 and 9?\""
+  },
+  "counts-the-marks": {
+   "means": "Your child may be counting the marks, not the spaces.",
+   "next": "Hop from mark to mark and count the hops."
+  },
+  "thinks-small-units-give-small-numbers": {
+   "means": "Your child may be thinking of the size of the unit, not of how many fit.",
+   "next": "Ask, \"Do you need more big steps or more small steps for the same way?\""
+  },
+  "thinks-one-must-be-wrong": {
+   "means": "Your child may expect one right number, whatever the unit.",
+   "next": "Ask, \"Did they use the same unit?\""
+  },
+  "mixes-the-two-units": {
+   "means": "Your child may not be looking at which side of the ruler is meant.",
+   "next": "Find the letters in or cm on the ruler."
+  },
+  "always-takes-the-lower": {
+   "means": "Your child may have learned to read what is behind the end.",
+   "next": "Ask, \"Which mark is closer?\""
+  },
+  "goes-by-the-unit": {
+   "means": "Your child may think that inches always win, because an inch is longer.",
+   "next": "Change the inches to centimeters first, then compare the numbers."
+  }
+ },
+ "tasks": {
+  "inches-against-centimeters": {
+   "title": "Which is longer?",
+   "about": "This checks whether your child can compare lengths in inches with lengths in centimeters."
+  },
+  "what-does-the-number-tell": {
+   "title": "What the number tells",
+   "about": "This checks whether your child can judge what a number tells, and whether two numbers can both be right."
+  },
+  "which-unit-did-they-use": {
+   "title": "Which unit was it?",
+   "materials": "You need {t}, a ruler or tape measure with inches and centimeters, and paper.",
+   "setup": "Before you start, measure each of the three to the nearest whole number, some in inches and some in centimeters. Write only the thing and the number, no unit. Put the ruler away.",
+   "say": "Say, \"Somebody forgot the units. Which numbers are inches, and which are centimeters? How can you tell without a ruler?\" Your child writes in or cm behind each. Then your child measures to check. Ask, \"What would the other number be?\"",
+   "watch": [
+    {
+     "see": "Shows an inch or a centimeter with the fingers and steps it along the thing.",
+     "means": "Your child has a picture of the unit and uses it.",
+     "next": "Ask, \"What would the number be in the other unit?\""
+    },
+    {
+     "see": "Says the large numbers are centimeters.",
+     "means": "This often works, but goes by the number only.",
+     "next": "Point to one of the numbers. Ask, \"Could it be the other unit too? How long would the thing be then?\""
+    },
+    {
+     "see": "Guesses.",
+     "means": "Your child may have no picture of the units yet.",
+     "next": "Look for an inch and a centimeter on your child's own hand first."
+    },
+    {
+     "see": "Gets a number that is one off when checking.",
+     "means": "The end may lie between two marks, or the start was not at 0.",
+     "next": "Measure it together."
+    }
+   ],
+   "safety": "Keep nothing sharp on the table. Put the ruler away after."
+  },
+  "how-much-longer": {
+   "title": "How much longer?",
+   "materials": "You need {a} and {b}, a ruler with inches and centimeters, and paper.",
+   "setup": "Your child measures both in inches, to the nearest whole inch, and writes the numbers. If the two come out less than 2 inches apart, take another pair.",
+   "say": "Ask, \"How many inches longer is one than the other?\" Then ask, \"If we do it all again in centimeters, will the difference be a larger number, a smaller one or the same? Why?\" Measure again and see. Answer: a larger number. The piece that is left over is as long as before, but counted in smaller steps.",
+   "watch": [
+    {
+     "see": "Says larger, because the steps are smaller.",
+     "means": "Your child may see that the difference is a length like any other.",
+     "next": "Ask, \"Can you show that piece with your fingers?\""
+    },
+    {
+     "see": "Says the same, because the things did not change.",
+     "means": "Your child is right about the piece, not about the number.",
+     "next": "Lay the piece out with centimeters and count them."
+    },
+    {
+     "see": "Adds the two numbers.",
+     "means": "Longer may sound like more, and more like add.",
+     "next": "Lay both side by side with one end of each level. Ask, \"Where is the bit that is left over?\""
+    },
+    {
+     "see": "The two differences do not fit well together.",
+     "means": "Rounding does that, and an inch is a coarse step.",
+     "next": "Ask, \"Which of the two tells it more exactly?\""
+    }
+   ],
+   "safety": "Keep pencil points away from faces."
+  },
+  "draw-it-without-a-ruler": {
+   "title": "Draw it without a ruler",
+   "materials": "You need paper, a pencil and a ruler, face down.",
+   "setup": "The ruler stays face down until both lines are drawn.",
+   "say": "Say, \"Draw a line that you think is {n} long. No ruler.\" Then, \"Draw one that is {m} long.\" Turn the ruler over and measure both. Ask, \"Were they too long or too short?\" Your child draws both again on a new sheet, then measures again. Ask, \"What did you think of while drawing?\"",
+   "watch": [
+    {
+     "see": "Steps along with a thumb or a finger, or thinks of a thing of that length.",
+     "means": "Your child has something to compare with, which is what guessing well needs.",
+     "next": "Ask, \"What do you use for an inch? And for a centimeter?\""
+    },
+    {
+     "see": "Draws both lines too short, or both too long.",
+     "means": "This is common. The picture of the unit is still loose.",
+     "next": "Look at one inch and one centimeter for a moment, hide them and draw again."
+    },
+    {
+     "see": "The line in inches comes out like centimeters, or the other way round.",
+     "means": "Your child may be swapping the two units.",
+     "next": "Draw one inch and one centimeter side by side, with their names."
+    },
+    {
+     "see": "Wants to rub out until it is exact.",
+     "means": "Your child may think a guess must hit the number.",
+     "next": "Say, \"Being near is the aim. The second try only has to be closer.\""
+    }
+   ],
+   "safety": "Keep pencil points away from faces."
+  }
+ },
+ "lines": {
+  "cross": "Which one is longer? Tap one. Then tap the check mark.",
+  "cross.red": "An inch is about two and a half centimeters. Change the inches to centimeters, then compare.",
+  "cross.blue": "An inch is about two and a half centimeters. Change the inches to centimeters, then compare.",
+  "cross.same": "2 inches are about 5 centimeters. The numbers differ, but the length is about the same.",
+  "tell.spoon": "What will the new number be? Tap one. Then tap the check mark.",
+  "tell.spoon.why": "Centimeters are smaller, so more of them fit: about two and a half for each inch.",
+  "tell.book": "About how many inches is that? Tap one. Then tap the check mark.",
+  "tell.book.why": "Inches are longer, so fewer fit: 10 inches are about 25 centimeters.",
+  "tell.string": "About how many inches is that? Tap one. Then tap the check mark.",
+  "tell.string.why": "Inches are longer, so fewer fit: about 4 inches for every 10 centimeters.",
+  "tell.clips": "Who measured well? Tap one. Then tap the check mark.",
+  "tell.clips.why": "More small clips fit than large ones, so both can be right.",
+  "tell.seven-nine": "What do you think of these two numbers? Tap one. Then tap the check mark.",
+  "tell.seven-eighteen": "What do you think of these two numbers? Tap one. Then tap the check mark.",
+  "tell.seven-nine.why": "The same side in the same unit has one length, so at least one number is wrong.",
+  "tell.seven-eighteen.why": "7 inches are about 18 centimeters. These are two units for one length.",
+  "tell.between": "What do you write down? Tap one. Then tap the check mark.",
+  "tell.between.why": "Take the nearer mark, and keep the unit.",
+  "tell.box": "Will the box fit? Tap one. Then tap the check mark.",
+  "tell.box.why": "10 inches are about 25 centimeters, and the gap has only 20.",
+  "tell.ribbon": "Is the ribbon long enough? Tap one. Then tap the check mark.",
+  "tell.ribbon.why": "5 inches are more than 12 centimeters, and 10 are needed.",
+  "tell.touch": "How long is the strip? Tap one. Then tap the check mark.",
+  "tell.touch.why": "The spaces count, not the marks. Between four marks lie three spaces."
+ }
+}

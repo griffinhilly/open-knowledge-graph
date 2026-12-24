@@ -1,0 +1,522 @@
+{
+ "topic": "mental-math-two-digit-subtraction-2nd",
+ "understand": {
+  "distance": "minus also asks: how far is it from one number to the other? going up finds it",
+  "back": "taking away a rounder number that is too large: give the extra back",
+  "sum": "when going up, the answer is all the jumps together, not the place where they end",
+  "choose": "the numbers can make one way shorter; every way that gives the right answer is right"
+ },
+ "can": {
+  "same": {
+   "claim": "recognize",
+   "does": "finds how to put a rounded number right"
+  },
+  "near": {
+   "claim": "produce",
+   "does": "takes away a number just below a ten"
+  },
+  "any": {
+   "claim": "produce",
+   "does": "takes away two-digit numbers in the head"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why some comes back after rounding up"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses between going up and going down"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds how much is still to come"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "puts the rounded number right in the wrong direction or by the wrong amount",
+   "suggests": "may not be sure if too much or too little was taken",
+   "next": "think of paying: did you hand over too much or too little?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one with other numbers",
+   "suggests": "may be guessing",
+   "next": "find the ones that begin with the same number first"
+  },
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger: 45 − 18 is 33",
+   "suggests": "may work digit by digit and turn the ones round",
+   "next": "count up from 18 to 45 and compare"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "ten too large: 45 − 18 is 37",
+   "suggests": "may forget that a ten was used for the ones",
+   "next": "add the answer to the number taken away: do you get back to the start?"
+  },
+  "other-sum": {
+   "looks": "does the other sum: adds for minus, or takes away for plus",
+   "suggests": "may not have looked at the sign",
+   "next": "read the sum aloud, with the sign"
+  }
+ },
+ "tasks": [
+  {
+   "id": "give-back-or-take-more",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "round",
+    "pairs": [
+     {
+      "q": "71 − 29",
+      "a": "71 − 30 + 1",
+      "near": [
+       "71 − 30 − 1",
+       "71 − 30 + 2",
+       "71 − 30 − 2"
+      ]
+     },
+     {
+      "q": "71 − 31",
+      "a": "71 − 30 − 1",
+      "near": [
+       "71 − 30 + 1",
+       "71 − 30 + 2",
+       "71 − 30 − 2"
+      ]
+     },
+     {
+      "q": "71 − 28",
+      "a": "71 − 30 + 2",
+      "near": [
+       "71 − 30 + 1",
+       "71 − 30 − 1",
+       "71 − 30 − 2"
+      ]
+     },
+     {
+      "q": "71 − 32",
+      "a": "71 − 30 − 2",
+      "near": [
+       "71 − 30 + 1",
+       "71 − 30 − 1",
+       "71 − 30 + 2"
+      ]
+     },
+     {
+      "q": "64 − 39",
+      "a": "64 − 40 + 1",
+      "near": [
+       "64 − 40 − 1",
+       "64 − 40 + 2",
+       "64 − 40 − 2"
+      ]
+     },
+     {
+      "q": "64 − 41",
+      "a": "64 − 40 − 1",
+      "near": [
+       "64 − 40 + 1",
+       "64 − 40 + 2",
+       "64 − 40 − 2"
+      ]
+     },
+     {
+      "q": "64 − 38",
+      "a": "64 − 40 + 2",
+      "near": [
+       "64 − 40 + 1",
+       "64 − 40 − 1",
+       "64 − 40 − 2"
+      ]
+     },
+     {
+      "q": "64 − 42",
+      "a": "64 − 40 − 2",
+      "near": [
+       "64 − 40 + 1",
+       "64 − 40 − 1",
+       "64 − 40 + 2"
+      ]
+     },
+     {
+      "q": "83 − 49",
+      "a": "83 − 50 + 1",
+      "near": [
+       "83 − 50 − 1",
+       "83 − 50 + 2",
+       "83 − 50 − 2"
+      ]
+     },
+     {
+      "q": "83 − 51",
+      "a": "83 − 50 − 1",
+      "near": [
+       "83 − 50 + 1",
+       "83 − 50 + 2",
+       "83 − 50 − 2"
+      ]
+     },
+     {
+      "q": "83 − 48",
+      "a": "83 − 50 + 2",
+      "near": [
+       "83 − 50 + 1",
+       "83 − 50 − 1",
+       "83 − 50 − 2"
+      ]
+     },
+     {
+      "q": "83 − 52",
+      "a": "83 − 50 − 2",
+      "near": [
+       "83 − 50 + 1",
+       "83 − 50 − 1",
+       "83 − 50 + 2"
+      ]
+     },
+     {
+      "q": "95 − 19",
+      "a": "95 − 20 + 1",
+      "near": [
+       "95 − 20 − 1",
+       "95 − 20 + 2",
+       "95 − 20 − 2"
+      ]
+     },
+     {
+      "q": "95 − 21",
+      "a": "95 − 20 − 1",
+      "near": [
+       "95 − 20 + 1",
+       "95 − 20 + 2",
+       "95 − 20 − 2"
+      ]
+     },
+     {
+      "q": "95 − 18",
+      "a": "95 − 20 + 2",
+      "near": [
+       "95 − 20 + 1",
+       "95 − 20 − 1",
+       "95 − 20 − 2"
+      ]
+     },
+     {
+      "q": "95 − 22",
+      "a": "95 − 20 − 2",
+      "near": [
+       "95 − 20 + 1",
+       "95 − 20 − 1",
+       "95 − 20 + 2"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "take-away-28-or-29",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     41,
+     96
+    ],
+    "b": [
+     28,
+     29
+    ],
+    "trades": [
+     1,
+     1
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "any-two-digit-numbers",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     31,
+     96
+    ],
+    "b": [
+     13,
+     68
+    ],
+    "trades": [
+     1,
+     1
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-change-comes-back",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": 71,
+      "p": 29,
+      "t": 30,
+      "d": 1,
+      "l": 41,
+      "a": 42,
+      "w": 40
+     },
+     {
+      "x": 54,
+      "p": 18,
+      "t": 20,
+      "d": 2,
+      "l": 34,
+      "a": 36,
+      "w": 32
+     },
+     {
+      "x": 83,
+      "p": 39,
+      "t": 40,
+      "d": 1,
+      "l": 43,
+      "a": 44,
+      "w": 42
+     },
+     {
+      "x": 60,
+      "p": 28,
+      "t": 30,
+      "d": 2,
+      "l": 30,
+      "a": 32,
+      "w": 28
+     },
+     {
+      "x": 92,
+      "p": 47,
+      "t": 50,
+      "d": 3,
+      "l": 42,
+      "a": 45,
+      "w": 39
+     }
+    ]
+   },
+   "materials": "none | paper and pencil to draw it",
+   "setup": "a story: you have ${x} and buy something for ${p}",
+   "ask": "say: you hand over ${t} | ask: how much is still in your hand? what does the shop give back? how much do you have then? | then: how does that help with {x} − {p}? | answer: ${l} in your hand, ${d} back, ${a} altogether | {x} − {t} + {d} = {a}",
+   "watch": [
+    {
+     "see": "says that too much was taken, so some comes back",
+     "means": "may know why something is added",
+     "next": "ask: what if you hand over less than the price first, and the rest after?"
+    },
+    {
+     "see": "takes {d} more away and gets {w}",
+     "means": "may think that up means more to take",
+     "next": "ask: does the shop want more money from you, or give some back?"
+    },
+    {
+     "see": "stops at {l}",
+     "means": "may forget the change",
+     "next": "ask: did it really cost ${t}?"
+    },
+    {
+     "see": "works out {x} − {p} in another way, gets {a}",
+     "means": "right",
+     "next": "ask: do both ways come to the same? why?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "up-or-down",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": 62,
+      "n": 57,
+      "s": 5,
+      "a": 5,
+      "b": 57,
+      "u": "57 to 60 is 3, 60 to 62 is 2"
+     },
+     {
+      "x": 83,
+      "n": 78,
+      "s": 4,
+      "a": 5,
+      "b": 79,
+      "u": "78 to 80 is 2, 80 to 83 is 3"
+     },
+     {
+      "x": 71,
+      "n": 66,
+      "s": 6,
+      "a": 5,
+      "b": 65,
+      "u": "66 to 70 is 4, 70 to 71 is 1"
+     },
+     {
+      "x": 54,
+      "n": 48,
+      "s": 7,
+      "a": 6,
+      "b": 47,
+      "u": "48 to 50 is 2, 50 to 54 is 4"
+     },
+     {
+      "x": 90,
+      "n": 86,
+      "s": 3,
+      "a": 4,
+      "b": 87,
+      "u": "86 to 90 is 4"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {x} − {n} and {x} − {s} | draw an empty number line for each",
+   "ask": "say: do not work them out yet | ask: for each one, would you go up from the small number or down from the large one? why? | then draw the jumps | ask: where in your drawing is the answer? | answer: {x} − {n} = {a}, short to go up: {u} | {x} − {s} = {b}, short to go down | the other way round is right too, only longer",
+   "watch": [
+    {
+     "see": "goes up for numbers that lie close, down when little is taken",
+     "means": "may choose by looking at the distance",
+     "next": "ask: which way would you take for 80 − 41?"
+    },
+    {
+     "see": "goes down for both, right answers",
+     "means": "right | one of them is a long way",
+     "next": "count the jumps in both drawings"
+    },
+    {
+     "see": "goes up from {n} and answers {x}",
+     "means": "may take the place where the jumps end for the answer",
+     "next": "trace the jumps with a finger: how far was it?"
+    },
+    {
+     "see": "mixes the two ways in one drawing",
+     "means": "may add jumps where they should be taken",
+     "next": "start again with one arrow: up or down?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-much-is-still-to-come",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a book has 94 pages, and you are on page 57",
+      "x": 94,
+      "y": 57,
+      "q": "how many pages are still to come after this one?",
+      "a": 37,
+      "s": "57 to 60 is 3, to 90 is 30, to 94 is 4"
+     },
+     {
+      "w": "a puzzle has 80 pieces, and 46 are in place",
+      "x": 80,
+      "y": 46,
+      "q": "how many are still loose?",
+      "a": 34,
+      "s": "46 to 50 is 4, to 80 is 30"
+     },
+     {
+      "w": "a train ride is 75 minutes long, and 38 minutes have passed",
+      "x": 75,
+      "y": 38,
+      "q": "how many minutes are left?",
+      "a": 37,
+      "s": "38 to 40 is 2, to 70 is 30, to 75 is 5"
+     },
+     {
+      "w": "one tree is 63 feet tall, another 29 feet",
+      "x": 63,
+      "y": 29,
+      "q": "how many feet taller is the first?",
+      "a": 34,
+      "s": "29 to 30 is 1, to 60 is 30, to 63 is 3"
+     }
+    ]
+   },
+   "materials": "none | paper for a check",
+   "setup": "on the way, or at a table | tell: {w}",
+   "ask": "ask: {q} try it in your head | ask: how did you do it? | then: how can you check it with plus? | answer: {a} | one way: {s} | check: {y} + {a} = {x}",
+   "watch": [
+    {
+     "see": "finds {a} and checks it by adding",
+     "means": "may see that minus and plus belong together",
+     "next": "ask: and if it were one less to start with?"
+    },
+    {
+     "see": "is ten too high",
+     "means": "may forget that a ten was used up",
+     "next": "add the answer to {y}: where do you land?"
+    },
+    {
+     "see": "takes the smaller digit from the larger",
+     "means": "may turn the ones round",
+     "next": "go up from {y} in jumps and compare"
+    },
+    {
+     "see": "loses the jumps on the way",
+     "means": "a lot to keep in mind",
+     "next": "write down only the size of each jump"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "small numbers": "mental-math-strategies-subtraction-1st",
+  "sums written in columns": "later topic",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ },
+ "sources": [
+  "https://theconversation.com/jump-split-or-make-to-the-next-10-strategies-to-teach-maths-have-changed-since-you-were-at-school-150262"
+ ],
+ "lines": {
+  "round": "Which one gives the same answer?",
+  "round.why": "when you took too much, give the extra back; when you took too little, take the rest too"
+ }
+}

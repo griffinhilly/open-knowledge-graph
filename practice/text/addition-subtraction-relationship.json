@@ -1,0 +1,146 @@
+{
+ "title": "How adding and taking away connect",
+ "intro": "Your child is learning that taking away as many as you put in brings back the starting number, even one nobody knows. A known adding sum can answer a take-away, and can check it.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the first number itself, lost one, or counted one twice.",
+   "next": "Do the same sum with blocks. Say the first number, then count on from the next one."
+  },
+  "repeats-a-number": {
+   "means": "Your child may take a number they heard for the answer, or may not know yet what is asked.",
+   "next": "Lay out the blocks and ask, \"Which ones are we looking for?\""
+  },
+  "other-way-round": {
+   "means": "Your child may have missed the sign or the words.",
+   "next": "Tell it as a tiny story. Ask, \"Did some come, or did some go?\""
+  },
+  "adds-what-it-sees": {
+   "means": "Your child may see a plus sign and add, without looking at where the gap is.",
+   "next": "Lay out the first number, then add blocks one by one until the total is there. Ask, \"How many came?\""
+  }
+ },
+ "tasks": {
+  "secret-box": {
+   "title": "The secret box",
+   "materials": "{m} large blocks and a box with a lid. Nothing to write with.",
+   "setup": "While your child is not looking, put 8 blocks in the box and shut the lid. Keep {i} blocks outside. Say, \"Some blocks are in here. I will not tell you how many.\"",
+   "say": "Your child puts {i} blocks in, counting them out loud. Then your child reaches in and takes {o} out, without counting the rest. Ask, \"Are there more in the box now than at the start? Fewer? Or just as many? How do you know?\" Then ask, \"How can we have as many as at the start?\" The answer is {res}, and {fix}. At the end say, \"There were 8 at the start.\" Do what your child says, then count.",
+   "watch": [
+    {
+     "see": "Gets it right and speaks of both what went in and what came out.",
+     "means": "Your child may know that taking away undoes putting in.",
+     "next": "Ask, \"Would that still be so with a hundred blocks in the box?\""
+    },
+    {
+     "see": "Says, \"I cannot know. You did not tell me how many.\"",
+     "means": "This is a sensible thought. Your child may feel that a number is needed.",
+     "next": "Say, \"Let us pretend there were 5. Now pretend there were 6. What do you notice?\""
+    },
+    {
+     "see": "Speaks only of the blocks that went in, or only of those that came out.",
+     "means": "Your child may keep one of the two steps in mind.",
+     "next": "Outside the box, lay the blocks that go in and the blocks that come out side by side, in pairs."
+    },
+    {
+     "see": "Wants to look in and count.",
+     "means": "Counting is a sure way.",
+     "next": "Ask for a guess first, then open the box."
+    },
+    {
+     "see": "Says the right answer, but not why.",
+     "means": "Your child may know it, or may have guessed. There are only three answers.",
+     "next": "Play again with other numbers."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Keep fingers out from under the lid.",
+   "values": {
+    "as many as at the start": "that there are just as many as at the start",
+    "one more than at the start": "that there is one more than at the start",
+    "take 1 out": "you take 1 out",
+    "one fewer than at the start": "that there is one fewer than at the start",
+    "put 1 in": "you put 1 in",
+    "two more than at the start": "that there are two more than at the start",
+    "take 2 out": "you take 2 out",
+    "two fewer than at the start": "that there are two fewer than at the start",
+    "put 2 in": "you put 2 in"
+   }
+  },
+  "the-paper-knows": {
+   "title": "The paper knows",
+   "materials": "{n} large blocks, a box, a towel to cover it, paper and a crayon.",
+   "setup": "Your child puts {a} blocks in the box, then {b} more, and counts them all. Write {a} + {b} = {n}. Leave the paper where you both can see it. Cover the box.",
+   "say": "Your child takes {b} out from under the towel. Ask, \"How many are still in the box? Can the paper help you?\" The answer is {a}. Look and count. Put them all back and cover the box. Your child takes {a} out. Ask again. This time the answer is {b}.",
+   "watch": [
+    {
+     "see": "Looks at the paper or says the adding sum, then answers.",
+     "means": "Your child may use what they know about adding to take away.",
+     "next": "Next time turn the paper over before you ask."
+    },
+    {
+     "see": "Counts back, or uses fingers, and gets there.",
+     "means": "This is a right way too.",
+     "next": "Ask afterwards, \"Where is your number on the paper?\""
+    },
+    {
+     "see": "Says the number that was just taken out.",
+     "means": "Your child may be telling what can be seen.",
+     "next": "Point to the towel and ask, \"And the ones still under here?\""
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may be thinking of the full box.",
+     "next": "Hold up the ones that came out and say, \"These are not in there any more.\""
+    },
+    {
+     "see": "Lifts the towel.",
+     "means": "Seeing feels surer.",
+     "next": "That is fine. Next time ask for a guess first."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Put nothing over a face with the towel. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "put-them-back-and-see": {
+   "title": "Put them back",
+   "materials": "{big} large blocks and a soft toy.",
+   "setup": "Put the blocks in a pile. Hold the toy and call it Toy.",
+   "say": "Say, \"Toy says: {n} take away {k} is {says}. Toy wants to know if that is right.\" Then say, \"{says} should be left, and {k} went away. Let us put them together again.\" Your child lays out {says} blocks, then {k} more. Ask, \"If Toy is right, how many should there be now? How many are there?\" There should be {n}. {says} and {k} make {m}, {v}.",
+   "watch": [
+    {
+     "see": "Says there should be {n}, compares, and decides.",
+     "means": "Your child may see that putting back tests a take-away.",
+     "next": "Let your child give Toy a new sum. Test it in the same way."
+    },
+    {
+     "see": "Works out {n} take away {k} alone, then says if Toy is right.",
+     "means": "This is a right way too.",
+     "next": "Ask, \"And how could the blocks show it to Toy?\""
+    },
+    {
+     "see": "Counts the blocks but does not know what that says about Toy.",
+     "means": "Your child may not link the two sums yet.",
+     "next": "Say, \"At the start Toy had {n}. If everything comes back, how many must there be?\""
+    },
+    {
+     "see": "Says Toy is right, or wrong, before trying, and cannot say why.",
+     "means": "Your child may be guessing, or may trust or mistrust Toy.",
+     "next": "Ask, \"How can we find out?\""
+    },
+    {
+     "see": "Gets a number other than {m}.",
+     "means": "Your child may have missed a block or counted one twice.",
+     "next": "Put them in a row and touch each one."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow.",
+   "values": {
+    "that is not 10, so Toy is wrong; 10 take away 4 is 6": "and that is not 10, so Toy is wrong. 10 take away 4 is 6",
+    "that is not 9, so Toy is wrong; 9 take away 4 is 5": "and that is not 9, so Toy is wrong. 9 take away 4 is 5",
+    "that is not 8, so Toy is wrong; 8 take away 2 is 6": "and that is not 8, so Toy is wrong. 8 take away 2 is 6"
+   }
+  },
+  "sum-with-a-gap": {
+   "title": "Find the number",
+   "about": "Your child picks the number that fits an adding sum, a take-away sum or a sum with a gap, with numbers up to 10."
+  }
+ }
+}

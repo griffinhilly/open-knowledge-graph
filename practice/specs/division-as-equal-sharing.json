@@ -1,0 +1,403 @@
+{
+ "topic": "division-as-equal-sharing",
+ "understand": {
+  "known": "when you share, you know how many there are and how many share; you look for how many each one gets",
+  "fair": "fair: everyone has the same, and as many as possible are given out",
+  "more-friends": "more people sharing the same amount: less for each",
+  "back": "share × people = what there was; this checks the answer",
+  "left": "sometimes some are left over; what to do with them depends on the thing"
+ },
+ "can": {
+  "share": {
+   "claim": "produce",
+   "does": "types the share"
+  },
+  "left": {
+   "claim": "produce",
+   "does": "types the share or what is left"
+  },
+  "choose": {
+   "claim": "recognize",
+   "does": "tells sharing from other stories by the sign that fits"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "says where each one gets more, before working it out"
+  },
+  "rest": {
+   "claim": "transfer",
+   "does": "decides what to do with what is left"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "makes up stories for a division"
+  }
+ },
+ "errors": {
+  "takes-away-instead": {
+   "looks": "takes the second number from the first, so 20 ÷ 4 is 16",
+   "suggests": "may read the sign as minus",
+   "next": "share 20 things among 4 cups: how many in one cup?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the count for each group in a row, then count the groups"
+  },
+  "repeats-a-number": {
+   "looks": "types the number of sharers",
+   "suggests": "may mix up how many share and how many each one gets",
+   "next": "ask: is that the friends, or the things for one friend?"
+  },
+  "counts-what-is-missing": {
+   "looks": "tells how many more would be needed for everyone to get another",
+   "suggests": "may look at the next full round, not at what is left",
+   "next": "share things out; hold up what stays in the pile"
+  },
+  "gives-the-share": {
+   "looks": "tells how many each one gets, not what is left",
+   "suggests": "may answer the other question",
+   "next": "ask: which ones did nobody get?"
+  },
+  "stops-too-early": {
+   "looks": "leaves too many over, or gives one too few each",
+   "suggests": "may stop while there is still enough for one more round",
+   "next": "ask: is there enough left for everyone to get one more?"
+  },
+  "rounds-up": {
+   "looks": "gives each one more than there is",
+   "suggests": "may give the leftovers out though they do not go round",
+   "next": "multiply the share by the friends: is it more than there was?"
+  },
+  "gives-the-rest": {
+   "looks": "tells what is left, not the share",
+   "suggests": "may answer the other question",
+   "next": "ask: how many does one friend hold?"
+  },
+  "chooses-another-way": {
+   "looks": "picks a sign that does not fit the story",
+   "suggests": "may go by the numbers or one word, not by what happens",
+   "next": "draw the story: is something added, taken, repeated or shared?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "share-it-out",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-sign-fits",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "÷",
+     "×",
+     "−"
+    ],
+    "small": [
+     2,
+     6
+    ],
+    "max": 40,
+    "only": [
+     "share",
+     "in-each",
+     "every-day",
+     "left",
+     "the-others"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "some-left-over",
+   "can": "left",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "leftOver",
+   "params": {
+    "size": [
+     2,
+     5
+    ],
+    "each": [
+     2,
+     8
+    ],
+    "asks": [
+     "each",
+     "left"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-would-you-rather-sit",
+   "can": "predict",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "a": 3,
+      "b": 4,
+      "ea": 4,
+      "eb": 3,
+      "win": "first",
+      "lose": "second"
+     },
+     {
+      "n": 20,
+      "a": 5,
+      "b": 4,
+      "ea": 4,
+      "eb": 5,
+      "win": "second",
+      "lose": "first"
+     },
+     {
+      "n": 24,
+      "a": 4,
+      "b": 6,
+      "ea": 6,
+      "eb": 4,
+      "win": "first",
+      "lose": "second"
+     },
+     {
+      "n": 18,
+      "a": 6,
+      "b": 3,
+      "ea": 3,
+      "eb": 6,
+      "win": "second",
+      "lose": "first"
+     },
+     {
+      "n": 30,
+      "a": 5,
+      "b": 6,
+      "ea": 6,
+      "eb": 5,
+      "win": "first",
+      "lose": "second"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw two tables: at the first sit {a} children, at the second {b} | each table gets {n} strawberries, only as a drawing",
+   "ask": "ask before any working out: at which table does each child get more? why? | then share them out, by drawing or in your head | answer: at the first table {ea} each, at the second {eb} each: the {win} table; more children, smaller share",
+   "watch": [
+    {
+     "see": "says the {win} table, because fewer children share",
+     "means": "may see how the share depends on the number of people",
+     "next": "ask: how many children would get just one each?"
+    },
+    {
+     "see": "says the {lose} table",
+     "means": "may think that more people means more for each",
+     "next": "deal out one round at both tables: how much is gone?"
+    },
+    {
+     "see": "says the same, because both have {n}",
+     "means": "true about the total | may not look at the share",
+     "next": "ask: how many does one child get here? and there?"
+    },
+    {
+     "see": "works out both, then answers",
+     "means": "right | a sure way",
+     "next": "next time ask for a guess first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-to-do-with-the-rest",
+   "can": "rest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 14,
+      "things": "crackers",
+      "p": 4,
+      "e": 3,
+      "r": 2,
+      "idea": "break both in half: 3 and a half each; or save them",
+      "cut": "works well here"
+     },
+     {
+      "n": 14,
+      "things": "pencils",
+      "p": 4,
+      "e": 3,
+      "r": 2,
+      "idea": "take turns with them, or keep them for the next one who needs one",
+      "cut": "half a pencil is not much use, but fair"
+     },
+     {
+      "n": 9,
+      "things": "pancakes",
+      "p": 2,
+      "e": 4,
+      "r": 1,
+      "idea": "cut it in half: 4 and a half each",
+      "cut": "works well here"
+     },
+     {
+      "n": 22,
+      "things": "playing cards",
+      "p": 4,
+      "e": 5,
+      "r": 2,
+      "idea": "lay them aside for this game, or put them in the middle",
+      "cut": "a cut card spoils the game, but the idea is fair"
+     },
+     {
+      "n": 16,
+      "things": "books",
+      "p": 3,
+      "e": 5,
+      "r": 1,
+      "idea": "read it together, or take turns",
+      "cut": "a book cannot be used in parts, but the idea is fair"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or paper scraps to deal out",
+   "setup": "say: we only pretend: {n} {things} for {p} children",
+   "ask": "ask: how many whole ones does each get? how many are left? | then: what could they do with the rest, so that it is fair? | answer: {e} each, {r} left over | fair ideas: {idea}",
+   "watch": [
+    {
+     "see": "gives everyone the same and has a fair idea for the rest",
+     "means": "may see that the thing decides what to do",
+     "next": "ask: what if there was one more? would it come out?"
+    },
+    {
+     "see": "gives the rest to some of them",
+     "means": "then it is not equal | real life does it like that at times",
+     "next": "ask: who has more now? is there a way that is fair?"
+    },
+    {
+     "see": "stops while there is enough for one more round",
+     "means": "may be unsure when to stop",
+     "next": "ask: could everyone get one more?"
+    },
+    {
+     "see": "wants to cut or break them",
+     "means": "{cut}",
+     "next": "ask: how much would each get then?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-stories-for-one-sum",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 15,
+      "d": 3,
+      "q": 5
+     },
+     {
+      "n": 12,
+      "d": 4,
+      "q": 3
+     },
+     {
+      "n": 20,
+      "d": 5,
+      "q": 4
+     },
+     {
+      "n": 18,
+      "d": 6,
+      "q": 3
+     },
+     {
+      "n": 14,
+      "d": 2,
+      "q": 7
+     }
+    ]
+   },
+   "materials": "paper and pencil, if wanted",
+   "setup": "write {n} ÷ {d} = {q}",
+   "ask": "say: tell me a story that goes with this | then: can you tell another in which the {d} means something else? | answer: sharing: {n} things for {d} people, {q} for each | packing: {n} things, {d} in each bag, {q} bags",
+   "watch": [
+    {
+     "see": "tells a sharing story, says what each number is",
+     "means": "may link the sum to its meaning",
+     "next": "ask: what would {d} × {q} tell in your story?"
+    },
+    {
+     "see": "tells a packing story first",
+     "means": "just as right | another kind of division",
+     "next": "ask: is the {d} the people, or the things in a bag?"
+    },
+    {
+     "see": "tells a story of taking away",
+     "means": "may hear division as minus",
+     "next": "ask: does everyone get the same in your story?"
+    },
+    {
+     "see": "mixes up {d} and {q}",
+     "means": "easy to do | the total still fits",
+     "next": "draw it and count the people"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "dealing out real things one by one": "equal-groups and the lesson",
+  "stories about how many groups, such as cars or boxes": "later topic; here only in the card with two stories",
+  "written division": "later topic"
+ },
+ "sources": [
+  "https://nrich.maths.org/5450",
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2008%20Annual%20Conference%20Proceedings/Downton%20RP172008.pdf"
+ ]
+}

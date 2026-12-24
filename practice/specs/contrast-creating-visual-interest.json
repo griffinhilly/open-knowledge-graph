@@ -1,0 +1,555 @@
+{
+ "topic": "contrast-creating-visual-interest",
+ "understand": {
+  "what": "contrast is a clear difference between things side by side",
+  "kinds": "it can be a difference in light and dark, size, shape, surface, color or direction",
+  "odd": "one that differs stands out best when all the others are alike; if everything differs, no one thing stands out",
+  "hide": "little contrast hides a thing; that can be the plan"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "says what kind of difference it is"
+  },
+  "odd": {
+   "claim": "explain",
+   "does": "says why the odd one out is seen"
+  },
+  "one": {
+   "claim": "produce",
+   "does": "makes one thing stand out by one difference only"
+  },
+  "hide": {
+   "claim": "transfer",
+   "does": "uses small and strong contrast to hide and to show"
+  }
+ },
+ "errors": {
+  "misses-light-and-dark": {
+   "looks": "overlooks light against dark",
+   "suggests": "may think of color names first",
+   "next": "ask: in a black-and-white photo, which one would be darker?"
+  },
+  "misses-the-size": {
+   "looks": "overlooks the size",
+   "suggests": "may look for a fancier difference",
+   "next": "ask: if they stood back to back, what would you say?"
+  },
+  "misses-the-outline": {
+   "looks": "overlooks the shapes",
+   "suggests": "may look at the things, not at their outlines",
+   "next": "trace both outlines in the air"
+  },
+  "misses-the-surface": {
+   "looks": "overlooks the surfaces",
+   "suggests": "may forget what fingers would notice",
+   "next": "ask: with your eyes shut, how could you tell them apart?"
+  },
+  "red-always-wins": {
+   "looks": "picks the red or loud one",
+   "suggests": "may think that red wins everywhere",
+   "next": "ask: how many red ones are there?"
+  },
+  "biggest-always-wins": {
+   "looks": "picks a big one",
+   "suggests": "may think that big wins everywhere",
+   "next": "ask: what is special about the small one here?"
+  },
+  "goes-by-the-place": {
+   "looks": "picks one by its place",
+   "suggests": "may think that the middle or the first is special",
+   "next": "ask: is anything about it different from the others?"
+  },
+  "difference-hides": {
+   "looks": "picks the ground that differs most",
+   "suggests": "may have turned hiding and showing round",
+   "next": "hold a white scrap on black, then on white paper"
+  }
+ },
+ "lines": {
+  "kind": "two things side by side. what makes the strongest difference here?",
+  "kind.tone": "one is much lighter than the other",
+  "kind.size": "they are the same kind of thing, but one is much bigger",
+  "kind.shape": "the outlines differ: one is round or bendy, the other straight or pointed",
+  "kind.feel": "the surfaces differ: one is smooth, the other rough or fluffy",
+  "odd.circle": "which one is seen first by most people?",
+  "odd.circle.why": "it is the only one that is not a square",
+  "odd.tulip": "which one stands out?",
+  "odd.tulip.why": "red is everywhere here; white is the only difference",
+  "odd.drum": "which one stands out?",
+  "odd.drum.why": "nine are big, so small is what is special here",
+  "odd.kite": "which one stands out?",
+  "odd.kite.why": "all are red; only one points the other way",
+  "odd.fish": "which one stands out?",
+  "odd.fish.why": "direction can make the difference too",
+  "odd.rabbit": "what do you paint behind it?",
+  "odd.rabbit.why": "white on white has little contrast, so the rabbit nearly vanishes",
+  "odd.bowl": "which cloth do you take instead?",
+  "odd.bowl.why": "pale against dark can be seen from farther away than pale against pale",
+  "odd.moth": "why do birds overlook it?",
+  "odd.moth.why": "it is about as dark as the bark and has the same spots: next to no contrast",
+  "odd.mixed": "a friend must find the star at once. why is that hard?",
+  "odd.mixed.why": "one difference shows best when all the rest is alike"
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-difference",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "tone": "Light and dark",
+     "size": "Big and small",
+     "shape": "The shapes",
+     "feel": "The surfaces"
+    },
+    "items": [
+     {
+      "t": "A white cat on a black cushion",
+      "g": "tone",
+      "e": {
+       "size": "misses-light-and-dark",
+       "shape": "misses-light-and-dark",
+       "feel": "misses-light-and-dark"
+      }
+     },
+     {
+      "t": "The pale moon in a night sky",
+      "g": "tone",
+      "e": {
+       "size": "misses-light-and-dark",
+       "shape": "misses-light-and-dark",
+       "feel": "misses-light-and-dark"
+      }
+     },
+     {
+      "t": "Black notes on white paper",
+      "g": "tone",
+      "e": {
+       "size": "misses-light-and-dark",
+       "shape": "misses-light-and-dark",
+       "feel": "misses-light-and-dark"
+      }
+     },
+     {
+      "t": "A dark boat on a pale lake",
+      "g": "tone",
+      "e": {
+       "size": "misses-light-and-dark",
+       "shape": "misses-light-and-dark",
+       "feel": "misses-light-and-dark"
+      }
+     },
+     {
+      "t": "A snowman in front of a dark forest",
+      "g": "tone",
+      "e": {
+       "size": "misses-light-and-dark",
+       "shape": "misses-light-and-dark",
+       "feel": "misses-light-and-dark"
+      }
+     },
+     {
+      "t": "A baby's shoe beside a grown-up's shoe, both black",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-size",
+       "shape": "misses-the-size",
+       "feel": "misses-the-size"
+      }
+     },
+     {
+      "t": "One huge sunflower among tiny ones",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-size",
+       "shape": "misses-the-size",
+       "feel": "misses-the-size"
+      }
+     },
+     {
+      "t": "A big dot and a little dot, both black",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-size",
+       "shape": "misses-the-size",
+       "feel": "misses-the-size"
+      }
+     },
+     {
+      "t": "A bear and her tiny cub, the same fur",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-size",
+       "shape": "misses-the-size",
+       "feel": "misses-the-size"
+      }
+     },
+     {
+      "t": "A little tent beside a giant tent of the same cut",
+      "g": "size",
+      "e": {
+       "tone": "misses-the-size",
+       "shape": "misses-the-size",
+       "feel": "misses-the-size"
+      }
+     },
+     {
+      "t": "One circle among squares, all red, all as wide",
+      "g": "shape",
+      "e": {
+       "tone": "misses-the-outline",
+       "size": "misses-the-outline",
+       "feel": "misses-the-outline"
+      }
+     },
+     {
+      "t": "A round clock on a wall of square tiles",
+      "g": "shape",
+      "e": {
+       "tone": "misses-the-outline",
+       "size": "misses-the-outline",
+       "feel": "misses-the-outline"
+      }
+     },
+     {
+      "t": "A curly vine on a fence of straight posts",
+      "g": "shape",
+      "e": {
+       "tone": "misses-the-outline",
+       "size": "misses-the-outline",
+       "feel": "misses-the-outline"
+      }
+     },
+     {
+      "t": "A star cookie among round ones, all baked brown",
+      "g": "shape",
+      "e": {
+       "tone": "misses-the-outline",
+       "size": "misses-the-outline",
+       "feel": "misses-the-outline"
+      }
+     },
+     {
+      "t": "One round roof among pointed ones, all gray",
+      "g": "shape",
+      "e": {
+       "tone": "misses-the-outline",
+       "size": "misses-the-outline",
+       "feel": "misses-the-outline"
+      }
+     },
+     {
+      "t": "Shiny glass on rough stone",
+      "g": "feel",
+      "e": {
+       "tone": "misses-the-surface",
+       "size": "misses-the-surface",
+       "shape": "misses-the-surface"
+      }
+     },
+     {
+      "t": "A fluffy gray scarf on a smooth gray coat",
+      "g": "feel",
+      "e": {
+       "tone": "misses-the-surface",
+       "size": "misses-the-surface",
+       "shape": "misses-the-surface"
+      }
+     },
+     {
+      "t": "A polished pebble on coarse sand of the same color",
+      "g": "feel",
+      "e": {
+       "tone": "misses-the-surface",
+       "size": "misses-the-surface",
+       "shape": "misses-the-surface"
+      }
+     },
+     {
+      "t": "A silk ribbon on tree bark",
+      "g": "feel",
+      "e": {
+       "tone": "misses-the-surface",
+       "size": "misses-the-surface",
+       "shape": "misses-the-surface"
+      }
+     },
+     {
+      "t": "A brown wool patch on a brown leather bag",
+      "g": "feel",
+      "e": {
+       "tone": "misses-the-surface",
+       "size": "misses-the-surface",
+       "shape": "misses-the-surface"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-odd-one-out",
+   "can": "odd",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "odd",
+    "items": [
+     {
+      "id": "circle",
+      "show": "Twenty gray squares and one gray circle, all as wide.",
+      "a": "The circle",
+      "no": {
+       "The square in the middle": "goes-by-the-place",
+       "The first square at the top": "goes-by-the-place"
+      }
+     },
+     {
+      "id": "tulip",
+      "show": "Forty red tulips and one white tulip.",
+      "a": "The only white one",
+      "no": {
+       "The tallest red one": "red-always-wins",
+       "All the red ones": "red-always-wins"
+      }
+     },
+     {
+      "id": "drum",
+      "show": "Nine big drums and one tiny drum, all brown.",
+      "a": "The very small one",
+      "no": {
+       "The biggest one": "biggest-always-wins",
+       "The one in front": "goes-by-the-place"
+      }
+     },
+     {
+      "id": "kite",
+      "show": "Twelve red kites. One of them hangs upside down.",
+      "a": "The upside-down one",
+      "no": {
+       "The reddest one": "red-always-wins",
+       "The one in the middle of the row": "goes-by-the-place"
+      }
+     },
+     {
+      "id": "fish",
+      "show": "Thirty fish swim to the left. One fish, just like them, swims to the right.",
+      "a": "The one going right",
+      "no": {
+       "The first one on the left": "goes-by-the-place",
+       "The biggest of the thirty": "biggest-always-wins"
+      }
+     },
+     {
+      "id": "rabbit",
+      "show": "A white rabbit in a picture should be hard to see.",
+      "a": "A field of white snow",
+      "no": {
+       "A black wall": "difference-hides",
+       "Dark green grass": "difference-hides"
+      }
+     },
+     {
+      "id": "bowl",
+      "show": "A pale yellow cup stands on a white cloth. It should be seen from far away.",
+      "a": "A dark blue one",
+      "no": {
+       "A cream one": "difference-hides",
+       "A light gray one": "difference-hides"
+      }
+     },
+     {
+      "id": "moth",
+      "show": "A gray moth sits on gray bark with the same small spots.",
+      "a": "It differs too little from the bark.",
+      "no": {
+       "It is not red.": "red-always-wins",
+       "It is not big enough to be seen.": "biggest-always-wins"
+      }
+     },
+     {
+      "id": "mixed",
+      "show": "A page with ten things: ten sizes, ten colors, ten shapes. No two are alike.",
+      "a": "Every one is different.",
+      "no": {
+       "The star is not red.": "red-always-wins",
+       "The star is not the biggest one on the page.": "biggest-always-wins"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-difference-only",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "light and dark",
+      "keep": "same size, same shape, same direction",
+      "piece": "eight pale gray squares and one black one"
+     },
+     {
+      "kind": "size",
+      "keep": "same color, same shape, same direction",
+      "piece": "eight big squares and one tiny one"
+     },
+     {
+      "kind": "shape",
+      "keep": "same color, about the same size",
+      "piece": "eight squares and one circle"
+     },
+     {
+      "kind": "direction",
+      "keep": "same color, same size, same shape",
+      "piece": "nine strips, eight upright and one leaning"
+     }
+    ]
+   },
+   "materials": "paper in black, gray and white | scissors | a sheet as the ground",
+   "setup": "the difference today is {kind} | cut {piece}",
+   "ask": "say: only {kind} may differ; {keep} | your child lays all nine and chooses the place of the odd one | uncover it for someone as long as one breath: what did you see first? | then make a second one odd, then a third, each in its own way: ask another viewer | ask: when was it easiest to spot? | usual result: one odd one is easy, many odd ones are not",
+   "watch": [
+    {
+     "see": "the odd one is seen at once",
+     "means": "one difference is enough",
+     "next": "ask: how small may the difference get before nobody sees it?"
+    },
+    {
+     "see": "two things differ at once",
+     "means": "slipped in a second difference",
+     "next": "ask: which of the two did the work? take one away"
+    },
+    {
+     "see": "the viewer names another one",
+     "means": "place counts as well, or chance",
+     "next": "move the odd one and ask someone else"
+    },
+    {
+     "see": "wants all of them special",
+     "means": "likes variety",
+     "next": "make that one too and compare: where does the eye go?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-paper-moth",
+   "can": "hide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a page of newspaper with small print"
+     },
+     {
+      "g": "a brown paper bag with creases"
+     },
+     {
+      "g": "a sheet your child has filled with gray scribbles"
+     }
+    ]
+   },
+   "materials": "{g} | paper | pencil and crayons | scissors | a sheet of white paper",
+   "setup": "your child cuts out one moth as big as a palm",
+   "ask": "first job: color the moth so that it is hard to find on {g} | lay it there; somebody looks from the door: where is it? | then lay the same moth on the white sheet: now where? | second job: change just one thing so that it stands out on {g} | ask: what did you change: light and dark, size, shape or marks? | ask: when is it good not to be seen?",
+   "watch": [
+    {
+     "see": "copies the marks of the ground, not only its color",
+     "means": "sees more than one kind of difference",
+     "next": "ask: what about the edge? how could you hide that?"
+    },
+    {
+     "see": "the moth is found at once",
+     "means": "one difference is left",
+     "next": "ask the finder what gave it away"
+    },
+    {
+     "see": "makes it only red to stand out",
+     "means": "one way that works",
+     "next": "ask: and without a new color?"
+    },
+    {
+     "see": "thinks the moth itself has changed",
+     "means": "the ground did it",
+     "next": "lay it back and forth twice"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "strongest-pair-in-the-house",
+   "can": "kind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "smooth and rough"
+     },
+     {
+      "kind": "light and dark"
+     },
+     {
+      "kind": "round and square"
+     }
+    ]
+   },
+   "materials": "things from one room that cannot break and are not sharp",
+   "setup": "each of you takes two minutes",
+   "ask": "find the two things with the strongest contrast of this kind: {kind} | lay them side by side | each says why the pair is strong | then swap one thing for something else: does the contrast get weaker or stronger? | ask: do your two differ in another way as well?",
+   "watch": [
+    {
+     "see": "names a second difference too",
+     "means": "sees that contrasts come together",
+     "next": "ask: which one would you notice from the door?"
+    },
+    {
+     "see": "brings two things with different color names",
+     "means": "thinks of color first",
+     "next": "shut your eyes, or nearly: is there still {kind}?"
+    },
+    {
+     "see": "both of you think your own pair is stronger",
+     "means": "that can happen",
+     "next": "ask a third person which pair they notice first"
+    }
+   ],
+   "safety": "nothing hot, sharp or made of glass | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "how much contrast and where": "contrast-in-design",
+  "which contrast is the strongest of all": "it depends on the picture"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+  "https://link.springer.com/article/10.3758/s13414-022-02495-2 (summary only)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7546463/ (summary only)"
+ ]
+}

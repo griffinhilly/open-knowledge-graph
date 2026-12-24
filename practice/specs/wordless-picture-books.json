@@ -1,0 +1,300 @@
+{
+ "topic": "wordless-picture-books",
+ "understand": {
+  "pictures-carry": "with no words to read, the pictures and their order carry the story",
+  "reader-tells": "the reader finds the words",
+  "fits": "more than one telling can fit; a telling still has to agree with the pictures",
+  "between": "part of the story happens between two pictures"
+ },
+ "can": {
+  "follow": {
+   "claim": "produce",
+   "does": "tells a wordless story page by page, each joined to the last"
+  },
+  "voices": {
+   "claim": "produce",
+   "does": "gives words to a character that fit the picture"
+  },
+  "between": {
+   "claim": "explain",
+   "does": "works out what happened between two pictures"
+  },
+  "fits": {
+   "claim": "explain",
+   "does": "tells which part of a telling does not agree with the picture"
+  },
+  "again": {
+   "claim": "transfer",
+   "does": "tells the same pictures through someone else in them"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "you-read-to-me",
+   "can": "follow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "look all the way through once, saying nothing, then start",
+      "start at once, find out as you go",
+      "you tell the first two pages, your child goes on"
+     ]
+    }
+   },
+   "materials": "a wordless picture book from a library | or a picture book with its words covered by strips of paper",
+   "setup": "child holds the book and turns the pages | {first}",
+   "ask": "say: there are no words, so you are the one who reads it | adult listens | if child stops: what is happening here? | if it is all names of things: what are they doing now? | no correcting",
+   "watch": [
+    {
+     "see": "tells what happens, page after page",
+     "means": "may be following one story through the pictures",
+     "next": "ask: what was the most important page?"
+    },
+    {
+     "see": "names things: a dog, a tree, a ball",
+     "means": "may be taking each picture by itself | usual at first",
+     "next": "pick one character, follow only that one"
+    },
+    {
+     "see": "turns the pages fast",
+     "means": "may be finding out how it ends first | a good way in",
+     "next": "go back to the start together, slower"
+    },
+    {
+     "see": "asks you to read it",
+     "means": "may be used to grown-ups having the words",
+     "next": "tell the first page, then hand it over"
+    },
+    {
+     "see": "tells a story that is not in the pictures",
+     "means": "telling with ease",
+     "next": "ask: where can I see that?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-are-they-saying",
+   "can": "voices",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "two people or animals looking at each other",
+      "q": "What might they be saying?"
+     },
+     {
+      "who": "somebody all alone",
+      "q": "What might this one be thinking?"
+     },
+     {
+      "who": "somebody to whom something has just happened",
+      "q": "What might this one say right now?"
+     },
+     {
+      "who": "somebody small in a corner",
+      "q": "What might this one be saying?"
+     }
+    ]
+   },
+   "materials": "a wordless book, or any page with its words covered",
+   "setup": "find a page with {who}",
+   "ask": "point | ask: {q} | adult may do one voice, child another | then: what in the picture makes you think so? | anything that fits the picture is right",
+   "watch": [
+    {
+     "see": "says something that fits the face, the body or what is going on",
+     "means": "may be reading the picture for what someone wants or feels",
+     "next": "turn the page: what would they say now?"
+    },
+    {
+     "see": "tells what they are doing, not what they say",
+     "means": "follows the picture | the voice is a new step",
+     "next": "adult says a line in a funny voice, child answers it"
+    },
+    {
+     "see": "says something that has nothing to do with the picture",
+     "means": "may be playing with voices",
+     "next": "ask: what is happening to them on this page?"
+    },
+    {
+     "see": "makes a sound only, such as woof",
+     "means": "fits, if it is a dog",
+     "next": "ask: what does that woof mean?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "four-small-drawings",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "draw": "a snowman with a carrot nose; a rabbit looking up at it; the snowman with no nose; the rabbit with a carrot",
+      "gap": "the second and the third",
+      "link": "the rabbit took the carrot"
+     },
+     {
+      "draw": "a person with a balloon on a string; the balloon up in a tree, the person with arms up; a big bird by the tree, holding the string; the person holding the string, the bird flying off",
+      "gap": "the third and the fourth",
+      "link": "the bird brought the balloon back"
+     },
+     {
+      "draw": "a dog and a person with a big ice cream; the person waving to somebody, looking away from the dog; the person holding a cone with nothing on it; the dog with its tongue out",
+      "gap": "the second and the third",
+      "link": "the dog ate the ice cream"
+     },
+     {
+      "draw": "a boat with a hole in it, on the grass; a person with a hammer and a board; the boat with a patch on it; the person in the boat, on the water",
+      "gap": "the second and the third",
+      "link": "the person mended the boat"
+     }
+    ]
+   },
+   "materials": "four sheets of paper, or one sheet folded in four | dark crayon or pencil",
+   "setup": "adult draws four plain pictures, stick figures are fine, in a row from child's left to right: {draw} | if a drawing is hard to make out, say what it is, not what happens",
+   "ask": "ask child to tell the story | then point between {gap}: what happened here, where there is no picture? | one answer: {link} | anything that fits both pictures is right",
+   "watch": [
+    {
+     "see": "tells one story, fills the gap",
+     "means": "may be joining the pictures by what caused what",
+     "next": "take one picture away: does the story still work?"
+    },
+    {
+     "see": "tells four separate pictures",
+     "means": "may not see that it is one story | common",
+     "next": "follow one character from sheet to sheet with a finger"
+    },
+    {
+     "see": "tells it, skips the gap",
+     "means": "may think only pictures count",
+     "next": "ask: how did it get from here to there?"
+    },
+    {
+     "see": "tells it from right to left, or starts in the middle",
+     "means": "may not know which way pictures run",
+     "next": "put a finger on the first one, move along together"
+    },
+    {
+     "see": "wants to draw a fifth",
+     "means": "carrying the story on",
+     "next": "give them a sheet"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "the-teller-who-did-not-look",
+   "can": "fits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "slip": [
+      "somebody is there who is not in the picture",
+      "it is the wrong time of day or the wrong weather",
+      "somebody does something quite different from what the picture shows",
+      "something is the wrong size: tiny for big, or big for tiny"
+     ]
+    }
+   },
+   "materials": "a wordless book, or any page with its words covered | a sock or soft toy",
+   "setup": "choose a page that plainly shows the thing Toy will get wrong | Toy holds up a page and tells it without looking",
+   "ask": "Toy tells the page in two sentences: one true, and one where {slip} | ask: what in Toy's story does not go with this picture? how can you tell? | then child tells Toy how it could go",
+   "watch": [
+    {
+     "see": "finds what does not fit, points to it",
+     "means": "may be checking the telling against the picture",
+     "next": "Toy tells something that is not shown but could be so: does that one fit?"
+    },
+    {
+     "see": "says it is wrong, does not say what",
+     "means": "sees a clash",
+     "next": "Toy says one sentence at a time"
+    },
+    {
+     "see": "accepts all of it",
+     "means": "may enjoy Toy's story | or may think any story will do",
+     "next": "make the slip bigger"
+    },
+    {
+     "see": "says Toy is wrong about something nobody can see, such as a name",
+     "means": "may think there is only one right telling",
+     "next": "say: the picture does not tell us that, so Toy may choose"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "now-the-mouse-tells-it",
+   "can": "again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "teller": [
+      "someone small in the pictures",
+      "an animal, or a thing that is on many pages",
+      "someone who comes in late"
+     ]
+    }
+   },
+   "materials": "a wordless book child has told at least once",
+   "setup": "another day, same book | choose who tells it this time: {teller}",
+   "ask": "say: last time you told it; now they tell it, and they say I | start child off: I was there when | then: what did this one see that you did not tell last time?",
+   "watch": [
+    {
+     "see": "tells it as that one, with something new",
+     "means": "may see that one set of pictures holds more than one telling",
+     "next": "adult takes another teller"
+    },
+    {
+     "see": "tells it just as last time",
+     "means": "knows it well | the change of teller is hard",
+     "next": "one page only: where is this one, what can they see?"
+    },
+    {
+     "see": "starts as that one, slips back",
+     "means": "usual: it is hard to keep up",
+     "next": "hold up a toy for the teller"
+    },
+    {
+     "see": "says that is not how it goes",
+     "means": "may think there is one right telling",
+     "next": "adult tells one page two ways, ask whether both fit the picture"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "putting pictures in order": "hard at three, and picture clues give the order away",
+  "pictures that say more than the words, a hidden detail on every page": "picture-books and illustrations-tell-stories",
+  "making a wordless story of two pictures": "illustrations-tell-stories",
+  "any screen task": "telling needs a listener",
+  "which telling is better": "never judged"
+ }
+}

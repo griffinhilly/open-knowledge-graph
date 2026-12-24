@@ -28,11 +28,21 @@ status: validated
 Ordering numbers means arranging them from least to greatest or greatest to least on a number line or in a sequence. Children learn that numbers to the right on a number line are always greater. This understanding connects counting order to magnitude.
 
 ## How It's Best Learned
-Use a physical or drawn number line. Play games where children arrange number cards in order. Ask 'What comes before 7? What comes after 7?' to build sequence awareness.
+Numbers have one order, the order in which we count. You need number cards made from paper, with a line under each number to show which way up it goes. Paper cards and small pieces are a choking risk for a child under 3 or one who mouths things.
+
+1. Mix four or five numbers that follow each other, such as 5, 6, 7, 8. Your child lays them the way we count, the first one at the left.
+2. Try a row that goes past ten: 8, 9, 10, 11, 12.
+3. Hold up 13. Ask, "Who comes just before? Who comes just after?" The answers are 12 and 14.
+4. Take three numbers with spaces between, such as 16, 4 and 9. Ask, "Which will we reach first when we count?" Your child bets, then you count from one and see: 4, 9, 16. Say that the later we reach a number, the more it is.
+
+A long paper with the numbers 1 to 20 in a row helps. Hide it again when it is not needed. If your child is stuck, count together and stop just before the number you need: "... eleven, twelve, and then?"
 
 ## Common Misconceptions
-- Thinking that larger-looking numerals (e.g., '9') are always greater than smaller-looking ones (e.g., '10') without reading carefully.
-- Confusing 'before' and 'after' in the number sequence.
+- Puts 10 before 9, or 12 before 3, because it starts with 1. Count together and ask, "Which do we reach first?"
+- Mixes up before and after. Count slowly up to the number and stop. The word you just said came before it, and the next one comes after.
+- Swaps two numbers past ten, such as 13 and 14. Say only the words around that place: "Twelve, thirteen, fourteen."
+- Knows the order but is not sure which is more. Use a small pair, such as 5 and 8. Count out both with large blocks, or make a mark on paper for each, and compare.
+- Always starts at one. That is a sure way. Give a later start, such as "eight, nine," and wait.
 
 ## Questions
 

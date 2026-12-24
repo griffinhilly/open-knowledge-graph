@@ -1,0 +1,153 @@
+{
+ "title": "Times facts turned around",
+ "intro": "Your child is learning that the two numbers in a multiplication can change places and the answer stays. The same is true for +, but not for − or ÷.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be adding the two numbers in sight, so 3 × 5 gives 8.",
+   "next": "Draw 3 rows with 5 dots in each and ask, \"Is that 8 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may be losing track of the groups while counting on.",
+   "next": "Write the total so far after each group, then count the groups."
+  },
+  "swaps-with-every-sign": {
+   "means": "Your child may think that numbers can always change places.",
+   "next": "Try it with 6 pancakes for 2 people and 2 pancakes for 6 people."
+  },
+  "does-not-trust-the-swap": {
+   "means": "Your child may think that a new order makes a new amount.",
+   "next": "Draw the first one as rows of dots, then turn the paper."
+  },
+  "overlooks-a-change": {
+   "means": "Your child may be looking only at the shape of the pair.",
+   "next": "Work out both sides together."
+  },
+  "works-out-too-little": {
+   "means": "Your child may be going by the numbers, not by the answers, as with 4 × 6 and 3 × 8.",
+   "next": "Work out both sides together."
+  }
+ },
+ "tasks": {
+  "times-in-any-order": {
+   "title": "Times in any order",
+   "about": "This checks whether your child can work out products, whichever number comes first."
+  },
+  "the-same-answer-or-not": {
+   "title": "Same answer or not",
+   "about": "This checks whether your child can tell pairs with the same answer from pairs without."
+  },
+  "same-total-other-story": {
+   "title": "Same total, other story",
+   "materials": "Paper and a pencil.",
+   "setup": "Say and write the first story: {x}. Then the second: {y}.",
+   "say": "Ask, \"What is the same? What is different?\" Then ask, \"{q}\" Ask, \"Can you draw one picture of dots that fits both?\" Answer: both have {t}. What differs is {d}. To your question: {a}. One drawing of rows of dots, read across and then down, fits both.",
+   "watch": [
+    {
+     "see": "Names the same total and a real difference.",
+     "means": "Your child may be keeping the product and the story apart.",
+     "next": "Say, \"Make up a pair like this for me.\""
+    },
+    {
+     "see": "Says that both are just the same.",
+     "means": "That is true about the total.",
+     "next": "Draw both and ask, \"What would you see?\""
+    },
+    {
+     "see": "Says they cannot be the same, since the stories differ.",
+     "means": "Your child is right about the stories.",
+     "next": "Count both, or draw rows and turn the paper."
+    },
+    {
+     "see": "Writes the numbers in another order than you would.",
+     "means": "That is fine. People read the order in two ways.",
+     "next": "Ask, \"What does each number stand for?\""
+    }
+   ],
+   "values": {
+    "which boxes would have to be bigger?": "Which boxes would have to be bigger?",
+    "in which game do you have more teammates?": "In which game do you have more teammates?",
+    "in which story do you walk more often? in which do you carry more at once?": "In which story do you walk more often? In which do you carry more at once?",
+    "where could a family of 5 sit together?": "Where could a family of 5 sit together?",
+    "5 trips: more often; 5 bags: more at once": "5 trips means walking more often, and 5 bags means carrying more at once"
+   }
+  },
+  "how-many-are-left-to-learn": {
+   "title": "How many left to learn?",
+   "materials": "Squared paper, a pencil and a crayon.",
+   "setup": "Draw a times table from 1 × 1 to {n} × {n}: {n} rows, {n} columns, {all} boxes. Your child fills in the answers.",
+   "say": "\"2 × 3 and 3 × 2 have the same answer, so color one of the two. You get it for free.\" Do that with every such pair. Ask, \"How many boxes are not colored, so still to learn? Is it half of {all}? Why not?\" Answer: {left}. There are {p} pairs, so {p} boxes fall away. The {n} boxes such as 2 × 2 have no twin.",
+   "watch": [
+    {
+     "see": "Sees that boxes such as 2 × 2 have no twin.",
+     "means": "Your child may know why it is a little more than half.",
+     "next": "Ask, \"Where do they lie in the table?\""
+    },
+    {
+     "see": "Says half, which is {half}.",
+     "means": "That is close, but leaves out the boxes without a twin.",
+     "next": "Ask, \"Which box is the twin of 3 × 3?\""
+    },
+    {
+     "see": "Looks for each twin one by one.",
+     "means": "That is a safe way.",
+     "next": "Ask, \"Fold the table from corner to corner. What lands on what?\""
+    },
+    {
+     "see": "Crosses out equal answers from 1 × 4 and 2 × 2.",
+     "means": "Your child has a good eye. These have the same answer, not the same two numbers.",
+     "next": "Say, \"Twins have the same two numbers.\""
+    }
+   ],
+   "safety": "Crayon bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  "is-it-always-so": {
+   "title": "Is it always so?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {c}.",
+   "say": "Ask, \"Is it true? How can you know without working it out?\" Then ask, \"With which signs may the two numbers always change places?\" Answer: {a}. {r}. With + and × always, with − and ÷ only when both numbers are the same.",
+   "watch": [
+    {
+     "see": "Gives a reason with rows, heaps or a story.",
+     "means": "Your child may see why, not only that.",
+     "next": "Ask, \"Is there a − or ÷ where the swap is fine after all?\" One is 5 − 5."
+    },
+    {
+     "see": "Works out both sides.",
+     "means": "That is a sure way for this one.",
+     "next": "Ask, \"How do you know for numbers you have not tried?\""
+    },
+    {
+     "see": "Says that you can always swap.",
+     "means": "Your child may be carrying the rule for × over to every sign.",
+     "next": "Act out the − or ÷ with a story."
+    },
+    {
+     "see": "Says that you can never swap.",
+     "means": "Your child may be careful after a mistake.",
+     "next": "Draw rows of dots and turn the paper."
+    }
+   ],
+   "values": {
+    "true": "It is true",
+    "not true": "It is not true",
+    "17 rows of 6 dots, seen from the side, are 6 rows of 17; you need not work it out": "17 rows of 6 dots, seen from the side, are 6 rows of 17, so you need not work it out",
+    "20 take away 8 is 12; from 8 you cannot even take 20 things": "20 take away 8 is 12, but from 8 things you cannot even take 20",
+    "12 pancakes for 4 people are 3 each; 4 pancakes for 12 people are less than 1 each": "12 pancakes for 4 people are 3 each, and 4 pancakes for 12 people are less than 1 each",
+    "two heaps put together: it does not matter which one comes first": "When two heaps are put together, it does not matter which one comes first",
+    "9 empty bags or no bags with 9: nothing both times": "9 empty bags and no bags of 9 both give nothing"
+   }
+  }
+ },
+ "lines": {
+  "swap": "Do these two have the same answer? Tap one. Then tap the check mark.",
+  "swap.same": "The two numbers are the same, in another order. With + and × that changes nothing.",
+  "swap.both": "The numbers are different, but both give the same answer when you work them out.",
+  "swap.order": "With − and ÷ the order matters. The first number is the one you take from or share.",
+  "swap.digits": "3 × 22 = 66 and 23 × 2 = 46. The digits changed places, not the numbers.",
+  "swap.sevens": "6 × 7 = 42 and 7 × 7 = 49. The second has one more seven.",
+  "swap.sign38": "3 × 8 = 24 and 3 + 8 = 11. The sign is not the same.",
+  "swap.fives": "5 × 4 = 20 and 5 × 5 = 25. The second has one more five.",
+  "swap.digits2": "13 × 2 = 26 and 12 × 3 = 36. The digits changed places, not the numbers.",
+  "swap.sign29": "2 × 9 = 18 and 2 + 9 = 11. The sign is not the same."
+ }
+}

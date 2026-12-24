@@ -1,0 +1,167 @@
+{
+ "title": "Comparing two stories",
+ "intro": "Your child is learning to say what is the same and what is different in two stories, and what that shows.",
+ "errors": {
+  "true-of-one": {
+   "means": "Your child may have checked just one story.",
+   "next": "Your child puts a finger on A and finds it, then on B."
+  },
+  "same-taken-for-different": {
+   "means": "Your child may be reading only one of the two closely.",
+   "next": "Ask, \"What is it in A? And in B?\""
+  },
+  "mixes-up-the-two": {
+   "means": "Your child may have lost track of A and B.",
+   "next": "Read the last words of each again."
+  },
+  "tells-one-only": {
+   "means": "Your child may not know yet what comparing asks for.",
+   "next": "Begin with: both ..."
+  },
+  "ranks-instead": {
+   "means": "Your child may take comparing for a contest.",
+   "next": "Say, \"First what is the same, then what is different.\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three answers, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to your child, or a guess.",
+   "next": "Read the clue again. Your child says in their own words what it tells."
+  }
+ },
+ "tasks": {
+  "what-do-they-share": {
+   "title": "What do they share?",
+   "about": "This checks whether your child can find what two very different stories share."
+  },
+  "same-or-different": {
+   "title": "Same or different?",
+   "about": "This checks whether your child can tell what is true of both, what is true of one, and what matters most."
+  },
+  "one-tale-two-tellers": {
+   "title": "Two tales, built alike",
+   "materials": "None. Paper for notes.",
+   "setup": "Read or tell both. A: {a} B: {b}",
+   "say": "Ask, \"What is the same in both? Find three things. What is different? Find three things. Which difference changes the story most, and why?\" Same: {same}. Different: {diff}. Last ask, \"Which would you tell to somebody, and what would you change?\"",
+   "watch": [
+    {
+     "see": "Says what a difference does to the story.",
+     "means": "Your child may be past making lists.",
+     "next": "Ask, \"Why might the teller have wanted it that way?\""
+    },
+    {
+     "see": "Lists small things only.",
+     "means": "Your child sees well. Now weigh them.",
+     "next": "Ask, \"If you could keep only one difference, which one is it?\""
+    },
+    {
+     "see": "Says that one of them is wrong.",
+     "means": "Your child may know just one of them.",
+     "next": "Say, \"Neither is wrong. Each teller made a story of it.\""
+    },
+    {
+     "see": "Likes neither.",
+     "means": "That is fine.",
+     "next": "Ask, \"What would it need?\""
+    }
+   ]
+  },
+  "both-and-but": {
+   "title": "Both, but",
+   "materials": "Paper and pencil.",
+   "setup": "Choose two stories: {pair}. Draw a table with two columns for the stories, and lines for who, wish, trouble, tries and end.",
+   "say": "Your child fills it with a few words each. Then say, \"Make three sentences with both and but: one about the people, one about the trouble, one about the end.\" Check each one. Is the first half true of both? Only then ask, \"Which one did you like better, and which line of the table is the reason?\"",
+   "watch": [
+    {
+     "see": "Makes sentences that hold both stories and say something that matters.",
+     "means": "Your child may be able to compare without help.",
+     "next": "Try it with how they are told: funny, slow, scary."
+    },
+    {
+     "see": "Makes a first half that fits only one.",
+     "means": "Your child may have the stronger story in mind.",
+     "next": "Ask, \"Where do you see it in the other one?\""
+    },
+    {
+     "see": "Stays with names and colors.",
+     "means": "Those are easy to see.",
+     "next": "Ask, \"What do the two people want?\""
+    },
+    {
+     "see": "Writes slowly.",
+     "means": "The thinking is what counts here.",
+     "next": "Your child says it, and you write."
+    }
+   ],
+   "safety": "For a film, you choose it with your child."
+  },
+  "the-odd-pair": {
+   "title": "The odd pair",
+   "materials": "Slips of paper.",
+   "setup": "Each of you writes three stories on slips, one on each: books, films, songs that tell a story, or family stories. Mix them and draw two.",
+   "say": "\"These two seem to have nothing in common. Find three things they share.\" Time for this: {time}. Animals in it, or it has words, do not count. It has to be about what somebody wants, fears, does or learns. Then find the one difference that matters most. Draw again.",
+   "watch": [
+    {
+     "see": "Finds a link in a wish or a choice.",
+     "means": "Your child may see the heart of a story.",
+     "next": "Ask, \"What other story belongs to these two?\""
+    },
+    {
+     "see": "Finds only outside things.",
+     "means": "The inside is harder.",
+     "next": "Ask, \"What is the worst moment in each?\""
+    },
+    {
+     "see": "Finds a link that surprises you.",
+     "means": "This is the best part of the game.",
+     "next": "Ask your child to show it in both."
+    },
+    {
+     "see": "One of you does not know a story.",
+     "means": "That happens.",
+     "next": "The other tells it in three sentences."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "share": "Here are two stories in short. What do they share? Tap one. Then tap the check mark.",
+  "share.why": "Leave out the names and places, and look at what happens.",
+  "share.lost": "A ring and a shoe: both are gone, and somebody looks for them.",
+  "share.small": "The mouse and the girl are small, and still the big ones need them.",
+  "share.lie": "Crumbs and boots show what really happened.",
+  "share.enemy": "They start against each other and end together.",
+  "share.part": "Both let others take them for somebody else.",
+  "share.warning": "Somebody is told not to, and does it.",
+  "share.promise": "Both do what they had said, though it is hard.",
+  "share.much": "Both had something good and reached for more.",
+  "share.fear": "Both are afraid and do it anyway.",
+  "share.wait": "Both hope that somebody will come.",
+  "share.plain": "Nobody looked twice at the stone or the book.",
+  "share.new": "Somebody arrives, and the place is not the same again.",
+  "two.rich": "What do A and B share most? Tap one. Then tap the check mark.",
+  "two.rich.why": "The hen has corn and the man has houses, and both are alone at night.",
+  "two.apple": "What is different in A and B? Tap one. Then tap the check mark.",
+  "two.apple.why": "Both want an apple that is too high. One shakes the tree, the other asks.",
+  "two.mill": "What is different in A and B? Tap one. Then tap the check mark.",
+  "two.mill.why": "It is the same mill and the same crack. One is afraid and the other is not.",
+  "two.fox": "What is different in A and B? Tap one. Then tap the check mark.",
+  "two.fox.why": "They begin alike. The end makes two very different foxes.",
+  "two.proud": "What do A and B share most? Tap one. Then tap the check mark.",
+  "two.proud.why": "Pilot and snail look very different, but the trouble is the same: neither will ask.",
+  "two.truth": "What is true of both? Tap one. Then tap the check mark.",
+  "two.truth.why": "Forgiven fits only A, and paying fits only B. Both say what they did.",
+  "two.end": "Is the reader right? Tap one. Then tap the check mark.",
+  "two.end.why": "A feast is happy. A boat that never comes back is not. Check a claim against each story.",
+  "two.best": "Which sentence compares A and B? Tap one. Then tap the check mark.",
+  "two.best.why": "It says what is the same and what is different. The others tell one story or give a mark.",
+  "two.later": "What do A and B share most? Tap one. Then tap the check mark.",
+  "two.later.why": "The tree and the letter are both for people the giver will never meet."
+ }
+}

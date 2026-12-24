@@ -1,0 +1,305 @@
+{
+ "topic": "building-and-decomposing-shapes",
+ "understand": {
+  "both-ways": "what was joined can be taken apart, and what was cut can be joined again, in the same shape or a new one",
+  "same-amount": "cutting and moving pieces does not make more or less paper, however long or spread out it looks",
+  "trade": "small shapes can stand in for a big one if together they cover just the same place",
+  "plan": "taking apart is a way to solve a problem: you think of the building while you cut"
+ },
+ "can": {
+  "lines": {
+   "claim": "explain",
+   "does": "sees in a bare outline where the pieces were, and draws the lines"
+  },
+  "trade": {
+   "claim": "transfer",
+   "does": "swaps a big piece for just enough small ones"
+  },
+  "post": {
+   "claim": "transfer",
+   "does": "plans a cut so that a shape can pass a narrow place and be whole again"
+  },
+  "amount": {
+   "claim": "explain",
+   "does": "tells whether a cut-up and rebuilt sheet covers more, less or the same, and shows it"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "where-were-the-lines",
+   "can": "lines",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pieces": "4 paper triangles, each half of a square",
+      "idea": "a long rectangle: two squares side by side, each of two triangles",
+      "way": "if two triangles make a square: yes, the line across that square can go the other way; if not: mostly no, and then no is right"
+     },
+     {
+      "pieces": "1 paper square and 2 triangles, each half of a square",
+      "idea": "a big triangle: the square in the corner, one triangle above it, one to its right, square corners all pointing the same way as the big one",
+      "way": "if two triangles make a square: yes, the line across that square can go the other way; if not: mostly no, and then no is right"
+     },
+     {
+      "pieces": "3 paper squares",
+      "idea": "an L",
+      "way": "mostly no, and then no is right"
+     },
+     {
+      "pieces": "2 paper squares and 1 triangle that is half of a square",
+      "idea": "the squares side by side, the triangle at one end with a short edge against them",
+      "way": "mostly no, and then no is right"
+     }
+    ]
+   },
+   "materials": "{pieces}, all cut from 3-inch squares | a sheet of paper | pencil",
+   "setup": "child builds a shape from the pieces, edge to edge and flat; if stuck, build this: {idea} | adult draws round the outside only | pieces go under a cloth",
+   "ask": "ask: only the outline is left. Where did the pieces meet? draw the lines | then put the pieces back on top and look | ask: could the lines go another way too, with the same pieces? {way} | answer: right if the pieces fit between the lines, also when it is not the way it was built",
+   "watch": [
+    {
+     "see": "draws lines that the pieces fit",
+     "means": "may see the parts inside the whole",
+     "next": "swap: you build, child does not look, then draws the lines"
+    },
+    {
+     "see": "draws lines that make other shapes",
+     "means": "sees parts, but not these",
+     "next": "show one piece for a moment: where would this one lie?"
+    },
+    {
+     "see": "draws lines another way, and the pieces fit",
+     "means": "right as well",
+     "next": "ask: which other ways are there?"
+    },
+    {
+     "see": "does not know where to begin",
+     "means": "a bare outline is hard",
+     "next": "put one piece back; draw along its edge; go on from there"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things | no cloth over a head or face"
+  },
+  {
+   "id": "sold-out",
+   "can": "trade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "big": "1 paper square with 6-inch sides",
+      "name": "big square",
+      "pile": "8 paper squares with 3-inch sides",
+      "n": "4",
+      "hint": "start in a corner"
+     },
+     {
+      "big": "1 paper rectangle, 6 inches by 3",
+      "name": "rectangle",
+      "pile": "8 paper triangles, each half of a square with 3-inch sides",
+      "n": "4",
+      "hint": "put two long edges together: what do two make?"
+     },
+     {
+      "big": "1 paper triangle, half of a square with 6-inch sides",
+      "name": "big triangle",
+      "pile": "8 paper triangles, each half of a square with 3-inch sides",
+      "n": "4",
+      "hint": "put a small square corner in the big square corner"
+     },
+     {
+      "big": "1 paper square with 3-inch sides",
+      "name": "square",
+      "pile": "8 paper triangles, each half of a square with 3-inch sides",
+      "n": "2",
+      "hint": "put two long edges together: what do two make?"
+     }
+    ]
+   },
+   "materials": "{big} | {pile} | a sheet of paper | pencil",
+   "setup": "adult draws round the {name} on the paper, then puts it away | the small pieces in a pile, in your shop",
+   "ask": "say: I am sorry, this one is sold out. We only have small ones | ask: how many do you need to cover the same place? bet first, then buy just that many | lay them out: no gaps, nothing over the line | answer: {n}",
+   "watch": [
+    {
+     "see": "bets close, lays them out, brings back what is left or buys what is missing",
+     "means": "may see the small ones inside the big one",
+     "next": "ask: how many would we need for two of the big ones?"
+    },
+    {
+     "see": "asks for all of them",
+     "means": "may be thinking of the shopping, not of the place",
+     "next": "ask: which ones are still in your hand when it is full?"
+    },
+    {
+     "see": "needs {n}, but lays them so that they do not fit",
+     "means": "the number is right, the place is not yet",
+     "next": "{hint}"
+    },
+    {
+     "see": "bets too few",
+     "means": "common: small pieces cover less than one thinks",
+     "next": "lay the first one down: how much is still empty?"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "through-the-gate",
+   "can": "post",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a square with 8-inch sides",
+      "cut": "one cut straight across the middle; corner to corner is not enough: those triangles need one more cut each"
+     },
+     {
+      "shape": "a circle 8 inches across",
+      "cut": "one cut through the middle; the half circles go through with the straight edge along a book"
+     },
+     {
+      "shape": "a triangle, half of a square with 8-inch sides",
+      "cut": "one cut from the square corner to the middle of the long side; the pieces go through with their longest side along a book"
+     },
+     {
+      "shape": "a rectangle, 10 inches by 8",
+      "cut": "one cut the long way, down the middle: two strips 10 by 4; the short way leaves pieces 5 inches wide, still too wide"
+     }
+    ]
+   },
+   "materials": "{shape}, cut from printer paper | pencil | another sheet or two, to draw round it on | ruler | 2 thick books | scissors, for the adult | tape",
+   "setup": "draw round the shape on the far side: that is its house | books lie flat as a gate, 4 and a half inches apart by the ruler | shape on the near side",
+   "ask": "say: the shape wants to go home through the gate. It stays flat on the table: no rolling, no folding, no lifting | let child try: it is too wide | ask: where should I cut, so that all the pieces get through and it can be whole again? | adult cuts where child says | child slides the pieces through and mends the shape in its house | one way: {cut}",
+   "watch": [
+    {
+     "see": "plans a cut, checks the width at the gate first",
+     "means": "thinks of the taking apart and the building together",
+     "next": "ask: how do you know that it will fit? if the plan has more than one cut: could one be enough? yes, for each of these shapes"
+    },
+    {
+     "see": "a piece is still too wide",
+     "means": "fine: cut again",
+     "next": "hold the piece at the gate, turn it: which way is it narrowest?"
+    },
+    {
+     "see": "wants many small pieces",
+     "means": "it works, and there is more to mend",
+     "next": "after mending: how few would have been enough?"
+    },
+    {
+     "see": "gets the pieces through, then cannot rebuild it",
+     "means": "building again is the hard half",
+     "next": "ask: which edges were cut? those go together"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "more-or-the-same",
+   "can": "amount",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cut": "straight across the middle",
+      "new": "one long rectangle, 12 inches by 3",
+      "says": "the long one is more! It is longer",
+      "look": "length"
+     },
+     {
+      "cut": "from corner to corner",
+      "new": "one big triangle, short edges together",
+      "says": "the triangle is more! It is wider",
+      "look": "width"
+     },
+     {
+      "cut": "into 4 small squares",
+      "new": "a T: three in a row, one below the middle one",
+      "says": "there are four here and only one there, so four is more!",
+      "look": "number of pieces"
+     },
+     {
+      "cut": "into 4 strips, each 6 inches long and an inch and a half wide",
+      "new": "one very long line, the strips end to end",
+      "says": "the long line is more! It goes so far",
+      "look": "length"
+     }
+    ]
+   },
+   "materials": "2 paper squares with 6-inch sides, of different colors | scissors, for the adult | a soft toy",
+   "setup": "child lays one square on the other: just the same size | adult cuts one: {cut} | child or adult lays all the pieces out as {new}, edge to edge, no overlap",
+   "ask": "toy says: {says} | ask: is Toy right? how can we show Toy? | child tries | answer: both are the same amount of paper; to show it, put the pieces back on the whole square: they cover it just so | play it again on another turn: now Toy says: it is just the same amount! Toy is right this time; ask the same two questions",
+   "watch": [
+    {
+     "see": "says it is the same, nothing was added or taken away",
+     "means": "may look past the new shape",
+     "next": "do it again and leave one piece out without a word: still the same?"
+    },
+    {
+     "see": "agrees with Toy that the new shape is more",
+     "means": "very common: goes by the {look}",
+     "next": "lay the pieces back on the whole square: any left over? any gap? then build it again"
+    },
+    {
+     "see": "says it is the same, cannot say why",
+     "means": "may know, or may be guessing that Toy is wrong",
+     "next": "ask: show Toy with your hands"
+    },
+    {
+     "see": "says that it is a different shape now",
+     "means": "true",
+     "next": "ask: and is there more paper, less, or the same?"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "filling an outline in two ways, flips and turns": "composing-shapes",
+  "foreseeing what one cut makes": "decomposing-shapes",
+  "equal parts and their names": "halves-and-quarters",
+  "sides of a joined shape": "composing-shapes"
+ },
+ "wanted_games": [
+  {
+   "name": "howManyFit",
+   "shown": "one small piece and one big outline made of it; ask: how many of these cover it? tap 2, 3, 4 or 8 pieces shown as dots",
+   "right": "half-square triangles on a square: 2; small squares on a square with double sides: 4; small triangles on a triangle with double sides: 4; half-square triangles on a rectangle of two squares: 4",
+   "wrong": {
+    "2 for a shape with double sides": "doubles the sides, forgets that it grows both ways",
+    "3 for the big triangle": "puts one in each corner, misses the turned one in the middle",
+    "one more or one fewer": "may have lost count"
+   }
+  },
+  {
+   "name": "sameOrMore",
+   "shown": "a square, then its two halves slide into a long rectangle or a triangle; ask: which covers more? the square, the new shape, both the same",
+   "right": "both the same; in half of the items a piece is added or taken away while the child watches, so that same is not always right",
+   "wrong": {
+    "the longer or wider one": "goes by length",
+    "the one with more pieces": "goes by number of pieces"
+   }
+  }
+ ]
+}

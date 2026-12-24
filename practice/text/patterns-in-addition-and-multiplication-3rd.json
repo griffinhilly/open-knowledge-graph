@@ -1,0 +1,161 @@
+{
+ "title": "Patterns in adding and times tables",
+ "intro": "Your child is learning that the patterns in the tables have reasons, and can show that an answer is wrong. A pattern does not prove that an answer is right.",
+ "errors": {
+  "wrong-group": {
+   "means": "This may be a slip, or a guess between two.",
+   "next": "Multiply step by step and compare."
+  },
+  "goes-by-the-last-digit": {
+   "means": "Your child may be using the rule that works for 5 and 10.",
+   "next": "Go through it: 9, 18, 27, 36. Ask, \"Do they all end in 9?\""
+  },
+  "adds-instead": {
+   "means": "Your child may not have looked at the sign.",
+   "next": "Draw the rows and ask, \"Is that all of them?\""
+  },
+  "one-group-off": {
+   "means": "Your child may be losing track of the groups.",
+   "next": "Take 10 times the number, then give one group back."
+  },
+  "trusts-the-pattern": {
+   "means": "Your child may take a fitting pattern for proof.",
+   "next": "Work it out in two parts. For 5 × 17, add 5 × 10 and 5 × 7. Ask, \"Do you get the same answer?\""
+  }
+ },
+ "tasks": {
+  "in-the-nine-times-table": {
+   "title": "In the 9 times table?",
+   "about": "This checks whether your child can tell which numbers are in the 9 times table."
+  },
+  "can-that-be-right": {
+   "title": "Can that be right?",
+   "about": "This checks whether your child finds wrong answers by their pattern and multiplies when the pattern fits."
+  },
+  "times-nine": {
+   "title": "Times 9",
+   "about": "This checks whether your child can multiply by 9."
+  },
+  "ten-times-and-give-some-back": {
+   "title": "Ten times, give back",
+   "materials": "Paper and pencil.",
+   "setup": "Draw {n} rows of ten dots.",
+   "say": "Ask, \"How many dots?\" Then your child crosses out the last dot in each row. Ask, \"How many are left? Which times table is that? Why are there {m} full tens and {o} ones? Now use it for 9 × 12.\" {T} − {n} = {N} = 9 × {n}. {n} dots go, so one ten is broken and {o} of it stay. 9 × 12 = 120 − 12 = 108.",
+   "watch": [
+    {
+     "see": "Says 9 times is 10 times, less one for each row.",
+     "means": "Your child may have a reason for the pattern and a quick way too.",
+     "next": "Ask, \"How would you find 99 × 5?\""
+    },
+    {
+     "see": "Sees that the digits of {N} make 9 together.",
+     "means": "That is a true pattern, not yet a reason.",
+     "next": "Ask, \"How many tens were broken? What is left of that one?\""
+    },
+    {
+     "see": "Takes 1 or 10 away, not {n}.",
+     "means": "Your child may be crossing out one dot in all, or one whole row.",
+     "next": "Count the crossed-out dots."
+    },
+    {
+     "see": "Knows 9 × {n} by heart.",
+     "means": "That is fine.",
+     "next": "Ask, \"How would you prove it to someone?\""
+    }
+   ]
+  },
+  "four-boxes-in-a-table": {
+   "title": "Four boxes, two corners",
+   "materials": "Paper and pencil.",
+   "setup": "Draw four boxes of an adding table: rows {a} and {a1}, columns {b} and {b1}. Your child fills in the totals.",
+   "say": "Ask, \"Add the two boxes corner to corner, then the other two. What do you notice? Is that so anywhere in the table? Why?\" Then fill the same boxes for multiplying and add corner to corner again. Adding gives {p}, {q}, {q}, {r}, and {s} both ways, since one step right and one step down add the same. Multiplying gives {mp}, {mq}, {mr}, {ms}, then {x} and {y}, always 1 apart.",
+   "watch": [
+    {
+     "see": "Says why it works: both ways use the same two rows and the same two columns.",
+     "means": "Your child may have a reason that holds everywhere.",
+     "next": "Ask, \"Does it work for the corners of a square of nine boxes?\""
+    },
+    {
+     "see": "Tries other places and finds it again.",
+     "means": "That is a good test, not yet a reason.",
+     "next": "Ask, \"What does one step right do? One step down?\""
+    },
+    {
+     "see": "Expects the same in the multiplying table.",
+     "means": "That is a fair guess, and testing it is the point.",
+     "next": "Ask, \"How far apart are the two totals? Try another place.\""
+    },
+    {
+     "see": "Has a box wrong.",
+     "means": "It is a slip.",
+     "next": "Check each box against its row and column."
+    }
+   ]
+  },
+  "does-it-hold-every-time": {
+   "title": "Is it always so?",
+   "materials": "Paper and pencil.",
+   "setup": "Write this: {c}.",
+   "say": "Say, \"Someone noticed this and says it is always so. How could you test it? Is it always so? If you find one that does not fit, what then? If you find none, are you sure?\" Answer: {v}. What breaks it: {k}.",
+   "watch": [
+    {
+     "see": "Looks for one that breaks it.",
+     "means": "Your child may know that one is enough.",
+     "next": "{nx}"
+    },
+    {
+     "see": "Tries a few that fit and says: always.",
+     "means": "Your child may be trusting examples.",
+     "next": "Ask, \"Which kind of number have you not tried yet?\" Try 0, 1 and a large one."
+    },
+    {
+     "see": "Gives a reason that works for every number.",
+     "means": "Your child may see that a reason does more than examples.",
+     "next": "Ask, \"Can you draw your reason?\""
+    },
+    {
+     "see": "Says it is wrong because it sounds odd.",
+     "means": "Your child may be guessing.",
+     "next": "{sx}"
+    }
+   ],
+   "values": {
+    "no: 3 × 2 = 6 ends in 6": "no, 3 × 2 = 6 ends in 6",
+    "yes: 4 is two twos, so any number of fours is all pairs": "yes, 4 is two twos, so any number of fours is all pairs",
+    "no: 3 × 5 = 15; it is always odd": "no, 3 × 5 = 15. It is always odd",
+    "yes: two threes make a six, so 3 × 7 doubled is 6 × 7": "yes, two threes make a six, so 3 × 7 doubled is 6 × 7",
+    "no: 9 × 11 = 99, and 9 + 9 = 18; they add up to 9 or another number of the 9 times table": "no, 9 × 11 = 99, and 9 + 9 = 18. They add up to 9 or another number of the 9 times table",
+    "no: 1 × 7 = 7, and 0 × 7 = 0": "no, 1 × 7 = 7, and 0 × 7 = 0",
+    "none can be found": "nothing can be found",
+    "one that breaks it, such as 6 or 12": "6 or 12, for example",
+    "one that breaks it, such as 3 × 5": "3 × 5, for example",
+    "one that breaks it, such as 99": "99, for example",
+    "one that breaks it, such as 1 × 7": "1 × 7, for example",
+    "ask: can you change the sentence so that it is true?": "Ask, \"Can you change the sentence so that it is true?\"",
+    "ask: why can nothing ever break it?": "Ask, \"Why can nothing ever break it?\"",
+    "ask: show me one that does not fit": "Ask, \"Can you show me one that does not fit?\"",
+    "ask: which ones did you test? is there a reason that it must be so?": "Ask, \"Which ones did you test? Is there a reason that it must be so?\""
+   }
+  }
+ },
+ "lines": {
+  "nines": "Is this number in the 9 times table, if the table goes on and on? Tap one. Then tap the check mark.",
+  "nines.yes": "Its digits add up to 9 or 18, so it is.",
+  "nines.no": "Its digits add up to something that is not in the 9 times table.",
+  "nines.nine": "It ends in 9, but its digits add up to something not in the 9 times table.",
+  "right": "Is this right or wrong? Look for a pattern first. If it fits, multiply to be sure. Tap one. Then tap the check mark.",
+  "right.yes": "The answer is right.",
+  "right.no": "The answer is wrong.",
+  "right.five": "A number times 5 ends in 0 or 5.",
+  "right.five-ok": "It ends in 0 or 5, as it must. Multiplying shows that it is right.",
+  "right.even": "An even number times any whole number is even.",
+  "right.even-ok": "It is even, as it must be. Multiplying shows that it is right.",
+  "right.nine": "Times 9, the digits must add to a number in the 9 times table. Here they don't.",
+  "right.nine-ok": "Its digits add up to 9 or 18, as they must. Multiplying shows that it is right.",
+  "right.ten": "A whole number times 10 ends in 0, and the other digits stay as they were.",
+  "right.ten-ok": "It ends in 0 and the other digits stay as they were.",
+  "right.five-fit": "It ends in 0 or 5, as it must, but multiplying gives another number.",
+  "right.even-fit": "It is even, as it must be, but multiplying gives another number.",
+  "right.nine-fit": "Its digits add up to 9 or 18, as they must. But multiplying gives another number."
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "title": "Place value in large numbers",
+ "intro": "Your child is learning that each place is worth ten times the place to its right, and that a 0 keeps the other digits where they belong. 320 has 32 tens in it.",
+ "errors": {
+  "one-place-off": {
+   "means": "Your child may count the places wrongly, mix up tens and hundreds, or cross off every zero.",
+   "next": "Write the place names over the digits and ask, \"Which place is asked for?\""
+  },
+  "reads-on-to-the-end": {
+   "means": "Your child may not split off the one digit.",
+   "next": "Cover the digits after it and ask, \"How much is this part alone?\""
+  },
+  "drops-the-empty-place": {
+   "means": "Your child may not see that an empty place needs a 0.",
+   "next": "Draw a box for each place and ask, \"What goes in an empty box?\""
+  },
+  "writes-what-it-hears": {
+   "means": "Your child may write each part in full as it is heard.",
+   "next": "Write the parts under one another, ones under ones, and add."
+  },
+  "mixes-teen-and-ten": {
+   "means": "Your child may hear endings such as -teen and -ty alike.",
+   "next": "Say sixteen and sixty slowly. Ask, \"Which one has six tens?\""
+  },
+  "turns-two-digits-round": {
+   "means": "It may be a slip, or your child may write the ones first.",
+   "next": "Read aloud what is written and ask, \"Is it what you heard?\""
+  },
+  "sign-the-other-way": {
+   "means": "Your child may know which is more and mix up the signs, or may compare the wrong digits.",
+   "next": "Ask first, \"Which number is more?\" The wide end of the sign goes there."
+  },
+  "calls-them-equal": {
+   "means": "Your child may be guessing, or may see the same digits in another order.",
+   "next": "Compare place by place from the left."
+  },
+  "misses-equal": {
+   "means": "Your child may expect a difference.",
+   "next": "Read both numbers aloud."
+  },
+  "says-the-digit": {
+   "means": "Your child may read one digit alone, not its place or what stands before it.",
+   "next": "Cover the digits to the right. Read what is left and its unit."
+  },
+  "repeats-a-number": {
+   "means": "Your child may not see what is asked.",
+   "next": "Ask, \"How many bundles of ten could you make from it?\""
+  }
+ },
+ "tasks": {
+  "worth-of-a-digit": {
+   "title": "Worth of a digit",
+   "about": "This checks whether your child can tell what a digit is worth in a large number."
+  },
+  "write-what-you-hear": {
+   "title": "Write what you hear",
+   "about": "This checks whether your child can write a spoken number, also with empty places."
+  },
+  "how-many-tens-or-hundreds": {
+   "title": "How many tens or hundreds?",
+   "about": "This checks whether your child can find how many tens or hundreds are in a number."
+  },
+  "more-less-or-the-same": {
+   "title": "More, less or the same",
+   "about": "This checks whether your child can compare large numbers."
+  },
+  "how-many-boxes": {
+   "title": "How many boxes?",
+   "materials": "Paper and a pencil.",
+   "setup": "Tell this story: {n} pencils go into boxes, {b} in each box.",
+   "say": "Ask, \"How many full boxes? How many pencils are left over?\" Then ask, \"Can you read it off the number without working it out?\" Answer: {f} full boxes, {l}. To read it off, {keep}.",
+   "watch": [
+    {
+     "see": "Reads it off the number and says why.",
+     "means": "Your child may see the tens or hundreds inside the whole number.",
+     "next": "Ask the same with {o} in each box."
+    },
+    {
+     "see": "Says {face}.",
+     "means": "Your child may be looking at one digit only.",
+     "next": "Ask, \"The digits before it are boxes too. How many?\""
+    },
+    {
+     "see": "Divides on paper.",
+     "means": "It is right, and a longer way.",
+     "next": "Look at the number and the answer together. Ask, \"What do you notice?\""
+    },
+    {
+     "see": "Draws or counts in steps of {b}.",
+     "means": "It is right and slow.",
+     "next": "Ask, \"How many boxes for the first thousand, or the first hundred?\""
+    }
+   ],
+   "values": {
+    "cover the ones: 32 tens": "cover the ones and see 32 tens",
+    "cover the tens and ones: 45 hundreds": "cover the tens and ones and see 45 hundreds",
+    "cover the ones: 126 tens": "cover the ones and see 126 tens",
+    "cover the tens and ones: 20 hundreds": "cover the tens and ones and see 20 hundreds",
+    "cover the ones: 530 tens": "cover the ones and see 530 tens"
+   }
+  },
+  "zero-is-nothing-so-leave-it-out": {
+   "title": "Can the zero go?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n} on the paper.",
+   "say": "\"Someone says: zero is nothing, so I can leave it out and write {m}.\" Ask, \"What do you say to that? What happens to the other digits? How much smaller is it now?\" Answer: {n} is {a}. {m} is only {b}, which is {less} less.",
+   "watch": [
+    {
+     "see": "Says that the digits before the 0 slide to smaller places.",
+     "means": "Your child may know what the 0 does.",
+     "next": "Ask, \"Would a 0 in front, such as 0{m}, change it?\""
+    },
+    {
+     "see": "Says that it is wrong, with no reason.",
+     "means": "A rule is not a reason yet, so ask on.",
+     "next": "Take both numbers apart, one under the other."
+    },
+    {
+     "see": "Agrees that zero is nothing.",
+     "means": "Your child is half right. There is nothing of that size, but the place must stay.",
+     "next": "Read both numbers aloud."
+    },
+    {
+     "see": "Cannot find how much smaller it is.",
+     "means": "Taking away with zeros is a skill of its own.",
+     "next": "Leave that part, or use a calculator."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "title": "Same, opposite and in between",
+ "intro": "Your child is learning how words relate: nearly the same, opposite, or only often together. Close words can differ in strength or feeling, and one spelling can have several meanings.",
+ "errors": {
+  "opposite-for-same": {
+   "means": "Your child may be noticing only that the two words are linked.",
+   "next": "Use both in one sentence and ask, \"Can something be full and empty at once?\""
+  },
+  "same-for-opposite": {
+   "means": "Your child may be mixing up the two questions.",
+   "next": "Swap one word for the other in a sentence and ask if the meaning stays."
+  },
+  "goes-together": {
+   "means": "Your child may be thinking of things found side by side.",
+   "next": "Ask, \"Does butter mean bread? Is it the reverse of bread?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have started from the other end.",
+   "next": "Ask which end the question begins with."
+  },
+  "swaps-two-steps": {
+   "means": "Two of the words may be close in meaning for your child.",
+   "next": "Use both words in sentences and compare."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know one meaning best and use it everywhere.",
+   "next": "Read the sentence again, picture it and ask which meaning is in the picture."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know it yet, or may be tapping fast.",
+   "next": "Read the question again and try each answer in it."
+  }
+ },
+ "tasks": {
+  "same-opposite-or-neither": {
+   "title": "Same, opposite or neither",
+   "about": "Your child tells apart words that mean nearly the same, opposites and words that go together."
+  },
+  "weak-to-strong": {
+   "title": "Weak to strong",
+   "about": "Your child puts words in order of strength."
+  },
+  "which-meaning": {
+   "title": "Which meaning",
+   "about": "Your child uses the sentence to find which meaning is meant."
+  },
+  "act-the-difference": {
+   "title": "Act the difference",
+   "materials": "Paper and a pencil, and pretend food only.",
+   "setup": "Write {a}, {b} and {c} on their own slips.",
+   "say": "Say, \"Pick a slip in secret and act it.\" Say which one it was. Lay the slips in a row and ask, \"What changes from one end to the other?\" For you it is {d}. Then ask, \"Add one more word. Where does it go, and why?\" You can offer {more}. Say, \"People may place a word differently. The reason counts.\"",
+   "watch": [
+    {
+     "see": "Acts them so that you can tell them apart, and names the difference.",
+     "means": "Your child may feel the shades as well as the shared meaning.",
+     "next": "Find the word in a story, swap in a neighbor and ask what changes."
+    },
+    {
+     "see": "Acts two of them the same way.",
+     "means": "Your child may know them as one meaning so far.",
+     "next": "Act both yourself, side by side."
+    },
+    {
+     "see": "Puts a new word in a place you did not expect.",
+     "means": "Your child may still be right.",
+     "next": "Ask for the reason, and try both places in a sentence."
+    },
+    {
+     "see": "Says they all mean the same.",
+     "means": "Your child is right that they share something.",
+     "next": "Ask, \"Can you tell a short story in which only one of them fits?\""
+    }
+   ],
+   "safety": "Clear the floor and use soft shoes or bare feet. No shouting close to an ear. Put nothing real in the mouth while acting."
+  },
+  "same-fact-other-feeling": {
+   "title": "Same fact, other feeling",
+   "materials": "You need no materials.",
+   "setup": "Say the fact: {line}",
+   "say": "Say, \"One person says {w1}. Another says {w2}.\" Ask, \"Do they talk about the same fact? What does each one feel about it? Who might say which?\" For you, {d}. Then ask for one sentence with each word. Ask, \"How could you check a word you are not sure of?\" You can hear it in other sentences or look it up.",
+   "watch": [
+    {
+     "see": "Says what each word makes you feel.",
+     "means": "Your child may hear the feeling in a word.",
+     "next": "Look for such a word in an advertisement or a story."
+    },
+    {
+     "see": "Says they mean the same.",
+     "means": "Your child is right about the fact.",
+     "next": "Ask, \"Which one would you like somebody to say about you, or about your room?\""
+    },
+    {
+     "see": "Does not know one of the words.",
+     "means": "It cannot be compared yet.",
+     "next": "Tell the word in a short story and come back another day."
+    },
+    {
+     "see": "Likes the word you did not expect.",
+     "means": "People do hear words differently.",
+     "next": "Ask why. You may both be right."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pair": "How do these two words belong together? Tap one. Then tap the check mark.",
+  "pair.syn": "You can swap one for the other, and the sentence means nearly the same.",
+  "pair.ant": "The two pull in opposite directions.",
+  "pair.go": "You often find them side by side. They are neither the same nor opposites.",
+  "meaning": "Read the sentence to yourself. What does the word in capitals mean there? Tap one. Then tap the check mark.",
+  "meaning.why": "The same letters can have other meanings. The rest of the sentence shows which one.",
+  "size": "Put these in order, from the smallest to the biggest. Tap them in order. Then tap the check mark.",
+  "size.why": "Think of real things. Which one could sit on a fingertip? Which is bigger than a house?",
+  "heat": "Put these in order, from the coldest to the hottest. Tap them in order. Then tap the check mark.",
+  "heat.why": "Think of water, with ice first and steam last.",
+  "often": "Put these in order, from not at all to every time. Tap them in order. Then tap the check mark.",
+  "often.why": "Think of ten days. On how many of them does it happen?",
+  "wet": "Put these in order, from no water to full of water. Tap them in order. Then tap the check mark.",
+  "wet.why": "Think of a towel. How much water could you wring out?",
+  "anger": "Put these in order, from no anger to the strongest anger. Tap them in order. Then tap the check mark.",
+  "anger.why": "Think of a face. Which word goes with the angriest one?",
+  "speed": "Put these in order, from the slowest to the fastest. Tap them in order. Then tap the check mark.",
+  "speed.why": "Think of one person going down a path. Which way gets there last? Which first?"
+ }
+}

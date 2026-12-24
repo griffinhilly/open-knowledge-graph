@@ -26,15 +26,27 @@ status: draft
 # Group Art Projects
 
 ## Core Idea
-Making art together with other people is a special kind of fun! In a group art project, everyone adds their part to create something bigger than any one person could make alone. You learn to share materials, take turns, listen to ideas, and celebrate what you create together.
+In a group art project, several people make one thing together, and each person adds a part. The parts have to meet or fit, so you talk, look and listen. You ask before you change what someone else made. Every part changes how the whole looks.
 
 ## How It's Best Learned
-Start with a large shared surface (butcher paper on the floor or a big canvas). Give each child a section or a role. Create group murals, collaborative collages, or community sculptures. Discuss the plan together before starting. Reflect together on the finished piece. Emphasize that every contribution matters.
+Two people are enough: you and your child. A toy can be a third.
+
+1. Lay two sheets edge to edge, mark across the join and move them apart. Each draws a road to the mark. Push them together.
+2. Make one thing with several parts, such as a bus. Each says their part before starting.
+3. Leave a big sheet out for some days. Only the paper stays out: put the crayons away, and hand them out when someone wants to add. Stay near. Everyone adds one thing, without covering what others made.
+
+Then find a part someone else made and ask, "What does it do in the picture?" No best part, and no counting who did most.
+
+If your child wants every part, ask, "Which one first? Which may I do for you?" If someone draws over another part, say whose it was and find a free place together.
+
+Crayon bits, marker caps and other small pieces are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating, and keep crayons from babies. Colors can go through paper onto the wall. Tape paper at child height, with no climbing.
 
 ## Common Misconceptions
-- Group art is less valuable than individual art; collaboration is a critical skill and can produce amazing results.
-- One person's contribution matters more than others; every piece of a group project is important.
-- Children are too young to collaborate on art; even toddlers can contribute to a group mural or collage.
+- Your child does not want to share the sheet. Give them a sheet of their own that joins on to yours.
+- Your child changes another person's part to make it better. Ask, "What could you say before you do that?"
+- Your child says, "That is not my picture," because others drew on it. Find their part together, and say what it does there.
+- Your child says "Mine is the best" or "Yours is ugly." Say what you see in both, and do not rank them.
+- Your child thinks everyone has to work at the same time. Show them that parts can be added on different days.
 
 ## Questions
 
@@ -64,7 +76,7 @@ Start with a large shared surface (butcher paper on the floor or a big canvas). 
 - question: "Describe a group art project you could do with friends or classmates."
   type: short-answer
   answer: "Example: 'We could all paint one big picture of our neighborhood. Each person could paint one building or tree, and together it would show the whole block.'"
-  explanation: "A good answer describes a project where multiple people contribute and the result is something bigger than one person could make alone."
+  explanation: "A good answer names one thing to make and a part for each person. It may be big or small."
 ```
 
 ## Explainer
@@ -75,4 +87,4 @@ Start with a large shared surface (butcher paper on the floor or a big canvas). 
 
 **Working together on art teaches you important things.** You learn to share supplies. You learn to listen to other people's ideas, even when they are different from yours. You learn to take turns. You learn that your part matters, and so does everyone else's. These skills help you in art and in everything else you do with other people.
 
-**The most amazing thing about group art is the result.** When you step back and look at what everyone made together, it is bigger and more exciting than anything one person could have made alone. Your classmate's purple tree stands next to your orange sun and another friend's blue river. Together, you created a whole world! That is the magic of making art as a team.
+**At the end, step back and look** at what everyone made. A purple tree stands next to an orange sun and a blue river, and each came from another person. The picture has ideas from all of you in it. It is different from what any one of you would have made. A picture made alone is just as good.

@@ -1,0 +1,128 @@
+{
+ "title": "Picture graphs with half pictures",
+ "intro": "Your child is learning that half a picture is worth half of what the key says. A larger key makes fewer pictures and hides small differences.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be leaving a half out, counting it as a whole, adding a half that is not there, or slipping by one picture.",
+   "next": "Count the whole pictures together by the key. Then ask, \"Is there a half? What is half of the key?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess, or your child may be passing over the key.",
+   "next": "Write the key under each picture."
+  },
+  "counts-the-pictures": {
+   "means": "Your child may not be looking at what one star is worth.",
+   "next": "Point to the key and ask, \"How many does one star stand for?\""
+  },
+  "adds-instead": {
+   "means": "Your child may hear two numbers and add them.",
+   "next": "Ask, \"Which row is longer, and by how much?\""
+  },
+  "reads-one-row": {
+   "means": "Your child may be stopping after reading one row.",
+   "next": "Read the other row too, then compare."
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be skipping a row.",
+   "next": "Tick each row when it is added."
+  },
+  "one-picture-off": {
+   "means": "Your child may have lost count.",
+   "next": "Count the stars again, with a finger on each."
+  },
+  "counts-a-half-as-whole": {
+   "means": "Your child may be missing that a half is worth half as much.",
+   "next": "Cover all but the half star and ask, \"How many is that?\""
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be losing the row on the way.",
+   "next": "Lay a ruler under the row that is asked for."
+  },
+  "leaves-the-half-out": {
+   "means": "Your child may be counting only whole stars.",
+   "next": "Point to the half star and ask, \"How much is this one worth?\""
+  }
+ },
+ "tasks": {
+  "row-with-a-half-picture": {
+   "title": "A row with half",
+   "about": "This checks whether your child can read a row that ends in half a picture."
+  },
+  "from-number-to-pictures": {
+   "title": "Number to pictures",
+   "about": "This checks whether your child can pick the pictures for a number, with a half where needed."
+  },
+  "what-is-half-a-star": {
+   "title": "What is half a star?",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a row of {n} stars and half a star. Write the key: one star is {k}.",
+   "say": "Ask, \"How much does the row show? What does the half star mean here?\" Then say, \"My friend thinks that a half star always means one half. What do you tell my friend?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Takes half of what the key says, and tells why.",
+     "means": "Your child may see that the key also rules the half.",
+     "next": "Ask, \"What would a quarter of a star be here? Does that make sense?\""
+    },
+    {
+     "see": "Says {n} and a half.",
+     "means": "Your child may be reading the pictures without the key.",
+     "next": "Ask, \"How much is one whole star worth?\""
+    },
+    {
+     "see": "Counts the half star as a whole one.",
+     "means": "Your child may be counting shapes.",
+     "next": "Cut a paper star in two. Ask, \"Is each part worth as much as before?\""
+    },
+    {
+     "see": "Says that it makes no sense here.",
+     "means": "{odd}",
+     "next": "Ask, \"Which key would be better for these numbers?\""
+    }
+   ],
+   "values": {
+    "it does here: 5 pages are half of 10; ask how your child sees it": "It does here, since 5 pages are half of 10. Ask how your child sees it.",
+    "it does here: half of 2 birds is one bird; ask how your child sees it": "It does here, since half of 2 birds is one bird. Ask how your child sees it.",
+    "right: nobody can be half a person": "That is right. Nobody can be half a person.",
+    "it does here: 2 miles are half of 4; ask how your child sees it": "It does here, since 2 miles are half of 4. Ask how your child sees it."
+   }
+  },
+  "large-numbers-small-paper": {
+   "title": "Large numbers, small paper",
+   "materials": "Paper, a pencil and {m}.",
+   "setup": "Write down four numbers: {w}.",
+   "say": "Ask, \"With one picture for each one, how many pictures would the longest row need?\" Choose a key together, so that no row has more than ten pictures. Your child rounds to whole and half pictures and draws the graph. Then ask, \"What can the graph still tell? What got lost?\" It shows which has more. Small differences and the exact numbers are lost.",
+   "watch": [
+    {
+     "see": "Chooses a key that fits the largest number and goes by it.",
+     "means": "Your child may see why a key is chosen before drawing.",
+     "next": "Ask, \"What would the graph look like with a key twice as large?\""
+    },
+    {
+     "see": "Chooses a key that is too small and runs out of paper.",
+     "means": "That is a good way to find out.",
+     "next": "Ask, \"How many pictures do you want in the longest row? So what must one be worth?\""
+    },
+    {
+     "see": "Gets the same row for two different numbers.",
+     "means": "That is what rounding does.",
+     "next": "Ask, \"Is the graph wrong? How could you show the difference?\""
+    },
+    {
+     "see": "Wants quarter pictures too.",
+     "means": "That is possible, but hard to read.",
+     "next": "Try one. Ask, \"Can somebody else read it?\""
+    }
+   ]
+  },
+  "stars-with-a-key": {
+   "title": "Stars with a key",
+   "about": "This checks whether your child can read rows of stars, also ones that end in half a star, and compare or add them."
+  }
+ },
+ "lines": {
+  "half-row": "How many books does the row show? Tap one. Then tap the check mark.",
+  "half-row.why": "Count what the key says for each whole picture. Then add half of that for the half picture.",
+  "draw-it": "How do you draw this number? Tap one. Then tap the check mark.",
+  "draw-it.why": "See how often the key fits into the number. Half of the key is half a picture."
+ }
+}

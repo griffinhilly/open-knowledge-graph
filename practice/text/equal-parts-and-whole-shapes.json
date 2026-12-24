@@ -1,0 +1,166 @@
+{
+ "title": "Equal parts of a shape",
+ "intro": "Your child is learning that halves, thirds and quarters are 2, 3 or 4 parts of the same size, and that all the parts together make the whole. Equal parts can have a different shape from the whole.",
+ "errors": {
+  "counts-the-parts-only": {
+   "means": "Your child may count the parts without comparing them.",
+   "next": "Lay one part on another and ask, \"Do they match?\""
+  },
+  "counts-the-cuts": {
+   "means": "Your child may be counting the cuts instead of the parts.",
+   "next": "Touch each part and count."
+  },
+  "miscounts-the-parts": {
+   "means": "Your child may have gone too fast.",
+   "next": "Touch each part and count."
+  }
+ },
+ "tasks": {
+  "cut-into-equal-parts": {
+   "title": "Find the equal parts",
+   "about": "This checks whether your child can find the shape cut into the right number of equal parts."
+  },
+  "fold-it-fair": {
+   "title": "Fold equal parts",
+   "materials": "A crayon, {thing}, and two spare ones like it.",
+   "setup": "Put {thing} in front of your child, not yet folded.",
+   "say": "\"Fold it so the lines make {n} equal parts. Try as often as you like.\" Before opening, ask, \"How many parts will there be?\" Open it, draw along the folds and ask, \"Are they equal? How can you find out?\" One way: {how}. The parts are called {name}.",
+   "watch": [
+    {
+     "see": "Folds loosely, slides the paper until the edges meet, then presses.",
+     "means": "Your child may be aiming at equal parts from the start.",
+     "next": "Ask, \"What is one of these parts called?\""
+    },
+    {
+     "see": "Folds in half, then in half again.",
+     "means": "This is a good way to get 2, 4 or 8 parts. It never gives 3 or 6.",
+     "next": "Open it and count the parts. Ask, \"What if two ends are folded in at once?\""
+    },
+    {
+     "see": "Gets the right number of parts, with one clearly wider.",
+     "means": "The count is there, and equal parts are not yet.",
+     "next": "Fold one part over the next and ask, \"Which one is wider?\""
+    },
+    {
+     "see": "Gives up because it is not exact.",
+     "means": "Folding in three is hard for grown-ups too.",
+     "next": "Do the first fold together. A hair of difference is fine."
+    }
+   ],
+   "values": {
+    "a strip of paper, about 11 inches long and 2 wide": "a strip of paper about 11 inches long and 2 wide",
+    "a sheet of printer paper": "a sheet of printer paper",
+    "a strip of paper, about 11 inches long and 1 wide": "a strip of paper about 11 inches long and 1 wide",
+    "sixths, a new word: each is half of a third": "sixths, a new word, and each is half of a third"
+   }
+  },
+  "what-will-each-piece-be": {
+   "title": "Guess before cutting",
+   "materials": "Two paper strips of the same size, exactly 12 inches long, a ruler, a pencil and scissors. Cut the strips from newspaper or wrapping paper, since printer paper is only 11 inches.",
+   "setup": "Mark the cuts on one strip: {marks}. Leave the other strip whole.",
+   "say": "\"I will cut on each mark. All the pieces will be the same length.\" Ask, \"How many pieces will there be? What is each one called?\" Cut, count and lay the pieces along the whole strip. Ask, \"Is there more paper now, less, or the same?\" The answer: {n} pieces, each is {name}, and the same amount as before.",
+   "watch": [
+    {
+     "see": "Says the number of pieces before the cut, and names one.",
+     "means": "Your child may be picturing the parts instead of the cuts.",
+     "next": "Ask, \"How many cuts would six pieces need?\" It needs five."
+    },
+    {
+     "see": "Says there will be as many pieces as cuts.",
+     "means": "Your child may be counting the cuts.",
+     "next": "Cut, then count together: which number is one more?"
+    },
+    {
+     "see": "Thinks there is more paper now, since there are more pieces.",
+     "means": "Your child may be going by the number.",
+     "next": "Lay all the pieces end to end on the whole strip."
+    },
+    {
+     "see": "Knows the number but not the name.",
+     "means": "The word is still new.",
+     "next": "Say \"{name}\" together."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "here-is-one-part": {
+   "title": "Build the whole",
+   "materials": "A small paper piece ({piece}), a large sheet and a pencil.",
+   "setup": "Put the piece in the middle of the large sheet.",
+   "say": "\"This is one {name} of a shape. The rest got lost. Draw the whole shape.\" Your child may draw around the piece as often as needed. Ask, \"How do you know it is the whole?\" There are {n} pieces in all, counting this one. {eg} Other ways of joining them are right too.",
+   "watch": [
+    {
+     "see": "Draws {n} pieces in all, joined, with no gaps.",
+     "means": "Your child may be building the whole from its part.",
+     "next": "Ask, \"Could the whole look different? Draw another.\""
+    },
+    {
+     "see": "Draws {n} more beside the given one.",
+     "means": "Your child may forget that the given piece counts.",
+     "next": "Ask, \"How many parts has your whole? How many should it have?\""
+    },
+    {
+     "see": "Draws pieces of other sizes.",
+     "means": "Your child may know the number but not yet that all are equal.",
+     "next": "Lay the piece on each one and ask, \"Does it fit?\""
+    },
+    {
+     "see": "Draws a shape you did not expect.",
+     "means": "It is right if it holds {n} of these pieces and nothing more.",
+     "next": "Ask your child to show each piece in it."
+    }
+   ],
+   "safety": "Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "a square, 2 inches each way": "a square, 2 inches each way",
+    "a rectangle, 3 inches by 1": "a rectangle, 3 inches by 1",
+    "a triangle, half of a 3-inch square cut corner to corner": "a triangle, half of a 3-inch square cut corner to corner",
+    "side by side they make a rectangle 4 inches long": "One way: side by side they make a rectangle 4 inches long.",
+    "for example a square 4 inches each way, or a strip 8 inches long": "For example, a square 4 inches each way, or a strip 8 inches long.",
+    "for example a square 3 inches each way, or a strip 9 inches long": "For example, a square 3 inches each way, or a strip 9 inches long.",
+    "for example a square, or a bigger triangle": "For example, a square or a bigger triangle."
+   }
+  },
+  "are-the-lines-right": {
+   "title": "Are the lines right",
+   "materials": "Paper, a pencil and scissors. {shape}, and one more just like it.",
+   "setup": "On the first one, draw {lines}.",
+   "say": "\"Somebody wanted {name}. Did it work? How can we find out?\" Cut along the lines and lay the pieces on each other, turning them if need be. Then, on the second one, \"Draw lines that do make {name}.\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Says what is right or wrong, then tests it by laying pieces together.",
+     "means": "Your child may know that equal means matching.",
+     "next": "Ask, \"Is there another way to get {name}?\""
+    },
+    {
+     "see": "Counts the pieces and stops there.",
+     "means": "Your child may be going by the number only.",
+     "next": "Ask, \"Would you mind which piece you got?\""
+    },
+    {
+     "see": "Goes by the look alone.",
+     "means": "It is a good first guess, and not yet a test.",
+     "next": "Cut and compare."
+    },
+    {
+     "see": "Draws new lines that are only nearly equal.",
+     "means": "Drawing by eye is hard, and the idea counts.",
+     "next": "Fold the second one to find the lines."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down.",
+   "values": {
+    "a paper rectangle, about 6 inches by 3": "A paper rectangle about 6 inches by 3",
+    "a paper circle, about 6 inches across": "A paper circle about 6 inches across",
+    "a paper square, about 6 inches each way": "A paper square about 6 inches each way",
+    "one line from top to bottom, 2 inches from the left end": "one line from top to bottom, 2 inches from the left end",
+    "two crossing lines, both clearly off the center": "two crossing lines, both clearly off the center",
+    "both lines from corner to corner": "both lines from corner to corner",
+    "it did work: the two triangles match when one is turned round": "it did work, since the two triangles match when one is turned around",
+    "it did not work: one piece is twice as large; the line belongs in the middle, 3 inches from each end": "it did not work, since one piece is twice as large. The line belongs in the middle, 3 inches from each end",
+    "it did not work: the pieces differ; both lines must go through the center and make square corners there": "it did not work, since the pieces differ. Both lines must go through the center and make square corners there",
+    "it did work: four matching triangles": "it did work, since it made four matching triangles"
+   }
+  }
+ }
+}

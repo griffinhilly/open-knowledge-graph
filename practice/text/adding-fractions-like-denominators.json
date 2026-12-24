@@ -1,0 +1,145 @@
+{
+ "title": "Adding fractions with the same bottom number",
+ "intro": "Your child is learning to add fractions such as 2 fifths and 1 fifth. The bottom number (denominator) names the kind of part and stays as it is, and the top number (numerator) counts the parts.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work this one out together on paper."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or worked too fast.",
+   "next": "Say the reason for each group aloud, then try again."
+  },
+  "adds-the-bottoms-too": {
+   "means": "Your child may be adding tops and bottoms like whole numbers. In a US test of fourth graders, 39 in 100 chose such an answer.",
+   "next": "Say it in words: 2 fifths and 1 fifth."
+  },
+  "other-sum": {
+   "means": "Your child may have missed the sign, and took away instead.",
+   "next": "Read the sign aloud."
+  },
+  "keeps-the-sum-below-one": {
+   "means": "Your child may be adding the bottoms too, or may think that fractions stay below 1.",
+   "next": "Ask, \"How many parts make one whole? How many have we got?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be adding the bottoms, or slipping in the last step.",
+   "next": "Write the sum first with the same bottom number, then change its name."
+  }
+ },
+ "tasks": {
+  "add-the-parts": {
+   "title": "Add the parts",
+   "about": "This checks whether your child can add two fractions with the same bottom number."
+  },
+  "below-at-or-above-one": {
+   "title": "Below, at or above 1",
+   "about": "This checks whether your child can tell whether a sum is below, at or above 1."
+  },
+  "the-simplest-name": {
+   "title": "The simplest name",
+   "about": "This checks whether your child can find the simplest name of a sum."
+  },
+  "one-bar-or-two": {
+   "title": "One bar or two",
+   "materials": "Three paper bars the same size, each cut by lines into {d} equal parts. A pencil or crayon.",
+   "setup": "Color {a} parts of the first bar and {b} of the second. Leave the third one white.",
+   "say": "Say, \"Somebody counted {s} colored parts and {dd} parts in all, and wrote {a}/{d} + {b}/{d} = {s}/{dd}. Where does the {dd} come from? Is it the right answer?\" Then ask your child to color the third bar so that it holds as much as both together. Answer: {s}/{d} of one bar. One {w} stays one {w}. {s}/{dd} is the colored part of two bars together, which is another question.",
+   "watch": [
+    {
+     "see": "Says the parts kept their size, so the name stays.",
+     "means": "Your child may see the bottom number as the kind of part.",
+     "next": "Ask, \"2 inches and 1 inch are how many inches? What stays the same here?\""
+    },
+    {
+     "see": "Agrees with {s}/{dd}.",
+     "means": "The picture with two bars leads there. It is the best-known slip.",
+     "next": "Move all the colored parts into the third bar and look."
+    },
+    {
+     "see": "Says to add the tops and keep the bottom, and no more.",
+     "means": "Your child knows the rule, and the reason is still open.",
+     "next": "Ask, \"Why does the bottom number stay?\""
+    },
+    {
+     "see": "Says {s}/{dd} is right if both bars are the whole.",
+     "means": "That is a sharp remark, and true.",
+     "next": "Ask, \"And what if one bar is the whole?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "can-that-be-right": {
+   "title": "Can that be right?",
+   "materials": "Paper and pencil.",
+   "setup": "Write down: {sum}",
+   "say": "Ask, \"Can that be right? Don't work it out at once. Is the answer about the right size?\" Then say, \"Show me how you know.\" Answer: {ans}.",
+   "watch": [
+    {
+     "see": "Looks first at how big the parts are, near a half or near 1.",
+     "means": "Your child may be treating the fractions as amounts.",
+     "next": "Ask your child to write one that is wrong but looks right."
+    },
+    {
+     "see": "Works it out again and compares.",
+     "means": "That is sound.",
+     "next": "Ask, \"Could you have seen it without working it out?\""
+    },
+    {
+     "see": "Calls a right answer wrong because it could be made simpler.",
+     "means": "Your child may think that only the simplest name is right.",
+     "next": "Draw both names and ask, \"Do they differ in amount?\""
+    },
+    {
+     "see": "Has no idea how big the answer should be.",
+     "means": "Your child may be working with the numbers only.",
+     "next": "Draw the first fraction, then add the second one to it."
+    }
+   ],
+   "values": {
+    "no: 2/4 is only one half, and two halves make 1": "No. 2/4 is only one half, and two halves make 1",
+    "no: 6/8 is the same as 3/4, as if nothing had been added; the sum is 6/4, or 1 1/2": "No. 6/8 is the same as 3/4, as if nothing had been added; the sum is 6/4, or 1 1/2",
+    "yes: 5 fifths are one whole": "Yes. 5 fifths are one whole",
+    "yes; 1/2 is the same amount with a simpler name": "Yes. 1/2 is the same amount with a simpler name",
+    "no: 9/12 is less than 1, but 5/6 and 4/6 are each more than one half; the sum is 9/6, or 1 1/2": "No. 9/12 is less than 1, but 5/6 and 4/6 are each more than one half; the sum is 9/6, or 1 1/2"
+   }
+  },
+  "land-on-two": {
+   "title": "Land on 2",
+   "materials": "A die, paper and pencil.",
+   "setup": "Draw one number line for each player, from 0 to 2, with a mark at every one of the {w}.",
+   "say": "Say, \"Roll, and go that many {w} along the line. Before you move, say where you will land.\" Write the sum each time, for example 3/{d} + 2/{d}. Whoever lands exactly on 2 wins. If a roll is too large, that player waits. Along the way ask, \"How much is still missing?\" For you: 2 is {n}/{d}.",
+   "watch": [
+    {
+     "see": "Tells the place before moving, also past 1.",
+     "means": "Your child may be adding without counting every step.",
+     "next": "Ask for the other name of the place, such as 1 and some {w}."
+    },
+    {
+     "see": "Counts step by step.",
+     "means": "That is right, and a good start.",
+     "next": "Ask, \"Could you jump to 1 first?\""
+    },
+    {
+     "see": "Says the count only, for example five.",
+     "means": "Your child may be losing the kind of part.",
+     "next": "Ask, \"Five what?\""
+    },
+    {
+     "see": "Writes a larger bottom number in the sum.",
+     "means": "Your child may be adding the bottoms too.",
+     "next": "Look at the line and ask, \"Did the steps change their size?\""
+    }
+   ],
+   "safety": "A die is a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "size": "How big is the sum? Tap one. Then tap the check mark.",
+  "size.less": "The parts put together do not fill one whole.",
+  "size.one": "There are as many parts as the bottom number says. That is exactly one whole.",
+  "size.more": "There are more parts than fill one whole.",
+  "simple": "Which one is the same amount as the sum? Tap one. Then tap the check mark.",
+  "simple.why": "Add the tops and keep the bottom. If that fills a whole, take it out. If the parts can join into larger ones, do that."
+ }
+}

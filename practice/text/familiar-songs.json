@@ -1,0 +1,185 @@
+{
+ "title": "Songs your child knows",
+ "intro": "A familiar song is one your child has heard so often that some of it stays: the tune, a word, a line or a move. Nobody has to know all of it.",
+ "errors": {},
+ "tasks": {
+  "song-cards": {
+   "title": "Our song cards",
+   "materials": "Three pieces of paper and crayons.",
+   "setup": "Ask which songs your child knows. If none comes to mind, sing the start of three you often sing. Make one card for each song. Keep the cards {keep}.",
+   "say": "\"What could we draw, so we know the song?\" Your child draws it any way, such as a star for Twinkle, Twinkle, Little Star. Say the song's name aloud; there is no need to write it. Then {turn}. Add a card when a new song has become a known one.",
+   "watch": [
+    {
+     "see": "Chooses a card and sings, hums or does the moves.",
+     "means": "Your child has songs of their own to choose from.",
+     "next": "Ask, \"Which one next?\""
+    },
+    {
+     "see": "Always wants the same card.",
+     "means": "Your child loves that one. Singing it often is how it sticks.",
+     "next": "Sing it again. Put a second card after it, if your child agrees."
+    },
+    {
+     "see": "Makes a scribble and says which song it is.",
+     "means": "The mark stands for the song.",
+     "next": "Use it as it is. You can both remember it."
+    },
+    {
+     "see": "Forgets which song a card is.",
+     "means": "The picture is not a sure clue yet.",
+     "next": "Hum the start, and let your child add something to the card."
+    },
+    {
+     "see": "Chooses and then does not sing.",
+     "means": "Your child wants to hear it.",
+     "next": "Sing it yourself. Listening counts."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "i-sang-it-wrong": {
+   "title": "I sang it wrong",
+   "materials": "Nothing.",
+   "setup": "The song is {song}. Use it only if your child knows it well. If not, take a song your child does know and change one word. Sing it once the usual way.",
+   "say": "Now sing this line: {wrong}. Keep a normal face, stop and wait about five seconds. If nothing comes, sing the same wrong line once more. Only then ask, \"How does it go?\" The usual word is {right}. Then your child sings one wrong and you catch it.",
+   "watch": [
+    {
+     "see": "Laughs, protests or sings the usual word.",
+     "means": "Your child knows how the song goes.",
+     "next": "Ask your child to sing you a wrong one."
+    },
+    {
+     "see": "Laughs or looks up, but gives no word.",
+     "means": "Your child noticed the change. The word itself may be harder to find.",
+     "next": "Sing the usual line together, then the wrong one."
+    },
+    {
+     "see": "Sings the wrong word with you.",
+     "means": "Your child may be following your voice, or may like the new word.",
+     "next": "Sing both ways and ask, \"Which one do we always sing?\""
+    },
+    {
+     "see": "Gives a different word from yours.",
+     "means": "Your child may have learned another version. Songs have many.",
+     "next": "Sing it that way, and say, \"I know it another way.\""
+    },
+    {
+     "see": "Gets cross.",
+     "means": "The real way matters to your child.",
+     "next": "Sing it the usual way at once."
+    }
+   ],
+   "values": {
+    "\"water spout\", or whatever word your family sings": "\"water spout\", or whatever words your family sings"
+   }
+  },
+  "from-the-middle": {
+   "title": "Start in the middle",
+   "materials": "Nothing.",
+   "setup": "The song is {song}. Use it only if your child knows it from start to end. If not, use a song your child does know. Do not sing the start first.",
+   "say": "\"I will start in the middle. You go on.\" Sing this line: {line}. Stop and wait about five seconds. Your child may go on with words, a hum or the moves. What usually comes next is {after}. Then sing it all from the start and hear that part go by.",
+   "watch": [
+    {
+     "see": "Goes on with the next bit.",
+     "means": "Your child can find a place inside the song.",
+     "next": "Let your child start in the middle, and you go on."
+    },
+    {
+     "see": "Goes back to the beginning and sings up to it.",
+     "means": "That is a clever way. Many people remember a song as one long string.",
+     "next": "Let your child do it, and say, \"You found it.\""
+    },
+    {
+     "see": "Hums on or does the next move.",
+     "means": "The tune or the move is there. The words may come later.",
+     "next": "That counts. Hum it together."
+    },
+    {
+     "see": "Jumps to another part of the song.",
+     "means": "Your child knows the song. The parts are not in a fixed place yet.",
+     "next": "Sing the line together with the one after it, twice."
+    },
+    {
+     "see": "Waits.",
+     "means": "Starting in the middle is hard.",
+     "next": "Add the first word of the next bit."
+    }
+   ]
+  },
+  "teach-it": {
+   "title": "Teach the song",
+   "materials": "A soft toy, if the toy is the one who learns.",
+   "setup": "The one who learns is {who}. Your child chooses a song and is the teacher. If the learner is a toy, you may give it a voice.",
+   "say": "\"They don't know this song. How can we teach it?\" Wait. Your child teaches {part}. The learner does only what your child has shown so far, and gets a bit of it wrong once. See if your child helps.",
+   "watch": [
+    {
+     "see": "Does a small bit, then waits for the learner.",
+     "means": "Your child is thinking of what the other one does not know.",
+     "next": "Ask, \"Which bit comes now?\""
+    },
+    {
+     "see": "Sings it straight through.",
+     "means": "Your child knows it. Teaching it in bits is another thing.",
+     "next": "Have the learner say, \"That was fast! Just the first bit, please.\""
+    },
+    {
+     "see": "Shows the learner the right way after the slip.",
+     "means": "Your child hears the difference between their own song and the learner's.",
+     "next": "Have the learner try again and thank the teacher."
+    },
+    {
+     "see": "Does not mind the slip, or changes the song.",
+     "means": "Sharing the song is what counts today.",
+     "next": "Learn the new way too."
+    },
+    {
+     "see": "Does not want to sing for somebody.",
+     "means": "Being listened to can be hard.",
+     "next": "Use a toy, which is enough, or teach it yourself and let your child help."
+    }
+   ],
+   "safety": "Nobody has to perform.",
+   "values": {
+    "someone at home who does not know it": "someone at home who does not know it",
+    "the bit your child likes best": "the bit your child likes best",
+    "only the moves, the song's own or some child makes up": "only the moves, either the song's own or ones your child makes up"
+   }
+  },
+  "your-old-song": {
+   "title": "An old song of yours",
+   "materials": "Your voice, or the person whose song it is.",
+   "setup": "Choose {source}. A short bit is enough. If you know none, ask someone for theirs.",
+   "say": "Say where the song comes from, and sing it twice. Say, \"This song is {whose}.\" \"Your songs were new once too.\" Then {then}.",
+   "watch": [
+    {
+     "see": "Knows it already.",
+     "means": "Your child has met it somewhere, perhaps in the other language.",
+     "next": "Let your child sing it to you, or teach you the words."
+    },
+    {
+     "see": "Wants it again.",
+     "means": "A new song is on its way to being a known one.",
+     "next": "Sing it once a day for a while."
+    },
+    {
+     "see": "Says, \"That is not a song\" or \"Sing mine.\"",
+     "means": "New things can sound odd at first.",
+     "next": "Sing the one your child wants, and bring yours back another day."
+    },
+    {
+     "see": "Asks who sang it.",
+     "means": "The person matters as much as the song.",
+     "next": "Tell one small thing about them."
+    },
+    {
+     "see": "Goes on playing.",
+     "means": "Your child may be listening all the same.",
+     "next": "Leave it there. Do not ask what your child heard."
+    }
+   ],
+   "values": {
+    "old for the people who speak that language": "old for people who speak that language"
+   }
+  }
+ }
+}

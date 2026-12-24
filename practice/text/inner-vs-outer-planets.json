@@ -1,0 +1,116 @@
+{
+ "title": "Inner and outer planets",
+ "intro": "Your child is learning that there are two families of planets: four small rocky ones near the sun and four giants far out. Ice far from the young sun helps explain why.",
+ "errors": {
+  "swaps-the-families": {
+   "means": "Inner and outer are easy to swap.",
+   "next": "Ask, \"Inner means nearer to what?\""
+  },
+  "giants-have-ground": {
+   "means": "Every place we know has ground, so your child may think one could stand on a giant.",
+   "next": "Ask, \"What is Jupiter made of? Could you stand on a cloud?\""
+  },
+  "far-means-small": {
+   "means": "Far things look small.",
+   "next": "Look at the table together. Ask, \"Which four are widest?\""
+  },
+  "one-reason-fits-all": {
+   "means": "The reason may sound like science and still not explain the difference.",
+   "next": "Ask, \"Does that reason change with the distance from the sun?\""
+  }
+ },
+ "tasks": {
+  "which-family": {
+   "title": "Which family?",
+   "about": "This checks whether your child can sort facts into the two families of planets."
+  },
+  "why-two-families": {
+   "title": "Why two families?",
+   "about": "This checks whether your child can explain the two families and use data on a new planet."
+  },
+  "secret-planet-cards": {
+   "title": "Secret planet cards",
+   "materials": "Eight cards or scraps of paper and a pencil.",
+   "setup": "Copy one line on each card, without the name. A: 4,900 km wide, year 88 days, hard ground, 0 moons. B: 12,100 km, 225 days, hard ground, 0 moons. C: 12,800 km, 365 days, hard ground, 1 moon. D: 6,800 km, 687 days, hard ground, 2 moons. E: 140,000 km, 12 years, no ground, over 90 moons. F: 120,000 km, 29 years, no ground, over 200 moons. G: 51,000 km, 84 years, no ground, over 25 moons. H: 50,000 km, 165 years, no ground, over 10 moons. Names for you: A Mercury, B Venus, C Earth, D Mars, E Jupiter, F Saturn, G Uranus, H Neptune. Mix the cards.",
+   "say": "Say, \"These are the planets, but nobody tells you which is which.\" Then, \"Your job: {way}.\" Ask, \"{q}\" A usual answer: four small ones with hard ground, few moons and short years, and four giants without ground, with many moons and long years. Then name them together. Ask, \"Does everything fit? Which numbers may change when better telescopes come?\" The moons: new ones are found nearly every year.",
+   "values": {
+    "what is your rule? is there a card that nearly fits the other pile?": "What is your rule? Is there a card that nearly fits the other pile?",
+    "where is the big jump in each row? is it at the same place?": "Where is the big jump in each row? Is it at the same place?",
+    "which question split the planets best? (for example: has it hard ground?)": "Which question split the planets best? For example: has it hard ground?",
+    "turn one card face down and let me guess from my questions": "turn one card face down and let me guess it with my questions"
+   },
+   "watch": [
+    {
+     "see": "Gives a rule and tests it on every card.",
+     "means": "Your child works like a scientist.",
+     "next": "Ask, \"Where would you put a planet 30,000 km wide with no ground?\""
+    },
+    {
+     "see": "Sorts by one number only, such as moons.",
+     "means": "That works here too.",
+     "next": "Ask, \"Would another number give the same piles?\""
+    },
+    {
+     "see": "Is lost in the big numbers.",
+     "means": "Such long numbers are hard to picture.",
+     "next": "Cover all but the width, and call it only small or big, compared with C."
+    }
+   ]
+  },
+  "build-a-planet": {
+   "title": "Build a planet",
+   "materials": "Paper and colored pencils.",
+   "setup": "Say, \"Long ago a cloud of gas, dust and ice turned round a young star. You are the planet builder.\"",
+   "say": "Say, \"Your building place is {near}.\" Ask, \"What stuff do you find there? What has melted or turned to gas?\" Your child draws the planet: size, ground or none, moons, rings, name. Ask, \"Why did it turn out like that?\" A fair answer: {ans}. Then ask, \"Could people visit it? What would they need?\"",
+   "watch": [
+    {
+     "see": "Links cold, ice and size.",
+     "means": "Your child has the reason for the two families.",
+     "next": "Ask, \"Scientists have found giants very close to other stars. What may have happened?\" They may have moved inward."
+    },
+    {
+     "see": "Draws a lovely planet with no reason.",
+     "means": "The fun part came first.",
+     "next": "Ask, \"What is it made of, and how did that get there?\""
+    },
+    {
+     "see": "Puts ice beside the hot star.",
+     "means": "This is easy to forget.",
+     "next": "Ask, \"What does an ice cube do beside a stove?\""
+    }
+   ],
+   "safety": "Marker caps: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "planet-family": "Which family of planets is this true of? Tap one. Then tap the check mark.",
+  "planet-family.inn": "The inner planets, Mercury, Venus, Earth and Mars, are small, rocky and close to the sun.",
+  "planet-family.out": "The outer planets, Jupiter, Saturn, Uranus and Neptune, are giants of gas and ice, far from the sun.",
+  "planet-family.r4": "Earth has one moon and Mars has two. Mercury and Venus have none.",
+  "planet-family.r6": "They are close to the sun, so the way round is short. A year on Mars is not quite two of ours.",
+  "planet-family.r7": "Robots drive on Mars. A giant has no ground to drive on.",
+  "planet-family.r10": "Venus is the hottest, under a thick blanket of air.",
+  "planet-family.r13": "Saturn's rings are bright. The others are thin and dark.",
+  "planet-family.r15": "The farther out, the longer the way round and the slower the planet.",
+  "planet-family.r18": "Saturn is lighter than water for its size.",
+  "planet-family.r20": "Jupiter weighs more than all the other planets together.",
+  "planet-why.new": "Which of ours is it most like? Tap one. Then tap the check mark.",
+  "planet-why.new.why": "Very wide and light for its size means mostly gas.",
+  "planet-why.ice": "Why could the far ones grow so big? Tap one. Then tap the check mark.",
+  "planet-why.ice.why": "With ice added to rock there was far more to build with. Big cores then pulled in gas.",
+  "planet-why.land": "What is wrong? Tap one. Then tap the check mark.",
+  "planet-why.land.why": "You would sink through thicker and thicker gas.",
+  "planet-why.float": "What does that tell about it? Tap one. Then tap the check mark.",
+  "planet-why.float.why": "Hydrogen and helium are the lightest gases.",
+  "planet-why.year": "Why does Neptune take so long? Tap one. Then tap the check mark.",
+  "planet-why.year.why": "Far from the sun the pull is weaker and the circle is huge.",
+  "planet-why.moons": "What helps a planet to hold many moons? Tap one. Then tap the check mark.",
+  "planet-why.moons.why": "The more stuff in a planet, the stronger it pulls.",
+  "planet-why.pluto": "Does it fit one of the two families? Tap one. Then tap the check mark.",
+  "planet-why.pluto.why": "Pluto shares its path with many other icy bodies.",
+  "planet-why.probe": "What happens to it on the way down? Tap one. Then tap the check mark.",
+  "planet-why.probe.why": "The gas above presses more and more. There is no landing place.",
+  "planet-why.hot": "What makes the difference? Tap one. Then tap the check mark.",
+  "planet-why.hot.why": "Distance is not all. Air matters too."
+ }
+}

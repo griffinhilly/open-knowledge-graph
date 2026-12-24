@@ -1,0 +1,321 @@
+{
+ "topic": "group-art-projects",
+ "understand": {
+  "one": "several people can make one thing, each doing a part",
+  "join": "parts have to meet or fit, so people look at each other's work and talk",
+  "ask": "you ask before you change what someone else made",
+  "all": "every part changes how the whole looks | parts are not put in order of best"
+ },
+ "can": {
+  "plan": {
+   "claim": "produce",
+   "does": "says or shows who will make which part before starting"
+  },
+  "meet": {
+   "claim": "produce",
+   "does": "makes a part that joins on to the part beside it"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "says what a person could do who wants to change another's part"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "says what a part made by someone else does in the picture"
+  },
+  "slow": {
+   "claim": "produce",
+   "does": "adds to a picture that others are adding to"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "who-makes-what",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "join": [
+      "on one big sheet",
+      "on separate pieces of paper that you put together at the end"
+     ]
+    },
+    "rows": [
+     {
+      "whole": "a bus",
+      "parts": "the body, wheels, windows, people inside"
+     },
+     {
+      "whole": "a street",
+      "parts": "houses, a road, trees, the sky"
+     },
+     {
+      "whole": "a giant fish",
+      "parts": "the body, a tail, fins, a face"
+     },
+     {
+      "whole": "a big sandwich",
+      "parts": "bread below, bread on top, fillings"
+     }
+    ]
+   },
+   "materials": "paper | crayons or washable markers | tape",
+   "setup": "two or more people; you are one, a toy with your hand can be another",
+   "ask": "say: let us make one thing together: {whole} | ask: what parts does it need? who makes what? | everyone says their part before anyone starts | make it {join} | parts you could name if child is stuck: {parts}",
+   "watch": [
+    {
+     "see": "names a part for each person",
+     "means": "may be thinking of the whole and the people",
+     "next": "ask halfway: what is still missing?"
+    },
+    {
+     "see": "wants to make every part",
+     "means": "has the whole thing in mind",
+     "next": "ask: which part will you start with? which one could I do for you?"
+    },
+    {
+     "see": "two people want the same part",
+     "means": "happens in every team",
+     "next": "ask them: could there be two, or could each do half?"
+    },
+    {
+     "see": "the parts do not fit in size",
+     "means": "nobody looked across yet, or enjoys it",
+     "next": "put them side by side and ask: what could we do so they fit? a funny shape may stay"
+    },
+    {
+     "see": "does something else or walks off",
+     "means": "joining in can also mean watching",
+     "next": "keep a part open, no pushing"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating"
+  },
+  {
+   "id": "the-road-goes-on",
+   "can": "meet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "line": [
+      "a road",
+      "a river",
+      "a train track"
+     ],
+     "sheets": [
+      "two sheets of paper",
+      "three sheets of paper"
+     ]
+    }
+   },
+   "materials": "{sheets}, one for each person | crayons or washable markers | tape",
+   "setup": "lay the sheets edge to edge | where two sheets touch, adult makes a small mark across the join, so half of it is on each | then move the sheets a little apart | three sheets and only two people: a toy with your hand draws one | a middle sheet has two marks to reach",
+   "ask": "say: {line} goes over all our papers. on yours it has to go to the little mark | everyone draws their own piece and anything beside it | push the sheets together | ask: can we travel all the way with a finger? | tape them at the back if you want to keep it",
+   "watch": [
+    {
+     "see": "the line meets at the mark",
+     "means": "may be keeping the neighbor's paper in mind",
+     "next": "try again with no marks: how will you know where to go?"
+    },
+    {
+     "see": "the line stops short or misses",
+     "means": "the own sheet is the whole world for now",
+     "next": "travel it with a finger: what do we need here? let child add a bridge"
+    },
+    {
+     "see": "draws a picture with no line on it",
+     "means": "has a different idea",
+     "next": "ask: where could it go through your picture?"
+    },
+    {
+     "see": "draws on over the edge onto the next sheet",
+     "means": "is following the line",
+     "next": "ask the other person: is that all right with you?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable, child-safe materials, not for eating"
+  },
+  {
+   "id": "bear-wants-to-change-it",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pair": [
+      "two soft toys",
+      "two sock puppets"
+     ]
+    },
+    "rows": [
+     {
+      "wish": "to draw a cat in the window of the other one's house",
+      "idea": "ask first: may I put a cat in your window?",
+      "oh": "oh, that was my house"
+     },
+     {
+      "wish": "to paint over the other one's yellow, because blue is nicer",
+      "idea": "leave the yellow, and use blue on a part of their own",
+      "oh": "oh, that was my yellow"
+     },
+     {
+      "wish": "to make the sun, and the other one is making it already",
+      "idea": "make something else for the sky, or ask to do half",
+      "oh": "oh, I was making the sun"
+     },
+     {
+      "wish": "to stop, and the other one wants to go on",
+      "idea": "say: I am finished with my part, you can go on",
+      "oh": "oh, are you finished? I am still drawing"
+     }
+    ]
+   },
+   "materials": "{pair} | a sheet of paper between them",
+   "setup": "adult plays both",
+   "ask": "say: these two are making one picture together. this one wants {wish} | ask: what could this one do or say? show me with the toy | then the other one answers | one way: {idea} | many ways are good",
+   "watch": [
+    {
+     "see": "lets the toy ask, or say what it wants",
+     "means": "may be thinking of the other one too",
+     "next": "let the other one say no: what now?"
+    },
+    {
+     "see": "lets the toy just do it",
+     "means": "the wish is strong; for stopping, that can be quite all right",
+     "next": "let the other one say: {oh}. ask: what now?"
+    },
+    {
+     "see": "says they should each have their own paper",
+     "means": "one honest answer",
+     "next": "agree that this is a way; ask: and if they want one picture?"
+    },
+    {
+     "see": "makes the toys fight",
+     "means": "fights are fun to play",
+     "next": "play it to the end, then ask how the picture gets done"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-part-i-did-not-make",
+   "can": "see",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "far": [
+      "put it on the floor and stand round it",
+      "tape it to a wall and step back"
+     ]
+    },
+    "rows": [
+     {
+      "q": "what does that part do in our picture?"
+     },
+     {
+      "q": "what would be missing if that part were not there?"
+     },
+     {
+      "q": "which part of yours goes well with it?"
+     }
+    ]
+   },
+   "materials": "something that two or more people made together | tape, if it goes on a wall",
+   "setup": "{far}",
+   "ask": "say: find something here that somebody else made | adult goes first and names a part, not how good it is | then ask: {q} | everybody has a turn | no best part, no who did the most",
+   "watch": [
+    {
+     "see": "says something about another's part",
+     "means": "is looking past their own work",
+     "next": "ask the maker: do you want to say something about it?"
+    },
+    {
+     "see": "shows only their own part",
+     "means": "own work is dear",
+     "next": "listen to it first, then: what is right beside yours?"
+    },
+    {
+     "see": "says a part is ugly or wrong",
+     "means": "an opinion came out hard",
+     "next": "say what is there to see, for example thick blue lines; move on, no debate over the maker's head"
+    },
+    {
+     "see": "does not know who made what",
+     "means": "it has grown into one thing",
+     "next": "fine: ask what it does in the picture"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "picture-that-stays-out",
+   "can": "slow",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "taped to a wall at your child's height, with newspaper behind it",
+      "on a low table"
+     ],
+     "start": [
+      "one long line across it",
+      "a big empty circle",
+      "a hill and nothing else"
+     ]
+    }
+   },
+   "materials": "the biggest paper you have, or some taped together | crayons, put away out of reach between times",
+   "setup": "{where} | adult draws only {start} | only the paper stays out: adult hands out crayons when someone wants to add, and stays near",
+   "ask": "say: this one is for everyone who lives here or comes by. add one thing whenever you like | leave it out for a few days | rule: we add, and do not cover what others made | look at it together now and then: what is new?",
+   "watch": [
+    {
+     "see": "comes back to it and adds",
+     "means": "a picture can grow over days",
+     "next": "ask: what did the others do since last time?"
+    },
+    {
+     "see": "fills a lot at once",
+     "means": "has many ideas",
+     "next": "agree on one thing at a time, or put a new sheet beside it"
+    },
+    {
+     "see": "draws over someone's part",
+     "means": "may not have thought of the rule",
+     "next": "say whose it was and look for a free place together"
+    },
+    {
+     "see": "nobody else adds anything",
+     "means": "people are busy",
+     "next": "adult adds one small thing each evening for child to find"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | washable crayons; colors can go through paper onto the wall | no climbing to reach"
+  }
+ ],
+ "left_out": {
+  "who worked best together": "children are never compared",
+  "how well someone shares": "sharing and waiting are not scored",
+  "a class mural in sections": "same skill as the road that goes on",
+  "cutting and gluing itself": "covered by cutting-and-pasting-collage"
+ }
+}

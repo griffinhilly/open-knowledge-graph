@@ -1,0 +1,178 @@
+{
+ "title": "Loud and soft in music",
+ "intro": "Your child is learning that dynamics means how loud or soft music is, and that signs under the notes tell the players. A sign holds until the next one.",
+ "errors": {
+  "as-loud-as-possible": {
+   "means": "Your child may take forte for as loud as you can. Loud may feel like all or nothing.",
+   "next": "Sing one line loud together, then ask, \"Could you still go a little louder?\""
+  },
+  "letter-or-instrument": {
+   "means": "Your child may take piano for the instrument. The word has two meanings.",
+   "next": "Read the sentence again and ask, \"Is it a thing, or a way to play?\""
+  },
+  "loudness-is-speed-or-height": {
+   "means": "Your child may change the speed or the notes with the loudness. Loud, fast and high often come together.",
+   "next": "Sing fast and soft, then slow and loud."
+  },
+  "sign-lasts-one-note": {
+   "means": "Your child may drop the sign after one note, reading it like a word over one note.",
+   "next": "Go along the line with a finger until the next sign."
+  },
+  "turns-the-signs-round": {
+   "means": "Your child may take soft for loud. The letters may not stick yet.",
+   "next": "Say that p is as in a whispered \"psst\", and f as in a full voice."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all three together, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be new to this, or may have guessed.",
+   "next": "Read the clue again and ask your child to say what it tells."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"Which one comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  }
+ },
+ "tasks": {
+  "what-the-sign-says": {
+   "title": "What the sign says",
+   "about": "This checks whether your child knows what the loudness signs mean."
+  },
+  "soft-to-loud": {
+   "title": "Soft to loud",
+   "about": "This checks whether your child can put signs in order from soft to loud."
+  },
+  "what-does-it-ask": {
+   "title": "What it asks for",
+   "about": "This checks whether your child can tell what a sign asks for, and what it does not."
+  },
+  "secret-sign": {
+   "title": "The secret sign",
+   "materials": "Four slips of paper marked p, mp, mf and f, and a pencil.",
+   "setup": "Write the signs on the slips and turn them face down. Say together what each one means. You will use {what}.",
+   "say": "\"Draw a slip and keep it secret. Show me that sign with {what}.\" Say which sign it was, then look. Swap. Then draw two slips, one after the other, and say both in order. Keep the same speed and the same notes. Only the loudness changes.",
+   "watch": [
+    {
+     "see": "Tells p and f apart easily, but not mp and mf.",
+     "means": "That is usual, because they are close together.",
+     "next": "Do the two one after the other, then ask which was softer."
+    },
+    {
+     "see": "Gets faster or higher when loud.",
+     "means": "Loud and fast may go together for now.",
+     "next": "Clap an even beat while your child does it again."
+    },
+    {
+     "see": "Turns p into a whisper with no tune.",
+     "means": "Soft and voiceless are mixed.",
+     "next": "Sing it once as if somebody were asleep next door."
+    },
+    {
+     "see": "Turns f into shouting.",
+     "means": "Loud may mean all you have.",
+     "next": "Say, \"Loud, but you could still go louder.\""
+    },
+    {
+     "see": "Hears you guess wrong.",
+     "means": "It may be your ears, not the singing.",
+     "next": "Say what you heard. That is how players learn from each other."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  },
+  "signs-for-a-story": {
+   "title": "Signs for a story",
+   "materials": "Paper, a pencil, and things to tap or your voices.",
+   "setup": "Write the story in three parts, side by side: {story}.",
+   "say": "\"Write a sign under each part: pp, p, mp, mf, f or ff. Add a crescendo or a diminuendo if you like.\" Play or sing it together with no words, only sounds. Ask, \"Why did you choose this one here?\" Then change one sign, play it again and ask, \"What is the story now?\" No choice is wrong. One example: {one}.",
+   "watch": [
+    {
+     "see": "Gives a reason from the story.",
+     "means": "Your child is using loud and soft to tell something.",
+     "next": "Ask, \"What would a listener hear who does not know the story?\""
+    },
+    {
+     "see": "Takes f everywhere.",
+     "means": "Loud can be the most fun.",
+     "next": "Ask, \"What makes a loud part feel loud?\""
+    },
+    {
+     "see": "Starts loud where you would start soft.",
+     "means": "It is a different idea, just as good.",
+     "next": "Play both ways."
+    },
+    {
+     "see": "Plays something that does not match the sign.",
+     "means": "Doing two things at once may be hard.",
+     "next": "One of you points at the sign while the other plays."
+    }
+   ],
+   "safety": "Tap, do not bang. Nothing loud close to an ear.",
+   "values": {
+    "a storm comes nearer / it is right above the house / it moves off": "a storm comes nearer, then it is right above the house, then it moves off",
+    "a cat creeps up / a cup falls / the cat hides under the bed": "a cat creeps up, then a cup falls, then the cat hides under the bed",
+    "a parade far away / it passes your door / it turns the corner": "a parade is far away, then it passes your door, then it turns the corner",
+    "somebody hums at work / the phone rings / they go on humming": "somebody hums at work, then the phone rings, then they go on humming"
+   }
+  },
+  "teach-the-mix-up": {
+   "title": "Fix the mix-up",
+   "materials": "Nothing is needed.",
+   "setup": "Say, \"Somebody tells you this. {wrong}\"",
+   "say": "\"Tell me what is not right, and show me with your voice.\" One way to explain it: {right}. Ask, \"How could they remember it?\"",
+   "watch": [
+    {
+     "see": "Explains with an example.",
+     "means": "Your child may own the idea.",
+     "next": "Ask, \"And what does mf mean, then?\""
+    },
+    {
+     "see": "Says only, \"That is wrong.\"",
+     "means": "Your child knows it, but has no words for it yet.",
+     "next": "Ask, \"What would you sing to show it?\""
+    },
+    {
+     "see": "Agrees with the claim.",
+     "means": "It is a common mix-up.",
+     "next": "Sing a line both ways and compare."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "sign": "Which sign fits? Tap one. Then tap the check mark.",
+  "sign.why": "From soft to loud the signs run pp, p, mp, mf, f, ff. Crescendo and diminuendo tell of a change bit by bit.",
+  "sign.flip": "What does this sign tell the players? Tap one. Then tap the check mark.",
+  "signs": "Start with the softest, then go on to the loudest. Tap them in order. Then tap the check mark.",
+  "signs.why": "From soft to loud: pp, p, mp, mf, f, ff.",
+  "down": "Start with the loudest, then go on to the softest. Tap them in order. Then tap the check mark.",
+  "down.why": "From loud to soft: ff, f, mf, mp, p, pp.",
+  "names": "Start with the softest, then go on to the loudest. Tap them in order. Then tap the check mark.",
+  "names.why": "Pianissimo is very soft, piano soft, mezzo-forte medium loud, forte loud, fortissimo very loud.",
+  "asks.crackle": "What does f ask for? Tap one. Then tap the check mark.",
+  "asks.crackle.why": "The sign f means loud. The sign ff is louder still, so f is not the limit.",
+  "asks.bar5": "How should bar 5 sound? Tap one. Then tap the check mark.",
+  "asks.bar5.why": "A sign holds until the next one.",
+  "asks.lesson": "What does the teacher want? Tap one. Then tap the check mark.",
+  "asks.lesson.why": "Here piano is the sign for soft. A trumpet can play softly too.",
+  "asks.choir": "What does the p tell them? Tap one. Then tap the check mark.",
+  "asks.choir.why": "The sign p asks everybody for a soft voice. The number of singers stays the same.",
+  "asks.only": "What did the f ask Mia to change? Tap one. Then tap the check mark.",
+  "asks.only.why": "Dynamics are about loud and soft. Speed and notes have their own signs.",
+  "asks.mfmp": "What should happen? Tap one. Then tap the check mark.",
+  "asks.mfmp.why": "The sign mf is medium loud, and mp is medium soft.",
+  "asks.echo": "What may it sound like? Tap one. Then tap the check mark.",
+  "asks.echo.why": "Loud, then the same line softly: an echo comes back softer.",
+  "asks.name": "Why was the new instrument named after soft and loud? Tap one. Then tap the check mark.",
+  "asks.name.why": "A piano hammer hits the string gently or hard, just as the finger does. The maker of the first one was Bartolomeo Cristofori.",
+  "asks.whisper": "What does the singer do? Tap one. Then tap the check mark.",
+  "asks.whisper.why": "Very soft is not the same as unclear."
+ }
+}

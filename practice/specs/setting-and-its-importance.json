@@ -1,0 +1,555 @@
+{
+ "topic": "setting-and-its-importance",
+ "understand": {
+  "what": "the setting is where and when a story happens: the place, the time of day or year, the time in history, the weather",
+  "clues": "often nobody names it; you work it out from what people see, hear, wear and use",
+  "does": "it can make the trouble, allow or forbid things, and give a mood",
+  "not": "sometimes it hardly matters: a lie or a quarrel can happen anywhere",
+  "many": "a story can have many settings; when it changes, ask what becomes possible now",
+  "mood": "a dark castle is not always scary, and a garden not always happy; the words the writer picks make the mood"
+ },
+ "can": {
+  "clue": {
+   "claim": "recognize",
+   "does": "works out place and time from clues"
+  },
+  "when": {
+   "claim": "recognize",
+   "does": "finds the words that tell when"
+  },
+  "matter": {
+   "claim": "recognize",
+   "does": "tells whether a trouble comes from the setting"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "moves a story to another setting and says what must change"
+  },
+  "mood": {
+   "claim": "produce",
+   "does": "describes one place so that it feels different"
+  }
+ },
+ "errors": {
+  "place-for-time": {
+   "looks": "taps the place, not the time",
+   "suggests": "may think that setting means only the place",
+   "next": "ask: this one tells where. which one tells when?"
+  },
+  "setting-is-only-scenery": {
+   "looks": "says the trouble could happen anywhere, though the place makes it",
+   "suggests": "may see the place as a picture behind the story",
+   "next": "ask: would it still happen in your kitchen?"
+  },
+  "any-place-makes-it": {
+   "looks": "says the place makes the trouble, though it could happen anywhere",
+   "suggests": "may think that setting always decides",
+   "next": "ask: could the same thing happen on a ship? in a school? in a castle?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  },
+  "taps-another-word": {
+   "looks": "taps a word that does another job",
+   "suggests": "may be guessing, or looking for the most important word",
+   "next": "say the sentence without that word; what do we no longer know?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-and-when",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "where",
+    "pairs": [
+     {
+      "q": "The sand burned their feet, and the last bottle was empty.",
+      "a": "in a desert at midday",
+      "w": "desert"
+     },
+     {
+      "q": "Through the round window, Earth was a small blue ball.",
+      "a": "in a ship far out in space",
+      "w": "space"
+     },
+     {
+      "q": "Forty feet ran for the ball. Then the bell rang.",
+      "a": "in a schoolyard at recess",
+      "w": "school"
+     },
+     {
+      "q": "Horses pulled the last carts home, and a man lit the lamps.",
+      "a": "on a town street long ago",
+      "near": [
+       "at a train station late at night"
+      ],
+      "w": "town"
+     },
+     {
+      "q": "The sea had gone out and left crabs in the pools.",
+      "a": "on a rocky shore at low tide",
+      "near": [
+       "on a fishing boat in a storm"
+      ],
+      "w": "tide"
+     },
+     {
+      "q": "Nets slid across the deck, and water came over the side.",
+      "a": "on a fishing boat in a storm",
+      "near": [
+       "on a rocky shore at low tide"
+      ],
+      "w": "storm"
+     },
+     {
+      "q": "Tall trees dripped, monkeys screamed, and the air was warm and wet.",
+      "a": "in a rainforest after rain",
+      "w": "rain"
+     },
+     {
+      "q": "The platform was empty. Only the cleaner was still there, under the big clock.",
+      "a": "at a train station late at night",
+      "near": [
+       "on a town street long ago"
+      ],
+      "w": "station"
+     },
+     {
+      "q": "The sled cracked over the ice, and at midnight the sun still shone.",
+      "a": "near the North Pole in summer",
+      "w": "pole"
+     },
+     {
+      "q": "The rooster crowed, and the cows waited to be milked.",
+      "a": "on a farm early in the morning",
+      "w": "farm"
+     },
+     {
+      "q": "The sun went down, and the guards pulled up the bridge over the moat.",
+      "a": "at a castle at nightfall",
+      "near": [
+       "on a town street long ago"
+      ],
+      "w": "castle"
+     },
+     {
+      "q": "Snow lay on the bus stop, and every shop window was lit.",
+      "a": "on a city street on a winter evening",
+      "near": [
+       "at a train station late at night",
+       "on a town street long ago"
+      ],
+      "w": "city"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-word-tells-when",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "tapWord",
+   "items": 9,
+   "params": {
+    "ask": "when",
+    "items": [
+     {
+      "s": "At midnight the bridge was empty.",
+      "a": "midnight",
+      "no": {
+       "bridge": "place-for-time"
+      }
+     },
+     {
+      "s": "The harbor was loud at dawn.",
+      "a": "dawn",
+      "no": {
+       "harbor": "place-for-time"
+      }
+     },
+     {
+      "s": "In 1850 the road was only mud.",
+      "a": "1850",
+      "no": {
+       "road": "place-for-time"
+      }
+     },
+     {
+      "s": "That winter the lake froze hard.",
+      "a": "winter",
+      "no": {
+       "lake": "place-for-time"
+      }
+     },
+     {
+      "s": "Every Sunday the market fills with music.",
+      "a": "Sunday",
+      "no": {
+       "market": "place-for-time"
+      }
+     },
+     {
+      "s": "By noon the desert was too hot.",
+      "a": "noon",
+      "no": {
+       "desert": "place-for-time"
+      }
+     },
+     {
+      "s": "Our ship left the island in October.",
+      "a": "October",
+      "no": {
+       "island": "place-for-time"
+      }
+     },
+     {
+      "s": "At sunset the beach turned red.",
+      "a": "sunset",
+      "no": {
+       "beach": "place-for-time"
+      }
+     },
+     {
+      "s": "Tomorrow the rocket will reach our moon.",
+      "a": "Tomorrow",
+      "no": {
+       "moon": "place-for-time"
+      }
+     },
+     {
+      "s": "The forest smelled sweet that spring.",
+      "a": "spring",
+      "no": {
+       "forest": "place-for-time"
+      }
+     },
+     {
+      "s": "The school was silent all summer.",
+      "a": "summer",
+      "no": {
+       "school": "place-for-time"
+      }
+     },
+     {
+      "s": "Snow fell on the village in January.",
+      "a": "January",
+      "no": {
+       "village": "place-for-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-place-make-it",
+   "can": "matter",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "move",
+    "groups": {
+     "s": "it comes from the setting",
+     "a": "it could happen anywhere"
+    },
+    "items": [
+     {
+      "t": "A crew runs out of drinking water in the middle of the sea.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "High on the mountain, the climbers can hardly breathe.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "Snow shuts the only road, and the doctor cannot come.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "It is 1750, and news of the war takes weeks.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "A small hole lets the air out of the spaceship.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "The sun dries up the last well in the desert.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "In a castle, a girl tells a lie and feels bad.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "Two friends want to be the leader.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "Someone forgets a friend’s birthday.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "A boy breaks his sister’s cup and hides it.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "On a ship at sea, nobody laughs at his joke.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "She is jealous of the new baby.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "The tide comes in and cuts them off from the shore.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "In the library he may not call out, so his friend walks on.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "Deep under the sea, the submarine is running out of air.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "Their train is stuck in a tunnel under the mountain.",
+      "g": "s",
+      "e": {
+       "a": "setting-is-only-scenery"
+      }
+     },
+     {
+      "t": "In a spaceship, two sisters quarrel over who goes first.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "In the desert, a man is too proud to say sorry.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "It is 1750, and a boy breaks a promise.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     },
+     {
+      "t": "High on a mountain, a girl brags too much.",
+      "g": "a",
+      "e": {
+       "s": "any-place-makes-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-the-story",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A shepherd is lost in fog on a hill. He calls. His dog hears him and leads him home.",
+      "to": "a huge department store, just before closing time",
+      "change": "no fog and no hill; crowds, shelves and lights that go out could hide the way; somebody else must find him",
+      "stay": "somebody is lost, calls, and is found by a friend"
+     },
+     {
+      "story": "A girl wants to send a secret message to her friend on the other side of the river. She ties it to an arrow.",
+      "to": "a city of today",
+      "change": "a phone is quicker, so the story needs a reason not to use it; and no arrows over a street",
+      "stay": "the secret, and that it must get across"
+     },
+     {
+      "story": "Two sailors share their last apple on a small island.",
+      "to": "a school lunch room",
+      "change": "there is more food near, so the last apple is no longer a danger; it may become a story about a kind friend",
+      "stay": "two people and one apple"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read or tell: {story}",
+   "ask": "say: now it happens in {to} | child tells it there | then ask: what had to change? what stayed the same? | one view: it changes: {change} | it stays: {stay} | ask: did the place make the trouble, or did the people?",
+   "watch": [
+    {
+     "see": "changes what no longer fits and keeps the heart of the story",
+     "means": "may see what a setting does",
+     "next": "child picks the next place, as odd as they like"
+    },
+    {
+     "see": "only swaps the name of the place",
+     "means": "may see it as scenery",
+     "next": "ask: what is there now that could help? what is missing?"
+    },
+    {
+     "see": "the story becomes a different one",
+     "means": "that can happen when the place makes the trouble",
+     "next": "ask: which part could not come along?"
+    },
+    {
+     "see": "finds a clever way to keep a part you thought must go",
+     "means": "many answers are good",
+     "next": "ask: would a reader believe it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-place-other-mood",
+   "can": "mood",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "an empty playground",
+      "a kitchen at night",
+      "a path between trees",
+      "a train station"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "the place is {place} | each of you takes one mood in secret: safe and warm, or uneasy",
+   "ask": "each writes or tells three sentences about the place | nobody may say the mood, or words such as nice or scary | read them to each other and guess the mood | ask: which words did it? sounds? light? how something moved?",
+   "watch": [
+    {
+     "see": "picks sounds, light or small things that carry the mood",
+     "means": "may see that the words make the mood, not the place",
+     "next": "swap moods and write again"
+    },
+    {
+     "see": "says: it was scary",
+     "means": "names the mood and does not make it yet",
+     "next": "ask: what would I hear there?"
+    },
+    {
+     "see": "you guess another mood",
+     "means": "readers feel different things",
+     "next": "ask: which word would you change?"
+    },
+    {
+     "see": "does not want to do the uneasy one",
+     "means": "fine",
+     "next": "take cheerful and lonely, or sleepy and busy"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "dark means scary, as an answer": "moods differ; on a card",
+  "naming real countries": "a game would test places on a map"
+ },
+ "sources": [
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "where": "where and when does this happen? go by the clues",
+  "where.why": "the clues fit only this place and time",
+  "when": "tap the word that tells when this happens",
+  "when.why": "it tells the time, a part of the setting; the place answers where, not when",
+  "move": "could this trouble happen nearly anywhere, or does it come from the place or the time?",
+  "move.s": "take away this place or this time, and the trouble is gone",
+  "move.a": "it comes from what people do or feel, so it could happen in nearly any place and time",
+  "where.farm": "cows and a rooster: a farm; it crows and they wait: morning",
+  "where.castle": "a moat and a bridge that goes up belong to a castle; the sun is going down",
+  "where.city": "shops and a bus: a city street of today; snow: winter; lights: evening",
+  "where.desert": "hot sand and no water: desert; it is hottest around midday",
+  "where.space": "Earth looks small only from far away",
+  "where.school": "many children, a ball and a bell: recess is over",
+  "where.town": "horse carts, and lamps lit by hand: long ago",
+  "where.tide": "at low tide the sea goes out and leaves pools between the rocks",
+  "where.storm": "nets and a deck: a fishing boat; water over the side: high waves",
+  "where.rain": "monkeys, tall trees and warm wet air: rainforest; dripping: it has rained",
+  "where.station": "a platform belongs to a station; it is empty late at night",
+  "where.pole": "near the North Pole the sun shines at midnight in summer"
+ }
+}

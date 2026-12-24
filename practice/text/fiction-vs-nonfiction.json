@@ -1,0 +1,158 @@
+{
+ "title": "Fiction and nonfiction",
+ "intro": "Your child is learning that fiction is made up by the writer, and nonfiction is meant to tell what is true. Pictures, photos or a story shape do not decide which it is.",
+ "errors": {
+  "goes-by-pictures": {
+   "means": "Your child may have learned that drawings mean made up and photos mean true.",
+   "next": "Ask, \"Is anybody or anything in it made up?\""
+  },
+  "could-happen-means-true": {
+   "means": "Your child may take fiction to mean magic.",
+   "next": "Ask, \"Did this person really live, or did a writer think them up?\""
+  },
+  "story-means-fiction": {
+   "means": "Your child may think that true books only list facts.",
+   "next": "Ask, \"Did it really happen?\""
+  },
+  "takes-the-story-for-fact": {
+   "means": "Your child may not be keeping the two apart inside one text.",
+   "next": "Ask, \"Could we check that in a book about real animals or places?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "which-kind": {
+   "title": "Which kind",
+   "about": "Your child tells fiction from nonfiction by what is made up, not by looks."
+  },
+  "true-inside-the-story": {
+   "title": "True inside stories",
+   "about": "Your child finds the true thing inside a made-up story."
+  },
+  "two-ways-to-tell": {
+   "title": "Two ways to tell",
+   "materials": "Paper and a pencil.",
+   "setup": "Fold the paper in two. Mark one side \"made up\" and the other \"true\".",
+   "say": "\"Write or tell three made-up sentences about {thing}, and three true ones.\" Then you read them one at a time, mixed, and your partner says which side each came from. Ask, \"How do you know the true ones are true?\" Choose one and check it in a book or with somebody who knows.",
+   "watch": [
+    {
+     "see": "Says how they know, or goes to check.",
+     "means": "Your child may see that true means it can be checked.",
+     "next": "Write one more true sentence that surprises people."
+    },
+    {
+     "see": "Writes a made-up side that could happen.",
+     "means": "A good made-up story need not have magic.",
+     "next": "Ask, \"How would a reader find out that it is made up?\""
+    },
+    {
+     "see": "Puts a wrong fact on the true side.",
+     "means": "It was meant to be true and is mistaken. Real books do that too.",
+     "next": "Check it together and mend it."
+    },
+    {
+     "see": "Writes, \"I like cats.\"",
+     "means": "That is true about the writer. It is a feeling, not a fact about cats.",
+     "next": "Ask, \"What could we find out about every cat?\""
+    }
+   ]
+  },
+  "they-went-by-the-looks": {
+   "title": "Judged by looks",
+   "materials": "A few books, newspapers or magazines, if you have them.",
+   "setup": "Say, \"Somebody told me this: {claim}\"",
+   "say": "\"Is that a good reason? What would you ask them?\" One view: {key}. A way to check: {test}. Then your child tries it on one thing you have here.",
+   "watch": [
+    {
+     "see": "Asks what is made up.",
+     "means": "Your child may have the test that works.",
+     "next": "Try it on a comic, a recipe and an ad."
+    },
+    {
+     "see": "Says \"It depends\" and gives a reason.",
+     "means": "That is often the best answer.",
+     "next": "Ask, \"On what?\""
+    },
+    {
+     "see": "Agrees with a claim that does not hold.",
+     "means": "The clue often works, so it looks like a rule.",
+     "next": "Look for one book that breaks it. One claim is right, so they are mixed."
+    },
+    {
+     "see": "Cannot tell for a book.",
+     "means": "Some books mix, and readers disagree about them.",
+     "next": "Write down what is made up in it and what is not."
+    }
+   ],
+   "values": {
+    "not enough: a made-up story can have photos, and a true book can have drawings": "that is not enough, since a made-up story can have photos and a true book can have drawings",
+    "not enough: many made-up stories could happen; the writer still thought them up": "that is not enough, since many made-up stories could happen, but the writer still thought them up",
+    "not enough: a writer may make up talks and scenes around a real person": "that is not enough, since a writer may make up talks and scenes around a real person",
+    "not so: books about what really happened long ago are nonfiction": "that is wrong, since books about what really happened long ago are nonfiction",
+    "look on the back or in the front for words such as novel or a true story": "look on the back or in the front for words such as \"novel\" or \"a true story\"",
+    "It says \"a novel\" on the cover, so it is fiction.": "It says ‘a novel’ on the cover, so it is fiction.",
+    "that is a good reason: a novel is a long made-up story": "that is a good reason, since a novel is a long made-up story"
+   }
+  },
+  "is-the-true-book-right": {
+   "title": "Check the true book",
+   "materials": "A library book, or a trusted site with you beside your child.",
+   "setup": "Say, \"This comes from a nonfiction book. {says}\"",
+   "say": "\"It is in a nonfiction book, so is it right? How could you check?\" Look it up together in two places. What we know now: {real}. Ask, \"Does the mistake make the book fiction?\" No, because it was meant to be true, and it is wrong or old. \"What would you look at first to see if a book may be out of date?\"",
+   "watch": [
+    {
+     "see": "Wants a second source, or looks for the year.",
+     "means": "Your child may see that true books need checking too.",
+     "next": "Try it with a fact your child believes."
+    },
+    {
+     "see": "Says it is fiction because it is wrong.",
+     "means": "Your child may take fiction to mean false.",
+     "next": "Ask, \"Did the writer make it up as a story, or mean it as true?\""
+    },
+    {
+     "see": "Says, \"Books are always right.\"",
+     "means": "Your child has trusted them for good reasons.",
+     "next": "Show the year the book was printed."
+    },
+    {
+     "see": "Finds two sources that disagree.",
+     "means": "That is what real checking looks like.",
+     "next": "Ask, \"Which one is newer? Which one says how it knows?\""
+    }
+   ],
+   "safety": "Stay beside your child for anything online.",
+   "values": {
+    "today astronomers count eight; in 2006 they changed what counts as a planet, and Pluto no longer does": "today astronomers count eight, because in 2006 they changed what counts as a planet, and Pluto no longer does",
+    "bats can see; many also find their way in the dark by the echoes of their calls": "bats can see, and many also find their way in the dark by the echoes of their calls",
+    "all parts of the tongue that taste can pick up sweet, salty, sour and bitter; the old map was a mistake": "all parts of the tongue that taste can pick up sweet, salty, sour and bitter, so the old map was a mistake"
+   }
+  }
+ },
+ "lines": {
+  "kind": "Is this book fiction or nonfiction? Tap one. Then tap the check mark.",
+  "kind.f": "Somebody or something in it is made up, so it is fiction. It could still happen.",
+  "kind.n": "It is meant to tell what is true, so it is nonfiction. Looks do not decide.",
+  "inside.owl": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.moon": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.bees": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.camel": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.volcano": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.octopus": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.penguin": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.ice": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.train": "The story is made up. Which of these is true in real life? Tap one. Then tap the check mark.",
+  "inside.owl.why": "An owl cannot roll its eyes, so it turns its head. The talking is made up.",
+  "inside.moon.why": "There is no air to breathe on the moon. Bea and the cow are made up.",
+  "inside.bees.why": "Honeybees do make honey. Bees do not write, and wasps have no king.",
+  "inside.camel.why": "The hump stores fat. Many people think it holds water, as Sam did.",
+  "inside.volcano.why": "Lava is rock so hot that it has melted. Dragons are made up.",
+  "inside.octopus.why": "An octopus does have eight arms. The knitting and the tea are made up.",
+  "inside.penguin.why": "Wild polar bears live in the far north, and wild penguins do not.",
+  "inside.ice.why": "Ice does float on water. The queen and her ship are made up.",
+  "inside.train.why": "Many steam trains burned coal. Rosa and her trip are made up."
+ }
+}

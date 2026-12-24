@@ -1,0 +1,319 @@
+{
+ "topic": "subtraction-strategies-counting-back",
+ "understand": {
+  "first": "the first word back is the number below the start",
+  "land": "the last word is what is left",
+  "few": "handy when only a few go; when most go, counting up from what goes is shorter",
+  "ways": "taking away with blocks, counting back, counting up, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "hear": {
+   "claim": "produce",
+   "does": "tells what is left as things leave one by one"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds a slip in a count back"
+  },
+  "pick": {
+   "claim": "transfer",
+   "does": "finds a short way when few go and when most go"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step back, or lost one count",
+   "next": "child stands a toy on the number: the first step is the next number down"
+  },
+  "other-way-round": {
+   "looks": "picks the two numbers added together",
+   "suggests": "may have mixed up minus and plus",
+   "next": "act it out: some go away; can there be more than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the numbers already in the problem",
+   "suggests": "may have kept one number in mind and not finished, or be guessing",
+   "next": "act it out with blocks: these went away; how many are still here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "out-of-the-box-one-by-one",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 9,
+      "k": 3,
+      "r": 6,
+      "off": 7,
+      "seq": "8, 7, 6"
+     },
+     {
+      "n": 12,
+      "k": 3,
+      "r": 9,
+      "off": 10,
+      "seq": "11, 10, 9"
+     },
+     {
+      "n": 11,
+      "k": 2,
+      "r": 9,
+      "off": 10,
+      "seq": "10, 9"
+     },
+     {
+      "n": 13,
+      "k": 4,
+      "r": 9,
+      "off": 10,
+      "seq": "12, 11, 10, 9"
+     },
+     {
+      "n": 10,
+      "k": 3,
+      "r": 7,
+      "off": 8,
+      "seq": "9, 8, 7"
+     },
+     {
+      "n": 15,
+      "k": 3,
+      "r": 12,
+      "off": 13,
+      "seq": "14, 13, 12"
+     }
+    ]
+   },
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards | a box that you cannot see through",
+   "setup": "child counts {n} blocks into the box | box out of child's view from above",
+   "ask": "say: {n} are in there | take out one block, show it, ask: how many are in the box now? | go on, one at a time, until {k} are out | ask: how many are still in there? how do you know? | then look and count | answer: {r}; on the way: {seq}",
+   "watch": [
+    {
+     "see": "says one number lower each time, ends at {r}",
+     "means": "may link each step back with one block gone",
+     "next": "take out {k} at once: how many are left?"
+    },
+    {
+     "see": "says {n} for the first block taken out",
+     "means": "may name the start and not what is left | would end at {off}",
+     "next": "look into the box after the first one: is it still {n}?"
+    },
+    {
+     "see": "cannot say the numbers going down",
+     "means": "counting down is often harder than counting up",
+     "next": "count down together from ten, then try with 6 blocks"
+    },
+    {
+     "see": "counts the ones that are out and says that number",
+     "means": "may answer a different question",
+     "next": "point to the box: how many in here?"
+    },
+    {
+     "see": "wants to look in and count",
+     "means": "right | a sure way",
+     "next": "say: tell me first what you think, then look"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "toy-lands-on-the-wrong-step",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 9,
+      "k": 3,
+      "says": "9, 8, 7",
+      "got": 7,
+      "r": 6,
+      "slip": "Toy called 9 the first step; the first step goes to 8",
+      "chk": "ask: where is Toy after just one step?"
+     },
+     {
+      "n": 12,
+      "k": 3,
+      "says": "12, 11, 10",
+      "got": 10,
+      "r": 9,
+      "slip": "Toy called 12 the first step; the first step goes to 11",
+      "chk": "ask: where is Toy after just one step?"
+     },
+     {
+      "n": 11,
+      "k": 2,
+      "says": "12, 13",
+      "got": 13,
+      "r": 9,
+      "slip": "Toy went up; when some go, the number gets smaller",
+      "chk": "ask: Toy goes down; do the numbers get bigger or smaller?"
+     },
+     {
+      "n": 13,
+      "k": 3,
+      "says": "12, 11, 10, 9",
+      "got": 9,
+      "r": 10,
+      "slip": "Toy went one step too many: four steps, not three",
+      "chk": "put up one finger for each step together: how many steps was that?"
+     },
+     {
+      "n": 10,
+      "k": 4,
+      "says": "10, 9, 8, 7",
+      "got": 7,
+      "r": 6,
+      "slip": "Toy called 10 the first step; the first step goes to 9",
+      "chk": "ask: where is Toy after just one step?"
+     }
+    ]
+   },
+   "materials": "a soft toy | a strip of paper | pencil",
+   "setup": "draw a ladder on the strip and write the numbers 5 to 14 on its steps, 5 at the bottom | Toy stands on {n}",
+   "ask": "say: Toy wants to go down {k} steps | say as Toy, without moving it yet: {says}. I land on {got}! | ask: what happened? where should Toy land? | child walks Toy down | answer: {r}; {slip}",
+   "watch": [
+    {
+     "see": "tells what Toy did, lands on {r}",
+     "means": "may know what counts as a step",
+     "next": "child gives Toy a new walk to go wrong on"
+    },
+    {
+     "see": "lands on {r}, cannot say what Toy did",
+     "means": "right | has the place, not yet the slip",
+     "next": "say Toy's words again, move Toy one step for each: what do you see?"
+    },
+    {
+     "see": "lands on {got} too",
+     "means": "may count the way Toy did",
+     "next": "{chk}"
+    },
+    {
+     "see": "takes {n} blocks and moves {k} away",
+     "means": "right | another good way",
+     "next": "put the answer on the ladder: how many steps is it from {n}?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil: sitting down, not for a child who mouths things"
+  },
+  {
+   "id": "a-few-go-or-nearly-all-go",
+   "can": "pick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 11,
+      "k": 2,
+      "r": 9,
+      "s1": "10, 9",
+      "s2": "10, 11"
+     },
+     {
+      "n": 12,
+      "k": 3,
+      "r": 9,
+      "s1": "11, 10, 9",
+      "s2": "10, 11, 12"
+     },
+     {
+      "n": 13,
+      "k": 2,
+      "r": 11,
+      "s1": "12, 11",
+      "s2": "12, 13"
+     },
+     {
+      "n": 12,
+      "k": 2,
+      "r": 10,
+      "s1": "11, 10",
+      "s2": "11, 12"
+     },
+     {
+      "n": 14,
+      "k": 3,
+      "r": 11,
+      "s1": "13, 12, 11",
+      "s2": "12, 13, 14"
+     }
+    ]
+   },
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards, for checking",
+   "setup": "blocks out of sight at first",
+   "ask": "say: there were {n}, and {k} went | ask: how many are left? how did you work it out? | then: there were {n}, and {r} went. How many are left? did you do it the same way? | show both with blocks | answers: {r}, then {k} | one short way for the first: back {k} steps, {s1} | one short way for the second: up from {r} to {n}, {s2}, that is {k} steps",
+   "watch": [
+    {
+     "see": "counts back for the first, finds a shorter way for the second",
+     "means": "may choose the way that suits the numbers",
+     "next": "ask: how did you know to change?"
+    },
+    {
+     "see": "uses the first answer for the second",
+     "means": "right | sees that the two parts belong together",
+     "next": "ask: which sum with plus goes with these?"
+    },
+    {
+     "see": "counts back {r} steps for the second, gets {k}",
+     "means": "right | a long way, easy to lose track",
+     "next": "ask: how far is it from {r} up to {n}?"
+    },
+    {
+     "see": "counts back {r} steps, gets lost",
+     "means": "a lot to keep in mind",
+     "next": "take {r} blocks away from {n}, look at what is left"
+    },
+    {
+     "see": "counts up, then says {n}",
+     "means": "may tell where the count stopped",
+     "next": "ask: how many steps did it take to get there?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "take-away-any-way",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "take"
+    ],
+    "max": 14,
+    "by": [
+     1,
+     3
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "hopping back on a number line": "number-line-0-to-20",
+  "breaking a number to stop at ten, using a known sum": "mental-math-strategies-subtraction-1st",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

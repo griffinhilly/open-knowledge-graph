@@ -1,0 +1,458 @@
+{
+ "topic": "equal-groups-2nd-grade",
+ "understand": {
+  "two-questions": "how many groups? how many in each? both are needed",
+  "every": "equal means every group, not most of them",
+  "total": "add the number in each group once for every group, or count on in jumps of it",
+  "not-sum": "3 bags of 5 is not 3 and 5 put together"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "tells from a short story whether the groups are equal"
+  },
+  "total": {
+   "claim": "produce",
+   "does": "finds the total of equal groups in a picture"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds a real total without counting every one"
+  },
+  "grow": {
+   "claim": "explain",
+   "does": "predicts what one more group, or one more in each, does to the total"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "shows why the number of groups is not added to the number in each"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the number of plates and the number on one plate, so 3 plates of 6 is 9; with small numbers this can also be a miscount by one",
+   "suggests": "may add plates and dots, or may have miscounted",
+   "next": "draw 3 circles with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the count for each group in a row, then count the groups"
+  },
+  "counts-the-groups": { "looks": "gives the number of plates or rows, 6 for 6 plates of 2", "suggests": "may count the groups and not the dots", "next": "touch one group: how many dots in here? how many in all of them?" },
+    "counts-one-group": {
+   "looks": "gives the number in one group",
+   "suggests": "may stop after the first group",
+   "next": "point to each group in turn: does this one count too?"
+  },
+  "one-off": {
+   "looks": "one dot too many or too few",
+   "suggests": "may have missed a dot or counted one twice",
+   "next": "count each plate aloud, write its number beside it, then add"
+  },
+  "nearly-equal": {
+   "looks": "says equal though one group is different",
+   "suggests": "may accept most of them",
+   "next": "ask for the number in every group, one by one"
+  },
+  "sees-two-numbers": {
+   "looks": "says equal for two groups of different size",
+   "suggests": "may take any story with groups for equal groups",
+   "next": "draw a circle for each group and put the things in"
+  },
+  "wrong-group": {
+   "looks": "sorts a story into the wrong group",
+   "suggests": "may be a slip, or a guess between two",
+   "next": "draw the story"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-every-group-the-same",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "yes": "equal groups",
+     "no": "not equal groups"
+    },
+    "items": [
+     {
+      "t": "4 bags with 3 pears in each",
+      "g": "yes"
+     },
+     {
+      "t": "5 toy cars with 4 wheels each",
+      "g": "yes"
+     },
+     {
+      "t": "2 boxes, 6 eggs in each box",
+      "g": "yes"
+     },
+     {
+      "t": "rows of 5, 5 and 5 chairs",
+      "g": "yes"
+     },
+     {
+      "t": "piles of 3, 3, 3 and 3 books",
+      "g": "yes"
+     },
+     {
+      "t": "a bag of 6 and a bag of 6",
+      "g": "yes"
+     },
+     {
+      "t": "2 plates of 4 and 1 plate of 4",
+      "g": "yes"
+     },
+     {
+      "t": "a bag of 4 pears and a bag of 3",
+      "g": "no",
+      "e": {
+       "yes": "sees-two-numbers"
+      }
+     },
+     {
+      "t": "5 red cups and 3 blue cups",
+      "g": "no",
+      "e": {
+       "yes": "sees-two-numbers"
+      }
+     },
+     {
+      "t": "3 boxes of 4 and 1 box of 2",
+      "g": "no",
+      "e": {
+       "yes": "nearly-equal"
+      }
+     },
+     {
+      "t": "rows of 6, 6 and 5 chairs",
+      "g": "no",
+      "e": {
+       "yes": "nearly-equal"
+      }
+     },
+     {
+      "t": "2 plates of 5 and 1 empty plate",
+      "g": "no",
+      "e": {
+       "yes": "nearly-equal"
+      }
+     },
+     {
+      "t": "3 bags with 5 each, 1 with 4",
+      "g": "no",
+      "e": {
+       "yes": "nearly-equal"
+      }
+     },
+     {
+      "t": "2 boxes with 6 each, 1 with 5",
+      "g": "no",
+      "e": {
+       "yes": "nearly-equal"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-dots",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     3,
+     6
+    ],
+    "each": [
+     2,
+     6
+    ],
+    "as": [
+     "plates"
+    ],
+    "plain": true
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-altogether",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "6 chairs with 4 legs each",
+      "of": "legs",
+      "t": 24,
+      "sum": "4 + 4 + 4 + 4 + 4 + 4",
+      "count": "4, 8, 12, 16, 20, 24",
+      "s": 10
+     },
+     {
+      "what": "8 people with 2 shoes each",
+      "of": "shoes",
+      "t": 16,
+      "sum": "2 + 2 + 2 + 2 + 2 + 2 + 2 + 2",
+      "count": "2, 4, 6, 8, 10, 12, 14, 16",
+      "s": 10
+     },
+     {
+      "what": "4 weeks with 7 days each",
+      "of": "days",
+      "t": 28,
+      "sum": "7 + 7 + 7 + 7",
+      "count": "7, 14, 21, 28",
+      "s": 11
+     },
+     {
+      "what": "7 stars with 5 points each",
+      "of": "points",
+      "t": 35,
+      "sum": "5 + 5 + 5 + 5 + 5 + 5 + 5",
+      "count": "5, 10, 15, 20, 25, 30, 35",
+      "s": 12
+     },
+     {
+      "what": "3 spiders with 8 legs each",
+      "of": "legs",
+      "t": 24,
+      "sum": "8 + 8 + 8",
+      "count": "8, 16, 24",
+      "s": 11
+     },
+     {
+      "what": "5 cartons with 6 eggs each",
+      "of": "eggs",
+      "t": 30,
+      "sum": "6 + 6 + 6 + 6 + 6",
+      "count": "6, 12, 18, 24, 30",
+      "s": 11
+     }
+    ]
+   },
+   "materials": "paper and pencil, if wanted",
+   "setup": "nothing to set up | say the story, or look at the real things if you have them",
+   "ask": "say: {what} | ask: how many {of} altogether? find it without counting every one | then: can you find it in another way, to check? | answer: {t}: {sum}, or in jumps {count}",
+   "watch": [
+    {
+     "see": "finds {t} in two ways",
+     "means": "may choose a way and check it",
+     "next": "ask: what if there were one more group?"
+    },
+    {
+     "see": "says {s}",
+     "means": "may have added the two numbers",
+     "next": "draw one group and what is in it, then the next"
+    },
+    {
+     "see": "counts in jumps, ends one jump too early or too late",
+     "means": "knows the way, may lose track of the groups",
+     "next": "put up a finger for each jump"
+    },
+    {
+     "see": "counts every single one",
+     "means": "right and slow",
+     "next": "draw the groups, cover all but one: how many here? and with the next?"
+    },
+    {
+     "see": "makes jumps of the other number and gets {t}",
+     "means": "right too",
+     "next": "ask: what does each jump stand for?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-more-group-or-one-more-in-each",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 3,
+      "n": 4,
+      "t": 12,
+      "a": 16,
+      "b": 15,
+      "ans": "one more circle makes more",
+      "nx": "ask: with which numbers would it be the other way round?"
+     },
+     {
+      "g": 5,
+      "n": 2,
+      "t": 10,
+      "a": 12,
+      "b": 15,
+      "ans": "one more dot in each circle makes more",
+      "nx": "ask: with which numbers would it be the other way round?"
+     },
+     {
+      "g": 4,
+      "n": 4,
+      "t": 16,
+      "a": 20,
+      "b": 20,
+      "ans": "both make the same",
+      "nx": "ask: change one number so that one more circle makes more"
+     },
+     {
+      "g": 2,
+      "n": 5,
+      "t": 10,
+      "a": 15,
+      "b": 12,
+      "ans": "one more circle makes more",
+      "nx": "ask: with which numbers would it be the other way round?"
+     },
+     {
+      "g": 4,
+      "n": 3,
+      "t": 12,
+      "a": 15,
+      "b": 16,
+      "ans": "one more dot in each circle makes more",
+      "nx": "ask: with which numbers would it be the other way round?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {g} circles with {n} dots in each",
+   "ask": "ask: how many dots? | say: I can draw one more circle like these, or one more dot in every circle | ask before drawing: which makes more dots, or is it the same? why? | then draw both and count | answer: {t} dots now; one more circle: {a}; one more dot in each: {b}; {ans}",
+   "watch": [
+    {
+     "see": "tells how many each change adds, before drawing",
+     "means": "may see what the two numbers do",
+     "next": "{nx}"
+    },
+    {
+     "see": "says both add just one",
+     "means": "may think of one dot, not of one in every circle, or of a circle as one",
+     "next": "draw both changes in another color and count the new dots"
+    },
+    {
+     "see": "guesses, then finds out by counting",
+     "means": "that is what trying is for",
+     "next": "ask: why did it come out that way?"
+    },
+    {
+     "see": "makes the new circle a different size",
+     "means": "may forget that the groups stay equal",
+     "next": "ask: is it still equal groups?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-went-wrong-here",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 3,
+      "n": 5,
+      "s": 8,
+      "t": 15,
+      "sum": "5 + 5 + 5"
+     },
+     {
+      "g": 4,
+      "n": 2,
+      "s": 6,
+      "t": 8,
+      "sum": "2 + 2 + 2 + 2"
+     },
+     {
+      "g": 2,
+      "n": 6,
+      "s": 8,
+      "t": 12,
+      "sum": "6 + 6"
+     },
+     {
+      "g": 5,
+      "n": 3,
+      "s": 8,
+      "t": 15,
+      "sum": "3 + 3 + 3 + 3 + 3"
+     },
+     {
+      "g": 4,
+      "n": 5,
+      "s": 9,
+      "t": 20,
+      "sum": "5 + 5 + 5 + 5"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you play someone who is mixed up",
+   "ask": "say: there are {g} bags with {n} apples in each, so there are {s} apples | ask: am I right? show me with a drawing | then: what story would {g} + {n} really fit? | answer: {t}, since {sum} | {g} + {n} fits one bag of {g} and one bag of {n}, or any two groups like that",
+   "watch": [
+    {
+     "see": "draws {g} bags with {n} in each and explains",
+     "means": "may see why adding the two numbers does not work",
+     "next": "ask: what does the {g} count? what does the {n} count?"
+    },
+    {
+     "see": "says it is wrong, gives {t}, no reason",
+     "means": "the total is clear, the reason not yet",
+     "next": "ask: where are my {s} apples in your drawing?"
+    },
+    {
+     "see": "agrees with {s}",
+     "means": "may add any two numbers in a story",
+     "next": "act it out: fill one bag, then the next"
+    },
+    {
+     "see": "finds no story for {g} + {n}",
+     "means": "making a story is harder than checking one",
+     "next": "start it: one bag has {g} apples …"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "comparing real plates, building and evening out groups": "equal-groups",
+  "which sum fits a picture": "equal-groups-concept-1st",
+  "rows and columns": "arrays-2nd-grade",
+  "which sign fits the story": "multiplication-introduction-equal-groups; the game shows × and ÷, not met yet here"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/features/introducing-multiplicative-thinking/"
+ ],
+ "lines": {
+  "same": "Does every group have the same number?",
+  "same.yes": "every group has the same number in it",
+  "same.no": "at least one group has a different number"
+ }
+}

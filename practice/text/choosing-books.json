@@ -1,0 +1,171 @@
+{
+ "title": "Choosing books",
+ "intro": "Your child is learning that a book can be picked by its cover, by a peek inside, by asking someone or by what they want today. Any reason will do, and so will none. You can put a book down and take another, and seeing how a pick turned out helps with the next one.",
+ "errors": {},
+ "tasks": {
+  "one-of-these": {
+   "title": "Which one first?",
+   "materials": "You need {books}.",
+   "setup": "Lay them {where}, covers up, none on top of another.",
+   "say": "Ask, \"Which one shall we look at first?\" Wait about ten seconds. Do not point to one or praise one. Read or look at the one your child picks.",
+   "watch": [
+    {
+     "see": "Picks one.",
+     "means": "Your child is choosing. The reason may be the picture, the color or nothing.",
+     "next": "Go with it. There is no need to ask why."
+    },
+    {
+     "see": "Picks the one nearest to their hand.",
+     "means": "Your child may not have looked at the others.",
+     "next": "Next time, name each one first and move them around."
+    },
+    {
+     "see": "Wants them all.",
+     "means": "They all look good.",
+     "next": "Ask, \"Which one is first?\""
+    },
+    {
+     "see": "Asks for one that is not there.",
+     "means": "Your child knows what they want.",
+     "next": "Get it if you can, or ask which of these is most like it."
+    },
+    {
+     "see": "Does not pick.",
+     "means": "There may be too many, or it may not be a book moment.",
+     "next": "Put two in front. Or you pick today and your child picks next time."
+    }
+   ]
+  },
+  "peek-first": {
+   "title": "Take a peek",
+   "materials": "Two books that are new to your child.",
+   "setup": "Show the two covers. Your child says which one looks better so far.",
+   "say": "Say, \"Covers do not tell everything. Let us peek.\" With each book, let your child {peek}. Ask, \"What did you find in there?\" Then ask, \"Which one now?\" Keeping the first choice and changing are both fine.",
+   "watch": [
+    {
+     "see": "Tells something from inside, then chooses.",
+     "means": "Your child may be using the inside to decide.",
+     "next": "Next time your child peeks alone and tells you."
+    },
+    {
+     "see": "Chooses by the cover again.",
+     "means": "Covers are strong, and a cover is a fair reason.",
+     "next": "Read it. Afterward ask, \"Was the inside like the outside?\""
+    },
+    {
+     "see": "Wants to read on at once.",
+     "means": "The peek did its work.",
+     "next": "Read that one."
+    },
+    {
+     "see": "Likes neither.",
+     "means": "Knowing that is useful.",
+     "next": "Ask, \"What was missing?\" Look for it next time."
+    }
+   ]
+  },
+  "go-on-or-change": {
+   "title": "Go on or change?",
+   "materials": "A book that is new to your child, with another book close by.",
+   "setup": "Read as usual. Stop {when}.",
+   "say": "Hold up three fingers, one for each choice: go on, skip ahead or change books. Ask, \"Which shall we do?\" Then do what your child says.",
+   "watch": [
+    {
+     "see": "Says go on.",
+     "means": "Your child wants more.",
+     "next": "Read on. Ask once more only if your child drifts away."
+    },
+    {
+     "see": "Says change.",
+     "means": "This book is not for now.",
+     "next": "Put it away kindly. It can come back another day."
+    },
+    {
+     "see": "Wants to skip ahead.",
+     "means": "Your child may be looking for a good part, or the text is long.",
+     "next": "Turn the pages together and tell the pictures in your own words."
+    },
+    {
+     "see": "Changes book after book.",
+     "means": "Your child may be looking for something, or be done with books for now.",
+     "next": "Ask, \"Shall we do something else?\""
+    },
+    {
+     "see": "Shrugs.",
+     "means": "Your child may not mind.",
+     "next": "Read two more pages and see."
+    }
+   ]
+  },
+  "help-me-find": {
+   "title": "Help me find a book",
+   "materials": "You need {needs}.",
+   "setup": "Play this {place}. Before you start, ask your child, \"What kind of book do you want today?\"",
+   "say": "Your child tells {helper} what they are looking for. Wait, and do not answer for your child. Then look at what {helper} finds. A topic, a feeling, a character or \"one like that one\" are all good ways to ask.",
+   "watch": [
+    {
+     "see": "Says what kind they want.",
+     "means": "Your child may be able to put a wish into words.",
+     "next": "Ask, \"Was it what you meant?\""
+    },
+    {
+     "see": "Says only \"a book.\"",
+     "means": "The wish is still wide.",
+     "next": "Have {helper} ask, \"About what?\" or \"Like which one?\""
+    },
+    {
+     "see": "Goes quiet.",
+     "means": "Talking to a helper can feel big.",
+     "next": "Say it for your child and let them point. Next time let your child do one word."
+    },
+    {
+     "see": "Asks for something that is not there.",
+     "means": "That is a clear wish.",
+     "next": "Ask together, \"What is the nearest thing to it?\""
+    }
+   ],
+   "safety": "Stay with your child, also in a library. In a pretend shop, use nothing small enough to fit in a mouth."
+  },
+  "was-it-what-you-hoped": {
+   "title": "Was it what you hoped?",
+   "materials": "A book that is new to your child.",
+   "setup": "Before opening it, ask, \"{before}\" Remember the answer.",
+   "say": "Read the book, or as much as your child wants. Then ask, \"{after}\" Then ask, \"So what shall we look for next time?\" A fine answer is, \"It was not like that, but I liked it.\"",
+   "watch": [
+    {
+     "see": "Compares the hope with the book.",
+     "means": "Your child may be learning how to pick.",
+     "next": "Keep the answer for the next time you choose."
+    },
+    {
+     "see": "Tells you a part of the story.",
+     "means": "It shows what stayed with your child.",
+     "next": "Say, \"So there was that. Is it what you hoped for?\""
+    },
+    {
+     "see": "Has forgotten the hope.",
+     "means": "A book is long.",
+     "next": "Say what your child told you, then ask again."
+    },
+    {
+     "see": "Says it was bad.",
+     "means": "An opinion helps the next choice.",
+     "next": "Ask, \"What would have made it better?\""
+    },
+    {
+     "see": "Had nothing to hope for before the book.",
+     "means": "Guessing about a new book is hard.",
+     "next": "Say your own hope, and tell how it turned out."
+    }
+   ],
+   "values": {
+    "what do you hope is in this book?": "What do you hope is in this book?",
+    "was it in there? What did you find?": "Was it in there? What did you find?",
+    "who would you like to meet in this book?": "Who would you like to meet in this book?",
+    "who did we meet?": "Who did we meet?",
+    "what kind of book do you want this to be?": "What kind of book do you want this to be?",
+    "what kind of book was it?": "What kind of book was it?"
+   }
+  }
+ }
+}

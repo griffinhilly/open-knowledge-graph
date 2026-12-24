@@ -1,0 +1,504 @@
+{
+ "topic": "singing-in-unison",
+ "understand": {
+  "what": "unison = all sing the same tune at the same time",
+  "octave": "low and high voices often sing the same tune an octave apart; most people still call that singing together in unison, some say in octaves",
+  "not": "harmony = different notes at the same time; taking turns = one after another; a round = the same tune begun at different times",
+  "three": "three things to share: the start, the notes, the end; and nobody covers the others",
+  "learn": "finding the note is learned; nobody is told to be silent",
+  "high": "when a song is too high for some, begin it lower"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells unison from harmony and from taking turns"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "finds what a group should change"
+  },
+  "start": {
+   "claim": "produce",
+   "does": "starts, breathes and ends with somebody else"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds another person’s note with the voice"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "sings one song in unison, then as a round, and says what differs"
+  }
+ },
+ "errors": {
+  "together-is-unison": {
+   "looks": "takes all singing at the same time for unison",
+   "suggests": "together is only half of it",
+   "next": "ask: do they have the same notes?"
+  },
+  "same-song-is-unison": {
+   "looks": "takes the same song sung in turn for unison",
+   "suggests": "the song is the same",
+   "next": "ask: do they sing at the same moment?"
+  },
+  "louder-fixes-it": {
+   "looks": "wants more sound",
+   "suggests": "loud feels strong",
+   "next": "sing softly: can you hear the others now?"
+  },
+  "leaves-someone-out": {
+   "looks": "wants a singer to be silent",
+   "suggests": "it looks like the quickest way",
+   "next": "ask: how can all of them stay in?"
+  },
+  "not-the-trouble": {
+   "looks": "changes something that was not the trouble",
+   "suggests": "sees one remedy for all",
+   "next": "ask: what exactly was not together?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-tune-same-time",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "uni",
+    "groups": {
+     "u": "in unison",
+     "h": "in harmony",
+     "a": "one after another"
+    },
+    "items": [
+     {
+      "t": "Twenty children sing one tune, all together.",
+      "g": "u",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "Two friends hum one tune at the same time.",
+      "g": "u",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "A flute plays the very notes that the singer sings, along with her.",
+      "g": "u",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "Three sisters sing the whole song, always on the same notes.",
+      "g": "u",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "The crowd sings the birthday song, everybody on the tune.",
+      "g": "u",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "The choir breathes, starts and ends as one, with one line of notes.",
+      "g": "u",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "All parts of the choir join on one melody in the last verse.",
+      "g": "u",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "Ana sings the tune, and Ben fits lower notes to it.",
+      "g": "h",
+      "e": {
+       "u": "together-is-unison"
+      }
+     },
+     {
+      "t": "Half the group holds one low note while the others sing the tune.",
+      "g": "h",
+      "e": {
+       "u": "together-is-unison"
+      }
+     },
+     {
+      "t": "Four singers, four different notes, one chord.",
+      "g": "h",
+      "e": {
+       "u": "together-is-unison"
+      }
+     },
+     {
+      "t": "They start together, but each has a line of notes of her own.",
+      "g": "h",
+      "e": {
+       "u": "together-is-unison"
+      }
+     },
+     {
+      "t": "Dad sings a second voice under the tune.",
+      "g": "h",
+      "e": {
+       "u": "together-is-unison"
+      }
+     },
+     {
+      "t": "On the last word the group splits into three notes.",
+      "g": "h",
+      "e": {
+       "u": "together-is-unison"
+      }
+     },
+     {
+      "t": "Same words together, but high voices and low ones have different notes.",
+      "g": "h",
+      "e": {
+       "u": "together-is-unison"
+      }
+     },
+     {
+      "t": "The leader sings a line, then all sing it back.",
+      "g": "a",
+      "e": {
+       "u": "same-song-is-unison"
+      }
+     },
+     {
+      "t": "Each child sings one line, all round the circle.",
+      "g": "a",
+      "e": {
+       "u": "same-song-is-unison"
+      }
+     },
+     {
+      "t": "One group asks in song, the other answers.",
+      "g": "a",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "Ana sings verse one, and Ben sings verse two.",
+      "g": "a",
+      "e": {
+       "u": "same-song-is-unison"
+      }
+     },
+     {
+      "t": "The choir waits until the soloist has finished.",
+      "g": "a",
+      "e": {
+       "h": "together-is-unison"
+      }
+     },
+     {
+      "t": "I sing it to you, and then you sing it to me.",
+      "g": "a",
+      "e": {
+       "u": "same-song-is-unison"
+      }
+     },
+     {
+      "t": "The left side sings a line, then the right side the next.",
+      "g": "a",
+      "e": {
+       "u": "same-song-is-unison"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "help-the-choir",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "choir",
+    "items": [
+     {
+      "id": "start",
+      "show": "The first word is a mess. After that all is well.",
+      "a": "They all breathe in together before it.",
+      "no": {
+       "Sing the first word much louder than the rest.": "louder-fixes-it",
+       "Sing the whole song more slowly.": "not-the-trouble"
+      }
+     },
+     {
+      "id": "sticks",
+      "show": "Ben sings the right notes, but you hear only him.",
+      "a": "Ben sings more softly and listens.",
+      "no": {
+       "All the others sing louder than Ben.": "louder-fixes-it",
+       "Ben stands outside and listens.": "leaves-someone-out"
+      }
+     },
+     {
+      "id": "drag",
+      "show": "The song gets slower and slower, and nobody wants that.",
+      "a": "One person taps the beat softly.",
+      "no": {
+       "All sing with more strength.": "louder-fixes-it",
+       "They choose another song.": "not-the-trouble"
+      }
+     },
+     {
+      "id": "stars",
+      "show": "Every line ends with “stars”. You hear s-s-s, one after the other.",
+      "a": "The leader gives a sign for it.",
+      "no": {
+       "Nobody says the s at all.": "not-the-trouble",
+       "They sing the s much louder.": "louder-fixes-it"
+      }
+     },
+     {
+      "id": "high",
+      "show": "The song goes very high. Half of them cannot get there.",
+      "a": "They all begin on a lower note.",
+      "no": {
+       "Those who cannot get there are silent.": "leaves-someone-out",
+       "They push harder to get up there.": "louder-fixes-it"
+      }
+     },
+     {
+      "id": "note",
+      "show": "Two groups begin on two different notes.",
+      "a": "Hum the first note together.",
+      "no": {
+       "The group that is wrong must stop singing.": "leaves-someone-out",
+       "They all sing it a little faster.": "not-the-trouble"
+      }
+     },
+     {
+      "id": "cannothear",
+      "show": "Mia says: “I cannot hear anybody but me.”",
+      "a": "sing more softly and listen",
+      "no": {
+       "sing with her ears covered": "not-the-trouble",
+       "stop singing in groups": "leaves-someone-out"
+      }
+     },
+     {
+      "id": "unsure",
+      "show": "Leo often misses the note. He loves to sing.",
+      "a": "He stands near somebody who is sure of it.",
+      "no": {
+       "He moves his lips without a sound.": "leaves-someone-out",
+       "He sings as loudly as he can.": "louder-fixes-it"
+      }
+     },
+     {
+      "id": "end",
+      "show": "The last note stops at five different times.",
+      "a": "All watch the hand of the leader.",
+      "no": {
+       "All hold it for as long as they can.": "not-the-trouble",
+       "Only the best singer ends the song.": "leaves-someone-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "start-breathe-stop",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "a birthday song",
+      "a song from school",
+      "a lullaby you both know"
+     ],
+     "sign": [
+      "a nod",
+      "a breath that one can hear",
+      "four soft taps on the table"
+     ]
+    }
+   },
+   "materials": "your voices | a phone that records, if you like",
+   "setup": "choose {song} | choose a sign for the start: {sign}",
+   "ask": "start together, no talking before | sing one verse, breathe at the ends of the lines, stop together | ask: where were we one voice? where were we two? | do that place again | swap: the other one gives the sign | if you record it: listen for one place that was good, one to do again",
+   "watch": [
+    {
+     "see": "starts with you",
+     "means": "reads the sign",
+     "next": "make the sign smaller"
+    },
+    {
+     "see": "starts just after you",
+     "means": "waits to hear you first",
+     "next": "breathe in more clearly; the breath is the sign"
+    },
+    {
+     "see": "runs ahead",
+     "means": "excited, or used to another speed",
+     "next": "agree on the speed: four taps first"
+    },
+    {
+     "see": "sings on other notes",
+     "means": "may not hear you well, or the song is too high",
+     "next": "sing softer, begin lower, stand closer"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over | a recording stays with you; delete it if child wants"
+  },
+  {
+   "id": "meet-on-one-note",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "about as high as you speak",
+      "a little higher than you speak",
+      "on the first note of a song you know"
+     ]
+    }
+   },
+   "materials": "your voices",
+   "setup": "you hum one note, softly, {where} | say: come to my note, like a car driving into a garage",
+   "ask": "child begins anywhere and slides up or down until both sound like one | hold it together for a breath | hands may show: higher, lower | then child holds a note and you slide to it | an octave apart is fine: the two melt together, though one is higher",
+   "watch": [
+    {
+     "see": "slides in and stays",
+     "means": "hears when two become one",
+     "next": "start farther away"
+    },
+    {
+     "see": "stops near it, and the sound wobbles",
+     "means": "almost there; two close notes make a beating sound",
+     "next": "say: a tiny bit higher, or lower"
+    },
+    {
+     "see": "jumps about",
+     "means": "may be looking for it with the throat, not the ear",
+     "next": "first listen, then think the note, then hum"
+    },
+    {
+     "see": "does not want to be heard",
+     "means": "singing is private for many",
+     "next": "hum with a song on the radio instead; no remarks on the voice"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over | never tell anybody that they cannot sing"
+  },
+  {
+   "id": "one-song-two-ways",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "song": "“Row, Row, Row Your Boat”",
+      "enter": "when the first voice begins “gently down the stream”"
+     },
+     {
+      "song": "“Are You Sleeping, Brother John?” (“Frère Jacques”)",
+      "enter": "when the first voice has sung the first line twice"
+     },
+     {
+      "song": "“Three Blind Mice”",
+      "enter": "when the first voice begins “see how they run”"
+     }
+    ]
+   },
+   "materials": "two people, better three or four",
+   "setup": "the song: {song}",
+   "ask": "first in unison, twice | then as a round: the second voice begins the song {enter}, and goes on to the end | ask: how is it different to sing? what do you listen for each time? | answer: in unison you melt in; in a round you hold your own part, and together it makes harmony | what is the same in both? the tune",
+   "watch": [
+    {
+     "see": "holds the own part in the round",
+     "means": "can listen and keep to it",
+     "next": "let a third voice come in"
+    },
+    {
+     "see": "falls into your part",
+     "means": "usual the first few times",
+     "next": "stand farther apart, or tap own beat"
+    },
+    {
+     "see": "says that the round is not singing together",
+     "means": "sees that not all sing the same at once",
+     "next": "ask: what holds the two together?"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "a mark for singing in tune": "accuracy grows with age and practice; shame stops people from singing",
+  "men and children together in the sorting game": "an octave apart: people use the word in two ways",
+  "echo singing": "call-and-response has it"
+ },
+ "sources": [
+  "https://pressbooks.pub/vasil/chapter/chapter-4-how-do-children-learn-music/ (summary only)",
+  "https://www.acsu.buffalo.edu/~pqp/pdfs/Demorest&Pfordresher_2015_MP.pdf (summary only)",
+  "https://pure.psu.edu/en/publications/the-effect-of-focused-instruction-on-young-childrens-singing-accu/ (summary only)"
+ ],
+ "lines": {
+  "uni": "how are they singing?",
+  "uni.u": "all have the same notes at the same moment",
+  "uni.h": "different notes sound at the same moment and go together",
+  "uni.a": "they sing in turn, not at the same moment",
+  "choir.start": "what helps?",
+  "choir.start.why": "a shared breath tells everybody when to begin",
+  "choir.sticks": "what helps?",
+  "choir.sticks.why": "if you can hear your neighbors, you are about right",
+  "choir.drag": "what helps?",
+  "choir.drag.why": "a shared beat keeps the speed",
+  "choir.stars": "what helps?",
+  "choir.stars.why": "the end needs a sign, just like the start",
+  "choir.high": "what helps?",
+  "choir.high.why": "the tune stays the same when all begin lower; pushing can hurt a voice",
+  "choir.note": "what helps?",
+  "choir.note.why": "listen, hum, then sing: so everybody has the note",
+  "choir.cannothear": "what should she try?",
+  "choir.cannothear.why": "to match others you have to hear them",
+  "choir.unsure": "what helps?",
+  "choir.unsure.why": "finding the note is learned by singing, near somebody you can hear",
+  "choir.end": "what helps?",
+  "choir.end.why": "a sign for the end keeps them together"
+ }
+}

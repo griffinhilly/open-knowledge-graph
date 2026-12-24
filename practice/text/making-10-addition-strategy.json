@@ -1,0 +1,129 @@
+{
+ "title": "Making ten to add",
+ "intro": "Your child is learning to fill one number up to ten with a piece of the other, then add only what is left over. Moving things from one group to the other does not change the total. Counting all, counting on, using ten or a known sum are all right if they give the right number.",
+ "errors": {
+  "counts-the-full-ones": {
+   "means": "Your child may be counting what is there and not what is still to come.",
+   "next": "Point to the empty boxes only and say, \"These are waiting. How many?\""
+  },
+  "one-off": {
+   "means": "Your child may have lost one count, or counted the starting number again.",
+   "next": "Lay it out on a ten frame with blocks and touch each one once."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Put out both piles and move a finger around all of them. Ask, \"How many in all?\""
+  }
+ },
+ "tasks": {
+  "fill-the-ten": {
+   "title": "Fill the ten",
+   "materials": "{t} large blocks that are all alike, and paper with two rows of five boxes. Make each box big enough for a block.",
+   "setup": "Put {a} blocks in the boxes, one in each, and {b} blocks beside the paper. Your child counts both groups.",
+   "say": "\"{a} are in the boxes. {b} are outside. How many altogether? Find out any way you like.\" Then ask, \"How did you work it out?\" If your child has not filled the boxes, ask now, \"What happens if we fill the empty boxes first?\" The answer is {t}. The number that goes in is {g}, the boxes then hold 10, and the number left outside is {r}.",
+   "watch": [
+    {
+     "see": "Fills the boxes, then says ten and {r}, that is {t}.",
+     "means": "Your child may use the full ten as a stopping place.",
+     "next": "Next time, before any block is moved, ask, \"How many will stay outside?\""
+    },
+    {
+     "see": "Counts everything from one and gets {t}.",
+     "means": "It is right, and a sure way, with more counting.",
+     "next": "Fill the boxes together. Ask, \"Is there a part you do not have to count again?\""
+    },
+    {
+     "see": "Fills the boxes, then says {r}.",
+     "means": "Your child may be telling only what is outside.",
+     "next": "Sweep a hand over the boxes and the blocks outside and say, \"All of these.\""
+    },
+    {
+     "see": "Fills the boxes, then says ten and {b}.",
+     "means": "Your child may be adding the whole second group again.",
+     "next": "Ask, \"Are all {b} still outside? Look.\""
+    },
+    {
+     "see": "Knows ten and {r}, but not the name of the number.",
+     "means": "The idea may be there, and the number name not yet.",
+     "next": "Count on from ten together, touching each block outside."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "lend-me-some-fingers": {
+   "title": "Lend me some fingers",
+   "materials": "Just your hands.",
+   "setup": "Sit facing each other. Hold up {a} fingers and have your child hold up {b}.",
+   "say": "\"I want all ten of mine up. For every finger I put up, you fold one down.\" Before anyone moves, ask, \"How many do I need from you? How many will you have left?\" Do it. Then ask, \"How many are up altogether? How do you know?\" The number you need is {g}, your child keeps {r}, and altogether there are {t}.",
+   "watch": [
+    {
+     "see": "Says {g} and {r} before anyone moves.",
+     "means": "Your child may see both parts of the smaller number at once.",
+     "next": "Change places, so that your child has the {a} fingers."
+    },
+    {
+     "see": "Can say how many you need, but not how many are left.",
+     "means": "Your child may hold one part in mind at a time.",
+     "next": "Fold the fingers down one by one, then have your child look at their own hands."
+    },
+    {
+     "see": "Looks at your folded fingers and counts them.",
+     "means": "It is a good way to see what is missing.",
+     "next": "Another time, hold the folded fingers out of sight."
+    },
+    {
+     "see": "Counts every finger that is up and gets {t}.",
+     "means": "It is right, and a sure way, with more counting.",
+     "next": "Ask, \"How many are up on my two hands? Do we have to count those again?\""
+    },
+    {
+     "see": "Cannot get the fingers to stay up or down.",
+     "means": "Single fingers are hard to move.",
+     "next": "Let your child press the fingers on the table, or use blocks."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "does-it-go-past-ten": {
+   "title": "Does it pass ten?",
+   "materials": "Three slips of paper and a pencil.",
+   "setup": "Write one pair of numbers on each slip and read them out: {x}; {y}; {z}.",
+   "say": "\"Put each pair together in your head. Which one stops before ten? Which lands right on ten? Which goes past ten?\" Then ask, \"How can you tell without finding the whole answer?\" Check with fingers or blocks. The answer: {ans}. One reason: {why}.",
+   "watch": [
+    {
+     "see": "Asks what is missing to ten, and compares.",
+     "means": "Your child may use the partners of ten.",
+     "next": "Let your child make up three pairs for you."
+    },
+    {
+     "see": "Works out all three sums first.",
+     "means": "It is right, and a longer road to the same place.",
+     "next": "Ask, \"Which one could you have told without adding?\""
+    },
+    {
+     "see": "Finds the last one because it is the only one left.",
+     "means": "You cannot tell from this whether your child knows it.",
+     "next": "Ask how your child knows that one too."
+    },
+    {
+     "see": "Says the pair with the biggest number is the one past ten.",
+     "means": "Your child may be looking at one number only.",
+     "next": "Put it on a ten frame. Ask, \"Does it fill up? Is any left over?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use the pencil sitting down, and not with a child who mouths things."
+  },
+  "how-many-to-fill-ten": {
+   "title": "Fill the frame",
+   "about": "Your child picks how many more are needed to fill a frame of ten."
+  },
+  "sums-past-ten": {
+   "title": "Sums past ten",
+   "about": "Your child picks the total of two numbers that together go past ten."
+  }
+ }
+}

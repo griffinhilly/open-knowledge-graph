@@ -1,0 +1,100 @@
+{
+ "title": "Smooth reading",
+ "intro": "Your child is learning that smooth reading means the right words, a natural pace and a voice that fits the meaning. When words come easily, more attention is left for what the text says.",
+ "errors": {
+  "misses-a-broken-phrase": {
+   "means": "Your child may be looking at the words and not at where the pauses fall.",
+   "next": "Read it aloud both ways and ask which one they would say to a friend."
+  },
+  "any-pause-is-wrong": {
+   "means": "Your child may think that good reading has no pauses.",
+   "next": "Read a long sentence with no pause at all and hear how it runs out of air."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first answer that seems to fit.",
+   "next": "Read all the choices, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have worked out what is happening, or may be tapping fast.",
+   "next": "Ask what has happened to the person who is speaking."
+  }
+ },
+ "tasks": {
+  "pauses-that-fit": {
+   "title": "Pauses that fit",
+   "about": "Your child sees which words in a sentence belong together."
+  },
+  "pick-the-voice": {
+   "title": "Pick the voice",
+   "about": "Your child chooses a voice that fits the meaning."
+  },
+  "read-it-three-times": {
+   "title": "Read it three times",
+   "materials": "Paper and a pencil, or a screen.",
+   "setup": "Write or type the text large: {text} First find hard words together and read them alone.",
+   "say": "Ask your child to read it aloud three times. Say first, \"Get every word.\" Next, \"Find the answer: {q}\" Then, \"Read it so a listener can see it happen.\" The answer is {a}. Use no clock and no score. A word said in your family's accent or way of speaking is right. You may take a turn between, so your child can hear it.",
+   "watch": [
+    {
+     "see": "The third time sounds more like talking.",
+     "means": "Reading it again may have freed attention for the meaning.",
+     "next": "Choose a new text next time. Both help."
+    },
+    {
+     "see": "Reads very fast and drops words.",
+     "means": "Your child may think fast is the aim.",
+     "next": "Say, \"I could not follow. Read it to somebody who has never heard it.\""
+    },
+    {
+     "see": "Stops at the same word each time.",
+     "means": "That word is not known yet.",
+     "next": "Read it alone, part by part, then the whole sentence."
+    },
+    {
+     "see": "Reads word by word.",
+     "means": "Your child is still working on the words. That is a stage.",
+     "next": "Read one sentence first yourself, and have your child read it right after you."
+    },
+    {
+     "see": "Does not want to read it again.",
+     "means": "The reason may feel empty, or the text is too hard or too easy.",
+     "next": "Change the reason to a radio voice or a phone message, or take another text."
+    }
+   ]
+  },
+  "coach-the-reader": {
+   "title": "Coach the reader",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this where you both can see it: Is that a goose on the roof? It is! It has Dad's hat, and it will not give it back.",
+   "say": "Read it aloud badly on purpose, {style}. Say, \"You are my coach. What should I change?\" Do exactly what your child says. Then your child reads it the way it should sound. One good tip is to {fix}. Ask, \"Did I get the words right the first time?\" Yes, you did, and right words alone are not the whole of it.",
+   "watch": [
+    {
+     "see": "Names the thing to change and shows it.",
+     "means": "Your child may hear what makes reading easy to follow.",
+     "next": "Have your child record or listen to their own reading and be their own coach."
+    },
+    {
+     "see": "Says only to read better.",
+     "means": "Your child hears that something is off.",
+     "next": "Read it well, then badly, and ask, \"What changed?\""
+    },
+    {
+     "see": "Says it was fine, because all the words were right.",
+     "means": "Your child has a point about the words.",
+     "next": "Ask, \"What did the goose do? Was that easy to hear?\""
+    },
+    {
+     "see": "Makes their own voice very loud or very funny.",
+     "means": "Your child is playing with it, which is good.",
+     "next": "Ask for a voice that a stranger could follow."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pauses": "Read the sentence to yourself. Stop a moment at each line. Do the pauses fit, or chop it up? Tap one. Then tap the check mark.",
+  "pauses.good": "Each pause comes between groups of words that belong together.",
+  "pauses.bad": "A pause splits words that belong together, such as the and ball.",
+  "voice": "Read the words to yourself. How would you say them aloud? Tap one. Then tap the check mark.",
+  "voice.why": "Think what is happening to the person who speaks. The voice should show it."
+ }
+}

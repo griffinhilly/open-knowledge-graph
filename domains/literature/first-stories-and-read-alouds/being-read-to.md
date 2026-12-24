@@ -31,12 +31,22 @@ status: draft
 When a grown-up reads a story out loud, you get to listen, look at the pictures, and imagine what happens next. Being read to is one of the very first ways we experience stories. You hear new words, follow along with the pages, and share the experience with someone you love.
 
 ## How It's Best Learned
-Sit with a grown-up and listen to a story together. Point at pictures, ask about what is happening, and talk about the story afterward. Try listening to the same story more than once and notice what you remember.
+1. Let your child pick one of two or three books. Sit so you can both see. A short time is fine.
+2. Read slowly. Stop at a page your child likes, wait about five seconds and say nothing. Follow what they point to and add one new word.
+3. Before turning a page, ask, 'What do you think will happen?' Any guess is fine. Read on and find out.
+4. Close the book. Tell or act out one part, then look at it together.
+5. Later, read the same book again. Ask, 'What do you see that we did not see before?' Stop before a line your child knows.
+
+If your child turns the page early, say less on each page. If they are silent, remember that listening is taking part, and point to one thing you notice. If they walk off, stop there and try a shorter book another time.
+
+Wiggling is fine. Do not quiz.
 
 ## Common Misconceptions
-- Thinking you need to read the words yourself for it to count as reading; listening to stories is a powerful form of reading.
-- Believing read-alouds are only for very little kids; people of all ages enjoy being read to.
-- Assuming you have to sit perfectly still the whole time; it is fine to wiggle, point, and react.
+- Your child wants to stop and says 'I can't read.' Say, 'Listening and looking are your part. Tell me about the picture.'
+- Your child thinks they must sit still and silent. Tell them pointing, asking and moving are fine.
+- Your child tells about their own day instead of the story. That is a good link. Answer it, then ask, 'And in the book?'
+- Your child wants the same book every time. Knowing what comes is part of the pleasure. Look for something new in it.
+- You may think read-alouds are for little ones. Older children can enjoy being read to as well.
 
 ## Questions
 
@@ -47,10 +57,10 @@ Sit with a grown-up and listen to a story together. Point at pictures, ask about
   answer: 2
   explanation: "When someone reads to you, you listen carefully, watch the pictures, and use your imagination to picture the story in your mind."
 
-- question: "Listening to a story counts as reading, even if you do not read the words yourself."
+- question: "Listening to a story can help you learn new words, even before you can read them yourself."
   type: true-false
   answer: true
-  explanation: "Yes! When you listen to a story being read out loud, you are experiencing a story, learning words, and thinking about ideas. That is real reading!"
+  explanation: "Yes. When a story is read aloud, you hear words and ideas you may not meet in everyday talk. Reading the print is another skill that comes later."
 
 - question: "How do you feel when someone reads your favorite story to you? What makes it special?"
   type: short-answer
@@ -75,6 +85,6 @@ Sit with a grown-up and listen to a story together. Point at pictures, ask about
 
 When someone reads to you, your **imagination** gets to work hard. You are not just hearing words -- you are picturing the characters, imagining what the places look like, and wondering what will happen next. Your brain is busy and happy. Plus, sitting with someone while they read to you feels warm and safe. There is a special closeness about sharing a story together.
 
-Here is something important to know: **listening to stories counts as real reading.** You do not have to read every word yourself with your eyes. When you listen and understand the story, you are learning new words, discovering ideas, and thinking deeply. Your ears and your brain are doing all the work of reading! And you can ask questions, point at pictures, giggle at funny parts, and move around. There is no rule that says you have to sit like a statue.
+Here is something important to know: **listening to a story matters, even before you can read.** You can follow the story, meet new words and think about what happens. The reader works out the printed words, and you work on what the story means. One day you may do both. You can ask, point, laugh and move. There is no need to sit like a statue.
 
 Being read to is something kids and grown-ups of **all ages** love. Little babies enjoy hearing voices and seeing pictures. Kindergarteners love being read to in **school**, and big kids listen to audiobooks. Even older people enjoy hearing stories! When someone reads to you, you are having an adventure together.

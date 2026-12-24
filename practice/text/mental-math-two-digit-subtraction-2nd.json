@@ -1,0 +1,134 @@
+{
+ "title": "Subtracting in your head",
+ "intro": "Your child is learning ways to subtract two-digit numbers in the head, such as going up from the small number or taking a round number and giving some back.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may not be sure if too much or too little was taken.",
+   "next": "Think of paying. Ask, \"Did you hand over too much or too little?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Find the ones that begin with the same number first."
+  },
+  "smaller-from-larger": {
+   "means": "Your child may work digit by digit and turn the ones round.",
+   "next": "Count up from 18 to 45 and compare."
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child may be forgetting that a ten was used for the ones.",
+   "next": "Add the answer to the number taken away. Ask, \"Do you get back to the start?\""
+  },
+  "other-sum": {
+   "means": "Your child may not have looked at the sign.",
+   "next": "Read the sum aloud together, with the sign."
+  }
+ },
+ "tasks": {
+  "give-back-or-take-more": {
+   "title": "Give back or take more?",
+   "about": "This checks whether your child can put a rounded number right."
+  },
+  "take-away-28-or-29": {
+   "title": "Take away 28 or 29",
+   "about": "This checks whether your child can take away a number just below a ten."
+  },
+  "any-two-digit-numbers": {
+   "title": "Two-digit numbers",
+   "about": "This checks whether your child can take away two-digit numbers in the head."
+  },
+  "the-change-comes-back": {
+   "title": "The change comes back",
+   "materials": "Nothing, or paper and pencil to draw it.",
+   "setup": "Tell a story: \"You have ${x} and buy something for ${p}.\"",
+   "say": "Say, \"You hand over ${t}.\" Ask, \"How much is still in your hand? What does the shop give back? How much do you have then? How does that help with {x} − {p}?\" You keep ${l} in your hand, get ${d} back and have ${a} altogether: {x} − {t} + {d} = {a}.",
+   "watch": [
+    {
+     "see": "Says that too much was taken, so some comes back.",
+     "means": "Your child may know why something is added.",
+     "next": "Ask, \"What if you hand over less than the price first, and the rest after?\""
+    },
+    {
+     "see": "Takes {d} more away and gets {w}.",
+     "means": "Your child may think that up means more to take.",
+     "next": "Ask, \"Does the shop want more money from you, or give some back?\""
+    },
+    {
+     "see": "Stops at {l}.",
+     "means": "Your child may be forgetting the change.",
+     "next": "Ask, \"Did it really cost ${t}?\""
+    },
+    {
+     "see": "Works out {x} − {p} another way and gets {a}.",
+     "means": "That is right.",
+     "next": "Ask, \"Do both ways come to the same? Why?\""
+    }
+   ]
+  },
+  "up-or-down": {
+   "title": "Up or down?",
+   "materials": "Paper and pencil.",
+   "setup": "Write {x} − {n} and {x} − {s}. Draw an empty number line for each.",
+   "say": "Say, \"Do not work them out yet. For each one, would you go up from the small number or down from the large one? Why?\" Your child draws the jumps. Ask, \"Where in your drawing is the answer?\" {x} − {n} = {a} is short going up: {u}. {x} − {s} = {b} is short going down. The other way is right too, only longer.",
+   "watch": [
+    {
+     "see": "Goes up for numbers that lie close, and down when little is taken.",
+     "means": "Your child may be choosing by looking at the distance.",
+     "next": "Ask, \"Which way would you take for 80 − 41?\""
+    },
+    {
+     "see": "Goes down for both and gets right answers.",
+     "means": "That is right. One of them is a long way.",
+     "next": "Count the jumps in both drawings."
+    },
+    {
+     "see": "Goes up from {n} and answers {x}.",
+     "means": "Your child may be taking the place where the jumps end for the answer.",
+     "next": "Trace the jumps with a finger and ask, \"How far was it?\""
+    },
+    {
+     "see": "Mixes the two ways in one drawing.",
+     "means": "Your child may be adding jumps where they should be taken.",
+     "next": "Start again with one arrow: up or down?"
+    }
+   ]
+  },
+  "how-much-is-still-to-come": {
+   "title": "How much is left?",
+   "materials": "Nothing, or paper for a check.",
+   "setup": "Do this on the way or at a table. Tell this: {w}.",
+   "say": "Ask, \"{q} Try it in your head. How did you do it? How can you check it with plus?\" The answer is {a}. One way: {s}. Check: {y} + {a} = {x}.",
+   "watch": [
+    {
+     "see": "Finds {a} and checks it by adding.",
+     "means": "Your child may see that minus and plus belong together.",
+     "next": "Ask, \"And if it were one less to start with?\""
+    },
+    {
+     "see": "Is ten too high.",
+     "means": "Your child may be forgetting that a ten was used up.",
+     "next": "Add the answer to {y} and ask, \"Where do you land?\""
+    },
+    {
+     "see": "Takes the smaller digit from the larger.",
+     "means": "Your child may be turning the ones round.",
+     "next": "Go up from {y} in jumps and compare."
+    },
+    {
+     "see": "Loses the jumps on the way.",
+     "means": "It is a lot to keep in mind.",
+     "next": "Write down only the size of each jump."
+    }
+   ],
+   "values": {
+    "how many pages are still to come after this one?": "How many pages are still to come after this one?",
+    "how many are still loose?": "How many are still loose?",
+    "how many minutes are left?": "How many minutes are left?",
+    "how many feet taller is the first?": "How many feet taller is the first?"
+   }
+  }
+ },
+ "lines": {
+  "round": "Which one gives the same answer? Tap one. Then tap the check mark.",
+  "round.why": "If you took too much, give the extra back. If too little, take the rest too."
+ }
+}

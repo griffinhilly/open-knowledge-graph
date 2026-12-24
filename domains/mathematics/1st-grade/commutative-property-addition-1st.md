@@ -22,7 +22,14 @@ status: validated
 The order of addends doesn't change the sum: 3 + 5 = 5 + 3 = 8. Recognizing this property reduces the number of facts to learn (if you know 3 + 5, you automatically know 5 + 3) and supports mental math strategies.
 
 ## How It's Best Learned
-Use a two-color cube train, such as 3 red cubes and 5 blue. The learner counts it and writes 3 + 5 = 8. Then they turn the train around so the blue end comes first and write 5 + 3 = 8. Next, give a problem like 2 + 9 and ask which order is easier to count on from. Starting at 9 and counting 10, 11 shows why the property is useful.
+1. Make a row of 3 red and 5 blue blocks, or 3 spoons and 5 forks (no knives). Use large things only. Small ones are a choking risk for a child under 3 or one who mouths things. Your child counts 8. Write 3 + 5 = 8.
+2. Before turning, ask, "If I turn the row round, will there be more, fewer or the same?" Turn it and write 5 + 3 = 8. The = sign means that both sides are the same amount. Write 3 + 5 = 5 + 3, and show that 3 + 7 = 10 + 7 is not true.
+3. Ask why. Nothing came and nothing went.
+4. Say 2 + 9 and let your child choose where to start. From 9 there are only two numbers to say: 10, 11.
+5. Find partners. Write 6 + 4, 7 + 2 and 8 + 5. Your child writes each partner without working it out.
+6. Last, ask if it works for minus. Lay out 9 and take 3, leaving 6. Then lay out 3 and try to take 9.
+
+If your child is stuck, use 1 and 4, and walk round the table to see the row from the other side.
 
 ## Common Misconceptions
 - 4 + 7 and 7 + 4 are two different facts that each need to be learned. (They have the same sum, so knowing one gives you the other.)
@@ -40,7 +47,7 @@ Use a two-color cube train, such as 3 red cubes and 5 blue. The learner counts i
     - "11 − 8 = 3"
     - "3 + 3 = 6"
   answer: 0
-  explanation: "The commutative property says switching the order of addends never changes the sum: 8 + 3 and 3 + 8 are the same fact. Subtraction facts like 8 − 3 are separate and are NOT given to you for free — subtraction is not commutative."
+  explanation: "The commutative property says switching the order of addends never changes the sum: 8 + 3 and 3 + 8 are the same fact. 11 − 8 = 3 is true too and belongs to the same three numbers, but that comes from how adding and taking away belong together, not from turning the sum round. 8 − 3 = 5 is true, but it is another fact. Turning round does not work for taking away."
 
 - question: "A student says: 'I know 4 + 7 = 11, but I still need to separately memorize 7 + 4 as a different fact.' What is wrong with this thinking?"
   type: multiple-choice

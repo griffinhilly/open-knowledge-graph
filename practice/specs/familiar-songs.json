@@ -1,0 +1,353 @@
+{
+ "topic": "familiar-songs",
+ "understand": {
+  "what": "a familiar song = one a child has heard so often that some of it stays: the tune, a word, a line or a move",
+  "part": "knowing one line or only the moves counts; nobody has to know it all",
+  "again": "the same song again and again is fine | hearing and singing it often helps words and tune to stick",
+  "differ": "families and places know different songs; no song is known by everyone, not even Happy Birthday | every song was new once"
+ },
+ "can": {
+  "choose": {
+   "claim": "produce",
+   "does": "chooses a known song, by picture, word or move"
+  },
+  "know": {
+   "claim": "recognize",
+   "does": "notices when a known song is sung with a wrong word"
+  },
+  "next": {
+   "claim": "produce",
+   "does": "goes on from the middle of a known song"
+  },
+  "teach": {
+   "claim": "transfer",
+   "does": "shows a known song to someone who does not know it"
+  },
+  "others": {
+   "claim": "explain",
+   "does": "hears that other people know other songs, and that a new song can become a known one"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "song-cards",
+   "can": "choose",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "keep": [
+      "in a cup by the door",
+      "in a box beside the bed",
+      "in your pocket on a walk",
+      "in a bowl on the table"
+     ],
+     "turn": [
+      "your child shows a card, and you both sing it",
+      "you shuffle the cards, your child takes one without looking, and you both sing it",
+      "your child puts the cards in the order you will sing them"
+     ]
+    }
+   },
+   "materials": "three pieces of paper | crayons",
+   "setup": "ask which songs child knows | if none comes to mind, sing the start of three you often sing | one card for each song | keep them {keep}",
+   "ask": "say: what could we draw, so we know which song it is? | child draws it any way, such as a star for Twinkle, Twinkle, Little Star | adult says the song name aloud, no need to write it | then: {turn} | add a card when a new song has become a known one",
+   "watch": [
+    {
+     "see": "chooses a card and sings, hums or does the moves",
+     "means": "has songs of own to choose from",
+     "next": "ask: which one next?"
+    },
+    {
+     "see": "always wants the same card",
+     "means": "loves that one | singing it often is how it sticks",
+     "next": "sing it again; put a second card after it, if child agrees"
+    },
+    {
+     "see": "makes a scribble and says which song it is",
+     "means": "the mark stands for the song",
+     "next": "use it as it is; you can both remember it"
+    },
+    {
+     "see": "forgets which song a card is",
+     "means": "the picture is not a sure clue yet",
+     "next": "hum the start; let child add something to the card"
+    },
+    {
+     "see": "chooses and then does not sing",
+     "means": "wants to hear it",
+     "next": "you sing it; listening counts"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "i-sang-it-wrong",
+   "can": "know",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "song": "Twinkle, Twinkle, Little Star",
+      "wrong": "\"Twinkle, twinkle, little shoe\"",
+      "right": "\"star\""
+     },
+     {
+      "song": "Mary Had a Little Lamb",
+      "wrong": "\"Mary had a little truck\"",
+      "right": "\"lamb\""
+     },
+     {
+      "song": "Row, Row, Row Your Boat",
+      "wrong": "\"Row, row, row your bed\"",
+      "right": "\"boat\""
+     },
+     {
+      "song": "Old MacDonald Had a Farm",
+      "wrong": "\"Old MacDonald had a bath\"",
+      "right": "\"farm\""
+     },
+     {
+      "song": "The Itsy Bitsy Spider",
+      "wrong": "\"The itsy bitsy spider climbed up the apple tree\"",
+      "right": "\"water spout\", or whatever word your family sings"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the song: {song} | only if child knows it well; if not, take a song child does know and change one word | sing it once the usual way",
+   "ask": "now sing: {wrong} | keep a normal face, stop and wait about five seconds | nothing? sing the same wrong line once more | only then ask: how does it go? | the usual word: {right} | then child sings one wrong and you catch it",
+   "watch": [
+    {
+     "see": "laughs, protests or sings the usual word",
+     "means": "knows how the song goes",
+     "next": "ask child to sing you a wrong one"
+    },
+    {
+     "see": "laughs or looks up, but gives no word",
+     "means": "noticed the change | the word itself may be harder to find",
+     "next": "sing the usual line together, then the wrong one"
+    },
+    {
+     "see": "sings the wrong word with you",
+     "means": "may be following your voice, or may like the new word",
+     "next": "sing both ways and ask: which one do we always sing?"
+    },
+    {
+     "see": "gives a different word from yours",
+     "means": "may have learned another version | songs have many",
+     "next": "sing it that way; say: I know it another way"
+    },
+    {
+     "see": "gets cross",
+     "means": "the real way matters to child",
+     "next": "sing it the usual way at once"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-the-middle",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "song": "Twinkle, Twinkle, Little Star",
+      "line": "\"Up above the world so high\"",
+      "after": "\"Like a diamond in the sky\""
+     },
+     {
+      "song": "Row, Row, Row Your Boat",
+      "line": "\"Merrily, merrily, merrily, merrily\"",
+      "after": "\"Life is but a dream\""
+     },
+     {
+      "song": "The Itsy Bitsy Spider",
+      "line": "\"Down came the rain\"",
+      "after": "\"And washed the spider out\""
+     },
+     {
+      "song": "Mary Had a Little Lamb",
+      "line": "\"And everywhere that Mary went\"",
+      "after": "\"The lamb was sure to go\""
+     },
+     {
+      "song": "Old MacDonald Had a Farm",
+      "line": "\"With a moo, moo here\"",
+      "after": "\"And a moo, moo there\""
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the song: {song} | only if child knows it from start to end; if not, use a song child does know | do not sing the start first",
+   "ask": "say: I will start in the middle; you go on | sing: {line} | stop and wait about five seconds | child may go on with words, a hum or the moves | what usually comes next: {after} | then sing it all from the start and hear it go by",
+   "watch": [
+    {
+     "see": "goes on with the next bit",
+     "means": "can find a place inside the song",
+     "next": "child starts in the middle, you go on"
+    },
+    {
+     "see": "goes back to the beginning and sings up to it",
+     "means": "a clever way | many people remember a song as one long string",
+     "next": "let child do it; say: you found it"
+    },
+    {
+     "see": "hums on or does the next move",
+     "means": "the tune or the move is there, the words may come later",
+     "next": "that counts; hum it together"
+    },
+    {
+     "see": "jumps to another part of the song",
+     "means": "knows the song; the parts are not in a fixed place yet",
+     "next": "sing the line together with the one after it, twice"
+    },
+    {
+     "see": "waits",
+     "means": "starting in the middle is hard",
+     "next": "add the first word of the next bit"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "teach-it",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a soft toy",
+      "someone at home who does not know it",
+      "a friend or a grandparent, on a video call or a visit"
+     ],
+     "part": [
+      "the whole song, if it is short",
+      "the bit your child likes best",
+      "only the moves, the song's own or some child makes up"
+     ]
+    }
+   },
+   "materials": "a soft toy, if that is who learns",
+   "setup": "the one who learns: {who} | child chooses a song and is the teacher | you may give the toy its voice",
+   "ask": "say: they do not know this song. How could we teach it? | wait | child teaches {part} | the learner does only what child has shown so far, and gets a bit of it wrong once | does child help?",
+   "watch": [
+    {
+     "see": "does a small bit, then waits for the learner",
+     "means": "thinks of what the other one does not know",
+     "next": "ask: which bit comes now?"
+    },
+    {
+     "see": "sings it straight through",
+     "means": "knows it | teaching it in bits is another thing",
+     "next": "the learner says: that was fast! only the first bit, please"
+    },
+    {
+     "see": "shows the learner the right way after the slip",
+     "means": "hears the difference between own song and theirs",
+     "next": "the learner tries again and thanks the teacher"
+    },
+    {
+     "see": "does not mind the slip, or changes the song",
+     "means": "sharing it is what counts today",
+     "next": "learn the new way too"
+    },
+    {
+     "see": "does not want to sing for somebody",
+     "means": "being listened to can be hard",
+     "next": "the toy is enough, or you teach and child helps"
+    }
+   ],
+   "safety": "nobody has to perform"
+  },
+  {
+   "id": "your-old-song",
+   "can": "others",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "then": [
+      "find a move for it together",
+      "sing it again tomorrow at the same time",
+      "ask your child to teach you one you do not know"
+     ]
+    },
+    "rows": [
+     {
+      "source": "a song somebody sang to you when you were small",
+      "whose": "old for me"
+     },
+     {
+      "source": "a song in another language that someone in your family or street speaks",
+      "whose": "old for the people who speak that language"
+     },
+     {
+      "source": "a song a friend or neighbor grew up with",
+      "whose": "old for our friend or neighbor"
+     }
+    ]
+   },
+   "materials": "your voice, or the person whose song it is",
+   "setup": "{source} | a short bit is enough | know none? ask someone for theirs",
+   "ask": "say where the song comes from | sing it, twice | say: this song is {whose}; your songs were new once too | then {then}",
+   "watch": [
+    {
+     "see": "knows it already",
+     "means": "has met it somewhere, perhaps in the other language",
+     "next": "child sings it to you, or teaches you the words"
+    },
+    {
+     "see": "wants it again",
+     "means": "a new song is on its way to being a known one",
+     "next": "sing it once a day for a while"
+    },
+    {
+     "see": "says: that is not a song, or: sing mine",
+     "means": "new things can sound odd at first",
+     "next": "sing the wished-for one; bring yours back another day"
+    },
+    {
+     "see": "asks who sang it",
+     "means": "the person matters as much as the song",
+     "next": "tell one small thing about them"
+    },
+    {
+     "see": "goes on playing",
+     "means": "may be listening all the same",
+     "next": "leave it there; no asking what they heard"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "singing along, tune without words, a new line, own words": "singing-along has them",
+  "what happens in the song": "stories-with-songs has it",
+  "score for singing in tune": "singing grows over years; marking it can stop a child from singing",
+  "a list of songs every child must know": "there is none",
+  "screen task": "needs good recordings, which the page does not have yet"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "title": "Parts of speech",
+ "intro": "Your child is learning that a part of speech is the job a word does in a sentence. One word can have several jobs.",
+ "errors": {
+  "fixed-label": {
+   "means": "Your child may remember a label and not look at the job.",
+   "next": "Put two sentences with the word side by side."
+  },
+  "ly-means-adverb": {
+   "means": "Your child may go by the ending only.",
+   "next": "Ask what the word tells about. In \"a friendly dog\" it tells about the dog, a noun, so it is an adjective."
+  },
+  "wrong-group": {
+   "means": "Some pairs are close, such as adjective and adverb.",
+   "next": "Ask if the word tells about a thing, or about how something is done."
+  }
+ },
+ "tasks": {
+  "the-big-four": {
+   "title": "The big four",
+   "about": "Your child tells nouns, verbs, adjectives and adverbs by their job."
+  },
+  "the-small-four": {
+   "title": "The small four",
+   "about": "Your child tells pronouns, prepositions, conjunctions and interjections apart."
+  },
+  "words-that-do-not-exist": {
+   "title": "Words that do not exist",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {line}",
+   "say": "Say, \"Some of these words do not exist.\" Ask, \"Which made-up words are nouns, verbs or something else? How can you tell?\" For you: {a}. The clues: {why}. Then your child draws it, or tells what may be happening. Last, your child writes one for you.",
+   "watch": [
+    {
+     "see": "Gives the words beside it, or the ending, as a reason.",
+     "means": "Your child may see that the job shows in the sentence.",
+     "next": "Ask, \"Which clue was the surest?\""
+    },
+    {
+     "see": "Says you cannot know, because the words mean nothing.",
+     "means": "Your child is right about the meaning.",
+     "next": "Ask, \"Could you say two of them? Which one happened yesterday?\""
+    },
+    {
+     "see": "Gives the job and no reason.",
+     "means": "Your child has a good ear for the language.",
+     "next": "Swap in a real word that fits and ask what kind it is."
+    },
+    {
+     "see": "Mixes up the describing words.",
+     "means": "Adjective and adverb are close.",
+     "next": "Ask, \"Does it tell about the thing, or how it was done?\""
+    }
+   ]
+  },
+  "two-jobs": {
+   "title": "Two jobs",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the word {w} on its own.",
+   "say": "Ask, \"What part of speech is it?\" The honest answer is that nobody can say until it is in a sentence. Say, \"Make two sentences where it does different jobs.\" For you, some examples are: {ex}. Ask, \"What does the word do in each?\"",
+   "watch": [
+    {
+     "see": "Makes two different jobs and tells them apart.",
+     "means": "Your child may look at the job instead of the label.",
+     "next": "Look for such words in a headline or on a sign."
+    },
+    {
+     "see": "Answers with one label straight away.",
+     "means": "That label is right in some sentences.",
+     "next": "Ask for a sentence where the word does something else."
+    },
+    {
+     "see": "Makes two sentences with one job.",
+     "means": "The other use may be new.",
+     "next": "Read an example and have your child say what the word does there."
+    },
+    {
+     "see": "Knows the jobs and not the names.",
+     "means": "The names come after the idea.",
+     "next": "Let your child say what it does in their own words, then add the name."
+    }
+   ]
+  },
+  "take-them-out": {
+   "title": "Take them out",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: The tired giant quickly ate a cold pie and fell asleep.",
+   "say": "Say, \"We take out all the {kind}. How badly will it hurt the sentence: a little or a lot?\" Your child crosses them out and reads what is left. For you, gone: {gone}. Left: {left} Ask, \"What do we not know now?\" Then try another kind and ask which loss was worst.",
+   "watch": [
+    {
+     "see": "Crosses out the right words and says what is lost.",
+     "means": "Your child may see what each kind of word brings.",
+     "next": "Do the same with a line from a book."
+    },
+    {
+     "see": "Crosses out too many or too few.",
+     "means": "Two jobs may still be mixed.",
+     "next": "Ask of each word, \"What does it tell us here?\""
+    },
+    {
+     "see": "Is unsure about asleep.",
+     "means": "That is a fair doubt. It describes the giant, so it is an adjective, and it stands after the verb.",
+     "next": "Say so, and go on."
+    },
+    {
+     "see": "Says the sentence is still fine.",
+     "means": "That is sometimes true. Some words only add detail.",
+     "next": "Ask, \"What picture did you have before, and now?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "big": "What job does the word in capitals do in this sentence? Tap one. Then tap the check mark.",
+  "big.n": "Here it names something: a thing, an event or an idea.",
+  "big.v": "Here it tells what the subject does, or links it to what it is like.",
+  "big.a": "Here it describes a person, an animal or a thing.",
+  "big.d": "Here it tells how, when or how often something is done.",
+  "small": "What job does the word in capitals do in this sentence? Tap one. Then tap the check mark.",
+  "small.pro": "It stands in place of a name or a noun.",
+  "small.pre": "It links a noun to the rest and shows where, when or from whom.",
+  "small.con": "It joins two words or two parts of the sentence.",
+  "small.int": "It is a cry that stands by itself. The sentence is whole without it."
+ }
+}

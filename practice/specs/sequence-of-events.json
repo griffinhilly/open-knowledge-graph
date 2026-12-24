@@ -1,0 +1,417 @@
+{
+ "topic": "sequence-of-events",
+ "understand": {
+  "order": "the order of events is the order in which things happened; the story may tell them in another order",
+  "words": "before, after, had already, a year ago, the night before show the real order; before and after are the ones that trip people",
+  "why": "some events must come in that order, because one makes the next possible or causes it; others could change places",
+  "and": "then is not the same as so: that B comes after A does not show that A made B happen",
+  "main": "keep the main events; if you leave one out and the rest no longer makes sense, it is a main one",
+  "jump": "stories may start in the middle or at the end; you can still put the events on a line"
+ },
+ "can": {
+  "put": {
+   "claim": "recognize",
+   "does": "puts events in the order in which they must have happened"
+  },
+  "real": {
+   "claim": "recognize",
+   "does": "finds what happened first when a story tells it in another order"
+  },
+  "strips": {
+   "claim": "explain",
+   "does": "rebuilds a mixed story and says which parts must stay in place"
+  },
+  "end": {
+   "claim": "produce",
+   "does": "tells a story from the end and keeps the real order clear"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "puts the main events of a real story on a line and says which ones caused the next"
+  }
+ },
+ "errors": {
+  "told-first-is-first": {
+   "looks": "picks what the story tells first or most plainly",
+   "suggests": "may be reading the order of telling as the order of happening; young children often do",
+   "next": "look for the small words: before, after, had, already; draw a line and put the two on it"
+  },
+  "middle-one": {
+   "looks": "picks something from the middle",
+   "suggests": "has seen that the order is mixed and stopped one step too soon",
+   "next": "ask: did anything happen before that?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the story does not say",
+   "suggests": "may be filling a gap with own ideas",
+   "next": "ask: which words say so?"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: what comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three in the wrong order",
+   "suggests": "may not have compared each pair",
+   "next": "take two at a time and ask: which of these comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-in-order",
+   "can": "put",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "items": 9,
+   "params": {
+    "lines": [
+     {
+      "id": "kite",
+      "steps": [
+       "Ada buys paper and string.",
+       "She glues a kite together.",
+       "The wind lifts the kite up.",
+       "The string snaps.",
+       "The kite hangs in a tree.",
+       "A neighbor gets it down."
+      ]
+     },
+     {
+      "id": "letter",
+      "steps": [
+       "Sam writes to his aunt.",
+       "He puts the letter in an envelope.",
+       "The mail carrier takes it away.",
+       "His aunt opens the envelope.",
+       "Her answer comes in the mail."
+      ]
+     },
+     {
+      "id": "birds",
+      "steps": [
+       "Two birds build a nest.",
+       "Eggs lie in the nest.",
+       "The chicks hatch.",
+       "The chicks grow feathers.",
+       "The young birds fly off."
+      ]
+     },
+     {
+      "id": "snow",
+      "steps": [
+       "Snow falls all night.",
+       "Two friends roll big snowballs.",
+       "They stack the balls and add a carrot nose.",
+       "The sun makes the snowman small and thin.",
+       "Only a carrot lies on the grass."
+      ]
+     },
+     {
+      "id": "cake",
+      "steps": [
+       "Mix the batter.",
+       "Pour the batter into the pan.",
+       "Bake the cake.",
+       "Let the cake cool.",
+       "Spread icing on the cake.",
+       "Put candles on top."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happened-first",
+   "can": "real",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "early",
+    "items": [
+     {
+      "id": "hens",
+      "show": "Nell fed the hens. Before that, she had lit the stove. After the hens, she made tea.",
+      "a": "She lit the stove.",
+      "no": {
+       "She fed the hens.": "told-first-is-first",
+       "She made some tea.": "middle-one"
+      }
+     },
+     {
+      "id": "umbrella",
+      "show": "Max was soaked to the skin. An hour before, he had laughed at a man with an umbrella.",
+      "a": "He laughed at a man.",
+      "no": {
+       "He got wet in the rain.": "told-first-is-first",
+       "He bought an umbrella.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "The cup lay in pieces. Rita swept them up. She had only reached for the cookies.",
+      "a": "She reached up.",
+      "no": {
+       "The cup broke.": "told-first-is-first",
+       "She swept the floor.": "middle-one"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Jo won the race. Nobody had seen her run in the dark all winter.",
+      "a": "She ran in the dark.",
+      "no": {
+       "She won the race.": "told-first-is-first",
+       "She came last in a race.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "doors",
+      "show": "After the bell rang, the doors opened. But the crowd had been there since dawn.",
+      "a": "The crowd came.",
+      "no": {
+       "The doors opened.": "told-first-is-first",
+       "The bell rang.": "middle-one"
+      }
+     },
+     {
+      "id": "circus",
+      "show": "Grandma poured the tea and sat down. Then she told us about the year she ran the circus.",
+      "a": "She ran the circus.",
+      "no": {
+       "She poured the tea.": "told-first-is-first",
+       "She told her story.": "middle-one"
+      }
+     },
+     {
+      "id": "pie",
+      "show": "They ate the pie after they had washed the car and before they went to bed.",
+      "a": "They washed the car.",
+      "no": {
+       "They all ate the pie.": "told-first-is-first",
+       "They went to bed.": "middle-one"
+      }
+     },
+     {
+      "id": "house",
+      "show": "Today the house is empty. Last year five cats lived here. The year before that, it was a shop.",
+      "a": "It was a shop.",
+      "no": {
+       "The house was empty.": "told-first-is-first",
+       "Five cats lived there.": "middle-one"
+      }
+     },
+     {
+      "id": "boots",
+      "show": "Ola put on her boots. She had already found the key, but not the lamp.",
+      "a": "She found the key.",
+      "no": {
+       "She put on her boots.": "told-first-is-first",
+       "She found the lamp.": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-strips",
+   "can": "strips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s1": "Leo shut the hens in for the night.",
+      "s2": "He forgot the latch.",
+      "s3": "In the dark the door swung open.",
+      "s4": "A fox came by and looked in.",
+      "s5": "The dog barked, and the fox ran.",
+      "free": "none of these can really change places"
+     },
+     {
+      "s1": "Mina was going on a trip.",
+      "s2": "She packed a sweater.",
+      "s3": "She packed a book.",
+      "s4": "The bag would not close.",
+      "s5": "She put the sweater on and shut the bag.",
+      "free": "the sweater and the book could go in the other way around"
+     },
+     {
+      "s1": "The lights went out in the whole street.",
+      "s2": "Mr. Diaz came out with a guitar.",
+      "s3": "The twins brought blankets.",
+      "s4": "Everybody sang on the steps.",
+      "s5": "When the lights came back, nobody went in.",
+      "free": "the guitar and the blankets could change places"
+     }
+    ]
+   },
+   "materials": "paper, pencil, blunt scissors",
+   "setup": "write each on its own strip: {s1} / {s2} / {s3} / {s4} / {s5} | mix the strips",
+   "ask": "child puts them in order and reads the story | ask: which words or facts told you the order? | then: can two strips change places so that the story still works? why, or why not? | here: {free} | last: take one strip away. which one could we do without?",
+   "watch": [
+    {
+     "see": "tries a swap and says what goes wrong",
+     "means": "may see that some events need the ones before",
+     "next": "child writes five strips for you, with two that can change places"
+    },
+    {
+     "see": "orders them and cannot say how",
+     "means": "has a feeling for stories",
+     "next": "take two strips and ask: could this one come first?"
+    },
+    {
+     "see": "makes another order that works",
+     "means": "right, if the story holds together",
+     "next": "ask: what changes in the story now?"
+    },
+    {
+     "see": "finds the reading slow",
+     "means": "the words may be in the way",
+     "next": "you read, child moves the strips"
+    }
+   ],
+   "safety": "blunt scissors, sitting down"
+  },
+  {
+   "id": "start-with-the-end",
+   "can": "end",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "end": [
+      "and that is why there is flour on the ceiling",
+      "and so I came home with only one shoe",
+      "and since then the goat has its own chair",
+      "and that was the last time we let Grandpa choose the way"
+     ]
+    }
+   },
+   "materials": "none; paper for a line if you like",
+   "setup": "say: here is how a story ends: {end}",
+   "ask": "child makes up what happened before, but starts the telling with the end | words that help: it had all begun; an hour before; by then; after that | then you say back what you think happened, in the real order: first, next, last | child says if you have it right",
+   "watch": [
+    {
+     "see": "you can follow it, and the order you say back is right",
+     "means": "may be able to play with order and keep it clear",
+     "next": "try starting in the middle"
+    },
+    {
+     "see": "you say it back wrong",
+     "means": "either of you may have lost a step",
+     "next": "find the word that was missing: before, after, already"
+    },
+    {
+     "see": "tells it from the start anyway",
+     "means": "that is the usual way, and easier",
+     "next": "ask only for the first sentence to be the end"
+    },
+    {
+     "see": "has no idea what to tell",
+     "means": "a blank start is hard",
+     "next": "ask: who was there? what went wrong first?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "then-or-so",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a chapter of a book",
+      "a film or a cartoon",
+      "a day you both remember",
+      "a true story about a person or an event"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "choose {from} | draw a long line on the paper",
+   "ask": "child puts five main events on the line in the order they happened, a few words each | between each two, child writes then or so | so means: the first one made the next one happen | ask: how do you know it was the cause, and not only before it? | last: which event could you leave out? which one not?",
+   "watch": [
+    {
+     "see": "uses then for some and so for others, with reasons",
+     "means": "may see that after does not have to mean because",
+     "next": "ask: what would have happened without the third one?"
+    },
+    {
+     "see": "writes so everywhere",
+     "means": "may feel that a story is one chain",
+     "next": "ask: if this had not happened, would the next one still have happened?"
+    },
+    {
+     "see": "puts in many small things",
+     "means": "hard to leave out what one likes",
+     "next": "ask: if you could keep only three?"
+    },
+    {
+     "see": "puts it in the order it was told",
+     "means": "the story may jump",
+     "next": "ask: when did that really happen?"
+    }
+   ],
+   "safety": "film: an adult chooses it with child"
+  }
+ ],
+ "left_out": {
+  "ordering pictures": "sequencing-events-in-order covers it",
+  "order of the day": "time-sequencing-daily-events covers it"
+ },
+ "sources": [
+  "https://eprints.lancs.ac.uk/73749/1/Blything_et_al_2015.pdf (summary only)",
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4975597/ (summary only)",
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf"
+ ],
+ "lines": {
+  "kite": "a kite story. what happens first, what next, what last?",
+  "kite.why": "a kite must be made before it can fly, and it flies before the string snaps and it is stuck in a tree",
+  "letter": "a letter to an aunt. put the steps in order, from the first to the last",
+  "letter.why": "a letter is written, packed, carried and opened, and only then can an answer come",
+  "birds": "a nest in the hedge. what happens first, what next, what last?",
+  "birds.why": "eggs need a nest, chicks come out of eggs, and birds need feathers before they can fly",
+  "snow": "a snowman. what happens first, what next, what last?",
+  "snow.why": "without snow there are no snowballs, and the snowman must stand before the sun can melt him",
+  "cake": "a birthday cake. put the steps in order, from the first to the last",
+  "cake.why": "batter goes into the pan before it is baked, and icing goes on a cake that has cooled",
+  "early.hens": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.hens.why": "before that takes us back: first the stove, then the hens, then the tea",
+  "early.umbrella": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.umbrella.why": "the laughing was an hour before; the story starts with the wet end",
+  "early.cup": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.cup.why": "had reached looks back: she reached for the cookies, the cup broke, then she swept",
+  "early.race": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.race.why": "the winter of running came before the race",
+  "early.doors": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.doors.why": "the crowd had come at dawn, before the bell, and the bell came before the doors",
+  "early.circus": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.circus.why": "she tells about a year long past; the tea and the telling are today",
+  "early.pie": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.pie.why": "the pie came after the car and before bed",
+  "early.house": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.house.why": "the story goes back step by step; the shop is the furthest back",
+  "early.boots": "the story does not tell it in the order it happened. what happened first of these?",
+  "early.boots.why": "had already tells that the key came before the boots; she has not found the lamp"
+ }
+}

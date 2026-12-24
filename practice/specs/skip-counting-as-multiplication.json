@@ -1,0 +1,431 @@
+{
+ "topic": "skip-counting-as-multiplication",
+ "understand": {
+  "link": "the number of skips × the size of a skip = the last number said",
+  "from-the-middle": "a known fact is a place to start: from 5 × 5 = 25, two more fives make 7 × 5",
+  "both-ways": "3 fives and 5 threes have the same total",
+  "ending": "the last digit can show that an answer is wrong; it cannot prove that it is right"
+ },
+ "can": {
+  "link": {
+   "claim": "recognize",
+   "does": "links a count to its multiplication"
+  },
+  "fives": {
+   "claim": "produce",
+   "does": "types products with 5"
+  },
+  "jump-in": {
+   "claim": "transfer",
+   "does": "starts from a known fact, not from the beginning"
+  },
+  "two-ways": {
+   "claim": "explain",
+   "does": "counts one drawing in two ways and says why the total is the same"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "uses the last digit to test an answer"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "one skip too many or too few",
+   "suggests": "may count the starting number, or lose track of the skips",
+   "next": "put up one finger for each skip"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 5 is 8",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 5 dots in each: is that 8 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one with another skip size, or far too many or too few skips",
+   "suggests": "may not link both numbers of the multiplication with the count yet",
+   "next": "ask: how big is each skip? how many numbers were said?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-and-fact",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "count",
+    "pairs": [
+     {
+      "q": "2, 4, 6, 8, 10, 12",
+      "a": "6 × 2",
+      "near": [
+       "7 × 2"
+      ]
+     },
+     {
+      "q": "2, 4, 6, 8, 10, 12, 14",
+      "a": "7 × 2",
+      "near": [
+       "6 × 2"
+      ]
+     },
+     {
+      "q": "2, 4, 6, 8, 10, 12, 14, 16",
+      "a": "8 × 2",
+      "near": [
+       "9 × 2"
+      ]
+     },
+     {
+      "q": "2, 4, 6, 8, 10, 12, 14, 16, 18",
+      "a": "9 × 2",
+      "near": [
+       "8 × 2"
+      ]
+     },
+     {
+      "q": "5, 10, 15, 20",
+      "a": "4 × 5",
+      "near": [
+       "5 × 5"
+      ]
+     },
+     {
+      "q": "5, 10, 15, 20, 25",
+      "a": "5 × 5",
+      "near": [
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "5, 10, 15, 20, 25, 30",
+      "a": "6 × 5",
+      "near": [
+       "7 × 5"
+      ]
+     },
+     {
+      "q": "5, 10, 15, 20, 25, 30, 35",
+      "a": "7 × 5",
+      "near": [
+       "6 × 5"
+      ]
+     },
+     {
+      "q": "10, 20, 30",
+      "a": "3 × 10",
+      "near": [
+       "4 × 10"
+      ]
+     },
+     {
+      "q": "10, 20, 30, 40",
+      "a": "4 × 10",
+      "near": [
+       "3 × 10"
+      ]
+     },
+     {
+      "q": "10, 20, 30, 40, 50",
+      "a": "5 × 10",
+      "near": [
+       "6 × 10"
+      ]
+     },
+     {
+      "q": "10, 20, 30, 40, 50, 60",
+      "a": "6 × 10",
+      "near": [
+       "5 × 10"
+      ]
+     },
+     {
+      "q": "3, 6, 9, 12, 15, 18",
+      "a": "6 × 3",
+      "near": [
+       "7 × 3"
+      ]
+     },
+     {
+      "q": "3, 6, 9, 12, 15, 18, 21",
+      "a": "7 × 3",
+      "near": [
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "3, 6, 9, 12, 15, 18, 21, 24",
+      "a": "8 × 3",
+      "near": [
+       "9 × 3"
+      ]
+     },
+     {
+      "q": "3, 6, 9, 12, 15, 18, 21, 24, 27",
+      "a": "9 × 3",
+      "near": [
+       "8 × 3"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 8
+  },
+  {
+   "id": "times-five",
+   "can": "fives",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     5,
+     5
+    ],
+    "b": [
+     2,
+     10
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "start-in-the-middle",
+   "can": "jump-in",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "5 × 5 = 25",
+      "w": "7 × 5",
+      "a": 35,
+      "how": "two more fives: 30, 35",
+      "bad": 27,
+      "bm": "adds 2 to the 25, not two fives"
+     },
+     {
+      "f": "10 × 2 = 20",
+      "w": "12 × 2",
+      "a": 24,
+      "how": "two more twos: 22, 24",
+      "bad": 22,
+      "bm": "adds one two, or only the 2 from 12"
+     },
+     {
+      "f": "10 × 5 = 50",
+      "w": "9 × 5",
+      "a": 45,
+      "how": "one five less: 45",
+      "bad": 49,
+      "bm": "takes 1 away, not one five"
+     },
+     {
+      "f": "5 × 10 = 50",
+      "w": "8 × 10",
+      "a": 80,
+      "how": "three more tens: 60, 70, 80",
+      "bad": 53,
+      "bm": "adds 3 to the 50, not three tens"
+     },
+     {
+      "f": "5 × 2 = 10",
+      "w": "8 × 2",
+      "a": 16,
+      "how": "three more twos: 12, 14, 16",
+      "bad": 13,
+      "bm": "adds 3 to the 10, not three twos"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {f} | under it: {w} = ?",
+   "ask": "say: you know the first one; use it to get the second, without counting from the start | ask: how many skips more or fewer is it? | answer: {a} | {how}",
+   "watch": [
+    {
+     "see": "goes on or back by whole skips",
+     "means": "may see each step as one more group",
+     "next": "ask: which other fact could you start from?"
+    },
+    {
+     "see": "says {bad}",
+     "means": "{bm}",
+     "next": "draw the groups: what does one more or one fewer group change?"
+    },
+    {
+     "see": "counts from the beginning",
+     "means": "right | longer",
+     "next": "cover the first part of the count: we are already here"
+    },
+    {
+     "see": "knows it at once",
+     "means": "good",
+     "next": "ask: how would you explain it to someone who forgot it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "count-it-twice",
+   "can": "two-ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 3,
+      "c": 5,
+      "t": 15,
+      "x": "5, 10, 15",
+      "y": "3, 6, 9, 12, 15"
+     },
+     {
+      "r": 2,
+      "c": 7,
+      "t": 14,
+      "x": "7, 14",
+      "y": "2, 4, 6, 8, 10, 12, 14"
+     },
+     {
+      "r": 4,
+      "c": 10,
+      "t": 40,
+      "x": "10, 20, 30, 40",
+      "y": "4, 8, 12, 16, 20, 24, 28, 32, 36, 40"
+     },
+     {
+      "r": 6,
+      "c": 5,
+      "t": 30,
+      "x": "5, 10, 15, 20, 25, 30",
+      "y": "6, 12, 18, 24, 30"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {r} rows with {c} dots in each, neatly under one another",
+   "ask": "say: count the dots by rows, in skips | then: count them again by columns, in skips | ask: how many skips each time? how big was each skip? why is the total the same? | then: which way was easier for you? | answer: by rows {x} | by columns {y} | the same {t} dots both times",
+   "watch": [
+    {
+     "see": "says that they are the same dots, only counted another way",
+     "means": "may see why the order does not change the total",
+     "next": "ask: which count would you choose for 9 rows of 2?"
+    },
+    {
+     "see": "gets two different totals",
+     "means": "a slip in one of the counts",
+     "next": "write the number at the end of each row, then under each column"
+    },
+    {
+     "see": "counts by ones down the columns",
+     "means": "may not have that count ready",
+     "next": "say the number for one column, then add the next one"
+    },
+    {
+     "see": "says that one way must give more",
+     "means": "may go by the size of the skip",
+     "next": "ask: did any dot come or go?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-that-be",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "7 × 5 = 36",
+      "a": "cannot be: a count by 5s ends in 5 or 0; it is 35",
+      "t": "the last digit gives it away"
+     },
+     {
+      "c": "9 × 2 = 17",
+      "a": "cannot be: a count by 2s from 2 has even numbers only; it is 18",
+      "t": "the last digit gives it away"
+     },
+     {
+      "c": "6 × 10 = 66",
+      "a": "cannot be: a count by 10s from 10 ends in 0; it is 60",
+      "t": "the last digit gives it away"
+     },
+     {
+      "c": "8 × 5 = 45",
+      "a": "the last digit would fit, but it is not right: it is 40",
+      "t": "the last digit looks fine here, so you have to count"
+     },
+     {
+      "c": "9 × 5 = 45",
+      "a": "right",
+      "t": "the last digit fits; counting shows that it is right"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {c}",
+   "ask": "ask: can that be right? what can you tell from the last digit, before you work it out? | then: how can you be sure? | answer: {a} | {t}",
+   "watch": [
+    {
+     "see": "looks at the last digit, then counts to be sure",
+     "means": "may know what the pattern can show and what it cannot",
+     "next": "ask: write one that looks right and is not"
+    },
+    {
+     "see": "works it out straight away",
+     "means": "right",
+     "next": "ask: could you see something without working it out?"
+    },
+    {
+     "see": "trusts the last digit alone",
+     "means": "a last digit that fits is not enough",
+     "next": "ask: which other answers end like that?"
+    },
+    {
+     "see": "says yes or no, no reason",
+     "means": "may be a guess",
+     "next": "say the count together and listen to how each number ends"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how many skips when the count starts at 0": "skip-counting-multiplication-readiness",
+  "counting by 3s to 9s": "skip-counting-patterns-3rd",
+  "by 2s, 5s and 10s from any number": "the three fluency pages"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2004%20Annual%20Conference%20Proceedings/RP222004%20Ell%20Irwin%20McNaughton.pdf",
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf"
+ ],
+ "lines": {
+  "count": "Which multiplication goes with this count?",
+  "count.flip": "Which count goes with this multiplication?",
+  "count.why": "count how many numbers were said, that is the number of skips; the first number tells the size of a skip"
+ }
+}

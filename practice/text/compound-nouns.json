@@ -1,0 +1,134 @@
+{
+ "title": "Compound nouns",
+ "intro": "Your child is learning that two words together can name one kind of thing. Mostly the last word tells what it is, and the first tells which kind.",
+ "errors": {
+  "trusts-the-parts": {
+   "means": "The rule works for most names, and this one breaks it.",
+   "next": "Ask, \"What is it really?\" Look it up together."
+  },
+  "doubts-a-true-name": {
+   "means": "Your child may have learned that such names mislead.",
+   "next": "Ask what it really is. A goldfish is a fish, and a raincoat is a coat."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be going by the first word.",
+   "next": "Ask, \"Which word comes last?\" That is what it is."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not know the word yet, or may be guessing.",
+   "next": "Talk about the right one and use it in a sentence."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole name aloud and ask what the thing really is."
+  }
+ },
+ "tasks": {
+  "boat-or-house": {
+   "title": "Which name fits?",
+   "about": "This checks whether your child can use the last word to tell what kind of thing a name is for."
+  },
+  "does-the-name-keep-its-promise": {
+   "title": "Is the name true?",
+   "about": "This checks whether your child knows names whose last word misleads."
+  },
+  "say-it-two-ways": {
+   "title": "Say it two ways",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both: {a} and {b}.",
+   "say": "Say one of the two aloud in a sentence that does not give it away, such as \"Look at the ...\" Ask, \"Which one did I say? Point to it, then draw both.\" The difference: {d}. Then have your child say one while you point.",
+   "watch": [
+    {
+     "see": "Points to the right one and can say why.",
+     "means": "Your child may hear the weight on the first part of a name.",
+     "next": "Find another pair together, such as a hot dog and a dog that is hot."
+    },
+    {
+     "see": "Hears no difference.",
+     "means": "Some people say both nearly the same, and that is no mistake.",
+     "next": "Use the meaning: put very in front. \"A very {b}\" makes sense and \"a very {a}\" does not."
+    },
+    {
+     "see": "Mixes them up when speaking.",
+     "means": "Hearing often comes before saying.",
+     "next": "Tap the table on the strong part."
+    },
+    {
+     "see": "Knows only one of the two things.",
+     "means": "The other thing may be new.",
+     "next": "Look for a picture of it first."
+    }
+   ]
+  },
+  "one-word-or-two": {
+   "title": "One word or two?",
+   "materials": "Paper, a pencil, and a dictionary or a grown-up with a dictionary site.",
+   "setup": "Keep the words hidden. You will say them aloud.",
+   "say": "Say each of these: {list}. Say, \"Write them down as a guess: together, apart or with a hyphen.\" Then look each one up. The usual way: {ans}. Ask, \"Could you have found a rule?\"",
+   "watch": [
+    {
+     "see": "Guesses, checks and mends.",
+     "means": "Your child may see that a dictionary settles it.",
+     "next": "Keep a list of the ones that surprised you both."
+    },
+    {
+     "see": "Writes them all as one word.",
+     "means": "Many short, old ones are written so.",
+     "next": "Look together and ask, \"Which ones are not?\""
+    },
+    {
+     "see": "Finds two spellings.",
+     "means": "That is right: people change how they write such words, and countries differ.",
+     "next": "Pick one and stay with it in one text."
+    },
+    {
+     "see": "Says there must be a rule.",
+     "means": "It is a good wish. There are habits, but no safe rule.",
+     "next": "Ask, \"What do the ones in one word have in common?\""
+    }
+   ]
+  },
+  "name-a-new-thing": {
+   "title": "Name a new thing",
+   "materials": "Paper and a pencil.",
+   "setup": "You will ask for a name for something new.",
+   "say": "Say, \"Nobody has built this yet: {thing}. Make a name for it from two words. Draw it and tell me how it works.\" Then ask, \"What does your last word say it is?\" Ask your child to name a second invention. Guess from the name alone what it does.",
+   "watch": [
+    {
+     "see": "Puts the kind of thing last.",
+     "means": "Your child may feel how such names are built.",
+     "next": "Ask, \"What would it be the other way around?\""
+    },
+    {
+     "see": "Puts it first.",
+     "means": "The name can still please everybody.",
+     "next": "Try both ways aloud and ask which one says what it is."
+    },
+    {
+     "see": "Makes one new word with no parts.",
+     "means": "Names are made that way too.",
+     "next": "Ask for a second name that helps a stranger guess."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "head": "Which name fits? Tap one. Then tap the check mark.",
+  "head.why": "The last word tells what kind of thing it is. The word before it tells which kind.",
+  "trap": "Is it really a kind of what its last word says? Tap one. Then tap the check mark.",
+  "trap.y": "The last word tells what it is, and the first word tells which kind.",
+  "trap.n": "The last word is in the name, but the thing is something else.",
+  "trap.jelly": "A jellyfish has no bones, no gills and no fins. It is not a fish.",
+  "trap.star": "A starfish has arms and tiny tube feet. It is not a fish, so many people call it a sea star.",
+  "trap.sea": "A seahorse is a small fish. It is not a horse.",
+  "trap.hedge": "A hedgehog is a small animal with spines. It is not a hog, which is a pig.",
+  "trap.pine": "A pineapple is a fruit of its own kind. It is not an apple.",
+  "trap.butter": "A butterfly is an insect with four wings. It is not a fly, which has two.",
+  "trap.dragon": "A dragonfly is an insect with four wings. It is not a fly, which has two.",
+  "trap.guinea": "A guinea pig is a rodent, like a mouse. It is not a pig.",
+  "trap.lion": "A sea lion is an animal with flippers, a relative of seals, that lives in and by the sea. It is not a lion.",
+  "trap.hot": "A hot dog is a sausage in a bun. It is not a dog.",
+  "trap.cup": "A buttercup is a wild plant, often with yellow flowers. It is not a cup to drink from.",
+  "trap.board": "A cupboard is a place with a door and shelves to keep things. It is not a board."
+ }
+}

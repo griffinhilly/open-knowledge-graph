@@ -1,0 +1,170 @@
+{
+ "title": "Word problems with graphs and tables",
+ "intro": "Your child is learning that the question tells which numbers are needed, and that many numbers are left over. Some questions take two steps.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "Your child may be taking each line for 1.",
+   "next": "Read the first number above 0 at the side."
+  },
+  "adds-instead": {
+   "means": "Your child may be following the word \"more\", or adding because there are several numbers.",
+   "next": "Ask, \"How many would the smaller one need to catch up?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may be stopping after the first number.",
+   "next": "Ask, \"And the other bar?\""
+  },
+  "leaves-a-bar-out": {
+   "means": "Your child may be losing track.",
+   "next": "Tick each bar as you add it."
+  },
+  "follows-the-word": {
+   "means": "Your child may be using a rule about words.",
+   "next": "Act the story out with 5 and 2. Ask, \"At the end, are there more or fewer?\""
+  },
+  "chooses-another-way": {
+   "means": "This may be a guess, or your child may be going by the size of the numbers.",
+   "next": "Tell the story again without numbers. Ask, \"What happens?\""
+  },
+  "stops-after-one-step": {
+   "means": "Your child may forget the question after the first sum.",
+   "next": "Read the question again. Ask, \"Is that what was asked?\""
+  },
+  "adds-everything": {
+   "means": "Your child may think that all numbers must be used.",
+   "next": "Cross out the rows that the question does not name."
+  },
+  "uses-the-wrong-row": {
+   "means": "Your child may be losing track of the names.",
+   "next": "Underline the names in the question, then the same names in the table."
+  },
+  "counts-the-rows": {
+   "means": "Your child may be mixing up rows with days.",
+   "next": "Ask, \"How many days does the first row stand for?\""
+  },
+  "forgets-the-change": {
+   "means": "Your child may be passing over the second sentence.",
+   "next": "Write the new numbers down first."
+  },
+  "takes-away-instead": {
+   "means": "Your child may have learned that \"more\" means take away.",
+   "next": "Ask, \"Are there more plums or more apples?\""
+  },
+  "gives-the-difference": {
+   "means": "Your child may be reading \"times\" as \"more\".",
+   "next": "Lay the small amount beside the large one again and again. Ask, \"How often?\""
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be losing track while adding.",
+   "next": "Tick each row as it is added."
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may lose track of which bar is asked for.",
+   "next": "Have your child put a finger on the name first, then go from there to the end of the bar."
+  }
+ },
+ "tasks": {
+  "bars-worth-two-or-five": {
+   "title": "Bars worth 2 or 5",
+   "about": "This checks whether your child can read bars with lines worth 2 or 5, then compare or add."
+  },
+  "which-sum-fits": {
+   "title": "Which sum fits?",
+   "about": "This checks whether your child can pick the sum that fits a story, also when a word points the other way."
+  },
+  "one-step-or-two": {
+   "title": "One step or two",
+   "about": "This checks whether your child can answer questions about a table that need one or two steps."
+  },
+  "here-is-the-answer": {
+   "title": "Here is the answer",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down: {d}. Tell your child that the answer is {n}.",
+   "say": "Ask, \"What could the question be? Use the numbers on the paper.\" Then ask, \"Can you find a second question with the same answer, or one with two steps?\" One that works: {q} Others may work too. Work them out together.",
+   "watch": [
+    {
+     "see": "Makes a question that fits, and shows the sum.",
+     "means": "Your child may see how question, numbers and sum belong together.",
+     "next": "Have your child give you an answer while you look for the question."
+    },
+    {
+     "see": "Gives only a sum, such as one minus the other.",
+     "means": "Your child has found the arithmetic, but not yet the story.",
+     "next": "Ask, \"What would somebody want to know, to do that sum?\""
+    },
+    {
+     "see": "Tries numbers at random.",
+     "means": "That is a fair start.",
+     "next": "Ask, \"Is {n} larger than the largest number here?\" If it is, something was added. If not, something may have been taken away."
+    },
+    {
+     "see": "Makes a question with another answer.",
+     "means": "It is a good question for later.",
+     "next": "Work it out. Then ask, \"What would you change to get {n}?\""
+    }
+   ]
+  },
+  "get-it-ready-for-everyone": {
+   "title": "Get it ready for everyone",
+   "materials": "Paper and a pencil.",
+   "setup": "Pretend that people voted, and each one gets what they voted for. Write down the votes: {d}.",
+   "say": "Ask, \"{q}\" Then ask, \"Which numbers did you need?\" Answer: {a}. Then ask, \"What changes if two more people come and both choose {z}?\" Answer: {c}.",
+   "watch": [
+    {
+     "see": "Works out each kind by itself, then puts them together.",
+     "means": "Your child may see that the kinds cannot be mixed here.",
+     "next": "Ask, \"How much is left over of each?\""
+    },
+    {
+     "see": "Adds all the votes first, then divides.",
+     "means": "Your child may be missing that the kinds are kept apart.",
+     "next": "Ask, \"Can a group that wants one thing use what is left of the other?\""
+    },
+    {
+     "see": "Rounds down.",
+     "means": "Your child may be forgetting the last few people.",
+     "next": "Ask, \"Who gets nothing then?\""
+    },
+    {
+     "see": "Draws it.",
+     "means": "That is right.",
+     "next": "Ask, \"Which part of your drawing shows the part that is not full?\""
+    }
+   ],
+   "values": {
+    "chess 10, card game 14 | chess needs 2 players for each board, a card game needs 4 for each pack": "chess 10, card game 14. Chess needs 2 players for each board, and a card game needs 4 for each pack",
+    "tomato soup 11, pea soup 6 | one pot is enough for 4 people": "tomato soup 11, pea soup 6. One pot is enough for 4 people",
+    "red paper 9, blue paper 16 | one pack holds 5 sheets, each person needs one sheet": "red paper 9, blue paper 16. One pack holds 5 sheets, and each person needs one sheet",
+    "how many boards and how many packs do we need?": "How many boards and how many packs do we need?",
+    "how many pots of each soup?": "How many pots of each soup?",
+    "how many packs of each color?": "How many packs of each color?"
+   }
+  }
+ },
+ "lines": {
+  "two-steps.loaves": "How many more on Monday and Tuesday together than on Wednesday? Tap one. Then tap the check mark.",
+  "two-steps.loaves.why": "12 + 8 = 20, then 20 − 15 = 5. You do not need Thursday.",
+  "two-steps.books": "How many more must Ben read to have as many as Ana? Tap one. Then tap the check mark.",
+  "two-steps.books.why": "14 − 9 = 5. The word more in the question does not mean add.",
+  "two-steps.not-soccer": "How many people did not choose soccer? Tap one. Then tap the check mark.",
+  "two-steps.not-soccer.why": "7 + 12 + 9 = 28. You can also take 18 away from all 46.",
+  "two-steps.two-pairs": "How many more chose soccer or tennis than chess or swimming? Tap one. Then tap the check mark.",
+  "two-steps.two-pairs.why": "18 + 7 = 25 and 12 + 9 = 21. Then 25 − 21 = 4.",
+  "two-steps.trees": "How many more were planted in April than in March? Tap one. Then tap the check mark.",
+  "two-steps.trees.why": "45 − 30 = 15. You do not need May.",
+  "two-steps.days": "How many days does the table cover? Tap one. Then tap the check mark.",
+  "two-steps.days.why": "11 + 13 + 6 = 30.",
+  "two-steps.ten-more": "How many more votes has red now? Tap one. Then tap the check mark.",
+  "two-steps.ten-more.why": "Green has 4 + 10 = 14 now, and 16 − 14 = 2.",
+  "two-steps.goal": "How many pages are left? Tap one. Then tap the check mark.",
+  "two-steps.goal.why": "20 + 35 + 15 = 70, and 100 − 70 = 30.",
+  "two-steps.plums": "How many plums are there? Tap one. Then tap the check mark.",
+  "two-steps.plums.why": "There are 4 more plums than the 9 apples, so 9 + 4 = 13. Here more does mean add.",
+  "two-steps.balls": "How many times as many balls as kites are there? Tap one. Then tap the check mark.",
+  "two-steps.balls.why": "3 × 7 = 21. How many times is not how many more.",
+  "two-steps.goals": "What is the difference between the most and the fewest? Tap one. Then tap the check mark.",
+  "two-steps.goals.why": "17 − 9 = 8.",
+  "two-steps.halves": "How many ride bicycles now? Tap one. Then tap the check mark.",
+  "two-steps.halves.why": "Half of 12 is 6, and 8 + 6 = 14."
+ }
+}

@@ -1,0 +1,388 @@
+{
+ "topic": "making-predictions",
+ "understand": {
+  "what": "a prediction says what may happen next, and which clues make you think so",
+  "clues": "clues: what people in the story want, fear and usually do; what has just happened; how such stories often go",
+  "change": "when new clues come, keep it, change it or drop it; that is reading well, not failing",
+  "wrong": "a prediction that turns out wrong can be a good one, if the clues pointed there; writers like to surprise",
+  "word": "predicting what happens is not the same as guessing a printed word; for a word, read its letters",
+  "use": "it gives you a reason to read on and a way to notice that you missed something"
+ },
+ "can": {
+  "fit": {
+   "claim": "recognize",
+   "does": "picks the prediction that has clues, and knows what to do with it when new clues come"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "predicts from clues and changes the prediction when new clues come"
+  },
+  "best": {
+   "claim": "explain",
+   "does": "says which of two predictions has better clues"
+  },
+  "book": {
+   "claim": "transfer",
+   "does": "predicts in a real book and checks back"
+  }
+ },
+ "errors": {
+  "could-happen-is-enough": {
+   "looks": "picks something that could happen though nothing points there",
+   "suggests": "may think anything possible is a good prediction",
+   "next": "ask: which words made you think so?"
+  },
+  "not-checked-against-the-text": {
+   "looks": "picks or keeps a prediction the text speaks against",
+   "suggests": "may be holding on to an idea and not checking it",
+   "next": "read the text once more and look for a word that says no"
+  },
+  "wrong-is-failing": {
+   "looks": "calls a prediction bad, or wants to stop predicting, because it did not come true",
+   "suggests": "may think predicting is about being right",
+   "next": "ask: what clues did the reader have at that moment?"
+  },
+  "drops-a-good-one": {
+   "looks": "gives up a prediction that new clues support",
+   "suggests": "may think a prediction must always be changed",
+   "next": "ask: do the new words speak for it or against it?"
+  },
+  "picks-a-detail": {
+   "looks": "picks a detail that points nowhere as the clue",
+   "suggests": "may choose what is easy to remember",
+   "next": "ask: how does that make it more likely?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-may-come-next",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "next",
+    "silent": true,
+    "items": [
+     {
+      "id": "lake",
+      "a": "swim in the lake",
+      "no": {
+       "find a gold coin": "could-happen-is-enough",
+       "skate on the ice": "not-checked-against-the-text"
+      },
+      "show": "The sun is hot. Ivy packs goggles and a towel. Her bus stops at the lake."
+     },
+     {
+      "id": "milk",
+      "a": "it will boil over",
+      "no": {
+       "Dad will drop the phone": "could-happen-is-enough",
+       "it will freeze": "not-checked-against-the-text"
+      },
+      "show": "The milk in the pan foams up and up. It has reached the rim. Dad is on the phone and has his back to it."
+     },
+     {
+      "id": "fox",
+      "a": "the dog will bark",
+      "no": {
+       "a hen will lay an egg": "could-happen-is-enough",
+       "the dog will not notice": "not-checked-against-the-text"
+      },
+      "show": "The fox creeps closer. No hen looks up. But the old dog by the gate has lifted his head and is staring at the fox."
+     },
+     {
+      "id": "secret",
+      "a": "keep her promise",
+      "no": {
+       "tell Max everything": "not-checked-against-the-text",
+       "go and phone her aunt": "could-happen-is-enough"
+      },
+      "show": "Kim has never broken a promise. Today she promised Jo not to tell what the birthday gift is. Now Max asks, \"What is it?\""
+     },
+     {
+      "id": "bridge",
+      "a": "they take another road",
+      "no": {
+       "they drive over the bridge": "not-checked-against-the-text",
+       "they meet a famous singer": "could-happen-is-enough"
+      },
+      "show": "A sign says that the bridge is closed. Dad reads it aloud and sighs. He turns the car around."
+     },
+     {
+      "id": "cat",
+      "a": "wait a long time",
+      "no": {
+       "catch a big fish": "could-happen-is-enough",
+       "stay away from the door": "not-checked-against-the-text"
+      },
+      "show": "Each night the cat waits at the door until Nour comes home. Tonight the train is two hours late."
+     },
+     {
+      "id": "nothing",
+      "a": "almost nothing yet",
+      "no": {
+       "her uncle will phone her": "could-happen-is-enough",
+       "the book will be sad": "could-happen-is-enough"
+      },
+      "show": "Ana opens a book. Her uncle Paul is at work. It is Tuesday."
+     },
+     {
+      "id": "drop",
+      "a": "drop it",
+      "no": {
+       "keep it to the end": "not-checked-against-the-text",
+       "stop predicting": "wrong-is-failing"
+      },
+      "show": "Mia read the start of a story and thought: the dog ate the cake. On the next page she reads that the dog was at the vet all day."
+     },
+     {
+      "id": "keep",
+      "a": "keep it",
+      "no": {
+       "drop it": "drops-a-good-one",
+       "change it to sunshine": "not-checked-against-the-text"
+      },
+      "show": "Raj thought: it will rain at the picnic. Now he reads: black clouds rolled in, and Grandma began to pack up the bread."
+     },
+     {
+      "id": "storm",
+      "a": "yes, it had clues",
+      "no": {
+       "no, it was wrong": "wrong-is-failing",
+       "yes, any guess is good": "could-happen-is-enough"
+      },
+      "show": "The sky was black and thunder rolled. Lu thought it would pour. In the story the clouds passed and the sun came out."
+     },
+     {
+      "id": "leash",
+      "a": "he took the leash",
+      "no": {
+       "the coat was blue": "picks-a-detail",
+       "the leash hung on a hook": "picks-a-detail"
+      },
+      "show": "Ben put on his coat. It was blue. He took the leash from its hook, and the dog ran to the door."
+     },
+     {
+      "id": "shop",
+      "a": "she looked for her keys",
+      "no": {
+       "a clock ticked in the shop": "picks-a-detail",
+       "the shop was quiet": "picks-a-detail"
+      },
+      "show": "The shop was quiet, and a clock ticked. Mrs. Bell turned the sign to CLOSED and looked for her keys."
+     }
+    ]
+   }
+  },
+  {
+   "id": "stop-twice",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p1": "Teo wanted to win the cake contest. The night before, he heard a noise in the kitchen.",
+      "p2": "The cake was still there, but there were crumbs on the floor, and the dog did not come when he called.",
+      "p3": "Teo found the dog under the table, asleep, with a treat from its own bowl. The cake was whole, but the bowl of cream beside it was empty. \"Good dog,\" said Teo. Then he saw his little sister's face. It was covered in cream.",
+      "turn": "the crumbs point to the dog; the end shows somebody else"
+     },
+     {
+      "p1": "Captain Vos had crossed the bay a hundred times. \"I do not need a map,\" she said.",
+      "p2": "Fog came down. For an hour they saw nothing. The cook quietly took a small compass out of his apron.",
+      "p3": "\"North,\" he said. The captain looked at him for a long time. Then she gave him the wheel, and she never sailed without a map again.",
+      "turn": "the start sounds as if she will get lost or be proved right; the compass is a new clue"
+     },
+     {
+      "p1": "The boys had built a trap for the thing that stole their apples: a box, a stick and a string.",
+      "p2": "In the morning the box was down. Something inside was humming a song.",
+      "p3": "They lifted the box. There sat Grandpa's old radio, and beside it a note: \"Nice trap. The apples were very good. Love, Grandpa.\"",
+      "turn": "at first an animal fits best; an animal does not hum a song"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you read aloud in three parts, or write them out for child, one on each sheet | 1: {p1} | 2: {p2} | 3: {p3}",
+   "ask": "after part 1: what may happen next? which words make you think so? | after part 2: do you keep your idea, change it or drop it? why? | after part 3: which clue mattered? was there a clue you missed? | about this one: {turn} | say: a wrong prediction with good clues is a good prediction",
+   "watch": [
+    {
+     "see": "names a clue, and changes the idea when a new one comes",
+     "means": "may be checking own ideas against the text",
+     "next": "stop at two places in a real book"
+    },
+    {
+     "see": "has an idea without a clue",
+     "means": "may be thinking of what would be fun",
+     "next": "say: that could be a story too. what in this one points there?"
+    },
+    {
+     "see": "keeps the first idea though the text speaks against it",
+     "means": "it is hard to let go of an idea",
+     "next": "read the new part again: what does it tell us about your idea?"
+    },
+    {
+     "see": "is upset at being wrong, or says: I knew it",
+     "means": "may think it is a test",
+     "next": "tell what you predicted wrongly; laugh about the trick the writer played"
+    },
+    {
+     "see": "says: I do not know",
+     "means": "there may be too little to go on yet; a fair answer after part 1",
+     "next": "ask: what would you not expect?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-guesses",
+   "can": "best",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Lin has practiced the drum every day for a month. Tonight the drummer of the school band is ill.",
+      "g1": "Lin will be asked to play",
+      "g2": "Lin will buy a horse",
+      "best": "the first: practice and a missing drummer point there; nothing points to a horse"
+     },
+     {
+      "text": "Old Rosa says the river always rises after three days of rain. It has rained since Sunday. Today is Wednesday.",
+      "g1": "the river will stay low",
+      "g2": "the river will rise",
+      "best": "the second: Rosa has seen it often, and three days have passed"
+     },
+     {
+      "text": "Jun hates being late. He has set two alarms. In the night the power goes out.",
+      "g1": "Jun may oversleep",
+      "g2": "Jun will be early as always",
+      "best": "both have a clue: his habit, and the power; alarms on a phone would still ring, so ask what kind he has"
+     },
+     {
+      "text": "The sign says: Wet paint. Dana is reading her book as she walks to the bench.",
+      "g1": "Dana will get paint on her coat",
+      "g2": "Dana will read the sign and stand",
+      "best": "both could be; that she is reading as she walks points a little more to the first"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read or tell: {text}",
+   "ask": "say: one reader thinks: {g1}. another thinks: {g2} | ask: who has the better clues? what are they? | one view: {best} | ask: what could the next sentence say that would change your mind?",
+   "watch": [
+    {
+     "see": "weighs the clues for both",
+     "means": "may see that some predictions have better reasons",
+     "next": "child writes a start with two good predictions"
+    },
+    {
+     "see": "chooses the one that would be more fun",
+     "means": "that is a wish, and a good way to make a story",
+     "next": "ask: and which one do the words point to?"
+    },
+    {
+     "see": "picks one without a reason",
+     "means": "may have a feeling and no words for it yet",
+     "next": "ask: which words gave you the feeling?"
+    },
+    {
+     "see": "says: it depends",
+     "means": "often the best answer",
+     "next": "ask: on what?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "check-back",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "text": [
+      "a new chapter of a book",
+      "a short film or one part of a series, stopped twice",
+      "a comic that is new to both of you",
+      "a page about how something works or how an animal lives"
+     ]
+    }
+   },
+   "materials": "{text} | paper and pencil",
+   "setup": "look at the title and the start together | if it is a page about real things, predict what it will tell",
+   "ask": "child writes two predictions, each with because | go on for some pages or minutes, then mark each one: it happened, it did not, it may still happen | write one new prediction | at the end ask: which clue did the writer give you early? which surprise was fair? how can you check? | go back and find the clue",
+   "watch": [
+    {
+     "see": "goes back and finds the clue",
+     "means": "may see how writers prepare what happens",
+     "next": "ask: where would you have put a clue?"
+    },
+    {
+     "see": "writes only what is sure to happen",
+     "means": "safe, and gives little to look for",
+     "next": "ask for one that is a bit braver, with a reason"
+    },
+    {
+     "see": "forgets the paper because it is exciting",
+     "means": "the story has won; good",
+     "next": "talk about it afterwards"
+    },
+    {
+     "see": "predicts from the picture on the front",
+     "means": "a picture is a clue too, though it can mislead",
+     "next": "look for one more clue in the words"
+    }
+   ],
+   "safety": "film: an adult chooses it with child"
+  }
+ ],
+ "left_out": {
+  "scoring right and wrong predictions": "the reason counts, not the hit",
+  "guessing a printed word": "decoding-words covers it",
+  "guessing the next page with small children": "being-read-to covers it"
+ },
+ "sources": [
+  "https://ies.ed.gov/sites/default/files/rel-west/document/2025/01/Improving%20Reading%20Comprehension%20in%20Kindergarten%20Through%203rd%20Grade.pdf"
+ ],
+ "lines": {
+  "next.lake": "what will Ivy most likely do?",
+  "next.lake.why": "goggles, a towel and a lake point to a swim; a hot day speaks against ice",
+  "next.milk": "what will most likely happen next?",
+  "next.milk.why": "the foam is at the rim and nobody is watching",
+  "next.fox": "what will most likely happen next?",
+  "next.fox.why": "the writer shows you that the dog has seen the fox",
+  "next.secret": "what will Kim most likely do?",
+  "next.secret.why": "what a person always does is a clue to what the person will do",
+  "next.bridge": "what will most likely happen next?",
+  "next.bridge.why": "the bridge is closed and the car has turned",
+  "next.cat": "what will the cat most likely do?",
+  "next.cat.why": "the cat always waits until Nour comes, and tonight Nour comes late",
+  "next.nothing": "what does the text tell you about what comes next?",
+  "next.nothing.why": "many things could happen, but no word points to one of them; read on",
+  "next.drop": "what should Mia do with her prediction?",
+  "next.drop.why": "the dog was not there; a new clue is a good reason to look for another idea",
+  "next.keep": "what should Raj do with his prediction?",
+  "next.keep.why": "the clouds and the packing both speak for rain",
+  "next.storm": "was it a good prediction?",
+  "next.storm.why": "the clues pointed to rain; the writer chose a surprise",
+  "next.leash": "which clue tells you best that Ben will walk the dog?",
+  "next.leash.why": "he takes the leash when he is about to walk the dog; the color and the hook would be the same on any day",
+  "next.shop": "which clue tells you best that Mrs. Bell will leave soon?",
+  "next.shop.why": "people look for their keys when they are about to lock up and go"
+ }
+}

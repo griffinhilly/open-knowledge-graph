@@ -1,0 +1,348 @@
+{
+ "topic": "ordering-numbers-to-20-kindergarten",
+ "understand": {
+  "count": "numbers have a fixed order: the order in which we count",
+  "later": "a number we reach later in the count is more",
+  "neighbors": "every number has one just before it and one just after it, one less and one more",
+  "look": "how big or how wide the written number looks does not matter"
+ },
+ "can": {
+  "mend": {
+   "claim": "explain",
+   "does": "finds two numbers that changed places in a counting row, and puts them right"
+  },
+  "next": {
+   "claim": "produce",
+   "does": "puts the numbers just before and just after beside a number"
+  },
+  "bet": {
+   "claim": "transfer",
+   "does": "lays three numbers that are not neighbors in the order the count will reach them"
+  },
+  "squeeze": {
+   "claim": "transfer",
+   "does": "uses earlier and later to close in on a hidden number"
+  },
+  "row": {
+   "claim": "recognize",
+   "does": "finds the number missing from a written row that goes past ten"
+  }
+ },
+ "errors": {
+  "skips-the-gap": {
+   "looks": "picks the number that would come after the end of the row",
+   "suggests": "may be going on from the end, and not looking at the gap",
+   "next": "read the row aloud together, clap once for the gap"
+  },
+  "repeats-a-neighbor": {
+   "looks": "picks a number that is already in the row, beside the gap",
+   "suggests": "may be reading the row and not yet saying what is missing",
+   "next": "put a finger on the number before the gap and say what comes then"
+  },
+  "far-off": {
+   "looks": "picks the number that would stand before the start of the row",
+   "suggests": "may be guessing, or going the wrong way along the row",
+   "next": "a shorter row on paper, three numbers and one gap"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-changed-places",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shown": "3, 5, 4, 6, 7",
+      "pair": "4 and 5",
+      "right": "3, 4, 5, 6, 7"
+     },
+     {
+      "shown": "6, 7, 9, 8, 10",
+      "pair": "8 and 9",
+      "right": "6, 7, 8, 9, 10"
+     },
+     {
+      "shown": "9, 11, 10, 12, 13",
+      "pair": "10 and 11",
+      "right": "9, 10, 11, 12, 13"
+     },
+     {
+      "shown": "11, 12, 13, 15, 14",
+      "pair": "14 and 15",
+      "right": "11, 12, 13, 14, 15"
+     },
+     {
+      "shown": "17, 16, 18, 19, 20",
+      "pair": "16 and 17",
+      "right": "16, 17, 18, 19, 20"
+     }
+    ]
+   },
+   "materials": "five number cards, a line under each number to show which way up: {shown}",
+   "setup": "before child looks, lay them in just this order, from child's left to right: {shown}",
+   "ask": "say: Toy laid these the way we count, but two of them changed places | ask: which two? can you put them right? | then: how can we check the whole row? | answer: {pair} changed places; right: {right}",
+   "watch": [
+    {
+     "see": "finds the two, changes them back, reads the row to check",
+     "means": "may know the order of the count",
+     "next": "child mixes up two for you to find"
+    },
+    {
+     "see": "says every number from one up to find the place",
+     "means": "a sure way",
+     "next": "ask: could we start at the smallest card instead?"
+    },
+    {
+     "see": "reads the row just as it lies and is content",
+     "means": "may be reading the cards, not listening to the count",
+     "next": "say the count aloud together, touch a card for each word"
+    },
+    {
+     "see": "takes the whole row apart and lays it again",
+     "means": "a longer way that works too",
+     "next": "say: yes, now it is right; which two had moved?"
+    },
+    {
+     "see": "does not know the name of one of the numbers",
+     "means": "reading it is a skill of its own",
+     "next": "say its name, then go on"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "next-door-numbers",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "7",
+      "cards": "5, 6, 8 and 9",
+      "l": "6",
+      "r": "8",
+      "over": "5 and 9"
+     },
+     {
+      "n": "10",
+      "cards": "8, 9, 11 and 12",
+      "l": "9",
+      "r": "11",
+      "over": "8 and 12"
+     },
+     {
+      "n": "12",
+      "cards": "10, 11, 13 and 14",
+      "l": "11",
+      "r": "13",
+      "over": "10 and 14"
+     },
+     {
+      "n": "15",
+      "cards": "13, 14, 16 and 17",
+      "l": "14",
+      "r": "16",
+      "over": "13 and 17"
+     },
+     {
+      "n": "19",
+      "cards": "16, 17, 18 and 20",
+      "l": "18",
+      "r": "20",
+      "over": "16 and 17"
+     }
+    ]
+   },
+   "materials": "five number cards, a line under each number to show which way up: {n}, and also {cards}",
+   "setup": "sit on the same side as child | {n} in the middle | the others below, mixed",
+   "ask": "say: this is the house of {n}; when we count, the numbers go this way (sweep your hand from left to right) | ask: who lives just before {n}? who lives just after? put them next door | then: which of the three is the most? how do you know? | answer: {l} before, {r} after; {r} is the most; left over: {over}",
+   "watch": [
+    {
+     "see": "puts {l} and {r} in their places without counting from one",
+     "means": "may know the neighbors of a number",
+     "next": "ask: where would the two left over live?"
+    },
+    {
+     "see": "puts {r} before and {l} after",
+     "means": "may be mixing up the words before and after",
+     "next": "say the count slowly up to {n} and stop: which word came just before?"
+    },
+    {
+     "see": "puts a card there that comes earlier or later, but not next door",
+     "means": "may know the direction, not yet the step of one",
+     "next": "count from the smaller of the two, that card or {n}, up to the other: do we meet anyone on the way?"
+    },
+    {
+     "see": "counts from one each time",
+     "means": "a sure way",
+     "next": "start the count for your child two numbers before {n}"
+    },
+    {
+     "see": "finds the neighbors, is not sure which is the most",
+     "means": "the order may be there, its meaning not yet",
+     "next": "ask: which one do we reach last when we count?"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "bet-before-the-count",
+   "can": "bet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "5, 12 and 3",
+      "ord": "3, 5, 12",
+      "last": "12",
+      "swap": "puts 12 before 3 or 5"
+     },
+     {
+      "mix": "9, 14 and 6",
+      "ord": "6, 9, 14",
+      "last": "14",
+      "swap": "puts 14 before 6 or 9"
+     },
+     {
+      "mix": "11, 8 and 2",
+      "ord": "2, 8, 11",
+      "last": "11",
+      "swap": "puts 11 before 2 or 8"
+     },
+     {
+      "mix": "10, 7 and 17",
+      "ord": "7, 10, 17",
+      "last": "17",
+      "swap": "puts 10 or 17 before 7"
+     },
+     {
+      "mix": "4, 20 and 13",
+      "ord": "4, 13, 20",
+      "last": "20",
+      "swap": "puts 13 or 20 before 4"
+     }
+    ]
+   },
+   "materials": "three number cards, a line under each number to show which way up: {mix}",
+   "setup": "cards mixed in front of child | nobody counts aloud yet",
+   "ask": "say: soon I will count from one; which of your cards will I call first, next and last? lay them in that order | when child is ready, count slowly from one to {last}; child lifts each card when its number is called | ask: did your order hold? which of the three is the most? how do you know? | answer: {ord}; the last one called, {last}, is the most",
+   "watch": [
+    {
+     "see": "lays them right before the count, says why",
+     "means": "may carry the order of the count in mind",
+     "next": "add a fourth card of your choice"
+    },
+    {
+     "see": "{swap}",
+     "means": "may go by the first digit",
+     "next": "count from one together and stop at the first of these two: which did we say first?"
+    },
+    {
+     "see": "lays the first card, then is stuck",
+     "means": "two are easier to judge than three",
+     "next": "take one card away; which of these two is called first?"
+    },
+    {
+     "see": "whispers the count first, then lays them",
+     "means": "a good way to find out",
+     "next": "ask: which card was hard to place?"
+    },
+    {
+     "see": "changes the cards during the count",
+     "means": "notices that something does not fit",
+     "next": "say: good eyes; then try a new set"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "earlier-or-later",
+   "can": "squeeze",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "4",
+      "6",
+      "11",
+      "14",
+      "17"
+     ]
+    }
+   },
+   "materials": "a long strip of paper with the numbers 1 to 20 written in a row, at least as far apart as a block is wide | two large blocks | a folded paper with {n} inside, a line under it to show which way up",
+   "setup": "strip in front of child, 1 at child's left | one block before the 1, one after the 20 | you keep the folded paper",
+   "ask": "say: my number is hiding between the two blocks; guess one | you answer only: mine comes earlier, mine comes later, or that is it | child moves the block: at later, the left block onto the guess; at earlier, the right block onto the guess | ask: where can it still be? | go on until it is found | right: every new guess lies between the blocks | answer: {n}",
+   "watch": [
+    {
+     "see": "keeps each new guess between the blocks",
+     "means": "may use earlier and later to leave numbers out",
+     "next": "no strip next time, only words"
+    },
+    {
+     "see": "guesses a number outside the blocks",
+     "means": "may be playing favorite numbers, or not using the clue",
+     "next": "slide a finger between the blocks: it is somewhere in here"
+    },
+    {
+     "see": "moves the wrong block",
+     "means": "may be mixing up earlier and later",
+     "next": "say the count from the guess: later is this way"
+    },
+    {
+     "see": "guesses one number after the other along the row",
+     "means": "gets there in the end",
+     "next": "ask: is there a guess that leaves fewer places to hide?"
+    },
+    {
+     "see": "finds it at the first guess",
+     "means": "lucky",
+     "next": "let your child hide a number, you guess"
+    }
+   ],
+   "safety": "blocks too big to swallow | paper: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "gap-past-ten",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "gapNumber",
+   "params": {
+    "step": 1,
+    "min": 7,
+    "max": 16
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "loose numbers laid out by finding the smallest again and again": "ordering-numbers-to-20",
+  "greatest first": "ordering-numbers-to-20",
+  "a gap in a row from 10 to 20, or from 1 to 10": "counting-to-20 and number-recognition-1-10",
+  "hops and even spaces on a line": "number-line-0-to-20",
+  "more and less as words between two numbers": "comparing-and-ordering-numbers-to-20"
+ }
+}

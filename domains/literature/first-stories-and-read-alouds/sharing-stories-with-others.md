@@ -30,12 +30,23 @@ status: draft
 Stories are meant to be shared. You can share a story by telling someone about a book you love, retelling a story in your own words, or showing someone your favorite pictures. When you share stories, you connect with other people and help them discover something they might enjoy too. Sharing stories is how stories stay alive.
 
 ## How It's Best Learned
-Tell a friend or family member about a book you really liked. Show them the pictures and explain why you liked it. Bring a favorite book to share at school or with a playmate. Listen when others share their favorites with you and try their suggestions.
+1. Start with one person your child knows well, or a soft toy, and ask whether both want to now.
+2. With a book in hand, your child shows the pictures and says a little. No reading is needed.
+3. Help your child notice the listener. Can they see the page from there? Sit side by side, or turn the book around.
+4. Tell one together: you tell, and your child does a sound or a line that comes again.
+5. Then your child tells one part of a story they like. A part is enough.
+6. When you are lost, ask one real question, such as "Who is that?" It shows that a listener needs to know things.
+7. Take turns. Your child also asks someone for a story and listens to the end. A grandparent on the phone is fine.
+8. A drawing tucked inside a book your family owns can tell the next reader about a good bit. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+If your child is stuck or shy, use toys as listeners, or tell it yourself and let your child add one word. Do not coax. Not today is a fine answer.
 
 ## Common Misconceptions
-- Thinking you need to remember every detail to share a story; sharing the parts you liked most is enough.
-- Believing other people will not be interested in your favorite stories; people love hearing about what excites someone else.
-- Assuming sharing means giving away your book; sharing a story means telling someone about it so they can enjoy it too.
+- Holds the book so that only they can see. Sit where the listener sits and look together.
+- Says he or that one when the listener cannot know who. Ask, "Who is that?"
+- Thinks the whole story has to be told. Ask for one good bit.
+- Thinks sharing means giving the book away. Say that you are telling about it, and the book stays yours.
+- Is hurt when somebody does not want to listen. Say that people can be busy or like other stories. Ask someone else, or try later.
 
 ## Questions
 
@@ -60,12 +71,12 @@ Tell a friend or family member about a book you really liked. Show them the pict
   type: multiple-choice
   options: ["Because you have to follow the rules", "Because it helps people discover stories they might enjoy and creates connection", "Because no one cares about stories", "Stories should be kept secret"]
   answer: 1
-  explanation: "Sharing stories helps others find new favorites, and it creates special connections between people who love stories!"
+  explanation: "Someone may find a new favorite, and two people who know the same story have something to talk and laugh about."
 
-- question: "People will not be interested in hearing about your favorite stories."
+- question: "If one person does not want to hear your story now, nobody will ever want to hear it."
   type: true-false
   answer: false
-  explanation: "People LOVE hearing about what excites someone else! Your excitement about a story is contagious and wonderful."
+  explanation: "That person may be busy, tired or fond of other stories. Ask another time, or ask somebody else."
 ```
 
 ## Explainer
@@ -76,6 +87,6 @@ Tell a friend or family member about a book you really liked. Show them the pict
 
 Here is something wonderful: you do **not** need to remember every single detail to share a story. You just share the parts that **matter most** to you! Maybe you loved the way the character was brave, or you loved the **humor**, or you loved the beautiful **pictures**. Share **that**. Tell someone else what made **you** happy about the story. Your **enthusiasm** is what makes sharing special.
 
-And do you know what is amazing? When you tell someone about a story you love, most people want to hear about it! They like learning what excites you. They like discovering new stories through your recommendations. Your **passion** is **contagious**. When you love something, other people can feel that love, and they want to experience it too.
+When you want to tell someone about a story, first ask, "Do you want to hear about it?" They may say yes, or not now. While you tell it, look at your listener. Can they see the picture? Do they know who you mean? They may like the story as much as you do, or like something else. Both are fine. Then it is your turn to listen: ask them what story they like.
 
 **Sharing stories** is how stories stay **alive** and important. Stories travel from person to person, from friend to friend, from family to family. Every time you share a story, you are part of a long **tradition** of human beings sharing tales and connecting with each other. That is beautiful and important work!

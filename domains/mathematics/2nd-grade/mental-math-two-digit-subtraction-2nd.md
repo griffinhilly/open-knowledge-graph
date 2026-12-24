@@ -25,7 +25,14 @@ status: validated
 Mental math strategies for subtraction include counting on, counting back, using tens, and relating subtraction to addition. For example, 45 - 18 can be solved by counting up from 18 to 45 (18 → 20 → 45 is 2 + 25 = 27).
 
 ## How It's Best Learned
-Draw each problem on an open number line. For 53 − 28, jump from 28 to 30, then to 50, then to 53, and add the jumps: 2 + 20 + 3 = 25. Then solve it again by taking 30 from 53 to get 23 and adding 2 back. Comparing the two lines helps learners choose a strategy, such as counting up for 62 − 57 and rounding for 71 − 29.
+1. Warm up. Ask how far it is from 28 to the next ten (2), and from 30 to 50 (20).
+2. Do 53 − 28 going up on an empty number line. From 28 to 30 is 2, to 50 is 20, to 53 is 3. Add the jumps: 25.
+3. Ask where the answer is in the drawing. It is the jumps, not the place where they end.
+4. Tell the same sum as a shop story. Your child has $53, the price is $28 and your child hands over $30. That leaves $23, and $2 come back: $25.
+5. Let your child choose. 62 − 57 lies close together, so go up. 62 − 5 takes little, so go down. For 71 − 29, the 29 is near 30, so hand over 30.
+6. Check with plus: 28 + 25 = 53.
+
+If your child is stuck, write down only the size of each jump, or start with 13 − 8 on the same line.
 
 ## Common Misconceptions
 - After rounding 29 up to 30, you take away 1 more at the end. (Taking away 30 removes 1 too many, so add 1 back: 71 − 30 = 41, and 41 + 1 = 42.)
@@ -39,18 +46,18 @@ Draw each problem on an open number line. For 53 − 28, jump from 28 to 30, the
   type: multiple-choice
   options:
     - "Wrong — to subtract, you must count backward, not forward"
-    - "Correct — he is using the counting-on strategy, turning the subtraction problem into a series of additions"
+    - "Correct — he is counting on, adding up the jumps from 28 to 53"
     - "Wrong — you cannot mix tens jumps and ones jumps in the same problem"
     - "Correct — but only because 28 happens to be close to a multiple of ten"
   answer: 1
-  explanation: "Carlos is correct and his method is elegant. The counting-on strategy reframes 53 − 28 as 'what do I add to 28 to reach 53?' Each hop adds a friendly amount and targets a landmark number. 28 → 30 is +2, 30 → 50 is +20, 50 → 53 is +3. Total: 2 + 20 + 3 = 25. This works for any subtraction problem — not just when numbers are close to tens — and is often faster and more accurate than counting backward."
+  explanation: "Carlos is correct and his method is elegant. The counting-on strategy reframes 53 − 28 as 'what do I add to 28 to reach 53?' Each hop adds a friendly amount and targets a landmark number. 28 → 30 is +2, 30 → 50 is +20, 50 → 53 is +3. Total: 2 + 20 + 3 = 25. This works for any such subtraction, not only near tens. It is short when the two numbers lie close together. When little is taken away, as in 62 − 5, counting back is shorter."
 
 - question: "To solve 71 − 29 using the round-and-adjust strategy: you round 29 up to 30, compute 71 − 30 = 41, then..."
   type: multiple-choice
   options:
     - "Stop — 41 is the final answer"
     - "Subtract 1 more to get 40, because rounding up means adding more"
-    - "Add 1 back to get 42, because you subtracted 1 too many when you used 30 instead of 29"
+    - "Add 1 back to get 42, because you took away 1 too many"
     - "Subtract 29 from 41 to double-check"
   answer: 2
   explanation: "When you round 29 up to 30, you are subtracting a larger number than the original problem asks for. 71 − 30 takes away one more than 71 − 29 does. To correct for this overshoot, you add 1 back: 41 + 1 = 42. The rule is: if you rounded UP (subtracted more than needed), ADD back the difference. If you had rounded DOWN (subtracted less than needed), you would subtract the difference."

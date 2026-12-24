@@ -24,10 +24,24 @@ status: validated
 An AB repeating pattern alternates between two elements: A-B-A-B-A-B. Children learn to recognize this pattern in colors, shapes, sounds, and movements. Understanding patterns builds logical thinking.
 
 ## How It's Best Learned
-Use concrete materials: red-blue-red-blue blocks. Create patterns with sounds or movements (clap-stomp-clap-stomp). Point out patterns in the classroom. Have children copy and continue the patterns.
+Gather about 6 spoons and 6 forks, or big and small socks. Small objects are a choking risk for a child under 3 or one who mouths things, so use large blocks or socks instead. If you choose your own pair, make the two things differ in more than color.
+
+Lay out spoon, fork, spoon, fork, spoon, fork. Point to each one as you say the row aloud together. Then work from easy to hard:
+1. The child copies the row.
+2. You cover one item and ask what is hidden.
+3. The child keeps the row going.
+4. You make the same pattern with new things or moves, such as clap, pat, clap, pat.
+5. You slide the row apart to find the part that repeats.
+
+Show at least two full pairs, better three, before you ask what comes next. Sometimes stop in the middle of a pair, so the child cannot just start again from the beginning.
+
+If the child is stuck, say the whole row from the start and leave a pause for the next word. Add one item at a time.
 
 ## Common Misconceptions
-Children may not see the repetition and think each pair is unique. They may struggle to predict what comes next or to identify the core pattern unit.
+- Adds the right item once, then the same item again. The child may be thinking one step ahead. Say the whole row before each new item.
+- Puts all of one kind together: spoon, spoon, spoon, fork, fork, fork. The child is sorting. Build one pair at a time and say both names.
+- Says it is not a pattern because things keep changing. Explain that they change in the same way each time. Say the row aloud and hear it repeat.
+- Keeps the row going but cannot show the part that repeats. This is harder and comes later. Make the first spoon and fork group and ask for another just like it.
 
 ## Questions
 
@@ -64,7 +78,7 @@ Children may not see the repetition and think each pair is unique. They may stru
 
 - question: "What is the 'core unit' of an AB pattern, and how does knowing it help you predict what comes next?"
   type: short-answer
-  answer: "The core unit is the smallest piece that repeats — in an AB pattern, it is one A followed by one B. Every element in the pattern is just another copy of that pair. Once you identify the core unit, you can predict any element: after A always comes B, and after B always comes A."
+  answer: "The core unit is the smallest piece that repeats — in an AB pattern, it is one A followed by one B. The whole pattern is made of copies of that pair, the AB pair, and each single element is one A or one B. Once you identify the core unit, you can predict any element: after A always comes B, and after B always comes A."
   explanation: "The core unit is the key to all pattern work. Instead of memorizing the whole sequence, you only need to remember two rules: A follows B, and B follows A. This is what separates a child who truly understands patterns from one who can only copy them — understanding the core unit means you could extend the pattern forever, even without seeing the rest of it."
 ```
 

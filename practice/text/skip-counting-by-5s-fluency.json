@@ -1,0 +1,214 @@
+{
+ "title": "Counting by fives, smoothly",
+ "intro": "Your child is learning to count by 5s from partway, forward or back, where each number stands for five more, and to switch to ones for what is left. When the count starts at 5, the last digits take turns: 5, 0, 5, 0.",
+ "errors": {
+  "said-the-last-word": {
+   "means": "Your child may be repeating the number and not going on.",
+   "next": "Take turns: you say one number and your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Say the last two numbers again, then wait for the next."
+  },
+  "skipped-one": {
+   "means": "Your child may leave out a number here.",
+   "next": "Say the three numbers around the gap together."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Use a shorter part of the count."
+  },
+  "back-to-ones": {
+   "means": "Your child may have gone back to counting by ones.",
+   "next": "Add a whole group at once and ask for the new total."
+  },
+  "started-again": {
+   "means": "Your child may know the count only from the start.",
+   "next": "Give three numbers before the stop."
+  },
+  "skips-the-gap": {
+   "means": "Your child may be going on from the end of the row and not filling the space.",
+   "next": "Say the row aloud together and clap at the empty space."
+  }
+ },
+ "tasks": {
+  "read-the-tallies": {
+   "title": "Read the tallies",
+   "materials": "Paper and a crayon or pencil.",
+   "setup": "Draw tally marks: {b} bundles of five and {o} single lines. A bundle is four lines standing up and one across them. Show one bundle and count its five lines together.",
+   "say": "\"How many lines are there altogether? Count the bundles by 5s.\" The answer: {count}, so {n}.",
+   "watch": [
+    {
+     "see": "Counts by 5s, then goes on by ones, and says {n}.",
+     "means": "Your child may know when to change the size of the step.",
+     "next": "Let your child draw tallies for something, such as birds, cars or steps."
+    },
+    {
+     "see": "Goes on by 5s for the single lines.",
+     "means": "Your child may be keeping the chant going without looking.",
+     "next": "Cover the bundles and ask how many are in this one, then ask about one single line."
+    },
+    {
+     "see": "Counts every line from one.",
+     "means": "It is sound, though slower.",
+     "next": "Do that once, then by 5s, and see if the number is the same."
+    },
+    {
+     "see": "Counts four for a bundle, or six.",
+     "means": "The line across may be missed, or taken as its own group.",
+     "next": "Draw one slowly: one, two, three, four, and five goes across."
+    }
+   ],
+   "safety": "A pencil is not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "round-the-clock": {
+   "title": "Around the clock",
+   "materials": "A paper plate clock with the numbers 1 to 12, four small marks between 12 and 1, and one long hand. No short hand is needed.",
+   "setup": "Put 12 at the top. Say, \"The long hand counts minutes, five for each number it passes, starting from the top.\"",
+   "say": "Point the long hand to the {k}. \"How many minutes past is that? How did you find out?\" The answer is {m}: {count}.",
+   "watch": [
+    {
+     "see": "Says {m}.",
+     "means": "Your child may know it, or may count it fast.",
+     "next": "Try the next number around, then the one before."
+    },
+    {
+     "see": "Counts by 5s around from the 1 and gets {m}.",
+     "means": "It works each time.",
+     "next": "Move the hand on by one number, so there is only one more step to add."
+    },
+    {
+     "see": "Says {k}.",
+     "means": "Your child may be reading the printed number, which is common.",
+     "next": "Count the five small steps from 12 to 1 together: the four small marks, then the 1."
+    },
+    {
+     "see": "Starts with 5 at the 12.",
+     "means": "The count is one number out.",
+     "next": "Say that at the top there are no minutes yet, and the first 5 comes at the 1."
+    }
+   ],
+   "safety": "For the hand, use a paper strip held in place, with no pin."
+  },
+  "what-is-under-the-spot": {
+   "title": "What is under the spot",
+   "materials": "Paper and pencil, and {spots} to cover numbers.",
+   "setup": "Before your child looks, write this row, putting {ans} where it says hidden: {row}. Cover the hidden places.",
+   "say": "Read the row aloud and say \"hm\" for each covered place. \"What is hidden? How do you know?\" Then uncover. The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Says {ans} without starting from 5.",
+     "means": "Your child may be able to join the count anywhere.",
+     "next": "Let your child cover a number for you."
+    },
+    {
+     "see": "Says the count from 5 to find it.",
+     "means": "It works and takes longer.",
+     "next": "{near}"
+    },
+    {
+     "see": "Gives a number that is one more or one less than its neighbor.",
+     "means": "Your child may have gone back to ones.",
+     "next": "Show five fingers for each step. {hand}"
+    },
+    {
+     "see": "Mixes up the direction.",
+     "means": "Your child may not have seen which way this row goes.",
+     "next": "Look at two numbers side by side and ask which is more."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "from the number before the gap, add a hand": "From the number before the gap, add a hand.",
+    "from the number before the gap, take a hand away": "From the number before the gap, take a hand away.",
+    "take a hand away from 20": "Take a hand away from 20.",
+    "start only one number before the gap": "Start only one number before the gap.",
+    "start at 20 and count back one step": "Start at 20 and count back one step."
+   }
+  },
+  "five-cent-shop": {
+   "title": "Five cent shop",
+   "materials": "{k} coins worth 5 cents each (nickels in the US) and 2 spare ones, or as many big paper circles marked 5.",
+   "setup": "Put {k} coins in a row, with the 2 spare ones to the side. Tell your child, \"Each one is worth 5 cents.\"",
+   "say": "\"How many cents is this?\" Cover the row. {change} \"How many now?\" The answer is {n} cents, then {then}.",
+   "watch": [
+    {
+     "see": "Says {n}, then {then} without counting all again.",
+     "means": "Your child may be able to go up or down by one five from anywhere.",
+     "next": "Change two coins at once."
+    },
+    {
+     "see": "Says {k}.",
+     "means": "Your child may be counting coins and not cents, which is common.",
+     "next": "Put five fingers beside each coin and count again."
+    },
+    {
+     "see": "Starts again from 5 for the new total.",
+     "means": "It is sound, though not yet from partway.",
+     "next": "Say the first total together, then only one step."
+    },
+    {
+     "see": "Says one more or one less than {n}.",
+     "means": "Your child may be adding or taking one and not one five.",
+     "next": "Put the coin in their hand and ask how much it is worth."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Wash hands after handling coins.",
+   "values": {
+    "you put in one more": "Put in one more coin where your child can see it.",
+    "you take one away": "Take one coin away where your child can see it."
+   }
+  },
+  "which-will-we-say": {
+   "title": "Keep adding five",
+   "materials": "Paper and pencil.",
+   "setup": "Write the start and say it: {start}. Then write these three numbers: {nums}.",
+   "say": "\"Keep adding 5. Which of the three will we say? How can you tell?\" Then count and see. The answer is {ans}: {why}.",
+   "watch": [
+    {
+     "see": "Picks {ans} and talks about the last digits.",
+     "means": "Your child may be using the pattern as well as the count.",
+     "next": "Let your child make one for you."
+    },
+    {
+     "see": "Counts on to find out.",
+     "means": "It is a sound way.",
+     "next": "Write the count in a column and look down the last digits."
+    },
+    {
+     "see": "{off}",
+     "means": "{five}",
+     "next": "{fivenext}"
+    },
+    {
+     "see": "Picks {ans} and cannot say why.",
+     "means": "Your child may feel the pattern before telling it.",
+     "next": "Ask why one of the others will not come."
+    }
+   ],
+   "safety": "A pencil is not for a child who mouths things.",
+   "values": {
+    "picks 42 or 58": "Picks 42 or 58.",
+    "picks 71 or 54": "Picks 71 or 54.",
+    "picks 35 or 40": "Picks 35 or 40.",
+    "picks 30 or 45": "Picks 30 or 45.",
+    "may be guessing, or not looking at the last digits": "Your child may be guessing, or not looking at the last digits.",
+    "may know one pattern, the one from 5": "Your child may know one pattern, the one from 5.",
+    "say only the last digits of the count: five, zero, five, zero": "Say only the last digits of the count: five, zero, five, zero.",
+    "look at the numbers written: what do they end in?": "Look at the numbers written and ask what they end in."
+   }
+  },
+  "by-fives-from-anywhere": {
+   "title": "Join the fives partway",
+   "about": "The puppet starts the count by 5s partway along, and this checks whether your child can pick the next number."
+  },
+  "by-fives-past-one-hundred": {
+   "title": "Fives over the hundred",
+   "about": "Can your child keep counting by 5s as the numbers go past one hundred?"
+  },
+  "fill-the-gap": {
+   "title": "Fill the gap",
+   "about": "One number is missing from a row that counts up by 5s, and your child picks it."
+  }
+ }
+}

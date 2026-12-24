@@ -1,0 +1,342 @@
+{
+ "topic": "shape-and-space-interaction",
+ "understand": {
+  "gap": "the same shapes look different when only the gaps change",
+  "group": "things that lie close together are often seen as one group; a frame around them or a wide gap does it too",
+  "room": "much space around one shape sets it apart; little space packs things together; neither is right in itself",
+  "words": "in writing the gap decides too: NOWHERE or NOW HERE"
+ },
+ "can": {
+  "group": {
+   "claim": "explain",
+   "does": "foretells groups from the gaps"
+  },
+  "move": {
+   "claim": "produce",
+   "does": "changes a picture by moving, not by adding"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "uses gaps in words and signs"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "arranges scraps so that the space between works too"
+  }
+ },
+ "errors": {
+  "ignores-the-gaps": {
+   "looks": "sees single things or one long row",
+   "suggests": "may count and not look at the gaps",
+   "next": "nearly shut your eyes: what sticks together?"
+  },
+  "swaps-number-and-size": {
+   "looks": "mixes up how many groups and how many in each",
+   "suggests": "may read the numbers in either order",
+   "next": "ask: how many heaps? how many in a heap?"
+  },
+  "goes-by-the-things": {
+   "looks": "goes by what the things are, not by where they lie",
+   "suggests": "may sort in the head",
+   "next": "ask: what if they were all alike?"
+  },
+  "fills-every-gap": {
+   "looks": "wants to fill the space",
+   "suggests": "may think that empty means unfinished",
+   "next": "cover the new things: which picture speaks more clearly?"
+  }
+ },
+ "lines": {
+  "group.pairs": "how do most people see them at a glance?",
+  "group.pairs.why": "the dots with the small gap stick together, two and two",
+  "group.threes": "how do most people see them at a glance?",
+  "group.threes.why": "count up to the wide gap: three; that happens four times",
+  "group.fives": "how do most people see them at a glance?",
+  "group.fives.why": "one wide gap cuts the row into two parts",
+  "group.columns": "how do most people see them at a glance?",
+  "group.columns.why": "the dots are closest to the ones above and below",
+  "group.rows": "how do most people see them at a glance?",
+  "group.rows.why": "the dots are closest to the ones beside them",
+  "group.alone": "how do most people see them at a glance?",
+  "group.alone.why": "the wide space sets the seventh apart, though it is the same",
+  "group.frame": "how do most people see them at a glance?",
+  "group.frame.why": "a line around things can bind them together even when the gaps are equal",
+  "group.word": "what do you read?",
+  "group.word.why": "the wide gap says where a word ends; move it and other words come out",
+  "group.caption": "which photo does the name belong to?",
+  "group.caption.why": "words that lie close to a picture are read as belonging to it",
+  "group.seats": "how do most people see them at a glance?",
+  "group.seats.why": "the aisle is the wide gap"
+ },
+ "tasks": [
+  {
+   "id": "what-sticks-together",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "group",
+    "items": [
+     {
+      "id": "pairs",
+      "show": "Eight dots in a row. After every second dot there is a wide gap.",
+      "a": "Four pairs",
+      "no": {
+       "Eight single dots": "ignores-the-gaps",
+       "Two groups of four": "swaps-number-and-size"
+      }
+     },
+     {
+      "id": "threes",
+      "show": "Twelve dots in a row. After every third dot there is a wide gap.",
+      "a": "Four groups of three",
+      "no": {
+       "Three groups of four": "swaps-number-and-size",
+       "One row of twelve": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "fives",
+      "show": "Ten dots in a row. After the fifth dot there is a wide gap.",
+      "a": "Two groups of five",
+      "no": {
+       "Five groups of two": "swaps-number-and-size",
+       "Ten single dots": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "columns",
+      "show": "Twelve dots in a grid, three across and four down. The gaps from side to side are wide, up and down they are tiny.",
+      "a": "Three upright lines",
+      "no": {
+       "Four level lines": "swaps-number-and-size",
+       "Twelve dots by themselves": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "rows",
+      "show": "Twelve dots in a grid, three across and four down. The gaps from side to side are tiny, up and down they are wide.",
+      "a": "Four level lines",
+      "no": {
+       "Three upright lines": "swaps-number-and-size",
+       "Twelve dots by themselves": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "alone",
+      "show": "Six squares lie close together. A seventh, just like them, lies far away.",
+      "a": "A group of six and one alone",
+      "no": {
+       "A row of seven squares": "ignores-the-gaps",
+       "Seven singles": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "frame",
+      "show": "Six equal dots, all the same gap. One line is drawn around the first two, one around the next two, one around the last two.",
+      "a": "Three pairs",
+      "no": {
+       "Two groups of three": "swaps-number-and-size",
+       "Six dots in a row": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "word",
+      "show": "The letters C A T S I T, with one wide gap after the third letter.",
+      "a": "CAT SIT",
+      "no": {
+       "CATS IT": "ignores-the-gaps",
+       "CATSIT, one long word": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "caption",
+      "show": "Two photos lie side by side. A name stands close under the left one, far from the right one.",
+      "a": "The left one",
+      "no": {
+       "The right one": "ignores-the-gaps",
+       "Both photos": "ignores-the-gaps"
+      }
+     },
+     {
+      "id": "seats",
+      "show": "Four chairs stand in a room, two and two, with a wide aisle between.",
+      "a": "Two pairs of chairs",
+      "no": {
+       "One row of four": "ignores-the-gaps",
+       "Four chairs by themselves": "ignores-the-gaps"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "only-the-gap-may-change",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "far apart, each in its own corner",
+      "second": "in a tight clump in the middle"
+     },
+     {
+      "first": "two close together, the third far away",
+      "second": "all three with equal gaps"
+     },
+     {
+      "first": "one in the middle with much space, the others half off the edge",
+      "second": "all in a row at the very bottom"
+     }
+    ]
+   },
+   "materials": "two or three sheets of one size | three equal circles for each sheet, cut from dark paper | a glue stick",
+   "setup": "show the circles: they stay as they are, none is added",
+   "ask": "first sheet: lay them {first} | second sheet: {second} | third sheet: your own way | give each sheet a title | cover the titles; ask somebody for a title for each | compare | ask: what is different, if the circles are the same? | trace the empty space on one sheet with a finger: what shape is it?",
+   "watch": [
+    {
+     "see": "talks about the space, not only about the circles",
+     "means": "sees both",
+     "next": "ask: where is the biggest empty piece? does it do something?"
+    },
+    {
+     "see": "wants to add more",
+     "means": "an empty place feels unfinished",
+     "next": "say: first try to say it by moving"
+    },
+    {
+     "see": "two people find quite different titles",
+     "means": "people see different stories",
+     "next": "ask each: which gap made you think that?"
+    },
+    {
+     "see": "all three sheets look alike",
+     "means": "moves only a little",
+     "next": "push one circle until it nearly falls off"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | glue stick or white school glue with the AP seal, not for eating | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-gap-that-changes-a-word",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "NOWHERE",
+      "ans": "NOW HERE"
+     },
+     {
+      "word": "NOTABLE",
+      "ans": "NO TABLE, or NOT ABLE"
+     },
+     {
+      "word": "NOTICE",
+      "ans": "NOT ICE"
+     }
+    ]
+   },
+   "materials": "the letters of {word} on separate pieces of paper, all one size",
+   "setup": "lay them in this order with equal gaps: {word}",
+   "ask": "your child may move the letters sideways, but not change their order | ask: what else can it say? | answer: {ans} | read each aloud | ask: what did you add? (only space) | then make the gap smaller and smaller: when does it turn back into one word? | then find a sign or a list in the house: which gaps tell you what belongs together?",
+   "watch": [
+    {
+     "see": "finds more than one way",
+     "means": "uses the gap as a tool",
+     "next": "ask: can you find another word that does this?"
+    },
+    {
+     "see": "changes the order of the letters",
+     "means": "another game",
+     "next": "say: they are on a rail, they can only slide"
+    },
+    {
+     "see": "does not read it yet",
+     "means": "the words may be new",
+     "next": "you read, your child moves the letters"
+    },
+    {
+     "see": "all the gaps get wide",
+     "means": "then no gap says more than another",
+     "next": "ask: which gap must be the widest?"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "a-snail-of-scraps",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lay": "so that they go around like a snail shell"
+     },
+     {
+      "lay": "so that they seem to blow away toward one corner"
+     },
+     {
+      "lay": "so that they stand close together like a town"
+     }
+    ]
+   },
+   "materials": "ten or so torn or cut pieces of colored paper, each about as big as a palm | a big white sheet | a glue stick | if you like: The Snail by Henri Matisse, 1953, in a book or on a screen",
+   "setup": "look at The Snail first, if you have it: big pieces of colored paper, laid so that they go around",
+   "ask": "say: lay your pieces {lay} | do not glue yet | now look only at the white: where is it narrow, where wide, where do pieces touch? | move two pieces to make the white better | then glue | somebody looks from the door: what do the pieces do? | ask: which white piece do you like best?",
+   "watch": [
+    {
+     "see": "moves pieces because of the white",
+     "means": "works with both",
+     "next": "ask: what if one more piece were taken away?"
+    },
+    {
+     "see": "glues at once",
+     "means": "wants to be done",
+     "next": "lay it again beside it in another way, without glue"
+    },
+    {
+     "see": "fills the sheet to the edge",
+     "means": "likes it full",
+     "next": "ask: where can the eye rest? or: that is the plan"
+    },
+    {
+     "see": "asks if it looks like a snail",
+     "means": "thinks of a likeness",
+     "next": "say: it need not; does it go around?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | glue stick or white school glue with the AP seal, not for eating | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "which part is thing and which is space": "positive-and-negative-space",
+  "much space is elegant, little is urgent": "opinions",
+  "weight and tipping": "balance-equilibrium-in-visual-design"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Snail",
+  "https://en.wikipedia.org/wiki/Principles_of_grouping",
+  "https://lawsofux.com/law-of-common-region/",
+  "https://en.wikipedia.org/wiki/Gestalt_psychology"
+ ]
+}

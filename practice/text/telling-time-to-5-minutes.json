@@ -1,0 +1,148 @@
+{
+ "title": "Time to the nearest 5 minutes",
+ "intro": "Your child is learning to give the time to the nearest 5 minutes. When the long hand stands between two numbers, the nearer one counts, and a time is checked with both hands.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have the idea, with a slip on the way.",
+   "next": "Work it out again and say each step."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess.",
+   "next": "Do one together first."
+  },
+  "swaps-the-hands": {
+   "means": "Your child may not know yet which hand is which.",
+   "next": "Cover the long hand and ask, \"Which hour are we in?\""
+  },
+  "reads-the-number-as-minutes": {
+   "means": "Your child may be reading the number that is printed there.",
+   "next": "Count by fives from the 12, touching each number."
+  },
+  "takes-the-next-hour": {
+   "means": "The short hand is close to the next number, and that fools many people.",
+   "next": "Ask, \"Has it reached the number yet?\""
+  }
+ },
+ "tasks": {
+  "nearest-five": {
+   "title": "The nearest five",
+   "about": "This checks whether your child can find the nearest 5 minutes."
+  },
+  "two-hands-in-words": {
+   "title": "Two hands in words",
+   "about": "This checks whether your child can put the two hands together from a description."
+  },
+  "a-clock-with-no-numbers": {
+   "title": "A clock with no numbers",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw a circle with twelve short marks and no numbers, with a longer mark at the top. Draw the hands for {t}, the short one between two marks where it belongs.",
+   "say": "Say, \"Some clocks have no numbers. What time is it? How did you find out?\" Then your child draws a time for you on another blank clock. You read it aloud and say how you do it. Answer: {t}.",
+   "watch": [
+    {
+     "see": "Starts at the top, bottom or sides and goes on from there.",
+     "means": "Your child uses fixed places, such as 15 at the side and 30 at the bottom.",
+     "next": "Ask, \"What would a clock with only four marks still tell?\""
+    },
+    {
+     "see": "Counts all marks from the top.",
+     "means": "This is right, and slower.",
+     "next": "Ask, \"Which mark do you know without counting?\""
+    },
+    {
+     "see": "Is one mark off.",
+     "means": "Your child may be counting the top mark as one.",
+     "next": "Ask, \"How many minutes are there at the top?\""
+    },
+    {
+     "see": "The short hand in your child's drawing points straight at a mark.",
+     "means": "This is common, since it is hard to place.",
+     "next": "Ask, \"At this time, how far is the hour gone?\""
+    }
+   ]
+  },
+  "is-about-good-enough": {
+   "title": "Is about good enough?",
+   "materials": "You need nothing.",
+   "setup": "Tell it like a story: {s}.",
+   "say": "Ask, \"Is the time to the nearest 5 minutes good enough here, or must it be exact? What could go wrong?\" Then your child finds one case of each kind from their own day. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Asks what the time is for.",
+     "means": "Your child judges by the use.",
+     "next": "Ask, \"For the train, would you rather think it is 5 minutes too early or too late?\""
+    },
+    {
+     "see": "Says exact is always better.",
+     "means": "Your child may think \"about\" is a mistake.",
+     "next": "Ask, \"What would you say to somebody who only wants to know if it is lunchtime?\""
+    },
+    {
+     "see": "Says about is always fine.",
+     "means": "Your child may not be thinking of what depends on it.",
+     "next": "Play the train: it leaves, and you come 3 minutes later."
+    },
+    {
+     "see": "Has another opinion than you.",
+     "means": "Some cases can be seen in two ways.",
+     "next": "Ask, \"What would have to be different for the other answer?\""
+    }
+   ]
+  },
+  "what-did-they-look-at": {
+   "title": "What did Kim look at?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw a clock that shows {t}, with the short hand between two numbers where it belongs.",
+   "say": "Say, \"Kim read this clock and said {w}. What time is it? What did Kim look at? What could you tell Kim to look at next time?\" Answer: {t}; {a}.",
+   "watch": [
+    {
+     "see": "Says the right time and what misled Kim.",
+     "means": "Your child knows both hands and their traps.",
+     "next": "Ask your child to draw a clock that is easy to read wrongly."
+    },
+    {
+     "see": "Says the right time, but not how the slip came about.",
+     "means": "Your child reads well.",
+     "next": "Ask, \"Which number did Kim say that is on the clock? Which hand is there?\""
+    },
+    {
+     "see": "Agrees with Kim.",
+     "means": "Your child may make the same slip.",
+     "next": "Cover the long hand and ask, \"Which number has the short hand passed?\""
+    },
+    {
+     "see": "Says Kim is simply wrong.",
+     "means": "That is right, but not yet a help.",
+     "next": "Ask, \"Where does Kim's number come from?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "round": "What is that to the nearest 5 minutes? Tap one. Then tap the check mark.",
+  "round.why": "Go to the closer five. 1 or 2 minutes past a five go back, 3 or 4 go on.",
+  "hands.h1": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h2": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h3": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h4": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h5": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h6": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h7": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h8": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h9": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h10": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h11": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h12": "What time is it? Tap one. Then tap the check mark.",
+  "hands.h1.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h2.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h3.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h4.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h5.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h6.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h7.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h8.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h9.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h10.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h11.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number.",
+  "hands.h12.why": "The short hand tells which hour has begun, even if the next number is close. The long hand tells the minutes, 5 for each number."
+ }
+}

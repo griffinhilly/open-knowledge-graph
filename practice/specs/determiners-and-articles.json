@@ -1,0 +1,521 @@
+{
+ "topic": "determiners-and-articles",
+ "understand": {
+  "what": "determiners open a noun phrase and say which one or how many: a, the, this, my, some, every",
+  "new": "a or an: one of many, or new to the listener; the: the listener can tell which one",
+  "why-the": "the listener can tell because it was named before, because there is only one here, or because the words say which: the red one",
+  "sound": "a before a consonant sound, an before a vowel sound; the sound of the very next word counts: an hour, a uniform, a big egg",
+  "none": "sometimes no such word is needed: we play soccer; dogs bark",
+  "alone": "this, that, some, many and her can also stand alone in place of a noun phrase",
+  "langs": "many languages have no word for the or a; leaving it out is a habit from another language, not bad thinking"
+ },
+ "can": {
+  "choose": {
+   "claim": "recognize",
+   "does": "chooses a, an, the, another word or none by sound and by what the listener knows"
+  },
+  "alone": {
+   "claim": "recognize",
+   "does": "tells a word that opens a noun phrase from one that stands alone"
+  },
+  "listener": {
+   "claim": "produce",
+   "does": "tells a story so that the listener always knows which one is meant"
+  },
+  "many": {
+   "claim": "produce",
+   "does": "shows how much few, most, both and every say"
+  },
+  "open": {
+   "claim": "transfer",
+   "does": "explains what the does in the first line of a story"
+  }
+ },
+ "errors": {
+  "goes-by-the-letter": {
+   "looks": "chooses a hour or an uniform",
+   "suggests": "may look at the letter and not listen, or may not have the sound rule yet",
+   "next": "say the next word aloud: does it begin with a vowel sound?"
+  },
+  "goes-by-the-noun": {
+   "looks": "chooses an big egg",
+   "suggests": "may look at the noun, not at the next word",
+   "next": "ask: which word comes right after?"
+  },
+  "treats-known-as-new": {
+   "looks": "uses a where the listener can tell which one: the same goat, the sun, the red bike",
+   "suggests": "may not think of what the listener knows",
+   "next": "ask: can we tell which one?"
+  },
+  "treats-new-as-known": {
+   "looks": "uses the for any one at all",
+   "suggests": "may not think of what the listener knows",
+   "next": "ask: would I know which one you mean?"
+  },
+  "does-not-fit-the-noun": {
+   "looks": "uses a with rice, or many with one thing",
+   "suggests": "may not notice whether the thing can be counted, or how many there are",
+   "next": "ask: can you count it? how many are there?"
+  },
+  "adds-a-word": {
+   "looks": "says plays the soccer",
+   "suggests": "may come from another language, or from the rule that each noun needs a word",
+   "next": "say it both ways aloud"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  },
+  "leaves-it-out": {
+   "looks": "picks no word before one thing that can be counted",
+   "suggests": "may speak a language that has no such words; the thinking can be sound",
+   "next": "say it aloud with the small word in: she wears a uniform"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-goes-in-the-gap",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "goat",
+      "show": "A goat stood on the road. ___ goat ate my hat, and then it ran off.",
+      "a": "The",
+      "no": {
+       "A": "treats-known-as-new",
+       "An": "goes-by-the-letter"
+      }
+     },
+     {
+      "id": "apple",
+      "show": "I am hungry. Any fruit will do. May I have ___ apple?",
+      "a": "an",
+      "no": {
+       "a": "goes-by-the-letter",
+       "the": "treats-new-as-known"
+      }
+     },
+     {
+      "id": "pencil",
+      "show": "Do you have ___ pencil for me? It does not matter which one.",
+      "a": "a",
+      "no": {
+       "the": "treats-new-as-known",
+       "no word at all": "leaves-it-out"
+      }
+     },
+     {
+      "id": "hour",
+      "show": "It took us ___ hour to walk home.",
+      "a": "an",
+      "no": {
+       "a": "goes-by-the-letter",
+       "no word at all": "leaves-it-out"
+      }
+     },
+     {
+      "id": "uniform",
+      "show": "My cousin wears ___ uniform at work.",
+      "a": "a",
+      "no": {
+       "an": "goes-by-the-letter",
+       "no word at all": "leaves-it-out"
+      }
+     },
+     {
+      "id": "egg",
+      "show": "We found ___ big egg in the grass.",
+      "a": "a",
+      "no": {
+       "an": "goes-by-the-noun",
+       "no word at all": "leaves-it-out"
+      }
+     },
+     {
+      "id": "coin",
+      "show": "We found ___ old coin in the yard.",
+      "a": "an",
+      "no": {
+       "a": "goes-by-the-noun",
+       "many": "does-not-fit-the-noun"
+      }
+     },
+     {
+      "id": "sun",
+      "show": "We got up before ___ sun rose.",
+      "a": "the",
+      "no": {
+       "a": "treats-known-as-new",
+       "an": "goes-by-the-letter"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "Kofi has a red bike and a blue bike. He rides ___ red bike to school.",
+      "a": "the",
+      "no": {
+       "a": "treats-known-as-new",
+       "an": "goes-by-the-letter"
+      }
+     },
+     {
+      "id": "soccer",
+      "show": "My sister plays ___ soccer every day.",
+      "a": "no word at all",
+      "no": {
+       "the": "adds-a-word",
+       "a": "adds-a-word"
+      }
+     },
+     {
+      "id": "rice",
+      "show": "We need ___ rice for dinner.",
+      "a": "some",
+      "no": {
+       "a": "does-not-fit-the-noun",
+       "many": "does-not-fit-the-noun"
+      }
+     },
+     {
+      "id": "unicorn",
+      "show": "In my dream I rode ___ unicorn.",
+      "a": "a",
+      "no": {
+       "an": "goes-by-the-letter",
+       "those": "does-not-fit-the-noun"
+      }
+     },
+     {
+      "id": "music",
+      "show": "Everyone in my family likes ___ music.",
+      "a": "no word at all",
+      "no": {
+       "a": "adds-a-word",
+       "an": "adds-a-word"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "opens-or-stands-alone",
+   "can": "alone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "alone",
+    "groups": {
+     "o": "opens a noun phrase",
+     "s": "stands alone in place of a noun phrase"
+    },
+    "items": [
+     {
+      "t": "THIS soup is hot.",
+      "g": "o"
+     },
+     {
+      "t": "THOSE shoes are mine.",
+      "g": "o"
+     },
+     {
+      "t": "SOME kids left early.",
+      "g": "o"
+     },
+     {
+      "t": "MANY people came.",
+      "g": "o"
+     },
+     {
+      "t": "HER coat is wet.",
+      "g": "o"
+     },
+     {
+      "t": "HIS dog barks all day.",
+      "g": "o"
+     },
+     {
+      "t": "EACH box has a lid.",
+      "g": "o"
+     },
+     {
+      "t": "BOTH twins sing.",
+      "g": "o"
+     },
+     {
+      "t": "I like THAT song.",
+      "g": "o"
+     },
+     {
+      "t": "We need SEVERAL new chairs.",
+      "g": "o"
+     },
+     {
+      "t": "FEW birds stayed all winter.",
+      "g": "o"
+     },
+     {
+      "t": "THIS is hot.",
+      "g": "s"
+     },
+     {
+      "t": "THOSE are mine.",
+      "g": "s"
+     },
+     {
+      "t": "SOME left early.",
+      "g": "s"
+     },
+     {
+      "t": "MANY came to the party.",
+      "g": "s"
+     },
+     {
+      "t": "I saw HER at the lake.",
+      "g": "s"
+     },
+     {
+      "t": "That dog is HIS.",
+      "g": "s"
+     },
+     {
+      "t": "EACH has a lid.",
+      "g": "s"
+     },
+     {
+      "t": "BOTH sing in the choir.",
+      "g": "s"
+     },
+     {
+      "t": "I like THAT.",
+      "g": "s"
+     },
+     {
+      "t": "We need SEVERAL.",
+      "g": "s"
+     },
+     {
+      "t": "FEW stayed all winter.",
+      "g": "s"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-do-you-mean",
+   "can": "listener",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "an egg in a strange place"
+     },
+     {
+      "start": "an owl that could not sleep"
+     },
+     {
+      "start": "a hole in the garden"
+     },
+     {
+      "start": "a letter without a name on it"
+     }
+    ]
+   },
+   "materials": "none; paper for drawing if you like",
+   "setup": "say: tell me a tiny story, three or four sentences, about {start} | I may stop you once",
+   "ask": "listen for the first time each thing comes up | if the came too early, ask: which one? | child mends that sentence | then you tell a story with one such slip, and child stops you",
+   "watch": [
+    {
+     "see": "says a first and the later",
+     "means": "may think of what the listener knows",
+     "next": "ask: when could you begin with the at once?"
+    },
+    {
+     "see": "uses this for a new thing: this man came in",
+     "means": "many people tell stories that way; it is fine when talking",
+     "next": "ask: how would you write it for somebody far away?"
+    },
+    {
+     "see": "leaves out a and the",
+     "means": "may speak a language that has no such words; the thinking can be sound",
+     "next": "say it back with the small word in, and go on with the story"
+    },
+    {
+     "see": "uses the for the moon or the door of the room",
+     "means": "right: there is one, and you both know it",
+     "next": "say why it works"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-spoons",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a few",
+      "n": "three or so",
+      "line": "some of the eight are still outside"
+     },
+     {
+      "d": "most",
+      "n": "five, six or seven",
+      "line": "fewer are outside than inside"
+     },
+     {
+      "d": "all",
+      "n": "eight, and no other number",
+      "line": "none is outside"
+     },
+     {
+      "d": "half",
+      "n": "four, and no other number",
+      "line": "as many are outside as inside"
+     }
+    ]
+   },
+   "materials": "eight spoons or socks, a box",
+   "setup": "lay the eight in a row | say: put {d} of them in the box",
+   "ask": "child does it and says how many went in | a fair number: {n} | ask: could it be one more? one less? | then ask: is this true now: {line}?",
+   "watch": [
+    {
+     "see": "can say where the word would stop being true",
+     "means": "may feel how exact or loose the word is",
+     "next": "child gives you the next word"
+    },
+    {
+     "see": "takes another number than you would",
+     "means": "few and most are loose words; people differ",
+     "next": "ask: from which number on would it be wrong?"
+    },
+    {
+     "see": "mixes up few and a few",
+     "means": "they are close: a few means some, a small number; few points at how small the number is: not many",
+     "next": "say: I have a few friends here; I have few friends here. ask: who sounds lonely?"
+    },
+    {
+     "see": "counts with care for a loose word",
+     "means": "careful work",
+     "next": "ask: would you count if somebody said it at the table?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-in-the-first-line",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "A stranger came at midnight.",
+      "b": "The stranger came at midnight."
+     },
+     {
+      "a": "A door creaked.",
+      "b": "The door creaked."
+     },
+     {
+      "a": "An old woman knew a secret.",
+      "b": "The old woman knew the secret."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read both aloud: {a} | {b}",
+   "ask": "ask: which one makes you ask a question? which question? | ask: is the second one a mistake? | one answer: no; a writer can use the on purpose: you feel that you are already in the story and want to know who or what it is | then child begins a story both ways and picks one",
+   "watch": [
+    {
+     "see": "says what question it raises",
+     "means": "may see that the points to something known",
+     "next": "look at the first lines of three books"
+    },
+    {
+     "see": "says the second is wrong, since nobody knows who it is",
+     "means": "has the rule right: the means you can tell which",
+     "next": "ask: could a writer want you to wonder?"
+    },
+    {
+     "see": "likes the first better",
+     "means": "taste, no right or wrong here",
+     "next": "ask what the first does well"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "this and that as near and far": "depends on the talk; named in the lesson",
+  "names of places, such as the Nile": "a long list of single cases",
+  "is my a determiner or an adjective": "books differ; the game asks only what it does"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/a1-a2-grammar/articles-a-an-the",
+  "https://owl.purdue.edu/owl/general_writing/grammar/using_articles.html",
+  "https://en.wikipedia.org/wiki/English_determiners",
+  "https://en.wikipedia.org/wiki/Article_(grammar)",
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/quantifiers"
+ ],
+ "lines": {
+  "gap.goat": "it is the same goat. what goes in the gap?",
+  "gap.goat.why": "you know which goat by now; a goat would be another goat",
+  "gap.apple": "what goes in the gap?",
+  "gap.apple.why": "one of many, and apple begins with a vowel sound",
+  "gap.pencil": "what goes in the gap?",
+  "gap.pencil.why": "any one pencil will do, so it is a; pencil begins with a consonant sound",
+  "gap.hour": "what goes in the gap?",
+  "gap.hour.why": "one hour needs its small word; the h is silent, so you hear a vowel sound first",
+  "gap.uniform": "what goes in the gap?",
+  "gap.uniform.why": "one uniform needs its small word; it begins with the letter u and the sound of you, so it takes a",
+  "gap.egg": "what goes in the gap?",
+  "gap.egg.why": "one egg needs its small word; the next word counts, and big begins with a consonant sound",
+  "gap.coin": "what goes in the gap?",
+  "gap.coin.why": "the next word counts: old begins with a vowel sound",
+  "gap.sun": "what goes in the gap?",
+  "gap.sun.why": "everybody knows which sun: there is one in our sky",
+  "gap.bike": "what goes in the gap?",
+  "gap.bike.why": "the word red tells which of the two; you know it from the sentence before",
+  "gap.soccer": "what goes in the gap?",
+  "gap.soccer.why": "names of games mostly stand without such a word",
+  "gap.rice": "what goes in the gap?",
+  "gap.rice.why": "rice is not counted one by one, so a and many do not fit",
+  "gap.unicorn": "what goes in the gap?",
+  "gap.unicorn.why": "it begins with the letter u and the sound of you",
+  "gap.music": "music of any kind. what goes in the gap?",
+  "gap.music.why": "music in general needs no such word",
+  "alone": "what does the word in capitals do?",
+  "alone.o": "a noun belongs to it in the same group, and it says which one, whose or how many",
+  "alone.s": "no noun belongs to it; it does the job of a whole noun phrase by itself"
+ }
+}

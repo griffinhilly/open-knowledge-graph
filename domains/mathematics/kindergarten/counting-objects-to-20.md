@@ -34,7 +34,7 @@ status: validated
 Counting a set of objects means applying one-to-one correspondence to a physical collection and arriving at the correct total. Children must organize the objects (e.g., move them aside or touch each one) to count reliably. The last number said when counting a set tells how many are in the whole set.
 
 ## How It's Best Learned
-Provide collections of objects that can be moved (counters, blocks, coins). Encourage children to arrange objects in a line to avoid skipping or double-counting.
+Provide objects that can be moved, such as large blocks or socks. Small objects such as counters and coins are a choking risk for a child under 3 or one who mouths things. For those children, use only large objects. Encourage children to arrange objects in a line to avoid skipping or double-counting.
 
 ## Common Misconceptions
 - Thinking they need to recount after an object is moved — the count doesn't change if no objects are added or removed.
@@ -43,7 +43,7 @@ Provide collections of objects that can be moved (counters, blocks, coins). Enco
 ## Questions
 
 ```yaml
-- question: "A child counts 9 toy bears and arrives at the number 9. Then the teacher rearranges the bears into two piles. The child is asked, 'How many bears are there now?' What does a child with the cardinality principle do?"
+- question: "A child counts 9 toy bears and arrives at the number 9. Then the teacher rearranges the bears into two piles. The child is asked, 'How many bears are there now?' What does a child do who knows that moving things does not change how many there are?"
   type: multiple-choice
   options:
     - "Count all the bears again from the beginning"
@@ -51,7 +51,7 @@ Provide collections of objects that can be moved (counters, blocks, coins). Enco
     - "Count just one pile and double it"
     - "Say they don't know because the bears moved"
   answer: 1
-  explanation: "The cardinality principle means the child understands that the last number said when counting names the total. Moving objects doesn't add or remove any, so the total is still 9. A child without the cardinality principle treats counting as a performance that must be repeated whenever anything changes — they haven't yet grasped that the final count-word is a property of the whole group."
+  explanation: "The last number said when counting names the total, 9. Moving objects adds none and removes none, so there are still 9. Knowing that moving does not change the number is a separate idea that often comes later. Recounting is common at this age and is not proof that the child lacks the cardinality principle."
 
 - question: "A child counts 12 blocks by starting at the left side of a row, getting 12. Her teacher asks her to count the same blocks starting from the right side. What should happen, and why?"
   type: multiple-choice
@@ -71,11 +71,11 @@ Provide collections of objects that can be moved (counters, blocks, coins). Enco
 - question: "After a child counts 14 blocks correctly, moving those blocks into a circle means the child must recount them to know how many there are."
   type: true-false
   answer: false
-  explanation: "Moving objects does not add or remove any, so the total stays the same. Recounting is only necessary if objects are added or taken away. The cardinality principle tells us that once we have a valid count, the last number said names the set — and that doesn't change when objects are rearranged. Children who feel compelled to recount after every rearrangement haven't yet internalized this principle."
+  explanation: "Moving objects does not add or remove any, so the total stays the same. Recounting is only necessary if objects are added or taken away. The last number of a correct count is the total. Rearranging adds none and removes none, so the total stays 14. Many young children still want to recount after a move, even when they know the last word gives the total. Letting them recount and find 14 again helps."
 
 - question: "What is the cardinality principle, and how can a teacher quickly test whether a child has internalized it?"
   type: short-answer
-  answer: "The cardinality principle states that the last number word said when counting a set tells you the total number of objects in that set. A teacher can test it by having the child count a group of objects, then immediately asking 'How many are there?' — without moving anything. A child who has the cardinality principle answers immediately with the number they just said. A child still developing it will recount, suggesting they treat counting as a procedure rather than a way of finding a quantity."
+  answer: "The cardinality principle states that the last number word said when counting a set tells you the total number of objects in that set. A teacher can test it by having the child count a group of objects, then immediately asking 'How many are there?' — without moving anything. A child who has the cardinality principle usually answers with the last number said, without recounting. Some children only repeat the last word without knowing it means the total, so a stronger check is to ask the child to give you a certain number, such as 6 blocks from a bigger pile. A child still developing it may count again instead of answering."
   explanation: "This distinction matters because cardinality is the bridge between the counting sequence (reciting number words) and number meaning (understanding what those words represent). Counting is not just a performance — it produces information about the size of a set."
 ```
 
@@ -85,6 +85,6 @@ You already know two important things: the counting sequence (one, two, three, �
 
 The most important habit to build is **organization**. When objects are scattered on a table, it is easy to accidentally count one twice or skip one entirely. Moving each object to a separate pile as you count it, or touching it and sliding it to one side, ensures you apply one-to-one correspondence correctly. Arranging objects in a line before counting works well too — you can move down the line from one end to the other without losing your place. The physical act of separating counted from uncounted objects is not cheating; it is the right strategy.
 
-The **cardinality principle** is the deep idea here: the last number you say when counting a set tells you the total number of objects in the set. If you count eight blocks and stop, there are eight blocks. This sounds obvious, but young learners sometimes treat counting as a performance (saying the number words in order while touching things) without understanding that the final word names the size of the whole collection. Testing this understanding: after counting eight blocks, ask "How many blocks are there?" A child who has the cardinality principle will say "eight" immediately. A child still developing it may recount.
+The **cardinality principle** is the deep idea here: the last number you say when counting a set tells you the total number of objects in the set. If you count eight blocks and stop, there are eight blocks. This sounds obvious, but young learners sometimes treat counting as a performance (saying the number words in order while touching things) without understanding that the final word names the size of the whole collection. Testing this understanding: after counting eight blocks, ask "How many blocks are there?" A child who has the cardinality principle will usually say "eight" without recounting. Saying the last word again is a good sign but not proof. Asking for eight blocks from a bigger pile is a stronger check. A child still developing it may recount.
 
 An important discovery is that the order you count the objects does not change the answer. Whether you start from the left or the right, count the blue blocks first or the red ones first, you will always arrive at the same total as long as you count each object exactly once. This is called **order irrelevance**, and experiencing it with real objects — counting the same group in different orders and getting the same number every time — builds a deep, reliable number sense that will support all future arithmetic.

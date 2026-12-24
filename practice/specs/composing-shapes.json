@@ -1,0 +1,384 @@
+{
+ "topic": "composing-shapes",
+ "understand": {
+  "fit": "shapes that touch along whole edges of the same length make a bigger shape, with no gap and no overlap",
+  "inside": "edges that touch end up inside and are no longer sides",
+  "many": "the same outline can often be filled in more than one way",
+  "moves": "a piece can be slid, turned or flipped over to make it fit"
+ },
+ "can": {
+  "fill": {
+   "claim": "produce",
+   "does": "fills an outline exactly with smaller shapes, in more than one way"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the piece that does not fit and swaps it"
+  },
+  "sides": {
+   "claim": "explain",
+   "does": "guesses how many sides a joined shape has, and tells why"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "tells whether a piece has to be turned or flipped"
+  },
+  "direct": {
+   "claim": "transfer",
+   "does": "directs another person's hands with words for the moves"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "fill-it-two-ways",
+   "can": "fill",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a long rectangle, 6 inches by 3",
+      "lay": "the 2 squares side by side",
+      "ways": "2 squares; 1 square and 2 triangles; 4 triangles"
+     },
+     {
+      "shape": "a big triangle",
+      "lay": "1 square, 1 triangle above it and 1 to its right, square corners all pointing the same way as the big one",
+      "ways": "1 square and 2 triangles; 4 triangles"
+     },
+     {
+      "shape": "a slanted shape with four sides",
+      "lay": "1 square with a triangle at each end, a short side of each against the square; the left one has its other short side level with the bottom of the square, the right one level with the top",
+      "ways": "1 square and 2 triangles; 4 triangles"
+     },
+     {
+      "shape": "a boat: long side on top, shorter side below",
+      "lay": "1 square with a triangle at each end, both with a short side level with the top of the square",
+      "ways": "1 square and 2 triangles; 4 triangles"
+     }
+    ]
+   },
+   "materials": "paper pieces: 2 squares with 3-inch sides, 4 triangles made by cutting two more such squares from corner to corner | a sheet of paper | pencil",
+   "setup": "child looks away while adult lays out {lay}, draws round the outside, takes the pieces away and mixes them | outline: {shape}",
+   "ask": "say: fill it right up, no gaps, nothing over the line; you may not need every piece | then: now fill it another way, with different pieces | ways that work: {ways}",
+   "watch": [
+    {
+     "see": "fills it, then finds a second way",
+     "means": "may see that pieces can stand in for each other",
+     "next": "ask: which pieces took the place of the square?"
+    },
+    {
+     "see": "tries, turns, tries again",
+     "means": "this is how fitting is learned",
+     "next": "wait; say what you see: you turned it"
+    },
+    {
+     "see": "leaves a gap or lets a piece stick out",
+     "means": "may be looking at the picture, not at the edges",
+     "next": "run a finger along the line: where can you still see paper? what sticks out?"
+    },
+    {
+     "see": "fills it once and says that is all",
+     "means": "may think that there is only one way",
+     "next": "take off one square, or two triangles that make one: what else could go in that space?"
+    },
+    {
+     "see": "cannot get started",
+     "means": "an empty outline is hard",
+     "next": "put one piece in for them and let child go on"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "one-piece-is-wrong",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "right": "2 squares side by side: a long rectangle",
+      "wrong": "1 square, and 1 triangle in the other half",
+      "spare": "put the other 3 triangles beside it",
+      "fix": "add one more triangle, turned so the long edges meet"
+     },
+     {
+      "right": "1 square, 1 triangle above it and 1 to its right, square corners all pointing the same way as the big one: a big triangle",
+      "wrong": "1 square in the bottom corner, a second square above it that sticks out, 1 triangle to the right",
+      "spare": "put the other 3 triangles beside it",
+      "fix": "swap the upper square for a triangle"
+     },
+     {
+      "right": "3 squares, and 2 triangles that make the fourth, two by two: a big square",
+      "wrong": "3 squares, and 1 triangle in the last corner",
+      "spare": "put the other 3 triangles beside it",
+      "fix": "add one more triangle, turned so the long edges meet"
+     },
+     {
+      "right": "1 square with a triangle at each end, a short side of each against the square, the left one level with the bottom of the square, the right one level with the top: a slanted shape",
+      "wrong": "1 square in the middle, the left triangle as before, a second square at the right end that sticks out",
+      "spare": "put the other 3 triangles beside it",
+      "fix": "swap the right-hand square for a triangle"
+     }
+    ]
+   },
+   "materials": "paper pieces: 3 squares with 3-inch sides, 4 triangles made by cutting two more such squares from corner to corner | a sheet of paper | pencil",
+   "setup": "child looks away until all is laid | adult first lays the right way, to draw the outline: {right} | squares that are not used stay out of sight | then swaps to the wrong way: {wrong} | {spare}",
+   "ask": "say: somebody was in a hurry. This should fill the shape exactly | ask: what is not right? can you mend it? | one way: {fix}",
+   "watch": [
+    {
+     "see": "points to the place and mends it",
+     "means": "may compare each edge with the line",
+     "next": "mix up the pieces and let child set a wrong one for you"
+    },
+    {
+     "see": "takes everything off and starts again",
+     "means": "fair: it can be mended that way too",
+     "next": "ask at the end: what was the trouble? too big, or one missing?"
+    },
+    {
+     "see": "pushes the pieces about, adds or swaps nothing",
+     "means": "may hope that it will fit if moved",
+     "next": "trace the line at that place with a finger: what shape would just fit there?"
+    },
+    {
+     "see": "says it looks fine",
+     "means": "small gaps and overlaps are easy to miss",
+     "next": "run a finger round the line together, slowly"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "where-did-the-sides-go",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pieces": "2 paper squares with 3-inch sides",
+      "before": "8",
+      "edges": "one side of each",
+      "after": "4: a long rectangle",
+      "odd": "slides one square along, so that only part of the sides touch",
+      "oddn": "8"
+     },
+     {
+      "pieces": "1 paper square with 3-inch sides, cut from corner to corner into 2 triangles",
+      "before": "6",
+      "edges": "the two long edges",
+      "after": "4: a square",
+      "odd": "pushes two short edges together instead",
+      "oddn": "3 or 4"
+     },
+     {
+      "pieces": "1 paper square with 3-inch sides, and 1 triangle that is half of another such square",
+      "before": "7",
+      "edges": "a side of the square and a short edge of the triangle",
+      "after": "4: two of the edges run on in one straight line",
+      "odd": "pushes the long edge of the triangle to the square instead",
+      "oddn": "7, or 6 if a corner is level,"
+     },
+     {
+      "pieces": "3 paper squares with 3-inch sides",
+      "before": "12",
+      "edges": "all three, in one row,",
+      "after": "4: a longer rectangle",
+      "odd": "makes an L instead of a row",
+      "oddn": "6"
+     }
+    ]
+   },
+   "materials": "{pieces} | tape | crayon",
+   "setup": "pieces apart on the table | count together the sides of each piece: {before} altogether",
+   "ask": "ask: when we push {edges} together, how many sides will the new shape have? guess | push together, tape across the join, run a finger round the outside, count | ask: where did the others go? | answer: {after}",
+   "watch": [
+    {
+     "see": "counts only round the outside and says that the edges which touch are inside now",
+     "means": "may see why the number drops",
+     "next": "draw over the join with crayon: is it a side?"
+    },
+    {
+     "see": "guesses {before}",
+     "means": "sensible: adds them up, and forgets the join",
+     "next": "ask: can your finger still run along that edge from the outside?"
+    },
+    {
+     "see": "counts two sides that make one straight line as two",
+     "means": "close: they were two before",
+     "next": "slide a finger along: is there a corner between them?"
+    },
+    {
+     "see": "{odd}",
+     "means": "right as well",
+     "next": "count that one too: {oddn} sides"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "turn-it-or-flip-it",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "target": "a rectangle",
+      "how": "long edges together, one piece turned half round",
+      "ans": "turning is enough"
+     },
+     {
+      "target": "a kite",
+      "how": "long edges together, one piece flipped over, square corners across from each other",
+      "ans": "one has to be flipped"
+     },
+     {
+      "target": "a tall triangle",
+      "how": "6-inch edges together, one piece flipped over, so the points meet at the top",
+      "ans": "one has to be flipped"
+     },
+     {
+      "target": "a slanted shape with four sides",
+      "how": "6-inch edges together, one piece turned half round",
+      "ans": "turning is enough"
+     }
+    ]
+   },
+   "materials": "one paper rectangle, 6 inches by 3, white, one side colored lightly with crayon, then cut from corner to corner into 2 long triangles | a sheet of paper | pencil",
+   "setup": "child looks away while adult makes {target}, starting with both colored sides up: {how}; draws round it, takes the pieces away | then lays both down colored side up, pointing the same way",
+   "ask": "ask: can you fill this with both colored sides still up, only sliding and turning? or do you have to flip one over? bet, then try | answer: {ans}",
+   "watch": [
+    {
+     "see": "tries turning first, and flips only if nothing else fits",
+     "means": "tests one kind of move at a time",
+     "next": "ask: how can we tell afterwards that one was flipped? the white side shows"
+    },
+    {
+     "see": "flips a piece and says that it was turned",
+     "means": "the two words are easy to mix",
+     "next": "do both with a flat hand: turn it on the table; flip it, palm up"
+    },
+    {
+     "see": "flips both",
+     "means": "with both flipped, the two still match each other as they did before",
+     "next": "start again with the colored sides up and change only one"
+    },
+    {
+     "see": "fits it, but cannot say which move",
+     "means": "the hands may know before the words",
+     "next": "do it again slowly and say each move aloud"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "your-words-my-hands",
+   "can": "direct",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shape": "a square",
+      "pieces": "1 paper square with 6-inch sides, cut from corner to corner",
+      "start": "with the square corner pointing the same way as in the other piece"
+     },
+     {
+      "shape": "a long rectangle",
+      "pieces": "1 paper rectangle, 6 inches by 3, cut from corner to corner",
+      "start": "lying the same way as the other piece"
+     },
+     {
+      "shape": "a tall triangle with the 6-inch edges together",
+      "pieces": "1 paper rectangle, 6 inches by 3, cut from corner to corner",
+      "start": "lying the same way as the other piece"
+     },
+     {
+      "shape": "a circle",
+      "pieces": "1 paper circle, about 6 inches across, cut in half",
+      "start": "with the curved edge toward the straight edge of the other piece"
+     }
+    ]
+   },
+   "materials": "{pieces} | a sheet of paper | pencil",
+   "setup": "adult makes {shape}, draws round it, takes the pieces off | one piece back in its place | the other in your hand, {start}",
+   "ask": "say: my hands only do what you tell them: slide, turn, flip over, stop. No pointing | do exactly what child says, and no more | stop when the outline is full",
+   "watch": [
+    {
+     "see": "tells one move, looks, tells the next",
+     "means": "may see the move before it is made",
+     "next": "swap: now you give the words"
+    },
+    {
+     "see": "says only: put it there",
+     "means": "knows the place, may lack words for the move",
+     "next": "hold it still and ask: slide, turn or flip?"
+    },
+    {
+     "see": "reaches for the piece",
+     "means": "showing is easier than telling",
+     "next": "let child do it once, then tell it again to you"
+    },
+    {
+     "see": "says turn, and the piece goes round the other way",
+     "means": "one word is not enough for this",
+     "next": "ask: which way? show with a finger in the air"
+    }
+   ],
+   "safety": "adult does the cutting, scissors out of reach after | small paper pieces: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "what one cut makes": "decomposing-shapes",
+  "taking apart and building something else from the same paper": "building-and-decomposing-shapes",
+  "free pictures from shapes": "shapes-in-art",
+  "solids": "building-and-constructing",
+  "hexagon from pattern blocks": "needs a bought set; the lesson names it as an extra"
+ },
+ "wanted_games": [
+  {
+   "name": "fitPiece",
+   "shown": "an outline with one part empty and four pieces to tap, some turned; ask: which piece fills the gap?",
+   "right": "the piece with the same edges as the gap, shown turned",
+   "wrong": {
+    "same shape, too small": "leaves a gap; does not check size",
+    "a square of the same width when the gap is a triangle": "fits one edge only, lets it stick out",
+    "long triangle in the wrong hand (needs a flip)": "does not see turn against flip; use only at level 3, and say pieces may not be flipped"
+   }
+  },
+  {
+   "name": "joinedSides",
+   "shown": "two shapes slide together; ask: which shape did they make? three outlines",
+   "right": "two 3-inch squares: rectangle; two square-halves on long edges: square; square and half-square on a short edge: a four-sided shape with one slanted side",
+   "wrong": {
+    "the outline with the join still drawn as a notch": "thinks that joined edges stay outside",
+    "an outline as big as one piece only": "does not add the pieces",
+    "the right kind of shape with a corner in the straight line": "counts two edges in one line as two sides"
+   }
+  }
+ ]
+}

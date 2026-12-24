@@ -30,11 +30,22 @@ status: validated
 Listening comprehension is the ability to understand and make meaning from spoken language -- following multi-step instructions, understanding stories read aloud, and answering questions about what was heard. It is the oral counterpart of reading comprehension and typically develops ahead of it. A child who can understand complex stories read aloud but cannot yet decode text independently demonstrates that comprehension ability exists separately from reading skill.
 
 ## How It's Best Learned
-Read aloud regularly and ask questions at multiple levels: literal ("What color was the bear?"), inferential ("Why do you think she was sad?"), and predictive ("What do you think will happen next?"). Give multi-step oral directions in daily routines ("Put your shoes by the door, then wash your hands, then come to the table"). Play listening games like Simon Says to build attention and processing.
+1. Start with one silly thing to do, such as "put your sock on the book." Everyday sense cannot supply the answer. Say it once, with your hands still. Then try two things, then three. Ordinary jobs work too: shoes by the door, then wash hands. Use things too big to swallow.
+2. Read or tell a short story every day. Afterward ask one or two things, which is enough.
+3. Go from easier to harder: who, what, where; then why; then something the story hints at and does not say. Ask things only this story can answer. If somebody carries apples home in an umbrella, ask why they took it.
+4. Ask "How do you know?" after right answers as well as wrong ones. Guesses about what comes next have no wrong answer if they fit the story.
+5. Last, turn before and after around: "Before you sit, clap." Children often do it in the order they hear it.
+
+A child with few words can show the answer with toys or by pointing.
+
+If your child is stuck, go back to a story of two or three sentences. Tell it again, act it out together, then ask again.
 
 ## Common Misconceptions
-- That listening comprehension is passive -- it requires active mental work including maintaining attention, building mental images, connecting new information to prior knowledge, and drawing inferences.
-- That children who struggle with reading comprehension also lack listening comprehension -- often the bottleneck is decoding, not understanding, and listening comprehension reveals a child's true comprehension level.
+- Answers from everyday life, such as "it was raining" for an umbrella used to carry apples. Say that is often why, tell the story again and listen for this story's reason.
+- Does only the last part of a long request. Give fewer parts, then build up. It is often a matter of holding it in mind, not of not listening.
+- Does things in the order they were said when before or after turns them around. Ask which has to be done already, and say it again with first and then.
+- Says nothing. Let your child show it with toys. A quiet child may have understood.
+- For you: listening is active work, more than hearing. A child who has trouble reading a story may understand it well when it is read aloud, so try both.
 
 ## Questions
 
@@ -45,15 +56,15 @@ Read aloud regularly and ask questions at multiple levels: literal ("What color 
   answer: 1
   explanation: "The story says the bird flew to the tree 'because it started raining' and then 'hid under the leaves until the rain stopped.' Understanding why the bird moved requires connecting the cause (rain) with the action (flying to the tree). This is listening comprehension — making meaning from what you hear, not just hearing the words."
 
-- question: "Sam heard a story about a dog that ran outside when the door opened, then got lost in the rain. Why did the dog get lost?"
+- question: "Listen: A dog ran outside when the door opened. The rain washed away the smells he knew. He could not find his way home. Why could the dog not find his way home?"
   type: multiple-choice
   options:
-    - "Because the dog was hungry"
-    - "Because the dog ran outside and then it started raining"
+    - "Because he was hungry"
+    - "Because the rain washed away the smells he knew"
     - "Because someone closed the door"
-    - "Because the rain made it hard for the dog to find its way back"
-  answer: 3
-  explanation: "The story says the dog ran outside and then got lost in the rain. Rain can make it hard to see and smell, so the dog could not find its way back home. Answering this means you listened to the story, remembered the events, and figured out how they connect — that is listening comprehension."
+    - "Because he was asleep"
+  answer: 1
+  explanation: "The story says that the rain washed away the smells, and next that he could not find his way. The listener joins the two. Nothing in the story says he was hungry or asleep, or that the door was closed."
 
 - question: "Listening comprehension is passive — children who can hear clearly and recognize most of the vocabulary words in a sentence will automatically understand its full meaning."
   type: true-false
@@ -79,4 +90,4 @@ When a child hears "The dog ran under the table to hide from the thunderstorm," 
 
 Listening comprehension operates at multiple levels simultaneously. **Literal comprehension** is the most basic: what actually happened? ("The dog ran under the table.") **Inferential comprehension** requires going beyond what was said to what it implies: Why was the dog hiding? What does the dog probably feel? What might happen next? **Evaluative comprehension** asks the child to judge, connect, or apply: Have you ever felt like hiding from something scary? Inferential comprehension is particularly important because texts — spoken or written — never make everything explicit. An author who had to state every implication would never finish a sentence. Comprehension depends on the listener filling gaps with appropriate inferences, which requires both vocabulary and background knowledge.
 
-The connection between listening comprehension and reading comprehension becomes clear through a framework researchers call the **Simple View of Reading**: reading comprehension = decoding × listening comprehension. A child must be able to decode words (turn print into sounds) AND comprehend those sounds. A child with excellent listening comprehension but poor decoding will struggle to read — not because they don't understand, but because they can't get the text into their head. A child with excellent decoding but poor listening comprehension will be able to read words aloud accurately but not understand what they've read. When a child's reading comprehension lags behind their listening comprehension, the bottleneck is almost certainly in decoding — and the intervention should target phonics, not comprehension. When listening comprehension itself is weak, that is a more fundamental challenge affecting both spoken and written language, requiring work on vocabulary, background knowledge, and inference skills.
+The connection between listening comprehension and reading comprehension becomes clear through a framework researchers call the **Simple View of Reading**: reading comprehension = decoding × listening comprehension. A child must be able to decode words (turn print into sounds) AND comprehend those sounds. A child with excellent listening comprehension but poor decoding will struggle to read — not because they don't understand, but because they can't get the text into their head. A child with excellent decoding but poor listening comprehension will be able to read words aloud accurately but not understand what they've read. A child who understands a story when it is read aloud, and not when reading it alone, may need more help with reading the words. A child who finds the story hard to follow even when it is read aloud may gain more from talk, new words and stories. Many children need both, and one story cannot show which. Early on, reading is held back mostly by reading the words; understanding speech counts for more as the years go by.

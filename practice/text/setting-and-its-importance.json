@@ -1,0 +1,125 @@
+{
+ "title": "Where and when",
+ "intro": "Your child is learning that the setting is where and when a story happens. It can make the trouble or change what people can do.",
+ "errors": {
+  "place-for-time": {
+   "means": "Your child may think setting means only the place.",
+   "next": "Say, \"This one tells where. Which one tells when?\""
+  },
+  "setting-is-only-scenery": {
+   "means": "Your child may see the place as a picture behind the story.",
+   "next": "Ask, \"Would it still happen in our kitchen?\""
+  },
+  "any-place-makes-it": {
+   "means": "Your child may think the setting always decides.",
+   "next": "Ask, \"Could the same thing happen on a ship? In a school? In a castle?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "The idea may be new, or it may be a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  },
+  "taps-another-word": {
+   "means": "Your child may be guessing, or looking for the most important word.",
+   "next": "Say the sentence without that word and ask, \"What do we no longer know?\""
+  }
+ },
+ "tasks": {
+  "where-and-when": {
+   "title": "Where and when",
+   "about": "Your child works out place and time from clues."
+  },
+  "which-word-tells-when": {
+   "title": "The word for when",
+   "about": "Your child finds the word that tells when."
+  },
+  "does-the-place-make-it": {
+   "title": "Does the place matter",
+   "about": "Your child tells whether a trouble comes from the setting."
+  },
+  "move-the-story": {
+   "title": "Move the story",
+   "materials": "Nothing needed.",
+   "setup": "Read or tell this story: {story}",
+   "say": "\"Now it happens in {to}. Tell it there.\" Then ask, \"What had to change? What stayed the same?\" One view of what changes: {change}. What stays: {stay}. Ask, \"Did the place make the trouble, or did the people?\"",
+   "watch": [
+    {
+     "see": "Changes what no longer fits and keeps the heart of the story.",
+     "means": "Your child may see what a setting does.",
+     "next": "Your child picks the next place, as odd as they like."
+    },
+    {
+     "see": "Only swaps the name of the place.",
+     "means": "Your child may see it as scenery.",
+     "next": "Ask, \"What is there now that could help? What is missing?\""
+    },
+    {
+     "see": "The story becomes a different one.",
+     "means": "That can happen when the place makes the trouble.",
+     "next": "Ask, \"Which part could not come along?\""
+    },
+    {
+     "see": "Finds a clever way to keep a part you thought must go.",
+     "means": "Many answers are good.",
+     "next": "Ask, \"Would a reader believe it?\""
+    }
+   ]
+  },
+  "same-place-other-mood": {
+   "title": "Same place, new mood",
+   "materials": "Paper and a pencil.",
+   "setup": "The place is {place}. Each of you takes one mood in secret: safe and warm, or uneasy.",
+   "say": "\"Write or tell three sentences about the place. Don't say the mood, or words such as nice or scary.\" Read them to each other and guess the mood. Ask, \"Which words did it? Sounds, light or how something moved?\"",
+   "watch": [
+    {
+     "see": "Picks sounds, light or small things that carry the mood.",
+     "means": "Your child may see that the words make the mood, not the place.",
+     "next": "Swap moods and write again."
+    },
+    {
+     "see": "Says, \"It was scary.\"",
+     "means": "Your child names the mood and does not make it yet.",
+     "next": "Ask, \"What would I hear there?\""
+    },
+    {
+     "see": "You guess a different mood.",
+     "means": "Readers feel different things.",
+     "next": "Ask, \"Which word would you change?\""
+    },
+    {
+     "see": "Does not want to do the uneasy one.",
+     "means": "That is fine.",
+     "next": "Take cheerful and lonely, or sleepy and busy."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "where": "Where and when does this happen? Go by the clues. Tap one. Then tap the check mark.",
+  "where.why": "The clues fit only this place and time.",
+  "when": "Which word tells when this happens? Tap one. Then tap the check mark.",
+  "when.why": "It tells the time. The place tells where, not when.",
+  "move": "Could this happen nearly anywhere, or does the setting cause it? Tap one. Then tap the check mark.",
+  "move.s": "Take away this place or time, and the trouble is gone.",
+  "move.a": "It comes from what people do or feel. It could happen nearly anywhere.",
+  "where.farm": "Cows and a rooster mean a farm. The crowing and the milking mean morning.",
+  "where.castle": "A moat with a bridge that goes up means a castle. The sun is setting.",
+  "where.city": "Shops and a bus stop mean a city street. Snow means winter, and the lights mean evening.",
+  "where.desert": "Hot sand and no water left mean a desert. Sand is that hot when the sun is high.",
+  "where.space": "Earth looks that small only from far out in space.",
+  "where.school": "Many running feet, a ball and a bell mean recess at a school.",
+  "where.town": "Horse carts, and lamps lit by hand, mean a street long ago.",
+  "where.tide": "At low tide the sea goes out and leaves pools between the rocks.",
+  "where.storm": "Nets and a deck mean a fishing boat. Water over the side means high waves.",
+  "where.rain": "Monkeys, tall trees and warm, wet air mean a rainforest. The dripping means rain has fallen.",
+  "where.station": "A platform belongs to a train station. Only a cleaner is left, so it is late.",
+  "where.pole": "Near the North Pole the summer sun shines even at midnight."
+ }
+}

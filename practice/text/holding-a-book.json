@@ -1,0 +1,155 @@
+{
+ "title": "Holding a book",
+ "intro": "Your child is learning that a book has a top, a bottom, a front, a back and pages between, and that the story begins at the front. Pages are turned one at a time, gently from the edge. English books open with the spine on the left, while some languages, such as Arabic and Hebrew, use books that open the other way.",
+ "errors": {},
+ "tasks": {
+  "hand-it-over": {
+   "title": "Get the book ready",
+   "materials": "A picture book with a clear picture on the front.",
+   "setup": "Hold the book out to your child like this: {how}. Say nothing about it.",
+   "say": "\"Can you get the book ready to read?\" For you to know: your child {answer}, then opens it from the front.",
+   "watch": [
+    {
+     "see": "Puts it right and opens it at the front.",
+     "means": "Your child may know how a book starts.",
+     "next": "Use a book your child has never seen."
+    },
+    {
+     "see": "Opens it just as you handed it over.",
+     "means": "Your child may not have noticed, may not know yet which side is the front, or may just want to begin.",
+     "next": "Begin reading, stop and say, \"This looks odd. What can we do?\""
+    },
+    {
+     "see": "{slip}",
+     "means": "{slip_means}",
+     "next": "Put a finger on the front cover and say, \"The story starts here.\""
+    },
+    {
+     "see": "Turns the book around and around.",
+     "means": "Your child is trying it out.",
+     "next": "Look for a face or animal in a picture and ask, \"Which way is its head?\""
+    }
+   ],
+   "values": {
+    "upside down, front cover facing child": "upside down, with the front cover facing your child",
+    "back cover facing child, right way up": "right way up, with the back cover facing your child",
+    "upside down and back cover facing child": "upside down, with the back cover facing your child",
+    "turns it until the picture looks right, but starts at the back": "Turns it until the picture looks right, but starts at the back.",
+    "turns it over to the front, but opens it somewhere in the middle": "Turns it over to the front, but opens it somewhere in the middle.",
+    "may use the pictures to find the way up | front may be new": "Your child may use the pictures to find the way up. The idea of a front may be new.",
+    "may know the front, not yet that the story starts there | many pages may also have lifted at once": "Your child may know the front, but not yet that the story starts there. Many pages may also have lifted at once."
+   }
+  },
+  "page-turner": {
+   "title": "You turn the pages",
+   "materials": "You need {book}.",
+   "setup": "Sit side by side with the book flat on a table, the floor or both your laps.",
+   "say": "\"You are the page turner.\" Read or talk about each page, then say, \"Ready.\" If your child needs help, try this: {tip}.",
+   "watch": [
+    {
+     "see": "Turns one page each time.",
+     "means": "Your child can control the page and keep the order.",
+     "next": "Let your child decide when to turn."
+    },
+    {
+     "see": "Turns several pages at once.",
+     "means": "Pages may stick, or hands are still learning. Your child may also be in a hurry.",
+     "next": "Go back together and ask, \"What did we miss?\" Then {stuck}."
+    },
+    {
+     "see": "Turns back to an earlier page.",
+     "means": "Your child may like that page, or may not know which way to go.",
+     "next": "Enjoy it, then show the side where new pages wait."
+    },
+    {
+     "see": "Pulls at the page, or it tears.",
+     "means": "Your child needs a gentler grip, not a scolding.",
+     "next": "{tear}"
+    },
+    {
+     "see": "Turns before you finish.",
+     "means": "Your child wants to know what comes.",
+     "next": "Say less on each page."
+    }
+   ],
+   "values": {
+    "let child push a page over from its edge": "let your child push a page over from its edge",
+    "lift the top corner a little so child can slide a finger under": "lift the top corner a little so your child can slide a finger under",
+    "show a slow push from the edge; mend a loose page together with tape": "Show a slow push from the edge. Mend a loose page together with tape.",
+    "mend it together with tape; practice on an old catalog": "Mend it together with tape and practice on an old catalog.",
+    "mend it together with tape; use a book with thicker pages for now": "Mend it together with tape, and use a book with thicker pages for now."
+   }
+  },
+  "puppet-mix-up": {
+   "title": "Puppet's book mix-up",
+   "materials": "A sock or soft toy as a puppet, and a picture book your child knows.",
+   "setup": "Sit side by side. The puppet pretends to read and {mistake}. Do not really tear a page.",
+   "say": "Have the puppet say, \"Something is not right. Can you help me?\" Let your child show you. Then ask, \"What happens if I do it my way?\" For you to know: {fix}.",
+   "watch": [
+    {
+     "see": "Puts it right and says or shows why.",
+     "means": "Your child may know what the rule is for.",
+     "next": "Have the puppet make a new mistake."
+    },
+    {
+     "see": "Puts it right but gives no reason.",
+     "means": "Children can often do the right thing before they can say why.",
+     "next": "{try}"
+    },
+    {
+     "see": "Laughs and lets the puppet carry on.",
+     "means": "Your child may be enjoying the joke, or may not see the mix-up.",
+     "next": "Have the puppet say, \"I cannot follow my story!\""
+    },
+    {
+     "see": "Fixes something else.",
+     "means": "Your child has noticed another thing.",
+     "next": "Thank your child, then show the mix-up again more slowly."
+    }
+   ],
+   "values": {
+    "read a page upside down together, look at what goes wrong": "Read a page upside down together and look at what goes wrong.",
+    "start at the last page together, look at what goes wrong": "Start at the last page together and look at what goes wrong.",
+    "turn a bunch of pages together, look at what goes wrong": "Turn a bunch of pages together and look at what goes wrong.",
+    "only pretend with the book; pull hard on a piece of scrap paper instead, look at what happens": "Only pretend with the book. Pull hard on a piece of scrap paper instead and look at what happens."
+   }
+  },
+  "new-kind-of-book": {
+   "title": "A new kind of book",
+   "materials": "You need {thing}.",
+   "setup": "Lay {thing} on the floor, back facing up.",
+   "say": "\"How does this one work? Where does it begin?\" Let your child explore first. For you to know: {answer}. A book in another language, such as Arabic or Hebrew, may open the other way.",
+   "watch": [
+    {
+     "see": "Finds the front, then opens it.",
+     "means": "Your child is using what they know on a new thing.",
+     "next": "Look for more things with pages at home or at a library. Ask how each one opens."
+    },
+    {
+     "see": "Treats it just like a picture book.",
+     "means": "{like_means}",
+     "next": "{like_next}"
+    },
+    {
+     "see": "Asks you.",
+     "means": "Asking is a good way to find out.",
+     "next": "Look for clues together, such as a big title, the first picture and which way up the print is."
+    },
+    {
+     "see": "Uses it as a toy.",
+     "means": "Your child may not see it as a kind of book.",
+     "next": "Open it slowly yourself and find one interesting thing inside."
+    }
+   ],
+   "values": {
+    "cover on top, pages lift up": "the cover goes on top and the pages lift up",
+    "front has the title, print the right way up, pages turn from the right-hand edge": "the front has the title, the print goes the right way up and the pages turn from the right-hand edge",
+    "same as a big one: front first, one page at a time": "it works like a big one, front first and one page at a time",
+    "a sensible first try": "It is a sensible first try.",
+    "right, this one works like a picture book": "That is right, because this one works like a picture book.",
+    "ask: does that work here? what else could we try?": "Ask, \"Does that work here? What else could we try?\"",
+    "ask: what is the same as your picture books? what is different?": "Ask, \"What is the same as your picture books? What is different?\""
+   }
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "title": "Verbs",
+ "intro": "Your child is learning that a verb tells what somebody or something does, has or is. Small verbs such as is and have are easy to miss.",
+ "errors": {
+  "taps-another-word": {
+   "means": "Your child may be guessing, or may not have tried a test.",
+   "next": "Say the test for each word in turn."
+  },
+  "to-word-as-main-verb": {
+   "means": "Your child may look for the action, though the main verb is another word.",
+   "next": "Say it about another time, yesterday for now or tomorrow for the past. \"She wants to run\" becomes \"She wanted to run.\" Run stays the same."
+  },
+  "only-doing-words": {
+   "means": "Your child may think a verb is always an action you can see.",
+   "next": "Say it about another time, yesterday for now or tomorrow for the past. Point to the word that changes."
+  },
+  "fixed-label": {
+   "means": "Your child may remember one job for the word.",
+   "next": "Ask what the word does here, and whether it names something."
+  },
+  "action-in-the-meaning": {
+   "means": "Your child may go by the meaning, since something is moving.",
+   "next": "Look for my, the or a in front of the word."
+  },
+  "sense-verb-as-action": {
+   "means": "Your child may know the word as something people do.",
+   "next": "Put in is: \"The soup is salty.\" It still works, so it is a link."
+  },
+  "action-as-link": {
+   "means": "Your child may have learned a list of linking verbs.",
+   "next": "Put in is: \"The cook is the soup.\" That is silly, so it is an action."
+  }
+ },
+ "tasks": {
+  "find-the-verb": {
+   "title": "Find the verb",
+   "about": "Your child finds the main verb in a sentence."
+  },
+  "action-or-link": {
+   "title": "Action or link",
+   "about": "Your child tells an action from a word that only links."
+  },
+  "move-it-in-time": {
+   "title": "Move it in time",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {line} Leave space above it.",
+   "say": "Say, \"Now make it about yesterday. Change as little as you can.\" Your child writes or says it. For you: {past} Ask, \"Which word had to change?\" It is {v}, the main verb. Then have your child try it with a sentence from a book. If it is already past, say it about tomorrow.",
+   "watch": [
+    {
+     "see": "Changes one word and points to it.",
+     "means": "Your child may have a test that works for any sentence.",
+     "next": "Try a sentence with is or am in it."
+    },
+    {
+     "see": "Puts yesterday in front and changes nothing.",
+     "means": "Yesterday helps, but the verb must change too.",
+     "next": "Say both aloud and ask which sounds right."
+    },
+    {
+     "see": "Says goed, runned or sitted.",
+     "means": "Your child has found the verb and the rule. This verb has a form of its own.",
+     "next": "Say the form you use: {past}"
+    },
+    {
+     "see": "Changes the verb in the way your family or town says it.",
+     "means": "People speak in different ways. The test still worked.",
+     "next": "Write the form that school uses beside it."
+    },
+    {
+     "see": "Changes other words too.",
+     "means": "Your child may be telling a new story.",
+     "next": "Ask, \"Which change was needed?\""
+    }
+   ]
+  },
+  "nothing-is-happening": {
+   "title": "Nothing is happening",
+   "materials": "You need no materials.",
+   "setup": "Say the sentence: {line}",
+   "say": "Say, \"Somebody told me a verb is a doing word. Nobody is doing anything here, so there is no verb.\" Ask, \"Are they right? How would you show them?\" For you the verb is {v}. One way to show it is to say the sentence about last year and see which word changes. Ask, \"What is a better way to say what a verb is?\" It tells what somebody or something does, has or is.",
+   "watch": [
+    {
+     "see": "Finds the verb and shows it by changing the time.",
+     "means": "Your child may understand that verbs are more than actions.",
+     "next": "Have your child find a page with many calm verbs."
+    },
+    {
+     "see": "Says there is no verb.",
+     "means": "Your child learned \"doing word\", as most of us did.",
+     "next": "Try to say the sentence without {v} and ask what is missing."
+    },
+    {
+     "see": "Picks a noun.",
+     "means": "Your child may be looking for the most important word.",
+     "next": "Ask, \"Which word changes if it was last year?\""
+    },
+    {
+     "see": "Finds the verb and gives no reason.",
+     "means": "Your child has a good ear.",
+     "next": "Ask how a friend could find it too."
+    }
+   ]
+  },
+  "one-word-two-jobs": {
+   "title": "One word, two jobs",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the word {w} at the top of the page.",
+   "say": "Say, \"Make two sentences. In one it is a verb. In the other it names something.\" For you, one pair is: {a} {b} Ask, \"How do you know which is which?\" Two checks help: change the time, or put the or my in front. Then ask for another word with two jobs.",
+   "watch": [
+    {
+     "see": "Makes both and explains.",
+     "means": "Your child may look at the job instead of the word.",
+     "next": "Ask for a word with only one job, and see if it is hard to find."
+    },
+    {
+     "see": "Makes two sentences with the same job.",
+     "means": "Your child may not see the other use yet.",
+     "next": "Start one for them: \"The {w} ...\""
+    },
+    {
+     "see": "Uses a form such as painted or cooking.",
+     "means": "It is the same word in another form, so count it.",
+     "next": "Ask for the plain word next."
+    },
+    {
+     "see": "Says it is always a verb.",
+     "means": "Your child may remember a label.",
+     "next": "Read your two examples and ask which one tells what somebody does."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "verb": "Find the main verb of this sentence. Tap one. Then tap the check mark.",
+  "verb.why": "Say it about another time. If it is about now, try yesterday. If it is past, try tomorrow. The main verb changes. It can be small.",
+  "link": "Is the word in capitals an action here, or does it only link two parts? Tap one. Then tap the check mark.",
+  "link.act": "The subject does something here. Put in is, and the sentence turns silly or breaks.",
+  "link.link": "This word links the subject to what it is like. Put in is, and it still works."
+ }
+}

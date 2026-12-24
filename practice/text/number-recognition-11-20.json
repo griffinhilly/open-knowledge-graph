@@ -1,0 +1,182 @@
+{
+ "title": "Reading numbers 11 to 20",
+ "intro": "Your child is learning that two digits side by side are read as one number. 11 to 19 begin with a 1 for the ten, 20 begins with a 2 for two tens, and each number is one more than the one before.",
+ "errors": {},
+ "tasks": {
+  "whose-turn-is-it": {
+   "title": "Call the toys",
+   "materials": "Four soft toys, paper, a dark crayon and a bowl.",
+   "setup": "Take these numbers: {set}. Write each on two pieces of paper, with a line under the number. Show your child that the line goes at the bottom, because 16, 18 and 19 look like other numbers upside down. Lay one in front of a toy and put the other, folded, into the bowl. Sit where you can see the numbers.",
+   "say": "Say, \"The toys are waiting in a line. Each has a number. You call them.\" Your child draws a paper, opens it and calls the number aloud. Move the toy with the number your child called, also if it is not the one on the paper. If no toy has that number, none moves. Say, \"Nobody here has that one.\" Then look together and ask, \"Do the two papers match?\"",
+   "watch": [
+    {
+     "see": "Calls the right number.",
+     "means": "Your child may read it well.",
+     "next": "Mix in one number from below ten."
+    },
+    {
+     "see": "Says a -ty word for a teen, such as thirty.",
+     "means": "The two endings sound alike.",
+     "next": "Say both slowly. Show ten fingers and some more for the teen."
+    },
+    {
+     "see": "Reads the digits one by one, such as one, three.",
+     "means": "Your child sees two numbers side by side.",
+     "next": "Say, \"Together they have one name.\" Say it, and have your child say it after you."
+    },
+    {
+     "see": "Counts up in a whisper to get to the name.",
+     "means": "Your child may know it by its place in the count, which is a good way.",
+     "next": "Give time. Ask the same number again a little later."
+    },
+    {
+     "see": "Knows some and stops at others.",
+     "means": "Eleven, twelve and twenty give no clue in their names.",
+     "next": "Say the name and put that paper back into the bowl."
+    },
+    {
+     "see": "Shows the number and says nothing.",
+     "means": "Your child may know it and not like to say it.",
+     "next": "Let your child point to the toy while you do the calling."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "number-trail": {
+   "title": "Follow the number trail",
+   "materials": "Paper, a dark crayon and tape.",
+   "setup": "Write the numbers {range}, big, one on each paper. Stick them round the room, mixed up, at your child's eye height and the right way up.",
+   "say": "Say, \"Follow the trail. Start at {first}, then find the one that comes next. Say each one as you touch it.\" Stay where you are and do not look at the next number. On another round, do the same trail backwards.",
+   "watch": [
+    {
+     "see": "Goes from one to the next and says them.",
+     "means": "Your child may know the order and how the numbers look.",
+     "next": "Take one paper down and ask, \"Which one is gone?\""
+    },
+    {
+     "see": "Says the next word, then looks for a long time.",
+     "means": "Your child knows the count, and the numbers' look may be newer.",
+     "next": "Ask, \"What will it begin with? And what is on the right?\""
+    },
+    {
+     "see": "Goes to any paper and says the next word there.",
+     "means": "Your child may be saying the count only.",
+     "next": "Hold your finger under the number and ask, \"Does this one say it?\""
+    },
+    {
+     "see": "Does not know which word comes next.",
+     "means": "The count past ten may be new.",
+     "next": "Say the count together from ten, then look."
+    },
+    {
+     "see": "Runs about and touches them all.",
+     "means": "Moving is the fun part.",
+     "next": "Call one number at a time and say, \"Run to it.\""
+    }
+   ],
+   "safety": "Clear the floor, with no furniture to climb. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep tape away from a child who mouths things."
+  },
+  "what-could-it-be": {
+   "title": "Hidden digit guess",
+   "materials": "A card with {n} written on it, big, with a little space between the two digits. A sock.",
+   "setup": "Lay the sock over the right digit before your child looks.",
+   "say": "Say, \"A number with two digits is hiding. You can see the first one.\" Ask, \"Which numbers could it be? Tell me some.\" The answer is that {could}. Then ask, \"Can it be {no}? Why not?\" Your child makes a bet and lifts the sock. Ask, \"So which is it?\" It is {name}.",
+   "watch": [
+    {
+     "see": "Names some numbers that fit.",
+     "means": "Your child may know that the first digit narrows it down.",
+     "next": "Swap. Your child hides and you guess."
+    },
+    {
+     "see": "Says only the digit that shows.",
+     "means": "Your child is reading what is there.",
+     "next": "Say, \"Yes, and there is one more under the sock. What might that make?\""
+    },
+    {
+     "see": "Names one that does not fit.",
+     "means": "Your child may not use the first digit yet.",
+     "next": "Write it beside the card and ask, \"Do they begin alike?\""
+    },
+    {
+     "see": "Lifts the sock at once.",
+     "means": "Your child wants to know.",
+     "next": "That is fine. Read it, then hide another."
+    },
+    {
+     "see": "Says {name} at once.",
+     "means": "It was luck, or your child saw it.",
+     "next": "Ask, \"What else could it have been?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Keep the sock off faces."
+  },
+  "my-ten-and-your-some": {
+   "title": "My ten, your more",
+   "materials": "Three cards with these numbers written big and dark: {cards}.",
+   "setup": "Sit side by side with the cards in front of you both, the right way up. Hold up all ten fingers and keep them up.",
+   "say": "Say, \"I am ten. You put up {ones}.\" Ask, \"How many are we together?\" Then ask, \"Which card says that?\" Then ask, \"Which part of the card is me, and which is you?\" The card is {n}, {name}. The 1 is the ten, and the {ones} is the {ones} more.",
+   "watch": [
+    {
+     "see": "Says {name} without counting your fingers, and finds the card.",
+     "means": "Your child may use ten as a whole.",
+     "next": "Ask, \"And one finger more?\""
+    },
+    {
+     "see": "Counts all the fingers from one.",
+     "means": "This is a safe way.",
+     "next": "Say, \"I am ten already. Go on from ten.\""
+    },
+    {
+     "see": "Takes a card with the same digits the other way round.",
+     "means": "Your child may know the digits but not their places.",
+     "next": "Say, \"The ten stands first. The more comes after it.\""
+    },
+    {
+     "see": "Knows the card but says the 1 is just one.",
+     "means": "What the 1 stands for takes longer.",
+     "next": "Hold your ten fingers over the 1 on the card."
+    },
+    {
+     "see": "Finds it hard to put up {ones} fingers.",
+     "means": "Small hands take time.",
+     "next": "Use {ones} spoons in place of fingers."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "build-it-from-two-cards": {
+   "title": "Build it from cards",
+   "materials": "Five small cards with one digit each: {digits}. Draw a line under each digit so that it stays the right way up.",
+   "setup": "Mix the cards in front of your child, the right way up. Do not show the whole number anywhere.",
+   "say": "Say, \"Make {name}.\" Your child lays cards side by side. Ask, \"How did you know which goes first?\" The number is {n}. Then your child makes one of the other numbers for you to read.",
+   "watch": [
+    {
+     "see": "Lays {n}.",
+     "means": "Your child may know how the number is put together.",
+     "next": "Ask for one that differs only on the right."
+    },
+    {
+     "see": "Lays {swap}.",
+     "means": "This is common. Your child may put first what is heard first.",
+     "next": "Say, \"Every teen begins with the 1, the ten.\" Swap the two cards and read it."
+    },
+    {
+     "see": "Lays {long}.",
+     "means": "Your child may be writing all of ten, then the rest, which is a real step.",
+     "next": "Say, \"Ten and {ones}.\" The {ones} sits where the 0 was."
+    },
+    {
+     "see": "Lays only the {ones}.",
+     "means": "Your child may have heard just the first part of the word.",
+     "next": "Say both names, one after the other, and ask, \"What is missing?\""
+    },
+    {
+     "see": "Makes other numbers for fun.",
+     "means": "Your child is trying things out.",
+     "next": "Read aloud whatever comes, big ones too."
+    }
+   ],
+   "safety": "Keep the small cards away from a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

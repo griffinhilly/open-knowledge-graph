@@ -1,0 +1,59 @@
+{
+ "title": "Splitting numbers up to 5",
+ "intro": "Your child is learning that a number can be split into two parts in several ways, and the parts put together make it again. When one moves from one part to the other, both parts change and the whole stays.",
+ "errors": {
+  "one-off": {"means": "Your child may have counted the starting number, or lost one.", "next": "Hold up the first number on your fingers, then put up more, one at a time, until the whole is there."},
+  "adds-what-it-sees": {"means": "Your child may read every plus sign as \"add what you see\".", "next": "Say, \"The last number is all of them.\" Show it with blocks and cover one part."},
+  "repeats-a-number": {"means": "If it is the number at the start, your child may not know yet what the question mark stands for. If it is the total, your child may be saying where the count ended.", "next": "Put a cup over some of the blocks and say that the question mark is the cup."}
+ },
+ "tasks": {
+  "up-and-folded": {"title": "Up and folded",
+   "materials": "Just your child's hand.",
+   "setup": "Ask your child to hold up one hand with all five fingers. Say, \"Five fingers. The thumb counts too.\"",
+   "say": "\"Keep this many up: {u}.\" The others lie folded. The thumb may hold them down, and then it counts as folded. Ask, \"How many are folded? Tell me before you open your hand.\" Then ask, \"How many fingers does the hand have, up and folded together?\" The answer is {f} folded, and still five in all.",
+   "watch": [
+    {"see": "Says {f} at once or after a look.", "means": "Your child may see five as two parts.", "next": "Say, \"Show five another way. How many up, how many folded?\""},
+    {"see": "Opens the hand and counts.", "means": "It is a sure way to check.", "next": "Ask for a guess first in the next round."},
+    {"see": "Says {u}.", "means": "Your child may be telling the ones that are up.", "next": "Stroke the folded ones and ask, \"How many are asleep?\""},
+    {"see": "Says five are gone, or none are left.", "means": "Your child may think folded fingers no longer count.", "next": "Open the hand to show they are all still there, then fold again."},
+    {"see": "Cannot keep the fingers down.", "means": "Single fingers are hard to fold.", "next": "Let your child fold the fingers of your hand."}
+   ]},
+  "one-hops-over": {"title": "One hops over",
+   "materials": "{n} soft toys, or socks rolled up as sheep, and two cushions or towels for fields.",
+   "setup": "Put {a} on the first field and {b} on the second. Have your child count all of them: {n}.",
+   "say": "\"One hops from the first field to the second.\" Let your child make it hop. Before anyone counts, ask, \"How many are in each field now? How many altogether?\" Then count and see. The answer is {c} and {d}, and still {n} altogether.",
+   "watch": [
+    {"see": "Says there are still {n}, without counting.", "means": "Your child may know that moving changes the parts and not the whole.", "next": "Ask, \"How could we get no toys at all in the first field?\""},
+    {"see": "Counts all of them again.", "means": "Your child is still finding out that the number stays.", "next": "Ask first, \"Did anyone come? Did anyone go home?\""},
+    {"see": "Changes only one of the two fields.", "means": "Your child may think of where it came from, or where it went, but not both.", "next": "Let it hop back and over again. Ask, \"Who has one less now? Who has one more?\""},
+    {"see": "Says there is one more altogether.", "means": "Your child may be counting the hop as a new one.", "next": "Hop it back and forth slowly and say, \"It is the same one.\""},
+    {"see": "Lets them all hop.", "means": "The game is a good one.", "next": "Count each field after they land."}
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow. Put nothing over a face."},
+  "mend-the-dot-card": {"title": "Mend the dot card",
+   "materials": "Three pieces of paper and a crayon.",
+   "setup": "Draw a line down the middle of each paper. Draw dots in the two halves: {g1} on the first, {g2} on the second and {bad} on the third. Lay them down in any order.",
+   "say": "\"Every card should have {n} dots, counting both halves. One card came out wrong.\" Ask, \"Which one? What would you do to put it right?\" The answer: the card with {bad} has {now}. One way to mend it is to {fix}.",
+   "watch": [
+    {"see": "Counts both halves of each card and mends the right one.", "means": "Your child may know that the two parts have to make {n}.", "next": "Ask, \"Can you draw one more card for {n} that we do not have yet?\""},
+    {"see": "Picks a card because its halves look different, or look the same.", "means": "Your child may expect parts to be a certain size.", "next": "Count that card together and ask, \"Does it have {n}?\""},
+    {"see": "Looks for {n} dots in one half.", "means": "Your child may be taking one part for the whole.", "next": "Draw a finger round both halves and say, \"All of this is the card.\""},
+    {"see": "Finds the card and mends it another way.", "means": "It is right if the card now has {n} dots.", "next": "Count it together."},
+    {"see": "Mends it by drawing many more dots.", "means": "The drawing took over, or the number got lost.", "next": "Count aloud together and cover the extra dots."}
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "caterpillar-stairs": {"title": "Caterpillar stairs",
+   "materials": "{s} strips of paper, a dark crayon and a light one.",
+   "setup": "On each strip draw a caterpillar of {n} big circles. Leave the circles blank.",
+   "say": "\"Color each circle dark or light. No two caterpillars may have the same number of dark circles.\" Your child colors, and you may help. For each one ask, \"How many dark? How many light?\" When all are done, say, \"Line them up, from no dark ones to all dark.\" Ask, \"What do you see?\" There are {s} ways: {ways}.",
+   "watch": [
+    {"see": "Finds all {s} ways.", "means": "Your child may be looking for the ways one after another.", "next": "Ask, \"How can you be sure there is no other?\""},
+    {"see": "Makes two with the same number of dark circles in different places.", "means": "It is a different picture with the same two parts.", "next": "Count the dark circles on both, and ask which one could change."},
+    {"see": "Does not think of all dark or all light.", "means": "None may not seem like a part yet.", "next": "Ask, \"May a caterpillar have no dark circles at all?\""},
+    {"see": "Sees the stairs: one more dark, one less light.", "means": "Your child may see how the two parts go together.", "next": "Turn one strip face down and ask, \"What is on it?\""},
+    {"see": "Gets tired of coloring.", "means": "It is a lot of coloring.", "next": "One dot of color in each circle is enough."}
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."},
+  "find-the-other-part": {"title": "Find the other part", "about": "This checks whether your child can find the other part in a written sum."}
+ }
+}

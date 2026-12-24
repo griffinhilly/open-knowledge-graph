@@ -1,0 +1,188 @@
+{
+ "title": "Shape patterns",
+ "intro": "Your child is learning to look at one trait of a shape at a time, such as kind, color, size or the way it points. Some rows grow, and their rule says where the new pieces go.",
+ "errors": {
+  "misses-a-change": {
+   "means": "Your child may stop after the first change.",
+   "next": "Go through the list: kind, color, size, the way it points."
+  },
+  "sees-a-change-that-is-not-there": {
+   "means": "Your child may take different shapes for different in every way.",
+   "next": "Cover all but two neighbors and ask, \"What exactly is different?\""
+  },
+  "adds-the-first-step-again": {
+   "means": "Your child may be looking only at the first step.",
+   "next": "Write how many new pieces came at each step."
+  },
+  "stops-one-step-early": {
+   "means": "Your child may have lost count of the steps.",
+   "next": "Write 1, 2, 3, 4, 5 under the pictures."
+  },
+  "goes-one-step-too-far": {
+   "means": "Your child may have lost count of the steps.",
+   "next": "Write the number of the step under each picture."
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That many are new. How many are there in all?\""
+  },
+  "counts-shared-ones-twice": {
+   "means": "Your child may think of each shape or table by itself.",
+   "next": "Draw them side by side. Ask, \"What is lost, or used twice, where two meet?\""
+  },
+  "counts-only-one-part": {
+   "means": "Your child may see the shape in parts and forget one.",
+   "next": "Color each part, then count all."
+  }
+ },
+ "tasks": {
+  "what-changes": {
+   "title": "What changes?",
+   "about": "This checks whether your child can tell which traits change and which stay."
+  },
+  "how-many-pieces": {
+   "title": "How many pieces?",
+   "about": "This checks whether your child can work out how many pieces a later step has."
+  },
+  "build-the-next-one": {
+   "title": "Build the next one",
+   "materials": "You need about {m} equal squares cut from paper, or squared paper and a pencil, and a second color.",
+   "setup": "Build or draw the first three steps side by side: {s}.",
+   "say": "Ask, \"What will step 4 look like? Build it with the new pieces in the second color. Where did they go? How many are new?\" Write the number of pieces under each step: {t}. Ask, \"How many would step 10 need? Can you tell without building it?\" The new pieces go {w}. Step 10 has {n}.",
+   "watch": [
+    {
+     "see": "Says where the new pieces go, then counts.",
+     "means": "Your child may see the rule in the shape, not only in the numbers.",
+     "next": "Ask, \"What does step 20 look like? Describe it.\""
+    },
+    {
+     "see": "Adds the right number in the wrong place.",
+     "means": "Your child has the number rule, not yet the shape.",
+     "next": "Lay step 3 on top of step 4 and ask, \"What sticks out?\""
+    },
+    {
+     "see": "Grows it in another way that fits the three pictures.",
+     "means": "It counts if the rule can be said.",
+     "next": "Say both rules and compare step 5."
+    },
+    {
+     "see": "Goes on from step to step up to 10.",
+     "means": "That is right, and sure.",
+     "next": "Ask, \"Is there something in the shape that tells you step 10 at once?\""
+    }
+   ],
+   "safety": "A grown-up cuts, or your child cuts with blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "two-beats-in-one-row": {
+   "title": "Two rules in one row",
+   "materials": "You need paper and crayons.",
+   "setup": "Say, \"This row follows two rules at once. Rule one, again and again: {x}. Rule two, again and again: {y}.\"",
+   "say": "Your child draws the row, at least ten places. Ask, \"When does the very same one come back for the first time? Why there?\" Answer: at {p}. Before that there are {n}.",
+   "watch": [
+    {
+     "see": "Keeps both rules going.",
+     "means": "Your child may be holding two traits apart.",
+     "next": "Ask your child to make two rules so that nothing comes back before place 13. Try a part of three and a part of four."
+    },
+    {
+     "see": "Loses one rule on the way.",
+     "means": "Two beats at once are hard.",
+     "next": "Do rule one for the whole row in pencil, then color it by rule two."
+    },
+    {
+     "see": "Changes both together all the time.",
+     "means": "Your child may be tying one trait to the other.",
+     "next": "Write the two rules on two lines, one above the other."
+    },
+    {
+     "see": "Finds the place by looking at the rules.",
+     "means": "Your child may see how the two beats meet.",
+     "next": "Ask, \"How did you know before drawing?\""
+    }
+   ],
+   "safety": "Crayon bits are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "point up, point down (triangles)": "triangles that point up, then down"
+   }
+  },
+  "the-turning-shape": {
+   "title": "The turning arrow",
+   "materials": "You need paper, a pencil and a cut-out arrow to turn.",
+   "setup": "Draw {s}. Show your child from the same side of the table, so that up is up for both.",
+   "say": "Ask, \"What happens from one to the next?\" Let your child take the cut-out arrow and do it. Ask, \"Which way does it point in place {k}?\" The rule is {r}. Place {k}: {f}. Why: {w}.",
+   "watch": [
+    {
+     "see": "Tells the turn, not only the next picture.",
+     "means": "Your child may see the rule as a move.",
+     "next": "Ask, \"Now can you make a row with a quarter turn and a color rule?\""
+    },
+    {
+     "see": "Mixes up left and right.",
+     "means": "Your child may have the rule and not the word.",
+     "next": "Let your child show it with the arrow. Showing counts."
+    },
+    {
+     "see": "Calls each one a new shape.",
+     "means": "Your child may count the way it points as part of its name.",
+     "next": "Turn the cut-out once around and ask, \"Did it become another shape?\""
+    },
+    {
+     "see": "Turns the other way.",
+     "means": "One of the two is a slip, or the row can be read both ways, as with a half turn.",
+     "next": "Go back to the first two and turn slowly."
+    }
+   ],
+   "safety": "A grown-up cuts out the arrow, or your child cuts it with blunt scissors, sitting down.",
+   "values": {
+    "an arrow: up, right, down, left, up": "an arrow that points up, right, down, left, up",
+    "an arrow: up, down, up, down, up": "an arrow that points up, down, up, down, up",
+    "an arrow: up, left, down, right, up": "an arrow that points up, left, down, right, up",
+    "an arrow: right, right, left, right, right, left, right": "an arrow that points right, right, left, right, right, left, right"
+   }
+  }
+ },
+ "lines": {
+  "change.size": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.size.why": "All are red circles. Only large and small take turns.",
+  "change.color": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.color.why": "All are squares. Only the color changes.",
+  "change.shape": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.shape.why": "All are red. Only the shape changes.",
+  "change.two1": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.two1.why": "Both change, and they change together.",
+  "change.two2": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.two2.why": "Star and moon take turns, and so do large and small.",
+  "change.two3": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.two3.why": "All are dots. Color and size change together.",
+  "change.point": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.point.why": "It is the same arrow each time, turned a quarter.",
+  "change.many": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.many.why": "The stars stay the same. There is one more each time.",
+  "change.three": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.three.why": "All three change together.",
+  "change.point2": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.point2.why": "A triangle on its point is still a triangle. It has turned, and the color has changed.",
+  "change.fill": "What changes along this row? Tap one. Then tap the check mark.",
+  "change.fill.why": "All are squares. Striped, plain, plain comes again.",
+  "pieces.l": "How many squares are in step 5? Tap one. Then tap the check mark.",
+  "pieces.l.why": "2 more each step: 1, 3, 5, 7, 9.",
+  "pieces.stairs": "How many blocks are in step 4? Tap one. Then tap the check mark.",
+  "pieces.stairs.why": "Step 4 brings a column of 4: 6 + 4 = 10.",
+  "pieces.square": "How many tiles are in step 4? Tap one. Then tap the check mark.",
+  "pieces.square.why": "Four rows of four make 16. Seven are new.",
+  "pieces.row": "How many sticks are in step 4? Tap one. Then tap the check mark.",
+  "pieces.row.why": "Each new square needs only 3 sticks, because one is there already.",
+  "pieces.cross": "How many tiles are in step 4? Tap one. Then tap the check mark.",
+  "pieces.cross.why": "There are four arms, so 4 more each step: 9 + 4 = 13.",
+  "pieces.tri": "How many sticks are in step 5? Tap one. Then tap the check mark.",
+  "pieces.tri.why": "2 more each step: 3, 5, 7, 9, 11.",
+  "pieces.shrink": "How many bricks are in step 5? Tap one. Then tap the check mark.",
+  "pieces.shrink.why": "4 fewer each step: 20, 16, 12, 8, 4.",
+  "pieces.v": "How many birds are in step 4? Tap one. Then tap the check mark.",
+  "pieces.v.why": "One on each side makes 2 more: 5 + 2 = 7.",
+  "pieces.frame": "How many can sit at four tables? Tap one. Then tap the check mark.",
+  "pieces.frame.why": "Each new table brings 4 more seats, since nobody sits where two tables meet: 14 + 4 = 18.",
+  "pieces.doubled": "How many tips are there in step 4? Tap one. Then tap the check mark.",
+  "pieces.doubled.why": "Every tip turns into two: 4 and 4 make 8."
+ }
+}

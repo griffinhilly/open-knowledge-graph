@@ -1,0 +1,1250 @@
+{
+ "topic": "patterns-in-addition-and-multiplication-3rd",
+ "understand": {
+  "why": "the patterns have reasons: 9 is one less than 10, two fives make a ten",
+  "nines": "the digits of a number in the 9 times table add up to 9, or to another number in the 9 times table",
+  "last": "the last digit tells for 2, 5 and 10; it does not tell for 3 or 9",
+  "check": "a pattern can show that an answer is wrong; it does not prove that an answer is right",
+  "test": "one that does not fit is enough to break always; a reason is needed to be sure"
+ },
+ "can": {
+  "nines": {
+   "claim": "recognize",
+   "does": "tells which numbers are in the 9 times table"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "finds wrong answers by their pattern, and multiplies when the pattern fits"
+  },
+  "facts": {
+   "claim": "produce",
+   "does": "multiplies by 9"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the 9 times table with tens"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "finds and explains a pattern in an adding table"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "tests whether a pattern always holds"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "puts it in the wrong group",
+   "suggests": "may be a slip, or a guess between two",
+   "next": "multiply step by step and compare"
+  },
+  "goes-by-the-last-digit": {
+   "looks": "takes a number for one of the 9 times table because it ends in 9",
+   "suggests": "may use the rule that works for 5 and 10",
+   "next": "go through it: 9, 18, 27, 36; do they all end in 9?"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers: 9 × 4 is 13",
+   "suggests": "may not have looked at the sign",
+   "next": "draw the rows; is that all of them?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups",
+   "next": "take 10 times the number, then give one group back"
+  },
+  "trusts-the-pattern": {
+   "looks": "calls a wrong answer right because it fits the pattern: 5 × 17 = 95",
+   "suggests": "may take a fitting pattern for proof",
+   "next": "work it out in two parts: for 5 × 17, add 5 × 10 and 5 × 7; do you get the same answer?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "in-the-nine-times-table",
+   "can": "nines",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "nines",
+    "groups": {
+     "yes": "in the 9 times table",
+     "no": "not in it"
+    },
+    "items": [
+     {
+      "t": "27",
+      "g": "yes"
+     },
+     {
+      "t": "36",
+      "g": "yes"
+     },
+     {
+      "t": "54",
+      "g": "yes"
+     },
+     {
+      "t": "63",
+      "g": "yes"
+     },
+     {
+      "t": "72",
+      "g": "yes"
+     },
+     {
+      "t": "81",
+      "g": "yes"
+     },
+     {
+      "t": "99",
+      "g": "yes"
+     },
+     {
+      "t": "108",
+      "g": "yes"
+     },
+     {
+      "t": "117",
+      "g": "yes"
+     },
+     {
+      "t": "126",
+      "g": "yes"
+     },
+     {
+      "t": "135",
+      "g": "yes"
+     },
+     {
+      "t": "144",
+      "g": "yes"
+     },
+     {
+      "t": "153",
+      "g": "yes"
+     },
+     {
+      "t": "171",
+      "g": "yes"
+     },
+     {
+      "t": "189",
+      "g": "yes"
+     },
+     {
+      "t": "198",
+      "g": "yes"
+     },
+     {
+      "t": "19",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "29",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "39",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "49",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "59",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "69",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "109",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "139",
+      "g": "no",
+      "w": "nine",
+      "e": {
+       "yes": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "26",
+      "g": "no"
+     },
+     {
+      "t": "46",
+      "g": "no"
+     },
+     {
+      "t": "56",
+      "g": "no"
+     },
+     {
+      "t": "64",
+      "g": "no"
+     },
+     {
+      "t": "74",
+      "g": "no"
+     },
+     {
+      "t": "92",
+      "g": "no"
+     },
+     {
+      "t": "118",
+      "g": "no"
+     },
+     {
+      "t": "134",
+      "g": "no"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-that-be-right",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "right",
+    "groups": {
+     "yes": "right",
+     "no": "wrong"
+    },
+    "items": [
+     {
+      "t": "5 × 17 = 85",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 36 = 180",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 19 = 95",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 13 = 66",
+      "g": "no",
+      "w": "five"
+     },
+     {
+      "t": "5 × 17 = 84",
+      "g": "no",
+      "w": "five"
+     },
+     {
+      "t": "5 × 23 = 113",
+      "g": "no",
+      "w": "five"
+     },
+     {
+      "t": "5 × 33 = 167",
+      "g": "no",
+      "w": "five"
+     },
+     {
+      "t": "4 × 17 = 68",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "2 × 48 = 96",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "8 × 14 = 112",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "4 × 17 = 67",
+      "g": "no",
+      "w": "even"
+     },
+     {
+      "t": "6 × 13 = 79",
+      "g": "no",
+      "w": "even"
+     },
+     {
+      "t": "8 × 14 = 113",
+      "g": "no",
+      "w": "even"
+     },
+     {
+      "t": "9 × 13 = 117",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 14 = 126",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 16 = 144",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 21 = 189",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 23 = 207",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 13 = 116",
+      "g": "no",
+      "w": "nine"
+     },
+     {
+      "t": "9 × 14 = 125",
+      "g": "no",
+      "w": "nine"
+     },
+     {
+      "t": "9 × 16 = 146",
+      "g": "no",
+      "w": "nine"
+     },
+     {
+      "t": "9 × 23 = 208",
+      "g": "no",
+      "w": "nine"
+     },
+     {
+      "t": "10 × 37 = 370",
+      "g": "yes",
+      "w": "ten-ok"
+     },
+     {
+      "t": "10 × 64 = 640",
+      "g": "yes",
+      "w": "ten-ok"
+     },
+     {
+      "t": "10 × 37 = 307",
+      "g": "no",
+      "w": "ten"
+     },
+     {
+      "t": "10 × 64 = 604",
+      "g": "no",
+      "w": "ten"
+     },
+     {
+      "t": "5 × 17 = 95",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 24 = 125",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 36 = 170",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "4 × 17 = 64",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "6 × 13 = 72",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "8 × 14 = 114",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 14 = 135",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 23 = 198",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 16 = 153",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 13 = 108",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 40 = 200",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 22 = 110",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 101 = 505",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "4 × 25 = 100",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "6 × 15 = 90",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "9 × 11 = 99",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 22 = 198",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "10 × 50 = 500",
+      "g": "yes",
+      "w": "ten-ok"
+     },
+     {
+      "t": "5 × 13 = 55",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 13 = 75",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 19 = 85",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 22 = 120",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 23 = 125",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 28 = 130",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 33 = 155",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 34 = 180",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 37 = 175",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 42 = 220",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 46 = 220",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 48 = 250",
+      "g": "no",
+      "w": "five-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "2 × 27 = 44",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "2 × 36 = 62",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "2 × 48 = 86",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "2 × 39 = 68",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "4 × 13 = 42",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "4 × 16 = 68",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "4 × 19 = 86",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "4 × 23 = 82",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "4 × 25 = 110",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "4 × 27 = 98",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "6 × 14 = 74",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "6 × 15 = 80",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "6 × 17 = 92",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "6 × 24 = 134",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "8 × 12 = 86",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "8 × 13 = 94",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "8 × 16 = 138",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "8 × 25 = 180",
+      "g": "no",
+      "w": "even-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 12 = 117",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 15 = 126",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 17 = 144",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 18 = 171",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 21 = 198",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 22 = 189",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 24 = 225",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 25 = 216",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 31 = 288",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 32 = 279",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 14 = 117",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "9 × 16 = 135",
+      "g": "no",
+      "w": "nine-fit",
+      "e": {
+       "yes": "trusts-the-pattern"
+      }
+     },
+     {
+      "t": "5 × 23 = 115",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 33 = 165",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 28 = 140",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "5 × 46 = 230",
+      "g": "yes",
+      "w": "five-ok"
+     },
+     {
+      "t": "2 × 27 = 54",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "4 × 13 = 52",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "4 × 23 = 92",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "6 × 17 = 102",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "6 × 24 = 144",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "8 × 12 = 96",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "8 × 16 = 128",
+      "g": "yes",
+      "w": "even-ok"
+     },
+     {
+      "t": "9 × 12 = 108",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 17 = 153",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 24 = 216",
+      "g": "yes",
+      "w": "nine-ok"
+     },
+     {
+      "t": "9 × 32 = 288",
+      "g": "yes",
+      "w": "nine-ok"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "times-nine",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     9,
+     9
+    ],
+    "b": [
+     3,
+     12
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "ten-times-and-give-some-back",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 4,
+      "T": 40,
+      "N": 36,
+      "m": 3,
+      "o": 6
+     },
+     {
+      "n": 6,
+      "T": 60,
+      "N": 54,
+      "m": 5,
+      "o": 4
+     },
+     {
+      "n": 7,
+      "T": 70,
+      "N": 63,
+      "m": 6,
+      "o": 3
+     },
+     {
+      "n": 8,
+      "T": 80,
+      "N": 72,
+      "m": 7,
+      "o": 2
+     },
+     {
+      "n": 3,
+      "T": 30,
+      "N": 27,
+      "m": 2,
+      "o": 7
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {n} rows of ten dots",
+   "ask": "ask: how many dots? | then cross out the last dot in each row | ask: how many are left? which times table is that? | ask: why are there {m} full tens and {o} ones? | then: use it for 9 × 12 | answer: {T}; {T} − {n} = {N} = 9 × {n} | {n} dots go: one ten is broken, {o} of it stay | 9 × 12 = 120 − 12 = 108",
+   "watch": [
+    {
+     "see": "says 9 times is 10 times, less one for each row",
+     "means": "may have a reason for the pattern and a quick way too",
+     "next": "ask: how would you find 99 × 5?"
+    },
+    {
+     "see": "sees that the digits of {N} make 9 together",
+     "means": "a true pattern | not yet a reason",
+     "next": "ask: how many tens were broken? what is left of that one?"
+    },
+    {
+     "see": "takes 1 or 10 away, not {n}",
+     "means": "may cross out one dot in all, or one whole row",
+     "next": "count the crossed-out dots"
+    },
+    {
+     "see": "knows 9 × {n} by heart",
+     "means": "fine",
+     "next": "ask: how would you prove it to someone?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "four-boxes-in-a-table",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 5,
+      "p": 8,
+      "q": 9,
+      "r": 10,
+      "s": 18,
+      "mp": 15,
+      "mq": 18,
+      "mr": 20,
+      "ms": 24,
+      "x": 39,
+      "y": 38,
+      "a1": 4,
+      "b1": 6
+     },
+     {
+      "a": 4,
+      "b": 2,
+      "p": 6,
+      "q": 7,
+      "r": 8,
+      "s": 14,
+      "mp": 8,
+      "mq": 12,
+      "mr": 10,
+      "ms": 15,
+      "x": 23,
+      "y": 22,
+      "a1": 5,
+      "b1": 3
+     },
+     {
+      "a": 6,
+      "b": 7,
+      "p": 13,
+      "q": 14,
+      "r": 15,
+      "s": 28,
+      "mp": 42,
+      "mq": 48,
+      "mr": 49,
+      "ms": 56,
+      "x": 98,
+      "y": 97,
+      "a1": 7,
+      "b1": 8
+     },
+     {
+      "a": 1,
+      "b": 8,
+      "p": 9,
+      "q": 10,
+      "r": 11,
+      "s": 20,
+      "mp": 8,
+      "mq": 9,
+      "mr": 16,
+      "ms": 18,
+      "x": 26,
+      "y": 25,
+      "a1": 2,
+      "b1": 9
+     },
+     {
+      "a": 7,
+      "b": 4,
+      "p": 11,
+      "q": 12,
+      "r": 13,
+      "s": 24,
+      "mp": 28,
+      "mq": 35,
+      "mr": 32,
+      "ms": 40,
+      "x": 68,
+      "y": 67,
+      "a1": 8,
+      "b1": 5
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a square of four boxes from an adding table: rows {a} and {a1}, columns {b} and {b1} | child fills in the totals",
+   "ask": "ask: add the two boxes that lie corner to corner, then the other two. What do you notice? | ask: will that be so anywhere in the table? why? | then fill in the same four boxes for multiplying, and add corner to corner again | answer: adding: {p}, {q}, {q}, {r}; corner to corner {s} both times, since one step right and one step down add the same | multiplying: {mp}, {mq}, {mr}, {ms}; {x} and {y}, always 1 apart",
+   "watch": [
+    {
+     "see": "says why it works: both ways use the same two rows and the same two columns",
+     "means": "may have a reason that holds everywhere",
+     "next": "ask: does it work for a square of nine boxes, corner to corner?"
+    },
+    {
+     "see": "tries other places and finds it again",
+     "means": "a good test | not yet a reason",
+     "next": "ask: what does one step right do? one step down?"
+    },
+    {
+     "see": "expects the same in the multiplying table",
+     "means": "a fair guess, and testing it is the point",
+     "next": "ask: how far apart are the two totals? try another place"
+    },
+    {
+     "see": "a box is wrong",
+     "means": "a slip",
+     "next": "check each box against its row and column"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "does-it-hold-every-time",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "all numbers in the 3 times table end in 3",
+      "v": "no: 3 × 2 = 6 ends in 6",
+      "k": "one that breaks it, such as 6 or 12",
+      "nx": "ask: can you change the sentence so that it is true?",
+      "sx": "ask: show me one that does not fit"
+     },
+     {
+      "c": "all numbers in the 4 times table are even",
+      "v": "yes: 4 is two twos, so any number of fours is all pairs",
+      "k": "none can be found",
+      "nx": "ask: why can nothing ever break it?",
+      "sx": "ask: which ones did you test? is there a reason that it must be so?"
+     },
+     {
+      "c": "an odd number times an odd number is even",
+      "v": "no: 3 × 5 = 15; it is always odd",
+      "k": "one that breaks it, such as 3 × 5",
+      "nx": "ask: can you change the sentence so that it is true?",
+      "sx": "ask: show me one that does not fit"
+     },
+     {
+      "c": "if you double a number in the 3 times table, you get one in the 6 times table",
+      "v": "yes: two threes make a six, so 3 × 7 doubled is 6 × 7",
+      "k": "none can be found",
+      "nx": "ask: why can nothing ever break it?",
+      "sx": "ask: which ones did you test? is there a reason that it must be so?"
+     },
+     {
+      "c": "the digits of every number in the 9 times table add up to exactly 9",
+      "v": "no: 9 × 11 = 99, and 9 + 9 = 18; they add up to 9 or another number of the 9 times table",
+      "k": "one that breaks it, such as 99",
+      "nx": "ask: can you change the sentence so that it is true?",
+      "sx": "ask: show me one that does not fit"
+     },
+     {
+      "c": "multiplying always makes a number larger",
+      "v": "no: 1 × 7 = 7, and 0 × 7 = 0",
+      "k": "one that breaks it, such as 1 × 7",
+      "nx": "ask: can you change the sentence so that it is true?",
+      "sx": "ask: show me one that does not fit"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {c}",
+   "ask": "say: someone noticed this and says it is always so | ask: how could you test it? is it always so? | ask: if you find one that does not fit, what then? if you find none, are you sure? | answer: {v} | examples: {k}",
+   "watch": [
+    {
+     "see": "looks for one that breaks it",
+     "means": "may know that one is enough",
+     "next": "{nx}"
+    },
+    {
+     "see": "tries a few that fit and says: always",
+     "means": "may trust examples",
+     "next": "ask: which kind of number have you not tried yet? try 0, 1 and a large one"
+    },
+    {
+     "see": "gives a reason that works for every number",
+     "means": "may see that a reason does more than examples",
+     "next": "ask: can you draw your reason?"
+    },
+    {
+     "see": "says it is wrong because it sounds odd",
+     "means": "may be guessing",
+     "next": "{sx}"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "odd and even in sums": "odd-and-even-numbers-patterns-3rd",
+  "rows of numbers": "arithmetic-patterns-sequences-3rd"
+ },
+ "sources": [
+  "https://tasks.illustrativemathematics.org/content-standards/tasks/1481",
+  "https://static.ias.edu/pcmi/2005/documents/Patterns_000.pdf"
+ ],
+ "lines": {
+  "nines": "Is this number in the 9 times table, if the table goes on and on?",
+  "nines.yes": "its digits add up to 9 or 18, so it is",
+  "nines.no": "its digits add up to something that is not in the 9 times table",
+  "nines.nine": "it ends in 9, but its digits add up to something that is not in the 9 times table",
+  "right": "Is this right or wrong? Look for a pattern first. If the pattern fits, multiply to be sure.",
+  "right.yes": "the answer is right",
+  "right.no": "the answer is wrong",
+  "right.five": "a number times 5 ends in 0 or 5",
+  "right.five-ok": "it ends in 0 or 5, as it must; multiplying shows that it is right",
+  "right.even": "an even number times any whole number is even",
+  "right.even-ok": "it is even, as it must be; multiplying shows that it is right",
+  "right.nine": "the digits of a number times 9 must add up to 9 or another number in the 9 times table; here they do not",
+  "right.nine-ok": "its digits add up to 9 or 18, as they must; multiplying shows that it is right",
+  "right.ten": "a whole number times 10 ends in 0, and the other digits stay as they were",
+  "right.ten-ok": "it ends in 0 and the other digits stay as they were",
+  "right.five-fit": "it ends in 0 or 5, as it must, but multiplying gives another number",
+  "right.even-fit": "it is even, as it must be, but multiplying gives another number",
+  "right.nine-fit": "its digits add up to 9 or 18, as they must, but multiplying gives another number"
+ }
+}

@@ -20,54 +20,75 @@ status: draft
 # Point of View: Who Is Telling the Story
 
 ## Core Idea
-Every story is told by someone, and who tells it changes how the story feels. In first person, a character in the story tells it using "I" -- you see everything through their eyes. In third person, a narrator outside the story tells it using "he," "she," or "they." The point of view determines what information you get and whose thoughts and feelings you hear about.
+Every story is told by someone. Who tells it decides what you find out and whose thoughts you hear. In first person, the teller is somebody in the story and says I or we outside the quotation marks. This teller may talk mostly about somebody else, as he or she. In third person, a voice outside the story tells it and calls everybody by name, or he, she or they. It may know one person's thoughts, everybody's or nobody's. An I inside quotation marks belongs to the one who is speaking.
 
 ## How It's Best Learned
-Read a passage and figure out who is telling the story. Look for clue words: "I" means first person, "he/she/they" means third person. Try rewriting a short scene from a different character's point of view. Discuss how the story would change if a different character were the narrator.
+Take one page of a story, or listen to somebody tell one.
+
+1. Cover the words between the quotation marks. They belong to the people who speak.
+2. Look at the rest. Is there an I, me, my, we or us? Then the teller is a person in the story. This is called first person.
+3. Are there only names, he, she and they? Then a voice outside tells it. This is called third person.
+4. Ask what the teller knows: only their own thoughts, one person's, everybody's, or nobody's?
+5. Find one thing that this teller cannot know.
+6. Tell the scene again as somebody else who was there. What do you have to leave out? What can you add?
+
+If you see I and she, look at who says I. Somebody who says I can tell about her. If there is no I on the page, read one page more. If the teller seems odd, compare what the teller says with what happens.
 
 ## Common Misconceptions
-- Thinking the narrator is always the author; the narrator is a voice the author creates, not necessarily the author themselves.
-- Believing first person is always more honest; first-person narrators can be unreliable because they only know their own perspective.
-- Assuming point of view does not matter; it deeply shapes what you know and how you feel about the events.
+- You may take an I on the page to mean first person. In “I am late,” said Tom, cover the talk and look again.
+- You may take he or she on the page to mean third person. In My sister climbed the wall, and she waved, look for my.
+- You may think the teller is the author. Ask if somebody of forty can write as a seven-year-old.
+- You may think the teller knows everything. Ask how the teller could know.
+- You may think that whoever says I must be lying, or must be right. Compare the words with what happens.
 
 ## Questions
 
 ```yaml
-- question: "What is **point of view** in a story?"
+- question: "What does point of view in a story tell you?"
   type: multiple-choice
-  options: ["The author's opinion about politics", "Who is telling the story and what they know or see", "Where the story is set", "The book's title"]
-  answer: 1
-  explanation: "Point of view is whose perspective we see the story through—usually a character or a narrator."
+  options: ["Where the story happens", "How the story ends", "What the story teaches", "Who tells the story"]
+  answer: 3
+  explanation: "And with that also what we can know. A teller who was not there cannot tell what was said."
 
-- question: "In first-person point of view, the narrator uses 'I' and tells the story from their own perspective."
-  type: true-false
-  answer: true
-  explanation: "True. First-person ('I' or 'we') means you are reading the story as if that character is telling it."
-
-- question: "What is third-person point of view?"
-  type: multiple-choice
-  options: ["The author's personal opinions", "A narrator uses 'he,' 'she,' or 'they' and describes what a character experiences", "When multiple characters tell the story equally", "None of the above"]
-  answer: 1
-  explanation: "Third-person narration uses character names or pronouns like 'she' and 'he' to tell the story."
-
-- question: "All stories are told from the same point of view throughout."
+- question: "“I am late,” said Tom. This sentence is told by Tom."
   type: true-false
   answer: false
-  explanation: "False. Some stories switch point of view between chapters or characters, or show different characters' perspectives."
+  explanation: "Tom says only what stands between the quotation marks. A voice outside tells us said Tom."
 
-- question: "Tell a short story event from two different points of view. How does each one change what you understand?"
+- question: "Which sentence is told by somebody in the story?"
+  type: multiple-choice
+  options: ["“My hat!” cried Mr. Bell.", "My sister waved, and she ran off.", "Rosa hid under the table.", "They were tired and went home."]
+  answer: 1
+  explanation: "My stands outside the quotation marks, so the teller is her brother or sister. In “My hat!” the word belongs to Mr. Bell."
+
+- question: "A teller who says I can be wrong about something in the story."
+  type: true-false
+  answer: true
+  explanation: "The teller knows only what he or she saw, heard or thought. Others may have seen something else."
+
+- question: "Tell one small event twice, with two different tellers. What does the second one know that the first does not?"
   type: short-answer
-  answer: "Example: From Cat's POV: Dog is chasing me (scary). From Dog's POV: I want to play with Cat (friendly). Same event, different meanings."
-  explanation: "Good responses show how point of view changes what we know and how we feel about events."
+  answer: "Example: “Steps behind me! I ran.” and “She had lost her glove, so I ran after her. Why did she not stop?” The second teller knows that there is no danger."
+  explanation: "A good answer changes what is known, and not only the names."
 
 ```
 
 ## Explainer
 
-**Point of view** is whose eyes and mind you see the story through. It is the perspective from which the story is told. Different points of view create very different experiences when you read. Imagine a scene where one character is angry and another is sad. If you see it from the angry character's point of view, you might think the other character is weak. If you see it from the sad character's point of view, you might think the angry character is cruel. **Point of view shapes how we understand the story**.
+Every story has a teller, also called the narrator. The author makes the teller up. A writer of forty can write as a girl of seven, or as a dragon.
 
-**First-person point of view** uses "I" and "we." The narrator is a character in the story, and you only know what they know. "I walked into the forest and saw something strange" means you, the reader, are experiencing the forest through that character's eyes. You only know what they know, see what they see, and feel what they feel. This makes the story feel **intimate and personal**.
+**First person** means that the teller is in the story and says I or we: I slipped on the wet stairs.
 
-**Third-person point of view** uses "she," "he," "they," and character names. The narrator is not in the story but describes the characters from outside. "Sarah walked into the forest and saw something strange" is third-person. You know more than any single character—maybe you know what is happening to multiple people at once. Third-person can be **close** (sharing one character's feelings) or **distant** (showing you facts but not deep emotions).
+**Third person** means that a voice outside tells it: Rosa hid under the table.
 
-When you read, pay attention to who is telling the story and what they know. Ask yourself: Am I seeing only what this character sees, or do I know more? Does this character know what is about to happen, or will they be surprised like I am? Understanding point of view helps you understand the story's **tone and message**. A scary story from a frightened character's point of view feels different from one told by a brave observer. This skill makes you a more thoughtful and engaged reader.
+There is a trap. “I am late,” said Tom is third person. The I belongs to Tom, who is speaking. Look outside the quotation marks.
+
+There is another trap. My sister climbed the wall, and she waved is first person. The word my gives the teller away.
+
+What can a teller know? A teller in the story knows only what that one sees, hears, thinks or is told. A voice outside may know what is in one head, in many, or in none. Ada burns a letter and thinks that nobody sees it. Behind the curtain Tom holds his breath. The voice outside can tell us. Ada could not.
+
+A teller can be honest and wrong: I thought that all were looking at me. They were looking at the goose behind me.
+
+Some books change the teller from chapter to chapter.
+
+As you read, ask: Who tells this? How does the teller know? Who would tell it in another way?

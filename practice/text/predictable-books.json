@@ -1,0 +1,193 @@
+{
+ "title": "Books with a pattern",
+ "intro": "Your child is learning that some books are built on a pattern, such as a line that comes back, and that the pattern helps you guess what is next. Saying a book by heart and reading its letters are two things, and the first can help with the second.",
+ "errors": {},
+ "tasks": {
+  "you-read-to-me": {
+   "title": "You read to me",
+   "materials": "A book with a pattern that your child has heard many times.",
+   "setup": "Let your child hold the book. The listener is {listener}.",
+   "say": "\"Today you read it. You do {part}.\" {rest} The listener joins in and does not correct. If the listener is a toy, you speak for it. Saying it from memory and pictures is just what you want.",
+   "watch": [
+    {
+     "see": "Says their part in the right places.",
+     "means": "Your child may know how the book is built.",
+     "next": "Ask, \"How did you know it comes here?\""
+    },
+    {
+     "see": "Tells it in their own words from the pictures.",
+     "means": "That is a good way to read a picture book.",
+     "next": "Later, you read it and your child says the line that comes back."
+    },
+    {
+     "see": "Says the words before the page is turned.",
+     "means": "Your child knows what is coming.",
+     "next": "Wait for the page together."
+    },
+    {
+     "see": "Leafs through and says little.",
+     "means": "Your child may not know it well enough yet, or may want you to do it.",
+     "next": "Take turns, one page each."
+    },
+    {
+     "see": "Says \"I can't read.\"",
+     "means": "Your child may think only letters count.",
+     "next": "Say, \"You know this one by heart. Say it with me.\""
+    }
+   ],
+   "values": {
+    "nothing, only turn pages if asked": "You read nothing and only turn pages if asked.",
+    "all the other words, then stop and wait": "You read all the other words, then stop and wait.",
+    "each page up to its last word, then stop and wait": "You read each page up to its last word, then stop and wait."
+   }
+  },
+  "what-is-on-the-next-page": {
+   "title": "What comes next?",
+   "materials": "Nothing needed. You can also draw each part on folded paper and turn the pages.",
+   "setup": "Tell it like a book, and pause as if turning a page: \"{so_far} …\"",
+   "say": "Ask, \"What is on the next page?\" Then, \"How did you know?\" For you: the pattern is that {clue}. An answer that goes with it is {answer}. Also fair: {also}.",
+   "watch": [
+    {
+     "see": "Says something that goes with the pattern, and what the pattern is.",
+     "means": "Your child may be using the pattern to guess.",
+     "next": "Let your child say the page after that."
+    },
+    {
+     "see": "Says something that fits but cannot say why.",
+     "means": "Your child may feel the pattern before having words for it.",
+     "next": "Ask, \"What was the same each time?\""
+    },
+    {
+     "see": "Says something that could happen but does not follow the pattern.",
+     "means": "It is a guess of your child's own. Books do that too.",
+     "next": "Say, \"It could.\" Tell it again and listen for what is the same."
+    },
+    {
+     "see": "Says the last page again.",
+     "means": "Your child may be holding on to what was just heard.",
+     "next": "Tell it again from the start with more beat."
+    },
+    {
+     "see": "Waits for you to say it.",
+     "means": "Your child may think there is one right answer.",
+     "next": "Say, \"Nobody knows until we turn the page.\""
+    }
+   ],
+   "values": {
+    "No, and some animal is in the bath": "\"No,\" and some animal is in the bath",
+    "one more each day": "there is one more each day"
+   }
+  },
+  "it-did-not-do-it-again": {
+   "title": "Something changed",
+   "materials": "Nothing needed.",
+   "setup": "Tell it like a book, in the same voice for each part, with a short stop before the end: \"{tale}\"",
+   "say": "Ask, \"What was different at the end?\" Then, \"What did you think would happen?\" For you: in the pattern, {usual}. The change is that {twist}.",
+   "watch": [
+    {
+     "see": "Tells the change and what they had expected.",
+     "means": "Your child may be holding the pattern and the surprise side by side.",
+     "next": "Ask, \"How else could it have ended?\""
+    },
+    {
+     "see": "Laughs but does not say why.",
+     "means": "Laughing at the right spot can show that your child noticed.",
+     "next": "Tell it again, stop before the end and look at each other."
+    },
+    {
+     "see": "Tells the change only.",
+     "means": "The surprise stands out most.",
+     "next": "Ask, \"And what happened all the other times?\""
+    },
+    {
+     "see": "Tells the first part or a favorite part.",
+     "means": "Your child may like that bit best.",
+     "next": "Tell only the last two parts again."
+    },
+    {
+     "see": "Wants it to go on the same way.",
+     "means": "The pattern may feel good as it was.",
+     "next": "Tell it that way."
+    }
+   ]
+  },
+  "find-it-again": {
+   "title": "Find that word",
+   "materials": "A pattern book with the same line printed on many pages, in letters big enough to see.",
+   "setup": "Read a few pages and stop at a page with the line. Read it with your finger under the words. Show your child {bit}, and say it.",
+   "say": "Turn to another page with the same line. Ask, \"Can you find that word on this page?\" When your child points, ask, \"How can you tell it is the same one?\" Look back and compare. Your child does not have to read it.",
+   "watch": [
+    {
+     "see": "Points to the same word and says what is alike, such as a letter or the length.",
+     "means": "Your child may be looking at the print.",
+     "next": "Find it on a page further on, out of order."
+    },
+    {
+     "see": "Points to the same word but cannot say how.",
+     "means": "Your child may see that it is the same before having words for it. One find can also be luck.",
+     "next": "Name one thing that is alike, such as the first letter, and try a page further on."
+    },
+    {
+     "see": "Points to the same place on the page.",
+     "means": "Your child may remember where it was.",
+     "next": "Choose a page where the line sits somewhere else."
+    },
+    {
+     "see": "Points to the picture.",
+     "means": "Your child may think that the picture tells the words. This is usual on the way.",
+     "next": "Say, \"These marks tell me what to say,\" and put a finger under them."
+    },
+    {
+     "see": "Points to another word.",
+     "means": "Words can look much alike.",
+     "next": "Write the word on a paper slip, put it next to the page and compare."
+    },
+    {
+     "see": "Says the line by heart and does not look.",
+     "means": "Knowing it by heart is useful.",
+     "next": "Say it slowly with a finger under each word."
+    }
+   ]
+  },
+  "our-pattern-book": {
+   "title": "Our pattern book",
+   "materials": "Two sheets of paper, folded together, and crayons.",
+   "setup": "Make {pages}, and leave the last one for a surprise. Read out this line with its gaps: \"{line}\"",
+   "say": "For each page, ask your child what goes in the gaps, and let your child draw or scribble it. Write the line the same way each time. Ask, \"What happens on the last page?\" Then read the book together.",
+   "watch": [
+    {
+     "see": "Keeps the line and changes one thing.",
+     "means": "Your child is working inside a pattern.",
+     "next": "Read it to someone else."
+    },
+    {
+     "see": "Changes the line on each page.",
+     "means": "It is your child's book.",
+     "next": "Read it as it is."
+    },
+    {
+     "see": "Makes a surprise at the end.",
+     "means": "Your child is playing with what a reader expects.",
+     "next": "Ask who should hear it first."
+    },
+    {
+     "see": "Draws and does not talk.",
+     "means": "Drawing may be the part your child wants.",
+     "next": "Write down what your child tells you later, if they want to."
+    },
+    {
+     "see": "Stops after one page.",
+     "means": "One page can be enough for today.",
+     "next": "Leave it out for another day."
+    }
+   ],
+   "safety": "Use no staples or pins, only folds. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "Here is a ... . It is not a ... .": "Here is a ___. It is not a ___.",
+    "Under the bed there is a ... .": "Under the bed there is a ___.",
+    "I can see a ... , and it can see me.": "I can see a ___, and it can see me.",
+    "Good night, ... .": "Good night, ___."
+   }
+  }
+ }
+}

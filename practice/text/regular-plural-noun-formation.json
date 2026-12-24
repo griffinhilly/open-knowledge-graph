@@ -1,0 +1,161 @@
+{
+ "title": "More than one: plural endings",
+ "intro": "Your child is learning how to write more than one of something. The end of the word tells whether to add -s or -es, or to change y to i.",
+ "errors": {
+  "every-y-becomes-ies": {
+   "means": "Your child may remember the rule and not the letter before the y.",
+   "next": "Put a finger on the letter before the y."
+  },
+  "extra-beat-means-es": {
+   "means": "Your child has heard the extra beat, but the e is there already.",
+   "next": "Write horse and add one letter."
+  },
+  "letters-not-sound": {
+   "means": "Your child has seen ch, but here it sounds like k.",
+   "next": "Say the plural together and ask, \"Is there an extra beat?\""
+  },
+  "es-everywhere": {
+   "means": "Your child may be playing it safe.",
+   "next": "Say it and ask, \"Do you hear an extra beat?\""
+  },
+  "keeps-the-y": {
+   "means": "Your child may be adding -s without a look at the end.",
+   "next": "Ask, \"Which letter stands before the y?\""
+  },
+  "forgets-the-e": {
+   "means": "Your child may be adding -s to all words.",
+   "next": "Say it slowly and ask, \"How many beats?\""
+  },
+  "apostrophe-for-many": {
+   "means": "This is often seen on real signs.",
+   "next": "Ask, \"Does something belong to it?\""
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Say the word and its plural aloud, and look at the end of the word."
+  }
+ },
+ "tasks": {
+  "which-ending": {
+   "title": "Which ending?",
+   "about": "This checks whether your child can choose the ending by the end of the word."
+  },
+  "the-right-sign": {
+   "title": "The right sign",
+   "about": "This checks whether your child can find the sign that is spelled right."
+  },
+  "count-the-beats": {
+   "title": "Count the beats",
+   "materials": "You need nothing at first, then paper and a pencil.",
+   "setup": "You will say words and clap their beats.",
+   "say": "Say, \"Say each word and clap its beats: {words}.\" Then say, \"Now say more than one of each and clap again.\" The answer: {ans}. Ask, \"Which ones got a beat more? What do they sound like at the end? Try to say one without the extra beat. Why is it hard?\" Last, write them.",
+   "watch": [
+    {
+     "see": "Hears that a hiss at the end brings the extra beat.",
+     "means": "Your child may see why -es is there.",
+     "next": "Ask for another word that must get a beat more."
+    },
+    {
+     "see": "Claps right and writes horsees.",
+     "means": "Your child follows the sound, but the e was there already.",
+     "next": "Write horse, add one letter and read it."
+    },
+    {
+     "see": "Claps by letters.",
+     "means": "Your child may be counting what is written.",
+     "next": "Say, \"Close your eyes and only listen.\""
+    },
+    {
+     "see": "Says \"two dog\", with no ending.",
+     "means": "Some ways of speaking leave the ending out after a number. In Yorkshire, for one, many say five mile.",
+     "next": "Say that in school writing we add the -s."
+    }
+   ]
+  },
+  "words-from-nowhere": {
+   "title": "A made-up animal",
+   "materials": "Paper and pencils.",
+   "setup": "Draw a silly animal and write under it: one {w}. Draw a second one beside it.",
+   "say": "Say, \"Write what the two are called.\" The answer: two {p}. Ask, \"How did you know? You never saw that word before.\" Because: {why}. Then have your child invent one for you.",
+   "watch": [
+    {
+     "see": "Writes it and gives a reason from the end of the word.",
+     "means": "Your child may have a rule, not only words learned by heart.",
+     "next": "Let your child explain it to somebody else."
+    },
+    {
+     "see": "Writes it right, with no reason.",
+     "means": "The ear knows it already.",
+     "next": "Ask, \"What if it ended in x?\""
+    },
+    {
+     "see": "Says it right and writes it otherwise.",
+     "means": "Speaking comes first.",
+     "next": "Look at the last letters together."
+    },
+    {
+     "see": "Makes an odd one, like feet or mice.",
+     "means": "Some real words do that. A new word mostly takes the rule.",
+     "next": "Ask, \"Which sounds more like what others would say?\""
+    }
+   ]
+  },
+  "a-list-of-many": {
+   "title": "A list of many",
+   "materials": "Paper, a pencil, and a dictionary if you have one.",
+   "setup": "Your child will make a list.",
+   "say": "Say, \"Write a list of {what}, at least eight, more than one of each.\" Then have your child mark each one: only -s, -es, -ies, or goes its own way. Look up the ones nobody is sure about. Odd ones that may come up: {odd}. Ask, \"Which ending came up most?\"",
+   "watch": [
+    {
+     "see": "Sorts them and puts some aside.",
+     "means": "Your child may know that the rules do not cover all.",
+     "next": "Start a list of the odd ones on the wall."
+    },
+    {
+     "see": "Writes tomatos or potatos.",
+     "means": "Words in -o go two ways, as in tomatoes and pianos.",
+     "next": "Look it up. There is no safe rule."
+    },
+    {
+     "see": "Writes an apostrophe.",
+     "means": "It is seen on many signs.",
+     "next": "Ask, \"Does something belong to it?\""
+    },
+    {
+     "see": "Gives rice or milk no ending.",
+     "means": "That is right, since we do not count them one by one.",
+     "next": "Ask, \"How would you say two of them?\" One way is two bags of rice."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "end": "How do you write more than one of these? Tap one. Then tap the check mark.",
+  "end.s": "There is no hiss or buzz at the end, and no y after a consonant. Just add -s.",
+  "end.e": "The word ends in a hiss or a buzz, so -es adds a beat you can say.",
+  "end.y": "A consonant stands before the y.",
+  "end.vow": "A vowel stands before the y, so the y stays. Just add -s.",
+  "end.ehas": "You hear an extra beat, and the e is there already. Just add -s.",
+  "end.k": "Here ch sounds like k, so there is no hiss. Just add -s.",
+  "sign.peach": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.peach.why": "Peach ends in a hiss, so add -es. There is no apostrophe for more than one.",
+  "sign.puppy": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.puppy.why": "A consonant stands before the y. Change y to i and add -es.",
+  "sign.monkey": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.monkey.why": "E stands before the y, and e is a vowel. Just add -s.",
+  "sign.book": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.book.why": "There is no hiss at the end. Just add -s.",
+  "sign.bus": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.bus.why": "Bus ends in a hiss, so add -es.",
+  "sign.key": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.key.why": "E stands before the y, and e is a vowel. Just add -s.",
+  "sign.story": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.story.why": "A consonant stands before the y. Change y to i and add -es.",
+  "sign.orange": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.orange.why": "The e is there already. Add -s.",
+  "sign.brush": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.brush.why": "Brush ends in a hiss, so add -es.",
+  "sign.tray": "Which sign is right? Tap one. Then tap the check mark.",
+  "sign.tray.why": "A vowel stands before the y. Just add -s."
+ }
+}

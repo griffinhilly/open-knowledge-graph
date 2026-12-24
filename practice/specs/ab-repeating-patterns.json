@@ -1,0 +1,85 @@
+{
+ "topic": "ab-repeating-patterns",
+ "understand": {
+  "repeats": "a pattern can change at every step and still follow a rule",
+  "unit": "the part that repeats is two things together, in order",
+  "can-predict": "knowing the part that repeats tells what comes next",
+  "any-stuff": "same pattern can be made of things, sounds or moves"
+ },
+ "can": {
+  "next": {"claim":"recognize","does":"picks what comes next, also when the row stops halfway through a pair"},
+  "extend": {"claim":"produce","does":"keeps a two-part pattern going with real things"},
+  "sure": {"claim":"explain","does":"tells a repeating row from a jumbled one, says how the next thing is known"},
+  "translate": {"claim":"transfer","does":"makes the same pattern with moves or sounds"},
+  "unit": {"claim":"explain","does":"splits a row into the part that repeats"}
+ },
+ "errors": {
+  "repeats-the-last": {"looks":"picks a pair that starts with the thing already at the end","suggests":"may be starting again from what was seen last","next":"say the row aloud, leave a pause for the next word"},
+  "stops-alternating": {"looks":"gets the next one, then the same again","suggests":"may think only one step ahead","next":"add one at a time, say the whole row each time"},
+  "more-of-the-last": {"looks":"picks two more of the last thing","suggests":"may be thinking of a line of the same thing","next":"tap out the row with two different sounds"}
+ },
+ "tasks": [
+  {"id":"next-two","can":"next","mode":"CHECK","judge":"screen","medium":"screen","level":2,"gen":"nextPair","params":{"pairs":[["spoon","cup"],["star","moon"],["snail","bird"],["shoe","hat"],["drum","bell"],["fish","tree"]]},"items":6},
+  {"id":"keep-it-going","can":"extend","mode":"DO","judge":"adult","medium":"adult","level":1,"gen":"adultCard",
+   "params": {"slots":{"n":[5,6]},"rows":[
+     {"a": "spoon", "b": "fork", "extra": "cup", "need": "6 spoons, 6 forks"},
+     {"a": "big sock", "b": "small sock", "extra": "shoe", "need": "6 big socks, 6 small socks"},
+     {"a": "paper circle", "b": "paper square", "extra": "paper triangle", "need": "6 paper circles, 6 paper squares"},
+     {"a": "block lying down", "b": "block standing up", "extra": "spoon", "need": "12 blocks all alike, each longer than it is wide and thick enough to stand"}],"swap":["a","b"]},
+   "materials": "{need} | 2 of another kind: {extra}", "setup": "row of {n} on the floor, taking turns: {a}, {b}, {a}, {b} and so on | the rest mixed in one pile beside it | for the adult to know: after {a} comes {b}, after {b} comes {a}",
+   "ask": "say the row aloud together, pointing | ask child to keep it going for as long as child likes",
+   "watch": [
+    {"see":"takes turns for four or more","means":"may have the rule","next":"start a new row that begins with {b}"},
+    {"see":"puts all of one kind together, or all in the same position","means":"may be sorting | a different good idea","next":"build one pair at a time, saying both names"},
+    {"see":"adds one right, then anything","means":"may be looking only at the last thing","next":"say the whole row from the start before each new one"},
+    {"see":"uses the {extra}","means":"may be decorating, or not yet using the rule","next":"ask child to say the row aloud; listen for what does not fit"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things"},
+  {"id":"which-row-can-you-tell","can":"sure","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"where":["nearer the child","farther from the child"]},"rows":[
+     {"a": "spoon", "b": "fork", "need": "8 spoons, 8 forks"},
+     {"a": "big sock", "b": "small sock", "need": "8 big socks, 8 small socks"},
+     {"a": "paper circle", "b": "paper square", "need": "8 paper circles, 8 paper squares"},
+     {"a": "block lying down", "b": "block standing up", "need": "16 blocks all alike, each longer than it is wide and thick enough to stand"}],"swap":["a","b"]},
+   "materials": "{need}", "setup": "sit side by side, both on the same side of the rows | two rows of six | the repeating row is {where}: {a}, {b}, {a}, {b}, {a}, {b}, from left to right | the other is jumbled: {a}, {a}, {b}, {a}, {b}, {b}",
+   "ask": "ask: in which row can you tell what comes next? | then, pointing past the right-hand end of that row: what comes next there? how do you know?",
+   "watch": [
+    {"see":"picks the repeating row, says {a}, tells how it goes","means":"may know the rule makes the next one certain","next":"child makes a new row for adult to guess"},
+    {"see":"picks the repeating row, says {b}","means":"may see the pattern but lose the place | {b} is right if child is adding at the left-hand end","next":"say the row aloud together, let child say the next word"},
+    {"see":"picks the jumbled row and gives a reason","means":"may have made up a rule | listen to it","next":"test it: does that rule work from the start of the row?"},
+    {"see":"says neither, because things keep changing","means":"may think a pattern has to stay the same","next":"chant both rows, hear which one is easy to chant"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things"},
+  {"id":"say-it-with-moves","can":"translate","mode":"DO","judge":"adult","medium":"adult","level":2,"gen":"adultCard",
+   "params": {"slots":{"moves":["a clap and a knee pat","a hand on the head and a hand on the tummy","a high sound and a low sound","a big step and a tiny step"]},"rows":[
+     {"a": "spoon", "b": "fork", "need": "3 spoons, 3 forks"},
+     {"a": "big sock", "b": "small sock", "need": "3 big socks, 3 small socks"},
+     {"a": "paper circle", "b": "paper square", "need": "3 paper circles, 3 paper squares"},
+     {"a": "block lying down", "b": "block standing up", "need": "6 blocks all alike, each longer than it is wide and thick enough to stand"}],"swap":["a","b"]},
+   "materials": "{need} | a cloth", "setup": "row of six: {a}, {b}, {a}, {b}, {a}, {b} | adult does not show the moves in order",
+   "ask": "say: this row is a pattern. Now we have {moves}. Can you make the same pattern with those? | then: how is it like the row?",
+   "watch": [
+    {"see":"takes turns with the two moves, several times","means":"may see the pattern apart from the things","next":"child picks two new moves"},
+    {"see":"does one move over and over","means":"two moves may be hard to hold","next":"agree one move for each thing, adult points along the row"},
+    {"see":"does all of one, then all of the other","means":"may be sorting the moves","next":"do one pair, stop, do the pair again"},
+    {"see":"takes turns only while adult points","means":"may be following thing by thing | a step on the way","next":"cover the row with the cloth, try again"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things | clear floor for moving"},
+  {"id":"find-the-part-that-repeats","can":"unit","mode":"DO","judge":"adult","medium":"adult","level":3,"gen":"adultCard",
+   "params": {"slots":{},"rows":[
+     {"a": "spoon", "b": "fork", "need": "4 spoons, 4 forks"},
+     {"a": "big sock", "b": "small sock", "need": "4 big socks, 4 small socks"},
+     {"a": "paper circle", "b": "paper square", "need": "4 paper circles, 4 paper squares"},
+     {"a": "block lying down", "b": "block standing up", "need": "8 blocks all alike, each longer than it is wide and thick enough to stand"}],"swap":["a","b"]},
+   "materials": "{need} | two are kept aside for later", "setup": "row of six: {a}, {b}, {a}, {b}, {a}, {b} | for the adult to know: the part that repeats is {a} then {b}, three times",
+   "ask": "ask child to move the row apart into small groups, keeping the order, so every group is just the same | then: what is in each group? how many times does it repeat?",
+   "watch": [
+    {"see":"makes three groups, each {a} then {b}","means":"may see the part that repeats","next":"build a longer row by adding one more group from the two kept aside"},
+    {"see":"puts all of one kind in one group","means":"may hear same as same kind","next":"make the first group for child, ask for another just like it"},
+    {"see":"moves out single things","means":"may see one step at a time | normal, this is the hardest step","next":"chant it with a pause after every two"},
+    {"see":"makes different groups","means":"may not be checking one against another","next":"put two groups side by side, compare"}],
+   "safety": "small objects | choking risk under 3 or if child mouths things"}
+ ],
+ "left_out": {
+  "one hidden thing in a two-part row": "its neighbors give the answer away, and a guess is right half the time",
+  "patterns made only of colors": "some children see colors differently | shape or position changes too",
+  "longer patterns, AAB or ABC": "later topics"
+ }
+}

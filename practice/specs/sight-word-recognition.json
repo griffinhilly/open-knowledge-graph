@@ -1,0 +1,388 @@
+{
+ "topic": "sight-word-recognition",
+ "understand": {
+  "what": "a word is known by sight when it comes at once, without sounding out; any word can get there, also cat",
+  "how": "it gets there by being read a number of times with a look at all its letters, alone and in sentences; how many times differs from word to word and child to child",
+  "small": "small words such as in, on, not and was change what a sentence says",
+  "slow": "sounding out is right and is the way there; there is no race and no clock",
+  "both": "in one study of children of 5 to 8, words were read better in a sentence, and remembered better when practiced alone; so do both",
+  "check": "a page known by heart is not yet reading: ask for a word or a sentence out of its place"
+ },
+ "can": {
+  "matter": {
+   "claim": "transfer",
+   "does": "reads two sentences that differ in small words, and does what each says"
+  },
+  "catch": {
+   "claim": "recognize",
+   "does": "sees that a small word was read wrong, though the sentence still makes sense"
+  },
+  "smooth": {
+   "claim": "produce",
+   "does": "reads the same few sentences on several days, more words coming at once"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "builds sentences from common words and changes one word"
+  },
+  "alike": {
+   "claim": "recognize",
+   "does": "tells look-alike words apart, each in another handwriting"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "one-small-word",
+   "can": "matter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "Put the sock on the box.",
+      "two": "Put the sock in the box.",
+      "a1": "the sock is on top",
+      "a2": "the sock is inside",
+      "need": "a sock and a shoebox with a lid"
+     },
+     {
+      "one": "Tap the pot and the cup.",
+      "two": "Tap the pot, not the cup.",
+      "a1": "both get a tap",
+      "a2": "only the pot gets a tap",
+      "need": "a pot and a plastic cup"
+     },
+     {
+      "one": "I hop and you sit.",
+      "two": "You hop and I sit.",
+      "a1": "the one who reads hops, the other sits",
+      "a2": "the one who reads sits, the other hops",
+      "need": "nothing else"
+     },
+     {
+      "one": "The cup is on the bed.",
+      "two": "The cup is not on the bed.",
+      "a1": "the cup is put on the bed, so that it is true",
+      "a2": "the cup is put somewhere else, so that it is true",
+      "need": "a plastic cup and a bed; say: make it true"
+     }
+    ]
+   },
+   "materials": "{need} | two paper slips, one sentence on each, big and clear: 1. {one} 2. {two}",
+   "setup": "tell child any word child does not know yet | lay the things ready | do not read the sentences aloud",
+   "ask": "say: here is a job for you; it is on the paper | child reads the first and does it | then the second | ask: what was different this time? which word did that? | right: first {a1}; then {a2} | then child gives you one of the two to read, and checks what you do",
+   "watch": [
+    {
+     "see": "does both, points to what changed",
+     "means": "may be reading the small words, not only the big ones",
+     "next": "write a new pair together"
+    },
+    {
+     "see": "does the same thing twice",
+     "means": "may have read the big words and guessed the rest",
+     "next": "put the two slips one above the other: which word is not the same?"
+    },
+    {
+     "see": "sounds out some words, then does it",
+     "means": "that is reading",
+     "next": "read it again together; some words may come quicker"
+    },
+    {
+     "see": "reads it, then waits",
+     "means": "may be busy with the letters, not yet with the sense",
+     "next": "ask child to read it once more, then: so what do we do?"
+    },
+    {
+     "see": "asks you for a word",
+     "means": "a good way to go on",
+     "next": "tell it, and let child read the sentence from the start"
+    }
+   ],
+   "safety": "slips too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things | hop on a clear floor, not in socks"
+  },
+  {
+   "id": "toy-reads-it-nearly-right",
+   "can": "catch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The dog was in the tub.",
+      "toy": "The dog is in the tub.",
+      "ans": "it says was, not is"
+     },
+     {
+      "text": "They sat on the rug.",
+      "toy": "They sat on a rug.",
+      "ans": "it says the, not a"
+     },
+     {
+      "text": "You can have my bun.",
+      "toy": "You can have a bun.",
+      "ans": "it says my, not a"
+     },
+     {
+      "text": "She is at the top.",
+      "toy": "He is at the top.",
+      "ans": "it says She, not He; he hides inside she"
+     },
+     {
+      "text": "We ran to the van.",
+      "toy": "We ran from the van.",
+      "ans": "it says to, not from"
+     }
+    ]
+   },
+   "materials": "a soft toy | paper with this sentence, big and clear: {text}",
+   "setup": "child sits so that both see the paper | nobody reads it aloud first | point to any word child does not know yet and tell it",
+   "ask": "say: Toy wants to read too; keep your eyes on the words | Toy reads, a finger moving along: {toy} | ask: is that what it says? show me the place | answer: {ans} | after a wrong word say: it made sense, didn't it? only the letters could tell us | now and then Toy reads it right: child must notice that as well; then say: yes, that is what it says",
+   "watch": [
+    {
+     "see": "points to the word and reads it right",
+     "means": "may be checking the letters against what is heard",
+     "next": "child is Toy, and you catch it"
+    },
+    {
+     "see": "says it is wrong, cannot find where",
+     "means": "heard that something was off",
+     "next": "Toy reads again, slowly, a finger under each word"
+    },
+    {
+     "see": "says it is right when Toy read a wrong word",
+     "means": "it did make sense, so that is easy to miss",
+     "next": "say: put your finger under this word; what are its letters?"
+    },
+    {
+     "see": "says wrong each time, also when Toy is right",
+     "means": "may be guessing, or likes to catch Toy",
+     "next": "ask: which word? show me"
+    },
+    {
+     "see": "wants to read it alone",
+     "means": "fine",
+     "next": "let Toy listen"
+    }
+   ],
+   "safety": "slips too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "same-page-another-day",
+   "can": "smooth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "The dog is in the mud. He is wet. Was it fun? Yes, it was.",
+      "talk": "what would you say to the dog?",
+      "word": "was"
+     },
+     {
+      "text": "A bug is on the cup. Is it a big bug? No, it is not.",
+      "talk": "what will you do with the bug?",
+      "word": "not"
+     },
+     {
+      "text": "The cat was on my bed. I said, get off! The cat sat and sat.",
+      "talk": "what might the cat be thinking?",
+      "word": "said"
+     },
+     {
+      "text": "I have a red hat. You have a big hat. We hop to the shop.",
+      "talk": "what would you get at the shop?",
+      "word": "have"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, folded into a little book, with these sentences: {text} | crayons",
+   "setup": "a few minutes on three or four days | words child cannot sound out yet: tell them",
+   "ask": "day one: read it together, slowly, and talk about it: {talk} | child draws the picture | the next days: child reads it to you, to a toy or to someone else | no clock | on the last day ask for one sentence out of its place, and for this word alone: {word}",
+   "watch": [
+    {
+     "see": "more words come at once than on day one",
+     "means": "these words may be on the way to being known by sight",
+     "next": "look for one of them in another book"
+    },
+    {
+     "see": "says it with eyes off the page",
+     "means": "may know it by heart, which is nice, and is not yet reading",
+     "next": "ask for the last sentence first, with a finger under the words"
+    },
+    {
+     "see": "still sounds out the same words",
+     "means": "needs more meetings with them",
+     "next": "look at one of them closely: all its letters, then write it"
+    },
+    {
+     "see": "reads fast and skips words",
+     "means": "fast is not the aim",
+     "next": "say: I like to hear every word; read it to the toy, who has never heard it"
+    },
+    {
+     "see": "does not want it again",
+     "means": "enough of this one",
+     "next": "make a new little book about something child likes"
+    }
+   ],
+   "safety": "slips too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "sentence-from-slips",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slips": "I, you, can, see, the, dog",
+      "some": "I can see the dog; you can see the dog; can you see the dog"
+     },
+     {
+      "slips": "the, cat, is, was, on, my, bed",
+      "some": "the cat is on my bed; the cat was on my bed; was the cat on my bed"
+     },
+     {
+      "slips": "he, she, said, yes, no, to, me",
+      "some": "he said no to me; she said yes to me; she said no"
+     },
+     {
+      "slips": "you, and, I, have, a, big, bun",
+      "some": "I have a big bun; you have a bun; you and I have a big bun"
+     }
+    ]
+   },
+   "materials": "paper slips, one word on each, in small letters, only I is always big: {slips}",
+   "setup": "words mixed, face up | read them together first | capital letters and periods do not matter today",
+   "ask": "say: can you make a sentence out of some of these? you need not use them all | child lays it and reads it aloud, a finger under each word | then: now change one word, or swap two, so that it says something else | some that work: {some} | silly ones are fine if child can read them",
+   "watch": [
+    {
+     "see": "lays one and reads what is there",
+     "means": "may know these words and what they do in a sentence",
+     "next": "one of you closes the eyes, the other changes a word: what is new?"
+    },
+    {
+     "see": "lays it in the wrong order and says it in the right one",
+     "means": "knows what it should say",
+     "next": "read it with a finger, just as it lies; laugh; mend it"
+    },
+    {
+     "see": "lays words in a row without a sentence",
+     "means": "knows words one by one",
+     "next": "you say a short sentence; child finds the words"
+    },
+    {
+     "see": "needs a word that is not there",
+     "means": "has something to say",
+     "next": "write a new slip"
+    },
+    {
+     "see": "mixes up two words",
+     "means": "they may look alike",
+     "next": "put the two side by side: where are they different?"
+    }
+   ],
+   "safety": "slips too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "words-across-the-room",
+   "can": "alike",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "the island",
+      "the bear's cave",
+      "supper"
+     ]
+    },
+    "rows": [
+     {
+      "words": "on, no, not",
+      "twins": "on and no",
+      "help": "start at the left: which letter is first?"
+     },
+     {
+      "words": "he, the, she",
+      "twins": "he, the and she",
+      "help": "what stands in front of the letters h and e?"
+     },
+     {
+      "words": "for, of, or",
+      "twins": "for, of and or",
+      "help": "say each letter from the left, then the word"
+     },
+     {
+      "words": "is, his, has",
+      "twins": "his and has",
+      "help": "look at the letter in the middle"
+     },
+     {
+      "words": "my, me, we",
+      "twins": "me and we",
+      "help": "look at the first letter: small m has humps at the top, small w is open at the top"
+     }
+    ]
+   },
+   "materials": "paper slips, two of each word, every one written differently: thin, thick, in capital letters if child knows them, in another person's hand: {words} | tape",
+   "setup": "only words you have looked at together before | tape each slip flat all round, on a clear floor, a small step apart | or lay them along a table, for a finger or a toy car to go along",
+   "ask": "say: this is the way to {place}; each word lets you pass when you have read it | child goes from one to the next and reads each aloud | take all the time you need | on the way back child chooses the way | easy to mix up here: {twins}",
+   "watch": [
+    {
+     "see": "reads each one, whoever wrote it",
+     "means": "may know the letters of the word and not only its look",
+     "next": "use one of them in a note today"
+    },
+    {
+     "see": "mixes up these: {twins}",
+     "means": "they share letters",
+     "next": "lay the two side by side; {help}"
+    },
+    {
+     "see": "knows it in one writing and not in another",
+     "means": "a new look makes it new again",
+     "next": "find the same letters in both, one by one"
+    },
+    {
+     "see": "rushes across and says any word",
+     "means": "moving is more fun just now",
+     "next": "let child go across once for fun; then read just three"
+    },
+    {
+     "see": "sounds one out",
+     "means": "a good way to get past",
+     "next": "say: yes; go on"
+    }
+   ],
+   "safety": "slips taped flat, bare feet, no running | slips too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "which part of a word is odd, building it from slips, one word alone, the word on a book page": "sight-words has them",
+  "sounding out short words": "decoding-cvc-words has it",
+  "flash cards against a clock, words per minute": "speed is not the aim at this age, and a race rewards guessing",
+  "how many words by when": "no good evidence for one number",
+  "any screen task": "no game can show a printed sentence or hear a child read"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "topic": "repetition-and-patterns",
+ "understand": {
+  "comes-back": "some words, events or beats in a story come back",
+  "join": "once you know the part, you can say it too | listening is also fine",
+  "same-and-new": "in many stories something stays the same and one thing changes each time",
+  "tool": "the teller does it on purpose | it helps people remember"
+ },
+ "can": {
+  "join": {
+   "claim": "produce",
+   "does": "joins in when a repeated line comes round"
+  },
+  "sort": {
+   "claim": "explain",
+   "does": "says what stays the same and what changes"
+  },
+  "carry": {
+   "claim": "transfer",
+   "does": "makes the next round of the story in the same pattern"
+  },
+  "notice": {
+   "claim": "recognize",
+   "does": "notices when a repeated line is changed"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes up a line that comes back in own story"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-line-comes-back",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "an ant",
+      "first": "a puddle",
+      "second": "a stone",
+      "third": "a stick",
+      "line": "Oh dear, oh my, I will walk on by."
+     },
+     {
+      "who": "a duck",
+      "first": "a snail",
+      "second": "a frog",
+      "third": "a cow",
+      "line": "Too slow, too slow, and home I go."
+     },
+     {
+      "who": "a mouse",
+      "first": "a boot",
+      "second": "a bucket",
+      "third": "a sleeping dog",
+      "line": "Tiptoe, tiptoe, quiet as snow."
+     }
+    ]
+   },
+   "materials": "none | you tell it, no book needed",
+   "setup": "sit close | tell a very short story in your own words: {who} is on the way home; meets {first}, then {second}, then {third}",
+   "ask": "at each meeting say, with the same voice and the same beat: {line} | first two times say it all | third time say only the beginning, stop, wait about five seconds | then finish it and bring {who} home",
+   "watch": [
+    {
+     "see": "says the rest of the line",
+     "means": "caught the line and knew when it was due",
+     "next": "tell it again; child says the whole line"
+    },
+    {
+     "see": "says part, or the beat without the words",
+     "means": "has the rhythm first | that counts",
+     "next": "say it together, clap the beat"
+    },
+    {
+     "see": "joins in from the second time",
+     "means": "quick to catch it",
+     "next": "let child choose who comes next"
+    },
+    {
+     "see": "listens and smiles",
+     "means": "listening is taking part",
+     "next": "you finish the line; same story another day"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-more-round",
+   "can": "carry",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "A turnip was stuck. The farmer pulled, and it would not come out. The farmer called the dog. They pulled, and it would not come out.",
+      "props": "a sock to pull on",
+      "fits": "someone new pulls, and it is still stuck"
+     },
+     {
+      "start": "Bear could not sleep. Owl said: try counting. It did not help. Rabbit said: try a song. It did not help.",
+      "props": "soft toys",
+      "fits": "someone gives a new idea, and it does not help"
+     },
+     {
+      "start": "A hat blew by. The cat tried it on: too big. The hen tried it on: too big.",
+      "props": "a hat",
+      "fits": "someone new tries it on, and it does not fit; too small is right too, such as for an elephant"
+     }
+    ]
+   },
+   "materials": "none | {props} if wanted",
+   "setup": "tell the start: {start}",
+   "ask": "say: and then? your turn, who or what comes next? | child tells one more round | answer, for example: {fits}",
+   "watch": [
+    {
+     "see": "brings someone new, the same kind of thing happens again",
+     "means": "may see the pattern of the story",
+     "next": "child tells two rounds, you end it"
+    },
+    {
+     "see": "ends the story",
+     "means": "has had enough rounds | an ending is a good idea too",
+     "next": "agree; next time ask before the end"
+    },
+    {
+     "see": "repeats the last one",
+     "means": "holds on to what was said",
+     "next": "ask: who has not come yet?"
+    },
+    {
+     "see": "goes off into another story",
+     "means": "own ideas",
+     "next": "follow it; is there a part that comes back?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "spot-the-slip",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "change": [
+      "swap one word for a silly one",
+      "leave out the last word",
+      "say it in the wrong order"
+     ]
+    }
+   },
+   "materials": "a story or song with a line that comes back, which child knows well",
+   "setup": "read or sing it as usual until the line has come twice",
+   "ask": "next time the line comes, {change} | go on as if nothing happened, then stop and wait | if nothing: ask, how does that line go?",
+   "watch": [
+    {
+     "see": "stops you, laughs, or says the right words",
+     "means": "knows the line well enough to expect it",
+     "next": "child changes the line, you spot it"
+    },
+    {
+     "see": "looks up, says nothing",
+     "means": "may have noticed",
+     "next": "say: something was odd; what was it?"
+    },
+    {
+     "see": "joins in with the line the way you said it",
+     "means": "following you, or likes it",
+     "next": "say both; which one is in the book?"
+    },
+    {
+     "see": "is annoyed",
+     "means": "likes it the way it goes",
+     "next": "say sorry, read it right"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-or-new",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "source": [
+      "a book with a line that comes back",
+      "a song with a chorus",
+      "an old tale you tell from memory in which something happens three times"
+     ]
+    }
+   },
+   "materials": "{source}",
+   "setup": "just after the story, or the song",
+   "ask": "ask: what was the same every time? | then: what was different each time? | then clap or tap one line together | answer: look back and listen again; it may be words, something that happens, or a beat",
+   "watch": [
+    {
+     "see": "tells something that stayed and something that changed",
+     "means": "may see how the story is built",
+     "next": "look for the same in another story"
+    },
+    {
+     "see": "tells only the repeated words",
+     "means": "the easiest part to hear",
+     "next": "ask: and what was new the next time?"
+    },
+    {
+     "see": "tells the ending or the best part",
+     "means": "remembers what mattered",
+     "next": "say yes; then go back to the first two rounds"
+    },
+    {
+     "see": "wants it again",
+     "means": "good reason to hear it again",
+     "next": "before you start, choose one thing to listen for"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "our-own-refrain",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "getting dressed",
+      "a walk or a bus ride",
+      "making a sandwich",
+      "getting ready for bed"
+     ]
+    }
+   },
+   "materials": "none | toys if wanted",
+   "setup": "think of something you did together: {what}",
+   "ask": "tell it as a story, in short steps | child makes up a line to say after each step, words or just sounds | say it together each time",
+   "watch": [
+    {
+     "see": "makes up a line and keeps it",
+     "means": "owns the pattern",
+     "next": "tell it to someone else, line and all"
+    },
+    {
+     "see": "changes it each time",
+     "means": "playing with it",
+     "next": "ask: which one shall we keep? or keep them all"
+    },
+    {
+     "see": "makes a noise or a move",
+     "means": "a repeated part need not be words",
+     "next": "all join in with the noise"
+    },
+    {
+     "see": "has no idea",
+     "means": "may want to hear one first",
+     "next": "offer a silly one: and off we went, bump bump"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "saying a line along with a person is the skill",
+  "guessing what a whole book will do": "predictable-books covers it",
+  "rhyming words": "nursery-rhymes and phonemic-awareness cover them",
+  "patterns of shapes and colors": "ab-repeating-patterns covers them",
+  "how loudly a child joins in": "joining in is an invitation, not a test"
+ }
+}

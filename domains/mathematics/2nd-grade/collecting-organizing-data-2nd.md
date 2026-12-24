@@ -20,10 +20,18 @@ status: validated
 # Collecting and Organizing Data
 
 ## Core Idea
-Data collection involves asking a question and recording answers. Data is organized in lists, tally charts, or tables by category. Organization makes it easier to see patterns and create graphs.
+Data are answers or numbers that you collect to find something out. You begin with a question. Then you ask people or count things, and you write down what you get. Next you sort it. You can use a list, a tally chart or a table. When your answers are sorted, you can quickly see which one has the most and which one has the fewest. You can also draw a graph from your table and show it to somebody.
 
 ## How It's Best Learned
-Have learners choose a survey question with three or four fixed choices, ask classmates, and tally each answer as it comes in. Then turn the tallies into a table of totals and check that the totals add up to the number of people asked. Setting the raw list of answers beside the finished tally chart shows what organizing adds.
+1. Choose a question with three or four fixed answers and one for something else.
+2. Ask people at home, neighbors you know or relatives by phone, and count your child too. With few people, have your child count things instead, such as birds, cars or books.
+3. Have your child make one mark for each answer, in its row, as it comes. The fifth mark goes across.
+4. Write the totals in a table and add them. Does it make the number of answers?
+5. Lay the plain list beside the marks. Ask, "What do you see faster now? What does the list still tell that the table does not?" The list can tell who said it, and when.
+
+Ask only people you know, and do not write the names of others on something you share.
+
+If your child is stuck, read the answers aloud one by one. Your child makes one mark for each and crosses it off.
 
 ## Common Misconceptions
 - Any question works for a survey. (Open questions such as "What do you like to do?" often give answers too scattered to group, while fixed choices give clear categories.)
@@ -37,44 +45,52 @@ Have learners choose a survey question with three or four fixed choices, ask cla
   type: multiple-choice
   options:
     - "She is done — the list is the data"
-    - "She should create a tally chart, grouping each answer under the correct season"
+    - "She should make a tally chart of the seasons"
     - "She should ask the question again to double-check"
-    - "She should draw a picture for each answer"
+    - "She should draw a picture for each of the 25 answers"
   answer: 1
-  explanation: "A list of 25 scattered answers is hard to use — you can't easily see which season got the most votes or how the counts compare. A tally chart organizes the answers by category (one column per season), making it easy to see how many people chose each one. Organization is what turns raw data into usable information. The list is step 1; the tally chart is step 2."
+  explanation: "In a list of 25 mixed answers, it is hard to see which season has the most. A tally chart has one row for each season and one mark for each answer. Then you count the marks in each row."
 
 - question: "A student wants to find out which lunch choice is most popular in her class. She collects 20 responses but doesn't separate them by category. Why is this a problem?"
   type: multiple-choice
   options:
     - "It isn't a problem — she can count all 20 to get the answer"
-    - "She can't tell how many chose each option without organizing by category, so she can't identify the most popular one"
+    - "She does not know yet how many chose each lunch"
     - "She needs more than 20 responses before organizing"
     - "Data collection doesn't require a question first"
   answer: 1
-  explanation: "Having 20 responses scattered in a list doesn't tell you how many chose pizza vs. sandwiches vs. salad. To find the most popular option, you need to count how many chose each category — which requires organizing. The question 'which is most popular?' can only be answered by comparing category totals, and that comparison is only possible after organizing the data."
+  explanation: "A list of 20 answers mixes the lunches. Make a row for each lunch and one mark for each answer. Then count the marks. The largest number is the most popular lunch."
 
 - question: "Tally marks are grouped in sets of five (four vertical marks, then a diagonal crossing mark) to make counting faster."
   type: true-false
   answer: true
-  explanation: "Grouping tally marks in fives lets you count by 5s instead of 1s, which is much faster for large datasets. Four marks with a diagonal cross equals one group of 5 — you count the groups (5, 10, 15...) then add any remaining single marks. This is a practical efficiency that makes tally charts much easier to read than a long row of individual marks."
+  explanation: "Four marks and one mark across them make 5. You count the bundles by fives: 5, 10, 15. Then you add the single marks. That is faster than counting a long row one by one."
 
-- question: "You can create an accurate graph from a data set without organizing it first."
+- question: "Eight people each gave one answer. The table says: soup 3, rice 3, pizza 1. The table is complete."
   type: true-false
   answer: false
-  explanation: "Graphs take their numbers from an organized table — each bar height or picture column comes from a category count. If the data is not organized into categories with accurate totals, the graph will be wrong or impossible to construct. Organization is the required step between collecting raw data and displaying it graphically."
+  explanation: "3 and 3 and 1 make 7, but there were 8 answers, so one is missing. When each person gives one answer, the totals must add up to the number of people."
 
 - question: "Why does organizing data into a tally chart and then a table make it more useful? What does organization do that a raw list can't?"
   type: short-answer
-  answer: "Organization groups responses by category and converts them into counts. A raw list shows individual responses one at a time with no summary — you'd have to read through all of them and keep a running tally in your head. A tally chart and table show each category's total clearly, making patterns visible at a glance: which category is largest, which is smallest, how close the counts are. Organization makes comparison possible."
-  explanation: "Data collection answers a question, but the raw collected data is like ingredients before cooking. The tally chart and table are the prep work that transforms the ingredients into something useful. Without this step, the data exists but can't do its job of revealing patterns."
+  answer: "A list shows one answer after the other, and you must read all of it to find out how many chose each. A tally chart and a table put the same answers together and give a number for each. So you see at once which has the most and the fewest."
+  explanation: "20 answers in a list look mixed up. In a table with four rows, you compare just four numbers. The table does not tell who said what. For that you need the list."
 ```
 
 ## Explainer
 
-You already know that objects and information can be sorted into categories — that's the foundation of data work. Now you're going to learn how to *collect* that information on purpose and *organize* it so it's easy to use. The key insight is that data collection always starts with a **question**: "What is your favorite lunch?" or "How many pets does each person in our class have?" The question determines what you'll record.
+Start with a clear question. Here is one: which lunch do you like best, soup, rice, pizza or something else? A few fixed choices give you answers that you can count. The choice for something else gives every answer a place.
 
-Once you have a question, you need a way to gather and keep track of the answers. The simplest method is a **list** — just write down each response as it comes. But lists get messy fast. **Tally marks** are much more useful: you make a mark for each response in the right category column, and every fifth mark crosses through the previous four, making groups of five easy to count. A tally chart lets you record data live (as people answer) without needing to stop and count.
+Now ask your question. You can write a list, with each answer as it comes. A list is easy to write, but it is slow to read.
 
-After collection, you organize the tallies into a **table** by converting each group of marks into a number. This is the organized version of your raw data — each row shows a category and its total count. Organized data in a table has a huge advantage over a messy list: you can immediately see which category is largest, which is smallest, and how the counts compare. Patterns that were invisible in the raw answers become obvious.
+A tally chart is quicker to read. Make one row for each choice. Make one mark in the right row for each answer. The fifth mark goes across the other four. Then you can count by fives. Say a row has three bundles and 2 more marks. You count 5, 10, 15, 16, 17.
 
-The reason organization matters so much is that it's the bridge to graphs. The picture graphs and bar graphs you'll create next take their numbers directly from a well-made table. If your table is sloppy or a category is missing, the graph will be wrong. Think of collecting as gathering the ingredients and organizing as the prep work — you can't cook (or graph) until the prep is done carefully.
+Next, make a table. Write the number of marks for each row.
+
+Try it with these eight answers: soup, rice, soup, pizza, rice, soup, soup, rice. Soup gets 4, rice gets 3 and pizza gets 1.
+
+Check your table. When each person gives one answer, the numbers add up to the number of people. Here 4 and 3 and 1 make 8, and there were eight answers.
+
+The table shows at once that soup has the most. It does not show who said what, or when. So keep your list if you may need that.
+
+Picture graphs and bar graphs take their numbers from your table. If a number in the table is wrong, the graph will be wrong too.

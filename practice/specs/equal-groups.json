@@ -1,0 +1,479 @@
+{
+ "topic": "equal-groups",
+ "understand": {
+  "same": "equal groups have the same number in each group",
+  "not-look": "size, kind, color, spacing and container do not matter",
+  "two": "two numbers tell the story: how many groups, how many in each",
+  "total": "when groups are equal, one group tells you about all of them"
+ },
+ "can": {
+  "build": {
+   "claim": "produce",
+   "does": "orders equal groups by two numbers and checks them"
+  },
+  "even": {
+   "claim": "produce",
+   "does": "moves things until all groups have the same number"
+  },
+  "spot": {
+   "claim": "recognize",
+   "does": "finds the group whose number is different, whatever it looks like"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "finds equal groups in real life, tells both numbers"
+  },
+  "one": {
+   "claim": "explain",
+   "does": "works out the total from one open group"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "compares 3 groups of 2 with 2 groups of 3"
+  }
+ },
+ "errors": {
+  "nearly-equal": {
+   "looks": "picks a tray where one plate has one more or one less",
+   "suggests": "may look without counting every plate",
+   "next": "count each plate aloud and say its number; are all the numbers the same?"
+  },
+  "any-groups": {
+   "looks": "picks a tray with quite different numbers",
+   "suggests": "may have compared only two of the plates, may take equal to mean things in groups, or may be guessing",
+   "next": "count all three plates aloud | then two plates only: give each the same number, add one to a plate and ask what changed"
+  }
+ },
+ "tasks": [
+  {
+   "id": "boss-of-the-bowls",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "spoons",
+      "large blocks",
+      "socks"
+     ]
+    }
+   },
+   "materials": "16 {things} | 4 bowls",
+   "setup": "bowls empty, {things} in a pile | child is the boss and only talks",
+   "ask": "say: tell me how many bowls you want, two, three or four, and how many {things} in each, two, three or four, the same in every bowl | adult says both numbers back, then fills the bowls, and puts one too few in the last bowl without a word | wait: does the boss notice? | only then ask: is that what you ordered? show me",
+   "watch": [
+    {
+     "see": "checks each bowl, mends the short one",
+     "means": "may use the same number for every group",
+     "next": "ask: how many {things} are there altogether?"
+    },
+    {
+     "see": "counts the bowls, not what is in them",
+     "means": "may be thinking of one of the two numbers",
+     "next": "ask: what did you order for each bowl?"
+    },
+    {
+     "see": "gives a different number for each bowl",
+     "means": "a real order | not equal groups yet",
+     "next": "fill it as told; then ask for one number for all the bowls"
+    },
+    {
+     "see": "does not notice the short bowl",
+     "means": "may trust the adult, or be watching the filling",
+     "next": "tip out the last bowl and one other, lay the {things} side by side"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "which-group-has-to-change",
+   "can": "spot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g1": "4 spoons in a long, spread-out row",
+      "g2": "4 spoons in a tight pile",
+      "g3": "5 spoons in a tight pile",
+      "all": "13 spoons",
+      "ans": "the pile of 5: take one away",
+      "lure": "the spread-out row",
+      "why": "how much space a group takes"
+     },
+     {
+      "g1": "3 big socks",
+      "g2": "3 teaspoons",
+      "g3": "4 teaspoons",
+      "all": "3 big socks and 7 teaspoons",
+      "ans": "the 4 teaspoons: take one away",
+      "lure": "the socks",
+      "why": "the kind or the size of the things"
+     },
+     {
+      "g1": "2 blocks in a bowl",
+      "g2": "2 blocks on the table, no bowl",
+      "g3": "3 blocks in a bowl",
+      "all": "7 large blocks and 2 bowls",
+      "ans": "the 3 blocks: take one away",
+      "lure": "the blocks without a bowl",
+      "why": "the bowl"
+     },
+     {
+      "g1": "3 large blocks",
+      "g2": "3 blocks built into a tower",
+      "g3": "2 large blocks",
+      "all": "8 large blocks",
+      "ans": "the 2 blocks: put one more",
+      "lure": "the tower",
+      "why": "how the things are arranged"
+     }
+    ]
+   },
+   "materials": "{all} | two spares of each kind",
+   "setup": "three groups, in any order: {g1}; {g2}; {g3}",
+   "ask": "say: two groups have the same number, one does not | ask: which one would you change, so that all are equal? what would you do? | answer: {ans} | changing the other two to match it is right too",
+   "watch": [
+    {
+     "see": "counts or matches, then changes the number",
+     "means": "may go by how many, not by the look",
+     "next": "adult covers one group; child makes a new one to match the others"
+    },
+    {
+     "see": "wants to change {lure}",
+     "means": "may be looking at {why}",
+     "next": "say: only how many counts; touch and count each group"
+    },
+    {
+     "see": "changes things until all three look alike",
+     "means": "careful | another meaning of the same",
+     "next": "ask: how many are in each now?"
+    },
+    {
+     "see": "points without counting",
+     "means": "may see small numbers at a glance, or be guessing",
+     "next": "ask: how do you know?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "move-until-equal",
+   "can": "even",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "spoons",
+      "large blocks",
+      "socks"
+     ]
+    },
+    "rows": [
+     {
+      "g": 3,
+      "start": "2, 4 and 3",
+      "each": 3,
+      "t": 9,
+      "how": "one moves from the 4 to the 2"
+     },
+     {
+      "g": 2,
+      "start": "1 and 5",
+      "each": 3,
+      "t": 6,
+      "how": "two move from the 5 to the 1"
+     },
+     {
+      "g": 4,
+      "start": "4, 2, 3 and 3",
+      "each": 3,
+      "t": 12,
+      "how": "one moves from the 4 to the 2"
+     },
+     {
+      "g": 3,
+      "start": "5, 3 and 4",
+      "each": 4,
+      "t": 12,
+      "how": "one moves from the 5 to the 3"
+     },
+     {
+      "g": 3,
+      "start": "1, 2 and 6",
+      "each": 3,
+      "t": 9,
+      "how": "three move out of the 6: two to the 1, one to the 2"
+     }
+    ]
+   },
+   "materials": "{t} {things} | {g} plates that do not break",
+   "setup": "on the plates: {start}",
+   "ask": "say: make them equal groups. You may move {things} from plate to plate; none come in and none go out | then: how many on each? how do you know that they are equal? | answer: {each} on each plate; {how}",
+   "watch": [
+    {
+     "see": "moves from the fullest plate to the emptiest",
+     "means": "may be planning ahead",
+     "next": "ask: were there more {things} before, or after, or the same?"
+    },
+    {
+     "see": "tips them all out and deals them round",
+     "means": "a way that works every time",
+     "next": "ask: which plate would you take from if you could move only one at a time?"
+    },
+    {
+     "see": "stops when the plates look about the same",
+     "means": "may be judging by eye",
+     "next": "lay each group in a row, side by side"
+    },
+    {
+     "see": "takes some {things} away to make it work",
+     "means": "that makes them equal too | not with all of them",
+     "next": "say: all of them want a place"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "equal-groups-hunt",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "at home, standing in one room",
+      "in a picture book",
+      "on clothes and hands"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "look {place} together | show one: two hands, five fingers on each, or another pair of your own that match",
+   "ask": "ask child to find things that come in equal groups | for each: how many groups? how many in each? | many answers are right: chairs with the same number of legs, shirts with the same number of sleeves, shoes in pairs",
+   "watch": [
+    {
+     "see": "tells both numbers",
+     "means": "may see the groups and what is in them",
+     "next": "ask: how many altogether? count and see"
+    },
+    {
+     "see": "tells the total only",
+     "means": "may see one big group",
+     "next": "cover all but one group with a hand: how many here?"
+    },
+    {
+     "see": "finds one group",
+     "means": "a start | equal needs at least two",
+     "next": "ask: is there another one with just as many?"
+    },
+    {
+     "see": "finds groups that are not equal",
+     "means": "useful to have one of these",
+     "next": "ask: what would have to change?"
+    }
+   ],
+   "safety": "no climbing on furniture"
+  },
+  {
+   "id": "open-only-one",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "things": [
+      "large blocks",
+      "socks"
+     ]
+    },
+    "rows": [
+     {
+      "g": 3,
+      "n": 2,
+      "t": 6,
+      "sum": 5,
+      "all": 9,
+      "count": "2, 4, 6"
+     },
+     {
+      "g": 4,
+      "n": 2,
+      "t": 8,
+      "sum": 6,
+      "all": 11,
+      "count": "2, 4, 6, 8"
+     },
+     {
+      "g": 5,
+      "n": 2,
+      "t": 10,
+      "sum": 7,
+      "all": 13,
+      "count": "2, 4, 6, 8, 10"
+     },
+     {
+      "g": 2,
+      "n": 4,
+      "t": 8,
+      "sum": 6,
+      "all": 11,
+      "count": "4, 8"
+     },
+     {
+      "g": 2,
+      "n": 5,
+      "t": 10,
+      "sum": 7,
+      "all": 13,
+      "count": "5, 10"
+     },
+     {
+      "g": 4,
+      "n": 3,
+      "t": 12,
+      "sum": 7,
+      "all": 15,
+      "count": "3, 6, 9, 12"
+     }
+    ]
+   },
+   "materials": "{all} {things} | {g} bowls | {g} cloths",
+   "setup": "before child looks: {n} {things} in each of the {g} bowls, each covered with a cloth | the spare ones in a pile, not counted out loud",
+   "ask": "say: every bowl holds the same number | child lifts one cloth: {n} | ask: how many {things} are in all the bowls together? you may use the pile, your fingers or a drawing | then open them all and count | answer: {t}; {count}",
+   "watch": [
+    {
+     "see": "says {t}, tells how",
+     "means": "may use one group for every group",
+     "next": "ask: would it work if the bowls were not equal?"
+    },
+    {
+     "see": "says {n}",
+     "means": "may count only what can be seen",
+     "next": "point to a closed bowl: how many in this one? how do you know?"
+    },
+    {
+     "see": "says {g}",
+     "means": "may count the bowls",
+     "next": "ask: does a bowl hold just one?"
+    },
+    {
+     "see": "says {sum}",
+     "means": "may have added the two numbers",
+     "next": "draw {g} circles, put {n} dots in each"
+    },
+    {
+     "see": "lifts the next cloth",
+     "means": "wants to be sure",
+     "next": "say: guess first, then look"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | cloths: not over a face"
+  },
+  {
+   "id": "turn-the-numbers-round",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 2,
+      "n": 3,
+      "t": 6
+     },
+     {
+      "g": 2,
+      "n": 4,
+      "t": 8
+     },
+     {
+      "g": 3,
+      "n": 4,
+      "t": 12
+     },
+     {
+      "g": 2,
+      "n": 5,
+      "t": 10
+     },
+     {
+      "g": 3,
+      "n": 5,
+      "t": 15
+     }
+    ]
+   },
+   "materials": "two sheets of paper | crayon",
+   "setup": "sheets side by side",
+   "ask": "ask child to draw {g} big circles with {n} dots in each | on the other sheet {n} big circles with {g} dots in each | ask before counting: which sheet has more dots, or is it the same? | count | then: what is different? | answer: {t} dots on both; the number of groups and the number in each have changed places",
+   "watch": [
+    {
+     "see": "expects the same, or finds it out and wonders",
+     "means": "may begin to see how the two numbers work together",
+     "next": "try it with two other numbers"
+    },
+    {
+     "see": "expects more where there are more circles",
+     "means": "may go by the number of groups",
+     "next": "count the dots, write the total on each sheet"
+    },
+    {
+     "see": "expects more where the circles are fuller",
+     "means": "may go by the number in each",
+     "next": "count the dots, write the total on each sheet"
+    },
+    {
+     "see": "mixes up circles and dots",
+     "means": "two numbers are a lot to hold",
+     "next": "adult draws the circles, child puts in the dots"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "which-tray-is-equal",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "equalGroups",
+   "params": {
+    "n": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "the total by jumps of 2, 5 or 10": "number-patterns-skip-counting-1st",
+  "sharing out one by one between two": "even-and-odd-numbers",
+  "rows and columns": "arrays",
+  "the multiplication sign": "later topic"
+ }
+}

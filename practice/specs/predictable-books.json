@@ -1,0 +1,346 @@
+{
+ "topic": "predictable-books",
+ "understand": {
+  "pattern": "some books are built on a pattern: a line that returns, one more each time, a question and an answer",
+  "use-it": "the pattern helps you guess what is next",
+  "check": "a guess is checked by turning the page, and can be wrong",
+  "twist": "some break the pattern at the end on purpose",
+  "print": "saying a book by heart and reading the letters are two things; the first can help with the second"
+ },
+ "can": {
+  "next": {
+   "claim": "explain",
+   "does": "says what comes next and which part of the pattern tells it"
+  },
+  "twist": {
+   "claim": "explain",
+   "does": "says how the end broke the pattern"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "leads a known pattern book, with the listener joining in"
+  },
+  "print": {
+   "claim": "transfer",
+   "does": "finds the same printed word or line on another page"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes own small book with a pattern"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "you-read-to-me",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "listener": [
+      "you",
+      "a soft toy",
+      "someone younger or older at home"
+     ]
+    },
+    "rows": [
+     {
+      "part": "the whole book",
+      "rest": "nothing, only turn pages if asked"
+     },
+     {
+      "part": "only the part that comes back",
+      "rest": "all the other words, then stop and wait"
+     },
+     {
+      "part": "the last word on each page",
+      "rest": "each page up to its last word, then stop and wait"
+     }
+    ]
+   },
+   "materials": "a book with a pattern that child has heard many times",
+   "setup": "child holds the book | the listener is {listener}",
+   "ask": "say: today you read it. You do {part} | adult reads: {rest} | the listener joins in and does not correct; adult speaks for a toy | saying it from memory and pictures is just what is wanted",
+   "watch": [
+    {
+     "see": "says their part in the right places",
+     "means": "may know how the book is built",
+     "next": "ask: how did you know it comes here?"
+    },
+    {
+     "see": "tells it in own words from the pictures",
+     "means": "a good way to read a picture book",
+     "next": "later you read it, child says the line that comes back"
+    },
+    {
+     "see": "says the words before the page is turned",
+     "means": "knows what is coming",
+     "next": "wait for the page together"
+    },
+    {
+     "see": "leafs through, says little",
+     "means": "may not know it well enough yet, or may want you to do it",
+     "next": "take turns, one page each"
+    },
+    {
+     "see": "says \"I can't read\"",
+     "means": "may think only letters count",
+     "next": "say: you know this one by heart; say it with me"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-on-the-next-page",
+   "can": "next",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "so_far": "On Monday Bear wore one hat. On Tuesday Bear wore two hats. On Wednesday Bear wore",
+      "answer": "three hats",
+      "clue": "one more each day",
+      "also": "a big number of hats, said for fun"
+     },
+     {
+      "so_far": "The ant knocked at the door. The mouse knocked at the door. The dog knocked at the door. Then came",
+      "answer": "someone bigger, such as a horse",
+      "clue": "each one is bigger",
+      "also": "any other animal, since they are all animals"
+     },
+     {
+      "so_far": "Is the hat in the box? No, a frog is in the box. Is the hat in the bed? No, a duck is in the bed. Is the hat in the bath?",
+      "answer": "No, and some animal is in the bath",
+      "clue": "each time the hat is not there and an animal is",
+      "also": "yes, there it is, as the end of the story"
+     },
+     {
+      "so_far": "The red hen has a red egg. The blue hen has a blue egg. The yellow hen has",
+      "answer": "a yellow egg",
+      "clue": "the egg is the color of the hen",
+      "also": "a chick, as a surprise"
+     }
+    ]
+   },
+   "materials": "none | or draw each part on a folded sheet of paper and turn the pages",
+   "setup": "tell it like a book, with a pause as if turning a page: {so_far} ...",
+   "ask": "ask: what is on the next page? | then: how did you know? | goes with the pattern: {answer} | the pattern: {clue} | also fair: {also}",
+   "watch": [
+    {
+     "see": "says something that goes with the pattern, and what the pattern is",
+     "means": "may be using the pattern to guess",
+     "next": "let child say the page after that"
+    },
+    {
+     "see": "says something that fits, cannot say why",
+     "means": "may feel the pattern before having words for it",
+     "next": "ask: what was the same each time?"
+    },
+    {
+     "see": "says something that could be, but not by the pattern",
+     "means": "a guess of own; books do that too",
+     "next": "say: it could; tell it again and listen to what is the same"
+    },
+    {
+     "see": "says the last page again",
+     "means": "may be holding on to what was just heard",
+     "next": "tell it again from the start with more beat"
+    },
+    {
+     "see": "waits for you to say it",
+     "means": "may think there is one right answer",
+     "next": "say: nobody knows until we turn the page"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "it-did-not-do-it-again",
+   "can": "twist",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "The cat slept on the chair. The cat slept on the bed. The cat slept on the hat. And the hat got up and walked away!",
+      "usual": "the thing just stays there and the cat sleeps",
+      "twist": "the hat moved"
+     },
+     {
+      "tale": "Too hot, said the pig. Too cold, said the hen. Too sticky, said the goat. Thank you, said the dog, and ate it all up.",
+      "usual": "each one says what is wrong with it",
+      "twist": "the dog liked it"
+     },
+     {
+      "tale": "Go to sleep, said the owl to the fox. Go to sleep, said the owl to the bear. Go to sleep, said the owl to the baby. And the owl fell asleep.",
+      "usual": "the owl sends someone to sleep",
+      "twist": "the owl fell asleep itself"
+     },
+     {
+      "tale": "One duck jumped in, splash. Two ducks jumped in, splash. Three ducks jumped in, splash. One elephant jumped in, and there was no pond.",
+      "usual": "ducks jump in and it goes splash",
+      "twist": "an elephant came, and the water was gone"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "tell it like a book, the same voice for each part, a short stop before the end: {tale}",
+   "ask": "ask: what was different at the end? | then: what did you think would happen? | the pattern: {usual} | the change: {twist}",
+   "watch": [
+    {
+     "see": "tells the change and what they had expected",
+     "means": "may be holding the pattern and the surprise side by side",
+     "next": "ask: how else could it have ended?"
+    },
+    {
+     "see": "laughs, does not say why",
+     "means": "laughing at the right spot can show that they noticed",
+     "next": "tell it again; stop before the end and look at each other"
+    },
+    {
+     "see": "tells the change only",
+     "means": "the surprise stands out most",
+     "next": "ask: and what happened all the other times?"
+    },
+    {
+     "see": "tells the first part or a favorite part",
+     "means": "may like that bit best",
+     "next": "tell only the last two parts again"
+    },
+    {
+     "see": "wants it to go on the same way",
+     "means": "the pattern may feel good as it was",
+     "next": "tell it that way"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "find-it-again",
+   "can": "print",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "bit": [
+      "the first word of the line that comes back",
+      "the last word of the line that comes back",
+      "the longest word in the line that comes back"
+     ]
+    }
+   },
+   "materials": "a pattern book in which the same line is printed on many pages, in letters big enough to see",
+   "setup": "read a few pages, then stop at a page with the line and read it, finger under the words | show {bit} and say it",
+   "ask": "turn to another page with the same line | ask: can you find that word on this page? | child points | then: how can you tell it is the same one? | look back and compare | child does not have to read it",
+   "watch": [
+    {
+     "see": "points to the same word and says what is alike, such as a letter or the length",
+     "means": "may be looking at the print",
+     "next": "find it on a page further on, out of order"
+    },
+    {
+     "see": "points to the same word, cannot say how",
+     "means": "may see that it is the same before having words for it; one find can also be luck",
+     "next": "you name one thing that is alike, such as the first letter; try a page further on"
+    },
+    {
+     "see": "points to the same place on the page",
+     "means": "may remember where it was",
+     "next": "choose a page where the line sits somewhere else"
+    },
+    {
+     "see": "points to the picture",
+     "means": "may think that the picture tells the words; usual on the way",
+     "next": "say: these marks tell me what to say; put a finger under them"
+    },
+    {
+     "see": "points to another word",
+     "means": "words can look much alike",
+     "next": "put a paper slip with the word on it next to the page and compare"
+    },
+    {
+     "see": "says the line by heart, does not look",
+     "means": "knowing it by heart is useful",
+     "next": "say it slowly with a finger under each word"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "our-pattern-book",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "line": [
+      "Here is a ... . It is not a ... .",
+      "Under the bed there is a ... .",
+      "I can see a ... , and it can see me.",
+      "Good night, ... ."
+     ],
+     "pages": [
+      "three pages",
+      "four pages"
+     ]
+    }
+   },
+   "materials": "two sheets of paper, folded together | crayons",
+   "setup": "make {pages}, leave the last one for a surprise | read out the line with gaps: {line}",
+   "ask": "child says what goes in the gaps on each page, and draws or scribbles it | you write the line, the same way each time | ask: what happens on the last page? | then read it together",
+   "watch": [
+    {
+     "see": "keeps the line and changes one thing",
+     "means": "is working inside a pattern",
+     "next": "read it to someone else"
+    },
+    {
+     "see": "changes the line on each page",
+     "means": "it is their book",
+     "next": "read it as it is"
+    },
+    {
+     "see": "makes a surprise at the end",
+     "means": "is playing with what a reader expects",
+     "next": "ask who should hear it first"
+    },
+    {
+     "see": "draws and does not talk",
+     "means": "drawing may be the part they want",
+     "next": "write what they tell you later, if they want to"
+    },
+    {
+     "see": "stops after one page",
+     "means": "one page can be enough for today",
+     "next": "leave it out for another day"
+    }
+   ],
+   "safety": "no staples or pins: fold only | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "joining in with a line that comes back, or adding a round": "repetition-and-patterns",
+  "guessing from the pictures of any book": "being-read-to",
+  "any screen task": "telling why needs talk; patterns of shapes are in ab-repeating-patterns",
+  "whether a child liked the surprise": "taste"
+ }
+}

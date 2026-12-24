@@ -1,0 +1,178 @@
+{
+ "title": "Taking some away",
+ "intro": "Your child is learning that when some go, there are two parts, the ones that went and the ones that stay, and together they make the first number. As many as went have to come back to have that number again.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have slipped by one, or may show how many there were first or how many moved.",
+   "next": "Do it again with real things, and touch each one once."
+  },
+  "shows-the-start": {
+   "means": "Your child may not have counted what moved.",
+   "next": "Watch one move together with blocks and a towel, and say what changed."
+  },
+  "shows-what-moved": {
+   "means": "Your child may tell what moved and not what is there now.",
+   "next": "Ask first how many were there, then how many moved, then how many now."
+  }
+ },
+ "tasks": {
+  "sock-bowling": {
+   "title": "Sock bowling",
+   "materials": "{n} light paper or plastic cups and one rolled-up pair of socks.",
+   "setup": "Stand the cups the right way up, on the narrow end, close together on the floor. Try one toss yourself first. If nothing falls, stand nearer. Your child stands {far} big steps away and counts the cups.",
+   "say": "\"Slide the sock along the floor, or toss it low, underarm.\" Before anyone tidies up, ask, \"How many fell over? How many still stand?\" Then ask, \"How many cups are there altogether, lying and standing?\" The two parts make {n}. None and {n} is possible too.",
+   "watch": [
+    {
+     "see": "Tells both parts, and knows there are still {n} in all.",
+     "means": "Your child may see the two parts of one whole.",
+     "next": "Next turn, ask only how many fell, then ask, \"Can you tell how many stand without counting?\""
+    },
+    {
+     "see": "Counts all of them again for the last question.",
+     "means": "It is a sure way.",
+     "next": "Ask first, \"Did any cup come or go?\""
+    },
+    {
+     "see": "Gives the standing ones when asked for all.",
+     "means": "Your child may hear \"all\" as \"all that are left.\"",
+     "next": "Draw a finger round every cup, lying and standing."
+    },
+    {
+     "see": "Stands them up again at once.",
+     "means": "Setting up is part of the fun.",
+     "next": "Ask while they are set up, \"How many did you have to pick up?\""
+    },
+    {
+     "see": "Misses every time.",
+     "means": "Aiming is hard.",
+     "next": "Move one step nearer."
+    }
+   ],
+   "safety": "Clear the floor. Slide or toss only soft socks. Use no glass. Throw away cracked cups. Cups on the floor can make someone slip, so pick them up after."
+  },
+  "ten-birds-on-a-fence": {
+   "title": "Ten birds",
+   "materials": "Nothing is needed.",
+   "setup": "You both hold up all ten fingers. Say, \"Ten birds on a fence.\"",
+   "say": "\"{k} fly away. Fold down {k} fingers.\" Ask, \"How many birds are still on the fence?\" Then say, \"They all come back. How many now?\" The answer is {r}, then 10.",
+   "watch": [
+    {
+     "see": "Tells it, by counting the ones that are up or at a glance.",
+     "means": "Your child may see what stays as one part of ten.",
+     "next": "Another time, play with hands behind your backs."
+    },
+    {
+     "see": "Says {k}.",
+     "means": "Your child may be counting the ones that flew off.",
+     "next": "Wiggle the ones that are up and ask, \"Who is here?\""
+    },
+    {
+     "see": "Fingers will not stay down.",
+     "means": "Single fingers are hard to fold.",
+     "next": "Press them on a table, or hold up your ten and let your child fold them."
+    },
+    {
+     "see": "Counts all ten again when they come back.",
+     "means": "Your child is still finding out that nothing was lost.",
+     "next": "Next time, before the fingers go up, ask, \"How many will it be?\""
+    },
+    {
+     "see": "Is one off.",
+     "means": "Your child may have missed a finger, or folded one too many.",
+     "next": "Tap each raised finger on the table, one word for each."
+    }
+   ]
+  },
+  "bring-them-back": {
+   "title": "Bring them back",
+   "materials": "{n} {things} and a basket.",
+   "setup": "Put {n} in the basket and let your child count them. Your child takes out {k} and gives them to you. Hide them behind your back.",
+   "say": "\"The basket had {n}. I want it to be {n} again.\" Ask, \"How many do I have to give back? How do you know?\" Your child holds out a hand and you give just that many. Count what is in the basket. The answer is {k}.",
+   "watch": [
+    {
+     "see": "Says {k}, and why.",
+     "means": "Your child may know that what went is just what has to come back.",
+     "next": "Ask, \"How many are in the basket until then?\""
+    },
+    {
+     "see": "Says {r}.",
+     "means": "Your child may be telling what is in the basket now.",
+     "next": "Say, \"{r} are in there. How many more until it is {n}?\""
+    },
+    {
+     "see": "Says {n}.",
+     "means": "Your child may think of the whole basket.",
+     "next": "Give one back at a time and ask after each, \"Enough?\""
+    },
+    {
+     "see": "Tries it out one by one.",
+     "means": "It is a good way.",
+     "next": "Ask at the end, \"So how many came back?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. With the socks, nothing over a face."
+  },
+  "that-cannot-be-toy": {
+   "title": "That cannot be",
+   "materials": "A soft toy and {n} large blocks, kept back at first.",
+   "setup": "Put nothing on the table yet. Tell the story with Toy in your hand.",
+   "say": "\"Toy had {n} blocks and gave away {k}.\" Speak for Toy: \"Now I have {says}.\" Ask, \"What do you tell Toy? What makes you think so?\" Then act it out with the blocks and see. The answer is {r}. Toy's number cannot be right because {why}.",
+   "watch": [
+    {
+     "see": "Sees that {says} does not fit, and says why.",
+     "means": "Your child may think about what happens in the story.",
+     "next": "Let your child tell a story in which Toy goes wrong."
+    },
+    {
+     "see": "Works out {r}, and does not say what Toy did.",
+     "means": "Your child has the number.",
+     "next": "Ask, \"Where could Toy have got {says} from?\""
+    },
+    {
+     "see": "Agrees with Toy.",
+     "means": "Your child may trust Toy, or have lost the story.",
+     "next": "Act it out and count what is left."
+    },
+    {
+     "see": "Wants the blocks at once.",
+     "means": "Things are surer than words.",
+     "next": "Bring them out and tell the story again."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow."
+  },
+  "put-the-spoon-in-the-gap": {
+   "title": "Spoon in the gap",
+   "materials": "{n} large blocks and a spoon.",
+   "setup": "Put the blocks in one row with a little space between them. Your child counts them.",
+   "say": "\"Soon {k} of these will go, from this end.\" Point to one end. Ask, \"Put the spoon in the gap, so that just those {k} are on the far side of it.\" Then ask, \"How many will stay? Tell me before I take them.\" Take {k} away from that end and ask, \"Was the spoon in the right place?\" The answer is {k} on one side and {r} on the other.",
+   "watch": [
+    {
+     "see": "Puts it in the right gap, and says {r}.",
+     "means": "Your child may see both parts before anything moves.",
+     "next": "Ask, \"And if they went from the other end?\""
+    },
+    {
+     "see": "Puts it one gap off.",
+     "means": "Your child may count gaps, or start one too late.",
+     "next": "Touch each block that will go, one word for each."
+    },
+    {
+     "see": "Finds the right gap, and says {k} for the ones that stay.",
+     "means": "Your child may have the two parts mixed up.",
+     "next": "Lay a hand over the ones that will go and ask, \"Who is still here?\""
+    },
+    {
+     "see": "Cannot say before they are gone.",
+     "means": "Seeing it ahead is hard.",
+     "next": "Take them away, count, put them back and ask again."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow."
+  },
+  "some-come-out": {
+   "title": "Some come out",
+   "about": "Your child sees blocks covered and some come out, then picks the dots that match how many are still there."
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "title": "Favorite books",
+ "intro": "Your child is learning that it is fine to want the same story again, and that hearing it again can help them know its words and what comes. A told story can be a favorite too. People may have one favorite, many or none yet, and favorites can change.",
+ "errors": {},
+ "tasks": {
+  "tell-it-again": {
+   "title": "Tell it again",
+   "materials": "Just your voice.",
+   "setup": "Plan to tell the same short story on three days: {story}",
+   "say": "On day one, just tell it. On day two, tell it again. On day three, stop before the last line and wait. The line is \"{line}\"",
+   "watch": [
+    {
+     "see": "Says the line, or most of it.",
+     "means": "The story may be becoming one your child knows.",
+     "next": "Let your child tell the whole story."
+    },
+    {
+     "see": "Joins in with body or face.",
+     "means": "Your child is taking part without words.",
+     "next": "Do it together and say the line as you move."
+    },
+    {
+     "see": "Changes the line.",
+     "means": "Your child may be playing with it.",
+     "next": "Use the new line next time."
+    },
+    {
+     "see": "Waits for you.",
+     "means": "Three tellings may be too few, or listening may be nicer.",
+     "next": "Say it yourself and try again after a few more tellings."
+    },
+    {
+     "see": "Does not want this story.",
+     "means": "It is not a favorite, and that is fine.",
+     "next": "Choose another one."
+    }
+   ]
+  },
+  "that-is-not-it": {
+   "title": "That's not how it goes",
+   "materials": "A book or told story your child knows very well.",
+   "setup": "Read as usual. In one place, change {change}. Keep a straight face and read on.",
+   "say": "Wait for your child to notice. If nothing happens, stop and say, \"Hmm, was that right? How does it go?\" The right answer is the way it goes in the book.",
+   "watch": [
+    {
+     "see": "Stops you and says the right words.",
+     "means": "Your child may know the story very well.",
+     "next": "Let your child read it wrong for you to catch."
+    },
+    {
+     "see": "Laughs or looks up but says nothing.",
+     "means": "Your child may have noticed.",
+     "next": "Ask, \"How does it go?\""
+    },
+    {
+     "see": "Does not notice.",
+     "means": "Your child may be listening to your voice or looking at the picture.",
+     "next": "Make a change nobody could miss, such as a teapot in place of the main character."
+    },
+    {
+     "see": "Is cross about it.",
+     "means": "The right words matter to your child.",
+     "next": "Say sorry, read it the real way and skip this game."
+    }
+   ]
+  },
+  "tell-a-friend": {
+   "title": "Should they hear it?",
+   "materials": "A closed book your child likes, and {listener}.",
+   "setup": "The listener is {listener}, who has not heard this book.",
+   "say": "\"Tell what it is about, so your listener can choose if they want to hear it.\" The listener is {listener}. Then ask, \"What is a good bit?\" Keep the ending secret if your child can.",
+   "watch": [
+    {
+     "see": "Says who or what it is about, and a good bit.",
+     "means": "Your child may be able to pick out what matters.",
+     "next": "Ask, \"Who else would like it? Why them?\""
+    },
+    {
+     "see": "Says only \"It is good.\"",
+     "means": "It is a real opinion, and the listener needs more.",
+     "next": "Ask, \"Who is in it?\" as if you were {listener}."
+    },
+    {
+     "see": "Tells the whole story.",
+     "means": "Your child knows it well. Choosing one part is harder.",
+     "next": "Ask for only the start."
+    },
+    {
+     "see": "Shows the pictures instead.",
+     "means": "Your child is letting the book do the telling.",
+     "next": "Ask about one picture, \"What is happening?\""
+    }
+   ]
+  },
+  "a-book-for": {
+   "title": "A book for that",
+   "materials": "About five books your child knows, from home or the library. A told story can count.",
+   "setup": "Spread the books out so every cover shows.",
+   "say": "Ask, \"Which one is good {need}?\" Then ask, \"What makes it good for that?\" Any choice is fine. Listen for the reason.",
+   "watch": [
+    {
+     "see": "Picks one and tells about something in it.",
+     "means": "Your child is matching what is in a book to a need.",
+     "next": "Ask for one that would do the opposite."
+    },
+    {
+     "see": "Picks the usual favorite every time.",
+     "means": "It may be good for everything.",
+     "next": "Read it, and ask again another day."
+    },
+    {
+     "see": "Picks by the cover.",
+     "means": "Covers are made for that.",
+     "next": "Look inside together and see if it fits."
+    },
+    {
+     "see": "Says \"none of them.\"",
+     "means": "Your child may know what is missing.",
+     "next": "Talk about what to look for at the library."
+    }
+   ]
+  },
+  "show-me-the-bit": {
+   "title": "Show me a page",
+   "materials": "Any book your child asks for often.",
+   "setup": "Hand your child the book. Go first and show {bit}.",
+   "say": "\"Show me {bit}.\" No reason is needed. Then {then}.",
+   "watch": [
+    {
+     "see": "Goes to a page.",
+     "means": "Your child may know where things are in the book.",
+     "next": "{found}."
+    },
+    {
+     "see": "Looks and looks.",
+     "means": "Looking may be the pleasure.",
+     "next": "Sit and look too."
+    },
+    {
+     "see": "Wants the whole book from the start.",
+     "means": "The whole of it is the good part.",
+     "next": "Read it."
+    },
+    {
+     "see": "Says there is none.",
+     "means": "{none}.",
+     "next": "{try}."
+    }
+   ]
+  }
+ }
+}

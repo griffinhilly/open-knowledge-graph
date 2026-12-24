@@ -1,0 +1,577 @@
+{
+ "topic": "verbs-action-and-state",
+ "understand": {
+  "two": "some verbs tell that something happens or is done: run, decide, melt; others tell how things are: know, own, contain, be",
+  "inside": "what happens need not be seen: decide, choose and solve happen in the head",
+  "know": "know, believe, want and own are states: they tell how things are, not what happens",
+  "both": "the same verb can do both: he has a beard; he has lunch at noon; the box weighs a pound; she weighs the box",
+  "test": "what is happening? fits the first kind; how are things? fits the second",
+  "ing": "in school English states mostly do without is ...-ing: I know it; some people, in India and elsewhere, also say I am knowing; and it changes: I am loving this is heard a lot"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what happens from how things are"
+  },
+  "mean": {
+   "claim": "recognize",
+   "does": "sees which meaning a verb has in a sentence"
+  },
+  "film": {
+   "claim": "explain",
+   "does": "shows that not all that happens can be seen"
+  },
+  "now": {
+   "claim": "explain",
+   "does": "uses the question what are you doing as a test"
+  },
+  "story": {
+   "claim": "produce",
+   "does": "writes a still picture and then sets it going"
+  }
+ },
+ "errors": {
+  "inside-means-state": {
+   "looks": "calls decided a state",
+   "suggests": "may think that only what one can see happens",
+   "next": "ask: was there a moment when it happened?"
+  },
+  "verb-means-doing": {
+   "looks": "takes know, own or weighs three pounds for something that is done",
+   "suggests": "has learned that a verb is a doing word",
+   "next": "ask: what are you doing? I am owning a boat? it sounds odd"
+  },
+  "one-verb-one-kind": {
+   "looks": "gives has the same label both times",
+   "suggests": "may go by the word",
+   "next": "ask: what does it mean here: eat, or own?"
+  },
+  "other-meaning": {
+   "looks": "picks the other meaning of the verb",
+   "suggests": "knows that meaning; here the sentence says something else",
+   "next": "put your words in place of the verb and read it"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  },
+  "beyond-the-verb": {
+   "looks": "picks something that could be so but that the verb does not say, such as: it likes to run",
+   "suggests": "may think of the scene and not of the verb",
+   "next": "ask: which word in the sentence tells you that?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "happens-or-is-so",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "a": "something happens or is done",
+     "s": "how things are"
+    },
+    "items": [
+     {
+      "t": "She DECIDED to go.",
+      "g": "a",
+      "e": {
+       "s": "inside-means-state"
+      }
+     },
+     {
+      "t": "He HAS lunch at noon.",
+      "g": "a",
+      "e": {
+       "s": "one-verb-one-kind"
+      }
+     },
+     {
+      "t": "Tariq SOLVED the riddle in his head.",
+      "g": "a",
+      "e": {
+       "s": "inside-means-state"
+      }
+     },
+     {
+      "t": "The cook TASTES the soup.",
+      "g": "a",
+      "e": {
+       "s": "one-verb-one-kind"
+      }
+     },
+     {
+      "t": "We WEIGHED the baby goat.",
+      "g": "a",
+      "e": {
+       "s": "one-verb-one-kind"
+      }
+     },
+     {
+      "t": "The ice MELTS in the sun.",
+      "g": "a"
+     },
+     {
+      "t": "Suddenly the rain STOPPED.",
+      "g": "a"
+     },
+     {
+      "t": "Ravi INVENTED a new game.",
+      "g": "a",
+      "e": {
+       "s": "inside-means-state"
+      }
+     },
+     {
+      "t": "Leo COUNTS sheep at night.",
+      "g": "a",
+      "e": {
+       "s": "inside-means-state"
+      }
+     },
+     {
+      "t": "The bread BURNS.",
+      "g": "a"
+     },
+     {
+      "t": "She LEARNED the poem by heart.",
+      "g": "a",
+      "e": {
+       "s": "inside-means-state"
+      }
+     },
+     {
+      "t": "The lamp FALLS.",
+      "g": "a"
+     },
+     {
+      "t": "I KNOW the answer.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     },
+     {
+      "t": "She OWNED a boat.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     },
+     {
+      "t": "The box CONTAINED nails.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     },
+     {
+      "t": "He HAS a beard.",
+      "g": "s",
+      "e": {
+       "a": "one-verb-one-kind"
+      }
+     },
+     {
+      "t": "The bag WEIGHS two pounds.",
+      "g": "s",
+      "e": {
+       "a": "one-verb-one-kind"
+      }
+     },
+     {
+      "t": "They BELIEVED her.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     },
+     {
+      "t": "We NEED milk.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     },
+     {
+      "t": "The hat BELONGED to Ivo.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     },
+     {
+      "t": "Grandma LOVES plums.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     },
+     {
+      "t": "The tower WAS tall.",
+      "g": "s"
+     },
+     {
+      "t": "This soup TASTES sour.",
+      "g": "s",
+      "e": {
+       "a": "one-verb-one-kind"
+      }
+     },
+     {
+      "t": "He WANTED a dog.",
+      "g": "s",
+      "e": {
+       "a": "verb-means-doing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-mean-here",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "mean",
+    "items": [
+     {
+      "id": "lunch",
+      "show": "They have lunch at noon.",
+      "a": "eat",
+      "no": {
+       "own": "other-meaning",
+       "must": "other-meaning"
+      }
+     },
+     {
+      "id": "goat",
+      "show": "They have three goats.",
+      "a": "own",
+      "no": {
+       "eat": "other-meaning",
+       "must": "other-meaning"
+      }
+     },
+     {
+      "id": "scale",
+      "show": "The grocer weighs the apples.",
+      "a": "puts them on a scale",
+      "no": {
+       "is as heavy as they are": "other-meaning",
+       "thinks about them": "beyond-the-verb"
+      }
+     },
+     {
+      "id": "pound",
+      "show": "The melon weighs three pounds.",
+      "a": "how heavy the melon is",
+      "no": {
+       "who put it on a scale": "other-meaning",
+       "what the melon does": "verb-means-doing"
+      }
+     },
+     {
+      "id": "think",
+      "show": "Be quiet, please. Ines is thinking.",
+      "a": "she is working something out",
+      "no": {
+       "she has an opinion": "other-meaning",
+       "she likes it when it is quiet": "beyond-the-verb"
+      }
+     },
+     {
+      "id": "opinion",
+      "show": "Ines thinks that cats are clever.",
+      "a": "she has an opinion",
+      "no": {
+       "she is working something out": "other-meaning",
+       "she is asking her cat": "beyond-the-verb"
+      }
+     },
+     {
+      "id": "smells",
+      "show": "The dog smells the shoe.",
+      "a": "it uses its nose",
+      "no": {
+       "it needs a bath": "other-meaning",
+       "it likes to run about": "beyond-the-verb"
+      }
+     },
+     {
+      "id": "bath",
+      "show": "The dog smells of fish.",
+      "a": "your nose notices it",
+      "no": {
+       "it uses its nose": "other-meaning",
+       "it wants some fish": "beyond-the-verb"
+      }
+     },
+     {
+      "id": "looks",
+      "show": "Dad looks at the sky.",
+      "a": "he uses his eyes",
+      "no": {
+       "he seems tired": "other-meaning",
+       "he is good to see": "other-meaning"
+      }
+     },
+     {
+      "id": "tired",
+      "show": "Dad looks tired.",
+      "a": "he seems sleepy to others",
+      "no": {
+       "he uses his eyes": "other-meaning",
+       "he looks for his bed": "beyond-the-verb"
+      }
+     },
+     {
+      "id": "sees",
+      "show": "Kofi sees the dentist every spring.",
+      "a": "goes to the dentist",
+      "no": {
+       "has the dentist in view all day": "other-meaning",
+       "understands the dentist": "other-meaning"
+      }
+     },
+     {
+      "id": "point",
+      "show": "I see what you mean.",
+      "a": "understand",
+      "no": {
+       "look at": "other-meaning",
+       "visit": "other-meaning"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-a-camera-film-it",
+   "can": "film",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "jump",
+      "ans": "it happens, and the camera sees it"
+     },
+     {
+      "w": "decide",
+      "ans": "it happens inside; the camera sees only what comes of it"
+     },
+     {
+      "w": "own",
+      "ans": "it is how things are; there is nothing to film"
+     },
+     {
+      "w": "melt",
+      "ans": "it happens, and nobody does it; the camera sees it"
+     },
+     {
+      "w": "know",
+      "ans": "it is how things are; the camera sees nothing"
+     },
+     {
+      "w": "choose",
+      "ans": "it happens inside; the camera sees at most a finger that points"
+     }
+    ]
+   },
+   "materials": "paper for a list",
+   "setup": "say: we make a silent film. the word is: {w}",
+   "ask": "child tries to act it, or tells what the camera would show | ask: does something happen, or is it how things are? can the camera see it? | answer: {ans} | child finds a word for each of three lists: happens and is seen; happens unseen; is just so",
+   "watch": [
+    {
+     "see": "puts decide with things that happen unseen",
+     "means": "may see that happening and being seen are two things",
+     "next": "ask for another: solve, invent, notice"
+    },
+    {
+     "see": "says you can film know",
+     "means": "you film a face or a nod, a sign of it",
+     "next": "ask: is the knowing gone when the face is still?"
+    },
+    {
+     "see": "says decide is no real verb",
+     "means": "may hold that a verb is something one does with the body",
+     "next": "say it about yesterday: she decided; verbs change with time"
+    },
+    {
+     "see": "puts one on two lists",
+     "means": "may be right: think and have go on both",
+     "next": "ask for the two sentences"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-are-you-doing",
+   "can": "now",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "I am mending a net.",
+      "b": "I am owning a net.",
+      "ans": "the second: owning is how things are; school English says I own a net"
+     },
+     {
+      "a": "I am looking up the answer.",
+      "b": "I am knowing the answer.",
+      "ans": "the second: knowing is how things are; school English says I know it"
+     },
+     {
+      "a": "I am filling a box.",
+      "b": "I am containing a box.",
+      "ans": "the second: containing is how things are, and boxes do it, not people"
+     },
+     {
+      "a": "I am having lunch.",
+      "b": "I am having brown eyes.",
+      "ans": "the second: having lunch is eating; having brown eyes is how things are"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: I ask: what are you doing? | you answer: {a} | then: {b}",
+   "ask": "ask: which answer sounds odd in school English? why? | {ans} | child makes one more good answer and one odd one",
+   "watch": [
+    {
+     "see": "says why one is odd: it is not something one does",
+     "means": "may feel the line between the two kinds",
+     "next": "ask for a verb where both work: think, have"
+    },
+    {
+     "see": "hears nothing odd",
+     "means": "in India and some other places people use the -ing form more often with such verbs; that is no lack of thinking",
+     "next": "say: most school books write I know"
+    },
+    {
+     "see": "knows people who say I am loving it",
+     "means": "heard a lot: it makes a feeling sound like something going on now",
+     "next": "ask: how is it different from I love it?"
+    },
+    {
+     "see": "says the odd one is wrong",
+     "means": "odd here, and usual in other places",
+     "next": "ask: how would you write it in a school text?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "still-picture-then-go",
+   "can": "story",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a harbor early in the morning"
+     },
+     {
+      "scene": "a kitchen with one chair too many"
+     },
+     {
+      "scene": "a bus stop in the snow"
+     },
+     {
+      "scene": "a goat on a roof"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a picture from a book if you like",
+   "setup": "say: we begin with a still picture: {scene}",
+   "ask": "child writes two sentences in which nothing happens: what is there, what somebody wants, knows or is like | then two sentences in which something happens | read it aloud and stop between the two | ask: what did the first two do for the story?",
+   "watch": [
+    {
+     "see": "writes a still part and a moving part",
+     "means": "may use the two kinds on purpose",
+     "next": "look at the first page of a book: which comes first?"
+    },
+    {
+     "see": "has something happen at once",
+     "means": "many good stories do",
+     "next": "ask: what does the reader need to know about the place?"
+    },
+    {
+     "see": "only describes",
+     "means": "a picture in words",
+     "next": "say: now a sound. what happens?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "linking verbs": "copular-and-linking-verbs",
+  "which -ing forms are right": "varieties of English differ and it is changing, so no game keys on it",
+  "see, hear and feel by themselves": "grammars place them differently"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/stative-verbs",
+  "https://en.wikipedia.org/wiki/Stative_verb",
+  "https://news-archive.exeter.ac.uk/2017/december/title_629925_en.html",
+  "https://ewave-atlas.org/valuesets/52-88",
+  "https://repository.nwu.ac.za/handle/10394/15268 (summary only)",
+  "https://ewave-atlas.org/parameters/88"
+ ],
+ "lines": {
+  "kind": "what does the verb in capitals tell?",
+  "kind.a": "you could ask: what happened? or: what do they do?",
+  "kind.s": "nothing happens; it tells how things are: what somebody knows, wants, likes, has or is like",
+  "mean.lunch": "what does have mean here?",
+  "mean.lunch.why": "they eat lunch: something is done",
+  "mean.goat": "what does have mean here?",
+  "mean.goat.why": "the goats belong to them: that is how things are",
+  "mean.scale": "what does the grocer do?",
+  "mean.scale.why": "somebody does something here",
+  "mean.pound": "what does weighs tell?",
+  "mean.pound.why": "the melon does nothing; it is that heavy",
+  "mean.think": "what does it say about Ines?",
+  "mean.think.why": "something goes on in her head right now",
+  "mean.opinion": "what does it say about Ines?",
+  "mean.opinion.why": "it tells what she believes, also when she is asleep",
+  "mean.smells": "what does it say about the dog?",
+  "mean.smells.why": "the dog does something with the shoe",
+  "mean.bath": "what does it say about the dog?",
+  "mean.bath.why": "the dog does nothing; that is how it is",
+  "mean.looks": "what does it say about Dad?",
+  "mean.looks.why": "he does something",
+  "mean.tired": "what does it say about Dad?",
+  "mean.tired.why": "it tells what he is like, not what he does",
+  "mean.sees": "what does Kofi do?",
+  "mean.sees.why": "here see means to visit: something is done",
+  "mean.point": "what does see mean here?",
+  "mean.point.why": "no eyes are needed; it tells what is clear to me"
+ }
+}

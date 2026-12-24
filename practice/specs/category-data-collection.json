@@ -1,0 +1,575 @@
+{
+ "topic": "category-data-collection",
+ "understand": {
+  "name": "a category is a name for a group; its frequency is how many answers are in it",
+  "kind": "some questions get names, others get amounts; that decides what you can do with the answers",
+  "ask": "good answer choices do not overlap and leave nobody out",
+  "whom": "the answers tell about the people who were asked, not about everyone"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells questions that get names from questions that get amounts"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "answers with the name or with the count, whichever was asked"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong with a survey question and mends it"
+  },
+  "label": {
+   "claim": "explain",
+   "does": "explains why some numbers are only names"
+  },
+  "whom": {
+   "claim": "transfer",
+   "does": "says whom the result tells about"
+  }
+ },
+ "errors": {
+  "goes-by-the-first-word": {
+   "looks": "says number because the question begins with How",
+   "suggests": "may go by the word, not by the answer",
+   "next": "answer the question yourself: is your answer a word or an amount?"
+  },
+  "goes-by-the-topic": {
+   "looks": "says name for a question that is measured",
+   "suggests": "may think that only How many gets a number",
+   "next": "ask: what would you write down as the answer?"
+  },
+  "wrong-group": {
+   "looks": "puts it in the wrong group, with no known pattern",
+   "suggests": "may be a slip or a guess",
+   "next": "ask: what made you choose that one?"
+  },
+  "gives-the-count": {
+   "looks": "gives the number when a name is asked",
+   "suggests": "may read the two columns as one thing",
+   "next": "say a full sentence: 12 people said bus"
+  },
+  "gives-the-name": {
+   "looks": "gives the name when the count is asked",
+   "suggests": "may stop at the group",
+   "next": "ask: and how many is that?"
+  },
+  "reads-the-wrong-row": {
+   "looks": "answers from another row",
+   "suggests": "may lose the row",
+   "next": "lay a ruler under the row"
+  },
+  "adds-everything": {
+   "looks": "adds or changes all rows",
+   "suggests": "may not see which rows are asked for",
+   "next": "underline the names in the question"
+  },
+  "counts-the-groups": {
+   "looks": "gives the number of groups for the number of people",
+   "suggests": "may count rows",
+   "next": "ask: how many people does the row for walk stand for?"
+  },
+  "stops-at-the-first": {
+   "looks": "names one of two equal winners",
+   "suggests": "may expect one winner",
+   "next": "look on: does another row have as many?"
+  },
+  "mixes-name-and-count": {
+   "looks": "thinks that the name changes",
+   "suggests": "may not keep name and count apart",
+   "next": "cover the numbers: is anything different? now cover the names"
+  },
+  "reads-too-little": {
+   "looks": "says that nothing can be read",
+   "suggests": "may think that one missing part spoils all",
+   "next": "ask: how many groups? how many answers?"
+  },
+  "adds-instead": {
+   "looks": "adds when asked how many more",
+   "suggests": "may hear more as a sign to add",
+   "next": "ask: how many more would the second one need to catch up with the first?"
+  },
+  "compares-one-by-one": {
+   "looks": "compares red with each of the others alone",
+   "suggests": "may pass over the word together",
+   "next": "put blue and green into one row first"
+  },
+  "guesses-here": {
+   "looks": "picks the two together with no sum",
+   "suggests": "may think that two groups are always more",
+   "next": "work out the two together"
+  },
+  "stops-after-one-number": {
+   "looks": "gives the number in one row when asked how many more",
+   "suggests": "may stop after the first number",
+   "next": "ask: and how many in the other row? what is the gap?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-name-or-a-number",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "names-or-numbers",
+    "groups": {
+     "name": "a name",
+     "number": "a number"
+    },
+    "items": [
+     {
+      "t": "What is your favorite fruit?",
+      "g": "name"
+     },
+     {
+      "t": "How do you get to the park?",
+      "g": "name",
+      "e": {
+       "number": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "How do you like your eggs?",
+      "g": "name",
+      "e": {
+       "number": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "Which season do you like best?",
+      "g": "name"
+     },
+     {
+      "t": "How was the sky at noon?",
+      "g": "name",
+      "e": {
+       "number": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "What kind of book do you read most?",
+      "g": "name"
+     },
+     {
+      "t": "What is your favorite color?",
+      "g": "name"
+     },
+     {
+      "t": "How did the story end: happily or sadly?",
+      "g": "name",
+      "e": {
+       "number": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "Which instrument would you like to play?",
+      "g": "name"
+     },
+     {
+      "t": "What do you drink with lunch?",
+      "g": "name"
+     },
+     {
+      "t": "Which bird did you see first?",
+      "g": "name"
+     },
+     {
+      "t": "How is the soup today: hot or cold?",
+      "g": "name",
+      "e": {
+       "number": "goes-by-the-first-word"
+      }
+     },
+     {
+      "t": "How many books did you read in May?",
+      "g": "number"
+     },
+     {
+      "t": "What was the temperature at noon?",
+      "g": "number",
+      "e": {
+       "name": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "How many minutes did the trip take?",
+      "g": "number"
+     },
+     {
+      "t": "What is the length of this pencil in inches?",
+      "g": "number",
+      "e": {
+       "name": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "What does this apple weigh in grams?",
+      "g": "number",
+      "e": {
+       "name": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "How many pets are in this story?",
+      "g": "number"
+     },
+     {
+      "t": "What is the height of this door in feet?",
+      "g": "number",
+      "e": {
+       "name": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "How far can your paper plane fly, in feet?",
+      "g": "number"
+     },
+     {
+      "t": "What is the total of your two dice?",
+      "g": "number",
+      "e": {
+       "name": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "How many pages does this book have?",
+      "g": "number"
+     },
+     {
+      "t": "What is the distance to the park in miles?",
+      "g": "number",
+      "e": {
+       "name": "goes-by-the-topic"
+      }
+     },
+     {
+      "t": "How many windows does this room have?",
+      "g": "number"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "name-or-count",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "table-talk",
+    "items": [
+     {
+      "id": "most",
+      "show": "Walk 9, bus 12, bicycle 4.",
+      "a": "bus",
+      "no": {
+       "12": "gives-the-count",
+       "walk": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "how-many",
+      "show": "Walk 9, bus 12, bicycle 4.",
+      "a": "12",
+      "no": {
+       "bus": "gives-the-name",
+       "25": "adds-everything"
+      }
+     },
+     {
+      "id": "all",
+      "show": "Walk 9, bus 12, bicycle 4.",
+      "a": "25",
+      "no": {
+       "3": "counts-the-groups",
+       "12": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "groups",
+      "show": "Walk 9, bus 12, bicycle 2.",
+      "a": "3",
+      "no": {
+       "23": "adds-everything",
+       "2": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "tie",
+      "show": "Summer 7, winter 5, spring 7, fall 3.",
+      "a": "summer and spring",
+      "no": {
+       "summer": "stops-at-the-first",
+       "7": "gives-the-count"
+      }
+     },
+     {
+      "id": "zero",
+      "show": "Cheese 6, egg 6, jam 0.",
+      "a": "jam",
+      "no": {
+       "0": "gives-the-count",
+       "egg": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "one-more",
+      "show": "Walk 9, bus 12, bicycle 4. One more person says bus.",
+      "a": "the number beside bus",
+      "no": {
+       "the name of the group": "mixes-name-and-count",
+       "every number": "adds-everything"
+      }
+     },
+     {
+      "id": "no-names",
+      "show": "A table shows 5, 9 and 2. The names are missing.",
+      "a": "there are 16 answers",
+      "no": {
+       "9 is the favorite answer": "gives-the-count",
+       "nothing at all": "reads-too-little"
+      }
+     },
+     {
+      "id": "equal",
+      "show": "Pears 4, plums 4.",
+      "a": "0",
+      "no": {
+       "8": "adds-instead",
+       "4": "stops-after-one-number"
+      }
+     },
+     {
+      "id": "half",
+      "show": "Red 10, blue 6, green 4.",
+      "a": "they are the same",
+      "no": {
+       "red": "compares-one-by-one",
+       "blue and green together": "guesses-here"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "mend-the-question",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Which do you like best: apples, bananas or fruit?",
+      "f": "the groups overlap: an apple is a fruit",
+      "m": "apples, bananas, another fruit",
+      "x": "apples"
+     },
+     {
+      "q": "Which season do you like best: summer or winter?",
+      "f": "spring and fall are missing",
+      "m": "all four seasons",
+      "x": "fall"
+     },
+     {
+      "q": "You like cats better than dogs, too, right?",
+      "f": "it pushes people to one answer, and somebody may like neither",
+      "m": "Which do you like better: cats, dogs, or neither?",
+      "x": "neither"
+     },
+     {
+      "q": "How often do you read: often, sometimes or a lot?",
+      "f": "often and a lot are the same, and never is missing",
+      "m": "every day, some days, never",
+      "x": "never"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read the survey question aloud: {q}",
+   "ask": "ask: could every person answer this easily, with one answer? what is wrong with it? | your child mends it | then both of you answer the new one, and so does somebody else by phone if you like: does it work? | one fault: {f} | one way: {m}",
+   "watch": [
+    {
+     "see": "finds the fault by thinking of a person who cannot answer",
+     "means": "may test a question before using it",
+     "next": "ask: and what about somebody who says: none of these?"
+    },
+    {
+     "see": "answers the question instead of judging it",
+     "means": "natural: it is a question",
+     "next": "say: pretend that I answer {x}; where does my mark go?"
+    },
+    {
+     "see": "finds another fault",
+     "means": "there may be more than one",
+     "next": "mend that one too"
+    },
+    {
+     "see": "adds more and more choices",
+     "means": "it leaves nobody out, but gets long",
+     "next": "ask: could one row called other do the job?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "numbers-that-are-only-names",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "5, 12, 5, 7, 5, 12",
+      "s": "these are the buses that came by, by the number on the front",
+      "t": 46,
+      "c": "bus 5 three times, bus 12 twice, bus 7 once"
+     },
+     {
+      "l": "10, 4, 10, 10, 7",
+      "s": "these are the shirt numbers of the players who scored, goal by goal",
+      "t": 41,
+      "c": "number 10 three times, numbers 4 and 7 once each"
+     },
+     {
+      "l": "3, 8, 3, 1, 8, 3, 3",
+      "s": "these are the TV channels that were watched, night by night",
+      "t": 29,
+      "c": "channel 3 four times, channel 8 twice, channel 1 once"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the list: {l} | say: {s}",
+   "ask": "say: somebody added them all up and got {t} | ask: does that total tell us anything? what could we do with this list? | answer: no, each number is only a name here | count how often each one comes: {c} | then ask: can you find other numbers that are only names?",
+   "watch": [
+    {
+     "see": "says that the numbers are names, and counts how often each comes",
+     "means": "may see that the question decides what a number means",
+     "next": "ask: are pages in a book names or amounts? both can be argued"
+    },
+    {
+     "see": "checks the sum",
+     "means": "the sum is right; it just means nothing",
+     "next": "ask: what would you be adding: people, trips, goals?"
+    },
+    {
+     "see": "says that the largest number won or is best",
+     "means": "may read every number as an amount",
+     "next": "ask: is a player with shirt 10 worth two players with shirt 5?"
+    },
+    {
+     "see": "finds other examples, such as house numbers or channels",
+     "means": "right, whichever they are",
+     "next": "ask: is there one that you could add up after all?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-was-asked",
+   "can": "whom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "somebody asked 50 people at a swimming pool for their favorite sport; swimming won; so the whole town likes swimming best",
+      "a": "it tells about people at the pool; many of them go because they like swimming; better: ask people in different places"
+     },
+     {
+      "s": "somebody asked on a snowy day who likes ice cream; few said yes; so people do not like ice cream",
+      "a": "it tells about that day; better: ask again when it is warm, or ask about the whole year"
+     },
+     {
+      "s": "somebody asked 30 people in a library whether they like to read; nearly all said yes; so nearly everyone likes to read",
+      "a": "it tells about library visitors; better: ask at a bus stop, in a shop and in the park as well"
+     },
+     {
+      "s": "somebody asked their three best friends for the best game; all said chess; so chess is the most popular game",
+      "a": "three friends who may play together; better: ask more people who do not know one another"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "tell the story: {s}",
+   "ask": "ask: do you believe it? whom does this result tell us about? how would you ask instead? | answer: {a}",
+   "watch": [
+    {
+     "see": "asks who was asked, or when",
+     "means": "may see that a result belongs to a group and a day",
+     "next": "ask: whom would you ask to find out about a whole town?"
+    },
+    {
+     "see": "believes it because the number is large",
+     "means": "many answers from one place are still from one place",
+     "next": "ask: who was not there to be asked?"
+    },
+    {
+     "see": "does not believe it because they themselves like something else",
+     "means": "one person does not break a result about many",
+     "next": "ask: what would the others at that place say?"
+    },
+    {
+     "see": "says: ask everyone",
+     "means": "the surest way, and often too much work",
+     "next": "ask: and if you can ask only 20?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "making tallies": "tally-chart-data-collection-1st",
+  "order of the steps, messy answers": "collecting-and-organizing-data-3rd",
+  "amounts on a number line": "line-plots"
+ },
+ "sources": [
+  "https://prek-math-te.stanford.edu/measurement-data/what-children-know-and-need-know-about-data",
+  "https://fpce.uc.pt/iase-web/documents/papers/icots3/BOOK1/A2-5.pdf"
+ ],
+ "lines": {
+  "names-or-numbers": "What kind of answer does this question get: a name for a group, or a number that you count or measure?",
+  "names-or-numbers.name": "the answer is a word that names a group; you count how many people gave each word",
+  "names-or-numbers.number": "the answer is an amount that was counted or measured; amounts can be put in order and taken away from one another",
+  "table-talk.most": "What is the most common answer?",
+  "table-talk.most.why": "bus is the name of the group; 12 is how many people gave that answer",
+  "table-talk.how-many": "How many people gave the most common answer?",
+  "table-talk.how-many.why": "the question asks how many, so the answer is the count beside bus",
+  "table-talk.all": "How many people answered?",
+  "table-talk.all.why": "9 + 12 + 4 = 25",
+  "table-talk.groups": "How many groups are there?",
+  "table-talk.groups.why": "walk, bus and bicycle are three groups",
+  "table-talk.tie": "Which is the most common?",
+  "table-talk.tie.why": "two groups share first place, with 7 each",
+  "table-talk.zero": "What did nobody choose?",
+  "table-talk.zero.why": "the count 0 stands beside jam",
+  "table-talk.one-more": "What changes in the table?",
+  "table-talk.one-more.why": "the groups stay; the count for bus goes from 12 to 13",
+  "table-talk.no-names": "What can you tell?",
+  "table-talk.no-names.why": "5 + 9 + 2 = 16; what people said is lost",
+  "table-talk.equal": "How many more chose pears than plums?",
+  "table-talk.equal.why": "4 take away 4 is 0; the groups are equal",
+  "table-talk.half": "Which is more: red, or blue and green together?",
+  "table-talk.half.why": "6 + 4 = 10; red has 10 too"
+ }
+}

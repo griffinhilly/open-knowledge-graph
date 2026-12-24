@@ -1,0 +1,166 @@
+{
+ "title": "Right angles and other angles",
+ "intro": "Your child is learning that an angle is how far two sides open, however long they are. A right angle is exactly 90 degrees whichever way it is turned, an acute angle is smaller, an obtuse angle is larger but less than a straight line, and a straight angle is two right angles.",
+ "errors": {
+  "misses-the-square-corner": {
+   "means": "Your child may know a right angle only as a letter L.",
+   "next": "Turn a paper corner until it fits."
+  },
+  "calls-it-square": {
+   "means": "Your child may be going by a rough look.",
+   "next": "Hold a paper corner in the angle."
+  },
+  "mixes-the-two-names": {
+   "means": "Your child may know the difference but not yet the words.",
+   "next": "Hold a paper corner in it. Acute is narrower, obtuse is wider but still bent, and straight has no bend."
+  },
+  "wrong-group": {
+   "means": "Your child may not have compared with 90 degrees.",
+   "next": "Ask, \"More or less than 90?\""
+  },
+  "near-is-not-exact": {
+   "means": "Your child may think that close is enough.",
+   "next": "Ask, \"Is 88 less than 90?\""
+  },
+  "goes-by-the-side-length": {
+   "means": "Your child may be going by the length of the sides.",
+   "next": "Cover the ends of the sides and look only at the opening."
+  },
+  "picks-another-angle": {
+   "means": "Your child may have missed the word largest or smallest, or two angles looked close.",
+   "next": "Compare two at a time with a folded paper corner."
+  },
+  "goes-by-the-gap": {
+   "means": "Your child may be looking at the gap between the ends of the sides instead of the turn at the corner.",
+   "next": "Cover the far ends with a sheet of paper and ask, \"Is the opening at the corner still the same?\""
+  },
+  "takes-straight-for-obtuse": {
+   "means": "Your child may not know yet that a straight angle makes one line.",
+   "next": "Hold a ruler along one side and ask, \"Does the other side lie along it too?\""
+  }
+ },
+ "tasks": {
+  "name-the-angle": {
+   "title": "Name the angle",
+   "about": "This checks whether your child can name an angle by sight, turned and with sides of any length."
+  },
+  "which-opens-widest": {
+   "title": "Which opens widest",
+   "about": "This checks whether your child can find the largest or smallest angle when the sides mislead."
+  },
+  "more-or-less-than-ninety": {
+   "title": "More or less than 90",
+   "about": "This checks whether your child can name an angle from its size or from how it is made."
+  },
+  "do-long-sides-win": {
+   "title": "Do long sides win",
+   "materials": "Paper, a ruler, the corner of a sheet, and a second corner folded in half, edge to edge, to make half a right angle.",
+   "setup": "Draw two angles by tracing, turned different ways. For one with sides 1 inch long, {short}. For one with sides 5 inches long, {long}.",
+   "say": "\"Which angle is larger, or are they the same? How can you find out?\" Test with the paper corner and the folded corner. The answer: {ans}. Then make the sides of one angle longer with the ruler and ask, \"Did the angle change?\" It did not.",
+   "watch": [
+    {
+     "see": "Lays the paper corner in both.",
+     "means": "Your child may be comparing how far they open.",
+     "next": "Ask, \"What would make the angle larger?\""
+    },
+    {
+     "see": "Picks the one with long sides because they are long.",
+     "means": "This is very common, and it is no reason even when the answer happens to be right.",
+     "next": "Lay the same folded or unfolded corner in both."
+    },
+    {
+     "see": "Says they are the same because both are angles, or guesses.",
+     "means": "Your child may not know what is being compared.",
+     "next": "Open and close two pencils and say, \"This is what grows.\""
+    },
+    {
+     "see": "Is right by eye alone.",
+     "means": "Your child has a good eye.",
+     "next": "Test it all the same and ask, \"Is it exact?\""
+    }
+   ],
+   "values": {
+    "the short one is larger: a right angle against half of one": "the short one is larger, a right angle against half of one",
+    "both the same: half a right angle": "both are the same, half a right angle",
+    "both the same: right angles": "both are the same, right angles",
+    "the long one is larger, because it opens farther, not because of its sides": "the long one is larger because it opens farther, and its sides do not matter"
+   }
+  },
+  "say-stop": {
+   "title": "Say stop",
+   "materials": "Two rulers or two strips of stiff paper, and a sheet of paper.",
+   "setup": "Lay one strip on the other with one end of each together, {turned}.",
+   "say": "Hold the first strip still and turn the other slowly from closed. \"Say stop when it is {kind}. How can we check?\" The answer: {ans}. Close it, then turn it slowly to a straight line, and name each kind as you pass it.",
+   "watch": [
+    {
+     "see": "Stops well and checks with a paper corner.",
+     "means": "Your child may be using the right angle to compare.",
+     "next": "Ask, \"What will it be if I turn a little more?\""
+    },
+    {
+     "see": "Stops a little early or late for the right angle.",
+     "means": "The eye is not exact.",
+     "next": "Slide the paper corner in and move the strip until it fits."
+    },
+    {
+     "see": "Mixes up acute and obtuse.",
+     "means": "Your child may be mixing up only the words.",
+     "next": "Ask, \"Is it smaller or larger than the paper corner?\""
+    },
+    {
+     "see": "Wants to go past a straight line.",
+     "means": "That is a good question.",
+     "next": "Say, \"Angles past 180 degrees are called reflex angles, up to a whole turn.\""
+    }
+   ],
+   "values": {
+    "the first strip level": "with the first strip level",
+    "the first strip slanting": "with the first strip slanting",
+    "the paper corner fits exactly": "the paper corner fits exactly",
+    "any place before the right angle; the paper corner is too wide for it": "any place before the right angle, where the paper corner is too wide for it",
+    "any place after the right angle and before a straight line": "any place after the right angle and before a straight line",
+    "both strips make one straight line; two paper corners side by side fit": "both strips make one straight line, and two paper corners fit side by side"
+   }
+  },
+  "angles-in-a-word": {
+   "title": "Angles in a word",
+   "materials": "Paper, a pencil, a ruler and a paper corner.",
+   "setup": "Your child writes {word} in large capitals with straight strokes.",
+   "say": "\"What angles are hiding in it? Look where two strokes meet. Use one color for acute, another for right and a third for obtuse.\" The answer: {ans}. Drawings differ, so test the letter on the paper with the corner. Then your child tries another word.",
+   "watch": [
+    {
+     "see": "Tests the close ones with the paper corner.",
+     "means": "Your child may know when the eye is not enough.",
+     "next": "Ask, \"Which letter has the most right angles?\""
+    },
+    {
+     "see": "Finds only the L-shaped right angles.",
+     "means": "Your child may be looking for one position.",
+     "next": "Turn the paper around and look again."
+    },
+    {
+     "see": "Counts both sides where two strokes cross or meet.",
+     "means": "That is right: there is an angle on each side.",
+     "next": "Ask, \"What do the two make together?\" It is often a straight angle."
+    },
+    {
+     "see": "Leaves a curved letter out.",
+     "means": "That is sensible: this is about straight strokes.",
+     "next": "Go on."
+    }
+   ],
+   "values": {
+    "H and E: right angles only; Y: acute at the top, obtuse at the sides": "H and E have right angles only, and Y is acute at the top and obtuse at the sides",
+    "L: one right angle; A: acute ones, and obtuse ones below the bar; Z: two acute; Y: acute and obtuse": "L has one right angle, A has acute ones and obtuse ones below the bar, Z has two acute and Y has acute and obtuse",
+    "right angles only, however it is turned; an I without bars has none": "right angles only, however it is turned, and an I without bars has none",
+    "W and V: acute; A: acute and obtuse; E: right angles only": "W and V have acute angles, A has acute and obtuse, and E has right angles only"
+   }
+  }
+ },
+ "lines": {
+  "size": "Which kind of angle is it? Tap one. Then tap the check mark.",
+  "size.a": "It is less than 90 degrees, so it is acute.",
+  "size.r": "It is exactly 90 degrees, so it is a right angle.",
+  "size.o": "It is more than 90 degrees and less than 180."
+ }
+}

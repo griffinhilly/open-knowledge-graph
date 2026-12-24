@@ -1,0 +1,199 @@
+{
+ "title": "Counting to 100",
+ "intro": "Your child is learning that one to nine come around again after every tens word, and that the next tens word follows a number ending in nine. The tens words come in the order of one to nine, and one hundred is ten tens.",
+ "errors": {
+  "skipped-one": {
+   "means": "Your child may have jumped ahead.",
+   "next": "Say the three numbers again slowly, then the next."
+  },
+  "said-the-last-word": {
+   "means": "Your child may repeat the last word and not go on.",
+   "next": "Say, \"That one is done. What comes after it?\""
+  },
+  "went-back": {
+   "means": "Your child may have lost the direction.",
+   "next": "Count together from five numbers before."
+  },
+  "started-again": {
+   "means": "Your child may feel that counting begins again at one.",
+   "next": "Give a longer run-up before the stop."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Go back to numbers your child counts easily."
+  },
+  "skips-the-gap": {
+   "means": "Your child may go on from one end of the row without looking at the gap.",
+   "next": "Touch each number and say \"hm\" at the gap."
+  },
+  "repeats-a-neighbor": {
+   "means": "Your child may take a number that looks right there.",
+   "next": "Read the row aloud and ask, \"Is that one there already?\""
+  }
+ },
+ "tasks": {
+  "over-the-nine": {
+   "title": "Over the nine",
+   "materials": "Nothing.",
+   "setup": "Play while {doing} together, slowly.",
+   "say": "Say, \"{said}.\" Stop and wait for your child to say three more. The answer: {rest}.",
+   "watch": [
+    {
+     "see": "Goes on with {rest}.",
+     "means": "Your child may hear how one tens word gives way to the next.",
+     "next": "Stop at another number that ends in nine."
+    },
+    {
+     "see": "Says {made}.",
+     "means": "It is a clever idea: the pattern goes on and only the new word is missing.",
+     "next": "Say, \"We call that {next},\" and let your child go on from there."
+    },
+    {
+     "see": "Says another tens word.",
+     "means": "Your child knows a new one is due. The order of the tens words may be shaky.",
+     "next": "Say the tens words together: {tens}."
+    },
+    {
+     "see": "Goes back to one, or to an earlier number.",
+     "means": "Your child may lose the place at the join.",
+     "next": "Start again five numbers before and say the first few together."
+    },
+    {
+     "see": "Stops and says nothing.",
+     "means": "Your child may know that something changes here.",
+     "next": "Whisper \"{next}\", then go on together."
+    }
+   ],
+   "safety": "If you walk, use a clear, dry floor."
+  },
+  "toy-loses-the-way": {
+   "title": "The toy slips up",
+   "materials": "A soft toy or sock puppet.",
+   "setup": "The toy is learning to count to 100. It slips once.",
+   "say": "In the toy's voice, slowly and all in the same tone: \"{said}.\" Ask, \"Where did it go wrong? What comes there?\" The answer: {fix}.",
+   "watch": [
+    {
+     "see": "Finds the place and gives the right number.",
+     "means": "Your child may hear the pattern as well as sing it.",
+     "next": "Your child slips on purpose and you find it."
+    },
+    {
+     "see": "Hears that something is wrong but cannot say what.",
+     "means": "Ears are ahead of words.",
+     "next": "Say it again and have your child raise a hand at the slip."
+    },
+    {
+     "see": "Hears nothing wrong.",
+     "means": "Long number words are hard to hold in mind.",
+     "next": "Say only the two numbers at the slip and ask, \"Does this come after that?\""
+    },
+    {
+     "see": "Counts it all again from a number your child knows.",
+     "means": "It is a good way to check.",
+     "next": "Ask, \"Could you start nearer to the slip?\""
+    }
+   ]
+  },
+  "missing-strip": {
+   "title": "The lost strip",
+   "materials": "Three long paper strips with ten numbers on each: {have}.",
+   "setup": "Mix up the strips. A strip of ten is missing between two of them. Do not say which.",
+   "say": "\"Put them in order, one below another.\" First numbers go on top. Then, \"One strip got lost. Where does it go? What is written on it?\" The answer: {miss}.",
+   "watch": [
+    {
+     "see": "Uses the first or last numbers to find the order.",
+     "means": "Your child may see that the rows follow each other.",
+     "next": "Ask, \"Which number is right above the lost strip's last one?\""
+    },
+    {
+     "see": "Closes the gap and says nothing is missing.",
+     "means": "Your child may order well without asking what comes next.",
+     "next": "Read the last number of one strip and the first of the next, one after the other."
+    },
+    {
+     "see": "Knows only the first missing number.",
+     "means": "It is a good start. The rest is the same count again.",
+     "next": "Say it aloud together, one finger for each number."
+    },
+    {
+     "see": "Cannot read some numbers.",
+     "means": "Reading numbers is a different skill from counting.",
+     "next": "Read the strips aloud and let your child tell the order."
+    }
+   ],
+   "safety": "Paper strips are not for a child who mouths things."
+  },
+  "a-sock-for-every-ten": {
+   "title": "A sock every ten",
+   "materials": "12 socks. For drawing, paper and a crayon.",
+   "setup": "Put the socks in a pile. This time {who}.",
+   "say": "\"Let's do one hundred {move}. One number for each. A sock goes down at ten. Then at twenty, and every tens number.\" First ask, \"How many socks at one hundred?\" {job} Then count the socks. The answer: 10 socks, with two left in the pile.",
+   "watch": [
+    {
+     "see": "Puts a sock at every tens number and has ten at the end.",
+     "means": "Your child may hear one hundred as ten tens.",
+     "next": "Ask, \"Which sock is number sixty?\""
+    },
+    {
+     "see": "Guesses a big number of socks.",
+     "means": "One hundred sounds like a lot. A guess is there to be tested.",
+     "next": "Count the socks by tens: ten, twenty, and so on."
+    },
+    {
+     "see": "Loses the count.",
+     "means": "A hundred is long.",
+     "next": "Count the socks by tens to find where you were, and go on from there."
+    },
+    {
+     "see": "Has had enough before one hundred.",
+     "means": "It is a fine place to stop.",
+     "next": "Say the last tens number and go on from there later."
+    }
+   ],
+   "safety": "For steps, use a clear, dry floor. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "your child counts, you put down the socks": "your child counts and you put down the socks",
+    "you count, your child puts down the socks": "you count and your child puts down the socks",
+    "your child says stop when a sock is due": "Your child says \"stop\" when a sock is due.",
+    "your child listens for each tens word": "Your child listens for each tens word."
+   }
+  },
+  "back-over-the-ten": {
+   "title": "Back past the ten",
+   "materials": "Nothing.",
+   "setup": "Sit or walk side by side. Say first, \"We are counting backward, like a rocket.\"",
+   "say": "Say, \"{said}.\" Stop and wait for your child to say three more. The answer: {rest}.",
+   "watch": [
+    {
+     "see": "Goes on with {rest}.",
+     "means": "Your child may know the count well enough to go both ways.",
+     "next": "Start from another number and stop just before the tens word."
+    },
+    {
+     "see": "Says {ten}, then {low}.",
+     "means": "Your child may go back by tens from there.",
+     "next": "Count up first: {nine}, {ten}. Now go the other way."
+    },
+    {
+     "see": "Starts to count upward.",
+     "means": "The usual way is strong.",
+     "next": "Walk backward, one step for each number."
+    },
+    {
+     "see": "Counts up in a whisper to find each one.",
+     "means": "It is a way that works.",
+     "next": "Ask for fewer numbers and stop after two."
+    }
+   ],
+   "safety": "To walk backward, use a clear, dry floor and stay beside your child."
+  },
+  "next-number-to-100": {
+   "title": "What comes next?",
+   "about": "This checks whether your child can pick the number that comes next, up to 100."
+  },
+  "gap-to-100": {
+   "title": "The missing number",
+   "about": "This checks whether your child can pick the number missing from a row up to 100; it also needs reading numbers, so if your child cannot read them yet, use the cards by voice."
+  }
+ }
+}

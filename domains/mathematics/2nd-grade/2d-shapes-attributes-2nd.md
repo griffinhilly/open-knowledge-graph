@@ -20,10 +20,20 @@ status: validated
 # Attributes of Two-Dimensional Shapes
 
 ## Core Idea
-Two-dimensional shapes have attributes: sides (edges), vertices (corners), and angles. Triangles have 3 sides; rectangles have 4 sides with right angles; circles have no sides or corners. Shapes can be sorted by these attributes.
+Two-dimensional shapes have attributes: sides (edges), vertices (corners), and angles. Triangles have 3 sides; rectangles have 4 sides and 4 right angles; circles have no straight sides and no corners. Shapes can be sorted by these attributes.
 
 ## How It's Best Learned
-Give learners paper cut-outs that include a tilted square, a long thin rectangle, a scalene triangle and an irregular hexagon. Have them dot each vertex and tick each side as they count, then test each corner with the corner of an index card to find right angles. Sorting the same set twice, first by number of sides and then by right angles, shows that one shape can fit several groups.
+You need paper cut-outs: a square, a long thin rectangle, a leaning shape with four equal sides, a triangle with three different sides, a six-sided shape with different sides and a circle. You also need an index card. Small paper pieces are a choking risk for a child under 3 or one who mouths things.
+
+1. Your child puts a dot on each corner (vertex) and a tick on each side, then counts both. The two numbers match every time. The circle has neither.
+2. Test each corner with the corner of the card. Where it fits, the angle is a right angle.
+3. Turn the square onto a corner, then count and test again. Nothing has changed.
+4. Sort by number of sides. Mix the shapes and sort again by right angles. The same shape can go with new partners.
+5. Ask, "What must be true of every rectangle? What is only true of this one?"
+
+Words to use: closed shapes with straight sides get their name from the count. A triangle has 3, a quadrilateral 4, a pentagon 5 and a hexagon 6. A rectangle has four right angles. A square is a rectangle too, with four equal sides.
+
+If your child is stuck, use one shape and ask one question: how many corners? Dot them as you count.
 
 ## Common Misconceptions
 - A square turned onto its point is a diamond, so it is no longer a square. (Turning a shape does not change its sides or angles, so a tilted square is still a square.)
@@ -62,7 +72,7 @@ Give learners paper cut-outs that include a tilted square, a long thin rectangle
 - question: "A circle is classified as a shape with 1 very long curved side and 0 vertices."
   type: true-false
   answer: false
-  explanation: "A circle has no sides and no vertices at all. Sides are defined as straight line segments that form the boundary of a polygon. A circle's boundary is a continuous curve with no straight segments and no corner points. Circles are specifically excluded from the category of polygons precisely because they have no straight sides and no vertices. Describing a curve as '1 side' misapplies the definition."
+  explanation: "A circle has no sides and no vertices at all. Here a side means a straight side, part of the boundary of a polygon. Some books say that a circle has one curved side; that is another way of using the word. A circle's boundary is a continuous curve with no straight segments and no corner points. Circles are specifically excluded from the category of polygons precisely because they have no straight sides and no vertices. Describing a curve as '1 side' misapplies the definition."
 
 - question: "Why is it more reliable to classify a shape by counting its sides, vertices, and angles than by what it looks like? Give an example where appearance might be misleading."
   type: short-answer

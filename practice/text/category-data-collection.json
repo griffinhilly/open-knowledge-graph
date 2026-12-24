@@ -1,0 +1,191 @@
+{
+ "title": "Sorting answers into groups",
+ "intro": "Your child is learning that a category is a name for a group, and the frequency is how many answers are in it. Good answer choices do not overlap and leave nobody out.",
+ "errors": {
+  "goes-by-the-first-word": {
+   "means": "Your child may be going by the word \"How\" and not by the answer.",
+   "next": "Ask your child to answer the question. Then ask, \"Is your answer a word or an amount?\""
+  },
+  "goes-by-the-topic": {
+   "means": "Your child may think that only \"How many\" gets a number.",
+   "next": "Ask, \"What would you write down as the answer?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  },
+  "gives-the-count": {
+   "means": "Your child may be reading the name and the number as one thing.",
+   "next": "Say a full sentence, such as \"12 people said bus.\""
+  },
+  "gives-the-name": {
+   "means": "Your child may be stopping at the group.",
+   "next": "Ask, \"And how many is that?\""
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be losing the row.",
+   "next": "Lay a ruler under the row."
+  },
+  "adds-everything": {
+   "means": "Your child may not see which rows are asked for.",
+   "next": "Underline the names in the question."
+  },
+  "counts-the-groups": {
+   "means": "Your child may be counting rows.",
+   "next": "Ask, \"How many people does the row for walk stand for?\""
+  },
+  "stops-at-the-first": {
+   "means": "Your child may expect one winner.",
+   "next": "Look on together. Ask, \"Does another row have as many?\""
+  },
+  "mixes-name-and-count": {
+   "means": "Your child may not keep the name and the count apart.",
+   "next": "Cover the numbers and ask, \"Is anything different?\" Then cover the names."
+  },
+  "reads-too-little": {
+   "means": "Your child may think that one missing part spoils all of it.",
+   "next": "Ask, \"How many groups? How many answers?\""
+  },
+  "adds-instead": {
+   "means": "Your child may hear \"more\" as a sign to add.",
+   "next": "Ask, \"How many more would the second one need to catch up with the first?\""
+  },
+  "compares-one-by-one": {
+   "means": "Your child may be passing over the word \"together\".",
+   "next": "Put blue and green into one row first."
+  },
+  "guesses-here": {
+   "means": "Your child may think that two groups are always more.",
+   "next": "Work out the two together."
+  },
+  "stops-after-one-number": {
+   "means": "Your child may be stopping after the first number.",
+   "next": "Ask, \"And how many in the other row? What is the gap?\""
+  }
+ },
+ "tasks": {
+  "a-name-or-a-number": {
+   "title": "A name or a number?",
+   "about": "This checks whether your child can tell questions that get names from questions that get amounts."
+  },
+  "name-or-count": {
+   "title": "Name or count?",
+   "about": "This checks whether your child can answer with the name or with the count, whichever was asked."
+  },
+  "mend-the-question": {
+   "title": "Mend the question",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this survey question aloud: \"{q}\"",
+   "say": "Ask, \"Could every person answer this easily, with one answer? What is wrong with it?\" Your child mends it. Then you both answer the new one, and somebody else can too, by phone if you like. Does it work? One fault: {f}. One way to mend it: {m}",
+   "watch": [
+    {
+     "see": "Finds the fault by thinking of a person who cannot answer.",
+     "means": "Your child may be testing a question before using it.",
+     "next": "Ask, \"And what about somebody who says none of these?\""
+    },
+    {
+     "see": "Answers the question instead of judging it.",
+     "means": "That is natural, since it is a question.",
+     "next": "Say, \"Pretend that I answer {x}. Where does my mark go?\""
+    },
+    {
+     "see": "Finds another fault.",
+     "means": "There may be more than one.",
+     "next": "Mend that one too."
+    },
+    {
+     "see": "Adds more and more choices.",
+     "means": "It leaves nobody out, but the question gets long.",
+     "next": "Ask, \"Could one row called other do the job?\""
+    }
+   ],
+   "values": {
+    "apples, bananas, another fruit": "apples, bananas, another fruit.",
+    "all four seasons": "all four seasons.",
+    "Which do you like better: cats, dogs, or neither?": "ask \"Which do you like better: cats, dogs, or neither?\"",
+    "every day, some days, never": "every day, some days, never."
+   }
+  },
+  "numbers-that-are-only-names": {
+   "title": "Numbers that are names",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the list: {l}. Tell your child what it is: {s}.",
+   "say": "Say, \"Somebody added them all up and got {t}. Does that total tell us anything? What could we do with this list?\" Answer: no, each number is only a name here. Count how often each one comes: {c}. Then ask, \"Can you find other numbers that are only names?\"",
+   "watch": [
+    {
+     "see": "Says that the numbers are names, and counts how often each comes.",
+     "means": "Your child may see that the question decides what a number means.",
+     "next": "Ask, \"Are pages in a book names or amounts?\" Both can be argued."
+    },
+    {
+     "see": "Checks the sum.",
+     "means": "The sum is right, but it means nothing here.",
+     "next": "Ask, \"What would you be adding: people, trips, goals?\""
+    },
+    {
+     "see": "Says that the largest number won or is best.",
+     "means": "Your child may be reading every number as an amount.",
+     "next": "Ask, \"Is a player with shirt 10 worth two players with shirt 5?\""
+    },
+    {
+     "see": "Finds other examples, such as house numbers or channels.",
+     "means": "That is right, whichever they are.",
+     "next": "Ask, \"Is there one that you could add up after all?\""
+    }
+   ]
+  },
+  "who-was-asked": {
+   "title": "Who was asked?",
+   "materials": "Nothing is needed.",
+   "setup": "Tell this story: {s}.",
+   "say": "Ask, \"Do you believe it? Who does this result tell us about? How would you ask instead?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Asks who was asked, or when.",
+     "means": "Your child may see that a result belongs to a group and a day.",
+     "next": "Ask, \"Who would you ask to find out about a whole town?\""
+    },
+    {
+     "see": "Believes it because the number is large.",
+     "means": "Many answers from one place are still from one place.",
+     "next": "Ask, \"Who was not there to be asked?\""
+    },
+    {
+     "see": "Does not believe it because of liking something else.",
+     "means": "One person does not break a result about many.",
+     "next": "Ask, \"What would the others at that place say?\""
+    },
+    {
+     "see": "Says to ask everyone.",
+     "means": "That is the surest way, and often too much work.",
+     "next": "Ask, \"And if you can ask only 20?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "names-or-numbers": "What kind of answer does this question get: a name for a group, or a number you count or measure? Tap one. Then tap the check mark.",
+  "names-or-numbers.name": "The answer is a word that names a group. You count how many people gave each word.",
+  "names-or-numbers.number": "The answer is an amount that you count or measure. You can put amounts in order and take one from another.",
+  "table-talk.most": "What is the most common answer? Tap one. Then tap the check mark.",
+  "table-talk.most.why": "Bus is the name of the group. 12 is how many people gave that answer.",
+  "table-talk.how-many": "How many people gave the most common answer? Tap one. Then tap the check mark.",
+  "table-talk.how-many.why": "The question asks how many, so the answer is the count beside bus.",
+  "table-talk.all": "How many people answered? Tap one. Then tap the check mark.",
+  "table-talk.all.why": "9 + 12 + 4 = 25.",
+  "table-talk.groups": "How many groups are there? Tap one. Then tap the check mark.",
+  "table-talk.groups.why": "Walk, bus and bicycle are three groups.",
+  "table-talk.tie": "Which is the most common? Tap one. Then tap the check mark.",
+  "table-talk.tie.why": "Two groups share first place, with 7 each.",
+  "table-talk.zero": "What did nobody choose? Tap one. Then tap the check mark.",
+  "table-talk.zero.why": "The count 0 is beside jam.",
+  "table-talk.one-more": "What changes in the table? Tap one. Then tap the check mark.",
+  "table-talk.one-more.why": "The groups stay. The count for bus goes from 12 to 13.",
+  "table-talk.no-names": "What can you tell? Tap one. Then tap the check mark.",
+  "table-talk.no-names.why": "5 + 9 + 2 = 16. What people said is lost.",
+  "table-talk.equal": "How many more chose pears than plums? Tap one. Then tap the check mark.",
+  "table-talk.equal.why": "4 take away 4 is 0. The groups are equal.",
+  "table-talk.half": "Which is more: red, or blue and green together? Tap one. Then tap the check mark.",
+  "table-talk.half.why": "6 + 4 = 10, and red has 10 too."
+ }
+}

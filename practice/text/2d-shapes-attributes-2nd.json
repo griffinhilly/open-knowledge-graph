@@ -1,0 +1,150 @@
+{
+ "title": "Flat shapes: sides and corners",
+ "intro": "Your child is learning to count and test sides, corners (also called vertices) and angles, and that one shape can belong to several groups. A closed shape with straight sides has as many corners as sides. Some things are true of every shape of a kind, and others only of the one in front of you.",
+ "errors": {
+  "ignores-the-clue": {
+   "means": "Your child may be going by the look.",
+   "next": "Say the clue aloud for each shape."
+  },
+  "missed-a-plain-one": {
+   "means": "Your child may have gone too fast.",
+   "next": "Look at each shape once more."
+  },
+  "usual-look-only": {
+   "means": "Your child may think the picture in the book is the rule: flat at the bottom, equal sides.",
+   "next": "Draw an odd one that still follows the rule."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up two names or two numbers.",
+   "next": "Count again on a drawing."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing, or may not know the word yet.",
+   "next": "Read it again together, draw it, then choose."
+  },
+  "mixes-two-names": {
+   "means": "Your child may mix up two names, or two rules.",
+   "next": "Say the rule aloud and check sides and corners one by one."
+  },
+  "goes-by-the-look": {
+   "means": "Your child may be going by the look.",
+   "next": "Hold a paper corner in the shape's corners and compare its sides."
+  }
+ },
+ "tasks": {
+  "tap-what-fits": {
+   "title": "Shapes that fit",
+   "about": "This checks whether your child can find every shape that fits a clue about sides or corners."
+  },
+  "which-name-fits-the-count": {
+   "title": "Which shape is it",
+   "about": "This checks whether your child can join a number of sides to a shape name."
+  },
+  "find-it-by-its-rule": {
+   "title": "Find it by rule",
+   "about": "This checks whether your child can find the shape that follows the rule for a name, even when turned or special."
+  },
+  "where-two-rules-meet": {
+   "title": "Where two rules meet",
+   "materials": "Six paper shapes: a square, a long rectangle, a leaning shape with four equal sides, a triangle with all sides equal, a triangle with a square corner and three different sides, and a circle. A big sheet with two large circles that overlap, and a pencil.",
+   "setup": "Write \"{a}\" in one circle and \"{b}\" in the other. Put the shapes in a pile.",
+   "say": "\"Put each shape where it belongs: in one circle, where they overlap, or outside.\" Each time ask, \"How do you know?\" The answer: in the overlap, {both}. Only in the first circle, {onlya}. Only in the second, {onlyb}. Outside, {out}.",
+   "watch": [
+    {
+     "see": "Tests both rules for each shape.",
+     "means": "Your child may see that a shape can fit two groups.",
+     "next": "Ask, \"Can you draw another shape that belongs in the overlap?\" One example: {more}."
+    },
+    {
+     "see": "Puts a shape in one circle and stops.",
+     "means": "Your child may think a shape has one place only.",
+     "next": "Ask, \"Does it fit the other rule as well?\""
+    },
+    {
+     "see": "Leaves out the turned or leaning shape, or places it by its look.",
+     "means": "Your child may be going by the look.",
+     "next": "Count its sides, test a corner with a paper corner and compare two sides."
+    },
+    {
+     "see": "Thinks every shape must go inside a circle.",
+     "means": "This is a natural thought.",
+     "next": "Say, \"Outside is a place too.\""
+    }
+   ],
+   "safety": "Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "4 vertices": "4 corners",
+    "a right angle": "a right angle",
+    "all sides the same length": "all sides the same length",
+    "the leaning shape": "the leaning shape",
+    "the triangle with equal sides, the circle": "the triangle with equal sides and the circle",
+    "the triangle with a square corner, the circle: it has no straight sides to compare": "the triangle with a square corner and the circle, which has no straight sides to compare",
+    "the circle: no angle and no straight side": "the circle, which has no angle and no straight side",
+    "square, long rectangle": "the square and the long rectangle",
+    "square, leaning shape": "the square and the leaning shape",
+    "square": "the square",
+    "long rectangle, triangle with a square corner": "the long rectangle and the triangle with a square corner",
+    "the leaning shape, the triangle with equal sides": "the leaning shape and the triangle with equal sides",
+    "the long rectangle": "the long rectangle",
+    "a house: a square with an equal-sided triangle on top, five equal sides and two right angles; another square counts too": "a house, made of a square with an equal-sided triangle on top, with five equal sides and two right angles. Another square counts too"
+   }
+  },
+  "what-is-my-rule": {
+   "title": "What is my rule",
+   "materials": "Six paper shapes: a square, a long rectangle, a leaning shape with four equal sides, a triangle with all sides equal, a triangle with a square corner and three different sides, and a circle.",
+   "setup": "Sort without telling the rule. Here: {ins}. There: {outs}.",
+   "say": "\"What is my rule? How could you test it?\" If your child is stuck, lay one shape from each pile side by side and ask, \"What does one have that the other has not?\" The answer: it {rule}. Then your child sorts by a secret rule, and you guess.",
+   "watch": [
+    {
+     "see": "Names a rule that fits every shape in both piles.",
+     "means": "Your child may be comparing sides and corners instead of looks.",
+     "next": "Ask, \"Which new shape would go here?\""
+    },
+    {
+     "see": "Finds another rule that fits too.",
+     "means": "That rule is right as well.",
+     "next": "Check it on each shape, then say yours."
+    },
+    {
+     "see": "Gives a rule that fits this pile and also a shape from the other one.",
+     "means": "Your child is looking at one pile only.",
+     "next": "Hold up the one that breaks it and ask, \"Would this belong here too?\""
+    },
+    {
+     "see": "Makes a rule about color, size or what it looks like.",
+     "means": "It is a rule too, if anyone can check it.",
+     "next": "Ask for one more, about sides or angles."
+    }
+   ],
+   "safety": "Small paper pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "square, long rectangle, triangle with a square corner": "the square, the long rectangle and the triangle with a square corner",
+    "leaning shape, triangle with equal sides, circle": "the leaning shape, the triangle with equal sides and the circle",
+    "square, leaning shape, triangle with equal sides": "the square, the leaning shape and the triangle with equal sides",
+    "long rectangle, triangle with a square corner, circle": "the long rectangle, the triangle with a square corner and the circle",
+    "square, long rectangle, leaning shape": "the square, the long rectangle and the leaning shape",
+    "both triangles, circle": "both triangles and the circle",
+    "both triangles": "both triangles",
+    "square, long rectangle, leaning shape, circle": "the square, the long rectangle, the leaning shape and the circle",
+    "has straight sides, all the same length": "has straight sides that are all the same length",
+    "has 4 sides": "has 4 sides",
+    "has 3 sides": "has 3 sides",
+    "has a right angle": "has a right angle"
+   }
+  }
+ },
+ "lines": {
+  "sides": "Which shape is it? Tap one. Then tap the check mark.",
+  "sides.why": "Count the straight sides: triangle three, quadrilateral four, pentagon five, hexagon six. A circle has none."
+ },
+ "words": {
+  "one vertex fewer than a square": "one corner fewer than a square",
+  "three vertices and no more": "three corners and no more",
+  "as many vertices as a rectangle": "as many corners as a rectangle",
+  "one vertex fewer than a pentagon": "one corner fewer than a pentagon",
+  "one vertex fewer than a hexagon": "one corner fewer than a hexagon",
+  "two vertices more than a square": "two corners more than a square",
+  "one curved line, no vertices": "one curved line, no corners",
+  "you can draw it round a can": "you can draw it around a can"
+ }
+}

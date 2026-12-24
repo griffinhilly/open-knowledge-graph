@@ -28,12 +28,23 @@ status: validated
 Bar graphs use the lengths of bars to represent quantities, making it easy to compare categories at a glance. Students should be able to read bar graphs (including those with scaled axes where each grid line represents more than 1), create bar graphs from data tables, and answer multi-step questions: "How many more votes did A get than B?" "What is the total across all categories?" Interpreting data means going beyond reading values to drawing conclusions, making comparisons, and identifying trends. Students also work with pictographs (where each symbol represents multiple units) and tables.
 
 ## How It's Best Learned
-Start with data students care about: favorite sports, colors, books read. Create surveys, record data in tables, and build bar graphs. Practice reading graphs with different scales (each square = 2, 5, 10, 100). Ask comparison and total questions that require multi-step arithmetic. Emphasize the role of titles, labels, and scales.
+1. Before anything else, find out what was counted, what the names under the bars are, and what one line at the side is worth.
+2. Read one bar. Say the lines are at 0, 20, 40 and 60. A bar that ends at the second line above 0 shows 40. Halfway between 40 and 60 is 50.
+3. Compare two bars. With 100 and 40, the first is 60 more.
+4. Put bars together, then compare. Do the two smallest together reach the largest?
+5. Sort sentences about the graph into three piles: the graph shows it, the graph shows that it is wrong, or the graph does not tell. Why people chose something, and what comes next year, are not on it.
+6. Look at where the side starts. If it starts at 40, bars of 48 and 56 look as if one is twice the other, but it is only 8 more. Draw it again from 0.
+7. Draw a graph from a table of your own. Choose the step so that the largest number fits on the paper.
+
+If you are stuck, write the number on top of each bar. Then forget the picture and work with the numbers.
 
 ## Common Misconceptions
-- Misreading scaled axes (if each square = 5, reading a bar at 3 squares as 3 instead of 15).
-- Confusing the categories with the counts.
-- Not attending to whether the graph is horizontal or vertical.
+- You count lines and say the third line is 3, when each line is worth 5 and it is 15. Say what the first line above 0 is worth, then count up by that.
+- You give the taller bar, or the sum, when asked how much more. Read both bars, then find the gap.
+- You give the largest bar when asked for the total. Total means all the bars together.
+- You go on with a pattern that has no reason. City A 20, city B 40 and city C 60 says nothing about city D. A plant measured every week is another matter.
+- You trust the look when the side does not start at 0. Check where the side starts before you compare.
+- You mix up standing and lying bars. Look for the side that has the numbers.
 
 ## Questions
 
@@ -63,14 +74,14 @@ Start with data students care about: favorite sports, colors, books read. Create
   answer: true
   explanation: "The scale defines what the numbers on the axis mean. If each grid line is worth 10 and you don't know that, every value you read will be wrong. A bar at the 4th gridline could mean 4, 40, 400, or 4,000 depending on the scale. Reading the scale first is not optional — it's the foundation for every other number you extract from the graph."
 
-- question: "To find out which category has the most votes on a bar graph, you just look at which bar is tallest — no arithmetic is needed."
+- question: "Seeing which bar is tallest also tells you how many votes there were altogether."
   type: true-false
   answer: false
-  explanation: "Identifying the tallest bar visually is fine for finding the winner, but most real bar graph questions go further: 'How many total students were surveyed?' 'How many more chose A than B?' These questions require reading actual values from the scale and performing addition or subtraction. Pure eyeballing can answer 'which is biggest' but cannot answer 'by how much' or 'how many total.'"
+  explanation: "The tallest bar shows which group is largest, and for that a look is enough. For how many altogether, you read every bar on the scale and add. For how many more, you read two bars and take away."
 
-- question: "What is the most common mistake students make when reading bar graphs with scaled axes, and how do you avoid it?"
+- question: "What goes wrong when you count grid lines on a bar graph with a scale, and how do you avoid it?"
   type: short-answer
-  answer: "The most common mistake is reading the number of grid lines a bar reaches instead of calculating what those grid lines are worth. For example, on a scale where each line = 5, a bar at 3 lines represents 15, not 3. To avoid this, always identify the scale first: read the axis labels, calculate the value per grid line, then multiply by the number of lines the bar reaches."
+  answer: "Counting lines gives you the number of lines, not what they are worth. For example, on a scale where each line = 5, a bar at 3 lines represents 15, not 3. To avoid this, always identify the scale first: read the axis labels, calculate the value per grid line, then multiply by the number of lines the bar reaches."
   explanation: "This error comes from treating the grid lines as if each one represents 1 unit, when the whole point of a scaled axis is to represent larger numbers compactly. The fix is a two-step process: (1) determine the scale, (2) multiply. Skipping step 1 is the source of the error."
 ```
 
@@ -78,7 +89,7 @@ Start with data students care about: favorite sports, colors, books read. Create
 
 A bar graph is a visual comparison machine. Each bar represents one category, and the bar's length (or height) represents a quantity. Because human eyes are very good at comparing lengths, bar graphs let you answer "which is bigger?" questions at a glance — without having to read every number precisely. But moving beyond casual observation to answering mathematical questions requires careful attention to the graph's structure.
 
-The first thing to establish before reading any value is the **scale** — how much does each grid line represent? If the axis is labeled 0, 5, 10, 15, 20, each grid line is worth 5 units. A bar that reaches the 3rd grid line above 0 represents 15, not 3. Misreading the scale is the most common error in bar graph interpretation, and it's purely about place value and multiplication: a bar at 7 grid lines on a scale of 10 per line represents 70. You've already practiced multiplying by multiples of 10, so recognizing this is within your reach.
+The first thing to establish before reading any value is the **scale** — how much does each grid line represent? If the axis is labeled 0, 5, 10, 15, 20, each grid line is worth 5 units. A bar that reaches the 3rd grid line above 0 represents 15, not 3. If you skip this, every number comes out wrong. Each line is worth the same amount, so you multiply: a bar at 7 grid lines on a scale of 10 per line represents 70. You've already practiced multiplying by multiples of 10, so recognizing this is within your reach.
 
 Most interesting questions about bar graphs require more than reading a single bar — they require **combining information across bars** using the multi-digit addition and subtraction you've practiced. "How many more students chose soccer than basketball?" means reading both bars and subtracting. "What is the total number of students surveyed?" means reading all bars and adding them together. These multi-step questions are the core of data interpretation: the graph shows you the numbers, and then arithmetic lets you extract meaning.
 

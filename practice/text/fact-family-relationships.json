@@ -1,0 +1,114 @@
+{
+ "title": "How a number family fits together",
+ "intro": "The facts of a family are one relationship: two parts and their whole. It holds for any numbers, and if one part grows by one while the other stays, the whole grows by one.",
+ "errors": {},
+ "tasks": {
+  "too-big-to-work-out": {
+   "title": "Too big to count",
+   "materials": "Paper and a crayon.",
+   "setup": "Write {a} + {b} = {n} in big numbers. Read it out loud for your child, and point to each number as you say it.",
+   "say": "Say, \"A friend worked this out with a calculator. It is right. We do not have to work anything out.\" Point to each number on the paper when you name it. Ask, \"What is {n} take away {b}?\" Then, \"{n} take away {a}?\" Then, \"{b} and {a}?\" After each one ask, \"How do you know?\" The answers are {a}, then {b}, then {n}.",
+   "watch": [
+    {
+     "see": "Reads the answers off the sum.",
+     "means": "Your child may know that the parts and the whole stay together, whatever their size.",
+     "next": "Let your child write a big one for you with a calculator."
+    },
+    {
+     "see": "Names the right number, but cannot say how, or says, \"It is the one that is left.\"",
+     "means": "Your child may be picking the number you did not name.",
+     "next": "Ask, \"What are {n} and {a} together? Does the paper tell us?\" It does not."
+    },
+    {
+     "see": "Says it is too hard, or begins to work it out.",
+     "means": "Big numbers can look like big work.",
+     "next": "Write 5 + 3 = 8 and ask for 8 take away 3. Then go back to the big one."
+    },
+    {
+     "see": "Answers with the number that was taken away.",
+     "means": "Your child may have picked one of the parts.",
+     "next": "Cover that number on the paper and ask, \"Which part is still there?\""
+    },
+    {
+     "see": "Answers right, but reads the number another way, such as digit by digit.",
+     "means": "The idea may be there. The number word is another matter.",
+     "next": "Point to the number and say its name."
+    },
+    {
+     "see": "Gets the first one and not the second.",
+     "means": "Your child may have found it by chance, or lost track.",
+     "next": "Lay a finger on the number that goes and ask, \"What stays?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "one-more-moves-in": {
+   "title": "One more joins",
+   "materials": "{m} large blocks, three paper slips, a crayon and three spoons.",
+   "setup": "Lay out {a} blocks and {b} blocks. Write {a}, {b} and {n} on the slips. Put {a} and {b} by their blocks, and {n} above both. Draw a line under any 6 or 9 to show which way up it goes.",
+   "say": "Your child checks that the slips are right. Hold up one more block and say, \"This one will join the group of {a}. Which slips will be wrong then?\" Your child lays a spoon on each slip that will have to change. Then add the block and count. {a} becomes {a1} and {n} becomes {n1}. {b} stays. Then ask, \"Can you say a take-away for the new blocks?\" It can be {n1} − {a1} = {b} or {n1} − {b} = {a1}.",
+   "watch": [
+    {
+     "see": "Marks {a} and {n}, and leaves {b}.",
+     "means": "Your child may see how a part and the whole go together.",
+     "next": "Ask, \"And if this block moves over to the other group?\" The whole stays then."
+    },
+    {
+     "see": "Marks only {a}.",
+     "means": "Your child may look only at the place where something happens.",
+     "next": "Sweep a hand around all the blocks and ask, \"And how many altogether?\""
+    },
+    {
+     "see": "Marks all three.",
+     "means": "Your child may feel that any change changes everything.",
+     "next": "Add the block, then count the group of {b}."
+    },
+    {
+     "see": "Counts it all again before saying anything.",
+     "means": "This is a sure way.",
+     "next": "Next time ask for the spoons first, then count."
+    },
+    {
+     "see": "Marks the right ones, then says an old take-away.",
+     "means": "The new numbers are not in the sentence yet.",
+     "next": "Change the slips first, then read them."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "pictures-that-hide-numbers": {
+   "title": "Hidden numbers",
+   "materials": "Paper and a crayon.",
+   "setup": "Draw a {x}, a plus sign, a {y}, an equals sign and a {z}.",
+   "say": "Say, \"A number hides behind each picture. Nobody tells us which. We only know this: {x} and {y} make {z}.\" Ask, \"What is {z} take away {y}? What else must be true?\" The answer is {x}. Also, {z} take away {x} is {y}, and {y} and {x} make {z}.",
+   "watch": [
+    {
+     "see": "Says it with the pictures, without any number.",
+     "means": "Your child may see how parts and whole go together, whatever the numbers are.",
+     "next": "Let your child draw a picture sum for you."
+    },
+    {
+     "see": "Makes up numbers and tries them.",
+     "means": "This is a very good way to find out.",
+     "next": "Ask, \"Does it still work with other numbers?\""
+    },
+    {
+     "see": "Says that nobody can know.",
+     "means": "That is right about the numbers.",
+     "next": "Say, \"True. Can we still say what is there when the {y} goes away?\""
+    },
+    {
+     "see": "Says {x} take away {z}.",
+     "means": "Your child may have the order mixed up.",
+     "next": "Ask, \"Which one is made of the two others?\""
+    },
+    {
+     "see": "Would rather draw.",
+     "means": "Drawing is fun.",
+     "next": "Draw together, and ask again another day."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

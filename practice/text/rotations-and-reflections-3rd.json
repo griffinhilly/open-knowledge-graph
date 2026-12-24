@@ -1,0 +1,204 @@
+{
+ "title": "Turns and flips",
+ "intro": "Your child is learning that a turn or a flip changes no length and no angle. A turn goes around a point, and a flip over a line gives the mirror picture. If a tracing fits without being turned over, a turn or a slide was enough.",
+ "errors": {
+  "turns-the-other-way": {
+   "means": "Your child may be mixing up the direction.",
+   "next": "Watch the hand of a clock and turn a pencil the same way."
+  },
+  "turns-too-far": {
+   "means": "Your child may not know the size of the turn yet.",
+   "next": "Say, \"A quarter turn goes from 12 to 3 on a clock.\""
+  },
+  "stops-too-early": {
+   "means": "Your child may not be counting each part of the turn.",
+   "next": "Do it with a pencil and count aloud."
+  },
+  "nothing-moves": {
+   "means": "Your child may have missed the move.",
+   "next": "Do it with a paper arrow."
+  },
+  "flips-as-if-turned": {
+   "means": "Your child may be turning the arrow instead of mirroring it.",
+   "next": "Stand a mirror on the line, or fold the paper."
+  },
+  "takes-a-flipped-one": {
+   "means": "Your child may see the same parts and miss which side they are on.",
+   "next": "Trace the top one and spin the tracing flat on the table. Ask, \"Does it fit?\""
+  },
+  "takes-a-turned-one": {
+   "means": "Your child may see only that it lies another way.",
+   "next": "Trace the top one and turn the tracing over. Ask, \"Does it fit now?\""
+  },
+  "takes-another-figure": {
+   "means": "Your child may be looking at the rough shape only.",
+   "next": "Count the squares in each arm and compare them with the top figure."
+  }
+ },
+ "tasks": {
+  "turned-or-flipped": {
+   "title": "Turned or flipped",
+   "about": "This checks whether your child can tell a turned figure from one that was flipped over."
+  },
+  "follow-the-arrow": {
+   "title": "Follow the arrow",
+   "about": "This checks whether your child can follow an arrow through turns and flips."
+  },
+  "what-did-i-do": {
+   "title": "What did I do",
+   "materials": "A letter F cut from thick paper, as big as a hand, with no color on it, a sheet of paper and a pencil.",
+   "setup": "Draw around the F and leave it on its outline. Your child looks, then shuts both eyes while you {move}.",
+   "say": "\"What did I do: slide, turn or flip? How can you tell? Put it back on its outline with as few moves as you can.\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Tells turn from flip by the arms of the F.",
+     "means": "Your child may see that a flip changes left and right.",
+     "next": "Change places: your child moves it and you find out."
+    },
+    {
+     "see": "Gets it back by trying.",
+     "means": "That is fine: the hands may be ahead of the words.",
+     "next": "Ask, \"Did you have to lift it and turn it over?\""
+    },
+    {
+     "see": "{slip}",
+     "means": "Your child may not have the three words apart yet.",
+     "next": "{slipn}"
+    },
+    {
+     "see": "Undoes it another way than yours.",
+     "means": "That is right, if it lies on its outline.",
+     "next": "Ask, \"Is there a shorter way?\""
+    }
+   ],
+   "values": {
+    "turn it a quarter turn, flat on the table": "give it a quarter turn, flat on the table",
+    "turn it a half turn, flat on the table": "give it a half turn, flat on the table",
+    "lift it and turn it over, left side to the right": "lift it and turn it over, left side to the right",
+    "lift it and turn it over, top to bottom": "lift it and turn it over, top to bottom",
+    "slide it a little and make no turn": "slide it a little without turning it",
+    "a turn; undone by a quarter turn back, or three on": "a turn, undone by a quarter turn back, or three more the same way",
+    "a turn; undone by another half turn, either way": "a turn, undone by another half turn, either way",
+    "a flip; undone by the same flip": "a flip, undone by the same flip",
+    "a slide: neither turn nor flip; slide it back": "a slide, which is neither a turn nor a flip. Slide it back",
+    "calls it a flip": "Calls it a flip.",
+    "calls it a turn": "Calls it a turn.",
+    "spin it flat on the table: does it fit without being turned over?": "Spin it flat on the table and ask, \"Does it fit without being turned over?\"",
+    "slide and spin it flat on the table: does it ever fit? it does not": "Slide and spin it flat on the table and ask, \"Does it ever fit?\" It does not.",
+    "ask: does the top of the F point another way now?": "Ask, \"Does the top of the F point another way now?\""
+   }
+  },
+  "where-will-it-land": {
+   "title": "Where will it land",
+   "materials": "Thin paper for tracing, a sheet of paper and a pencil.",
+   "setup": "Mark a dot in the middle of the sheet. Draw a flag about 1 inch tall, so that the dot is {dot}. Lay the thin paper on top and trace the flag and dot.",
+   "say": "\"We hold the dot still with the pencil tip and give the top paper a {turn}. Where will the flag be? Draw your guess lightly on the sheet.\" Turn and look. The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Keeps the same distance from the dot in the guess.",
+     "means": "Your child may see the turn as going around a point.",
+     "next": "Ask, \"What would a whole turn do?\""
+    },
+    {
+     "see": "Turns the flag on the spot.",
+     "means": "Your child may think that a shape turns only around its own middle.",
+     "next": "Put a finger on the dot and ask, \"Does the flag stay near it, or go around?\""
+    },
+    {
+     "see": "Gets the place right but the flag faces the wrong way.",
+     "means": "This is a common half step.",
+     "next": "Follow the flagpole only, then the flag."
+    },
+    {
+     "see": "Lets the top paper slip.",
+     "means": "That happens.",
+     "next": "Press the pencil tip down firmly and turn slowly."
+    }
+   ],
+   "safety": "Keep the pencil tip pointing down at the paper, away from fingers and faces.",
+   "values": {
+    "at the foot of the flagpole": "at the foot of the flagpole",
+    "about 3 inches away from the flag": "about 3 inches away from the flag",
+    "about 1 inch above the top of the flag": "about 1 inch above the top of the flag",
+    "the foot stays where it is; the rest swings round it": "the foot stays where it is, and the rest swings around it",
+    "the whole flag moves round the dot and stays just as far from it": "the whole flag moves around the dot and stays just as far from it",
+    "the whole flag swings round the dot; its top stays nearest to it": "the whole flag swings around the dot, and its top stays nearest to it"
+   }
+  },
+  "two-flips-in-a-row": {
+   "title": "Two flips",
+   "materials": "A letter F cut from thick paper, as big as a hand, with no color on it, a large sheet, a pencil and a ruler.",
+   "setup": "First, {lines}. Lay the F beside the first line and draw around it.",
+   "say": "\"Flip it over the first line, then {second}. How will it lie at the end?\" Do it and draw around it again. Ask, \"Which single move would have done the same?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Finds the single move and tries it out.",
+     "means": "Your child may see that moves can be put together.",
+     "next": "Ask, \"What will three flips do?\""
+    },
+    {
+     "see": "Says that after two flips it must be the mirror picture.",
+     "means": "It sounds right, but the second flip undoes the mirror.",
+     "next": "Compare the first and last F and ask, \"Does one fit on the other without being turned over?\""
+    },
+    {
+     "see": "Flips to the wrong distance.",
+     "means": "A flip lands as far behind the line as it was in front.",
+     "next": "Measure from the line on both sides."
+    },
+    {
+     "see": "Needs to do it again.",
+     "means": "Three pictures are a lot to follow.",
+     "next": "Number the outlines 1, 2 and 3."
+    }
+   ],
+   "values": {
+    "none is needed: it is back where it was": "no move at all, since it is back where it was",
+    "a slide: it faces the same way as at the start": "a slide, since it faces the same way as at the start",
+    "a half turn round the point where the lines cross": "a half turn around the point where the lines cross"
+   }
+  }
+ },
+ "lines": {
+  "arrow.m1up": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m1up.why": "Clockwise is the way clock hands go: from up to right.",
+  "arrow.m1right": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m1right.why": "Clockwise is the way clock hands go: from right to down.",
+  "arrow.m1down": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m1down.why": "Clockwise is the way clock hands go: from down to left.",
+  "arrow.m1left": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m1left.why": "Clockwise is the way clock hands go: from left to up.",
+  "arrow.m2up": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m2up.why": "Counterclockwise is against the clock hands: from up to left.",
+  "arrow.m2right": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m2right.why": "Counterclockwise is against the clock hands: from right to up.",
+  "arrow.m2down": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m2down.why": "Counterclockwise is against the clock hands: from down to right.",
+  "arrow.m2left": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m2left.why": "Counterclockwise is against the clock hands: from left to down.",
+  "arrow.m3up": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m3up.why": "After a half turn it points the opposite way.",
+  "arrow.m3right": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m3right.why": "After a half turn it points the opposite way.",
+  "arrow.m3down": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m3down.why": "After a half turn it points the opposite way.",
+  "arrow.m3left": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m3left.why": "After a half turn it points the opposite way.",
+  "arrow.m4up": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m4up.why": "This flip trades left and right; up and down stay.",
+  "arrow.m4right": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m4right.why": "This flip trades left and right; up and down stay.",
+  "arrow.m4down": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m4down.why": "This flip trades left and right; up and down stay.",
+  "arrow.m4left": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m4left.why": "This flip trades left and right; up and down stay.",
+  "arrow.m5up": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m5up.why": "This flip trades up and down; left and right stay.",
+  "arrow.m5right": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m5right.why": "This flip trades up and down; left and right stay.",
+  "arrow.m5down": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m5down.why": "This flip trades up and down; left and right stay.",
+  "arrow.m5left": "Which way does it point now? Tap one. Then tap the check mark.",
+  "arrow.m5left.why": "This flip trades up and down; left and right stay."
+ }
+}

@@ -1,0 +1,608 @@
+{
+ "topic": "melody-basics",
+ "understand": {
+  "what": "a melody is a line of notes, one after another, that you hear as one tune",
+  "two": "it has two sides: how high each note is, and how long it lasts; change either one and the tune changes",
+  "moves": "from note to note it can stay, go up or down by a step, or leap",
+  "same": "sung softer, on another instrument or with other words of the same length, it is still the same melody",
+  "harmony": "harmony = other notes at the same time that go with the tune; they can lie below or above it",
+  "simple": "three or four notes are enough for a good tune"
+ },
+ "can": {
+  "shape": {
+   "claim": "recognize",
+   "does": "reads steps, leaps and direction from numbers on a ladder"
+  },
+  "change": {
+   "claim": "recognize",
+   "does": "tells whether a change touches the melody or not"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "sings a known tune and draws its shape"
+  },
+  "invent": {
+   "claim": "produce",
+   "does": "makes a short tune and can do it again"
+  },
+  "split": {
+   "claim": "explain",
+   "does": "takes pitch and rhythm of a tune apart"
+  }
+ },
+ "errors": {
+  "up-is-down": {
+   "looks": "takes going down for going up",
+   "suggests": "may read only the first number, or 1 as the top",
+   "next": "draw the ladder: 1 is the lowest rung"
+  },
+  "leap-or-step": {
+   "looks": "takes a leap for steps or steps for a leap",
+   "suggests": "sees the direction, not the distance",
+   "next": "ask: is a rung left out?"
+  },
+  "sound-is-melody": {
+   "looks": "thinks loudness, words or instrument make another melody",
+   "suggests": "it does sound different",
+   "next": "hum both: is the tune the same?"
+  },
+  "rhythm-does-not-count": {
+   "looks": "thinks that only high and low matter",
+   "suggests": "melody is often explained that way",
+   "next": "clap both versions: are they the same?"
+  },
+  "mixes-pitch-and-rhythm": {
+   "looks": "takes long and short for high and low",
+   "suggests": "both change at once in most tunes",
+   "next": "ask: does the note get higher, or does it last longer?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steps-or-leaps",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "rung",
+    "groups": {
+     "u": "climbs, no rung left out",
+     "d": "comes down, no rung left out",
+     "j": "leaps over rungs"
+    },
+    "items": [
+     {
+      "t": "1, 2, 3, 4",
+      "g": "u",
+      "e": {
+       "d": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "2, 3, 4, 5",
+      "g": "u",
+      "e": {
+       "d": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "1, 1, 2, 3",
+      "g": "u",
+      "e": {
+       "d": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "3, 4, 5, 5",
+      "g": "u",
+      "e": {
+       "d": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "1, 2, 2, 3",
+      "g": "u",
+      "e": {
+       "d": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "2, 2, 3, 4",
+      "g": "u",
+      "e": {
+       "d": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "4, 5, 6, 7",
+      "g": "u",
+      "e": {
+       "d": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "5, 4, 3, 2",
+      "g": "d",
+      "e": {
+       "u": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "4, 3, 2, 1",
+      "g": "d",
+      "e": {
+       "u": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "5, 5, 4, 3",
+      "g": "d",
+      "e": {
+       "u": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "3, 2, 1, 1",
+      "g": "d",
+      "e": {
+       "u": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "4, 3, 3, 2",
+      "g": "d",
+      "e": {
+       "u": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "6, 5, 4, 3",
+      "g": "d",
+      "e": {
+       "u": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "7, 6, 6, 5",
+      "g": "d",
+      "e": {
+       "u": "up-is-down",
+       "j": "leap-or-step"
+      }
+     },
+     {
+      "t": "1, 3, 5, 7",
+      "g": "j",
+      "e": {
+       "u": "leap-or-step",
+       "d": "up-is-down"
+      }
+     },
+     {
+      "t": "5, 1, 5, 1",
+      "g": "j",
+      "e": {
+       "u": "leap-or-step",
+       "d": "leap-or-step"
+      }
+     },
+     {
+      "t": "1, 5, 5, 6",
+      "g": "j",
+      "e": {
+       "u": "leap-or-step",
+       "d": "up-is-down"
+      }
+     },
+     {
+      "t": "6, 4, 2, 1",
+      "g": "j",
+      "e": {
+       "u": "up-is-down",
+       "d": "leap-or-step"
+      }
+     },
+     {
+      "t": "1, 2, 3, 6",
+      "g": "j",
+      "e": {
+       "u": "leap-or-step",
+       "d": "up-is-down"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "5, 4, 3, 1",
+      "g": "j",
+      "e": {
+       "u": "up-is-down",
+       "d": "leap-or-step"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "3, 3, 1, 1",
+      "g": "j",
+      "e": {
+       "u": "up-is-down",
+       "d": "leap-or-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-another-tune",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "tune",
+    "groups": {
+     "p": "how high the notes are",
+     "r": "how long the notes are",
+     "n": "neither; it is the same tune"
+    },
+    "items": [
+     {
+      "t": "The last note goes up now, not down.",
+      "g": "p",
+      "e": {
+       "r": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "One note in the middle is sung lower than before.",
+      "g": "p",
+      "e": {
+       "r": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "Where it used to climb, it now stays on one note.",
+      "g": "p",
+      "e": {
+       "r": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "The first note is one step higher, the rest is as before.",
+      "g": "p",
+      "e": {
+       "r": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "It leaps where it used to go by steps.",
+      "g": "p",
+      "e": {
+       "r": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "The highest note is not so high any more.",
+      "g": "p",
+      "e": {
+       "r": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "Two notes trade places: the low one now comes before the high one.",
+      "g": "p",
+      "e": {
+       "r": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "The long notes are short now, and the short ones long.",
+      "g": "r",
+      "e": {
+       "n": "rhythm-does-not-count",
+       "p": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "The last note is held twice as long.",
+      "g": "r",
+      "e": {
+       "n": "rhythm-does-not-count",
+       "p": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "All notes last equally long now; before, some were longer.",
+      "g": "r",
+      "e": {
+       "n": "rhythm-does-not-count",
+       "p": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "There is a gap before the last note now.",
+      "g": "r",
+      "e": {
+       "n": "rhythm-does-not-count",
+       "p": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "The even notes now skip: long, short, long, short.",
+      "g": "r",
+      "e": {
+       "n": "rhythm-does-not-count",
+       "p": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "The first note is cut very short now.",
+      "g": "r",
+      "e": {
+       "n": "rhythm-does-not-count",
+       "p": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "You hold the third note, and hurry over the fourth.",
+      "g": "r",
+      "e": {
+       "n": "rhythm-does-not-count",
+       "p": "mixes-pitch-and-rhythm"
+      }
+     },
+     {
+      "t": "A piano plays it, not a flute.",
+      "g": "n",
+      "e": {
+       "p": "sound-is-melody",
+       "r": "sound-is-melody"
+      }
+     },
+     {
+      "t": "Everybody sings it softly.",
+      "g": "n",
+      "e": {
+       "p": "sound-is-melody",
+       "r": "sound-is-melody"
+      }
+     },
+     {
+      "t": "You sing it on la, with no words.",
+      "g": "n",
+      "e": {
+       "p": "sound-is-melody",
+       "r": "sound-is-melody"
+      }
+     },
+     {
+      "t": "Ten people sing it together, not one.",
+      "g": "n",
+      "e": {
+       "p": "sound-is-melody",
+       "r": "sound-is-melody"
+      }
+     },
+     {
+      "t": "A guitar plays chords under it.",
+      "g": "n",
+      "e": {
+       "p": "sound-is-melody",
+       "r": "sound-is-melody"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Somebody taps the beat on a box along with it.",
+      "g": "n",
+      "e": {
+       "p": "sound-is-melody",
+       "r": "sound-is-melody"
+      }
+     },
+     {
+      "t": "You hum it with your mouth closed.",
+      "g": "n",
+      "e": {
+       "p": "sound-is-melody",
+       "r": "sound-is-melody"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-tune",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tune": "“Twinkle, Twinkle, Little Star”, first line",
+      "shape": "starts low, a big leap up at the second “twinkle”, one step higher, then back; the next line comes down in steps"
+     },
+     {
+      "tune": "“Mary Had a Little Lamb”, first line",
+      "shape": "steps down, steps back up, then stays on one note"
+     },
+     {
+      "tune": "“Row, Row, Row Your Boat”, the whole song",
+      "shape": "stays, climbs, leaps to the top at “merrily”, and comes down at the end"
+     },
+     {
+      "tune": "“Are You Sleeping, Brother John?” (“Frère Jacques”), first line",
+      "shape": "climbs two steps, then drops back to the first note, and all of it again"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the tune: {tune} | say: high notes go high on the paper, low notes low",
+   "ask": "both hum the tune slowly | hand goes up and down in the air with it | then child draws it as dots or a line, humming again | compare: {shape} | then child draws another tune that you both know, and you guess which it is",
+   "watch": [
+    {
+     "see": "the line goes up and down with the voice",
+     "means": "hears direction",
+     "next": "ask: where is the biggest leap?"
+    },
+    {
+     "see": "the line only runs along",
+     "means": "may draw the words or the time",
+     "next": "hum two notes only and ask: up, down or the same?"
+    },
+    {
+     "see": "draws big for loud",
+     "means": "high and loud are mixed",
+     "next": "hum the high note very softly and draw it again"
+    },
+    {
+     "see": "starts on another note than you",
+     "means": "fine: a tune can begin on any note",
+     "next": "say: the shape stays the same"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "four-note-tune",
+   "can": "invent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "ending on the note it began with",
+      "with one big leap in it",
+      "sounding like a question",
+      "with one note that comes three times in a row"
+     ]
+    }
+   },
+   "materials": "paper with a ladder of four rungs | a button or coin for each hand, or only a finger",
+   "setup": "say: each rung is a note: 1 is low, 4 is high; sing them up and down together until they feel easy",
+   "ask": "child makes a tune of six to eight notes, {how} | sing it on la while a finger goes from rung to rung | write the numbers down | sing it again from the numbers | you learn it from the paper | ask: what would you change? | nobody marks it",
+   "watch": [
+    {
+     "see": "can do it again the same way",
+     "means": "keeps a tune in mind",
+     "next": "offer to put words to it"
+    },
+    {
+     "see": "it comes out different each time",
+     "means": "inventing and keeping are two jobs",
+     "next": "make it shorter, then write it down"
+    },
+    {
+     "see": "uses only two notes",
+     "means": "many good tunes do",
+     "next": "ask: where would a third one be a surprise?"
+    },
+    {
+     "see": "does not like to sing",
+     "means": "fine",
+     "next": "use a toy keyboard, or let child point while you sing"
+    }
+   ],
+   "safety": "buttons and coins: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "tune-taken-apart",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "song": [
+      "a birthday song",
+      "a song from a film",
+      "a song from school",
+      "a nursery rhyme you both know"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "think of {song}; do not say the name",
+   "ask": "first: child claps only its rhythm, with claps that all sound the same | you guess which song it is | then: child hums the notes, all equally long | guess again | ask: which one was easier to know? what was missing each time? | then put both together | swap with another song | answer: a melody needs both, high and low and long and short",
+   "watch": [
+    {
+     "see": "knows it from the clapping",
+     "means": "that song has a rhythm of its own",
+     "next": "try one with even notes"
+    },
+    {
+     "see": "knows it from the notes only",
+     "means": "the ups and downs tell more here",
+     "next": "ask: is it so with every song?"
+    },
+    {
+     "see": "claps the beat, all even",
+     "means": "beat and rhythm are mixed",
+     "next": "say the words aloud and clap each part of a word"
+    },
+    {
+     "see": "equal notes are hard to hum",
+     "means": "usual; the rhythm wants to come back",
+     "next": "tap a slow beat and sing one note to each tap"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  }
+ ],
+ "left_out": {
+  "higher or lower of two sounds": "high-and-low-pitch has it",
+  "singing exactly in tune, for a mark": "needs a trained ear, and grows with time",
+  "same tune begun on a higher note": "it is the same tune, and that surprises many; on a card",
+  "names of notes": "later"
+ },
+ "sources": [
+  "https://www.thenational.academy/teachers/programmes/music-primary-ks1/units/start-with-singing-changing-tempo-and-dynamics-in-our-songs/lessons/learning-about-rhythm",
+  "https://dspace.library.uvic.ca/bitstreams/c702cb2f-f428-4c8e-9f6a-3094ee54dad5/download (summary only)"
+ ],
+ "lines": {
+  "rung": "the numbers are rungs of a ladder, and 1 is the lowest note: how does the tune move?",
+  "rung.u": "each new note is on the same rung or on the next one up",
+  "rung.d": "each new note is on the same rung or on the next one down",
+  "rung.j": "at least one rung is left out on the way",
+  "rung.r1": "it starts in steps, but from 3 to 6 it leaves out two rungs",
+  "rung.r2": "it comes down in steps, but the last move leaves out rung 2",
+  "tune": "you know a tune well, and now something is changed: what is it?",
+  "tune.p": "a note moved up or down, so the tune is not quite the same",
+  "tune.r": "the rhythm of the tune changed: long and short, or a gap",
+  "tune.n": "high and low, long and short stay as they were",
+  "tune.r1": "the chords are harmony; they go with the tune and leave it as it was"
+ }
+}

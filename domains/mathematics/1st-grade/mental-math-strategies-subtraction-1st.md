@@ -29,7 +29,19 @@ status: validated
 Mental math strategies for subtraction include counting back (for small amounts), using related addition facts, and decomposing numbers. Students learn that subtraction can be thought of and solved in multiple ways, promoting flexibility and fluency.
 
 ## How It's Best Learned
-Draw 13 − 9 on an empty number line two ways. First, jump back nine single steps from 13. Then start at 9, jump 1 to reach 10, and jump 3 more to reach 13. Both ways give 4, but the second way takes two jumps instead of nine. Repeat with 12 − 3, where counting back is the quicker path.
+Lay out 13 as a row of ten blocks and 3 more. Take 5 away: the 3 go first, then 2 more from the ten, and 8 are left. Say it together: "13, 10, 8."
+
+Then let a plus sum help. Put out 8 blue and 5 red blocks, 13 altogether. Cover the red ones: 13 take away 5 is 8. Cover the blue ones: 13 take away 8 is 5.
+
+Next, draw a number line with only the numbers you need. For 13 take away 9, jump 1 from 9 to 10, then 3 to 13: 4 altogether. You can also go back 3 to 10, then 6 more to 4.
+
+After that, say that 16 take away 10 is 6, and ask about 16 take away 9. One fewer goes, so one more stays: 7.
+
+Let your child choose, and ask how. Taking away and counting the rest is right too. Use no clock: a child who takes long may be working it out.
+
+If your child is stuck, go back to blocks and ask which part you know and which part you want.
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks.
 
 ## Common Misconceptions
 - When counting back, you say the starting number as the first count. (For 12 − 3, the counts are 11, 10, 9. Saying "12, 11, 10" lands one too high.)
@@ -39,15 +51,15 @@ Draw 13 − 9 on an empty number line two ways. First, jump back nine single ste
 ## Questions
 
 ```yaml
-- question: "A student needs to solve 13 - 9 quickly in their head. What is the most efficient mental strategy?"
+- question: "A child knows that 9 + 4 = 13. Which thought uses that to find 13 - 9?"
   type: multiple-choice
   options:
     - "Count back 9 steps from 13: 12, 11, 10, 9, 8, 7, 6, 5, 4"
-    - "Think: 9 + ? = 13, and use the known addition fact to find the answer"
-    - "Write out the problem on paper and subtract the ones column"
-    - "Round 9 to 10, subtract, then correct by adding 1 back"
+    - "9 and what makes 13? 9 + 4, so the answer is 4"
+    - "13 is the answer to the plus sum, so it is the answer here too"
+    - "9 + 4 = 13, so 13 - 9 must be 9"
   answer: 1
-  explanation: "When numbers are far apart, counting back is slow and error-prone. The most efficient strategy is 'thinking addition': knowing that 9 + 4 = 13 gives you 13 - 9 = 4 instantly, using a memorized fact. Counting back 9 steps (A) works but takes much longer and risks losing count. Option D (adjust strategy) is also valid but adds an extra step. Thinking addition turns subtraction into a fact retrieval."
+  explanation: "9 and 4 are the two parts of 13, so take the 9 away and the 4 is left. Counting back nine steps (option A) gives 4 too, but does not use the known sum. Options C and D pick a number from the sum without asking which part is left. Another short way is to take away 10 and put 1 back."
 
 - question: "A student solving 15 - 8 thinks: '15 - 5 = 10, then 10 - 3 = 7.' What strategy are they using?"
   type: multiple-choice
@@ -67,7 +79,7 @@ Draw 13 − 9 on an empty number line two ways. First, jump back nine single ste
 - question: "Counting back is the best mental math strategy for all subtraction problems."
   type: true-false
   answer: false
-  explanation: "Counting back works well for small differences (like 12 - 3) but is slow and error-prone for larger ones (like 15 - 8 or 13 - 9). A flexible math thinker chooses the strategy that fits the problem: counting up when numbers are close, think-addition when you know the fact family, and decomposing when crossing a ten. No single strategy is best for every problem."
+  explanation: "Counting back is handy when only a few go, such as 12 - 3: three steps. When many go, such as 15 - 8 or 13 - 9, there are many steps and it is easy to lose count. It still gives the right answer if no step is lost. A flexible math thinker chooses the strategy that fits the problem: counting up when numbers are close, think-addition when you know the fact family, and decomposing when crossing a ten. No single strategy is best for every problem."
 
 - question: "You need to solve 12 - 9 in your head. Explain a strategy other than counting back that gives you the answer quickly, and say why it works."
   type: short-answer
@@ -77,10 +89,10 @@ Draw 13 − 9 on an empty number line two ways. First, jump back nine single ste
 
 ## Explainer
 
-You already know how to subtract within 20 — you've practiced problems like 9 − 4 and 15 − 7. Now the goal is to get faster and more flexible by choosing smart strategies instead of always counting back from the beginning. **Mental math** means solving problems in your head by thinking about them cleverly, not by counting on your fingers one by one.
+You already know how to subtract within 20 — you've practiced problems like 9 − 4 and 15 − 7. Now the goal is to have more than one way, and to choose one that suits the numbers. **Mental math** means working it out in your head. Fingers and blocks are a good help on the way there, and a good check.
 
-The most powerful strategy comes from something you already know: the **relationship between addition and subtraction**. Addition and subtraction are opposites — they undo each other. If you know that 8 + 7 = 15, then you automatically know that 15 − 7 = 8 and 15 − 8 = 7. Instead of subtracting, you can think "what do I add?" For 13 − 5, instead of counting back 5 from 13, ask: "5 plus what equals 13?" If you know your addition facts, the answer comes quickly: 5 + 8 = 13, so 13 − 5 = 8. This is called **thinking addition** to solve subtraction.
+One very useful strategy comes from something you already know: the **relationship between addition and subtraction**. Addition and subtraction are opposites — they undo each other. If you know that 8 + 7 = 15, then you automatically know that 15 − 7 = 8 and 15 − 8 = 7. Instead of subtracting, you can think "what do I add?" For 13 − 5, instead of counting back 5 from 13, ask: "5 plus what equals 13?" If you know your addition facts, the answer comes quickly: 5 + 8 = 13, so 13 − 5 = 8. This is called **thinking addition** to solve subtraction.
 
-For small differences, **counting back** works well — for 12 − 3, it's easy to count back 3 steps: 11, 10, 9. But for larger differences, counting back is slow and error-prone. That's when **decomposing** helps: breaking a number into parts you can work with more easily. For 14 − 6, you might think: 14 − 4 = 10, then 10 − 2 = 8. You broke 6 into 4 + 2 and subtracted in two steps that feel easier.
+When only a few go, **counting back** works well: for 12 − 3, it takes three steps: 11, 10, 9. When many go, there are many steps, and it is easy to lose count. That's when **decomposing** helps: breaking a number into parts you can work with more easily. For 14 − 6, you might think: 14 − 4 = 10, then 10 − 2 = 8. You broke 6 into 4 + 2 and subtracted in two steps that feel easier.
 
 The big idea is **flexibility**: different problems call for different tools. When the numbers are close together (like 12 − 9), **counting up** from the smaller number is fastest — "9... 10, 11, 12, that's 3 steps, so the answer is 3." When you recognize a fact family, use addition. When numbers cross a ten (like 15 − 8), decomposing often works best. A strong math thinker doesn't have just one strategy — they look at the problem and choose the right tool for it.

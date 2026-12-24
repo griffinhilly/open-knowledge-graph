@@ -23,17 +23,25 @@ status: validated
 Skip counting by 2s (2, 4, 6, 8...) reveals a repeating pattern where each number is 2 more than the previous. This pattern identifies even numbers and prepares students for multiplication.
 
 ## How It's Best Learned
-Start with a whisper count: the learner whispers 1, says 2 out loud, whispers 3, says 4 out loud, up to 20. The loud numbers are the count by 2s. Then move to objects. Put socks in matched pairs and touch one pair per number while saying 2, 4, 6. Count the socks one by one afterward to check the total.
+1. Do a whisper count. Your child whispers 1, says 2 aloud, whispers 3, says 4 aloud, up to 20. The loud numbers are the count by 2s.
+2. Lay out 6 matched pairs of socks. Your child touches one pair for each number: 2, 4, 6, 8, 10, 12. Then count the socks by ones: also 12.
+3. Put 9 loose spoons in a row. Push them into twos, count 2, 4, 6, 8, then one more: 9.
+4. Ask why touching one spoon for each number would give 18. Each number stands for two.
+5. Start in another place, 12, 14, 16, and go back: 20, 18, 16.
+6. Later, start at 1: 1, 3, 5, 7. It is still 2 more each time, and now all the numbers are odd.
+
+If your child is stuck, go back to the whisper count. Touch both socks of a pair, one whispered and one aloud.
 
 ## Common Misconceptions
-- You say "2, 4, 6" while touching each single object. (Each number in the count stands for one more pair. Touching single socks while counting by 2s gives a total twice too big.)
-- Counting by 2s means counting by ones but leaving some numbers out at random. (You skip exactly one number each time, so every number you say is 2 more than the last.)
-- The count by 2s stops at 20. (The pattern keeps going: 22, 24, 26 and on, adding 2 each time.)
+- Your child touches one single sock for each number, so 5 socks come out as 10. Push two together and ask how many are here.
+- Your child goes on by ones after a while: 2, 4, 6, 7, 8. Ask how much it is from each number to the next, and go back to the whisper count.
+- Your child stops at 20, or says 20-ten after 28. Whisper 29, then say 30 aloud.
+- Your child counts one left over as two, so 7 spoons come out as 8. Look at the last one and ask if it is a pair. Say 6, and one more, 7.
 
 ## Questions
 
 ```yaml
-- question: "What number comes next in the sequence: 2, 4, 6, 8, ___?"
+- question: "Someone counts by 2s: 2, 4, 6, 8, ___. What number comes next?"
   type: multiple-choice
   options: ["9", "10", "11", "12"]
   answer: 1
@@ -54,8 +62,8 @@ Start with a whisper count: the learner whispers 1, says 2 out loud, whispers 3,
 
 You already know how to count to 20 one step at a time: 1, 2, 3, 4, 5... Skip counting means you take bigger jumps. When you skip count by 2s, you jump two numbers at a time: 2, 4, 6, 8, 10... You skip over 1, 3, 5, 7, 9 — you never land on them.
 
-Think of it like hopping on a number line. Start on 0. Every hop covers 2 spaces. You land on 2, then 4, then 6, and so on. You can also check your work by adding 2 each time: 2 + 2 = 4, 4 + 2 = 6, 6 + 2 = 8. If you ever land on an odd number, you made a mistake somewhere.
+Think of it like hopping on a number line. Start on 0. Every hop covers 2 spaces. You land on 2, then 4, then 6, and so on. You can also check your work by adding 2 each time: 2 + 2 = 4, 4 + 2 = 6, 6 + 2 = 8. When you start at 0 and land on an odd number, a slip happened somewhere. Start at 1 and you get 1, 3, 5, 7: also a count by 2s, all odd.
 
-The numbers you land on — 2, 4, 6, 8, 10, 12... — have a special name: **even numbers**. Every even number can be split into two equal groups. For example, 6 objects can be split into two groups of 3. Skip counting by 2s is one of the first ways mathematicians discovered even numbers.
+The numbers you land on — 2, 4, 6, 8, 10, 12... — have a special name: **even numbers**. Every even number can be split into two equal groups. For example, 6 objects can be split into two groups of 3. Count 7 things by 2s, and one is left without a partner: 2, 4, 6, and one more. So 7 is odd, not even.
 
 This pattern keeps going forever in the same way. If you know the sequence up to 20, you can always extend it: just keep adding 2. You will use this same idea later when you start learning multiplication — multiplying by 2 is the same as skip counting by 2s.

@@ -1,0 +1,554 @@
+{
+ "topic": "realistic-fiction-genre",
+ "understand": {
+  "what": "realistic fiction is made up, and nothing in it is impossible",
+  "two": "ask two questions: did somebody make it up? could it happen in the real world?",
+  "could": "could happen is not the same as did happen",
+  "rare": "rare, sad or strange things can happen; that does not make a fantasy",
+  "when": "it can be set today or long ago, here or far away; in a past time it is often called historical fiction",
+  "solve": "problems are met with what people have: ideas, help, time, luck; some stay unsolved",
+  "you": "the people may be like you or not; both are worth reading; you need not tell which part is like your life"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells realistic fiction, fantasy and nonfiction apart"
+  },
+  "turn": {
+   "claim": "recognize",
+   "does": "finds the sentence that makes a story impossible or keeps it possible"
+  },
+  "wand": {
+   "claim": "produce",
+   "does": "solves a problem again without magic"
+  },
+  "person": {
+   "claim": "produce",
+   "does": "makes up a person who seems real"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "tests claims about what is realistic"
+  }
+ },
+ "errors": {
+  "could-is-did": {
+   "looks": "takes a made-up story that could happen for a true one",
+   "suggests": "easy to mix up, because it feels so real",
+   "next": "ask: did somebody make up these people?"
+  },
+  "made-up-is-magic": {
+   "looks": "takes every made-up story for a fantasy",
+   "suggests": "may put all made-up things in one pile",
+   "next": "ask: which bit could not happen?"
+  },
+  "misses-the-impossible": {
+   "looks": "overlooks the impossible part",
+   "suggests": "may have read the ordinary part only",
+   "next": "ask: could that happen in your street?"
+  },
+  "story-shape-is-fiction": {
+   "looks": "takes a true account for made up",
+   "suggests": "true things can be told like a story",
+   "next": "ask: does it say that these people lived?"
+  },
+  "sad-or-rare": {
+   "looks": "calls something sad or unusual impossible",
+   "suggests": "may take unlikely for impossible",
+   "next": "ask: only rare, or could it never be?"
+  },
+  "long-ago-is-magic": {
+   "looks": "takes long ago for a fairy tale",
+   "suggests": "many tales begin long ago",
+   "next": "ask: did people do that then?"
+  },
+  "keeps-the-magic": {
+   "looks": "picks something that is still impossible",
+   "suggests": "magic is a quick way out",
+   "next": "ask: could a real person do that?"
+  },
+  "goes-by-the-looks": {
+   "looks": "goes by a picture or a feeling",
+   "suggests": "may not know where writers tell it",
+   "next": "open a book and look for a note by the writer"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-kinds",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "r": "realistic fiction",
+     "f": "fantasy",
+     "n": "nonfiction"
+    },
+    "items": [
+     {
+      "t": "A made-up girl moves to Chicago and misses her dog.",
+      "g": "r",
+      "e": {
+       "n": "could-is-did",
+       "f": "made-up-is-magic"
+      }
+     },
+     {
+      "t": "A made-up girl moves to Chicago, and her dog writes to her.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-impossible",
+       "n": "misses-the-impossible"
+      }
+     },
+     {
+      "t": "A swimmer writes how she herself learned to swim.",
+      "g": "n",
+      "e": {
+       "r": "story-shape-is-fiction",
+       "f": "story-shape-is-fiction"
+      }
+     },
+     {
+      "t": "The writer thought up twins who run a farm.",
+      "g": "r",
+      "e": {
+       "n": "could-is-did",
+       "f": "made-up-is-magic"
+      }
+     },
+     {
+      "t": "An invented team wins because the ball can think.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-impossible",
+       "n": "misses-the-impossible"
+      }
+     },
+     {
+      "t": "How a team in Ohio lost and won, from its old papers.",
+      "g": "n",
+      "e": {
+       "r": "story-shape-is-fiction",
+       "f": "story-shape-is-fiction"
+      }
+     },
+     {
+      "t": "A novel: in 1950 a shy boy learns to swim.",
+      "g": "r",
+      "e": {
+       "n": "could-is-did",
+       "f": "made-up-is-magic"
+      }
+     },
+     {
+      "t": "Neighbors quarrel over a tree that walks at night.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-impossible",
+       "n": "misses-the-impossible"
+      }
+     },
+     {
+      "t": "A year on a farm, told by the farmer who runs it.",
+      "g": "n",
+      "e": {
+       "r": "story-shape-is-fiction",
+       "f": "story-shape-is-fiction"
+      }
+     },
+     {
+      "t": "Made-up neighbors quarrel over a tree for a year.",
+      "g": "r",
+      "e": {
+       "n": "could-is-did",
+       "f": "made-up-is-magic"
+      }
+     },
+     {
+      "t": "A novel: a shy boy turns into a fish.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-impossible",
+       "n": "misses-the-impossible"
+      }
+     },
+     {
+      "t": "What storms are, and how they begin.",
+      "g": "n",
+      "e": {
+       "r": "story-shape-is-fiction",
+       "f": "story-shape-is-fiction"
+      }
+     },
+     {
+      "t": "An invented team loses every game but the last.",
+      "g": "r",
+      "e": {
+       "n": "could-is-did",
+       "f": "made-up-is-magic"
+      }
+     },
+     {
+      "t": "The twins on the farm can sing the rain away.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-impossible",
+       "n": "misses-the-impossible"
+      }
+     },
+     {
+      "t": "A lost dog walked home. The writer met its owner.",
+      "g": "n",
+      "e": {
+       "r": "story-shape-is-fiction",
+       "f": "story-shape-is-fiction"
+      }
+     },
+     {
+      "t": "A storm hits a family that the writer made up.",
+      "g": "r",
+      "e": {
+       "n": "could-is-did",
+       "f": "made-up-is-magic"
+      }
+     },
+     {
+      "t": "A grandmother of 900 years tells of her dragons.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-impossible",
+       "n": "misses-the-impossible"
+      }
+     },
+     {
+      "t": "Letters that a soldier once sent to his sister.",
+      "g": "n",
+      "e": {
+       "r": "story-shape-is-fiction",
+       "f": "story-shape-is-fiction"
+      }
+     },
+     {
+      "t": "A dog runs off, and an invented boy looks for him.",
+      "g": "r",
+      "e": {
+       "n": "could-is-did",
+       "f": "made-up-is-magic"
+      }
+     },
+     {
+      "t": "A storm carries a house to the land of giants.",
+      "g": "f",
+      "e": {
+       "r": "misses-the-impossible",
+       "n": "misses-the-impossible"
+      }
+     },
+     {
+      "t": "How to plant a tree in a small yard.",
+      "g": "n",
+      "e": {
+       "r": "story-shape-is-fiction",
+       "f": "story-shape-is-fiction"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "could-it-still-happen",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "turn",
+    "items": [
+     {
+      "id": "cat",
+      "show": "Ida’s cat has been gone for three days. Ida puts up a note on every street.",
+      "a": "The cat phones her from the harbor.",
+      "no": {
+       "The cat comes home with a torn ear.": "sad-or-rare",
+       "The cat is found in the next town.": "sad-or-rare"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "Raj is new on the team. Nobody passes him the ball.",
+      "a": "His shoes tell him where to run.",
+      "no": {
+       "He scores from the middle of the field.": "sad-or-rare",
+       "He sits on the bench and cries.": "sad-or-rare"
+      }
+     },
+     {
+      "id": "vance",
+      "show": "Old Mrs. Vance lives alone above the bakery.",
+      "a": "At night her chairs talk to her.",
+      "no": {
+       "She is 101 and plays the trumpet.": "sad-or-rare",
+       "She wins a car and gives it away.": "sad-or-rare"
+      }
+     },
+     {
+      "id": "room",
+      "show": "Two sisters share a small room. They have not spoken for a month.",
+      "a": "One draws a door and walks out through it.",
+      "no": {
+       "One moves into the kitchen with her bed.": "sad-or-rare",
+       "They draw a line down the middle with chalk.": "sad-or-rare"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "It is 1900. Pete sells newspapers at the station.",
+      "a": "The paper tells what he will do tomorrow.",
+      "no": {
+       "He sleeps in an empty train car at night.": "long-ago-is-magic",
+       "He finds a gold watch and gives it back.": "sad-or-rare"
+      }
+     },
+     {
+      "id": "park",
+      "show": "Leo sees a dragon over the park. It is green and as long as a bus.",
+      "a": "Three people hold it by strings.",
+      "no": {
+       "It is a small and polite dragon.": "keeps-the-magic",
+       "It lands and asks for the time.": "keeps-the-magic"
+      }
+     },
+     {
+      "id": "kind",
+      "show": "A novel is set in a real city, on a real street. The people in it are made up, and all of it could happen.",
+      "a": "realistic fiction",
+      "no": {
+       "a book of true facts": "could-is-did",
+       "a fantasy in a real city": "made-up-is-magic"
+      }
+     },
+     {
+      "id": "class",
+      "show": "Mo is afraid to speak in front of the class. On Friday he has to.",
+      "a": "His voice shakes, but he goes on to the end.",
+      "no": {
+       "A magic stone takes away his fear of the class.": "keeps-the-magic",
+       "He wakes up with the voice of a lion.": "keeps-the-magic"
+      }
+     },
+     {
+      "id": "note",
+      "show": "A book tells of a boy in a great flood long ago. It reads like a true story.",
+      "a": "in a note by the writer",
+      "no": {
+       "in the picture on the front": "goes-by-the-looks",
+       "in how sad the story is": "goes-by-the-looks"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-wand",
+   "can": "wand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "A boy had broken his grandfather’s violin. A fairy tapped it, and it was whole again. Grandfather never knew."
+     },
+     {
+      "tale": "A girl was new in the village and understood no one. She ate a golden pear, and from then on she knew the language."
+     },
+     {
+      "tale": "The well was dry. A frog said a spell, and the water came back that same night."
+     },
+     {
+      "tale": "Two friends had quarreled. A witch blew powder over them, and they forgot why."
+     }
+    ]
+   },
+   "materials": "none; paper if you like",
+   "setup": "tell it: {tale}",
+   "ask": "say: now the magic is gone; the trouble is still there | child tells another end that could really happen | rule: it has to take some time, and one thing goes wrong on the way | ask: who could help? what would it cost? is the trouble all gone, or only smaller? | then ask: which end do you like better, and why?",
+   "watch": [
+    {
+     "see": "the new end takes work, help or time",
+     "means": "may know what makes a story realistic",
+     "next": "ask: what would the next day be like?"
+    },
+    {
+     "see": "a rich or lucky stranger solves all of it",
+     "means": "possible; it is near to a wand",
+     "next": "ask: and if nobody came?"
+    },
+    {
+     "see": "likes the magic one better",
+     "means": "a taste, and a fine one",
+     "next": "ask: what does the magic give you that the other does not?"
+    },
+    {
+     "see": "says that it cannot be solved",
+     "means": "some troubles stay",
+     "next": "ask: how could it get a little better?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "somebody-next-door",
+   "can": "person",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "somebody who drives the first bus in the morning",
+      "a new pupil who says little",
+      "an old man with a very small shop",
+      "a girl who wins too often"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "make up a person nobody has met: {who} | not somebody you know",
+   "ask": "child decides: a name, what they carry in their pocket, what they are good at, what they cannot do and hide, what they want this week | then one small thing goes wrong for them today; child tells what they do | you ask as if you had met them: and what did they say then? | ask: which detail makes them seem real? | last: change one thing so that it becomes a fantasy",
+   "watch": [
+    {
+     "see": "the person has a strong side and a weak one",
+     "means": "may see that real people are mixed",
+     "next": "let two such people meet"
+    },
+    {
+     "see": "the person is perfect, or only bad",
+     "means": "easy to begin with",
+     "next": "ask: what does nobody know about them?"
+    },
+    {
+     "see": "makes up somebody just like a real person",
+     "means": "happens; keep it kind",
+     "next": "say: change three things, so that nobody can be hurt by it"
+    },
+    {
+     "see": "tells something of own through the person",
+     "means": "stories are good for that; do not ask if it is about them",
+     "next": "listen, and stay in the story"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-realistic",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "It is set in 1850, so it cannot be realistic.",
+      "view": "it can: what counts is that it could have happened then; it is called historical fiction, too"
+     },
+     {
+      "claim": "There are animals in it, so it is a fantasy.",
+      "view": "it depends on what they do: a dog who runs away could be real; a pig and a spider who talk to each other could not"
+     },
+     {
+      "claim": "It could happen, so it is a true story.",
+      "view": "could is not did: somebody made up the people"
+     },
+     {
+      "claim": "The end is happy, so it is not realistic.",
+      "view": "real troubles sometimes end well; ask how it came about"
+     },
+     {
+      "claim": "The children in it play that they rule a magic land, so it is a fantasy.",
+      "view": "playing and dreaming are real; if the magic is only in their game, the story could happen"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody told me: {claim}",
+   "ask": "ask: are they right? how would you test it? | two questions help: did somebody make it up? could it happen? | one view: {view} | then child finds or makes up a story that shows it | ask: where is the line for you? what would be too much?",
+   "watch": [
+    {
+     "see": "uses both questions",
+     "means": "may have a test that works for any story",
+     "next": "take a film that you both know and test it"
+    },
+    {
+     "see": "goes by own life",
+     "means": "that is where we all start",
+     "next": "ask: could it happen to somebody in another place or time?"
+    },
+    {
+     "see": "finds a case in between",
+     "means": "there are some; readers do disagree",
+     "next": "ask: what speaks for each side?"
+    },
+    {
+     "see": "agrees with the claim",
+     "means": "it sounds right",
+     "next": "tell the example in the view and ask again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "telling made up from true in general": "fiction-vs-nonfiction covers it",
+  "have you had this problem too": "private; never asked",
+  "which kind is better": "taste"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Realistic_fiction",
+  "https://en.wikipedia.org/wiki/Ramona_Quimby",
+  "https://en.wikipedia.org/wiki/Charlotte%27s_Web",
+  "https://en.wikipedia.org/wiki/Bridge_to_Terabithia_(novel)"
+ ],
+ "lines": {
+  "kind": "what kind is this?",
+  "kind.r": "the people or what they do are made up, and nothing in it is impossible",
+  "kind.f": "something in it could not happen in the real world",
+  "kind.n": "it tells about real people or things, and nobody made them up",
+  "turn.cat": "which next sentence would make this a fantasy?",
+  "turn.cat.why": "a cat cannot make a phone call; a torn ear is sad, and still possible",
+  "turn.ball": "which next sentence would make this a fantasy?",
+  "turn.ball.why": "shoes do not speak; a goal from the middle is rare, but it happens",
+  "turn.vance": "which next sentence would make this a fantasy?",
+  "turn.vance.why": "chairs do not talk; to be 101 with a trumpet is unusual, and possible",
+  "turn.room": "which next sentence would make this a fantasy?",
+  "turn.room.why": "nobody can walk through a drawing; the chalk line is odd, but people do such things",
+  "turn.paper": "which next sentence would make this a fantasy?",
+  "turn.paper.why": "no newspaper can know what he will do; long ago is not the same as magic",
+  "turn.park": "which next sentence keeps it a story that could happen?",
+  "turn.park.why": "then it is a kite; the other two still have a living dragon",
+  "turn.kind": "what kind of book is it?",
+  "turn.kind.why": "real streets do not make it true; the people are made up",
+  "turn.class": "which end fits realistic fiction?",
+  "turn.class.why": "the problem is met the way a person can meet it; no spell is needed",
+  "turn.note": "where can you find out if the boy really lived?",
+  "turn.note.why": "many writers say at the front or the back what is true and what they made up; a picture or a feeling does not tell you"
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "topic": "time-to-half-hour-practice",
+ "understand": {
+  "mix": "in a mixed set the long hand tells which kind it is: on 12 it is o'clock, on 6 it is half past",
+  "neighbours": "half past 4 lies between 4 o'clock and 5 o'clock, and shares something with both",
+  "names": "half past four, four thirty and 4:30 are one time",
+  "short": "even the short hand alone tells: halfway between two numbers means half past"
+ },
+ "can": {
+  "pair": {
+   "claim": "recognize",
+   "does": "pairs clocks with written times when the times are close neighbours"
+  },
+  "hear": {
+   "claim": "produce",
+   "does": "keeps track of o'clock and half past by listening"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "draws the clocks for a plan of the afternoon"
+  },
+  "short": {
+   "claim": "explain",
+   "does": "finds half past from the short hand alone and says where the long hand must be"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads half past from a clock"
+  }
+ },
+ "errors": {
+  "takes-the-next-hour": {
+   "looks": "chooses half past the hour that is still to come",
+   "suggests": "may name the number the short hand is moving to",
+   "next": "set the o'clock before, move both hands slowly, stop halfway; ask which number was left behind"
+  },
+  "takes-the-hour-before": {
+   "looks": "chooses half past an hour that is over",
+   "suggests": "may count one number too far back, or be guessing",
+   "next": "touch the numbers on both sides of the short hand; which one did it leave last?"
+  },
+  "reads-the-long-hand": {
+   "looks": "chooses 6 o'clock",
+   "suggests": "may read the number under the long hand",
+   "next": "cover the long hand; read the short one first"
+  },
+  "says-the-whole-hour": {
+   "looks": "chooses o'clock, without the half",
+   "suggests": "may look at the short hand only",
+   "next": "ask: is the long hand at the top or at the bottom?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-close-neighbours",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 1,
+      "k": 2
+     },
+     {
+      "h": 2,
+      "k": 3
+     },
+     {
+      "h": 3,
+      "k": 4
+     },
+     {
+      "h": 7,
+      "k": 8
+     },
+     {
+      "h": 8,
+      "k": 9
+     },
+     {
+      "h": 9,
+      "k": 10
+     },
+     {
+      "h": 10,
+      "k": 11
+     }
+    ]
+   },
+   "materials": "four clocks drawn on paper, each with 1 to 12 | four paper cards: {h}:00, {h}:30, {k}:00, {k}:30",
+   "setup": "adult draws the hands | {h}:00: short hand on {h}, long hand on 12 | {h}:30: short hand halfway between {h} and {k}, long hand on 6 | {k}:00: short hand on {k}, long hand on 12 | {k}:30: short hand halfway between {k} and the number after it, long hand on 6 | clocks and cards mixed up",
+   "ask": "ask child to give each clock its card | then point to one half past: how would you say this time? is there another way to say it? | answer: as drawn; half past {h} is also {h} thirty",
+   "watch": [
+    {
+     "see": "pairs all four, says a half past in two ways",
+     "means": "may read both kinds of time",
+     "next": "take one clock away while child looks elsewhere: which time is missing?"
+    },
+    {
+     "see": "changes {h}:30 and {k}:30 round",
+     "means": "may take the wrong one of the two numbers beside the short hand",
+     "next": "lay the four clocks in order of time: which one comes just after {h}:00?"
+    },
+    {
+     "see": "puts a :30 card with an o'clock",
+     "means": "may look at the short hand only",
+     "next": "sort the clocks first: long hand up, long hand down"
+    },
+    {
+     "see": "has the last pair left over",
+     "means": "the last one is no choice any more",
+     "next": "ask: read that one to me; how do you know?"
+    }
+   ],
+   "safety": "paper cards: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "the-clock-that-knocks",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 2,
+      "k": 3
+     },
+     {
+      "h": 3,
+      "k": 4
+     },
+     {
+      "h": 4,
+      "k": 5
+     },
+     {
+      "h": 7,
+      "k": 8
+     },
+     {
+      "h": 8,
+      "k": 9
+     },
+     {
+      "h": 9,
+      "k": 10
+     },
+     {
+      "h": 10,
+      "k": 11
+     }
+    ]
+   },
+   "materials": "paper plate or paper circle with 1 to 12 | a clearly long hand and a clearly short hand cut from paper | a wooden spoon",
+   "setup": "agree: the spoon knocks once for each hour, on the table | one soft tap with a finger means: half an hour has gone by since then | child has the paper clock",
+   "ask": "knock {h} times, slowly | ask: set the clock; what time is it? | wait, then one soft finger tap | ask: and now? | then: what will you hear next, and when? | answer: {h} o'clock; then half past {h}; next come {k} knocks, at {k} o'clock; \"in half an hour\" is right too | then child is the clock and you set the hands",
+   "watch": [
+    {
+     "see": "moves both hands at the tap, knows that {k} knocks come next",
+     "means": "may hear o'clock and half past as steps of one way round",
+     "next": "go on for two more hours without the paper clock"
+    },
+    {
+     "see": "says 1 o'clock, or {k} o'clock, at the soft tap",
+     "means": "may count the tap as a knock | the rule is new",
+     "next": "make both sounds again: which is the hour, which is the half?"
+    },
+    {
+     "see": "moves only the long hand",
+     "means": "may forget that the short hand moves too",
+     "next": "ask: where is the short hand when half of the hour is over?"
+    },
+    {
+     "see": "loses count of the knocks",
+     "means": "that is counting, not the clock",
+     "next": "knock again, child puts out one finger for each"
+    }
+   ],
+   "safety": "paper hands: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach | not close to an ear"
+  },
+  {
+   "id": "plan-for-an-afternoon",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "half past 1",
+      "b": "3 o'clock",
+      "c": "half past 4",
+      "ha": "short hand halfway between 1 and 2, long hand on 6",
+      "hb": "short hand on 3, long hand on 12",
+      "hc": "short hand halfway between 4 and 5, long hand on 6"
+     },
+     {
+      "a": "2 o'clock",
+      "b": "half past 2",
+      "c": "4 o'clock",
+      "ha": "short hand on 2, long hand on 12",
+      "hb": "short hand halfway between 2 and 3, long hand on 6",
+      "hc": "short hand on 4, long hand on 12"
+     },
+     {
+      "a": "1 o'clock",
+      "b": "half past 2",
+      "c": "half past 3",
+      "ha": "short hand on 1, long hand on 12",
+      "hb": "short hand halfway between 2 and 3, long hand on 6",
+      "hc": "short hand halfway between 3 and 4, long hand on 6"
+     },
+     {
+      "a": "half past 2",
+      "b": "3 o'clock",
+      "c": "half past 4",
+      "ha": "short hand halfway between 2 and 3, long hand on 6",
+      "hb": "short hand on 3, long hand on 12",
+      "hc": "short hand halfway between 4 and 5, long hand on 6"
+     }
+    ]
+   },
+   "materials": "three empty clocks drawn on paper, each with 1 to 12 | pencil, crayon | a paper clock with a long and a short paper hand, if you have one",
+   "setup": "child chooses three things for a real or a made-up afternoon | no hands on the clocks yet",
+   "ask": "say: the first thing is at {a}, the next at {b}, the last at {c} | ask child to draw the hands on each clock and a small picture beside it | then: tell a toy, or someone on the phone, what happens when | answer: {a}: {ha} | {b}: {hb} | {c}: {hc} | roughly halfway is right",
+   "watch": [
+    {
+     "see": "draws a long and a short hand in the right places, tells the plan",
+     "means": "may use both kinds of time",
+     "next": "ask: what could happen half an hour after the last thing?"
+    },
+    {
+     "see": "draws the short hand right on the number at half past",
+     "means": "may think that it jumps from number to number",
+     "next": "look at a clock at half past, or move two paper hands there from the hour before"
+    },
+    {
+     "see": "both hands are the same length",
+     "means": "drawing them is hard | the idea may be there",
+     "next": "ask: which one is the short one? make it thicker"
+    },
+    {
+     "see": "tells about the pictures, not about the times",
+     "means": "the plan is the fun part",
+     "next": "ask: and when is that? point to the clock"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | paper hands: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "only-the-short-hand-is-left",
+   "can": "short",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 1,
+      "k": 2
+     },
+     {
+      "h": 2,
+      "k": 3
+     },
+     {
+      "h": 3,
+      "k": 4
+     },
+     {
+      "h": 4,
+      "k": 5
+     },
+     {
+      "h": 7,
+      "k": 8
+     },
+     {
+      "h": 8,
+      "k": 9
+     },
+     {
+      "h": 9,
+      "k": 10
+     },
+     {
+      "h": 10,
+      "k": 11
+     },
+     {
+      "h": 11,
+      "k": 12
+     }
+    ]
+   },
+   "materials": "three clocks drawn on paper, each with 1 to 12 | pencil | a paper clock with a long and a short paper hand, if you have one",
+   "setup": "adult draws only the short hand on each | one: just past {h}, only a hair away from it | one: halfway between {h} and {k} | one: nearly at {k}, only a hair before it | lay them down mixed up",
+   "ask": "say: the long hands have fallen off | ask: which clock shows half past {h}? how can you tell? | then: draw the long hand on that one | then: is the long hand on the other two nearer the top or nearer the bottom? | answer: the one halfway; long hand on 6 | the other two: nearer the top, just after {h} o'clock and just before {k} o'clock",
+   "watch": [
+    {
+     "see": "picks the one halfway, puts the long hand on 6",
+     "means": "may see that the two hands belong together",
+     "next": "lay the three in order of time"
+    },
+    {
+     "see": "picks the one just past {h}",
+     "means": "may think that half past means only: past",
+     "next": "move two paper hands from {h} o'clock to half past; where is the short one now?"
+    },
+    {
+     "see": "picks the one nearly at {k}",
+     "means": "may think that a lot of the hour must be gone",
+     "next": "ask: how much of the way has it gone: a little, half, nearly all?"
+    },
+    {
+     "see": "right clock, not sure about the other long hands",
+     "means": "this is the hardest part",
+     "next": "set {h} o'clock on a paper clock, move the hands on a little: where are they?"
+    }
+   ],
+   "safety": "paper hands: choking risk for a child under 3 or one who mouths things | adult does the cutting | keep scissors out of reach"
+  },
+  {
+   "id": "read-the-half",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "clockHalf",
+   "params": {
+    "as": "read"
+   },
+   "items": 10
+  }
+ ],
+ "left_out": {
+  "folding the clock, setting a named half past, three clocks in order": "telling-time-to-half-hour-1st",
+  "clocks with a mistake, early or late, back to back, half past 12 and half past 6": "telling-time-to-half-hour",
+  "how long things last": "elapsed-time",
+  "quarter past and minutes": "later topics"
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "topic": "stories-with-songs",
+ "understand": {
+  "tells": "some songs tell a story, some only play with words and sounds",
+  "change": "many songs stay the same in one part and change in another, so you can add to them",
+  "who": "a tune can belong to someone in a story",
+  "any-voice": "any voice will do, and so will hands"
+ },
+ "can": {
+  "join": {
+   "claim": "produce",
+   "does": "joins in a song with voice or body"
+  },
+  "what": {
+   "claim": "explain",
+   "does": "tells what happened in a song"
+  },
+  "verse": {
+   "claim": "transfer",
+   "does": "adds a new part that fits the way a song goes"
+  },
+  "cue": {
+   "claim": "recognize",
+   "does": "knows which song goes with which character"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "puts own words to a tune"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "hands-first",
+   "can": "join",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "song": "Row, Row, Row Your Boat",
+      "place": "sit on the floor, face to face, holding hands",
+      "move": "rock gently forward and back",
+      "twist": "row very slowly"
+     },
+     {
+      "song": "The Itsy-Bitsy Spider",
+      "place": "sit where your child can see your hands",
+      "move": "fingers climb up, rain falls down, the sun opens, fingers climb again",
+      "twist": "make it a tiny voice and tiny fingers"
+     },
+     {
+      "song": "Mary Had a Little Lamb",
+      "place": "stand on a clear bit of floor",
+      "move": "walk on the spot, with a lamb trotting behind",
+      "twist": "let your child walk in front as Mary while you follow as the lamb"
+     },
+     {
+      "song": "Twinkle, Twinkle, Little Star",
+      "place": "sit or lie down side by side",
+      "move": "open and close your hands like stars",
+      "twist": "sing it as softly as you can"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "{place} | the song: {song} | say the words if you do not know the tune",
+   "ask": "sing it with the movement: {move} | sing it again and leave the movement to child | a third time, {twist}",
+   "watch": [
+    {
+     "see": "moves, does not sing",
+     "means": "hands often come first",
+     "next": "go on singing; no need to ask for words"
+    },
+    {
+     "see": "sings some words",
+     "means": "joining in | knowing a song by heart does not show that each word is understood",
+     "next": "sing it again tomorrow"
+    },
+    {
+     "see": "makes up another movement",
+     "means": "own idea",
+     "next": "copy it"
+    },
+    {
+     "see": "only listens, or walks off",
+     "means": "listening is fine too",
+     "next": "hum it later, while you do something else"
+    }
+   ],
+   "safety": "stay seated or stand on a clear floor | pull no arms | sing softly close to ears"
+  },
+  {
+   "id": "news-from-the-song",
+   "can": "what",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "The itsy-bitsy spider climbed up the water spout. Down came the rain and washed the spider out. Out came the sun and dried up all the rain, and the itsy-bitsy spider climbed up the spout again.",
+      "q1": "what made the spider come down?",
+      "a1": "the rain",
+      "q2": "what did it do when it was dry?",
+      "a2": "it climbed up again"
+     },
+     {
+      "words": "Mary had a little lamb, its fleece was white as snow. And everywhere that Mary went, the lamb was sure to go. It followed her to school one day, which was against the rule. It made the children laugh and play to see a lamb at school.",
+      "q1": "where did the lamb go?",
+      "a1": "to school, after Mary",
+      "q2": "what did the children do?",
+      "a2": "they laughed and played"
+     },
+     {
+      "words": "The bear went over the mountain, to see what he could see. And all that he could see was the other side of the mountain.",
+      "q1": "why did the bear go?",
+      "a1": "to see what he could see",
+      "q2": "what did he find?",
+      "a2": "the other side of the mountain"
+     }
+    ]
+   },
+   "materials": "none | a toy or your fingers to act with",
+   "setup": "sing it, or say it, slowly: {words}",
+   "ask": "ask: what happened? | child can tell it or act it | if stuck: {q1} | answer: {a1} | then: {q2} | answer: {a2} | say it in plain words, not by singing it back",
+   "watch": [
+    {
+     "see": "tells or acts what happened",
+     "means": "may be hearing the story in the song",
+     "next": "ask: what could happen the next day?"
+    },
+    {
+     "see": "sings the song back",
+     "means": "has the words | what they mean may still be coming",
+     "next": "ask: show me with your fingers what happened"
+    },
+    {
+     "see": "tells one bit",
+     "means": "that bit stood out",
+     "next": "ask: what came before that?"
+    },
+    {
+     "see": "asks what a word means",
+     "means": "listening for sense",
+     "next": "tell them, then sing that line again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "new-verse",
+   "can": "verse",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "kitchen",
+      "idea": "a kettle, with a hiss, hiss here"
+     },
+     {
+      "place": "bathroom",
+      "idea": "a tap, with a drip, drip here"
+     },
+     {
+      "place": "school",
+      "idea": "a bell, with a ding, ding here"
+     },
+     {
+      "place": "bag",
+      "idea": "a bunch of keys, with a jingle, jingle here"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sing or say one round the usual way: Old MacDonald had a farm, and on that farm he had a cow, with a moo, moo here",
+   "ask": "then: Old MacDonald had a {place}, and in that {place} he had a ... | stop and wait | child names something | ask: what sound does it make? | sing the round with it | one idea: {idea}",
+   "watch": [
+    {
+     "see": "gives a thing and a sound for it",
+     "means": "may see which part of the song can change",
+     "next": "child does a whole round"
+    },
+    {
+     "see": "gives a thing, no sound",
+     "means": "half of it is there",
+     "next": "ask: what would you hear? any sound will do"
+    },
+    {
+     "see": "gives an animal again",
+     "means": "animals are what the song usually has",
+     "next": "sing it that way; a cow can be in a {place}"
+    },
+    {
+     "see": "sings the usual words",
+     "means": "the song is firm in the head",
+     "next": "adult does one new round, then stops again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "whose-song-is-it",
+   "can": "cue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Bear",
+      "b": "Mouse",
+      "song_a": "Boom, boom, make some room",
+      "song_b": "Tip, tip, just a sip",
+      "story": "It was a hot day, and there was a pail of water. The first to come was Mouse ... Then the ground shook, and there was Bear ... Bear drank and drank. Behind the pail somebody was still thirsty. It was Mouse ...",
+      "order": "Mouse, Bear, Mouse"
+     },
+     {
+      "a": "Giant",
+      "b": "Ant",
+      "song_a": "Stamp, stamp, my socks are damp",
+      "song_b": "Quick, quick, over the stick",
+      "story": "It was a rainy night. At the door stood Giant ... He sat down by the fire and fell asleep. Something snored so loudly that the cups shook. It was only Giant ... And who was asleep in his pocket? It was Ant ...",
+      "order": "Giant, Giant, Ant"
+     },
+     {
+      "a": "Owl",
+      "b": "Frog",
+      "song_a": "Who, who, who are you",
+      "song_b": "Plop, plop, I never stop",
+      "story": "The moon was up. On the branch sat Owl ... In the pond sat Frog ... A star fell with a splash, and out jumped Frog ...",
+      "order": "Owl, Frog, Frog"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "sing each one twice, any tune: {a} has this song: {song_a} | {b} has this song: {song_b}",
+   "ask": "say: when I tell the story, you sing for whoever comes | tell it, stop at each dot-dot-dot: {story} | order: {order} | do not begin the song yourself",
+   "watch": [
+    {
+     "see": "sings or hums the one that fits",
+     "means": "may be linking the song to the character",
+     "next": "next time adult sings first, child says who is coming"
+    },
+    {
+     "see": "sings the same one each time",
+     "means": "may like that one, or has mixed them",
+     "next": "sing both again with a movement for each"
+    },
+    {
+     "see": "moves like the character, does not sing",
+     "means": "knows who it is",
+     "next": "sing while child moves"
+    },
+    {
+     "see": "waits for you",
+     "means": "two new songs may be a lot",
+     "next": "use one character and one song today"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "song-of-today",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "tune": [
+      "Twinkle, Twinkle, Little Star",
+      "Mary Had a Little Lamb",
+      "Row, Row, Row Your Boat"
+     ],
+     "what": [
+      "what we ate today",
+      "getting dressed this morning",
+      "something we looked for",
+      "someone we saw today"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "use a tune child knows, such as {tune} | hum it once",
+   "ask": "say: let us sing about {what} | adult sings one line of what really happened, words need not rhyme or fit | child adds a line, a word or a sound | sing it all once more",
+   "watch": [
+    {
+     "see": "adds words of own",
+     "means": "own song",
+     "next": "sing it to someone else today"
+    },
+    {
+     "see": "adds sounds",
+     "means": "sounds make songs too",
+     "next": "put them at the end of each line"
+    },
+    {
+     "see": "keeps going back to the old words",
+     "means": "the tune brings them along",
+     "next": "use a tune that nobody knows: make one up"
+    },
+    {
+     "see": "wants to stop",
+     "means": "enough singing",
+     "next": "hum it again another day"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any screen task": "singing with someone is the skill",
+  "which songs a child knows": "depends on what a home sings, and in which language",
+  "how well a child sings": "never judged",
+  "a line that comes back in a told story, and leaving out the last word": "repetition-and-patterns and favorite-books cover them",
+  "rhyming": "nursery-rhymes and phonemic-awareness cover it"
+ }
+}

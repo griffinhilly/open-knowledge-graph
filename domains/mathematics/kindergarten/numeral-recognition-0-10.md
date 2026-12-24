@@ -28,10 +28,25 @@ status: validated
 Children identify and name written symbols (0, 1, 2, ..., 10) that represent quantities. Recognizing numerals connects the spoken number word to its written form.
 
 ## How It's Best Learned
-Point to numerals on calendars, clocks, and toys. Match numeral cards to quantities. Play "I Spy" with numerals in the classroom.
+Here your child looks at the signs themselves: their parts, and that they are a code. Make cards 0 to 10 with big dark numbers and a line under each to show which way up.
+
+1. Sort numbers from letters. Leave out 0 and capital O, which can look the same. Give the 1 a small flag at the top, or it can pass for the letter I.
+2. Trace a number with a finger and say what it is made of: a loop, a flat top, a straight line.
+3. Slide a card slowly out from behind a book. Guess from the part that shows, then ask what else it could be.
+4. Write a very big 2 and a tiny 8. Which stands for more? Count out that many blocks to see.
+5. Change one. A line on top of a plain 1 makes a 7. Close a 3 and it is an 8.
+6. Show 10 as two signs side by side. Apart they are one and zero.
+
+Look for numbers printed in other ways on doors, buses and clocks; 1, 4, 7 and 9 vary most. If your child is stuck, use two very different numbers, such as 1 and 8, and say the name while your child traces.
+
+Paper cards are not for a child who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Small objects are a choking risk for a child under 3 or one who mouths things. Use big blocks, socks or spoons.
 
 ## Common Misconceptions
-Confusing visually similar numerals (6 and 9, or 1 and 7). Thinking numerals are pictures rather than symbols for amounts.
+- Mixes up 6 and 9, or 1 and 7. Lay them side by side and ask where the loop is, or whether there is a line on top.
+- Thinks a number written big means more. Read both, then count out blocks for each.
+- Looks for the amount inside the shape, such as counting the points of a 3. Say it is a sign people agreed on, then show three things beside it.
+- Takes a letter for a number, such as B for 8. Trace both and find what differs.
+- Reads 10 as "one, zero". Explain that side by side they say ten, and show ten things.
 
 ## Questions
 
@@ -54,7 +69,7 @@ Confusing visually similar numerals (6 and 9, or 1 and 7). Thinking numerals are
     - "Numerals are pictures, so flipping them naturally shows a different quantity"
     - "Orientation doesn't matter for numerals as long as the shape is approximately right"
   answer: 0
-  explanation: "Unlike many natural objects (a rock looks the same upside down), numerals are symbols whose orientation is part of their identity. The distinction between 6 and 9 is entirely about where the loop sits — bottom (6) or top (9). This is one of the trickiest pairs to learn precisely because the shapes are mirror images. Recognizing that orientation matters is part of understanding what a numeral is."
+  explanation: "Unlike most things (a cup upside down is still a cup, but a 6 turned around reads as 9), numerals are symbols whose orientation is part of their identity. The distinction between 6 and 9 is entirely about where the loop sits — bottom (6) or top (9). This pair is tricky because one is the other turned upside down. Recognizing that orientation matters is part of understanding what a numeral is."
 
 - question: "The numeral '10' is special because it uses two symbols to represent a single quantity."
   type: true-false
@@ -64,7 +79,7 @@ Confusing visually similar numerals (6 and 9, or 1 and 7). Thinking numerals are
 - question: "The numeral '3' is a picture that shows what three objects look like grouped together."
   type: true-false
   answer: false
-  explanation: "Numerals are symbols, not pictures. A picture of three things would show three actual objects (like three dots or three apples). The numeral '3' is an arbitrary written code agreed upon by convention — it was not designed to visually resemble three objects. This is why children must learn numeral shapes by practice, not by observing the quantities they represent."
+  explanation: "Numerals are symbols, not pictures. A picture of three things would show three actual objects (like three dots or three apples). The sign '3' we write today is a code people agreed on; it does not show three things. Long ago the signs for 1, 2 and 3 were one, two and three strokes, and writing has changed them. For most numbers, such as 7, the shape gives no clue at all. This is why children must learn numeral shapes by practice, not by observing the quantities they represent."
 
 - question: "What is the difference between a numeral and the quantity it represents? Why does this distinction matter?"
   type: short-answer

@@ -30,11 +30,21 @@ status: validated
 When fractions have the same denominator, they are measured in the same-sized units, so adding them is straightforward: add the numerators and keep the denominator. 2/5 + 1/5 = 3/5, just as 2 fifths + 1 fifth = 3 fifths. This parallels adding like units in whole-number arithmetic (3 tens + 4 tens = 7 tens). The key insight is that the denominator names the unit and the numerator counts how many of that unit, so addition is just counting more of the same unit. Results may need to be simplified or converted to a mixed number (3/4 + 3/4 = 6/4 = 1 2/4 = 1 1/2).
 
 ## How It's Best Learned
-Use fraction strips and area models: combine shaded regions and count the total parts. Emphasize the analogy to adding like units. Practice with sums that exceed 1 to connect to mixed numbers. Avoid teaching "add the tops, keep the bottom" without understanding why.
+You need paper bars of the same size, each cut into 5 equal parts, two colors and a die. In 2/5 the top number (numerator) counts the parts and the bottom number (denominator) names them.
+
+Say the sum in words first: 2 fifths and 1 fifth are 3 fifths, just as with inches, where 2 and 1 make 3 inches. Color 2 parts of one bar. Now color 1 more part in the same bar, and 3 of 5 parts are colored. With two bars you would see 3 colored parts of 10. That is the colored part of both bars together, so move all the color into one bar.
+
+Before you add, guess whether the answer is less than 1, exactly 1 or more. 4 fifths and 3 fifths are more: 4/5 + 3/5 = 7/5, and since 5 fifths make 1, that is 1 2/5. Check with a sum you know: 1/2 + 1/2 cannot be 2/4, for that is only one half.
+
+Play on a number line from 0 to 2 marked in sixths. Roll the die, say where you will land, then move that many sixths. A die is a choking risk for a child under 3 or one who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, write the bottom number as a word, fifths, and add only the numbers in front.
 
 ## Common Misconceptions
-- Adding both numerators and denominators (computing 2/5 + 1/5 = 3/10).
-- Not simplifying the result or not converting improper fractions to mixed numbers when appropriate.
+- You add the bottoms too and get 2/5 + 1/5 = 3/10. The parts keep their size, so the answer is 3/5. In a 2013 US test of fourth graders, 39 in 100 gave 9/15 for 2/5 + 3/5 + 4/5, which is 9/5. Say the parts in words before you add.
+- You expect a sum of fractions to stay below 1. 3/4 + 3/4 is 6/4, or 1 1/2. Guess the size first.
+- You think 4/8 is wrong because it can be made simpler. 4/8 and 1/2 are the same amount. Give the simplest name when it is asked for or easier to read.
+- You draw two bars and count ten parts in all. Put both amounts into one bar.
 
 ## Questions
 
@@ -43,7 +53,7 @@ Use fraction strips and area models: combine shaded regions and count the total 
   type: multiple-choice
   options:
     - "They added the wrong numerators — the correct numerator sum is 6, giving 6/16"
-    - "They added both the numerators AND the denominators, but the denominator is a unit label and should not be added"
+    - "They added the denominators as well as the numerators"
     - "They should have multiplied the fractions, not added them"
     - "The problem cannot be solved because the fractions are smaller than one half"
   answer: 1
@@ -54,7 +64,7 @@ Use fraction strips and area models: combine shaded regions and count the total 
   options:
     - "Because 5 is an odd number, so the denominator stays odd"
     - "Because you always keep the larger denominator when adding fractions"
-    - "Because the denominator names the unit (fifths), and adding more fifths doesn't change the size of each fifth — just like 2 apples + 1 apple = 3 apples, not 3 half-apples"
+    - "Because fifths stay fifths; only the number of them grows"
     - "Because 3/10 would be larger than 1 whole"
   answer: 2
   explanation: "The denominator tells you what kind of piece you are working with. When you add 2/5 + 1/5, you have 2 fifths and 1 fifth — three pieces, each one-fifth of the whole. The unit (fifths) does not change just because you added more of them. The answer 3/10 would mean the pieces suddenly became twice as small, which makes no sense — nothing changed the size of each piece. Drawing a fraction bar makes this concrete: two shaded sections plus one shaded section of the same size is clearly three sections of that same size."

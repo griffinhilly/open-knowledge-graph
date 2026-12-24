@@ -1,0 +1,294 @@
+{
+ "topic": "making-ten-strategy-1st",
+ "understand": {
+  "rest": "the piece that filled the ten is used up; only the rest is added",
+  "either": "either number can be broken to make the ten; the total is the same",
+  "equal": "8 and 5 is as many as 10 and 3",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "mend": {
+   "claim": "explain",
+   "does": "finds where a make-ten story went wrong"
+  },
+  "either": {
+   "claim": "explain",
+   "does": "makes ten from either side and compares"
+  },
+  "same": {
+   "claim": "transfer",
+   "does": "names a sum with a ten in it that is just as many"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "lay it out with blocks: name the first pile, then touch only the others while counting on"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "put out both piles, move a finger round all of them: how many in all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "toy-has-too-many",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 5,
+      "says": "8 and 2 is ten, and 5 more is 15",
+      "t": 13,
+      "slip": "Toy used 2 of the 5 to fill the ten and then added all 5 again"
+     },
+     {
+      "a": 9,
+      "b": 4,
+      "says": "9 and 1 is ten, and 4 more is 14",
+      "t": 13,
+      "slip": "Toy used 1 of the 4 to fill the ten and then added all 4 again"
+     },
+     {
+      "a": 8,
+      "b": 6,
+      "says": "8 and 2 is ten, and 6 more is 16",
+      "t": 14,
+      "slip": "Toy used 2 of the 6 to fill the ten and then added all 6 again"
+     },
+     {
+      "a": 7,
+      "b": 5,
+      "says": "7 and 3 is ten, so it is 10",
+      "t": 12,
+      "slip": "Toy stopped at ten and forgot the 2 left over"
+     },
+     {
+      "a": 9,
+      "b": 6,
+      "says": "9 and 1 is ten, so it is 10",
+      "t": 15,
+      "slip": "Toy stopped at ten and forgot the 5 left over"
+     }
+    ]
+   },
+   "materials": "a soft toy | {t} large blocks, or other large things that are all alike, such as spoons or playing cards, kept back at first",
+   "setup": "Toy tells how it added {a} and {b}",
+   "ask": "say as Toy: {says}! | ask: what do you tell Toy? what happened? | then show it with the blocks | answer: {t}; {slip}",
+   "watch": [
+    {
+     "see": "tells what Toy did, not only that it is wrong",
+     "means": "may follow what happens to each piece",
+     "next": "child tells a make-ten story with a slip in it for you to mend"
+    },
+    {
+     "see": "works out {t} by another way, cannot say what Toy did",
+     "means": "right | has the number, not yet the slip",
+     "next": "lay out {a} and {b}, do just what Toy said, stop after the ten: what is still here?"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "may trust Toy, or have lost the story",
+     "next": "count the blocks together, then hear Toy again"
+    },
+    {
+     "see": "wants the blocks at once",
+     "means": "things are surer than words",
+     "next": "bring them out, act out each thing Toy says"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "break-the-other-one",
+   "can": "either",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 8,
+      "b": 5,
+      "g": 2,
+      "r": 3,
+      "t": 13
+     },
+     {
+      "a": 9,
+      "b": 5,
+      "g": 1,
+      "r": 4,
+      "t": 14
+     },
+     {
+      "a": 8,
+      "b": 6,
+      "g": 2,
+      "r": 4,
+      "t": 14
+     },
+     {
+      "a": 7,
+      "b": 6,
+      "g": 3,
+      "r": 3,
+      "t": 13
+     },
+     {
+      "a": 9,
+      "b": 7,
+      "g": 1,
+      "r": 6,
+      "t": 16
+     }
+    ]
+   },
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards | a sheet of paper as the ten mat",
+   "setup": "a pile of {a} and a pile of {b}, each counted by child",
+   "ask": "say: the mat likes to have just ten | child puts the pile of {a} on the mat, fills it to ten from the other pile; ask: how many on the mat, how many beside it? | put the piles back as they were | say: now the pile of {b} goes on the mat first | ask before moving: how many will be beside the mat this time? why? | do it | answer: {r} are beside it both times, {t} altogether",
+   "watch": [
+    {
+     "see": "says {r} before moving, tells why",
+     "means": "may know that the total has not changed",
+     "next": "ask: which way did you like better? both are right"
+    },
+    {
+     "see": "expects a different number the second time",
+     "means": "may think that the way you share them out changes how many there are",
+     "next": "do it, count all, compare; try two other piles"
+    },
+    {
+     "see": "takes {g} again for the second pile",
+     "means": "may repeat what worked before",
+     "next": "ask: how many are on the mat now? how many until ten?"
+    },
+    {
+     "see": "counts to find out",
+     "means": "right | still finding out that it comes to the same",
+     "next": "ask: did any block come in or go out?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "ten-and-how-many",
+   "can": "same",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 9,
+      "b": 3,
+      "r": 2,
+      "t": 12
+     },
+     {
+      "a": 8,
+      "b": 5,
+      "r": 3,
+      "t": 13
+     },
+     {
+      "a": 7,
+      "b": 5,
+      "r": 2,
+      "t": 12
+     },
+     {
+      "a": 9,
+      "b": 6,
+      "r": 5,
+      "t": 15
+     },
+     {
+      "a": 8,
+      "b": 7,
+      "r": 5,
+      "t": 15
+     },
+     {
+      "a": 6,
+      "b": 5,
+      "r": 1,
+      "t": 11
+     }
+    ]
+   },
+   "materials": "blocks or paper and pencil, if child wants them",
+   "setup": "say one first: 9 and 5 is just as many as 10 and 4",
+   "ask": "say: I have {a} and {b}. You have ten and some more, and you have just as many as I do | ask: ten and how many? | then: how did you work it out? | answer: ten and {r}; both are {t}",
+   "watch": [
+    {
+     "see": "says {r}, tells about filling up to ten",
+     "means": "may see the same amount in two shapes",
+     "next": "child gives you one to turn into ten and some more"
+    },
+    {
+     "see": "finds {t} first, then says {r}",
+     "means": "right | another good road",
+     "next": "ask: could you find the {r} without knowing the {t}?"
+    },
+    {
+     "see": "says {b}",
+     "means": "may change one number and keep the other",
+     "next": "lay out {a} and {b}, fill the ten: what is left over?"
+    },
+    {
+     "see": "says {t}",
+     "means": "may tell the whole amount",
+     "next": "say: ten of them are here already; how many more?"
+    },
+    {
+     "see": "says nothing for a while",
+     "means": "may be working it out",
+     "next": "no clock and no hurry; thinking time is not a mistake"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil: sitting down"
+  },
+  {
+   "id": "sums-past-ten-again",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "cross"
+    ],
+    "max": 20
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "filling a ten frame, lending fingers, does it go past ten": "making-10-addition-strategy; the two pages teach one strategy and should be one",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask",
+  "sums with 9 and 9 or 8 and 8": "a double may be the nearer help"
+ }
+}

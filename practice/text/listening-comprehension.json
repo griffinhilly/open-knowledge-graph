@@ -1,0 +1,179 @@
+{
+ "title": "Listening and understanding",
+ "intro": "Your child is learning to build a picture of what is said, and to answer from this story even when life usually goes another way. Some things are not said and have to be worked out from clues, and the order of the telling is not always the order things happen.",
+ "errors": {
+  "habit-answer": {
+   "means": "Your child may be answering from everyday life instead of from this story.",
+   "next": "Tell a silly story about your child's own things and ask what was strange in it."
+  },
+  "other-in-story": {
+   "means": "Your child may have kept the words and mixed up what each thing did.",
+   "next": "Act the story out with real things, one sentence at a time."
+  }
+ },
+ "tasks": {
+  "odd-orders": {
+   "title": "Silly orders",
+   "materials": "{need}.",
+   "setup": "Put {need} where your child can reach. Say, \"This is a silly game. Listen to the very end.\" Keep your hands and eyes still.",
+   "say": "Say it once, in your usual voice: \"{say}\" There are {n} things to do. Then wait.",
+   "watch": [
+    {
+     "see": "Does all of it, in that order.",
+     "means": "Your child may be holding the whole message in mind.",
+     "next": "Let your child give you a silly order."
+    },
+    {
+     "see": "Does only the last part.",
+     "means": "Your child may have kept the last thing heard. This is common with long messages.",
+     "next": "Leave out one part, then build up again."
+    },
+    {
+     "see": "Uses the right things and puts one in another place.",
+     "means": "Your child may have kept the things and lost the small words, such as in and on.",
+     "next": "Give one part only. Do it slowly together and say the small word clearly."
+    },
+    {
+     "see": "Starts before you finish.",
+     "means": "Your child may be keen.",
+     "next": "Say, \"Wait for go,\" and say \"go\" at the end."
+    },
+    {
+     "see": "Asks you to say it again.",
+     "means": "This is good listening: your child knows a part is missing.",
+     "next": "Say it again just the same."
+    }
+   ],
+   "safety": "Use nothing small enough to swallow. Any cup should be plastic and empty.",
+   "values": {
+    "a sock, a book and an empty cup": "a sock, a book and an empty plastic cup"
+   }
+  },
+  "not-the-usual-reason": {
+   "title": "Not the usual reason",
+   "materials": "Nothing. If your child has few words, use toys or cups to act it out.",
+   "setup": "Sit close and tell this once, slowly, without leaning on the reason: \"{story}\"",
+   "say": "\"{q}\" Wait about ten seconds. Then, \"How do you know?\" The answer: {a}.",
+   "watch": [
+    {
+     "see": "Gives the reason from the story.",
+     "means": "Your child may be using what this story said.",
+     "next": "Ask what might happen next. Anything that fits the story is good."
+    },
+    {
+     "see": "Gives the usual reason, such as \"{habit}\".",
+     "means": "Your child may be answering from everyday life instead of the story. This is common.",
+     "next": "Say, \"That is often why. Listen for what this story says.\" Then tell it again."
+    },
+    {
+     "see": "Tells another part of the story.",
+     "means": "Your child may remember it and not have joined the two parts.",
+     "next": "Tell only the last two sentences and ask again."
+    },
+    {
+     "see": "Shows it with hands or toys and few words.",
+     "means": "Your child may have understood. Words are a separate skill.",
+     "next": "Say the reason aloud for your child while they show it."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, take one turn yourself first."
+    }
+   ]
+  },
+  "what-happens-first": {
+   "title": "What happens first?",
+   "materials": "A soft toy, called Toy here.",
+   "setup": "Start with an easy one told in order, \"First Toy waves, then Toy sits,\" and do it together. After that, mix easy ones in with the hard one, so that turning it around every time does not work.",
+   "say": "Say once, \"{line}\" Ask your child to make Toy do it. The answer: Toy {order}.",
+   "watch": [
+    {
+     "see": "Makes Toy do it in the right order.",
+     "means": "Your child may be using the words before and after.",
+     "next": "Let your child tell Toy, or you, what to do with before or after."
+    },
+    {
+     "see": "Does it in the order heard: Toy {heard}.",
+     "means": "Your child may take the first thing heard as the first thing done. This is very common.",
+     "next": "Ask which one has to be done already. Then say it again with first and then."
+    },
+    {
+     "see": "Does only one of the two.",
+     "means": "It may be a lot to hold in mind.",
+     "next": "Do the two moves by name first, then say the whole line."
+    },
+    {
+     "see": "Does both at once, or plays on with Toy.",
+     "means": "Your child may have caught the moves and missed the order word.",
+     "next": "Do one easy one told in order, then stop."
+    }
+   ]
+  },
+  "it-did-not-say": {
+   "title": "The story did not say",
+   "materials": "Nothing. It suits a walk or a wait.",
+   "setup": "Say, \"This story leaves something out. See if you can work it out.\" Tell it slowly: \"{story}\"",
+   "say": "\"{q}\" Then, \"Which words told you?\" About right is \"{a}\". The clues are {clues}. Another answer is fine if it fits all the clues.",
+   "watch": [
+    {
+     "see": "Works it out and tells a clue.",
+     "means": "Your child may be joining the clues.",
+     "next": "Let your child give you clues for something you have to work out."
+    },
+    {
+     "see": "Works it out and cannot say how.",
+     "means": "Knowing often comes before explaining.",
+     "next": "Say, \"I heard one clue,\" tell it and ask for another."
+    },
+    {
+     "see": "Says only words from the story.",
+     "means": "Your child heard it well and may not yet go past what was said.",
+     "next": "Say, \"If you saw that, what would you think?\""
+    },
+    {
+     "see": "Gives an answer that does not fit.",
+     "means": "Your child may be using one clue only.",
+     "next": "Say the story again, stopping after each clue to ask whether the answer still fits."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, take one turn yourself first."
+    }
+   ]
+  },
+  "tiny-stories": {
+   "title": "Tiny stories",
+   "about": "Your child hears a very short story and taps the thing it was about."
+  }
+ },
+ "lines": {
+  "soup": "Bear had some soup. His cup was on the floor. He ate the soup with a shell. What did Bear eat his soup with? Tap it.",
+  "soup.why": "In this story Bear used a shell. People often use a spoon.",
+  "rain": "Cow walked home in the rain. She held a big leaf over her head. A snail was sitting on it. What did Cow hold over her head? Tap it.",
+  "rain.why": "In this story it was a leaf. The snail only sat on it.",
+  "pond": "Frog wanted to cross the pond. He sat in a hat, and he paddled with a spoon. What did Frog sit in? Tap it.",
+  "pond.why": "In this story Frog sat in a hat. The spoon was for paddling.",
+  "nap": "Cat was tired. A dog was asleep in her bed. So Cat went to sleep in a drum. Where did Cat sleep? Tap it.",
+  "nap.why": "The dog was in the bed. So Cat slept in the drum.",
+  "egg": "A bird laid an egg in a shoe. The shoe was under a chair. What was the egg in? Tap it.",
+  "egg.why": "In this story the egg was in the shoe. The chair was above it.",
+  "race": "Cow and Snail had a race. Cow lay down for a nap. A bird watched. Snail got there first. Who won the race? Tap it.",
+  "race.why": "Cow took a nap. So Snail got there first.",
+  "lunch": "Bee was hungry. She sat down on a cup. She ate a bit of banana. What did Bee eat? Tap it.",
+  "lunch.why": "In this story Bee ate banana. She only sat on the cup.",
+  "new-house": "Snail wanted a new house. She looked in a shoe. It was too big. She moved into a cup. What did Snail move into? Tap it.",
+  "new-house.why": "In this story Snail moved into a cup. The shoe was too big.",
+  "loud-noise": "Dog wanted to make a loud noise. He put on a hat. He banged on a chair. What did Dog bang on? Tap it.",
+  "loud-noise.why": "In this story Dog banged on a chair. People often bang on a drum.",
+  "snack": "Snail was hungry. She climbed over a shoe. She ate a flower. What did Snail eat? Tap it.",
+  "snack.why": "In this story Snail ate a flower. She only climbed over the shoe.",
+  "bird-nap": "Bird was tired. She took off her hat. She went to sleep in a bed. Where did Bird sleep? Tap it.",
+  "bird-nap.why": "In this story Bird slept in a bed. She took off her hat first.",
+  "who-flew": "Bird sat down to rest. Cow flew up over a tree. Snail watched. Who flew? Tap it.",
+  "who-flew.why": "In this story Cow flew. Bird was resting, and Snail only watched.",
+  "open-box": "Bear wanted to open a box. He put down his banana. He opened the box with a spoon. What did Bear open the box with? Tap it.",
+  "open-box.why": "In this story Bear used a spoon. He put the banana down first."
+ }
+}

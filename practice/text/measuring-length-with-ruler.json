@@ -1,0 +1,115 @@
+{
+ "title": "Measuring with a ruler",
+ "intro": "Your child is learning that a ruler counts spaces, and that counting begins at 0. The number at a mark tells how many spaces lie between it and 0.",
+ "errors": {
+  "reads-only-the-end": {
+   "means": "Your child may be reading one end only.",
+   "next": "Ask, \"Where does it start?\" Count the steps from there."
+  },
+  "counts-the-marks": {
+   "means": "Your child may be counting the marks, with the first mark as one.",
+   "next": "Slide a finger from mark to mark and say \"one step, two steps.\""
+  },
+  "one-off": {
+   "means": "Your child may have lost a step, or typed the wrong key.",
+   "next": "Count again, one hop for each space."
+  }
+ },
+ "tasks": {
+  "from-zero": {
+   "title": "Start at zero",
+   "about": "This checks whether your child can read a length that starts at 0."
+  },
+  "not-from-zero": {
+   "title": "Not at zero",
+   "about": "This checks whether your child can find a length that does not start at 0."
+  },
+  "a-ruler-without-numbers": {
+   "title": "A ruler without numbers",
+   "materials": "A stiff paper strip, a real ruler kept back, and a crayon and a teaspoon to measure.",
+   "setup": "Draw 9 marks on the strip, one inch apart, or 2 centimeters apart if you have no inch ruler. Leave {first}. Write no numbers.",
+   "say": "Say, \"This ruler has lost its numbers. Please put them back.\" Ask, \"Where does 0 go? What does the 1 tell us?\" Then measure the crayon and the teaspoon with it. Check inch marks with the real ruler. Check 2-centimeter marks with paper pieces as long as one space. Answer: 0 goes {zero}. The 1 goes one space farther.",
+   "watch": [
+    {
+     "see": "Writes 0 at the first mark and says that 1 means one space.",
+     "means": "Your child may understand what a ruler counts.",
+     "next": "Ask, \"What if I cut the ruler off at the 3?\""
+    },
+    {
+     "see": "Writes 1 at the first mark.",
+     "means": "Your child is counting the marks, as one counts things. This is very common.",
+     "next": "Put a finger in the first space and ask, \"How many spaces have we passed at this mark?\""
+    },
+    {
+     "see": "Writes the numbers in the spaces.",
+     "means": "That also makes sense. It names the first space, the second space.",
+     "next": "Ask, \"Which number do I read when the crayon ends here?\""
+    },
+    {
+     "see": "Writes 0 at the edge though the first mark is farther in.",
+     "means": "Your child has seen that measuring starts at the end.",
+     "next": "Compare the first space with the others and ask, \"Are they alike?\""
+    }
+   ],
+   "safety": "Use blunt scissors if you cut. Keep the points of pencils away from faces. Small paper pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-front-is-covered": {
+   "title": "The front is covered",
+   "materials": "A ruler with inches, a paper bar cut {n} inches long, and a piece of paper to cover part of the ruler.",
+   "setup": "Cover the ruler up to just before the {s}, so that {s} is the first mark in sight. Your child does not see the bar being cut. Lay it from {s} to {e}. Nobody moves it.",
+   "say": "Say, \"The front of this ruler broke off.\" Ask, \"How long is the bar? How do you know? How could you check without the ruler moving?\" Then take the cover off and measure from 0. Answer: {n} inches.",
+   "watch": [
+    {
+     "see": "Counts the spaces, or takes {s} away from {e}.",
+     "means": "Both ways are right.",
+     "next": "Ask, \"Where would the bar end if it started at 1?\""
+    },
+    {
+     "see": "Says {e}.",
+     "means": "Your child reads only the end. Many children in fourth grade do this too.",
+     "next": "Ask, \"Would it be that long if it started at 0?\" Lay a finger at the start."
+    },
+    {
+     "see": "Says one more than {n}.",
+     "means": "Your child may be counting the marks.",
+     "next": "Hop along the spaces with a finger and count the hops."
+    },
+    {
+     "see": "Says it cannot be done.",
+     "means": "That is a fair thought, since the usual rule is to start at 0.",
+     "next": "Ask, \"How many inches are there from here to here?\""
+    }
+   ],
+   "safety": "Do not use a broken or sharp-edged ruler. Only cover a whole one."
+  },
+  "too-much-or-too-little": {
+   "title": "Too big or too small?",
+   "materials": "A pencil and a ruler with inches.",
+   "setup": "Measure the pencil and say a number, in this way: {slip}.",
+   "say": "Ask, \"Is my number right, too big or too small? How can you tell?\" Your child then measures it the right way and compares. Answer: {eff}.",
+   "watch": [
+    {
+     "see": "Says which way it is off before measuring again, or that it is right when only the point came first.",
+     "means": "Your child may understand what the numbers count.",
+     "next": "Ask, \"Could you mend my number without moving the pencil?\""
+    },
+    {
+     "see": "Says it is wrong, but not which way.",
+     "means": "Your child sees the slip.",
+     "next": "Ask, \"Did I count a bit where there was no pencil, or did I leave a bit out?\""
+    },
+    {
+     "see": "Says all is well when it is not.",
+     "means": "Your child may be looking at the number only.",
+     "next": "Lay a finger on the 0 and ask, \"Is the pencil there?\""
+    },
+    {
+     "see": "Finds a fault where there is none.",
+     "means": "Your child expects a trick. In one version nothing is wrong.",
+     "next": "Say, \"Show me with the ruler.\""
+    }
+   ],
+   "safety": "Keep the points of pencils away from faces."
+  }
+ }
+}

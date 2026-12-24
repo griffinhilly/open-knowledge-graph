@@ -1,0 +1,150 @@
+{
+ "title": "Pictures tell stories too",
+ "intro": "Your child is learning that a picture can show something the words leave out or even get wrong. Pictures carry a story from page to page, and some of it happens between two pictures. How big, how near and what color the artist draws things changes how it feels.",
+ "errors": {},
+ "tasks": {
+  "where-is-it-now": {
+   "title": "Where is it now?",
+   "materials": "A picture book: library, borrowed or homemade.",
+   "setup": "Before you start, look through and choose something to follow, such as {thing}. It should show on at least three pages.",
+   "say": "Show it once on the first page. Then ask at each page, \"Where is it now?\" (Say he or she for a person.) Then ask, \"What is happening to it?\" On a page where it does not show, say so before your child hunts for long, and ask, \"Where might it be?\"",
+   "watch": [
+    {
+     "see": "Finds it and tells what happens to it.",
+     "means": "Your child may be reading a story that is only in the pictures.",
+     "next": "Tell the whole book again as the story of that one thing."
+    },
+    {
+     "see": "Finds it and says nothing more.",
+     "means": "Finding comes first.",
+     "next": "Say one thing that is different from the page before, and go on."
+    },
+    {
+     "see": "Cannot find it.",
+     "means": "It may be small, or the page may be full.",
+     "next": "Cover half the page, or choose something bigger."
+    },
+    {
+     "see": "Finds something better to follow.",
+     "means": "Your child's own eyes are at work.",
+     "next": "Follow that one."
+    }
+   ]
+  },
+  "the-words-got-it-wrong": {
+   "title": "The words missed it",
+   "materials": "Paper and a crayon or dark pencil.",
+   "setup": "Draw this large, on half a sheet: {draw}. Keep it face down. A plain, wobbly drawing is fine. Tell your child what the shapes are if they ask.",
+   "say": "Say the words, \"{words}\" Turn the picture over. Ask, \"What does the picture tell us?\" The answer: {tells}. Then ask, \"Do the words know that?\" Swap: your child draws a secret for your next words.",
+   "watch": [
+    {
+     "see": "Finds what does not match.",
+     "means": "Your child may see that pictures can tell on their own.",
+     "next": "Ask, \"Why might the words not say it?\""
+    },
+    {
+     "see": "Tells what is in the picture and sees no clash.",
+     "means": "Your child reads the picture well.",
+     "next": "Say the words again, slowly, with a finger on the clue."
+    },
+    {
+     "see": "Says you drew it wrong.",
+     "means": "Your child noticed the clash.",
+     "next": "Say, \"Maybe the picture knows a secret. What could it be?\""
+    },
+    {
+     "see": "Cannot tell what the drawing is.",
+     "means": "The drawing may be unclear, and the idea may be fine.",
+     "next": "Name each part, then ask again."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "between-two-pages": {
+   "title": "Between two pictures",
+   "materials": "A picture book, or two photos of the same day.",
+   "setup": "Choose two pictures that follow each other. From one to the other this should have changed: {look}. Look at the first, then the second, then the first again.",
+   "say": "Ask, \"What is different now?\" Then ask, \"What could have happened in between?\" Anything that fits both pictures is right.",
+   "watch": [
+    {
+     "see": "Tells something that links the two.",
+     "means": "Your child may see that the story goes on between pictures.",
+     "next": "Draw that missing picture together."
+    },
+    {
+     "see": "Tells the difference but not what happened.",
+     "means": "Seeing it is the first half.",
+     "next": "Ask, \"How did it get like that?\""
+    },
+    {
+     "see": "Tells each picture by itself.",
+     "means": "Your child may take them as two separate pictures.",
+     "next": "Put a finger on the same person in both and say, \"Here, and then here.\""
+    },
+    {
+     "see": "Remembers it from the words.",
+     "means": "Your child knows the story, and that is true too.",
+     "next": "Try two pages from a book you have not read yet."
+    }
+   ]
+  },
+  "two-ways-to-draw-it": {
+   "title": "Two ways to draw it",
+   "materials": "Two sheets of paper, and crayons in light and dark colors.",
+   "setup": "Draw two pictures, one on each sheet. First: {one}. Second: {two}. The words for both are \"{words}\"",
+   "say": "Put them side by side and say the words. Ask, \"What is different to look at?\" The difference: {differs}. Then ask, \"What kind of story could this one be in? And that one?\" Any story is fine if your child can point to something in the drawing.",
+   "watch": [
+    {
+     "see": "Gives the two different stories and points to why.",
+     "means": "Your child may see that how it is drawn matters.",
+     "next": "Ask, \"How would you draw it?\""
+    },
+    {
+     "see": "Tells what is different but no story.",
+     "means": "Your child sees the choice. The feeling of it can come later.",
+     "next": "Say your own story for one, and let your child do the other."
+    },
+    {
+     "see": "Says they are the same.",
+     "means": "Your child may be looking at what it is and not yet at how it is drawn.",
+     "next": "Put a finger on the part that differs: {differs}."
+    },
+    {
+     "see": "Likes one better.",
+     "means": "That is a good reason to look longer.",
+     "next": "Ask, \"Which bit do you like?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "no-words-at-all": {
+   "title": "A story with no words",
+   "materials": "A sheet of paper folded once for each of you, and crayons.",
+   "setup": "Open your sheet so that there are two halves. Your child does the same.",
+   "say": "Say, \"We make a story with two pictures. No words.\" Then say, \"In the story, {what}.\" Each of you draws. Swap. Each tells what they see in the other one's drawing. Then the maker tells it.",
+   "watch": [
+    {
+     "see": "Draws something that changes from the first half to the second.",
+     "means": "The pictures carry the story.",
+     "next": "Add a third picture."
+    },
+    {
+     "see": "Draws one thing in both halves, or uses one half.",
+     "means": "That is a picture too.",
+     "next": "Ask, \"And later, what does it look like?\""
+    },
+    {
+     "see": "Says you read it wrong.",
+     "means": "Your child knows what they meant.",
+     "next": "Say, \"Tell me. What could we add so I see it?\""
+    },
+    {
+     "see": "Scribbles, then tells a long story.",
+     "means": "The story is there.",
+     "next": "Listen. Write nothing on it unless your child asks."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

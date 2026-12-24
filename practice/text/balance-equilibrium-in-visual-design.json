@@ -1,0 +1,117 @@
+{
+ "title": "Balance in a picture",
+ "intro": "Your child is learning that things in a picture seem to weigh something, and how one side can make up for the other. No scale can weigh a picture, so you ask people.",
+ "errors": {
+  "takes-unlike-for-a-mirror": {
+   "means": "Your child may be looking for two sides, not for two halves that match.",
+   "next": "Ask, \"If you folded it, would the parts land on each other?\""
+  },
+  "overlooks-the-middle": {
+   "means": "Your child may see the mirror halves first.",
+   "next": "Put a finger on the middle and ask, \"What happens when you go around it?\""
+  },
+  "misses-the-mirror": {
+   "means": "Your child may be going too fast.",
+   "next": "Say, \"Fold it in your mind. Which part lands on which?\""
+  }
+ },
+ "tasks": {
+  "which-kind-of-balance": {
+   "title": "Which kind of balance?",
+   "about": "Your child sorts things into mirror halves, parts around a middle, or two unlike sides."
+  },
+  "a-seesaw-for-coins": {
+   "title": "A seesaw for coins",
+   "materials": "You need a stiff 12-inch ruler, a pencil with flat sides, five pennies, all from 1983 or later (older ones can be heavier), paper and a dark marker.",
+   "setup": "Lay the ruler across the pencil so that it nearly balances and mark that place. Tape the pencil down.",
+   "say": "Put {l}. Ask, \"Where must {r} go on the other side? Bet first.\" Try it. The answer is {ans}. It wobbles, so nearly level is good enough. Then draw it as a picture with a big gray circle near the middle. Ask, \"Where would you put a small black one? Is a picture like a seesaw? What is the same, and what is different?\"",
+   "watch": [
+    {
+     "see": "Says that far out counts for more.",
+     "means": "Your child has found the rule.",
+     "next": "Ask, \"Where on a seesaw would you sit against a grown-up?\""
+    },
+    {
+     "see": "Puts it at the same distance.",
+     "means": "Your child may go by the number of places and not by weight.",
+     "next": "Let it tip, then move the lighter side outward."
+    },
+    {
+     "see": "The ruler slides off.",
+     "means": "It needs a steadier base.",
+     "next": "Tape the pencil down and move the coins slowly."
+    },
+    {
+     "see": "Says that a picture has no weight.",
+     "means": "That is right. It only seems so.",
+     "next": "Ask three people which side of the drawing looks heavier."
+    }
+   ],
+   "safety": "Coins: choking risk for a child under 3 or one who mouths things. Wash hands after. Pencils and pens: point down when walking about."
+  },
+  "which-way-does-it-tip": {
+   "title": "Which way does it tip?",
+   "materials": "You need one sheet as the frame, and big and small shapes cut from black, gray and colored paper.",
+   "setup": "Lay on the sheet {start}.",
+   "say": "Ask, \"If this were a tray on one finger, which way would it tip?\" Ask two other people, one at a time. Say, \"Make it level by this rule: {rule}.\" Ask the two again. Then say, \"Find a second way, by any rule. Which way do you like better? Why?\"",
+   "watch": [
+    {
+     "see": "Finds two different ways.",
+     "means": "Your child knows more than one way to add weight.",
+     "next": "Ask, \"Could you do it with an empty place?\""
+    },
+    {
+     "see": "Makes the other side the same.",
+     "means": "A mirror always works.",
+     "next": "Say, \"Now do it without using the same shape twice.\""
+    },
+    {
+     "see": "People do not agree.",
+     "means": "People differ, and that is a finding.",
+     "next": "Ask each, \"What pulls you to that side?\""
+    },
+    {
+     "see": "Fills the whole sheet.",
+     "means": "With more things on each side it may still be lopsided.",
+     "next": "Take things away until only three are left."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "tip-it-on-purpose": {
+   "title": "Tip it on purpose",
+   "materials": "You need paper, and crayons or paper scraps.",
+   "setup": "Show no example first.",
+   "say": "Say, \"Make {scene}, and let the picture itself feel as if it could tip. Then make it once more, quite calm.\" Show both to somebody and ask only, \"What is going on?\" Ask your child, \"What did you move to make it tip? When would you not want a level picture?\"",
+   "watch": [
+    {
+     "see": "Moves weight, not only the thing in it.",
+     "means": "Your child uses balance as a tool.",
+     "next": "Ask, \"What is the smallest change that makes it level again?\""
+    },
+    {
+     "see": "Only draws a tilted boat.",
+     "means": "Your child tells it with the thing itself.",
+     "next": "Ask, \"And where is the empty part of your sheet?\""
+    },
+    {
+     "see": "Says that tipping is wrong.",
+     "means": "Your child has heard a rule.",
+     "next": "Say, \"Here it is the plan.\""
+    },
+    {
+     "see": "The viewer sees nothing special.",
+     "means": "The difference is small.",
+     "next": "Push it further, twice as far to the side."
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Crayon bits and marker caps: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "kind": "Which kind of balance fits best? Tap one. Then tap the check mark.",
+  "kind.mirror": "One half is the mirror picture of the other.",
+  "kind.around": "The parts go around a middle point. Many such things have mirror halves too, but the middle rules them.",
+  "kind.unlike": "The two sides are not alike. One makes up for the other, as on a seesaw."
+ }
+}

@@ -17,14 +17,27 @@ status: validated
 # Exclamatory Sentences and Exclamations
 
 ## Core Idea
-Exclamatory sentences express strong emotion and end with an exclamation mark. They can express excitement ("What a beautiful day!"), surprise ("You won!"), or anger ("That's unacceptable!"). Exclamatory sentences are similar to declarative or interrogative sentences in structure but convey heightened emotion through tone and punctuation.
+The name exclamatory sentence is used for two things. One is a sentence built with what or how: "What a tall tree that is!" or "How brave you are!" The other is a statement said with strong feeling: "You won!" or "That is not fair!" In the first kind, the subject comes before the verb, as in "how tall that tree is." In most questions, a verb comes before the subject: "how tall is that tree?" Many school books call both kinds exclamatory, and some keep the word for the first kind only. An exclamation mark can also follow a command such as "Stop!", which is still a command.
 
 ## How It's Best Learned
-Understand that exclamatory sentences often start with "What" or "How" to emphasize elements ("How angry I am!" or "What a mess!"). Read them aloud to hear the emotional emphasis that the exclamation mark represents.
+Try these steps:
+
+1. Say the same words twice, first as plain news and then with joy or alarm: "You came back." Write the end mark that fits each. Do not shout close to an ear.
+2. Change a plain sentence. "The soup is very hot" can become "How hot the soup is!" or "What hot soup this is!"
+3. Put a question beside it: "How hot is the soup?" What moved?
+4. Look at orders that take the same mark, such as "Hold on tight!"
+5. Take a page of your writing. Keep the mark only where the moment is big.
+6. Try to show the feeling in words instead. What did the face or the hands do?
+
+If you are stuck, ask if the speaker wants an answer. If so, it is a question.
+
+If you cannot choose between a period and an exclamation mark, both can be right. It depends on the voice you want.
 
 ## Common Misconceptions
-- Overusing exclamation marks in formal writing (they should be used sparingly for genuine emphasis).
-- Thinking exclamatory sentences must start with "What" or "How" ("I can't believe it!" is also exclamatory).
+- You think every sentence with what or how is a question. "What a noise they make!" asks nothing.
+- You think the mark decides the kind. "Stop that bus!" is a command, and "We missed the bus!" is a statement with feeling.
+- You think it must begin with what or how. Many books also count "I cannot believe it!" Some do not, so go by your own book.
+- You think more marks mean more feeling. If every sentence shouts, none stands out, and most reports use none.
 
 ## Questions
 
@@ -34,10 +47,10 @@ Understand that exclamatory sentences often start with "What" or "How" to emphas
   options:
     - "Exclamation marks are not recognized punctuation in formal writing"
     - "Exclamatory sentences can only appear in dialogue, never in essays"
-    - "In formal writing, emphasis should come from word choice and argument; exclamation marks signal unserious emotional intensity and undermine the writer's authority"
+    - "An essay should convince with facts and words; many marks sound like shouting"
     - "Each paragraph can contain only one type of sentence, so exclamation marks cannot be mixed with statements"
   answer: 2
-  explanation: "Exclamatory sentences are appropriate when expressing genuine, unambiguous strong emotion — surprise, alarm, celebration. In formal or academic writing, that register is almost always inappropriate. The intensity of an argument should be conveyed through precise language and well-reasoned evidence, not punctuation. Overusing exclamation marks in professional contexts reads as unserious and weakens, rather than strengthens, the writer's credibility."
+  explanation: "An essay persuades with facts and reasons. A mark after every paragraph sounds like shouting, and the reader may trust the essay less. In a story, a message or a warning, the mark can fit."
 
 - question: "Which of the following is an exclamatory sentence?"
   type: multiple-choice
@@ -47,12 +60,12 @@ Understand that exclamatory sentences often start with "What" or "How" to emphas
     - "I cannot believe we won the championship!"
     - "The game starts at three o'clock."
   answer: 2
-  explanation: "An exclamatory sentence expresses strong emotion and ends with an exclamation mark. 'I cannot believe we won the championship!' conveys astonishment and excitement — it is exclamatory. Option A is imperative (a command), option B is interrogative (a question), and option D is declarative (a statement of fact). Notice that the exclamatory sentence here does not begin with 'What' or 'How' — any sentence can be exclamatory if it expresses strong emotion."
+  explanation: "An exclamatory sentence expresses strong emotion and ends with an exclamation mark. 'I cannot believe we won the championship!' conveys astonishment and excitement — it is exclamatory. Option A is imperative (a command), option B is interrogative (a question), and option D is declarative (a statement of fact). Notice that the exclamatory sentence here does not begin with 'What' or 'How' — any statement can be exclamatory if it expresses strong emotion."
 
 - question: "An exclamatory sentence should begin with 'What' or 'How' to be grammatically correct."
   type: true-false
   answer: false
-  explanation: "While 'What' and 'How' are common ways to form exclamatory sentences ('What a goal!' or 'How incredible!'), they are not required. Any sentence can be exclamatory if its purpose is to express strong emotion and it ends with an exclamation mark. 'I passed!' and 'You won!' are exclamatory sentences that share their grammatical structure with ordinary declarative sentences. The defining feature of an exclamatory sentence is its purpose, not its opening word."
+  explanation: "While 'What' and 'How' are common ways to form exclamatory sentences ('What a goal!' or 'How incredible!'), they are not required. Any statement can be exclamatory if its purpose is to express strong emotion and it ends with an exclamation mark. 'I passed!' and 'You won!' are exclamatory sentences that share their grammatical structure with ordinary declarative sentences. This page uses the wide meaning: a sentence that shows strong feeling. Some grammar books use the name only for the what and how kind."
 
 - question: "The same words can function as either a declarative sentence or an exclamatory sentence depending on the writer's intent and punctuation."
   type: true-false
@@ -67,10 +80,10 @@ Understand that exclamatory sentences often start with "What" or "How" to emphas
 
 ## Explainer
 
-You already know from sentence types that sentences come in different forms — statements, questions, commands, and expressions of strong emotion. The **exclamatory sentence** is the emotional one. Its defining feature isn't its structure; it's its purpose: to convey heightened feeling. The exclamation mark at the end is the written signal that the speaker's emotional temperature is elevated — excitement, surprise, delight, anger, or disbelief.
+You already know that there are kinds of sentence: statements, questions, commands and exclamations. The **exclamatory sentence** shows feeling. In the wide meaning used here, it is known by its purpose: it shows strong feeling. One kind also has its own shape, with what or how at the start. The mark at the end shows that the speaker feels something strongly, such as surprise, delight or anger.
 
-The most recognizable exclamatory form uses **"What" or "How" as an intensifier**. "What a goal!" or "How incredible!" These work by pulling the emphasized element to the front of the sentence, similar to the way a question pulls the question word forward. "What a beautiful sunset we saw" is structurally derived from "We saw a beautiful sunset" — the "what" construction lifts the highlighted quality to the front and amplifies it. "How" does the same with adjectives: "How strange!" comes from "That is strange," with the adjective promoted and intensified.
+The easiest kind to spot starts with **"What" or "How"**, as in "What a goal!" or "How incredible!" What or how and its words come first: "What a beautiful sunset we saw!" A question can start the same way, but then a word such as "is" or "did" usually comes before the subject: "What sunset did you see?" In the exclamation, the subject comes first: "we saw." You can build it from "We saw a beautiful sunset" by moving the part you feel strongly about to the front. "How" works the same way: "How strange!" comes from "That is strange."
 
-But exclamatory sentences don't have to use "What" or "How." Any sentence delivered with exclamatory force and ending in an exclamation mark qualifies. "I passed!" is exclamatory — it shares its grammatical structure with the declarative "I passed." but the exclamation mark signals the emotional register. "You won!" is both a statement of fact and an expression of astonishment. The exclamation mark converts the mood of an otherwise ordinary sentence. This is why context and tone are central: the structure alone doesn't make a sentence exclamatory — the intent to express strong emotion does.
+But exclamatory sentences don't have to use "What" or "How." Any statement said with strong feeling can be one. "I passed!" is built just like "I passed." The mark shows the feeling. "You won!" states a fact and shows surprise. The exclamation mark tells the reader how to say a sentence. It does not change what the sentence does: "Hold on tight!" is still a command.
 
-The main skill here is knowing **when to use exclamatory sentences and when to restrain yourself**. In casual writing, exclamation marks communicate warmth and energy. In formal or academic writing, they are almost always inappropriate — the intensity should come from word choice and argument, not punctuation. Overusing exclamation marks in professional contexts reads as unserious. A good rule: in formal writing, if you feel the urge to add an exclamation mark, ask whether the sentence genuinely expresses the kind of strong, unambiguous emotion (shock, celebration, alarm) that the form is designed for. If not, a period serves better.
+The main skill is knowing **when to use an exclamation mark and when to hold back**. In a message to a friend, it sounds warm and lively. In school essays and other formal writing, it almost never fits. There, your words and reasons should make the point. Before you add one, ask if this is a big moment, such as a shock, a celebration or an alarm. If not, use a period.

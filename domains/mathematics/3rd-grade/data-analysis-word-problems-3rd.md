@@ -22,12 +22,24 @@ status: validated
 Word problems involving graphs or data require students to extract relevant information, use the graph or table to find values, and perform calculations to answer questions.
 
 ## How It's Best Learned
-Give the learner one scaled bar graph, such as favorite sports with a scale of 2, and several different questions about it: "How many more chose soccer than tennis?" and "How many chose soccer and baseball in all?" For each question, they circle only the bars it needs, write those values down, then choose and carry out the operation.
+1. Use this table of votes: soccer 18, tennis 7, chess 12, swimming 9.
+2. Read the question first: How many more chose soccer than tennis?
+3. Underline the names in the question. Write down only their numbers, 18 and 7.
+4. Tell yourself what happens. Two groups are compared. How many would tennis need to catch up? 18 − 7 = 11.
+5. Try two steps: How many more chose soccer or tennis than chess or swimming? 18 + 7 = 25, then 12 + 9 = 21, then 25 − 21 = 4.
+6. Do not go by one word. With 9 apples, "4 more plums" means 9 + 4. "How many more plums than apples" means take away. With 7 kites and 21 balls, 21 is 3 times 7, but 14 more than 7.
+7. With a bar graph, find out first what one line at the side is worth.
+8. Check that the answer fits. Soccer is only 18, so it cannot have 25 more than tennis.
+9. Turn it around. The answer is 28. What could the question be? One is how many did not choose soccer.
+
+If you are stuck, act the question out with small numbers, such as 5 and 2.
 
 ## Common Misconceptions
-- The word "more" in a question means you should add. ("How many more" compares two amounts, so it usually calls for subtraction.)
-- Every number on the graph has to be used to answer the question. (Most questions need only a few of the values, and the question tells you which ones.)
-- A bar that stops between two labeled lines can be read as the lower label. (On a scale marked by twos, a bar halfway between 10 and 12 shows 11.)
+- You add because the question says more. Ask what happens in the story. Comparing two groups means finding the gap between them.
+- You learn one word for each sum. 4 more than 9 is 13, but how many more 9 is than 4 is 5. The word is the same and the sums differ.
+- You use every number in sight. The question names the rows it needs, so cross out the others.
+- You stop after the first step. Read the question again before you write the answer.
+- You read a bar that ends between two lines as the lower one. When a line is worth 2, halfway between 10 and 12 is 11.
 
 ## Questions
 
@@ -46,25 +58,25 @@ Give the learner one scaled bar graph, such as favorite sports with a scale of 2
   type: multiple-choice
   options:
     - "Add 18 + 7 = 25 because the question asks about both sports"
-    - "Subtract 18 − 7 = 11 because 'how many more' signals subtraction"
+    - "Subtract 18 − 7 = 11 to find the gap between the two"
     - "Multiply 18 × 7 = 126 to find the combined total"
     - "Divide 18 ÷ 7 to find the ratio"
   answer: 1
-  explanation: "'How many more?' compares two values, which signals subtraction. You subtract the smaller from the larger: 18 − 7 = 11 more students prefer soccer. The graph provided the data; the word problem told you what to do with it. Recognizing key phrases like 'how many more' (subtract), 'how many in all' (add), and 'combined' (add) is essential to choosing the correct operation."
+  explanation: "The question compares two groups. How far is 7 from 18? 18 − 7 = 11. The graph gives the numbers, and the story tells what to do with them. One word is not enough: 4 more than 7 is an addition."
 
-- question: "You should read the entire graph carefully before reading the question in a data word problem."
+- question: "To answer a question about a graph, you have to use every number that the graph shows."
   type: true-false
   answer: false
-  explanation: "Reading the question first is the recommended approach because the question tells you which parts of the graph are relevant. If you read the graph first, you may record all values when you only need two, or you may not know what to look for. The question focuses your attention. This 'question first' habit prevents confusion and saves time, especially with complex graphs."
+  explanation: "The question names the groups it is about, and the other numbers are left alone. How many more chose soccer than tennis needs two numbers, however many bars there are."
 
 - question: "A bar graph can tell you which mathematical operation to perform to answer a question about the data."
   type: true-false
   answer: false
-  explanation: "A graph stores data — it shows values but does not tell you what to do with them. The word problem provides the question, and the question contains the signal for the operation ('how many more' → subtraction, 'combined total' → addition). The graph and the question work together: the graph supplies the numbers, the question supplies the operation. Neither alone is sufficient."
+  explanation: "A graph stores data — it shows values but does not tell you what to do with them. The question tells what happens with the numbers: two groups are compared, or put together. The graph and the question work together: the graph supplies the numbers, the question supplies the operation. Neither alone is sufficient."
 
 - question: "Why is it important to read the question before reading the graph in a data word problem? What does each one contribute?"
   type: short-answer
-  answer: "The question tells you what you are looking for and which data values you need. The graph provides the actual numbers. Reading the question first focuses your attention on the relevant bars or table entries, so you don't waste time recording information you don't need. Then you read the graph to find just those values, and finally you perform the operation the question signals ('how many more' → subtract; 'in all' → add)."
+  answer: "The question tells you what you are looking for and which data values you need. The graph provides the actual numbers. Reading the question first focuses your attention on the relevant bars or table entries, so you don't waste time recording information you don't need. Then you read the graph to find just those values, and finally you do what the question asks: compare, put together, or both."
   explanation: "Data word problems require two separate skills: reading the data source accurately and applying the correct operation. The common error is performing the wrong operation (adding when subtraction is needed) or using the wrong data values. The 'question first' strategy is the habit that keeps both steps on track."
 ```
 
@@ -74,6 +86,6 @@ You already know how to read a scaled bar graph — finding the value a bar repr
 
 The first move in any data word problem is to read the question before reading the graph. The question tells you what you are looking for, which determines which parts of the graph you actually need. If the question asks "how many more students prefer soccer than basketball?", you only need two bars. If it asks "what is the total for all sports combined?", you need every bar. Reading the question first prevents you from getting lost in data you don't need.
 
-Next, extract only the values the question requires. Write them down separately — don't try to hold them in your head while also doing arithmetic. If a bar reaches the line between 10 and 20 on a scale marked by tens, use what you know about the scale: if each interval represents 10, the halfway point is 15. Precise reading depends on understanding the scale, just as you practiced with scaled bar graphs.
+Next, extract only the values the question requires. Write them down separately — don't try to hold them in your head while also doing arithmetic. If a bar ends halfway between 10 and 20 on a scale marked by tens, use what you know about the scale: each step is worth 10, so halfway is 15. Precise reading depends on understanding the scale, just as you practiced with scaled bar graphs.
 
-Finally, perform the calculation. This is where your multi-step word problem skills take over. "How many more?" signals subtraction. "How many in all?" or "combined?" signals addition. Some questions require two steps: find each value from the graph, then compare them. The graph does not do the math for you — it only stores the data. Your job is to read accurately, choose the right operation, and carry out the calculation. Checking whether your answer makes sense in context (is 3 students more plausible than 300 in a class survey?) is the final habit of a careful data reader.
+Finally, perform the calculation. This is where your multi-step word problem skills take over. Ask what the question does with the numbers. "How many more soccer than tennis?" compares two groups, so take away. "How many in all?" puts groups together, so add. Be careful with the word more: 4 more than 9 is an addition. Some questions need two steps: put two groups together, then compare the result with a third.  The graph does not do the math for you — it only stores the data. Your job is to read accurately, choose the right operation, and carry out the calculation. Checking whether your answer makes sense in context (is 3 students more plausible than 300 in a class survey?) is the final habit of a careful data reader.

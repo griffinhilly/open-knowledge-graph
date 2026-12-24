@@ -1,0 +1,137 @@
+{
+ "title": "Equal fractions",
+ "intro": "Your child is learning that two fractions can name the same amount, such as 2/3 and 8/12. Multiplying the top number (numerator) and the bottom number (denominator) by the same number keeps the amount.",
+ "errors": {
+  "adds-to-both": {
+   "means": "Your child may be adding the same number to top and bottom.",
+   "next": "Draw both and ask, \"Do they reach equally far?\""
+  },
+  "keeps-the-top": {
+   "means": "Your child may be changing one number only.",
+   "next": "Ask, \"Every part was cut. Were the colored ones cut too?\""
+  },
+  "gives-the-step": {
+   "means": "Your child took the first step of two, and typed the number to multiply by.",
+   "next": "Say, \"Now use that number on the top as well.\""
+  },
+  "misses-equal-ones": {
+   "means": "Your child may be going by the look of the numbers.",
+   "next": "Shrink both as far as they go, then compare."
+  },
+  "looks-for-one-step-only": {
+   "means": "Your child may be looking only for a whole number that takes one fraction to the other. In one study most children had trouble with such pairs.",
+   "next": "Shrink both as far as they go."
+  },
+  "changes-one-number-only": {
+   "means": "Your child may be checking one of the two numbers.",
+   "next": "Check the top and the bottom."
+  }
+ },
+ "tasks": {
+  "the-missing-number": {
+   "title": "The missing number",
+   "about": "This checks whether your child can find the missing number in two equal fractions."
+  },
+  "same-amount-or-not": {
+   "title": "Same amount or not",
+   "about": "This checks whether your child can tell whether two fractions are the same amount."
+  },
+  "cut-every-part-again": {
+   "title": "Cut every part again",
+   "materials": "A paper strip 24 cm long, a ruler, and two pencils of different colors.",
+   "setup": "Draw a line every {step} cm, so that the strip has {d} equal parts. Color {n} of them.",
+   "say": "Say, \"This is {n}/{d}. Now cut every part into {k} equal parts with thin lines, also the parts with no color.\" Before drawing, ask, \"How many parts will there be in all? How many colored?\" Draw and count. Ask, \"Did the colored piece get longer? So what has changed, and what has not?\" Answer: {N}/{D}, the same length as before.",
+   "watch": [
+    {
+     "see": "Says both numbers grow {k} times and the amount stays.",
+     "means": "Your child may see why the rule works.",
+     "next": "Ask, \"Which fraction do you get if every part is cut into 10 equal pieces?\""
+    },
+    {
+     "see": "Cuts only the colored parts.",
+     "means": "This is very common. Then the parts are no longer equal.",
+     "next": "Ask, \"Are all the parts the same size now?\""
+    },
+    {
+     "see": "Thinks {N}/{D} is more, because its numbers are larger.",
+     "means": "Your child may be reading two whole numbers and not one amount.",
+     "next": "Lay a finger at the end of the colored piece and ask, \"Did it move?\""
+    },
+    {
+     "see": "Goes straight to the answer with a rule.",
+     "means": "That is right, but the reason is still open.",
+     "next": "Ask, \"Where can you see the times {k} on the strip?\""
+    }
+   ]
+  },
+  "fractions-of-an-hour": {
+   "title": "Fractions of an hour",
+   "materials": "A clock with hands, or a drawn clock face with 12 numbers. Paper and pencil.",
+   "setup": "Agree that once around the clock is one whole hour.",
+   "say": "Say, \"A cake needs {f} of an hour. How many minutes is that?\" Ask, \"The numbers cut the clock into 12 equal parts. How many twelfths are {f}?\" Then ask how many sixtieths. Answer: {tw} and {six}, so {m} minutes.",
+   "watch": [
+    {
+     "see": "Cuts the clock into the parts the bottom number names, then counts the small ones.",
+     "means": "Your child may be using equal fractions, and not only writing them.",
+     "next": "Ask, \"Which other fractions of an hour are whole minutes?\""
+    },
+    {
+     "see": "Knows the minutes, not the twelfths.",
+     "means": "Your child is halfway there.",
+     "next": "Count the five-minute steps up to {m}."
+    },
+    {
+     "see": "Adds the same number to top and bottom.",
+     "means": "Your child may be looking for a pattern in the numbers alone.",
+     "next": "Show the fraction on the clock face and count."
+    },
+    {
+     "see": "Writes another equal fraction.",
+     "means": "That is right as well.",
+     "next": "Ask, \"How do you know that it is equal?\""
+    }
+   ]
+  },
+  "is-that-so": {
+   "title": "Is that so?",
+   "materials": "Paper and pencil, and two strips of the same length.",
+   "setup": "Read it out as if you had heard it somewhere, with no hint in your face.",
+   "say": "Say, \"Somebody told me: {says}. Is that so? How could you show it?\" Answer: {ans}. Then your child makes one up for you, true or false.",
+   "watch": [
+    {
+     "see": "Draws it, or works both down to the smallest numbers.",
+     "means": "Your child may have a way to check.",
+     "next": "Ask, \"Which way is quicker here?\""
+    },
+    {
+     "see": "Answers yes or no without a reason.",
+     "means": "It could be luck, with only two answers.",
+     "next": "Ask, \"How would you show that to somebody who doesn't believe you?\""
+    },
+    {
+     "see": "Compares the numbers one by one.",
+     "means": "Your child may see two whole numbers and not one amount.",
+     "next": "Draw both on strips of the same length."
+    },
+    {
+     "see": "Has a right reason of another kind, such as money or time.",
+     "means": "That is good.",
+     "next": "Use it on one more."
+    }
+   ],
+   "values": {
+    "no: 3/4 lacks one fourth, 4/5 lacks only one fifth, so 4/5 is a little more": "No. 3/4 lacks one fourth, 4/5 lacks only one fifth, so 4/5 is a little more",
+    "yes: both are 2/3": "Yes. Both are 2/3",
+    "no: half as many parts, each twice as large": "No. Half as many parts, each twice as large",
+    "yes: both are 1 whole; for a fraction other than 1 the trick fails, try 1/2 and 2/3": "Yes. Both are 1 whole; for a fraction other than 1 the trick fails, try 1/2 and 2/3",
+    "no: more parts, but smaller ones; ten twentieths are one half": "No. More parts, but smaller ones; ten twentieths are one half"
+   }
+  }
+ },
+ "lines": {
+  "same": "Are the two fractions the same amount? Tap one. Then tap the check mark.",
+  "same.yes": "Top and bottom shrink to the same smallest fraction. So the amount is the same.",
+  "same.no": "They don't shrink to the same smallest fraction, so the amounts differ.",
+  "same.add": "The same number was added to top and bottom. Here that changes the amount. They don't shrink to the same smallest fraction."
+ }
+}

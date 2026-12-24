@@ -1,0 +1,369 @@
+{
+ "topic": "numeral-recognition-0-10",
+ "understand": {
+  "sign": "a number sign is a code people agreed on; it does not show the amount",
+  "parts": "each sign has parts that make it that number: a loop, a flat top, a straight line",
+  "not-size": "a big 2 still means two; how big it is written changes nothing",
+  "two-signs": "10 is written with two signs, 1 and 0, side by side"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names a number from the part that shows, and says what else it could be"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells numbers from letters"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "goes by what a number means, not by how big it is written"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "changes one number into another by adding to it"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "says what has to stay for a number to be readable"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "number-or-letter",
+   "can": "kind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "nums": "8, 5, 3",
+      "lets": "B, T, M",
+      "twin": "8 and B"
+     },
+     {
+      "nums": "2, 7, 9",
+      "lets": "Z, H, R",
+      "twin": "2 and Z"
+     },
+     {
+      "nums": "5, 1, 6",
+      "lets": "S, K, W",
+      "twin": "5 and S"
+     },
+     {
+      "nums": "4, 6, 3",
+      "lets": "A, G, N",
+      "twin": "6 and G"
+     }
+    ]
+   },
+   "materials": "6 cards: numbers {nums}; letters {lets} | big, dark, a line under each to show which way up | if there is a 1, give it a small flag at the top, since a plain line can also be the letter I or l",
+   "setup": "cards mixed in front of child, right way up",
+   "ask": "say: some of these are numbers, some are letters | ask child to put the numbers together | then ask: how did you know? what is each number called? | numbers: {nums} | look closest at {twin}",
+   "watch": [
+    {
+     "see": "sorts them and names the numbers",
+     "means": "may know numbers as a group of their own",
+     "next": "add another number and another letter"
+    },
+    {
+     "see": "sorts them, cannot name them all",
+     "means": "may know which kind it is before its name",
+     "next": "say the names while pointing, ask for one of them"
+    },
+    {
+     "see": "mixes up {twin}",
+     "means": "these two look alike",
+     "next": "lay them side by side, run a finger along each"
+    },
+    {
+     "see": "goes by a letter from own name",
+     "means": "letters of the own name are often known first",
+     "next": "a good start: what does that leave?"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "slow-peek",
+   "can": "part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "0",
+      "top": "a round top",
+      "also": "2, 3, 8 or 9, or a 6 with a curved top",
+      "sure": "the two sides go straight on down and meet only at the bottom"
+     },
+     {
+      "n": "2",
+      "top": "a round top",
+      "also": "0, 3, 8 or 9, or a 6 with a curved top",
+      "sure": "one line slants down to a flat bottom"
+     },
+     {
+      "n": "3",
+      "top": "a round top",
+      "also": "0, 2, 8 or 9, or a 6 with a curved top",
+      "sure": "it comes in at the middle, and the left side stays open"
+     },
+     {
+      "n": "5",
+      "top": "a flat top with a short line going down on the left",
+      "also": "no other, if the short line shows; 7, if only the flat top shows",
+      "sure": "the round belly below"
+     },
+     {
+      "n": "7",
+      "top": "a flat top",
+      "also": "5",
+      "sure": "one line slants down from the right-hand end; there is no short line on the left"
+     },
+     {
+      "n": "8",
+      "top": "a round top",
+      "also": "0, 2, 3 or 9, or a 6 with a curved top",
+      "sure": "it comes in at the middle on both sides, then a second loop"
+     },
+     {
+      "n": "9",
+      "top": "a round top",
+      "also": "0, 2, 3 or 8, or a 6 with a curved top",
+      "sure": "the loop closes, and only one line goes on down"
+     }
+    ]
+   },
+   "materials": "number cards 0 to 10, big and dark, a line under each | a book | today: the {n}, written so that the top third shows {top}",
+   "setup": "adult covers the lower part first and checks that the top looks as this card says | {n} behind the book, other cards out of sight, child on the same side as adult | slide it up slowly, so that the top shows first",
+   "ask": "stop when the top third shows | ask: what number from 0 to 10 could it be? what else? | slide it on, bit by bit, stop and ask again | then: what made you sure? | first you see {top}; it could also be {also}; what settles it: {sure}",
+   "watch": [
+    {
+     "see": "names one that fits what shows",
+     "means": "may know the numbers by their parts",
+     "next": "ask: is there another one that starts like that?"
+    },
+    {
+     "see": "names two or more that fit",
+     "means": "looks closely, keeps the question open",
+     "next": "ask: what will you look for next?"
+    },
+    {
+     "see": "waits until it is all out, then names it",
+     "means": "careful | a fair way to play",
+     "next": "stop a little lower next time and offer two names"
+    },
+    {
+     "see": "names one that cannot fit",
+     "means": "may be guessing, or may not picture that number yet",
+     "next": "take out the card of that number, hold it beside the book, compare the tops"
+    }
+   ],
+   "safety": "paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "big-two-small-eight",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lo": "2",
+      "hi": "8",
+      "p": "7",
+      "q": "3"
+     },
+     {
+      "lo": "3",
+      "hi": "7",
+      "p": "9",
+      "q": "4"
+     },
+     {
+      "lo": "1",
+      "hi": "6",
+      "p": "5",
+      "q": "2"
+     },
+     {
+      "lo": "0",
+      "hi": "4",
+      "p": "6",
+      "q": "1"
+     },
+     {
+      "lo": "4",
+      "hi": "9",
+      "p": "8",
+      "q": "5"
+     }
+    ]
+   },
+   "materials": "4 cards of the same size: {lo} written as big as the card | {hi} written very small | {p} written as big as the card | {q} written very small | a line under each to show which way up | about 15 blocks",
+   "setup": "first pair in front of child: big {lo}, small {hi} | keep {p} and {q} back",
+   "ask": "say: these are tickets for jumps. The number says how many jumps you get | ask: which ticket gives more jumps? how do you know? | child may jump both to see | then the second pair, big {p} and small {q}: which one gives more? | answer: {hi} first, then {p}",
+   "watch": [
+    {
+     "see": "picks {hi}, then {p}",
+     "means": "may go by what the number means",
+     "next": "ask: could I write it so big that it means more?"
+    },
+    {
+     "see": "picks the big writing both times",
+     "means": "may go by size, or not know these numbers well yet",
+     "next": "lay that many blocks beside each ticket, compare"
+    },
+    {
+     "see": "picks the small writing both times",
+     "means": "may have found a trick: small one wins",
+     "next": "read both numbers aloud, count the jumps for each"
+    },
+    {
+     "see": "wants only to jump",
+     "means": "jumping is the fun part",
+     "next": "good: read the ticket first, then jump that many"
+    }
+   ],
+   "safety": "clear floor, non-slip feet | blocks too big to swallow | paper cards: not for a child who mouths things"
+  },
+  {
+   "id": "one-more-line",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "1",
+      "how0": "as one straight line",
+      "how": "a line from the top going left, for a 7",
+      "more": "4, 9, or a 0 beside it for 10"
+     },
+     {
+      "start": "3",
+      "how0": "plain and big",
+      "how": "close the two open places on the left, for an 8",
+      "more": "close only the upper open place, for a 9; a sign beside it makes a longer number, such as 13"
+     },
+     {
+      "start": "5",
+      "how0": "plain and big",
+      "how": "a curved line on the left, from the flat top round to the bottom of the belly, for a 6",
+      "more": "a line down from the right end of the flat top to the belly, for a 9; that line and the one on the left, for an 8; a sign beside it, such as 15"
+     },
+     {
+      "start": "0",
+      "how0": "small, in the middle of the paper",
+      "how": "a line down from its right side, for a 9",
+      "more": "6 with a line up from its left side; 8 with another loop; 10 with a 1 before it"
+     }
+    ]
+   },
+   "materials": "paper | thick crayon | number cards 0 to 10 to look at",
+   "setup": "adult draws {start}, {how0} | cards in a row where both can see them",
+   "ask": "say: this is {start}. I wonder if it could turn into another number | ask: what could you add to make a different number? | child draws, or shows with a finger where the line should go | one way: {how} | also right: {more}",
+   "watch": [
+    {
+     "see": "adds something, and it can be read as another number",
+     "means": "may know which parts make each number",
+     "next": "say its name; ask for one more change with a new {start}"
+    },
+    {
+     "see": "adds something, and it is not a number yet",
+     "means": "trying out | the parts may not be clear yet",
+     "next": "look along the cards: which one comes closest to your drawing?"
+    },
+    {
+     "see": "says it cannot be done",
+     "means": "may see {start} as one fixed picture",
+     "next": "adult draws half of the change, asks what it is turning into"
+    },
+    {
+     "see": "turns it into an animal or a face",
+     "means": "playing with the lines",
+     "next": "enjoy it, then draw a new {start}"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "dress-the-number",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "who": [
+      "someone at home",
+      "a soft toy who has been asleep"
+     ]
+    }
+   },
+   "materials": "paper | crayons",
+   "setup": "adult draws a big, plain {n}, and says its name",
+   "ask": "ask child to dress it up in any way at all: stripes, hats, feet | then: can someone still tell that it is a {n}? what must we leave as it is? | show it to {who} and see | any dressing-up is fine; the shape stays | which way up matters most for 6 and 9; an 8 upside down is still an 8, so a child who says so is right",
+   "watch": [
+    {
+     "see": "says what has to stay: the loop, the lines, which way up",
+     "means": "may know what makes it this number",
+     "next": "make one that is hard to read on purpose; what changed?"
+    },
+    {
+     "see": "covers it until it cannot be read",
+     "means": "busy with color | nothing wrong with that",
+     "next": "look for the number together, go over it with a dark line"
+    },
+    {
+     "see": "says the color or the size has to stay",
+     "means": "may link the number to one look",
+     "next": "find the same number in another color and size"
+    },
+    {
+     "see": "draws, says nothing",
+     "means": "drawing may take all the attention",
+     "next": "adult guesses aloud: I can still see the {n}, because ..."
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "finding and naming cards, hunting for numbers, upside down, screen games": "numeral-recognition-and-matching-0-10",
+  "lists, pairs with dots, order": "number-recognition-1-10",
+  "writing numbers, back-to-front numbers": "numeral-formation-0-10",
+  "0 and capital O, 1 and small l, side by side": "in some print they look the same"
+ }
+}

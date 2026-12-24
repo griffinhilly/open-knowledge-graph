@@ -27,15 +27,26 @@ status: draft
 # Sound Stories
 
 ## Core Idea
-Sound stories use sounds, music, and instruments to tell a story without words. A rainstick can be rain, a drum can be footsteps, and a whistle can be a bird. Creating sound stories helps children connect sounds to ideas and use music creatively to express meaning.
+Sound stories tell a story with sounds, and with few words or none. Your hands, mouth and a box are enough. A rainstick can be rain, a drum can be footsteps, and a whistle can be a bird. Creating sound stories helps children connect sounds to ideas and use music creatively to express meaning.
 
 ## How It's Best Learned
-Read a short story and assign instruments or sounds to different characters and events. Let children add sound effects as you tell the story again. Have children create their own short sound stories using classroom instruments and body percussion.
+Agree on two sounds. Slow, heavy pats mean the bear, and quick finger taps mean the mouse. Make one and let your child move the right toy. Then your child makes the sounds.
+
+Next, tell three short sentences and leave out the names, using only their sounds. Then try a story with no words: slow steps, three knocks and a creak. Ask, "What do you think happened?" Tell your own idea afterward, and both are fine. Your child may open their eyes or turn round at any time.
+
+Then your child makes one. Ask, "What do we hear first? And then? How does it end?" Three sounds are enough. Later, try one sound as many things: could finger tapping be rain, a mouse or typing? You can also put the same sounds in another order and ask what happens now.
+
+Use mouths, hands, a box and paper. Use no glass, sharp things or anything small enough to swallow. Keep sounds soft and away from ears.
+
+If your child is stuck, begin the sentence for them, such as "It was night, and somebody ..." Or make two sounds and let your child choose. Words and sounds together are fine.
 
 ## Common Misconceptions
-- Thinking sounds must be realistic to tell a story; any sound can represent anything if the group agrees on it.
-- Believing sound stories need fancy instruments; voices, body percussion, and everyday objects work well.
-- Assuming there is one correct set of sounds for each story; different groups will make different choices and all can work.
+- Your child names the sounds and tells no story. That is a step on the way. Ask, "Who was knocking?"
+- Your child hears another story than yours. That is right as well, so ask to hear all of it.
+- Your child says a bear does not sound like that. Ask what it should be and use that.
+- Your child plays everything at once. Say, "That can be the storm. What comes before it?"
+- Your child plays it differently each time. That is fine. Ask which one to keep.
+- You look for the real sound. A tap can be anything you both agree on.
 
 ## Questions
 
@@ -44,7 +55,7 @@ Read a short story and assign instruments or sounds to different characters and 
   type: multiple-choice
   options: ["A book you read", "A story told using sounds and music instead of words", "A song with lots of words", "A quiet activity"]
   answer: 1
-  explanation: "A sound story is a story told through sounds, music, and noises instead of words. You hear the sounds and imagine the story in your mind!"
+  explanation: "A sound story is told with sounds, music and noises, and with few words or none. You hear the sounds and imagine the story in your mind!"
 
 - question: "How do you listen to a sound story?"
   type: multiple-choice
@@ -71,13 +82,13 @@ Read a short story and assign instruments or sounds to different characters and 
 
 ## Explainer
 
-**Sound stories are stories told using sounds, music, and noises instead of words.** A sound story might start with the sound of a door creaking open. Then you hear footsteps. Then thunder crashes. Your imagination fills in the details and creates the story in your mind. You become the storyteller because you interpret the sounds!
+**Sound stories are told with sounds, music and noises, and with few words or none.** A sound story might start with the sound of a door creaking open. Then you hear footsteps. Then thunder crashes. Your imagination fills in the details and creates the story in your mind. You become the storyteller because you interpret the sounds!
 
 **When you listen to a sound story, your imagination is your most important tool.** Your ears hear the sounds—maybe a gentle tinkling bell, then bigger bells, then silence. Your mind creates the pictures and the story. Maybe the sounds tell about a little mouse waking up, looking for breakfast, finding cheese, and going back to sleep. Someone else might imagine a completely different story from the same sounds! That is the magic of sound stories.
 
-**Sound stories use all the music ideas you have learned.** They use high and low pitch to help you imagine tall and short things. They use fast and slow tempo to show action or rest. They use loud and quiet volume to show importance or secrets. They use different instruments and environmental sounds to create different moods and scenes. Sound stories put all these musical ideas together to tell a story!
+**A sound can be high or low, fast or slow, loud or quiet,** and you choose what that means in your story. Many people use low, slow sounds for something big and high, quick ones for something small. You may do it the other way round. Silence is part of a story too.
 
-**Sound stories help you connect sounds with emotions and imagination.** When you hear scary sounds—maybe low rumbles, sudden crashes, creepy silence—you feel tension and wonder what is happening. When you hear peaceful sounds—maybe gentle rain, soft instruments, warm melody—you feel calm and safe. The sounds guide your emotions, and your emotions guide your imagination.
+**Sounds can make a story spooky, cozy or funny.** Try a low rumble and then silence. What do you think is coming? Another listener may find the same sounds funny. If a sound story gets too scary, you can stop it or change the ending.
 
 **You can create your own sound stories!** Think of a simple adventure. What sounds would you use at the beginning? What sounds for the middle? What for the end? Use your voice, objects around you, instruments, or recorded sounds. Tell a story with sound! You might create a story about a raindrop falling from the sky, or a butterfly exploring a garden, or a knight on an adventure. Sound stories are creativity and music and imagination all mixed together!
 

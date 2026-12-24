@@ -25,15 +25,27 @@ status: validated
 # Mixed Numbers and Improper Fractions
 
 ## Core Idea
-An improper fraction has a numerator greater than or equal to its denominator (7/4, 5/3, 9/9), meaning it represents a quantity of 1 or more. A mixed number combines a whole number with a proper fraction (1 3/4). These are two ways of writing the same value: 7/4 = 1 3/4. Converting between them requires understanding that each whole is denominator-many parts (1 = 4/4), so 7/4 = 4/4 + 3/4 = 1 3/4. Both representations are useful in different contexts: improper fractions are easier for computation, while mixed numbers are more intuitive for measurement and everyday communication.
+An improper fraction has a numerator greater than or equal to its denominator (7/4, 5/3, 9/9), meaning it represents a quantity of 1 or more. A mixed number combines a whole number with a proper fraction (1 3/4). These are two ways of writing the same value: 7/4 = 1 3/4. Converting between them requires understanding that each whole is denominator-many parts (1 = 4/4), so 7/4 = 4/4 + 3/4 = 1 3/4. Both representations are useful in different contexts: improper fractions are often handy for multiplying and dividing, while mixed numbers are handy for measuring, for telling the size at a glance, and often for adding.
 
 ## How It's Best Learned
-Use fraction strips or circles: show that 7 quarter-pieces fill one whole (4 quarters) with 3 quarters left over. Practice on number lines, locating improper fractions beyond 1. Drill conversion in both directions with understanding, not just the "divide numerator by denominator" trick.
+You need a ruler with inches, paper and a pencil. In 7/4 the top number (numerator) counts the parts and the bottom number (denominator) says how many make 1.
+
+Find the marks for fourths of an inch on the ruler. Draw a line 7/4 inches long by counting 7 steps of one fourth from 0. The line ends past 1, three fourths further, so 7/4 is 1 3/4. Say why: 4 fourths make 1, and 3 fourths are left.
+
+Now try 11/3 without the ruler. How many whole groups of 3 thirds are in 11? There are 3 groups with 2 left, so it is 3 2/3. Always check by going back: 3 wholes are 9 thirds, and 2 more make 11/3.
+
+Before working anything out, say between which whole numbers the fraction lies.
+
+In one study, a short course with colored shapes made fourth and fifth graders better at such drawings, but not at judging how large a fraction is. Number lines did not help with that either. So use lines, shapes and words together.
+
+If you are stuck, draw wholes, cut each into the parts the bottom number names, then count out as many parts as the top number says.
 
 ## Common Misconceptions
-- Writing the remainder as the whole number and the quotient as the numerator when converting (getting the conversion backwards).
-- Thinking improper fractions are "wrong" or "bad" -- the name is misleading.
-- Not recognizing that 4/4, 3/3, etc. equal 1.
+- You work out 11 ÷ 3 as 3 with 2 left over and write 2 3/3. The two are swapped. The wholes stand in front: 3 2/3.
+- You read 1 3/4 as 1 times 3/4. It means 1 and 3/4 more.
+- You write 2 5/8 as 10/8. That multiplies 2 by 5. The 2 wholes are 16 eighths, and 5 more make 21/8.
+- You think an improper fraction is wrong. 7/4 is a perfectly good number; only the name sounds bad.
+- You think 4/4 is less than 1 because it is a fraction. 4 fourths are all the parts, exactly 1.
 
 ## Questions
 
@@ -42,7 +54,7 @@ Use fraction strips or circles: show that 7 quarter-pieces fill one whole (4 qua
   type: multiple-choice
   options:
     - "She should have divided 3 by 11 instead of 11 by 3"
-    - "She reversed the quotient and remainder: the quotient (3) should be the whole number and the remainder (2) the new numerator, giving 3 2/3"
+    - "She swapped the quotient and the remainder"
     - "She forgot to simplify — 3/3 should be reduced to 1"
     - "She should have multiplied 3 × 11 instead of dividing"
   answer: 1
@@ -51,7 +63,7 @@ Use fraction strips or circles: show that 7 quarter-pieces fill one whole (4 qua
 - question: "Which correctly explains why 9/4 = 2 1/4?"
   type: multiple-choice
   options:
-    - "Because 9 − 4 = 5 and 5 − 4 = 1, leaving a remainder of 1"
+    - "Because 9 − 4 = 5, and half of 5 is about 2 1/4"
     - "Because 4/4 = 1 whole, so 9/4 = 4/4 + 4/4 + 1/4 = 2 wholes and 1 quarter"
     - "Because you divide 4 by 9 to get the decimal 0.44, which rounds to 1/4"
     - "Because 2 and 4 share a common factor of 2"
@@ -70,8 +82,8 @@ Use fraction strips or circles: show that 7 quarter-pieces fill one whole (4 qua
 
 - question: "When would you prefer to write a value as an improper fraction rather than a mixed number? Give an example and explain your reasoning."
   type: short-answer
-  answer: "Improper fractions are preferred for computation — adding, subtracting, or multiplying — because they keep the value as a single fraction without a separate whole-number part to manage. For example, to multiply 1 3/4 × 2, it is easier to convert to 7/4 × 2 = 14/4 = 3 1/2 than to handle the whole and fractional parts separately."
-  explanation: "Mixed numbers are more intuitive for communication and measurement ('2 and a half cups'), but they create complexity during calculation. Keeping everything as a single numerator over denominator allows standard fraction multiplication and addition rules to apply cleanly. The ability to move fluidly between representations — choosing the form that makes each task simpler — is the practical payoff of understanding both."
+  answer: "Improper fractions are handy for multiplying, because there is one top and one bottom. For example, 1 3/4 × 2/3 = 7/4 × 2/3 = 14/12 = 1 1/6. For adding, mixed numbers are often just as easy: 12 1/5 + 3 2/5 = 15 3/5."
+  explanation: "Mixed numbers are more intuitive for communication and measurement ('2 and a half cups'), and they are often just as easy for adding: 12 1/5 + 3 2/5 = 15 3/5. One top and one bottom suits multiplying and dividing. The ability to move fluidly between representations — choosing the form that makes each task simpler — is the practical payoff of understanding both."
 ```
 
 ## Explainer
@@ -82,4 +94,4 @@ A **mixed number** like 1 3/4 expresses the same quantity in a different form: o
 
 Converting an improper fraction to a mixed number follows this logic directly: divide the numerator by the denominator. The **quotient** becomes the whole number, and the **remainder** becomes the new numerator (the denominator stays the same). For 11/3: 11 ÷ 3 = 3 remainder 2, giving the mixed number 3 2/3. Always check by reconstructing: 3 × 3 + 2 = 11, so 11/3 ✓. The most common error is reversing the quotient and remainder, so this check is worth doing every time until the procedure feels secure.
 
-Converting a mixed number to an improper fraction runs the steps in reverse: multiply the whole number by the denominator, add the existing numerator, and keep the denominator. For 2 5/8: 2 × 8 = 16, plus 5 = 21, giving 21/8. Both forms are equivalent, but they're useful in different settings. **Improper fractions** are generally easier for computation — when adding, subtracting, or multiplying fractions, having a single numerator and denominator to work with avoids the complexity of managing separate whole-number parts. **Mixed numbers** are more intuitive for communication and measurement, which is why a recipe calls for "2 and a half cups" rather than "5/2 cups."
+Converting a mixed number to an improper fraction runs the steps in reverse: multiply the whole number by the denominator, add the existing numerator, and keep the denominator. For 2 5/8: 2 × 8 = 16, plus 5 = 21, giving 21/8. Both forms are equivalent, but they're useful in different settings. **Improper fractions** are handy for multiplying and dividing, with one top and one bottom. For adding, keep the wholes if that is easier: 12 1/5 + 3 2/5 = 15 3/5. **Mixed numbers** are more intuitive for communication and measurement, which is why a recipe calls for "2 and a half cups" rather than "5/2 cups."

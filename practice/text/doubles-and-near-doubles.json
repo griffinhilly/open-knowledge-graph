@@ -1,0 +1,121 @@
+{
+ "title": "Doubles and near doubles",
+ "intro": "Your child is learning that a double is the same number twice, and that when two numbers are one apart, a double is close by. One more in one group makes one more altogether, and one fewer makes one fewer. Any way of working that gives the right number is right.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "Lay it out with blocks. Name the first pile, then touch only the others while your child counts on."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Put out both piles and move a finger around all of them. Ask, \"How many in all?\""
+  }
+ },
+ "tasks": {
+  "one-comes-one-goes": {
+   "title": "One comes, one goes",
+   "materials": "{all} large blocks. If you have no blocks for towers, make two rows on the floor with spoons or playing cards.",
+   "setup": "Your child builds two towers of {n} side by side and tells how many blocks that is: {t}.",
+   "say": "While your child watches, {do}. Ask, \"How many blocks are there in both towers now? How do you know?\" Then count and see. The answer is {e}, {dir}.",
+   "watch": [
+    {
+     "see": "Says {e}, starting from {t}.",
+     "means": "Your child may use the double as a help.",
+     "next": "Ask, \"What would you do to get back to a double?\""
+    },
+    {
+     "see": "Counts all the blocks again and gets {e}.",
+     "means": "It is right, and a sure way, with more counting.",
+     "next": "Ask, \"How many were there before? What did I do?\""
+    },
+    {
+     "see": "Says {wrong}.",
+     "means": "Your child may have gone the wrong way from {t}.",
+     "next": "Ask, \"Are there more blocks than before, or fewer?\""
+    },
+    {
+     "see": "Says {t}.",
+     "means": "Your child may not have seen that the total changed.",
+     "next": "Do it again slowly and count both towers."
+    },
+    {
+     "see": "Does not know the double.",
+     "means": "The double comes first.",
+     "next": "Build and count smaller twin towers."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "twins-neighbors-or-neither": {
+   "title": "Feet together or apart",
+   "materials": "Nothing but a clear floor.",
+   "setup": "Clear the floor. Agree on the moves. Same number twice: feet together. Numbers one apart: one foot a step ahead. Anything else: sit down. Try each move once.",
+   "say": "Say the pairs one at a time and wait after each. Keep your own feet still. The pairs are: {list}. After some of them, right or wrong, ask, \"How did you know?\" The answers in order: {ans}.",
+   "watch": [
+    {
+     "see": "Makes the right move for each pair and tells how they knew.",
+     "means": "Your child may see how the two numbers are related.",
+     "next": "Let your child call the pairs while you move, and get one wrong on purpose."
+    },
+    {
+     "see": "Does one step for every pair that is not a double.",
+     "means": "Your child may take \"near\" to mean \"not the same\".",
+     "next": "Count from one number to the other together. Ask, \"Is it just one step?\""
+    },
+    {
+     "see": "Sits for two numbers that are one apart when the bigger one is said first.",
+     "means": "Your child may know neighbors only in counting order.",
+     "next": "Say the pair both ways around."
+    },
+    {
+     "see": "Waits and watches you for the move.",
+     "means": "You cannot tell from this whether your child knows it.",
+     "next": "Turn away, or let a toy call the pairs."
+    },
+    {
+     "see": "Mixes up the moves.",
+     "means": "The rule of the game may be the hard part.",
+     "next": "Point instead: same, one apart, or neither."
+    }
+   ],
+   "safety": "Clear the floor and leave room to sit down without bumping into anything."
+  },
+  "two-towers-from-one-pile": {
+   "title": "Two towers, one pile",
+   "materials": "{n} large blocks and one spare. If you have no blocks for towers, make two rows on the floor with spoons or playing cards.",
+   "setup": "Put {n} blocks in a pile and have your child count them.",
+   "say": "\"Build two towers with all the blocks, as close to the same height as you can.\" First ask, \"Do you think they will be the same?\" Your child builds. Ask, \"How many in each? Which double is this, or which double is it next to?\" The answer is {ans}. To go further: {near}.",
+   "watch": [
+    {
+     "see": "Says before building how many will be in each tower, and it fits.",
+     "means": "Your child may know how this number splits.",
+     "next": "Try the number that is one bigger."
+    },
+    {
+     "see": "Puts one on each tower in turn.",
+     "means": "It is a way that works every time.",
+     "next": "Before the last block, ask, \"What will happen?\""
+    },
+    {
+     "see": "If one is left over, leaves it out to make the towers match.",
+     "means": "It makes a double, but the game was to use them all.",
+     "next": "Ask, \"Where could that one go?\""
+    },
+    {
+     "see": "Builds the towers but does not know a double to go with them.",
+     "means": "The doubles may still be new.",
+     "next": "If one tower has an extra block, cover it and ask, \"How many are left in the two equal towers?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "doubles-and-their-neighbors": {
+   "title": "Doubles and next door",
+   "about": "Your child picks the total of a double, or of two numbers that are one apart."
+  }
+ }
+}

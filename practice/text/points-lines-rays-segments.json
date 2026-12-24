@@ -1,0 +1,197 @@
+{
+ "title": "Points, lines, rays and segments",
+ "intro": "Your child is learning that a point is a place with no size, and that counting endpoints tells the others apart: a segment has 2, a ray 1 and a line none. A drawing is only a picture of the thing, and an arrow means that it goes on.",
+ "errors": {
+  "stops-or-runs-on": {
+   "means": "Your child may take the drawing for the whole thing.",
+   "next": "Draw it, then ask what the arrow means."
+  },
+  "order-does-not-matter": {
+   "means": "Your child may read the letters like those of a segment.",
+   "next": "Put a finger on the first letter and move through the second."
+  },
+  "mixes-up-the-three": {
+   "means": "Your child may not keep the names apart yet.",
+   "next": "Count endpoints: segment 2, ray 1, line 0."
+  },
+  "counts-named-points": {
+   "means": "Your child may think that every named point is an end.",
+   "next": "Ask, \"Does it stop there?\""
+  },
+  "mixes-up-the-ends": {
+   "means": "Your child may not know yet what an arrow and a dot mean.",
+   "next": "Ask at each end, \"Does it stop here or go on?\""
+  },
+  "starts-at-the-wrong-end": {
+   "means": "Your child may not know yet that the first letter is the start of the ray.",
+   "next": "Put a finger on the dot where the ray starts. That letter comes first."
+  },
+  "looks-at-the-first-letter-only": {
+   "means": "Your child may be looking at the starting point only, and not at the direction.",
+   "next": "Put a finger on the first letter and move toward the second. Do both rays run the same way?"
+  },
+  "leaves-the-line": {
+   "means": "Your child may be matching the word line and not the points.",
+   "next": "Draw the line with its four points and put E beside it. Lay a ruler through the two points named."
+  }
+ },
+ "tasks": {
+  "name-what-you-see": {
+   "title": "Name what you see",
+   "about": "This checks whether your child can name a drawn segment, ray or line with its letters."
+  },
+  "what-the-letters-tell": {
+   "title": "What letters tell",
+   "about": "This checks whether your child can use names such as ray AB and what follows from them."
+  },
+  "draw-what-it-says": {
+   "title": "Draw from a name",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Start with a blank sheet.",
+   "say": "\"Draw {order}. Put in the dots, arrows and letters where they belong.\" Then look together and ask, \"Where does it stop? Where does it go on?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Puts dots at the ends and arrows where it goes on.",
+     "means": "Your child may know what the signs mean.",
+     "next": "Ask your child to give you one to draw."
+    },
+    {
+     "see": "Puts the dot at the arrow end of a ray, or the letters the wrong way around.",
+     "means": "Your child may not see that a ray is read from its start.",
+     "next": "Ask, \"Where does it start?\" Write the first letter there."
+    },
+    {
+     "see": "Draws everything level.",
+     "means": "Your child may think that lines lie flat.",
+     "next": "Turn the paper and ask, \"Is it still the same thing?\""
+    },
+    {
+     "see": "Draws it right without a ruler.",
+     "means": "The idea counts.",
+     "next": "Use the ruler next time, to keep it straight."
+    }
+   ],
+   "values": {
+    "ray AB, pointing to the left": "ray AB, pointing to the left",
+    "segment CD, slanting": "a slanting segment CD",
+    "line EF, straight up and down": "line EF, going straight up and down",
+    "ray GH and ray GK, not on one line": "ray GH and ray GK, not on one line",
+    "segment MN that crosses line PQ": "a segment MN that crosses line PQ",
+    "dot at A on the right side, B farther left, arrow at the left end": "a dot at A on the right side, B farther left and an arrow at the left end",
+    "dots at both ends, no arrows": "dots at both ends and no arrows",
+    "arrows at both ends, E and F somewhere on it": "arrows at both ends, with E and F somewhere on it",
+    "one shared dot at G, two arrows: together they make an angle": "one shared dot at G and two arrows, which together make an angle",
+    "MN has two dots at its ends; PQ has two arrows; they meet in one point": "MN has a dot at each end, PQ has two arrows, and they meet in one point"
+   }
+  },
+  "true-of-every-one": {
+   "title": "Is it true",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw {drawn}.",
+   "say": "Say, \"{says}. Is that true? Why?\" The answer: {ans}.",
+   "watch": [
+    {
+     "see": "Talks about what the drawing stands for.",
+     "means": "Your child may see past the drawing.",
+     "next": "Ask for a true sentence about rays, and a false one."
+    },
+    {
+     "see": "Measures the drawing and answers from that.",
+     "means": "That is right for the drawing, but not for what it stands for.",
+     "next": "Ask, \"What does the arrow mean?\""
+    },
+    {
+     "see": "Says true or false with no reason.",
+     "means": "It is one of two answers.",
+     "next": "Ask, \"How would you show it?\""
+    },
+    {
+     "see": "Asks how anything can go on forever.",
+     "means": "That is a real question, and nobody has seen it happen.",
+     "next": "Say, \"We can think it, but we cannot draw it.\""
+    }
+   ],
+   "values": {
+    "two rays, one drawn twice as long as the other": "two rays, one twice as long as the other",
+    "a slanting line with two arrows": "a slanting line with two arrows",
+    "two points A and B": "two points A and B",
+    "a thick dot and a tiny dot": "a thick dot and a tiny dot",
+    "not true: both go on for ever; only the drawings differ": "no. Both go on forever, and only the drawings differ",
+    "not true: a line can go in any direction": "no. A line can go in any direction",
+    "not true: they start at different points and run opposite ways; they share only the part between A and B": "no. They start at different points and run opposite ways, and they share only the part between A and B",
+    "true: the same two endpoints, the same length": "yes. They have the same two endpoints and the same length",
+    "not true: a point has no size; both dots only show a place": "no. A point has no size, and both dots only show a place"
+   }
+  },
+  "join-them-all": {
+   "title": "Join every dot",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw {n} dots spread like the corners of a shape, with no three on one straight line.",
+   "say": "\"Join every dot to every other dot with a segment. First guess how many there will be.\" Draw and count. Ask, \"How can you be sure none is missing?\" The answer: {ans}, since {sum}. Then guess for one dot more.",
+   "watch": [
+    {
+     "see": "Works dot by dot and counts none twice.",
+     "means": "Your child may have found an order.",
+     "next": "Ask, \"How many new ones does one more dot bring?\""
+    },
+    {
+     "see": "Draws only the outline.",
+     "means": "Your child may be thinking of the shape instead of every pair.",
+     "next": "Ask, \"Is this dot joined to that one?\""
+    },
+    {
+     "see": "Counts each segment from both ends.",
+     "means": "It is easy to do: AB and BA are the same segment.",
+     "next": "Give each segment a small number once it is counted."
+    },
+    {
+     "see": "Makes a table or a sum.",
+     "means": "That is a strong idea.",
+     "next": "Try it for 10 dots without drawing. The answer is 45."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "abc.n1": "Which is another name for ray AB? Tap one. Then tap the check mark.",
+  "abc.n1.why": "Both start at A and run the same way forever.",
+  "abc.n2": "Which is another name for ray AC? Tap one. Then tap the check mark.",
+  "abc.n2.why": "Both start at A and run the same way forever.",
+  "abc.n3": "Which is another name for ray AD? Tap one. Then tap the check mark.",
+  "abc.n3.why": "Both start at A and run the same way forever.",
+  "abc.n4": "Which is another name for ray BC? Tap one. Then tap the check mark.",
+  "abc.n4.why": "Both start at B and run the same way forever.",
+  "abc.n5": "Which is another name for ray BD? Tap one. Then tap the check mark.",
+  "abc.n5.why": "Both start at B and run the same way forever.",
+  "abc.n6": "Which is another name for ray CA? Tap one. Then tap the check mark.",
+  "abc.n6.why": "Both start at C and run the same way forever.",
+  "abc.n7": "Which is another name for ray DC? Tap one. Then tap the check mark.",
+  "abc.n7.why": "Both start at D and run the same way forever.",
+  "abc.n8": "Which is another name for ray DB? Tap one. Then tap the check mark.",
+  "abc.n8.why": "Both start at D and run the same way forever.",
+  "abc.n9": "Which of these passes through point D? Tap one. Then tap the check mark.",
+  "abc.n9.why": "Ray AB starts at A and goes on past B, so it reaches D.",
+  "abc.n10": "Which of these passes through point D? Tap one. Then tap the check mark.",
+  "abc.n10.why": "Ray BC starts at B and goes on past C, so it reaches D.",
+  "abc.n11": "Which of these passes through point D? Tap one. Then tap the check mark.",
+  "abc.n11.why": "Ray AC starts at A and goes on past C, so it reaches D.",
+  "abc.n12": "Which of these passes through point A? Tap one. Then tap the check mark.",
+  "abc.n12.why": "Ray DC starts at D and goes on past C, so it reaches A.",
+  "abc.n13": "Which of these passes through point A? Tap one. Then tap the check mark.",
+  "abc.n13.why": "Ray CB starts at C and goes on past B, so it reaches A.",
+  "abc.n14": "Which of these passes through point A? Tap one. Then tap the check mark.",
+  "abc.n14.why": "Ray DB starts at D and goes on past B, so it reaches A.",
+  "abc.n15": "Which is another name for segment AC? Tap one. Then tap the check mark.",
+  "abc.n15.why": "It has the same two endpoints. For a segment, the order does not matter.",
+  "abc.n16": "Which is another name for segment BD? Tap one. Then tap the check mark.",
+  "abc.n16.why": "It has the same two endpoints. For a segment, the order does not matter.",
+  "abc.n17": "Which is another name for segment DA? Tap one. Then tap the check mark.",
+  "abc.n17.why": "It has the same two endpoints. For a segment, the order does not matter.",
+  "abc.n18": "Which is another name for line AB? Tap one. Then tap the check mark.",
+  "abc.n18.why": "Points A to D lie on one line, so any two of them can name it. Point E is not on it.",
+  "abc.n19": "Which is another name for line CD? Tap one. Then tap the check mark.",
+  "abc.n19.why": "Points A to D lie on one line, so any two of them can name it. Point E is not on it.",
+  "abc.n20": "Which is another name for line BC? Tap one. Then tap the check mark.",
+  "abc.n20.why": "Points A to D lie on one line, so any two of them can name it. Point E is not on it."
+ }
+}

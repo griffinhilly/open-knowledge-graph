@@ -1,0 +1,148 @@
+{
+ "title": "The lesson in a story",
+ "intro": "Your child is learning that a lesson says something about life that reaches beyond the story. When it is said plainly at the end, as in many fables, it is called a moral.",
+ "errors": {
+  "topic-for-lesson": {
+   "means": "Your child may not know yet that a lesson says something about the topic.",
+   "next": "Take greed as an example. Ask, \"Greed is what? What does the story say about it?\""
+  },
+  "stays-with-the-story": {
+   "means": "The story itself is easier to hold than the idea.",
+   "next": "Leave out the fox. Ask, \"What could somebody else learn from it?\""
+  },
+  "too-narrow": {
+   "means": "Your child may stay with the things in the story, such as goats, nets or coats.",
+   "next": "Ask, \"Could it help somebody who has never seen a goat?\""
+  },
+  "too-wide": {
+   "means": "Your child may make a big rule from one case.",
+   "next": "Ask, \"Does the story show that it is always so?\""
+  },
+  "against-the-story": {
+   "means": "Your child may know the saying, but not have checked it.",
+   "next": "Ask, \"What happened to the one who did that?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  }
+ },
+ "tasks": {
+  "topic-event-lesson": {
+   "title": "Topic, event or lesson?",
+   "about": "This checks whether your child can tell a topic, an event and a lesson apart."
+  },
+  "what-does-it-show": {
+   "title": "What does it show?",
+   "about": "This checks whether your child can find the lesson that the story shows."
+  },
+  "two-readers-two-lessons": {
+   "title": "Two readers, two lessons",
+   "materials": "None.",
+   "setup": "Read or tell this: {story}",
+   "say": "\"One reader says: {one} Another says: {two} Find proof in the story for the first one, then for the second.\" Ask, \"Which one do you find stronger? Is there a third?\" A look at both: {view}. Last ask, \"Could this story also be told with no lesson at all, only for fun?\"",
+   "watch": [
+    {
+     "see": "Finds proof for both and then chooses.",
+     "means": "Your child may see that a lesson is a reading, and needs proof.",
+     "next": "Ask, \"What would the loser of the story say it teaches?\""
+    },
+    {
+     "see": "Chooses at once and will not look at the other.",
+     "means": "Your child has a view.",
+     "next": "Say, \"Be the lawyer for the other one for a minute.\""
+    },
+    {
+     "see": "Tells what happened.",
+     "means": "The step from the story to life is a big one.",
+     "next": "Ask, \"And what could you or I do with that?\""
+    },
+    {
+     "see": "Finds a lesson you did not think of.",
+     "means": "It is right if the story holds it.",
+     "next": "Ask, \"Where do you see it?\""
+    }
+   ]
+  },
+  "show-do-not-say": {
+   "title": "Show, do not say",
+   "materials": "None. Paper if you like.",
+   "setup": "This lesson is for the teller only: {lesson}",
+   "say": "\"Make up a very short tale that shows it: two animals or two people, one choice, and what comes of it. Nobody in the tale says the lesson.\" Somebody who has not heard it listens and says what they think it shows. Your child says if it is near. Then say, \"Change one thing so that it shows the opposite.\"",
+   "watch": [
+    {
+     "see": "The listener comes near without help.",
+     "means": "Your child may be able to put an idea into a story.",
+     "next": "Your child chooses the next lesson."
+    },
+    {
+     "see": "The end has a speech in it.",
+     "means": "Saying is easier than showing.",
+     "next": "Ask, \"What could happen so that nobody has to say it?\""
+    },
+    {
+     "see": "The listener finds another lesson.",
+     "means": "That is how stories are.",
+     "next": "Ask, \"What in the tale led there?\""
+    },
+    {
+     "see": "Nothing comes.",
+     "means": "An idea is a hard place to start.",
+     "next": "Ask, \"Who would do the opposite? What goes wrong for them?\""
+    }
+   ]
+  },
+  "is-it-always-so": {
+   "title": "Is it always so?",
+   "materials": "None.",
+   "setup": "Say, \"Many people say: {saying}\"",
+   "say": "\"Think of a time or a story where it is good advice. Then think of one where it is not.\" An example where it is good: {good}. One where it is not so good: {bad}. Ask, \"What does it depend on?\" Your child makes the saying better with the word when. Do not use the talk to point at something your child did this week.",
+   "watch": [
+    {
+     "see": "Finds both and says what it depends on.",
+     "means": "Your child may be weighing advice and not only learning it.",
+     "next": "Look for a saying that says the opposite."
+    },
+    {
+     "see": "Finds only the good side.",
+     "means": "Sayings sound so sure.",
+     "next": "Tell the other example and ask what is different there."
+    },
+    {
+     "see": "Says that the saying is silly.",
+     "means": "That is a fair start.",
+     "next": "Ask, \"When might somebody have needed it?\""
+    },
+    {
+     "see": "Takes it as said about them.",
+     "means": "Your child may feel told off.",
+     "next": "Say, \"I mean the saying, not you.\" Choose a funny one."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "Is this the topic, a thing that happened, or a lesson? Tap one. Then tap the check mark.",
+  "which.t": "It names what a story is about, and says nothing about it yet.",
+  "which.h": "It happened to somebody in one story, once.",
+  "which.l": "It says something for other people and other days, too.",
+  "fits.goats": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.goats.why": "Both pushed and both fell, and no one won. It is not about goats only.",
+  "fits.seed": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.seed.why": "Digging it up again and again kept hers from growing. His was watered, and also left alone.",
+  "fits.crow": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.crow.why": "He praised her to get the nut. The one who believed it paid for it.",
+  "fits.lion": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.lion.why": "The lion laughed at the idea, and then the mouse was the one who saved him.",
+  "fits.wall": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.wall.why": "Two quick walls fell, and the slow one stands.",
+  "fits.soup": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.soup.why": "Each thing alone was little. Put together it was a meal.",
+  "fits.coat": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.coat.why": "She was the same person both times. They had only honored the silk, and she showed them.",
+  "fits.bell": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.bell.why": "He slept badly while he hid it and well after he told. That is what the story shows.",
+  "fits.dog": "Which lesson does this story show? Tap one. Then tap the check mark.",
+  "fits.dog.why": "The hay is no use to him, and still he will not let the ox have it."
+ }
+}

@@ -1,0 +1,593 @@
+{
+ "topic": "compound-nouns",
+ "understand": {
+  "what": "two words together can make the name of one kind of thing: rain + coat",
+  "last": "mostly the last word tells what kind of thing it is, and the first tells which kind: a houseboat is a boat, a boathouse is a house for boats",
+  "trap": "some names do not keep their promise: a jellyfish is no fish, a pineapple is no apple",
+  "write": "as one word (raincoat), with a hyphen (mother-in-law) or as two words (bus stop); no rule tells which; a dictionary does, and two may differ",
+  "say": "many compounds are said with more weight on the first part: GREENhouse; a green HOUSE is a house that is green; not all, and not everywhere"
+ },
+ "can": {
+  "head": {
+   "claim": "recognize",
+   "does": "uses the last word to tell what kind of thing it is"
+  },
+  "trap": {
+   "claim": "recognize",
+   "does": "knows names whose last word misleads"
+  },
+  "hear": {
+   "claim": "explain",
+   "does": "tells a name from a description by sound and meaning"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "checks in a dictionary how a compound is written"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a name for a new thing"
+  }
+ },
+ "errors": {
+  "trusts-the-parts": {
+   "looks": "says a jellyfish is a kind of fish",
+   "suggests": "the rule works for most names; this one breaks it",
+   "next": "ask: what is it really? look it up together"
+  },
+  "doubts-a-true-name": {
+   "looks": "says that a true name misleads: a goldfish is no fish, an armchair is no chair",
+   "suggests": "may have learned that such names mislead",
+   "next": "ask what it really is: a goldfish is a fish, a raincoat is a coat"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes houseboat for a house for boats",
+   "suggests": "may go by the first word",
+   "next": "ask: which word comes last? that is what it is"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit",
+   "suggests": "may not know the word yet, or may be guessing",
+   "next": "talk about the right one and use it in a sentence"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  }
+ },
+ "tasks": [
+  {
+   "id": "boat-or-house",
+   "can": "head",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "head",
+    "pairs": [
+     {
+      "q": "a boat that people live in",
+      "a": "houseboat",
+      "near": [
+       "boathouse"
+      ]
+     },
+     {
+      "q": "a building where boats are kept",
+      "a": "boathouse",
+      "near": [
+       "houseboat"
+      ]
+     },
+     {
+      "q": "a horse that runs against others",
+      "a": "racehorse",
+      "near": [
+       "horse race"
+      ]
+     },
+     {
+      "q": "a contest to see which horse is fastest",
+      "a": "horse race",
+      "near": [
+       "racehorse"
+      ]
+     },
+     {
+      "q": "a drink made with milk and cocoa",
+      "a": "chocolate milk",
+      "near": [
+       "milk chocolate"
+      ]
+     },
+     {
+      "q": "a brown candy bar with milk in it",
+      "a": "milk chocolate",
+      "near": [
+       "chocolate milk"
+      ]
+     },
+     {
+      "q": "a small clock on a chain, not worn on the wrist",
+      "a": "pocket watch",
+      "near": [
+       "watch pocket"
+      ]
+     },
+     {
+      "q": "a small pocket made to hold a watch",
+      "a": "watch pocket",
+      "near": [
+       "pocket watch"
+      ]
+     },
+     {
+      "q": "a shelter in the yard for a pet that barks",
+      "a": "doghouse",
+      "near": [
+       "house dog"
+      ]
+     },
+     {
+      "q": "a pet that barks and lives indoors",
+      "a": "house dog",
+      "near": [
+       "doghouse"
+      ]
+     },
+     {
+      "q": "a piece of land where corn grows",
+      "a": "cornfield",
+      "near": [
+       "field corn"
+      ]
+     },
+     {
+      "q": "corn that farmers grow mostly to feed animals",
+      "a": "field corn",
+      "near": [
+       "cornfield"
+      ]
+     },
+     {
+      "q": "a container for food you take to school",
+      "a": "lunch box",
+      "near": [
+       "box lunch"
+      ]
+     },
+     {
+      "q": "a meal that comes ready packed",
+      "a": "box lunch",
+      "near": [
+       "lunch box"
+      ]
+     },
+     {
+      "q": "a place full of roses and tulips",
+      "a": "flower garden",
+      "near": [
+       "garden flower"
+      ]
+     },
+     {
+      "q": "a rose or a tulip that somebody planted",
+      "a": "garden flower",
+      "near": [
+       "flower garden"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-name-keep-its-promise",
+   "can": "trap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "trap",
+    "groups": {
+     "y": "yes, it is that kind of thing",
+     "n": "no, it is something else"
+    },
+    "items": [
+     {
+      "t": "raincoat",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "goldfish",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "toothbrush",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "teapot",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "rowboat",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "bookshelf",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "doorbell",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "armchair",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "polar bear",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "apple tree",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "swimming pool",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "wristwatch",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-name"
+      }
+     },
+     {
+      "t": "jellyfish",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "jelly"
+     },
+     {
+      "t": "starfish",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "star"
+     },
+     {
+      "t": "seahorse",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "sea"
+     },
+     {
+      "t": "hedgehog",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "hedge"
+     },
+     {
+      "t": "pineapple",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "pine"
+     },
+     {
+      "t": "butterfly",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "butter"
+     },
+     {
+      "t": "dragonfly",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "dragon"
+     },
+     {
+      "t": "guinea pig",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "guinea"
+     },
+     {
+      "t": "sea lion",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "lion"
+     },
+     {
+      "t": "hot dog",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "hot"
+     },
+     {
+      "t": "buttercup",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "cup"
+     },
+     {
+      "t": "cupboard",
+      "g": "n",
+      "e": {
+       "y": "trusts-the-parts"
+      },
+      "w": "board"
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-it-two-ways",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "greenhouse",
+      "b": "green house",
+      "d": "a greenhouse is a glass or plastic house for plants; a green house is painted green"
+     },
+     {
+      "a": "blackbird",
+      "b": "black bird",
+      "d": "a blackbird is a bird with that name, and some blackbirds are brown; a black bird can be a crow or any bird of that color"
+     },
+     {
+      "a": "darkroom",
+      "b": "dark room",
+      "d": "a darkroom is a place where film photos are made; a dark room is any room with the lights off"
+     },
+     {
+      "a": "blackboard",
+      "b": "black board",
+      "d": "a blackboard is for writing on with chalk, and many are green; a black board is any board of that color"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write both: {a} and {b}",
+   "ask": "say one of the two aloud, in a sentence without giving it away: look at the ... | child points to the one you said, then draws both | the difference: {d} | then child says one and you point",
+   "watch": [
+    {
+     "see": "points to the right one and can say why",
+     "means": "may hear the weight on the first part of a name",
+     "next": "find another pair together: a hot dog and a dog that is hot"
+    },
+    {
+     "see": "hears no difference",
+     "means": "some people say both nearly the same, and that is no mistake",
+     "next": "use the meaning: put very in front; a very {b} makes sense, a very {a} does not"
+    },
+    {
+     "see": "mixes them up when speaking",
+     "means": "hearing often comes before saying",
+     "next": "tap the table on the strong part"
+    },
+    {
+     "see": "knows only one of the two things",
+     "means": "the thing may be new",
+     "next": "look for a picture of it first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-word-or-two",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "bedroom, ice cream, merry-go-round",
+      "ans": "bedroom together, ice cream apart, merry-go-round with hyphens"
+     },
+     {
+      "list": "mother-in-law, bus stop, toothbrush",
+      "ans": "mother-in-law with hyphens, bus stop apart, toothbrush together"
+     },
+     {
+      "list": "notebook, high school, jack-in-the-box",
+      "ans": "notebook together, high school apart, jack-in-the-box with hyphens"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a dictionary or a grown-up with a dictionary site",
+   "setup": "say each aloud, do not show it: {list}",
+   "ask": "child writes them down as a guess: together, apart or with a hyphen | then look each up | the usual way: {ans} | ask: could you have found a rule?",
+   "watch": [
+    {
+     "see": "guesses, checks and mends",
+     "means": "may see that a dictionary settles it",
+     "next": "keep a list of the ones that surprised you both"
+    },
+    {
+     "see": "writes them all as one word",
+     "means": "many short, old ones are written so",
+     "next": "look: which ones are not?"
+    },
+    {
+     "see": "finds two spellings",
+     "means": "right: people change how they write such words, and countries differ",
+     "next": "pick one and stay with it in one text"
+    },
+    {
+     "see": "says there must be a rule",
+     "means": "a good wish; there are habits, no safe rule",
+     "next": "ask: what do the ones in one word have in common?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "name-a-new-thing",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a hat that keeps your ice cream cold"
+     },
+     {
+      "thing": "a machine that finds lost socks"
+     },
+     {
+      "thing": "a chair that walks up stairs"
+     },
+     {
+      "thing": "a pen that writes in the dark"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: nobody has built this yet: {thing}",
+   "ask": "child makes a name from two words, draws it and tells how it works | then ask: what does your last word say it is? | you guess from the name alone what a second invention of theirs does",
+   "watch": [
+    {
+     "see": "puts the kind of thing last",
+     "means": "may feel how such names are built",
+     "next": "ask: what would it be the other way around?"
+    },
+    {
+     "see": "puts it first",
+     "means": "the name can still please everybody",
+     "next": "try both ways aloud and ask which one says what it is"
+    },
+    {
+     "see": "makes one new word with no parts",
+     "means": "names are made that way too",
+     "next": "ask for a second name that helps a stranger guess"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "plural of the long ones": "mothers-in-law, passersby: one line in the lesson",
+  "which words are nuts, bugs or berries": "science and everyday talk differ, so peanut, ladybug and strawberry are in no game",
+  "stress as a rule": "it helps often and fails for some names; so it is a card, not a game"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/English_compound",
+  "https://en.wikipedia.org/wiki/Compound_(linguistics)",
+  "https://en.wikipedia.org/wiki/English_plurals",
+  "https://en.wikipedia.org/wiki/Starfish",
+  "https://en.wikipedia.org/wiki/Jellyfish",
+  "https://en.wikipedia.org/wiki/Fly",
+  "https://en.wikipedia.org/wiki/Guinea_pig",
+  "https://en.wikipedia.org/wiki/Hedgehog",
+  "https://en.wikipedia.org/wiki/Seahorse",
+  "https://en.wikipedia.org/wiki/Sea_lion",
+  "https://en.wikipedia.org/wiki/Pineapple",
+  "https://en.wikipedia.org/wiki/Ranunculus",
+  "https://en.wikipedia.org/wiki/Common_blackbird",
+  "https://www.dictionary.com/browse/merry-go-round",
+  "https://www.dictionary.com/browse/jack-in-the-box",
+  "https://www.dictionary.com/browse/ice-cream",
+  "https://www.dictionary.com/browse/mother-in-law",
+  "https://en.wiktionary.org/wiki/bus_stop",
+  "https://en.wikipedia.org/wiki/Field_corn"
+ ],
+ "lines": {
+  "head": "which name fits?",
+  "head.why": "the last word tells what kind of thing it is, and the word before it tells which kind",
+  "trap": "is it really a kind of what its last word says?",
+  "trap.y": "the last word tells what it is, and the first word tells which kind",
+  "trap.n": "the last word is in the name, and the thing is something else",
+  "trap.jelly": "a jellyfish has no bones, no gills and no fins; it is not a fish",
+  "trap.star": "a starfish has arms and tiny tube feet; it is not a fish, so many people call it a sea star",
+  "trap.sea": "a seahorse is a small fish; it is not a horse",
+  "trap.hedge": "a hedgehog is a small animal with spines; it is not a hog, which is a pig",
+  "trap.pine": "a pineapple is a fruit of its own kind; it is not an apple",
+  "trap.butter": "a butterfly is an insect with four wings; it is not a fly, which has two",
+  "trap.dragon": "a dragonfly is an insect with four wings; it is not a fly, which has two",
+  "trap.guinea": "a guinea pig is a rodent, like a mouse; it is not a pig",
+  "trap.lion": "a sea lion is an animal with flippers, a relative of seals, that lives in and by the sea; it is not a lion",
+  "trap.hot": "a hot dog is a sausage in a bun; it is not a dog",
+  "trap.cup": "a buttercup is a wild plant, often with yellow flowers; it is not a cup to drink from",
+  "trap.board": "a cupboard is a place with a door and shelves to keep things; it is not a board"
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "topic": "coordinate-plane-intro",
+ "understand": {
+  "pair": "the first number says how far across from 0, the second how far up",
+  "order": "(3, 5) and (5, 3) are two places; which way you walk first does not matter, which number stands first does",
+  "zero": "a 0 means no step that way: the point lies on an axis",
+  "between": "points also lie between the lines, such as (2 1/2, 3)",
+  "squares": "a chessboard and many maps name squares; here a pair names a point where lines cross"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names a drawn point"
+  },
+  "walk": {
+   "claim": "recognize",
+   "does": "works out where a walk ends, also from another start"
+  },
+  "axis": {
+   "claim": "recognize",
+   "does": "tells points on an axis from other points"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "plots a picture from a list of pairs and writes a list of own"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "judges claims about points and gives a reason"
+  }
+ },
+ "errors": {
+  "up-before-across": {
+   "looks": "gives (3, 5) for (5, 3)",
+   "suggests": "may read the way up first; the best-known slip",
+   "next": "lay a finger on 0, go across along the bottom first and say that number first"
+  },
+  "one-line-off": {
+   "looks": "one line too far or too short",
+   "suggests": "may count lines and take 0 as 1",
+   "next": "count hops from 0, not lines"
+  },
+  "mixes-up-near-ones": {
+   "looks": "swaps the two numbers, or is a step or a direction off",
+   "suggests": "may swap the two numbers, or may miss a step on the way",
+   "next": "ask of each step: across or up? how many? then put across in first place"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a point that does not belong",
+   "suggests": "may be a guess",
+   "next": "draw the walk on squared paper"
+  },
+  "mixes-the-two-axes": {
+   "looks": "says x-axis for a point on the y-axis, or the other way round",
+   "suggests": "may see the 0 and mix up the names, or think that a 0 in first place means the x-axis",
+   "next": "walk it: (0, 5) is no step across, 5 up; which line are you on?"
+  },
+  "overlooks-the-zero": {
+   "looks": "says that a point with a 0 is away from both lines",
+   "suggests": "may think that every point has steps both ways",
+   "next": "walk it: which of the two walks is missing?"
+  },
+  "any-low-number-is-on-the-axis": {
+   "looks": "takes a point near a line, or with a 10, for one on it",
+   "suggests": "may look for a small number or for the digit 0",
+   "next": "ask: how many steps up? is that none?"
+  },
+  "gets-one-number-right": {
+   "looks": "takes a point that fits only one of the two numbers",
+   "suggests": "may stop after the first number",
+   "next": "check both numbers with a finger"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-point",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "gridPoint",
+   "params": {
+    "max": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-letter",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "gridLetter",
+   "params": {
+    "max": 8,
+    "axis": 0.3
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-walk-end",
+   "can": "walk",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "walk",
+    "pairs": [
+     {
+      "q": "From (0, 0): 2 right, then 5 up.",
+      "a": "(2, 5)",
+      "near": [
+       "(5, 2)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 5 right, then 2 up.",
+      "a": "(5, 2)",
+      "near": [
+       "(2, 5)",
+       "(6, 2)",
+       "(6, 3)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 7 up, then 3 right.",
+      "a": "(3, 7)",
+      "near": [
+       "(7, 3)",
+       "(4, 7)",
+       "(3, 8)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 3 up, then 7 right.",
+      "a": "(7, 3)",
+      "near": [
+       "(3, 7)",
+       "(6, 3)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 1 right, then 4 up.",
+      "a": "(1, 4)",
+      "near": [
+       "(4, 1)",
+       "(2, 5)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 4 right, then 1 up.",
+      "a": "(4, 1)",
+      "near": [
+       "(1, 4)",
+       "(5, 2)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 2 up, then 6 right.",
+      "a": "(6, 2)",
+      "near": [
+       "(2, 6)",
+       "(5, 2)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 6 up, then 2 right.",
+      "a": "(2, 6)",
+      "near": [
+       "(6, 2)",
+       "(3, 6)",
+       "(3, 7)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 8 right, then 3 up.",
+      "a": "(8, 3)",
+      "near": [
+       "(3, 8)",
+       "(8, 4)"
+      ]
+     },
+     {
+      "q": "From (0, 0): 3 right, then 8 up.",
+      "a": "(3, 8)",
+      "near": [
+       "(8, 3)",
+       "(3, 7)"
+      ]
+     },
+     {
+      "q": "From (3, 5): 2 right, then 1 down.",
+      "a": "(5, 4)",
+      "near": [
+       "(4, 5)",
+       "(1, 4)"
+      ]
+     },
+     {
+      "q": "From (4, 1): 3 right, then 4 up.",
+      "a": "(7, 5)",
+      "near": [
+       "(8, 4)"
+      ]
+     },
+     {
+      "q": "From (6, 6): 2 left, then 1 up.",
+      "a": "(4, 7)",
+      "near": [
+       "(4, 5)"
+      ]
+     },
+     {
+      "q": "From (2, 3): 4 right, then 3 up.",
+      "a": "(6, 6)",
+      "near": []
+     },
+     {
+      "q": "From (5, 2): 1 left, then 3 up.",
+      "a": "(4, 5)",
+      "near": [
+       "(5, 4)"
+      ]
+     },
+     {
+      "q": "From (1, 7): 3 right, then 3 down.",
+      "a": "(4, 4)",
+      "near": [
+       "(5, 4)",
+       "(4, 5)"
+      ]
+     },
+     {
+      "q": "From (7, 4): 4 left, then 2 up.",
+      "a": "(3, 6)",
+      "near": [
+       "(6, 3)",
+       "(3, 7)"
+      ]
+     },
+     {
+      "q": "From (3, 3): 5 right, then 1 up.",
+      "a": "(8, 4)",
+      "near": []
+     },
+     {
+      "q": "From (8, 6): 3 left, then 2 down.",
+      "a": "(5, 4)",
+      "near": [
+       "(4, 5)",
+       "(6, 3)"
+      ]
+     },
+     {
+      "q": "From (4, 8): 2 right, then 5 down.",
+      "a": "(6, 3)",
+      "near": [
+       "(3, 6)",
+       "(7, 3)",
+       "(2, 5)"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "on-a-line-or-not",
+   "can": "axis",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "axis",
+    "groups": {
+     "x": "on the x-axis",
+     "y": "on the y-axis",
+     "none": "on neither"
+    },
+    "items": [
+     {
+      "t": "(1, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(3, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(4, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(6, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(7, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(10, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(20, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(2, 0)",
+      "g": "x",
+      "e": {
+       "y": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 1)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 3)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 5)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 6)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 8)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 10)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 20)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(0, 2)",
+      "g": "y",
+      "e": {
+       "x": "mixes-the-two-axes",
+       "none": "overlooks-the-zero"
+      }
+     },
+     {
+      "t": "(1, 1)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     },
+     {
+      "t": "(10, 3)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     },
+     {
+      "t": "(4, 4)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     },
+     {
+      "t": "(3, 10)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     },
+     {
+      "t": "(1, 8)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     },
+     {
+      "t": "(10, 10)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     },
+     {
+      "t": "(20, 1)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     },
+     {
+      "t": "(5, 2)",
+      "g": "none",
+      "e": {
+       "x": "any-low-number-is-on-the-axis",
+       "y": "any-low-number-is-on-the-axis"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-picture-in-numbers",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "(1, 1), (1, 4), (3, 6), (5, 4), (5, 1)",
+      "j": "the last one also to the first",
+      "a": "a house with a pointed roof",
+      "s": "the house lies on its side, roof to the right"
+     },
+     {
+      "p": "(4, 1), (4, 7), (2, 5), (4, 7), (6, 5)",
+      "j": "the last one to nothing more",
+      "a": "an arrow that points up",
+      "s": "the arrow points to the right"
+     },
+     {
+      "p": "(1, 3), (2, 1), (6, 1), (7, 3), (1, 3), (4, 3), (4, 7)",
+      "j": "the last one to nothing more",
+      "a": "a boat with a mast",
+      "s": "the boat stands on end, mast to the right"
+     },
+     {
+      "p": "(2, 1), (2, 5), (5, 1), (5, 5)",
+      "j": "the last one to nothing more",
+      "a": "the letter N",
+      "s": "a letter Z as seen in a mirror"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | ruler",
+   "setup": "each of you draws a grid from 0 to 8, numbers at the lines | read these points aloud, one after another: {p}",
+   "ask": "your child marks each point as it is read and joins it to the one before: {j} | ask: what is it? | answer: {a} | then your child draws a picture on a grid in secret, writes the list, and reads it to you; compare the two pictures",
+   "watch": [
+    {
+     "see": "gets {a}",
+     "means": "may read pairs safely",
+     "next": "ask: what would come out if you swapped all the numbers? guess first, then try: {s}"
+    },
+    {
+     "see": "gets this instead: {s}",
+     "means": "has gone up by the first number every time",
+     "next": "start again at the first point: which number is the way across?"
+    },
+    {
+     "see": "writes numbers in the spaces",
+     "means": "that names squares, as on many maps",
+     "next": "put 0 where the two lines meet, 1 at the next line"
+    },
+    {
+     "see": "one point is off, the picture looks bent",
+     "means": "one slip in counting",
+     "next": "ask: which point looks wrong? check that one"
+    },
+    {
+     "see": "own list does not work for you",
+     "means": "somebody must find the slip: a real job",
+     "next": "read it back slowly, one point at a time"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-true-on-the-grid",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "(3, 5) and (5, 3) are the same place, since they have the same numbers",
+      "a": "no: 3 across and 5 up is another place than 5 across and 3 up"
+     },
+     {
+      "c": "if I swap the numbers of (4, 4), I stay where I am",
+      "a": "yes: both numbers are the same"
+     },
+     {
+      "c": "there is no point (0, 6), because 0 is nothing",
+      "a": "no: it is a point on the y-axis, 6 up and no step across"
+     },
+     {
+      "c": "to get to (4, 2) I may go up first",
+      "a": "yes: 2 up, then 4 to the right, ends in the same place; only the order in which the pair is written is fixed"
+     },
+     {
+      "c": "between two lines there are no points",
+      "a": "no: (2 1/2, 3) lies halfway between two lines"
+     },
+     {
+      "c": "all points on the x-axis have 0 as their second number",
+      "a": "yes: no step up"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw a grid from 0 to 8",
+   "ask": "say: somebody says: {c} | ask: is that true? show me on the grid | answer: {a}",
+   "watch": [
+    {
+     "see": "decides, and shows it with a point",
+     "means": "may use the grid as proof",
+     "next": "your child makes up a claim for you, true or false"
+    },
+    {
+     "see": "decides with no reason",
+     "means": "ask on",
+     "next": "say: show me a point that proves it"
+    },
+    {
+     "see": "says that it cannot be, because you ask",
+     "means": "some of these claims are true",
+     "next": "say: try it before you decide"
+    },
+    {
+     "see": "mixes up across and up",
+     "means": "common, also in people who know it",
+     "next": "write across, up under the two numbers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "numbers below 0": "later topic",
+  "drawing the graph of a rule": "later topic"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10182025",
+  "https://www.cpalms.org/PreviewStandard/Preview/15413 (summary only)"
+ ],
+ "lines": {
+  "walk": "Where do you end up?",
+  "walk.why": "steps to the right or left change the first number; steps up or down change the second; it does not matter which you walk first",
+  "axis": "Where does this point lie? The x-axis goes across, the y-axis goes up.",
+  "axis.x": "the second number is 0: no step up, so the point stays on the line that goes across",
+  "axis.y": "the first number is 0: no step to the right, so the point stays on the line that goes up",
+  "axis.none": "neither number is 0: the point is away from both lines"
+ }
+}

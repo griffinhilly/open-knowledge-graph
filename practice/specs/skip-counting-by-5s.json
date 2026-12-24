@@ -1,0 +1,311 @@
+{
+ "topic": "skip-counting-by-5s",
+ "understand": {
+  "total": "the number said is the total so far, not how many fives",
+  "part": "a group that is not a full five is counted in ones",
+  "digits": "counting from 5, the last digits take turns: 5, 0, 5, 0, because two fives make ten",
+  "start": "from another number the jump is still 5: 3, 8, 13, 18"
+ },
+ "can": {
+  "fives": {
+   "claim": "produce",
+   "does": "finds how many are in groups of five"
+  },
+  "money": {
+   "claim": "transfer",
+   "does": "counts nickels by 5s"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "goes on by 5s, forward and back, from any number"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "counts by 5s when the last group is not full"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why fives and tens give the same total"
+  }
+ },
+ "errors": {
+  "counts-one-group": {
+   "looks": "gives the number in one group",
+   "suggests": "may stop after the first group",
+   "next": "point to each group in turn: does this one count too?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may be a slip in counting",
+   "next": "go through it once more, slowly"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers: 4 groups of 5 is 9",
+   "suggests": "may add groups and dots",
+   "next": "count one group, write 5; then the next, write 10"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups",
+   "next": "write the total after each group, then count the groups"
+  },
+  "counts-the-coins": {
+   "looks": "gives the number of coins",
+   "suggests": "may count each coin as one cent",
+   "next": "ask: how much is this one coin worth? and these two together?"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "takes a nickel for ten cents or a dime for five",
+   "suggests": "may go by size: the dime is smaller and worth more",
+   "next": "lay one of each side by side and say both values"
+  },
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may have dropped the jump and gone back to ones",
+   "next": "ask: how much is it from each number to the next? add that again"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes back where the row goes on, or the other way round",
+   "suggests": "may have lost the way the row runs",
+   "next": "ask: do the numbers get larger or smaller?"
+  },
+  "gives-the-step": {
+   "looks": "types the size of the jump, not the number",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that is the rule; now use it once"
+  },
+  "counts-the-groups": {
+   "looks": "gives the number of groups",
+   "suggests": "may count the groups and not the dots",
+   "next": "touch one group: how many dots are here? so what do we say for this one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "dots-in-fives",
+   "can": "fives",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     2,
+     8
+    ],
+    "each": [
+     5,
+     5
+    ],
+    "as": [
+     "plates",
+     "rows"
+    ],
+    "plain": true
+   },
+   "items": 8
+  },
+  {
+   "id": "a-row-of-nickels",
+   "can": "money",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "coinSum",
+   "params": {
+    "coins": {
+     "nickel": [
+      2,
+      9
+     ]
+    },
+    "max": 45
+   },
+   "items": 8
+  },
+  {
+   "id": "find-the-missing-number",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     5,
+     5
+    ],
+    "max": 100,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "some-fingers-are-hidden",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 3,
+      "T": 15,
+      "k": 1,
+      "W": 14,
+      "c": "5, 10, 15",
+      "less": 10
+     },
+     {
+      "n": 4,
+      "T": 20,
+      "k": 2,
+      "W": 18,
+      "c": "5, 10, 15, 20",
+      "less": 15
+     },
+     {
+      "n": 5,
+      "T": 25,
+      "k": 1,
+      "W": 24,
+      "c": "5, 10, 15, 20, 25",
+      "less": 20
+     },
+     {
+      "n": 6,
+      "T": 30,
+      "k": 3,
+      "W": 27,
+      "c": "5, 10, 15, 20, 25, 30",
+      "less": 25
+     },
+     {
+      "n": 7,
+      "T": 35,
+      "k": 2,
+      "W": 33,
+      "c": "5, 10, 15, 20, 25, 30, 35",
+      "less": 30
+     }
+    ]
+   },
+   "materials": "paper and pencil | a slip of paper",
+   "setup": "trace or draw {n} open hands in a row, five fingers on each",
+   "ask": "ask: how many fingers? count by 5s | then lay the slip over {k} of the fingers on the last hand | ask: how many can you see now? what is the shortest way to find out? | answer: {T} fingers: {c} | then {W}",
+   "watch": [
+    {
+     "see": "says {T}, then takes {k} away",
+     "means": "may use the count by 5s as a tool",
+     "next": "cover the same number on a second hand too: how many now?"
+    },
+    {
+     "see": "counts by 5s up to {less}, then goes on by ones",
+     "means": "right | another good way",
+     "next": "ask: could you also start from {T}?"
+    },
+    {
+     "see": "still says {T}",
+     "means": "may count every hand as five, whatever can be seen",
+     "next": "look at the last hand alone: how many fingers show?"
+    },
+    {
+     "see": "says {less}",
+     "means": "may leave out the whole hand",
+     "next": "ask: are there fingers left to see on it?"
+    },
+    {
+     "see": "counts every finger by ones",
+     "means": "right and slow",
+     "next": "count one hand to see that it is five, then try by 5s"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-pile-in-tens",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 20,
+      "f": 4,
+      "t": 2,
+      "c": "5, 10, 15, 20",
+      "d": "10, 20"
+     },
+     {
+      "n": 30,
+      "f": 6,
+      "t": 3,
+      "c": "5, 10, 15, 20, 25, 30",
+      "d": "10, 20, 30"
+     },
+     {
+      "n": 40,
+      "f": 8,
+      "t": 4,
+      "c": "5, 10, 15, 20, 25, 30, 35, 40",
+      "d": "10, 20, 30, 40"
+     },
+     {
+      "n": 50,
+      "f": 10,
+      "t": 5,
+      "c": "5, 10, 15, 20, 25, 30, 35, 40, 45, 50",
+      "d": "10, 20, 30, 40, 50"
+     }
+    ]
+   },
+   "materials": "{n} pencil marks or dots that can be ringed | paper and two colors of pencil",
+   "setup": "draw {n} dots in rows of five, not saying how many",
+   "ask": "child rings the dots in fives and counts by 5s | ask before the next step: if we ring them in tens, will the total be more, fewer or the same? will there be more rings or fewer? | then ring tens in the other color and count by 10s | ask: why? | answer: {n} both times | {f} rings of five: {c} | {t} rings of ten: {d}",
+   "watch": [
+    {
+     "see": "says same total, half as many rings, since two fives make a ten",
+     "means": "may see how the two counts fit together",
+     "next": "ask: which count did not say 5, 15 or 25? why?"
+    },
+    {
+     "see": "expects more, because ten is more than five",
+     "means": "may mix up the size of a ring and the number of dots",
+     "next": "ask: did we draw any new dots?"
+    },
+    {
+     "see": "gives the number of rings as the total",
+     "means": "may count rings, not dots",
+     "next": "touch one ring: how many dots are in here?"
+    },
+    {
+     "see": "rings a wrong number of dots",
+     "means": "a slip that spoils both counts",
+     "next": "count the dots in each ring once more"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tally marks, clock, covered numbers, which numbers come": "skip-counting-by-5s-fluency",
+  "minutes on a real clock": "telling-time-to-5-minutes"
+ },
+ "sources": [
+  "https://portal.ct.gov/-/media/sde/ct-core-standards/2014/07/ctdt_gr2_nbt_2.pdf"
+ ]
+}

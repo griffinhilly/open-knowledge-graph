@@ -1,0 +1,337 @@
+{
+ "topic": "number-writing-1-20",
+ "understand": {
+  "place": "in a number with two digits the place matters: 14 and 41 are different",
+  "heard": "from thirteen to nineteen we hear the small part first and write it on the right",
+  "row": "11 to 19 look like 1 to 9 with a 1 in front; 20 starts with 2",
+  "change": "one more often changes only the digit on the right; from 19 to 20 both change"
+ },
+ "can": {
+  "row": {
+   "claim": "recognize",
+   "does": "uses the row 1 to 10 to write the row 11 to 20"
+  },
+  "hear": {
+   "claim": "produce",
+   "does": "hears a number from 11 to 20 and writes it so that it can be found again"
+  },
+  "boss": {
+   "claim": "explain",
+   "does": "tells which sign goes where"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "changes a written number when one more comes or one goes"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "the-row-below",
+   "can": "row",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "done": "11, 12, 15, 18 and 20",
+      "todo": "13, 14, 16, 17 and 19",
+      "eg": "13",
+      "top": "3"
+     },
+     {
+      "done": "11, 13, 14, 17 and 19",
+      "todo": "12, 15, 16, 18 and 20",
+      "eg": "16",
+      "top": "6"
+     }
+    ]
+   },
+   "materials": "a sheet with two rows of ten boxes, one row right below the other | crayon",
+   "setup": "top row: write 1 to 10 | bottom row: write in their places {done}",
+   "ask": "ask child to write the numbers that are missing below: {todo} | then: look at the top row and the bottom row. What is the same? what is different? | answer: below 1 to 9 stands the same sign with a 1 in front; below 10 stands 20",
+   "watch": [
+    {
+     "see": "fills them in, tells what repeats",
+     "means": "may see how the teen numbers are made",
+     "next": "cover the top row: write one of them again"
+    },
+    {
+     "see": "writes all the small signs first, then the ones in front",
+     "means": "has found the pattern",
+     "next": "ask: what does that 1 in front tell us?"
+    },
+    {
+     "see": "writes one with the signs changed round",
+     "means": "may go by the way it sounds",
+     "next": "read {eg} together, look up at the {top} above it: where does the 1 go?"
+    },
+    {
+     "see": "counts from one to find each",
+     "means": "a good way",
+     "next": "start at 11 instead"
+    },
+    {
+     "see": "has had enough after two",
+     "means": "two are plenty",
+     "next": "you write the rest, child reads them"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "coat-tickets",
+   "can": "hear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "nums": "12, 15 and 18",
+      "eg": "15",
+      "name": "fifteen",
+      "swap": "51"
+     },
+     {
+      "nums": "11, 14 and 17",
+      "eg": "14",
+      "name": "fourteen",
+      "swap": "41"
+     },
+     {
+      "nums": "13, 16 and 20",
+      "eg": "16",
+      "name": "sixteen",
+      "swap": "61"
+     },
+     {
+      "nums": "12, 17 and 19",
+      "eg": "17",
+      "name": "seventeen",
+      "swap": "71"
+     }
+    ]
+   },
+   "materials": "three strips of paper | crayon | three soft toys | three socks as their coats",
+   "setup": "fold each strip in half and open it again, draw a line along the bottom of each half to show which way up | the toys want to leave their coats",
+   "ask": "adult says one number at a time, shows nothing: {nums} | child writes it on both halves of a strip | adult tears it in two: one half for the toy, one on its coat | mix the coats | ask: which coat belongs to which toy? | child finds them by the tickets",
+   "watch": [
+    {
+     "see": "both halves say the right number, and the coat is found",
+     "means": "may write what is heard so that it can be used",
+     "next": "swap: you write, child runs the coat room"
+    },
+    {
+     "see": "one half says {eg}, the other {swap}",
+     "means": "knows the signs | their places may not be settled",
+     "next": "ask: which one says {name}? the 1 for the ten stands on the left"
+    },
+    {
+     "see": "both halves say {swap}",
+     "means": "may write what is heard first | common",
+     "next": "draw one long line and some dots for {name}: the ten is written on the left"
+    },
+    {
+     "see": "a sign is back to front, the places are right",
+     "means": "common while learning, and still {name} if you can read it",
+     "next": "go on with the game"
+    },
+    {
+     "see": "does not know how one is written",
+     "means": "may be new",
+     "next": "find it on a calendar and copy it"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things | paper: not for a child who mouths things"
+  },
+  {
+   "id": "my-hand-does-not-know",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "sixteen",
+      "right": "16",
+      "say": "a 1, then a 6 on its right",
+      "oops": "61"
+     },
+     {
+      "name": "thirteen",
+      "right": "13",
+      "say": "a 1, then a 3 on its right",
+      "oops": "31"
+     },
+     {
+      "name": "eighteen",
+      "right": "18",
+      "say": "a 1, then an 8 on its right",
+      "oops": "81"
+     },
+     {
+      "name": "twelve",
+      "right": "12",
+      "say": "a 1, then a 2 on its right",
+      "oops": "21"
+     },
+     {
+      "name": "twenty",
+      "right": "20",
+      "say": "a 2, then a 0 on its right",
+      "oops": "02"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "sit side by side, facing the same way | your hand can write 0 to 9, but does not know how to put them together",
+   "ask": "say: I want to write {name}. Which sign first? and then? where does it go? | write just what you are told; if no place is named, put the second sign on the right | then: read it. Is it what we wanted, or do we change something? | answer: {right}: {say}",
+   "watch": [
+    {
+     "see": "names the signs and their places",
+     "means": "may know how the number is built",
+     "next": "ask: what would you tell my hand for the next number?"
+    },
+    {
+     "see": "names them the other way round, so that {oops} stands there",
+     "means": "may go by the ear, or not be sure of the places",
+     "next": "leave it there, write {right} below: which one says {name}?"
+    },
+    {
+     "see": "starts with the sign on the right, then sends the other to its left",
+     "means": "right: the place counts, not which was written first",
+     "next": "say: that works too; most people start on the left"
+    },
+    {
+     "see": "says: just write {name}",
+     "means": "knows the name",
+     "next": "say: my hand does not know that word; which signs does it need?"
+    },
+    {
+     "see": "takes the crayon and writes it",
+     "means": "can do more than tell",
+     "next": "read it aloud; then child tells you why it goes that way"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "change-only-what-must",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "from": "14",
+      "act": "one more comes",
+      "to": "15",
+      "ans": "only the right one: 4 becomes 5",
+      "slip": "changes the sign on the left",
+      "hint": "may not know yet which one tells the loose ones",
+      "then": "point to the full row, then to the loose ones: which sign tells about these?"
+     },
+     {
+      "from": "17",
+      "act": "one more comes",
+      "to": "18",
+      "ans": "only the right one: 7 becomes 8",
+      "slip": "changes the sign on the left",
+      "hint": "may not know yet which one tells the loose ones",
+      "then": "point to the full row, then to the loose ones: which sign tells about these?"
+     },
+     {
+      "from": "19",
+      "act": "one more comes",
+      "to": "20",
+      "ans": "both: the ten ones make a second ten",
+      "slip": "changes one sign only, so that 10 or 29 stands there",
+      "hint": "one sign is often enough; here both have to change",
+      "then": "read it aloud, then count: is that what lies here?"
+     },
+     {
+      "from": "16",
+      "act": "one goes away",
+      "to": "15",
+      "ans": "only the right one: 6 becomes 5",
+      "slip": "changes the sign on the left",
+      "hint": "may not know yet which one tells the loose ones",
+      "then": "point to the full row, then to the loose ones: which sign tells about these?"
+     },
+     {
+      "from": "10",
+      "act": "one more comes",
+      "to": "11",
+      "ans": "only the right one: 0 becomes 1",
+      "slip": "changes the sign on the left",
+      "hint": "may not know yet which one tells the loose ones",
+      "then": "point to the full row, then to the loose ones: which sign tells about these?"
+     },
+     {
+      "from": "20",
+      "act": "one goes away",
+      "to": "19",
+      "ans": "both: one of the two tens is broken up",
+      "slip": "changes one sign only, so that 10 or 29 stands there",
+      "hint": "one sign is often enough; here both have to change",
+      "then": "read it aloud, then count: is that what lies here?"
+     }
+    ]
+   },
+   "materials": "20 large blocks or socks | paper, pencil, eraser",
+   "setup": "lay out {from} in rows of ten, the rest below | child counts them and writes {from}, big",
+   "ask": "{act}: do it while child watches | ask: how many now? | then: what do we have to rub out, and what can stay? | child changes the number | answer: {to}; {ans}",
+   "watch": [
+    {
+     "see": "changes what has to change",
+     "means": "may link each sign to its part of the amount",
+     "next": "swap: child makes the change, you say what to rub out"
+    },
+    {
+     "see": "rubs everything out, writes {to} afresh",
+     "means": "right as well",
+     "next": "write {from} above it: what is the same, what is not?"
+    },
+    {
+     "see": "{slip}",
+     "means": "{hint}",
+     "next": "{then}"
+    },
+    {
+     "see": "counts them all again first",
+     "means": "a sure way",
+     "next": "ask: could you tell from the last number?"
+    },
+    {
+     "see": "says the new number, cannot write it",
+     "means": "saying comes before writing",
+     "next": "find it on a calendar, copy it"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | eraser and pencil: not for a child who mouths things"
+  }
+ ],
+ "left_out": {
+  "writing 1 to 9": "number-writing-1-10",
+  "a toy that writes 41 or 106, building a number from digit cards": "numeral-recognition-11-20 and number-recognition-11-20",
+  "bundles of ten, what each digit is worth": "tens-and-ones-place-value",
+  "any screen task": "nothing here can judge a written number yet; reading games are on the page numeral-recognition-11-20",
+  "neat lines": "being read is what counts"
+ }
+}

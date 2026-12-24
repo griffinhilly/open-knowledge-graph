@@ -1,0 +1,289 @@
+{
+ "topic": "sketchbook-practice-and-habit",
+ "understand": {
+  "place": "a sketchbook is a place to try, notice and collect; pages may be ugly, empty or half done",
+  "often": "short and often is easier to keep up than long and seldom; on average spread-out practice beats practice in one lump, though nobody has shown it for sketchbooks",
+  "own": "the owner decides who may look",
+  "back": "old pages show what changed, which one drawing cannot"
+ },
+ "can": {
+  "start": {
+   "claim": "produce",
+   "does": "ties a small drawing time to something that happens every day"
+  },
+  "free": {
+   "claim": "transfer",
+   "does": "uses a page for trying out, not for showing"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "finds in old pages what has changed"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "plans a fair test of a claim about practice"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "five-minutes-after",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hook": "after breakfast",
+      "spot": "on the kitchen table"
+     },
+     {
+      "hook": "when the shoes are off after school",
+      "spot": "by the front door"
+     },
+     {
+      "hook": "before brushing your teeth in the evening",
+      "spot": "beside the bed"
+     }
+    ]
+   },
+   "materials": "a cheap notebook or folded paper | a pencil that stays with it | a small calendar",
+   "setup": "the book and the pencil always lie in one place, for example {spot}",
+   "ask": "say: choose a moment that comes every day. one idea: {hook} | five minutes, one small thing you can see from there; more only if you like | make a dot on the calendar after each time | after a week ask: which days worked? what got in the way? change the moment or the place; do not blame anybody | a missed day: just go on the next day; nothing to catch up",
+   "watch": [
+    {
+     "see": "draws on most days",
+     "means": "the moment fits",
+     "next": "ask: do you want to keep it, or find a better one?"
+    },
+    {
+     "see": "forgets often",
+     "means": "the book may be out of sight",
+     "next": "put it where the hand goes at that moment"
+    },
+    {
+     "see": "is upset about a gap in the dots",
+     "means": "the dots have become the goal",
+     "next": "stop the dots; the drawing counts, not the row"
+    },
+    {
+     "see": "does not want to any more",
+     "means": "may need another way in",
+     "next": "leave the book lying about; draw in your own beside your child"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  },
+  {
+   "id": "a-page-that-may-go-wrong",
+   "can": "free",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "odd": "with the other hand"
+     },
+     {
+      "odd": "with eyes closed"
+     },
+     {
+      "odd": "from a photo that is turned upside down"
+     },
+     {
+      "odd": "with two pencils held together"
+     }
+    ]
+   },
+   "materials": "the sketchbook | pencils | something small to draw",
+   "setup": "say: this page is for trying. nobody will look unless you ask them to",
+   "ask": "say: draw it {odd}. what does the pencil do that you never do? | fill the page, stop when you like | you do one too, in your own book | nobody says good or bad | if your child wants to talk: what surprised you?",
+   "watch": [
+    {
+     "see": "laughs and tries more",
+     "means": "the page is free",
+     "next": "let your child invent the next odd way"
+    },
+    {
+     "see": "rubs out or tears out the page",
+     "means": "may fear being judged",
+     "next": "show your own odd page; leave the book alone for today"
+    },
+    {
+     "see": "hides the page",
+     "means": "it is a private page",
+     "next": "do not ask to see it"
+    }
+   ],
+   "safety": "sitting down, also with eyes closed; pencil points away from eyes, nobody close by | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "jar-of-small-tasks",
+   "can": "free",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k1": "something in this room that nobody looks at",
+      "k2": "an animal with a job",
+      "k3": "ten different ways to draw rain"
+     },
+     {
+      "k1": "the inside of a drawer",
+      "k2": "a machine for lazy mornings",
+      "k3": "one leaf, very big"
+     },
+     {
+      "k1": "your breakfast, half eaten",
+      "k2": "a house for a snail",
+      "k3": "a page of only circles"
+     }
+    ]
+   },
+   "materials": "slips of paper | a jar or box | a pencil | the sketchbook",
+   "setup": "your child writes or draws ten tasks for days without an idea",
+   "ask": "say: some for looking, such as {k1}; some for inventing, such as {k2}; some for trying out, such as {k3} | fold them; draw one out when no idea comes | you may put it back once",
+   "watch": [
+    {
+     "see": "writes tasks that make you want to begin",
+     "means": "knows what starts a drawing",
+     "next": "ask for two for yourself"
+    },
+    {
+     "see": "writes only names of things",
+     "means": "fine too",
+     "next": "add: from above, very small, in the dark"
+    },
+    {
+     "see": "puts every slip back",
+     "means": "none fits today",
+     "next": "draw the jar"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things | scissors blunt, sitting down"
+  },
+  {
+   "id": "page-one-again",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "gap": "after about four weeks"
+     },
+     {
+      "gap": "when the book is half full"
+     },
+     {
+      "gap": "when the last page is done"
+     }
+    ]
+   },
+   "materials": "a sketchbook with at least ten pages used | a pencil",
+   "setup": "do this {gap}; ask first whether you may look along",
+   "ask": "say: find an early page with something that is still here. draw the same thing again, without looking at the old page | then compare | ask: what do you see now that you did not draw then? what did you do better the first time? | your child may put a small mark on three pages to come back to: one idea, one question, one that went wrong in an interesting way",
+   "watch": [
+    {
+     "see": "names something exact, such as a shadow or how it stands",
+     "means": "sees more now",
+     "next": "ask: what will you look at next time?"
+    },
+    {
+     "see": "finds the old one better",
+     "means": "may well be; drawings go up and down",
+     "next": "ask: what does it have? borrow it"
+    },
+    {
+     "see": "sees no difference",
+     "means": "may be too soon",
+     "next": "compare one small part only"
+    },
+    {
+     "see": "does not want you to look",
+     "means": "the book is private",
+     "next": "your child compares alone"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  },
+  {
+   "id": "is-daily-really-better",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "ten minutes every day helps more than seventy minutes on Sunday",
+      "fair": "the total time is the same, and the thing to draw at the start and end is the same"
+     },
+     {
+      "claim": "drawing in the morning goes better than in the evening",
+      "fair": "the number of minutes and the kind of thing are the same, only the hour of the day changes"
+     },
+     {
+      "claim": "copying photos helps more than looking at real things",
+      "fair": "the time is the same, and the test at the end is on a new thing"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "read the claim to your child: {claim}",
+   "ask": "say: someone says so. how could we find out? | your child plans: who does what, for how long, what is the same, what do we compare at the end, and who judges without knowing which is which? | for you: a fair plan has at least this: {fair} | ask: if it works for you, does it work for everybody? | you need not carry it out; if you want to, do it for two weeks",
+   "watch": [
+    {
+     "see": "keeps the total time or the task the same",
+     "means": "knows what makes a test fair",
+     "next": "ask: how many people would you need?"
+    },
+    {
+     "see": "says that the claim must be true, since grown-ups say it",
+     "means": "trusts the speaker",
+     "next": "ask: how would they know?"
+    },
+    {
+     "see": "lets each person judge their own drawings",
+     "means": "may not see the trouble",
+     "next": "say: mix the drawings, names on the back, somebody else sorts them"
+    },
+    {
+     "see": "says that liking it also counts",
+     "means": "a good point",
+     "next": "ask: how would you measure that?"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "marks for pages, rewards, longest row of days": "they can turn drawing into a duty",
+  "drawing people on the bus": "ask people first; draw those at home",
+  "what to draw like": "never judged"
+ },
+ "sources": [
+  "https://gwern.net/doc/psychology/spaced-repetition/1999-donovan.pdf",
+  "https://digitalcommons.unl.edu/dissertations/AAI8722406/"
+ ]
+}

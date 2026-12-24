@@ -1,0 +1,531 @@
+{
+ "topic": "musical-vocabulary",
+ "understand": {
+  "why": "exact words help people who make music together: they know what to change",
+  "words": "melody, rhythm, beat, tempo, dynamics, pitch, timbre, harmony, crescendo, rest, form",
+  "apart": "tempo is speed, dynamics is loudness, pitch is high or low, rhythm is long and short: four different things that often change together",
+  "timbre": "timbre (say TAM-ber) is the color of a sound: why you know a voice on the phone",
+  "plain": "plain words are fine too; a term is good when it saves a long explanation"
+ },
+ "can": {
+  "term": {
+   "claim": "recognize",
+   "does": "knows what each word means"
+  },
+  "spot": {
+   "claim": "recognize",
+   "does": "hears which side of the music a remark is about"
+  },
+  "boss": {
+   "claim": "produce",
+   "does": "gives clear orders with the words"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "turns a vague remark into a clear one"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "describes a piece so that somebody can guess it"
+  }
+ },
+ "errors": {
+  "tempo-or-dynamics": {
+   "looks": "mixes speed and loudness",
+   "suggests": "they often change together",
+   "next": "clap slow and loud, then fast and soft, and name each"
+  },
+  "tempo-or-rhythm": {
+   "looks": "mixes the speed with the pattern of long and short",
+   "suggests": "both are about time",
+   "next": "clap one pattern slowly, then quickly: the rhythm stays"
+  },
+  "timbre-or-dynamics": {
+   "looks": "takes the color of a sound for its loudness",
+   "suggests": "bright sounds can seem loud",
+   "next": "let two people say “hello” equally softly: who was it?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-word",
+   "can": "term",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "term",
+    "pairs": [
+     {
+      "q": "the line of notes you hum when you remember a song",
+      "a": "melody",
+      "near": [
+       "harmony",
+       "rhythm"
+      ]
+     },
+     {
+      "q": "the pattern of long and short sounds",
+      "a": "rhythm",
+      "near": [
+       "beat",
+       "tempo"
+      ]
+     },
+     {
+      "q": "the even pulse you can walk to",
+      "a": "beat",
+      "near": [
+       "rhythm",
+       "tempo"
+      ]
+     },
+     {
+      "q": "how fast or slow the music goes",
+      "a": "tempo",
+      "near": [
+       "dynamics",
+       "beat"
+      ]
+     },
+     {
+      "q": "how loud or soft the music is",
+      "a": "dynamics",
+      "near": [
+       "tempo",
+       "timbre"
+      ]
+     },
+     {
+      "q": "how high or low a note is",
+      "a": "pitch",
+      "near": [
+       "dynamics",
+       "timbre"
+      ]
+     },
+     {
+      "q": "what makes a flute and a violin sound different on the same note",
+      "a": "timbre",
+      "near": [
+       "pitch",
+       "dynamics"
+      ]
+     },
+     {
+      "q": "other notes sounding at the same time that go with the tune",
+      "a": "harmony",
+      "near": [
+       "melody",
+       "timbre"
+      ]
+     },
+     {
+      "q": "growing louder bit by bit",
+      "a": "crescendo",
+      "near": [
+       "tempo",
+       "dynamics"
+      ]
+     },
+     {
+      "q": "a silence that lasts a set time",
+      "a": "rest",
+      "near": [
+       "beat",
+       "rhythm"
+      ]
+     },
+     {
+      "q": "the order of the parts, such as verse and chorus",
+      "a": "form",
+      "near": [
+       "melody",
+       "rhythm"
+      ]
+     }
+    ],
+    "flip": true
+   }
+  },
+  {
+   "id": "what-is-the-remark-about",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "talk",
+    "groups": {
+     "t": "tempo",
+     "d": "dynamics",
+     "r": "rhythm",
+     "c": "timbre"
+    },
+    "items": [
+     {
+      "t": "“Let us take it a bit quicker.”",
+      "g": "t",
+      "e": {
+       "d": "tempo-or-dynamics",
+       "r": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“It drags, like walking in mud.”",
+      "g": "t",
+      "e": {
+       "d": "tempo-or-dynamics",
+       "r": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“Nobody can sing the words at this speed.”",
+      "g": "t",
+      "e": {
+       "r": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“Slow down in the last line.”",
+      "g": "t",
+      "e": {
+       "d": "tempo-or-dynamics",
+       "r": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“We are rushing.”",
+      "g": "t",
+      "e": {
+       "d": "tempo-or-dynamics",
+       "r": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“Keep the chorus just as slow as the verse.”",
+      "g": "t",
+      "e": {
+       "r": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“I can hardly hear you.”",
+      "g": "d",
+      "e": {
+       "t": "tempo-or-dynamics",
+       "c": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“The drums cover the singer.”",
+      "g": "d",
+      "e": {
+       "c": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“Start like a whisper, and grow.”",
+      "g": "d",
+      "e": {
+       "t": "tempo-or-dynamics",
+       "c": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“More quietly, please, the baby is asleep.”",
+      "g": "d",
+      "e": {
+       "t": "tempo-or-dynamics",
+       "c": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“Make the last note the strongest.”",
+      "g": "d",
+      "e": {
+       "c": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“The chorus should be louder than the verse.”",
+      "g": "d",
+      "e": {
+       "t": "tempo-or-dynamics",
+       "c": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“First a long note, then two short ones.”",
+      "g": "r",
+      "e": {
+       "t": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“You held the third note too long.”",
+      "g": "r",
+      "e": {
+       "t": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“It goes long, short, long, short, like a skip.”",
+      "g": "r",
+      "e": {
+       "t": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“Both notes are the same length.”",
+      "g": "r",
+      "e": {
+       "t": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“Clap it for me: long, long, short, short, long.”",
+      "g": "r",
+      "e": {
+       "t": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“The second note is only half as long.”",
+      "g": "r",
+      "e": {
+       "t": "tempo-or-rhythm"
+      }
+     },
+     {
+      "t": "“On the cello it sounds warm, on the trumpet bright.”",
+      "g": "c",
+      "e": {
+       "d": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“I knew it was you by your voice.”",
+      "g": "c",
+      "e": {
+       "d": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“Hit it with a wooden spoon, metal sounds too hard.”",
+      "g": "c",
+      "e": {
+       "d": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“The same note sounds airy on the flute.”",
+      "g": "c",
+      "e": {
+       "d": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“Her voice is a little rough, his is smooth.”",
+      "g": "c",
+      "e": {
+       "d": "timbre-or-dynamics"
+      }
+     },
+     {
+      "t": "“A plucked string and a bowed one do not sound alike.”",
+      "g": "c",
+      "e": {
+       "d": "timbre-or-dynamics"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-word-is-my-order",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tune": "a song you both know",
+      "words": "tempo and dynamics"
+     },
+     {
+      "tune": "one long note",
+      "words": "pitch and crescendo"
+     },
+     {
+      "tune": "a tune you make up",
+      "words": "rest and tempo"
+     },
+     {
+      "tune": "a song from school",
+      "words": "rhythm and dynamics"
+     }
+    ]
+   },
+   "materials": "your voices, or a pot and a spoon",
+   "setup": "you hum {tune} again and again | child is the leader and may only talk, not sing or show",
+   "ask": "child gives orders with these words: {words} | you do exactly what was said, no more | if the order is not clear, do something else that also fits | child says it more exactly | after three orders swap",
+   "watch": [
+    {
+     "see": "gives orders with only one meaning",
+     "means": "the words work",
+     "next": "ask for two changes in one order"
+    },
+    {
+     "see": "says: faster, for louder",
+     "means": "speed and loudness are mixed",
+     "next": "do exactly that, faster, and let child find out"
+    },
+    {
+     "see": "shows it instead",
+     "means": "knows it, the word is missing",
+     "next": "offer the word, then child gives the order again"
+    },
+    {
+     "see": "uses plain words, such as: slower",
+     "means": "clear and right",
+     "next": "say: yes; musicians call that the tempo"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "say-it-so-they-know",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "vague": "Make that part, you know, bigger.",
+      "clear": "Make a crescendo in the second line."
+     },
+     {
+      "vague": "It sounds wrong at the end.",
+      "clear": "The last note is too short; hold it for four beats."
+     },
+     {
+      "vague": "You are all over the place.",
+      "clear": "Listen to the drum and keep one tempo."
+     },
+     {
+      "vague": "Can you make it nicer?",
+      "clear": "Sing the verse more softly and leave a rest before the chorus."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: in a rehearsal somebody says: “{vague}” | the others look at each other",
+   "ask": "ask: what could they mean? find two things | child says it anew so that the players know what to do | for example: “{clear}” | try it with a song",
+   "watch": [
+    {
+     "see": "finds a clear order",
+     "means": "knows what players need",
+     "next": "ask: is there another meaning?"
+    },
+    {
+     "see": "adds a hard word that does not fit",
+     "means": "the term is still new",
+     "next": "ask: what would the drummer do now?"
+    },
+    {
+     "see": "says it well with no term",
+     "means": "clear is what counts",
+     "next": "offer the short word as well"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over"
+  },
+  {
+   "id": "guess-my-song",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "two",
+      "three",
+      "four"
+     ]
+    }
+   },
+   "materials": "songs that you both know",
+   "setup": "child thinks of a song and does not say its name, its words or who sings it",
+   "ask": "child describes it with at least {n} of these: tempo, dynamics, rhythm, melody, timbre, form, beat | you may ask questions with the same words | guess | then you describe one | ask: which clue helped most?",
+   "watch": [
+    {
+     "see": "gives clues you could hear",
+     "means": "describes the music",
+     "next": "allow one clue fewer next time"
+    },
+    {
+     "see": "says: it is a nice one",
+     "means": "tells the liking",
+     "next": "ask: what would I hear?"
+    },
+    {
+     "see": "you cannot guess it",
+     "means": "many songs share a tempo and a beat",
+     "next": "ask for the rhythm of the first line, clapped"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "more Italian words": "dynamics-piano-and-forte has those for loud and soft",
+  "spelling the terms": "not the point",
+  "note values": "later"
+ },
+ "sources": [
+  "https://www.thenational.academy/teachers/programmes/music-primary-ks1/units/start-with-singing-changing-tempo-and-dynamics-in-our-songs/lessons/learning-about-rhythm"
+ ],
+ "lines": {
+  "term": "which word fits?",
+  "term.why": "each word names one side of the music",
+  "term.flip": "what does this word mean?",
+  "talk": "somebody says this while playing: what is it about?",
+  "talk.t": "it is about how fast or slow the beat goes",
+  "talk.d": "it is about how loud or soft it is",
+  "talk.r": "it is about which notes are long and which are short",
+  "talk.c": "it is about the color of the sound, not its strength"
+ }
+}

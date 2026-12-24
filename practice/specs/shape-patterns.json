@@ -1,0 +1,548 @@
+{
+ "topic": "shape-patterns",
+ "understand": {
+  "traits": "a shape has several traits at once: kind, color, size, the way it points",
+  "change": "to find the rule, look at one trait at a time: does it change, and in what order?",
+  "stay": "what stays the same belongs to the rule too",
+  "grow": "a growing shape has a rule for where the new pieces go",
+  "table": "the number of pieces makes a number row; draw or build to check it",
+  "ways": "three pictures can grow on in more than one way, so the rule has to be said"
+ },
+ "can": {
+  "change": {
+   "claim": "recognize",
+   "does": "tells which traits change and which stay"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "works out how many pieces a later step has"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "builds a growing shape and shows where the new pieces go"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "makes a row in which two traits change at a different beat"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "finds the rule of a shape that turns"
+  }
+ },
+ "errors": {
+  "misses-a-change": {
+   "looks": "names too few of the traits that change",
+   "suggests": "may stop after the first change",
+   "next": "go through the list: kind? color? size? the way it points?"
+  },
+  "sees-a-change-that-is-not-there": {
+   "looks": "names a trait that stays the same",
+   "suggests": "may take different shapes for different in every way",
+   "next": "cover all but two neighbors: what exactly is different?"
+  },
+  "adds-the-first-step-again": {
+   "looks": "adds the same number each time though the steps grow",
+   "suggests": "may look only at the first step",
+   "next": "write how many new pieces came at each step"
+  },
+  "stops-one-step-early": {
+   "looks": "gives the number of the step before",
+   "suggests": "may have lost count of the steps",
+   "next": "write 1, 2, 3, 4, 5 under the pictures"
+  },
+  "goes-one-step-too-far": {
+   "looks": "gives the number of a later step",
+   "suggests": "may have lost count of the steps",
+   "next": "write the number of the step under each picture"
+  },
+  "gives-the-step": {
+   "looks": "gives how many are added, not how many there are",
+   "suggests": "may have found the rule and stopped there",
+   "next": "say: that many are new; how many are there in all?"
+  },
+  "counts-shared-ones-twice": {
+   "looks": "counts what falls together at a join as if each stood alone",
+   "suggests": "may think of each shape or table by itself",
+   "next": "draw them side by side: what is lost, or used twice, where two meet?"
+  },
+  "counts-only-one-part": {
+   "looks": "counts one side or one arm only",
+   "suggests": "may see the shape in parts and forget one",
+   "next": "color each part, then count all"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-changes",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "change",
+    "items": [
+     {
+      "id": "size",
+      "show": "large red circle, small red circle, large red circle, small red circle",
+      "a": "the size",
+      "no": {
+       "the color": "sees-a-change-that-is-not-there",
+       "the shape": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "color",
+      "show": "blue square, green square, blue square, green square",
+      "a": "the color",
+      "no": {
+       "the size": "sees-a-change-that-is-not-there",
+       "the color and the shape": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "shape",
+      "show": "red triangle, red circle, red triangle, red circle",
+      "a": "the shape",
+      "no": {
+       "the shape and the color": "sees-a-change-that-is-not-there",
+       "the size": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "two1",
+      "show": "red circle, blue square, red circle, blue square",
+      "a": "the shape and the color",
+      "no": {
+       "the shape": "misses-a-change",
+       "the color": "misses-a-change"
+      }
+     },
+     {
+      "id": "two2",
+      "show": "large star, small moon, large star, small moon",
+      "a": "the shape and the size",
+      "no": {
+       "the size": "misses-a-change",
+       "the shape": "misses-a-change"
+      }
+     },
+     {
+      "id": "two3",
+      "show": "small red dot, large blue dot, small red dot, large blue dot",
+      "a": "the color and the size",
+      "no": {
+       "the color": "misses-a-change",
+       "the shape and the color": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "point",
+      "show": "arrow up, arrow right, arrow down, arrow left, arrow up",
+      "a": "the way it points",
+      "no": {
+       "the shape": "sees-a-change-that-is-not-there",
+       "the way it points and the size": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "many",
+      "show": "one star, two stars, three stars, four stars",
+      "a": "how many there are",
+      "no": {
+       "the shape": "sees-a-change-that-is-not-there",
+       "the size of each star": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "three",
+      "show": "small red circle, large blue square, small red circle, large blue square",
+      "a": "shape, color and size",
+      "no": {
+       "shape and color": "misses-a-change",
+       "color and size": "misses-a-change"
+      }
+     },
+     {
+      "id": "point2",
+      "show": "red triangle point up, blue triangle point down, red triangle point up, blue triangle point down",
+      "a": "the color and the way it points",
+      "no": {
+       "the color": "misses-a-change",
+       "the shape and the color": "sees-a-change-that-is-not-there"
+      }
+     },
+     {
+      "id": "fill",
+      "show": "striped square, plain square, plain square, striped square, plain square, plain square",
+      "a": "whether it has stripes",
+      "no": {
+       "the shape": "sees-a-change-that-is-not-there",
+       "the shape and the stripes": "sees-a-change-that-is-not-there"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-pieces",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pieces",
+    "items": [
+     {
+      "id": "l",
+      "show": "An L of squares. It starts with 1 square, and each step makes both arms one longer: 1, 3, 5.",
+      "a": "9",
+      "no": {
+       "5": "counts-only-one-part",
+       "7": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "stairs",
+      "show": "Stairs of blocks. Each step adds a new column, one taller than the last: 1, 3, 6.",
+      "a": "10",
+      "no": {
+       "4": "gives-the-step",
+       "9": "adds-the-first-step-again"
+      }
+     },
+     {
+      "id": "square",
+      "show": "Full squares made of tiles. The sides are 1, 2, 3 tiles long: 1, 4, 9.",
+      "a": "16",
+      "no": {
+       "7": "gives-the-step",
+       "14": "adds-the-first-step-again"
+      }
+     },
+     {
+      "id": "row",
+      "show": "A row of squares made of sticks. Neighbors share a stick: 4, 7, 10.",
+      "a": "13",
+      "no": {
+       "12": "counts-only-one-part",
+       "16": "counts-shared-ones-twice"
+      }
+     },
+     {
+      "id": "cross",
+      "show": "A plus sign of tiles. It starts with 1 tile, and each step makes all four arms one longer: 1, 5, 9.",
+      "a": "13",
+      "no": {
+       "10": "counts-only-one-part",
+       "17": "goes-one-step-too-far"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A row of triangles made of sticks. Neighbors share a stick: 3, 5, 7.",
+      "a": "11",
+      "no": {
+       "13": "goes-one-step-too-far",
+       "15": "counts-shared-ones-twice"
+      }
+     },
+     {
+      "id": "shrink",
+      "show": "A wall loses its top row at each step. Every row has 4 bricks: 20, 16, 12.",
+      "a": "4",
+      "no": {
+       "0": "goes-one-step-too-far",
+       "8": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "v",
+      "show": "A V of birds. It starts with 1 bird, and each step adds one bird to each side: 1, 3, 5.",
+      "a": "7",
+      "no": {
+       "2": "gives-the-step",
+       "6": "counts-only-one-part"
+      }
+     },
+     {
+      "id": "frame",
+      "show": "Tables stand in a row, end to end. One table seats 6, two seat 10, three seat 14.",
+      "a": "18",
+      "no": {
+       "20": "counts-shared-ones-twice",
+       "24": "counts-shared-ones-twice"
+      }
+     },
+     {
+      "id": "doubled",
+      "show": "A tree of lines. Each step puts two new tips on every old tip. The tips: 1, 2, 4.",
+      "a": "8",
+      "no": {
+       "6": "adds-the-first-step-again",
+       "16": "goes-one-step-too-far"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "build-the-next-one",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "an L: step 1 is one square; each step makes both arms one longer",
+      "t": "1, 3, 5, 7",
+      "n": "19",
+      "w": "at the ends of the two arms",
+      "m": "25"
+     },
+     {
+      "s": "stairs: step 1 is one square; each step adds a column that is one taller",
+      "t": "1, 3, 6, 10",
+      "n": "55",
+      "w": "in the new column at the tall end",
+      "m": "25"
+     },
+     {
+      "s": "full squares: 1 by 1, then 2 by 2, then 3 by 3",
+      "t": "1, 4, 9, 16",
+      "n": "100",
+      "w": "along two sides and in the corner between them",
+      "m": "40"
+     },
+     {
+      "s": "a plus sign: step 1 is one square; each step makes all four arms one longer",
+      "t": "1, 5, 9, 13",
+      "n": "37",
+      "w": "at the ends of the four arms",
+      "m": "35"
+     }
+    ]
+   },
+   "materials": "about {m} equal squares cut from paper, or squared paper and a pencil | a second color",
+   "setup": "build or draw the first three steps side by side: {s}",
+   "ask": "ask: what will step 4 look like? build it with the new pieces in the second color | where did the new pieces go? how many are new? | write the number of pieces under each step: {t} | then: how many would step 10 need? can you tell without building it? | answer: the new pieces go {w}; step 10 has {n}",
+   "watch": [
+    {
+     "see": "says where the new pieces go, then counts",
+     "means": "may see the rule in the shape, not only in the numbers",
+     "next": "ask: what does step 20 look like? describe it"
+    },
+    {
+     "see": "adds the right number in the wrong place",
+     "means": "has the number rule, not yet the shape",
+     "next": "lay step 3 on top of step 4: what sticks out?"
+    },
+    {
+     "see": "grows it in another way that fits the three pictures",
+     "means": "it counts if the rule can be said",
+     "next": "say both rules and compare step 5"
+    },
+    {
+     "see": "goes on from step to step up to 10",
+     "means": "right, and sure",
+     "next": "ask: is there something in the shape that tells you step 10 at once?"
+    }
+   ],
+   "safety": "a grown-up cuts, or your child with blunt scissors, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "two-beats-in-one-row",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "circle, square",
+      "y": "red, blue, green",
+      "p": "place 7",
+      "n": "6 different ones: red circle, blue square, green circle, red square, blue circle, green square"
+     },
+     {
+      "x": "large, small",
+      "y": "star, moon, dot",
+      "p": "place 7",
+      "n": "6 different ones: large star, small moon, large dot, small star, large moon, small dot"
+     },
+     {
+      "x": "circle, square",
+      "y": "red, red, blue, blue",
+      "p": "place 5",
+      "n": "4 different ones: red circle, red square, blue circle, blue square"
+     },
+     {
+      "x": "point up, point down (triangles)",
+      "y": "red, blue, green, yellow",
+      "p": "place 5",
+      "n": "4 different ones: red up, blue down, green up, yellow down"
+     }
+    ]
+   },
+   "materials": "paper | crayons",
+   "setup": "say: this row follows two rules at once | rule one, again and again: {x} | rule two, again and again: {y}",
+   "ask": "your child draws the row, at least ten places | ask: when does the very same one come back for the first time? why there? | answer: at {p}; before that there are {n}",
+   "watch": [
+    {
+     "see": "keeps both rules going",
+     "means": "may hold two traits apart",
+     "next": "ask: make two rules so that nothing comes back before place 13; try a part of three and a part of four"
+    },
+    {
+     "see": "loses one rule on the way",
+     "means": "two beats at once are hard",
+     "next": "do rule one for the whole row in pencil, then color it by rule two"
+    },
+    {
+     "see": "changes both together all the time",
+     "means": "may tie one trait to the other",
+     "next": "write the two rules on two lines, one above the other"
+    },
+    {
+     "see": "finds the place by looking at the rules",
+     "means": "may see how the two beats meet",
+     "next": "ask: how did you know before drawing?"
+    }
+   ],
+   "safety": "crayon bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-turning-shape",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "an arrow: up, right, down, left, up",
+      "r": "a quarter turn each time, the way a clock hand goes",
+      "f": "left",
+      "w": "four steps bring it back, so place 8 is like place 4",
+      "k": "8"
+     },
+     {
+      "s": "an arrow: up, down, up, down, up",
+      "r": "a half turn each time",
+      "f": "down",
+      "w": "two steps bring it back, so every even place points down",
+      "k": "10"
+     },
+     {
+      "s": "an arrow: up, left, down, right, up",
+      "r": "a quarter turn each time, against the way a clock hand goes",
+      "f": "left",
+      "w": "four steps bring it back, so place 10 is like place 2",
+      "k": "10"
+     },
+     {
+      "s": "an arrow: right, right, left, right, right, left, right",
+      "r": "right, right, left comes again and again",
+      "f": "left",
+      "w": "three steps make one part, so place 9 ends the third part",
+      "k": "9"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a cut-out arrow to turn",
+   "setup": "draw this row: {s} | show your child from the same side of the table, so that up is up for both",
+   "ask": "ask: what happens from one to the next? | take the cut-out arrow and do it | which way does it point in place {k}? | answer: {r}; place {k}: {f}; {w}",
+   "watch": [
+    {
+     "see": "tells the turn, not only the next picture",
+     "means": "may see the rule as a move",
+     "next": "ask: now make a row with a quarter turn and a color rule"
+    },
+    {
+     "see": "mixes up left and right",
+     "means": "may have the rule and not the word",
+     "next": "let your child show it with the arrow; showing counts"
+    },
+    {
+     "see": "calls each one a new shape",
+     "means": "may count the way it points as part of its name",
+     "next": "turn the cut-out once around: did it become another shape?"
+    },
+    {
+     "see": "turns the other way",
+     "means": "one of the two is a slip, or the row can be read both ways, as with a half turn",
+     "next": "go back to the first two and turn slowly"
+    }
+   ],
+   "safety": "a grown-up cuts out the arrow, or your child with blunt scissors, sitting down"
+  }
+ ],
+ "left_out": {
+  "number rows, backward, find the mistake": "extending-patterns-logic",
+  "which part repeats": "recognizing-patterns"
+ },
+ "sources": [
+  "https://merga.net.au/wp-content/uploads/DOCS/common/Uploaded%20files/Annual%20Conference%20Proceedings/2016%20Annual%20Conference%20Proceedings/Miller.pdf",
+  "https://www.maths.tcd.ie/EMIS/proceedings/PME29/PME29RRPapers/PME29Vol4Warren.pdf (summary only)"
+ ],
+ "lines": {
+  "change.size": "What changes along this row?",
+  "change.size.why": "all are red circles; only large and small take turns",
+  "change.color": "What changes along this row?",
+  "change.color.why": "all are squares; only the color changes",
+  "change.shape": "What changes along this row?",
+  "change.shape.why": "all are red; only the shape changes",
+  "change.two1": "What changes along this row?",
+  "change.two1.why": "both change, and they change together",
+  "change.two2": "What changes along this row?",
+  "change.two2.why": "star and moon take turns, and so do large and small",
+  "change.two3": "What changes along this row?",
+  "change.two3.why": "all are dots; color and size change together",
+  "change.point": "What changes along this row?",
+  "change.point.why": "it is the same arrow each time, turned a quarter",
+  "change.many": "What changes along this row?",
+  "change.many.why": "the stars stay the same; there is one more each time",
+  "change.three": "What changes along this row?",
+  "change.three.why": "all three change together",
+  "change.point2": "What changes along this row?",
+  "change.point2.why": "a triangle on its point is still a triangle; it has turned, and the color has changed",
+  "change.fill": "What changes along this row?",
+  "change.fill.why": "all are squares; striped, plain, plain comes again",
+  "pieces.l": "How many squares are in step 5?",
+  "pieces.l.why": "2 more each step: 1, 3, 5, 7, 9",
+  "pieces.stairs": "How many blocks are in step 4?",
+  "pieces.stairs.why": "step 4 brings a column of 4: 6 + 4 = 10",
+  "pieces.square": "How many tiles are in step 4?",
+  "pieces.square.why": "four rows of four: 16; seven are new",
+  "pieces.row": "How many sticks are in step 4?",
+  "pieces.row.why": "each new square needs only 3 sticks, because one is there already",
+  "pieces.cross": "How many tiles are in step 4?",
+  "pieces.cross.why": "four arms, so 4 more each step: 9 + 4 = 13",
+  "pieces.tri": "How many sticks are in step 5?",
+  "pieces.tri.why": "2 more each step: 3, 5, 7, 9, 11",
+  "pieces.shrink": "How many bricks are in step 5?",
+  "pieces.shrink.why": "4 fewer each step: 20, 16, 12, 8, 4",
+  "pieces.v": "How many birds are in step 4?",
+  "pieces.v.why": "one on each side makes 2 more: 5 + 2 = 7",
+  "pieces.frame": "How many can sit at four tables?",
+  "pieces.frame.why": "each new table brings 4 more seats, since nobody sits where two tables meet: 14 + 4 = 18",
+  "pieces.doubled": "How many tips are there in step 4?",
+  "pieces.doubled.why": "every tip turns into two: 4 and 4 make 8"
+ }
+}

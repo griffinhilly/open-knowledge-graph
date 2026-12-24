@@ -1,0 +1,426 @@
+{
+ "topic": "proportion-and-scale",
+ "understand": {
+  "proportion": "proportion compares the parts of one thing with each other",
+  "scale": "scale compares the whole thing with something else, such as a real one or its neighbor",
+  "same": "if every length is multiplied by the same number, the proportion stays and only the scale changes",
+  "part": "if only one part changes, the proportion changes; artists do that on purpose",
+  "means": "size in a picture can mean near or far, or important; in ancient Egypt important people were often shown larger",
+  "golden": "the golden ratio, about 1 to 1.6, is one number among many; an early test found a liking for it, later careful tests gave no clear result"
+ },
+ "can": {
+  "same": {
+   "claim": "explain",
+   "does": "finds the number by which all lengths grew"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a new scale from a new proportion"
+  },
+  "big": {
+   "claim": "produce",
+   "does": "enlarges a thing and keeps its proportion"
+  },
+  "size": {
+   "claim": "transfer",
+   "does": "makes a small thing look huge by its neighbors"
+  },
+  "part": {
+   "claim": "transfer",
+   "does": "changes one part on purpose"
+  }
+ },
+ "errors": {
+  "uses-one-row-only": {
+   "looks": "uses one row and adds instead of multiplying",
+   "suggests": "may think that enlarging means adding the same amount",
+   "next": "ask: does that work for the other rows too?"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "works backward",
+   "suggests": "may have mixed up small and big",
+   "next": "ask: which side is the drawing, which the big one?"
+  },
+  "looks-down-the-column": {
+   "looks": "goes down the column",
+   "suggests": "may look for a counting pattern in one column",
+   "next": "go across: small, then big"
+  },
+  "one-off": {
+   "looks": "is off by one",
+   "suggests": "may be a slip in the multiplication",
+   "next": "say the times table for this number"
+  },
+  "thinks-a-part-changed": {
+   "looks": "says one part changed though all did",
+   "suggests": "may notice only the most striking part",
+   "next": "ask: how many times bigger is each part?"
+  },
+  "misses-the-changed-part": {
+   "looks": "says all changed though one part did",
+   "suggests": "may have read too fast",
+   "next": "ask: which part stayed the same?"
+  }
+ },
+ "lines": {
+  "ch": "what has happened to it?",
+  "ch.all": "every part grew or shrank by the same number of times; it looks the same, only bigger or smaller",
+  "ch.part": "one part changed and the others did not; now it looks different"
+ },
+ "tasks": [
+  {
+   "id": "enlarge-every-length",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "×"
+    ],
+    "by": [
+     2,
+     5
+    ],
+    "max": 50,
+    "ask": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "all-or-one-part",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ch",
+    "groups": {
+     "all": "All parts alike: new scale",
+     "part": "One part: new proportion"
+    },
+    "items": [
+     {
+      "t": "A toy car, ten times shorter, narrower and lower than the real one",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A spoon as long as a bus, in the same shape",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A photo of a house, printed as small as a stamp",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A dollhouse chair that looks just like the big one",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A map of a town, copied at half its width and half its height",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A dinosaur model, each bone twenty times smaller each way",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A shirt for a doll, each length five times shorter",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A poster of a stamp, one hundred times wider and higher",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A ring drawn twice as wide and twice as high",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A shadow of a paper star, three times bigger each way",
+      "g": "all",
+      "e": {
+       "part": "thinks-a-part-changed"
+      }
+     },
+     {
+      "t": "A car with wheels as high as its roof",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A spoon with a normal bowl and a handle as long as a broom",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A house with one window bigger than the rest of the wall",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A chair with legs three times longer and the same seat",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A hat with a brim as wide as a table",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A dinosaur with its own body and a mouse-sized tail",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A shirt with sleeves down to the floor",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A cat with ears as big as its body",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A mug with a handle for a whole arm",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     },
+     {
+      "t": "A bicycle whose front wheel has shrunk",
+      "g": "part",
+      "e": {
+       "all": "misses-the-changed-part"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "a-giant-spoon",
+   "can": "big",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a teaspoon",
+      "x": "three",
+      "num": "3"
+     },
+     {
+      "thing": "a house key",
+      "x": "five",
+      "num": "5"
+     },
+     {
+      "thing": "a clothespin or a paper clip",
+      "x": "six",
+      "num": "6"
+     }
+    ]
+   },
+   "materials": "{thing} | a ruler | a big sheet, such as the back of wrapping paper | a pencil | a calculator, if you like",
+   "setup": "measure {thing} together: whole length, the widest place, the narrowest place, one more part",
+   "ask": "say: we make it {x} times as big | write a list with two columns: real, giant; every number times {num} | mark the lengths on the big sheet first, then draw the edge | hang up the drawing, step back, hold {thing} out at arm's length beside it: do the two have the same look? | ask: what if we had multiplied only the length? sketch that small | for you: two artists, Claes Oldenburg and Coosje van Bruggen, built a real spoon with a cherry, more than 50 feet long; it stands in Minneapolis",
+   "watch": [
+    {
+     "see": "multiplies every length",
+     "means": "keeps the proportion",
+     "next": "ask: how big would a person have to be to use it?"
+    },
+    {
+     "see": "adds the same number to each",
+     "means": "a common idea",
+     "next": "compare: does the narrow place still look narrow?"
+    },
+    {
+     "see": "the length fits, the width does not",
+     "means": "one measure was forgotten",
+     "next": "measure the widest place again and multiply"
+    },
+    {
+     "see": "numbers such as 2 and a half inches make trouble",
+     "means": "fractions are hard",
+     "next": "measure in centimeters or millimeters, or round to the next half"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "make-it-look-enormous",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a toy animal",
+      "n": "a tiny house of folded paper, small trees of parsley or paper"
+     },
+     {
+      "thing": "an apple",
+      "n": "paper people as high as a thumb, with a paper ladder"
+     },
+     {
+      "thing": "a pebble",
+      "n": "a paper boat as small as a fingernail in front of it"
+     }
+    ]
+   },
+   "materials": "{thing} | {n} | paper and scissors | a phone for a photo, or a sheet with a hole to look through",
+   "setup": "{thing} stays as it is",
+   "ask": "say: make {thing} look as big as a mountain, without changing it | idea: {n} | look through the hole or take a photo from very low | show the photo to somebody: how big is it? how do you know? | then add one thing that gives it away, such as a spoon | ask: what told people the size: the thing itself or its neighbors?",
+   "watch": [
+    {
+     "see": "says that the neighbors tell the size",
+     "means": "has found scale",
+     "next": "ask: how would you make a big box look tiny?"
+    },
+    {
+     "see": "the viewer is not fooled",
+     "means": "something in the picture gives the real size",
+     "next": "look for it at the edges and take it out"
+    },
+    {
+     "see": "changes the thing itself",
+     "means": "thinks size sits in the thing",
+     "next": "say: only the things around it may change"
+    },
+    {
+     "see": "uses a very low camera",
+     "means": "a good trick",
+     "next": "ask: why does that help?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-part-on-purpose",
+   "can": "part",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a chair",
+      "say": "for whom could this chair be?"
+     },
+     {
+      "thing": "a made-up animal",
+      "say": "what is it good at?"
+     },
+     {
+      "thing": "a teapot",
+      "say": "what would happen when you pour?"
+     },
+     {
+      "thing": "a truck",
+      "say": "what is its job?"
+     }
+    ]
+   },
+   "materials": "three sheets | a pencil",
+   "setup": "first sheet: {thing}, as usual",
+   "ask": "second sheet: the same, but one part is much too big | third sheet: another part is much too small | the rest stays as it was | show them to somebody: {say} | ask: which part did you change? what does that tell? | ask: what would happen if you made everything bigger, and not only one part? | please choose things and made-up animals, not people we know: nobody's body is a joke",
+   "watch": [
+    {
+     "see": "one part changed, the rest alike",
+     "means": "changes proportion on purpose",
+     "next": "ask: how big may it get before nobody knows it any more?"
+    },
+    {
+     "see": "the whole thing grew",
+     "means": "changed the scale",
+     "next": "hold the two side by side: what stayed the same?"
+    },
+    {
+     "see": "says that it is wrong now",
+     "means": "is used to likeness",
+     "next": "ask: what is it better at now?"
+    },
+    {
+     "see": "wants to draw a person in a funny way",
+     "means": "it can hurt",
+     "next": "offer a made-up animal"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "how many heads high a person is": "bodies differ, and children's and grown-ups' too; no ideal body",
+  "which rectangle is the most beautiful": "tests disagree",
+  "smaller looks farther": "spatial-awareness-depth-on-flat-surfaces"
+ },
+ "sources": [
+  "https://walkerart.org/collections/artworks/spoonbridge-and-cherry",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://en.wikipedia.org/wiki/Hierarchical_proportion",
+  "https://en.wikipedia.org/wiki/Golden_ratio"
+ ]
+}

@@ -20,54 +20,78 @@ status: draft
 # Story Retelling and Summary
 
 ## Core Idea
-A summary is a short version of a story that includes only the most important parts -- the main character, the problem, the key events, and the solution. Summarizing is different from retelling every detail because you have to decide what matters most and leave out the rest. This skill helps you organize your thinking and communicate clearly about what you have read.
+A summary tells a story in just a few sentences. It says who the story is about, what the trouble is, what they do about it and how it ends. Small things that change nothing stay out. A retelling is longer. It follows the story and keeps the good bits. For a summary you have to choose. Ask of each part, does the story need this? Choosing helps you to see what the story is really about. It also lets you tell somebody else about it quickly.
 
 ## How It's Best Learned
-After reading a story, try to summarize it in just four or five sentences. Ask yourself: If I could only tell someone the most important things, what would they be? Compare your summary to a friend's and see what you each chose to include. Practice making summaries shorter and shorter while keeping the essential information.
+Take a short story you know, one you have read, heard or seen.
+
+1. Tell it to somebody with all the good bits. That is a retelling.
+2. Write down or draw the main steps: somebody wanted ..., but ..., so ..., in the end ...
+3. Test each part. Tell it without that part. Does it still make sense? Then it can go.
+4. Say what is left in three sentences, in your own words.
+5. Try one sentence.
+6. Check who it is about, what the trouble was and how it ended. Did an opinion slip in?
+
+If it is too long, look for names, colors, days and talk that change nothing. If it is too short, ask somebody who does not know the story what is not clear.
+
+You may speak it. A summary does not have to be written.
 
 ## Common Misconceptions
-- Thinking a summary should include every detail; a summary focuses on the big picture, not the small moments.
-- Believing summarizing is the same as giving your opinion; a summary tells what happened, not whether you liked it.
-- Assuming summarizing is easy because it is short; deciding what to leave out requires understanding the whole story deeply.
+- You may think the funniest detail belongs in. Tell it without, and if nothing changes, it can go.
+- A summary may seem free to stop before the end. Say how it comes out. Stop early only for a teaser.
+- You may think I liked it is a part of the summary. Say it afterward.
+- You may want to use the words of the book. Look away and say it your own way.
+- You may think that what you leave out is bad. Keep it for the retelling.
 
 ## Questions
 
 ```yaml
-- question: "What is a **summary** of a story?"
+- question: "What does a summary of a story hold?"
   type: multiple-choice
-  options: ["Every word from the book repeated exactly", "A short retelling of the main parts of the story", "The author's biography", "A list of all the pages"]
-  answer: 1
-  explanation: "A summary is a brief version of the story that includes the most important events."
+  options: ["What the reader liked best", "All that the people say to each other", "What the story cannot do without", "The first part, and nothing of the end"]
+  answer: 2
+  explanation: "Who it is about, the trouble, what changed and how it ended. The rest can stay in the story."
 
-- question: "A good summary includes every detail from the story."
-  type: true-false
-  answer: false
-  explanation: "False. A good summary includes only the most important events and key information, not every detail."
-
-- question: "What should you include when retelling a story to someone?"
+- question: "Two goats met on a bridge. One had a white ear. Neither gave way, and both fell into the river. What can a summary leave out?"
   type: multiple-choice
-  options: ["Only your opinion", "The main characters, what happens (beginning, middle, end), and the outcome", "Random details that don't matter", "Everything except the ending"]
+  options: ["That they met on a bridge", "That one had a white ear", "That neither gave way", "That both fell in"]
   answer: 1
-  explanation: "A good retelling includes who the story is about, what happens, and how it ends."
+  explanation: "Take it out, and the story is still the same."
 
-- question: "Summarizing a story means the listener will not enjoy reading it themselves."
+- question: "Which of these belongs in a summary?"
+  type: multiple-choice
+  options: ["“In the end she gives the hat back.”", "“I found it a bit sad.”", "“The hat was brown with a green band.”", "“You really have to read this book!”"]
+  answer: 0
+  explanation: "It tells how the story ends. The others are an opinion, a detail and advice."
+
+- question: "A summary tells how the story ends."
   type: true-false
-  answer: false
-  explanation: "False. A good summary makes people interested in reading the book, not spoils it. You leave out surprises."
+  answer: true
+  explanation: "If you want to make somebody curious, stop before the end. That is a teaser and not a summary. Ask first if your listener wants to know."
 
-- question: "Summarize a story you know in 3-4 sentences. Did you include the main characters, the problem, and the solution?"
+- question: "Choose a story you know. Say it in three sentences: who and what trouble, what changed, and how it ended."
   type: short-answer
-  answer: "Example: Girl finds a magical object. She uses it to help her village. She learns that kindness is the real magic. (3-4 sentences covering main points.)"
-  explanation: "Good responses are brief and hit the main story points without every tiny detail."
+  answer: "Example: Two neighbors do not speak because of a fence. A storm blows it down. They see the wide garden and leave it open."
+  explanation: "A good answer has the trouble and the end, no opinion, and no detail that could go."
 
 ```
 
 ## Explainer
 
-**Summarizing** and **retelling** are ways of describing a story briefly to someone. A summary is the **short version** that captures what the story is about without telling every small detail. When someone asks "What is that book about?" and you answer in a sentence or two, you are summarizing. A retelling is when you tell the story more fully but still briefly—maybe in a few paragraphs—hitting the beginning, middle, and end.
+There are three ways to tell a story again: a **retelling**, a **summary** and a **teaser**. A teaser is a taste that stops before the end, to make somebody curious.
 
-Why is summarizing important? Because it teaches you to **find the important parts of a story**. Not every detail matters equally. The color of the character's shoes might not matter, but the character's courage does. The specific words the character speaks might not matter, but what they learned definitely does. Learning to summarize teaches you to **separate key ideas from details**, which is an important thinking skill.
+Here is a story. Ana's garden gate will not open. She pushes with her hands, and then with her back. She runs at it and falls in the mud. Then her small brother comes and pulls.
 
-**A good summary includes** the main character(s), the setting if it matters, the main problem or goal, the important events that happen because of trying to solve it, and how it ends. If you are summarizing *Charlotte's Web*, you would say: "A pig named Wilbur faces death, but a spider named Charlotte saves him by writing messages in her web." You would not mention every conversation or side adventure because those are details, not the main story.
+Its summary: Ana pushes in vain, and then her brother pulls.
 
-When retelling a story to someone, remember: you want to make them interested but not spoil all the surprises. Tell them enough to want to read it, but leave them curious about the details. "You have to read it to see exactly how Charlotte does it!" is better than "She writes 'Some Pig' in her web and then does these other specific things..." Learning to summarize well makes you better at **understanding what matters most in a story, sharing stories with others, and thinking clearly about what you read.**
+Its teaser: what do you do when a gate will not open, however hard you push?
+
+How do you find what matters? Take a part out and listen. A hat that is brown can go. The nest in the bell cannot. A detail can matter in one story and not in another. In *Cinderella* the shoe matters very much.
+
+This can help: somebody wanted ..., but ..., so ..., in the end ...
+
+Use your own words, and leave out I liked it. That comes after.
+
+Who is listening? Somebody who missed a chapter needs the end of it. Somebody who wants to read the book does not.
+
+You can say it, write it or draw it.

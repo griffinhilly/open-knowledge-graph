@@ -1,0 +1,161 @@
+{
+ "title": "How number signs are made: 0 to 10",
+ "intro": "Your child is learning that a number sign is a code people agreed on, with parts that make it that number. It does not show the amount, writing it bigger changes nothing, and 10 uses two signs side by side.",
+ "errors": {},
+ "tasks": {
+  "number-or-letter": {
+   "title": "Number or letter",
+   "materials": "Six cards, big and dark, with a line under each to show which way up. Write the numbers {nums} and the letters {lets}. If there is a 1, give it a small flag at the top, since a plain line can also be the letter I or l.",
+   "setup": "Mix the cards in front of your child, the right way up.",
+   "say": "\"Some of these are numbers and some are letters. Put the numbers together.\" Then, \"How did you know? What is each number called?\" The numbers are {nums}. Look closest at {twin}.",
+   "watch": [
+    {
+     "see": "Sorts them and names the numbers.",
+     "means": "Your child may know numbers as a group of their own.",
+     "next": "Add another number and another letter."
+    },
+    {
+     "see": "Sorts them and cannot name them all.",
+     "means": "Your child may know which kind it is before its name.",
+     "next": "Say the names while pointing, then ask for one of them."
+    },
+    {
+     "see": "Mixes up {twin}.",
+     "means": "These two look alike.",
+     "next": "Lay them side by side and run a finger along each."
+    },
+    {
+     "see": "Goes by a letter from their own name.",
+     "means": "The letters of a child's own name are often known first.",
+     "next": "It is a good start. Ask what that leaves."
+    }
+   ],
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "slow-peek": {
+   "title": "A slow peek",
+   "materials": "Number cards 0 to 10, big and dark, with a line under each, and a book. Today's card is {n}, written so that the top third shows {top}.",
+   "setup": "Cover the lower part first and check that the top looks as this card says. Hold the {n} behind the book, with the other cards out of sight and your child on the same side as you. Slide it up slowly, so that the top shows first.",
+   "say": "Stop when the top third shows. \"What number from 0 to 10 could it be? What else?\" Slide it on bit by bit, stopping to ask again. Then, \"What made you sure?\" First you see {top}. Other numbers that start like this: {also}. What settles it: {sure}.",
+   "watch": [
+    {
+     "see": "Names one that fits what shows.",
+     "means": "Your child may know the numbers by their parts.",
+     "next": "Ask, \"Is there another one that starts like that?\""
+    },
+    {
+     "see": "Names two or more that fit.",
+     "means": "Your child is looking closely and keeping the question open.",
+     "next": "Ask, \"What will you look for next?\""
+    },
+    {
+     "see": "Waits until it is all out, then names it.",
+     "means": "Your child is careful. It is a fair way to play.",
+     "next": "Stop a little lower next time and offer two names."
+    },
+    {
+     "see": "Names one that cannot fit.",
+     "means": "Your child may be guessing, or may not picture that number yet.",
+     "next": "Take out the card of that number, hold it beside the book and compare the tops."
+    }
+   ],
+   "values": {
+    "no other, if the short line shows; 7, if only the flat top shows": "none if the short line shows, or 7 if only the flat top shows"
+   },
+   "safety": "Paper cards are not for a child who mouths things."
+  },
+  "big-two-small-eight": {
+   "title": "Tickets for jumps",
+   "materials": "Four cards of the same size and about 15 blocks. Write {lo} as big as the card, {hi} very small, {p} as big as the card and {q} very small. Draw a line under each number to show which way up.",
+   "setup": "Put the first pair in front of your child: {lo} written big and {hi} written small. Keep {p} and {q} back.",
+   "say": "\"These are tickets for jumps. The number says how many jumps you get. Which ticket gives more jumps? How do you know?\" Your child may jump both to see. Then show {p} written big and {q} written small. \"Which one gives more?\" The answers are {hi} first, then {p}.",
+   "watch": [
+    {
+     "see": "Picks {hi}, then {p}.",
+     "means": "Your child may go by what the number means.",
+     "next": "Ask, \"Could I write it so big that it means more?\""
+    },
+    {
+     "see": "Picks the big writing both times.",
+     "means": "Your child may go by size, or not know these numbers well yet.",
+     "next": "Lay that many blocks beside each ticket and compare."
+    },
+    {
+     "see": "Picks the small writing both times.",
+     "means": "Your child may have found a trick: the small one wins.",
+     "next": "Read both numbers aloud and count the jumps for each."
+    },
+    {
+     "see": "Wants only to jump.",
+     "means": "Jumping is the fun part.",
+     "next": "Good. Read the ticket first, then jump that many."
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip. Use blocks too big to swallow. Paper cards are not for a child who mouths things."
+  },
+  "one-more-line": {
+   "title": "One more line",
+   "materials": "Paper, a thick crayon and number cards 0 to 10 to look at.",
+   "setup": "Draw {start}, {how0}. Lay the cards in a row where you both can see them.",
+   "say": "\"This is {start}. I wonder if it could turn into another number. What could you add to make a different number?\" Your child draws, or shows with a finger where the line should go. One way: {how}. Also right: {more}.",
+   "watch": [
+    {
+     "see": "Adds something, and it can be read as another number.",
+     "means": "Your child may know which parts make each number.",
+     "next": "Say its name, then ask for one more change with a new {start}."
+    },
+    {
+     "see": "Adds something, and it is not a number yet.",
+     "means": "Your child is trying out, and the parts may not be clear yet.",
+     "next": "Look along the cards and ask which one comes closest to the drawing."
+    },
+    {
+     "see": "Says it cannot be done.",
+     "means": "Your child may see {start} as one fixed picture.",
+     "next": "Draw half of the change and ask what it is turning into."
+    },
+    {
+     "see": "Turns it into an animal or a face.",
+     "means": "Your child is playing with the lines.",
+     "next": "Enjoy it, then draw a new {start}."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "close only the upper open place, for a 9; a sign beside it makes a longer number, such as 13": "9, with only the upper open place closed, or a longer number with a sign beside it, such as 13",
+    "a curved line on the left, from the flat top round to the bottom of the belly, for a 6": "a curved line on the left, from the flat top around to the bottom of the belly, for a 6",
+    "6 with a line up from its left side; 8 with another loop; 10 with a 1 before it": "6, with a line up from its left side, 8, with another loop, or 10, with a 1 before it",
+    "a line down from the right end of the flat top to the belly, for a 9; that line and the one on the left, for an 8; a sign beside it, such as 15": "9, with a line down from the right end of the flat top to the belly, 8, with that line and the one on the left, or a longer number with a sign beside it, such as 15"
+   }
+  },
+  "dress-the-number": {
+   "title": "Dress up a number",
+   "materials": "Paper and crayons.",
+   "setup": "Draw a big, plain {n} and say its name.",
+   "say": "\"Dress it up in any way at all: stripes, hats, feet.\" Then, \"Can someone still tell that it is the number {n}? What must we leave as it is?\" Show it to {who} and see. Any dressing-up is fine, as long as the shape stays. Which way up matters most for 6 and 9. An 8 upside down is still an 8, so a child who says so is right.",
+   "watch": [
+    {
+     "see": "Says what has to stay: the loop, the lines, which way up.",
+     "means": "Your child may know what makes it this number.",
+     "next": "Make one that is hard to read on purpose and ask, \"What changed?\""
+    },
+    {
+     "see": "Covers it until it cannot be read.",
+     "means": "Your child is busy with color. Nothing is wrong with that.",
+     "next": "Look for the number together and go over it with a dark line."
+    },
+    {
+     "see": "Says the color or the size has to stay.",
+     "means": "Your child may link the number to one look.",
+     "next": "Find the same number in another color and size."
+    },
+    {
+     "see": "Draws and says nothing.",
+     "means": "Drawing may take all the attention.",
+     "next": "Guess aloud: \"I can still see the {n}, because ...\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

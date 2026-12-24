@@ -1,0 +1,130 @@
+{
+ "title": "Ways to take away in your head",
+ "intro": "Your child is learning that what goes can be taken in two parts with a stop at ten, that a sum with plus tells two sums with minus, and that taking one fewer leaves one more. Any way of working that gives the right number is right.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "Show it with blocks and count what is left, or what is missing."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up minus and plus.",
+   "next": "Act it out: some go away. Ask, \"Can there be more than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept one number from the question in mind and not finished, or be guessing.",
+   "next": "Lay it out with blocks and ask, \"Which part do we know? Which part do we want?\""
+  },
+  "adds-what-it-sees": {
+   "means": "Your child may read every sum as \"add what you see\".",
+   "next": "Say it as a story: \"There are 8. There should be 13. How many still have to come?\""
+  }
+ },
+ "tasks": {
+  "first-down-to-ten": {
+   "title": "Down to ten first",
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards.",
+   "setup": "Make two groups: a row of ten blocks and {o} more beside it. Your child counts them all: {n}.",
+   "say": "\"{k} have to go. How would you do it? How many will be left? How did you find out?\" If your child has not stopped at ten, ask now, \"What if the {o} beside the row go first? How many still have to go then?\" The answer is {r}. One way: take away the {o} to leave ten, then take {s} more.",
+   "watch": [
+    {
+     "see": "Takes the {o}, then {s} from the ten, and says {r}.",
+     "means": "Your child may be able to break up a number to stop at ten.",
+     "next": "Next time leave out the blocks and say, \"Tell me what you think of.\""
+    },
+    {
+     "see": "Takes {k} away one by one and counts what is left.",
+     "means": "It is right, and a sure way, with more counting.",
+     "next": "Ask, \"Was there a moment when just ten were left?\""
+    },
+    {
+     "see": "Takes all {k} from the row of ten, then puts what is left with the {o}: {r}.",
+     "means": "It is right, and another good way to use the ten.",
+     "next": "Ask, \"Would it come to the same if the {o} went first?\" Try it."
+    },
+    {
+     "see": "Takes the {o}, then says 10.",
+     "means": "Your child may forget that more have to go.",
+     "next": "Ask, \"How many have gone? How many had to go?\""
+    },
+    {
+     "see": "Takes the {o}, then {k} more.",
+     "means": "Your child may be starting again with the whole number.",
+     "next": "Lay the blocks that went in a row and ask, \"How many went?\""
+    },
+    {
+     "see": "Says {r} at once.",
+     "means": "Your child may know it, or work it out in their head.",
+     "next": "Ask, \"How did you know?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "what-else-do-you-know-now": {
+   "title": "A present of a sum",
+   "materials": "{t} large blocks, {a} of one color and {b} of another. Two kinds of socks work too.",
+   "setup": "Lay {a} and {b} in one long row. Say, \"{a} and {b} is {t}. That is a present. You need not work it out.\"",
+   "say": "\"Which take-away sums do you know now, without working them out?\" If your child is stuck, cover the {b} and ask, \"{t} take away {b}?\" Then ask, \"And {no} take away {b}? How did you find it?\" The answers: {t} take away {a} is {b}, and {t} take away {b} is {a}. {no} take away {b} is one more than {a}. The present can help, and just knowing it is right too.",
+   "watch": [
+    {
+     "see": "Gives both take-away sums and points to the parts.",
+     "means": "Your child may see two parts and a whole.",
+     "next": "Let your child give you a sum as a present."
+    },
+    {
+     "see": "Gives one of them.",
+     "means": "Half of it is there.",
+     "next": "Cover the other part and ask, \"And now?\""
+    },
+    {
+     "see": "Says that {b} and {a} is {t}.",
+     "means": "It is true. It is the plus sum turned around.",
+     "next": "Say, \"And if some go away?\""
+    },
+    {
+     "see": "Counts back to find it.",
+     "means": "It is right, and a way without the present.",
+     "next": "Show the whole row and ask, \"Can you see it here too?\""
+    },
+    {
+     "see": "Says {a} take away {b}, or the other way around.",
+     "means": "Your child may be using the two parts and leaving out the whole.",
+     "next": "Ask, \"How many are there before any go?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "nine-go-and-not-ten": {
+   "title": "Nine instead of ten",
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards. Keep them back at first.",
+   "setup": "Say, \"{n} take away 10 is {x}.\" Let your child check it if they like.",
+   "say": "\"And {n} take away 9? How can the first one help?\" Then show it with the blocks: take ten away and give one back. The answer is {r}. One fewer goes, so one more stays.",
+   "watch": [
+    {
+     "see": "Says {r} and tells why.",
+     "means": "Your child may see what taking less does to what is left.",
+     "next": "Ask, \"And {n} take away 11?\""
+    },
+    {
+     "see": "Says {wrong}.",
+     "means": "Your child may think that one less to take means one less left.",
+     "next": "Do it with blocks and ask, \"When are more left, after ten go or after nine go?\""
+    },
+    {
+     "see": "Works it out another way and gets {r}.",
+     "means": "It is right. The help was not needed.",
+     "next": "Ask, \"Is it more or less than {x}? Why?\""
+    },
+    {
+     "see": "Says {x}.",
+     "means": "Your child may not have heard that the number changed.",
+     "next": "Say both sums slowly, one after the other."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "back-past-ten-or-find-the-part": {
+   "title": "Back past ten",
+   "about": "Your child picks the answer to a take-away that goes back past ten, or the missing part of a plus sum."
+  }
+ }
+}

@@ -25,56 +25,76 @@ status: validated
 Fluent counting from 1 to 100 develops automaticity and reveals patterns in number sequences. Students recognize the pattern of teen numbers (11–19) and the regularity of tens (20, 30, 40...). Counting serves as a foundation for skip counting and place value.
 
 ## How It's Best Learned
-Use number charts, 100 grids, and physical counting. Have students count aloud and identify patterns. Connect to calendar use and skip counting activities.
+1. Listen first. Your child counts from 1 to 100 while you do something else. Note only where your child stops or slips.
+2. Practice where a new ten starts: 28, 29, 30. Then 58, 59, 60, and 98, 99, 100, 101.
+3. Start in the middle: from 47 on, from 86 on. Then go back: 63, 62, 61, 60, 59.
+4. Write a chart with 1 to 10 in the top row. Ask what stays the same down a column and along a row.
+5. Cover five numbers with slips. Your child says what is under each and how they know.
+6. Count something real: pages 38 to 52, both too, are 15.
+7. Ask which number words are new: one to nineteen, then twenty, thirty and so on, and hundred. These 28 words make the whole count.
+
+If your child is stuck at a new ten, say the tens alone, 10, 20, 30, up to 100. Then say the last three numbers again.
 
 ## Common Misconceptions
-Students may misname teen numbers (saying 'ten-teen' for 13) or reverse digits in the 70–90s (saying 'seventy-nine' as 'seventeen'). Some struggle with the transition from tens to teens and back.
+- Your child stops at a new ten, or says twenty-ten after twenty-nine. Say the tens alone, then 28, 29, 30.
+- Your child leaves out a ten, going from 49 to 60. Count the tens on the chart together and ask which row is missing.
+- Your child mixes up words that sound alike, such as thirteen and thirty or seventeen and seventy. Listen to the end of the word. Show 17 and 70 as tens and ones.
+- Your child goes on in jumps after a hundred: 99, 100, 200. Ask what one more than 100 is. It is 101.
+- Your child turns the wrong way when counting back: 60, 61. Ask if the numbers should get smaller.
 
 ## Questions
 
 ```yaml
-- question: "A student says counting from 1 to 100 requires memorizing 100 separate number names. What does the hundred chart reveal that proves this wrong?"
+- question: "Someone says, 'To count to 100 you must learn 100 different words.' Why is that not so?"
   type: multiple-choice
   options:
-    - "The student is correct — each number from 1 to 100 has a unique name that must be individually memorized"
-    - "The pattern of decades (10, 20, 30...) combined with the 1–9 cycle means you only need to know 19 pieces to reconstruct the whole sequence"
-    - "The hundred chart shows that only even numbers need to be memorized"
-    - "You can count to 100 without knowing any number names by using only tally marks"
+    - "It is so: every number has a word of its own"
+    - "The same words come again, so 28 are enough"
+    - "Only the even numbers have to be learned"
+    - "You can count with marks and use no words"
   answer: 1
-  explanation: "The hundred chart reveals that each row is a decade and each column shares a ones digit. From 20 onward, every group of ten repeats the same nine-step sequence (21–29, 31–39, etc.), prefixed with a new decade name. If you know the tens (10, 20, 30...) and can count 1–9, the rest follows from the pattern. The teen numbers (11–19) are the irregular exception — their names don't follow the same tens-first rule as 21–99."
+  explanation: "One to nineteen are 19 words, twenty to ninety are 8, and hundred is 1. That makes 28 in all. All other names are put together from these, such as forty and six for forty-six."
 
-- question: "Which part of the 1-to-100 sequence is most likely to cause errors for a student who understands the decade pattern?"
+- question: "You know how names like forty-six are made. Which part of 1 to 100 still does not follow that way?"
   type: multiple-choice
   options:
-    - "The transition from 9 to 10 — introducing the first two-digit number"
-    - "The transition from 19 to 20 — the teen numbers have irregular names that don't follow the later pattern"
-    - "The transition from 59 to 60 — the word 'sixty' sounds different from 'six'"
-    - "The transition from 99 to 100 — adding a third digit"
+    - "9 to 10: here two digits begin"
+    - "11 to 19: the tens are not said first"
+    - "59 to 60: here a new ten begins"
+    - "99 to 100: here three digits begin"
   answer: 1
-  explanation: "The teen numbers (11–19) are the most irregular part of the sequence. 'Thirteen' names the ones before the ten (like 'three-ten'), the reverse of the consistent pattern in 21–99 ('twenty-three' = tens first, then ones). A student who has mastered the decade pattern is well-equipped for 20–99 but may stumble in the teens because the naming rule differs. After 19, the pattern becomes reliably consistent."
+  explanation: "In forty-six you say the tens first, then the ones. In sixteen you hear the six first. Eleven and twelve do not let you hear a ten at all. From twenty to ninety-nine, every name goes tens first."
 
-- question: "In a hundred chart, moving one row down always increases the number by 10."
+- question: "A number chart has 1 to 10 in the top row. One row down is always 10 more."
   type: true-false
   answer: true
-  explanation: "Each row of a hundred chart represents one decade. Moving down one row moves from one decade to the next (e.g., 23 → 33 → 43). This consistent +10 relationship is what makes the hundred chart such a useful tool: it makes the structure of the number system visible rather than hiding it in a linear sequence."
+  explanation: "Each row has ten numbers, so the number right below is ten steps on. Look: 23, then 33, then 43."
 
-- question: "The teen numbers 13 through 19 follow the same naming pattern as numbers like 23, 34, or 45."
+- question: "The names for 13 to 19 are built the same way as the names for 23, 34 and 45."
   type: true-false
   answer: false
-  explanation: "Numbers from 20 onward name the tens first, then the ones: 'twenty-three' = 20 + 3. But teens reverse this: 'thirteen' sounds like 'three-teen,' placing the ones-like sound before the tens-like suffix. This reversal is why teens are the trickiest part of counting to 100, even for students who have mastered the decade + ones-cycle pattern."
+  explanation: "Twenty-three says the tens first, then the ones. Thirteen says the three part first and the ten part after it, as -teen. But both are written with the tens on the left: 13 and 23."
 
-- question: "Explain what pattern makes counting from 20 to 100 easier than counting from 10 to 20."
+- question: "Why is counting from 20 to 100 easier than counting from 10 to 20?"
   type: short-answer
-  answer: "From 20 to 100, the naming pattern is consistent: each number names the decade first (twenty, thirty, forty...) and then the ones digit (one through nine). This means you can generate any number from 21 to 99 by combining a decade name with a digit name. The teen numbers (11–19) do not follow this rule — 'thirteen' sounds like the ones come before the tens — making them irregular exceptions that must be memorized. Once past 19, the structure is predictable and generative."
-  explanation: "Recognizing this pattern shifts counting from a memory task to a combinatorial one. A student who sees 20–99 as 'decade name + digit name' can reconstruct the entire sequence from 20 pieces rather than 80. The irregularity of teens is not random — it's a historical artifact of English number naming — but knowing it's an exception helps students not expect the teens to follow the later pattern."
+  answer: "From 20 to 99, every name says the tens first and then any ones: twenty-one, thirty-four. The names from 11 to 19 do not, so you learn them one by one."
+  explanation: "For 20 to 99 you need only 17 words: 8 for the tens, twenty to ninety, and 9 for one to nine. They make 80 numbers."
 ```
 
 ## Explainer
 
-You already know how to count to 20. Counting to 100 is the same skill extended — but the real payoff is noticing the **patterns** that make it systematic rather than memorized. The number sequence from 1 to 100 is not a list of 100 random names; it has a regular structure that, once you see it, makes the whole thing easy to navigate.
+You can write every number with only ten signs: 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9. We call them digits. The place of a digit tells you what it counts.
 
-The first pattern is the **decades**: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. These are the "anchor" numbers, each a new group of ten. Between each pair of decades, the count simply repeats the same nine steps: 21, 22, 23 ... 29, then 30; 41, 42, 43 ... 49, then 50. If you know the decades and can count from 1 to 9, you can count to 100 by combining those two skills.
+After 9 there is no new sign. Instead, ten ones become one ten. So you write 10. That means one ten and no ones.
 
-The **teen numbers** (11–19) are the trickiest part because their names are less regular. "Thirteen" sounds like "three-ten" in reverse — the three comes before the ten in the spoken name but after it in meaning. In contrast, "twenty-three" names the tens first and the ones second, which matches the way we read digits. Once you get past 19, the pattern becomes consistent and the names are more predictable.
+The same thing happens at each new ten. Look at 59. It is 5 tens and 9 ones. Add one more, and the ones make a full ten. Now you have 6 tens and no ones. You write 60.
 
-A **hundred chart** — a 10×10 grid showing numbers 1 to 100 — makes the structure visible. Each row is a decade, and each column holds numbers that share a ones digit (all the 3s: 3, 13, 23, 33, 43...). Moving one row down always adds 10; moving one column right always adds 1. This grid is also the foundation for skip counting: counting by 5s traces a diagonal pattern, counting by 10s goes straight down a column. Fluent counting to 100 is not just about reciting the sequence — it is about knowing where every number lives in that structure.
+At 99, both places are full. Add one more, and you get ten tens. That is one hundred, and you write 100. Then it goes on as before: 101, 102.
+
+When you count back, a ten opens up again. Start at 60, which is 6 tens. Take one away. One ten opens into ones. Now you have 5 tens and 9 ones. That is 59.
+
+What are the hundred numbers from 1 to 100 made of? The numbers 1 to 9 have one digit. There are 9 of them. The numbers 10 to 99 have two digits. There are 90 of them. Only 100 has three digits. So 9 + 90 + 1 = 100.
+
+Here is a riddle. How often do you write a 7 when you write all the numbers from 1 to 100? Look in the ones place first: 7, 17, 27 and so on up to 97. That is 10 times. Now look in the tens place: 70 to 79. That is 10 more. So you write a 7 in all 20 times. The number 77 has two of them.
+
+How long is a hundred? Say one number each second. Then counting to 100 takes 100 seconds. That is 1 minute and 40 seconds. You can try it with a clock.

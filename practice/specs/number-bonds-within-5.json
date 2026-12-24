@@ -1,0 +1,367 @@
+{
+ "topic": "number-bonds-within-5",
+ "understand": {
+  "split": "a number can be split into two parts in several ways; put together, the parts make the number again",
+  "move": "when one moves from one part to the other, both parts change and the whole stays",
+  "pair": "one part tells you the other, if you know the whole",
+  "none": "none is a part too: five and none make five",
+  "swap": "2 and 3, 3 and 2 are the same pair the other way round"
+ },
+ "can": {
+  "hand": {
+   "claim": "recognize",
+   "does": "tells the folded fingers from the raised ones"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "says what stays and what changes when one moves over"
+  },
+  "fits": {
+   "claim": "explain",
+   "does": "finds the pair that does not make the number, and mends it"
+  },
+  "all": {
+   "claim": "produce",
+   "does": "finds every way and puts the ways in order"
+  },
+  "part": {
+   "claim": "transfer",
+   "does": "finds the other part in a written sum"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks one more or one less than the missing part",
+   "suggests": "may have counted the number it starts from, or lost one",
+   "next": "use fingers: hold up the first number, then put up more, one at a time, until the whole is there"
+  },
+  "adds-what-it-sees": {
+   "looks": "picks the two written numbers added together",
+   "suggests": "may read every plus sign as: add what you see",
+   "next": "say: the last number is all of them; show it with blocks, cover one part"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "picked the number at the start: may not know yet what the question mark stands for | picked the total: may be saying where the count ended",
+   "next": "put a cup over some of the blocks: the question mark is the cup"
+  }
+ },
+ "tasks": [
+  {
+   "id": "up-and-folded",
+   "can": "hand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": 4,
+      "f": 1
+     },
+     {
+      "u": 3,
+      "f": 2
+     },
+     {
+      "u": 2,
+      "f": 3
+     },
+     {
+      "u": 1,
+      "f": 4
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "child holds up one hand, all five fingers | say: five fingers, the thumb counts too",
+   "ask": "say: keep this many up: {u} | the others lie folded; the thumb may hold them down, and then counts as folded | ask: how many are folded? tell me before you open your hand | then: how many fingers does the hand have, up and folded together? | answer: {f} folded, still five",
+   "watch": [
+    {
+     "see": "says {f} at once or after a look",
+     "means": "may see five as two parts",
+     "next": "ask: show five in another way; how many up, how many folded?"
+    },
+    {
+     "see": "opens the hand and counts",
+     "means": "a sure way to check",
+     "next": "ask for a guess first in the next round"
+    },
+    {
+     "see": "says {u}",
+     "means": "may tell the ones that are up",
+     "next": "stroke the folded ones: how many are asleep?"
+    },
+    {
+     "see": "says five are gone, or none are left",
+     "means": "may think that folded ones no longer count",
+     "next": "open the hand: all still there; fold again"
+    },
+    {
+     "see": "fingers will not stay down",
+     "means": "single fingers are hard to fold",
+     "next": "let child fold the fingers of your hand"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-hops-over",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 5,
+      "a": 4,
+      "b": 1,
+      "c": 3,
+      "d": 2
+     },
+     {
+      "n": 5,
+      "a": 3,
+      "b": 2,
+      "c": 2,
+      "d": 3
+     },
+     {
+      "n": 4,
+      "a": 3,
+      "b": 1,
+      "c": 2,
+      "d": 2
+     },
+     {
+      "n": 5,
+      "a": 5,
+      "b": 0,
+      "c": 4,
+      "d": 1
+     },
+     {
+      "n": 5,
+      "a": 2,
+      "b": 3,
+      "c": 1,
+      "d": 4
+     },
+     {
+      "n": 4,
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 1
+     }
+    ]
+   },
+   "materials": "{n} soft toys, or socks rolled up as sheep | two cushions or towels as fields",
+   "setup": "on the first field: {a} | on the second field: {b} | child counts all of them: {n}",
+   "ask": "say: one hops from the first field to the second | child lets it hop | ask before anyone counts: how many are in each field now? how many altogether? | then count and see | answer: {c} and {d}; altogether still {n}",
+   "watch": [
+    {
+     "see": "says that there are still {n}, without counting",
+     "means": "may know that moving changes the parts and not the whole",
+     "next": "ask: how could we get no toys at all in the first field?"
+    },
+    {
+     "see": "counts all of them again",
+     "means": "still finding out that the number stays",
+     "next": "ask first: did anyone come? did anyone go home?"
+    },
+    {
+     "see": "changes only one of the two fields",
+     "means": "may think of where it came from, or where it went, not both",
+     "next": "let it hop back and over again: who has one less now? who has one more?"
+    },
+    {
+     "see": "says that there is one more altogether",
+     "means": "may count the hop as a new one",
+     "next": "hop it back and forth, slowly: the same one"
+    },
+    {
+     "see": "lets them all hop",
+     "means": "the game is a good one",
+     "next": "count each field after they land"
+    }
+   ],
+   "safety": "small objects are a choking risk under 3 or if child mouths things | use things too big to swallow | nothing over a face"
+  },
+  {
+   "id": "mend-the-dot-card",
+   "can": "fits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 5,
+      "g1": "3 and 2",
+      "g2": "1 and 4",
+      "bad": "2 and 2",
+      "now": 4,
+      "fix": "draw one more dot in either half"
+     },
+     {
+      "n": 4,
+      "g1": "1 and 3",
+      "g2": "2 and 2",
+      "bad": "2 and 3",
+      "now": 5,
+      "fix": "cross out one dot in either half"
+     },
+     {
+      "n": 5,
+      "g1": "5 and 0",
+      "g2": "4 and 1",
+      "bad": "4 and 2",
+      "now": 6,
+      "fix": "cross out one dot in either half"
+     },
+     {
+      "n": 3,
+      "g1": "2 and 1",
+      "g2": "0 and 3",
+      "bad": "1 and 1",
+      "now": 2,
+      "fix": "draw one more dot in either half"
+     },
+     {
+      "n": 5,
+      "g1": "2 and 3",
+      "g2": "4 and 1",
+      "bad": "3 and 3",
+      "now": 6,
+      "fix": "cross out one dot in either half"
+     }
+    ]
+   },
+   "materials": "three pieces of paper | crayon",
+   "setup": "draw a line down the middle of each paper | draw dots in the two halves: {g1}; {g2}; {bad} | lay them down in any order",
+   "ask": "say: every card should have {n} dots, counting both halves. One card came out wrong | ask: which one? what would you do to put it right? | answer: the card with {bad} has {now}; one way: {fix}",
+   "watch": [
+    {
+     "see": "counts both halves of each card, mends the right one",
+     "means": "may know that the two parts have to make {n}",
+     "next": "ask: can you draw one more card for {n} that we do not have yet?"
+    },
+    {
+     "see": "picks a card because its halves look different, or look the same",
+     "means": "may expect parts to be a certain size",
+     "next": "count that card together: does it have {n}?"
+    },
+    {
+     "see": "looks for {n} dots in one half",
+     "means": "may take one part for the whole",
+     "next": "draw a finger round both halves: all of this is the card"
+    },
+    {
+     "see": "finds the card, mends it in another way",
+     "means": "right if it now has {n} dots",
+     "next": "count it together"
+    },
+    {
+     "see": "mends it by drawing many more dots",
+     "means": "drawing took over, or the number got lost",
+     "next": "count aloud together; cover the dots that are too many"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "caterpillar-stairs",
+   "can": "all",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 3,
+      "s": 4,
+      "ways": "0 dark and 3 light, 1 dark and 2 light, 2 dark and 1 light, 3 dark and 0 light"
+     },
+     {
+      "n": 4,
+      "s": 5,
+      "ways": "0 dark and 4 light, 1 dark and 3 light, 2 dark and 2 light, 3 dark and 1 light, 4 dark and 0 light"
+     },
+     {
+      "n": 5,
+      "s": 6,
+      "ways": "0 dark and 5 light, 1 dark and 4 light, 2 dark and 3 light, 3 dark and 2 light, 4 dark and 1 light, 5 dark and 0 light"
+     }
+    ]
+   },
+   "materials": "{s} strips of paper | one dark and one light crayon",
+   "setup": "draw a caterpillar of {n} big circles on each strip | leave all of them blank",
+   "ask": "say: color each circle dark or light. No two caterpillars may have the same number of dark circles | child colors, you may help with coloring | ask: how many dark, how many light, on this one? | when all are done: lay them in order, from no dark ones to all dark | ask: what do you see? | {s} ways: {ways}",
+   "watch": [
+    {
+     "see": "finds all {s} ways",
+     "means": "may be looking for the ways one after another",
+     "next": "ask: how can you be sure that there is no other?"
+    },
+    {
+     "see": "makes two with the same number of dark ones in other places",
+     "means": "a different picture, the same two parts",
+     "next": "count the dark circles on both; which one could change?"
+    },
+    {
+     "see": "does not think of all dark or all light",
+     "means": "none may not seem like a part yet",
+     "next": "ask: may a caterpillar have no dark circles at all?"
+    },
+    {
+     "see": "sees the stairs: one more dark, one less light",
+     "means": "may see how the two parts go together",
+     "next": "turn one strip face down: what is on it?"
+    },
+    {
+     "see": "gets tired of coloring",
+     "means": "it is a lot of coloring",
+     "next": "one dot of color in each circle is enough"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "find-the-other-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "missing"
+    ],
+    "min": 3,
+    "max": 5
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "sharing socks into two baskets in several ways": "combining-sets-pre-addition, how-many-ways-to-make-it",
+  "how many went off to hide": "separating-small-groups, how-many-went-off",
+  "reading plus and equals": "addition-within-10; the screen game says each sum aloud",
+  "bigger wholes": "part-part-whole-model-1st and number-bonds-to-10"
+ }
+}

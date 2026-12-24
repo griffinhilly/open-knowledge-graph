@@ -24,43 +24,53 @@ status: validated
 # Reading Fluency Basics
 
 ## Core Idea
-Reading fluency is the ability to read with appropriate speed, accuracy, and expression. A fluent reader recognizes words automatically, doesn't laboriously decode every word, and can maintain comprehension while reading. Fluency develops through repeated reading practice, guided oral reading, and reading engaging texts at an appropriate level. Fluency is not speed for its own sake — it's the smooth, effortless reading that allows comprehension to flourish.
+Reading fluency is the ability to read with appropriate speed, accuracy, and expression. A fluent reader recognizes words automatically, doesn't laboriously decode every word, and can maintain comprehension while reading. Fluency grows with reading aloud with help, reading some texts several times and reading many different texts. These are texts the child can read with a little help. Fluency is not speed for its own sake — it's the smooth, effortless reading that allows comprehension to flourish.
 
 ## How It's Best Learned
-Provide repeated readings of the same texts — reading a book several times builds fluency. Use guided oral reading where an adult reads with the child, modeling fluent pacing and expression. Choose books at the child's instructional level (challenging but not frustrating). Encourage choral reading and partner reading where children read alongside peers. Track reading rate and accuracy, but always emphasize that fluency includes expression and comprehension, not just speed.
+Choose a short text of 50 to 150 words in which your child can read nearly all the words. With your help it may be a little harder. Look for hard words first and read those alone.
+
+1. Read a sentence aloud yourself and have your child read the same one after you, or read together.
+2. Have your child read the text 3 or 4 times, each time for a new reason: get the words right, find an answer, then read it so that a listener can see it.
+3. Show where to pause with small strokes between groups of words: the small dog / ran after / the ball.
+
+Also read many new texts, since both kinds of practice help.
+
+When a word is wrong, point to it, help sound it out, then read the whole sentence again. Use no clock and no race. Say what sounded like talking. Any language and any accent counts.
+
+If your child reads word by word, take one sentence and go first. If your child is stuck at many words, the text is too hard, so take another or go back to sounding out. If your child is bored, change the reason or the text.
 
 ## Common Misconceptions
 - Equating fluency with reading speed — a fast reader who misses meaning is not fluent.
-- Assuming fluency will develop naturally from decoding practice alone — explicit fluency practice with repeated readings is necessary.
+- Thinking that sounding out words is enough. Most children also need a lot of reading of whole texts, aloud and with help. Some of it can be the same text again, and some of it new texts.
 - Thinking that fluency development ends in early grades — fluency develops across all levels of reading, from simple texts to complex academic material.
 
 ## Questions
 
 ```yaml
-- question: "What is the most important relationship between fluency and comprehension?"
+- question: "How can smooth, easy reading help a reader understand a text?"
   type: multiple-choice
   options:
-    - "Fluency and comprehension are unrelated; a fast reader might understand nothing"
-    - "Fluency requires comprehension; you can't be fluent if you don't understand"
-    - "Fluency frees up cognitive attention that was tied up in decoding, making comprehension possible"
-    - "Comprehension is more important than fluency, so fluency doesn't matter"
-  answer: 2
-  explanation: "When a reader is not fluent and must work hard to decode each word, cognitive attention is consumed by the decoding task. There's little mental energy left for understanding meaning. Fluency removes the decoding bottleneck. Once words are recognized automatically, full attention is available for comprehension. This is why fluency is so strongly linked to comprehension — not because they're the same thing, but because fluency creates the cognitive space for comprehension to happen."
+    - "It makes the text shorter"
+    - "It leaves more attention for the meaning"
+    - "It means the reader knows the meaning of every word"
+    - "It lets the reader skip the hard parts"
+  answer: 1
+  explanation: "When each word takes work, little attention is left for what the text says. When words come easily, more is left. This helps, but it does not make understanding certain. It also works the other way, since understanding helps the voice."
 
-- question: "A child reads at 60 words per minute with very few errors and good expression, and she understands everything she reads. A child reads at 100 words per minute with few errors but rushes through without expression or understanding. The first child demonstrates better reading fluency."
+- question: "A child reads at 60 words per minute with very few errors and good expression, and she understands everything she reads. Another child reads 100 words per minute and cannot tell what the text said. The first child demonstrates better reading fluency."
   type: true-false
   answer: true
   explanation: "Fluency includes rate, accuracy, AND expression/comprehension. The first child is fluent — she reads smoothly with understanding. The second child is fast but not fluent. Speed without comprehension is not fluency. This is a crucial distinction in reading instruction: fluency is not about racing through text; it's about reading smoothly and meaningfully."
 
-- question: "The most effective way to develop fluency is through repeated readings of the same text, rather than reading many different texts once."
+- question: "To read more smoothly, a child should only read the same text again and again, not many different texts."
   type: true-false
-  answer: true
-  explanation: "Reading research consistently shows that repeated readings build fluency more effectively than reading different texts. When a child reads the same book multiple times, they encounter the same words and patterns repeatedly, which builds automaticity. Words that required decoding on the first read become automatic by the third or fourth read. Comprehension also improves because the child focuses less on decoding and more on meaning. This is why guided repeated reading is a standard fluency intervention."
+  answer: false
+  explanation: "Rereading helps, since the words come back. Reading many new texts helps too, and brings more words and knowledge. In a study of second grade, both groups gained about the same. Guides advise doing both."
 
 - question: "Fluency development is primarily an early reading skill that is mastered by third grade; thereafter, reading focuses on comprehension and vocabulary."
   type: true-false
   answer: false
-  explanation: "Fluency development continues throughout a reader's life. When readers encounter more complex texts — longer words, more challenging content, different genres — they must build fluency with the new material. An adult reading a technical text or a challenging novel is still building fluency. Fluency is not a destination reached in third grade; it's an ongoing process as readers encounter increasingly complex material."
+  explanation: "A reader can be smooth in stories and slow in a page of science. New kinds of text bring new words, so practice goes on, for adults too."
 
 - question: "Explain how guided oral reading (where an adult reads with a child or models fluent reading) supports fluency development better than silent independent reading alone."
   type: short-answer
@@ -70,18 +80,18 @@ Provide repeated readings of the same texts — reading a book several times bui
 
 ## Explainer
 
-You've learned to decode — to translate letters into sounds and sounds into words. But decoding is not reading. A child who can laboriously sound out every word is not a fluent reader. **Reading fluency** is the smooth, effortless reading that happens when decoding is automatic, when words are recognized instantly, and when the reader can maintain attention on meaning rather than struggling with pronunciation. Fluency is the bridge between decoding and comprehension.
+You've learned to decode: to turn letters into sounds, and sounds into words. Sounding out is a part of reading, and a needed one. A child who works hard on every word is reading, and not yet fluently. **Reading fluency** is smooth, easy reading. Words are known at once, so the reader can think about the meaning. Fluency is the bridge between decoding and understanding.
 
-Think about the cognitive load of non-fluent reading. A beginning reader must consciously apply letter-sound correspondence to "cat," then blend the sounds, then remember the meaning of the word. For an entire paragraph of words, this is exhausting work. The reader's working memory is consumed by decoding, leaving little capacity for understanding. Now think about fluent reading: a skilled reader sees "cat" and recognizes it instantly — no decoding, no effort, automatic retrieval. The freed-up cognitive capacity allows full attention to meaning, inference-making, and comprehension.
+Think about reading that is not yet fluent. A beginner has to match each letter in "cat" to a sound, join the sounds and then think of the meaning. Doing that for a whole paragraph is tiring, and it leaves little room for understanding. A skilled reader sees "cat" and knows it at once. That leaves more attention for the meaning and for working out what the writer does not say.
 
-This cognitive explanation is why fluency is so crucial: it's not a nice-to-have embellishment on top of decoding; it's essential for comprehension to happen. Research consistently shows that fluency is one of the five pillars of reading success (along with phonics, phonological awareness, vocabulary, and comprehension). Students who are not fluent struggle with comprehension not because they lack comprehension skills but because they don't have cognitive capacity left after decoding.
+So fluency is more than an extra on top of decoding: it makes understanding easier. The official booklet about a large US review of reading research (2000) sorts reading into five areas to teach. They are hearing sounds in words, phonics, fluency, vocabulary and comprehension. Readers who struggle with the words have less attention left for the meaning. Others read smoothly and still do not understand, because the words, the topic or the language may be new.
 
-How does fluency develop? The most evidence-based approach is **repeated reading**. When a child reads the same text multiple times, something powerful happens: words that required conscious decoding on the first read become automatic by the second or third read. Comprehension deepens with each rereading because cognitive energy shifts from decoding to meaning-making. This is why guided reading with repeated readings of the same books is so effective in early reading instruction. A child might read the same simple book 5-10 times over a week, and by the final reading, the words are automatic and the reading is smooth.
+How does fluency develop? Two kinds of practice have support: reading one text several times, and reading many texts. With rereading, a federal guide advises 3 or 4 times, each time with a new reason. The words come more easily and more attention is left for the meaning. New texts bring new words and knowledge. In both cases, somebody listens and helps with wrong words.
 
 Other fluency-building approaches include:
 - **Choral reading**: The child reads aloud alongside the teacher or a group, hearing fluent models and benefiting from the group's pace.
 - **Paired/partner reading**: Two children read together, supporting each other.
 - **Echo reading**: The teacher reads a phrase or sentence; the child echoes it, imitating the pace and expression.
-- **Reader's theater**: Children practice and perform scripts with expression, building fluency through purposeful rehearsal.
+- **Reader's theater**: Children read a short play or a funny dialogue with different voices. Practicing it gives a reason to read it again, and it works with two people at home.
 
-A crucial distinction: **fluency is not speed**. A fast reader who rushes through text without understanding is not fluent. Fluency includes accuracy (reading the words correctly), rate (appropriate for the text), and prosody (appropriate rhythm, pacing, and expression). A fluent reader reads smoothly, accurately, with expression, and with understanding. This three-component understanding ensures that fluency development isn't reduced to a race but maintains its connection to meaningful, comprehending reading.
+Remember that **fluency is not speed**. A fast reader who rushes and does not understand is not fluent. Fluency means reading the words correctly, at a pace that suits the text, with a voice that fits. Such reading leaves room for the meaning. So practice should never turn into a race.

@@ -1,0 +1,738 @@
+{
+ "topic": "decoding-words",
+ "understand": {
+  "path": "look at all the letters from left to right, say their sounds, join them, hear the word",
+  "teams": "some letters work together: sh, ch, ee, ai, igh",
+  "long": "a long word is read in parts, each with a vowel sound: fan-tas-tic",
+  "flex": "if the result is no word you know, try another sound for the vowel",
+  "check": "last step: does the word make sense in the sentence? the meaning checks the reading; it does not replace it",
+  "told": "some words, such as of and was, do not follow the usual sounds; an adult may simply say them",
+  "limits": "reading a word aloud and knowing its meaning are two things"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "finds the printed word that fits, among words that begin or look alike"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "works out what one changed letter does to a word"
+  },
+  "beats": {
+   "claim": "recognize",
+   "does": "reads a word and counts its beats"
+  },
+  "long": {
+   "claim": "produce",
+   "does": "reads a long word part by part"
+  },
+  "made": {
+   "claim": "transfer",
+   "does": "reads made-up names that nobody can guess"
+  },
+  "flex": {
+   "claim": "transfer",
+   "does": "tries another vowel sound and lets the sentence decide"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "says what was wrong with a guess"
+  }
+ },
+ "errors": {
+  "first-letters-only": {
+   "looks": "picks children for chicken, or plant for plate",
+   "suggests": "may read the first letters and guess the rest",
+   "next": "cover the start of the word and read only the end"
+  },
+  "one-part-different": {
+   "looks": "picks bother for brother, or frost for forest",
+   "suggests": "may pass over a letter or a part of the word",
+   "next": "slide a finger under the whole word and say each part"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a word that is one letter away",
+   "suggests": "may be looking at part of the word only",
+   "next": "write the first word, change the one letter, then slide a finger under all of it"
+  },
+  "goes-by-length": {
+   "looks": "says many beats for a long-looking word such as stretched, or few for radio",
+   "suggests": "may be judging by the look of the word, or may not be able to read it yet",
+   "next": "clap the word, or feel how often the chin drops"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-word-is-printed",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "find-word2",
+    "silent": true,
+    "items": [
+     {
+      "id": "horse",
+      "a": "horse",
+      "no": {
+       "house": "one-part-different",
+       "hose": "one-part-different"
+      }
+     },
+     {
+      "id": "plate",
+      "a": "plate",
+      "no": {
+       "plant": "first-letters-only",
+       "late": "one-part-different"
+      }
+     },
+     {
+      "id": "chicken",
+      "a": "chicken",
+      "no": {
+       "children": "first-letters-only",
+       "kitchen": "one-part-different"
+      }
+     },
+     {
+      "id": "forest",
+      "a": "forest",
+      "no": {
+       "forget": "first-letters-only",
+       "frost": "one-part-different"
+      }
+     },
+     {
+      "id": "kitchen",
+      "a": "kitchen",
+      "no": {
+       "kitten": "first-letters-only",
+       "chicken": "one-part-different"
+      }
+     },
+     {
+      "id": "button",
+      "a": "button",
+      "no": {
+       "butter": "first-letters-only",
+       "bottom": "one-part-different"
+      }
+     },
+     {
+      "id": "spoon",
+      "a": "spoon",
+      "no": {
+       "spoil": "first-letters-only",
+       "soon": "one-part-different"
+      }
+     },
+     {
+      "id": "pocket",
+      "a": "pocket",
+      "no": {
+       "packet": "one-part-different",
+       "rocket": "one-part-different"
+      }
+     },
+     {
+      "id": "brother",
+      "a": "brother",
+      "no": {
+       "brought": "first-letters-only",
+       "bother": "one-part-different"
+      }
+     },
+     {
+      "id": "winter",
+      "a": "winter",
+      "no": {
+       "window": "first-letters-only",
+       "winner": "one-part-different"
+      }
+     },
+     {
+      "id": "carrot",
+      "a": "carrot",
+      "no": {
+       "carry": "first-letters-only",
+       "parrot": "one-part-different"
+      }
+     },
+     {
+      "id": "thunder",
+      "a": "thunder",
+      "no": {
+       "Thursday": "first-letters-only",
+       "under": "one-part-different"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "change-one-part",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "new-word",
+    "pairs": [
+     {
+      "q": "shop, with I in place of O",
+      "a": "ship",
+      "near": [
+       "chop",
+       "chip",
+       "shop"
+      ]
+     },
+     {
+      "q": "ship, with CH in place of SH",
+      "a": "chip",
+      "near": [
+       "ship",
+       "chop",
+       "shop"
+      ]
+     },
+     {
+      "q": "chip, with O in place of I",
+      "a": "chop",
+      "near": [
+       "chip",
+       "shop",
+       "ship"
+      ]
+     },
+     {
+      "q": "chop, with SH in place of CH",
+      "a": "shop",
+      "near": [
+       "chop",
+       "ship",
+       "chip"
+      ]
+     },
+     {
+      "q": "lip, with S in front",
+      "a": "slip",
+      "near": [
+       "slap",
+       "clap",
+       "lap"
+      ]
+     },
+     {
+      "q": "slip, with A in place of I",
+      "a": "slap",
+      "near": [
+       "slip",
+       "lap",
+       "clap"
+      ]
+     },
+     {
+      "q": "slap, without the S",
+      "a": "lap",
+      "near": [
+       "clap",
+       "slip",
+       "slap"
+      ]
+     },
+     {
+      "q": "lap, with C in front",
+      "a": "clap",
+      "near": [
+       "lap",
+       "slap"
+      ]
+     },
+     {
+      "q": "blend, without the L",
+      "a": "bend",
+      "near": [
+       "band",
+       "bland",
+       "blend"
+      ]
+     },
+     {
+      "q": "bend, with A in place of E",
+      "a": "band",
+      "near": [
+       "bend",
+       "bland",
+       "blend"
+      ]
+     },
+     {
+      "q": "band, with L after the B",
+      "a": "bland",
+      "near": [
+       "blend",
+       "band",
+       "bend"
+      ]
+     },
+     {
+      "q": "bland, with E in place of A",
+      "a": "blend",
+      "near": [
+       "bland",
+       "bend",
+       "band"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-beats",
+   "can": "beats",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "beats",
+    "groups": {
+     "b1": "1 beat",
+     "b2": "2 beats",
+     "b3": "3 beats"
+    },
+    "items": [
+     {
+      "t": "jumped",
+      "g": "b1"
+     },
+     {
+      "t": "plants",
+      "g": "b1"
+     },
+     {
+      "t": "stretched",
+      "g": "b1",
+      "e": {
+       "b2": "goes-by-length",
+       "b3": "goes-by-length"
+      }
+     },
+     {
+      "t": "through",
+      "g": "b1",
+      "e": {
+       "b2": "goes-by-length",
+       "b3": "goes-by-length"
+      }
+     },
+     {
+      "t": "strength",
+      "g": "b1",
+      "e": {
+       "b2": "goes-by-length",
+       "b3": "goes-by-length"
+      }
+     },
+     {
+      "t": "brought",
+      "g": "b1",
+      "e": {
+       "b2": "goes-by-length",
+       "b3": "goes-by-length"
+      }
+     },
+     {
+      "t": "open",
+      "g": "b2"
+     },
+     {
+      "t": "robot",
+      "g": "b2"
+     },
+     {
+      "t": "wanted",
+      "g": "b2"
+     },
+     {
+      "t": "sunset",
+      "g": "b2"
+     },
+     {
+      "t": "problem",
+      "g": "b2"
+     },
+     {
+      "t": "music",
+      "g": "b2"
+     },
+     {
+      "t": "banana",
+      "g": "b3"
+     },
+     {
+      "t": "potato",
+      "g": "b3"
+     },
+     {
+      "t": "computer",
+      "g": "b3"
+     },
+     {
+      "t": "remember",
+      "g": "b3"
+     },
+     {
+      "t": "radio",
+      "g": "b3",
+      "e": {
+       "b2": "goes-by-length",
+       "b1": "goes-by-length"
+      }
+     },
+     {
+      "t": "video",
+      "g": "b3",
+      "e": {
+       "b2": "goes-by-length",
+       "b1": "goes-by-length"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "long-word-in-parts",
+   "can": "long",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "fantastic",
+      "parts": "fan-tas-tic",
+      "mean": "very, very good",
+      "line": "The view from the hill was fantastic."
+     },
+     {
+      "word": "unhelpful",
+      "parts": "un-help-ful",
+      "mean": "no help at all; un means not",
+      "line": "The old map was unhelpful."
+     },
+     {
+      "word": "replanted",
+      "parts": "re-plant-ed",
+      "mean": "planted again; re means again",
+      "line": "We replanted the little tree."
+     },
+     {
+      "word": "thunderstorm",
+      "parts": "thun-der-storm",
+      "mean": "a storm with thunder",
+      "line": "The thunderstorm kept us awake."
+     },
+     {
+      "word": "disagreement",
+      "parts": "dis-a-gree-ment",
+      "mean": "when people do not agree",
+      "line": "They had a disagreement about the rules."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the word alone, without saying it: {word} | write the sentence on the back: {line}",
+   "ask": "steps for child: 1 look for parts you know at the start and the end | 2 find the vowels left over | 3 say the parts one by one | 4 say them again faster as one word | answer: {parts} | then turn over, read the sentence, and ask: does it fit? what does the word mean? | meaning: {mean}",
+   "watch": [
+    {
+     "see": "reads the parts, then the whole word",
+     "means": "may be able to do this with any long word",
+     "next": "child picks a long word from a book and marks its parts"
+    },
+    {
+     "see": "breaks it in other places and still gets the word",
+     "means": "that is fine; the parts are only a help",
+     "next": "go on"
+    },
+    {
+     "see": "says the parts and cannot join them",
+     "means": "is holding many sounds at once",
+     "next": "join the first two parts, say them as one, then add the next"
+    },
+    {
+     "see": "says a word that starts the same",
+     "means": "may be guessing from the start",
+     "next": "cover the start and read only the end part, then put them together"
+    },
+    {
+     "see": "reads it right and does not know what it means",
+     "means": "reading worked; the word is new",
+     "next": "tell the meaning and use it today"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "names-nobody-knows",
+   "can": "made",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n1": "Strim",
+      "n2": "Blosh",
+      "key": "Strim rhymes with swim; Blosh rhymes with gosh"
+     },
+     {
+      "n1": "Thamp",
+      "n2": "Snop",
+      "key": "Thamp rhymes with lamp and starts like thumb; Snop rhymes with hop"
+     },
+     {
+      "n1": "Chund",
+      "n2": "Glick",
+      "key": "Chund rhymes with fund; Glick rhymes with pick"
+     },
+     {
+      "n1": "Shest",
+      "n2": "Frob",
+      "key": "Shest rhymes with nest; Frob rhymes with job"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a small map of an island with two towns | write the names on it, without saying them: {n1} and {n2}",
+   "ask": "say: nobody has ever heard these names, so the letters are all we have. where are we going first? | child reads both | answer: {key} | then child adds a town for you to read; read exactly what is written | ask: how do you know I read yours right?",
+   "watch": [
+    {
+     "see": "reads both names",
+     "means": "may be using all the letters; these cannot be known or guessed",
+     "next": "ask for a name with two beats"
+    },
+    {
+     "see": "turns one into a real word",
+     "means": "is looking for sense, which helps in a story but not here",
+     "next": "say: it is a name. what do the letters say, one after the other?"
+    },
+    {
+     "see": "leaves out one sound of two that stand together",
+     "means": "the inside sound is easy to lose",
+     "next": "cover the name and uncover it letter by letter"
+    },
+    {
+     "see": "gives a vowel its long sound, such as the o in go where the o in hot fits",
+     "means": "a fair try; English vowels have more than one sound",
+     "next": "say: that could be. try the short sound too"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "try-the-other-sound",
+   "can": "flex",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "word": "robin",
+      "one": "roh-bin",
+      "line": "A robin sat on the fence.",
+      "kind": "a bird"
+     },
+     {
+      "word": "wagon",
+      "one": "way-gon",
+      "line": "The wagon had four wheels.",
+      "kind": "a cart"
+     },
+     {
+      "word": "melon",
+      "one": "mee-lon",
+      "line": "We cut the melon into slices.",
+      "kind": "a fruit"
+     },
+     {
+      "word": "seven",
+      "one": "see-ven",
+      "line": "The cat has seven kittens.",
+      "kind": "a number"
+     },
+     {
+      "word": "lemon",
+      "one": "lee-mon",
+      "line": "The lemon was very sour.",
+      "kind": "a fruit"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the sentence: {line} | cover all of it but one word: {word}",
+   "ask": "say: a puppet or a friend read this word as {one} | ask: is that a word you know? | child tries another sound for the first vowel | then uncover the sentence: which one fits? | answer: {word}, {kind} | ask: which came first, the letters or the sentence? | the letters first; the sentence is the check",
+   "watch": [
+    {
+     "see": "changes the vowel and hears the word",
+     "means": "may know that a vowel can have more than one sound",
+     "next": "find another word in a book where the first try was not right"
+    },
+    {
+     "see": "waits for the sentence and guesses from it",
+     "means": "the sentence is doing the reading",
+     "next": "cover it again: say the letters first, then check"
+    },
+    {
+     "see": "stays with {one}",
+     "means": "may not know that a second try is allowed, or may not know the word",
+     "next": "say both ways and ask which one is a word; tell what it means"
+    },
+    {
+     "see": "reads it right at once",
+     "means": "knows the word already",
+     "next": "ask child to explain what a beginner could do"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "The horse ran into the barn.",
+      "said": "The pony ran into the barn.",
+      "good": "it makes sense",
+      "miss": "the letters: horse does not begin with p",
+      "tip": "look at all the letters from the first to the last"
+     },
+     {
+      "line": "The horse ran into the barn.",
+      "said": "The house ran into the barn.",
+      "good": "most of the letters fit",
+      "miss": "the sense: a house does not run; and r is in the word",
+      "tip": "go back, look at the letter in the middle, read again"
+     },
+     {
+      "line": "She put the bread on the plate.",
+      "said": "She put the bread on the table.",
+      "good": "it makes sense",
+      "miss": "the letters: plate begins with pl",
+      "tip": "look at the word itself, not only at what would fit"
+     },
+     {
+      "line": "We walked through the forest.",
+      "said": "We walked through the frost.",
+      "good": "most of the letters fit",
+      "miss": "one part: for-est has two parts, frost has one",
+      "tip": "read it part by part and check it with the sentence"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the line: {line} | say: somebody read it like this: {said}",
+   "ask": "ask: which word did they get wrong? | what was good about their try? | what did they miss? | what would you tell them to do? | good: {good} | missed: {miss} | a useful tip: {tip}",
+   "watch": [
+    {
+     "see": "names both what was good and what was missed",
+     "means": "may see that letters and sense must both agree",
+     "next": "child makes up a slip for you to explain"
+    },
+    {
+     "see": "says only: it is wrong",
+     "means": "sees the slip, not yet the reason",
+     "next": "put the two words under each other and compare letter by letter"
+    },
+    {
+     "see": "says the try is good enough",
+     "means": "may think a near word will do",
+     "next": "ask: is that what the writer wrote? how can you tell?"
+    },
+    {
+     "see": "says: look at the picture",
+     "means": "a picture helps with the story, and it cannot say which word is printed",
+     "next": "ask: what if there is no picture?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading aloud on the screen": "the page cannot listen; the games test reading in the head, the cards reading aloud",
+  "words of three letters": "decoding-cvc-words covers them",
+  "speed and a clock": "hurry feeds guessing",
+  "words with two usual ways to count beats, such as every or family": "speakers differ"
+ },
+ "sources": [
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/wwc_foundationalreading_070516.pdf",
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf"
+ ],
+ "lines": {
+  "find-word2.horse": "which word names an animal that people ride?",
+  "find-word2.horse.why": "horse: there is an r before the s",
+  "find-word2.plate": "which word names the flat thing you put food on?",
+  "find-word2.plate.why": "plate: it starts with p and l, and with the e at the end the a says its name",
+  "find-word2.chicken": "which word names a farm bird that lays eggs?",
+  "find-word2.chicken.why": "chicken: chick, then en",
+  "find-word2.forest": "which word names a place with a great many trees?",
+  "find-word2.forest.why": "forest: for, then est",
+  "find-word2.kitchen": "which word names the room where people cook?",
+  "find-word2.kitchen.why": "kitchen: kitch, then en",
+  "find-word2.button": "which word names the small round thing that closes a shirt?",
+  "find-word2.button.why": "button: but, then ton",
+  "find-word2.spoon": "which word names the thing you eat soup with?",
+  "find-word2.spoon.why": "spoon: s, p, then the team oo, then n",
+  "find-word2.pocket": "which word names the part of a coat where you keep small things?",
+  "find-word2.pocket.why": "pocket: pock, then et; look at the first letter and at the vowel",
+  "find-word2.brother": "which word names a boy who has the same parents as you?",
+  "find-word2.brother.why": "brother: there is an r after the b",
+  "find-word2.winter": "which word names the coldest season?",
+  "find-word2.winter.why": "winter: win, then ter",
+  "find-word2.carrot": "which word names a long orange vegetable?",
+  "find-word2.carrot.why": "carrot: it starts with c and ends in t",
+  "find-word2.thunder": "which word names the loud noise that follows lightning?",
+  "find-word2.thunder.why": "thunder: thun, then der",
+  "new-word": "read the line; make that one change to the word; which new word do you get?",
+  "new-word.why": "change only that one place and keep all the other letters; then read the new word from its first letter to its last",
+  "beats": "read the word to yourself, then say it and clap. how many beats does it have?",
+  "beats.b1": "one beat; there is one vowel sound, however many letters there are",
+  "beats.b2": "two beats; there are two vowel sounds",
+  "beats.b3": "three beats; there are three vowel sounds"
+ }
+}

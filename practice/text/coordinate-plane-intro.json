@@ -1,0 +1,129 @@
+{
+ "title": "The coordinate plane: finding points",
+ "intro": "Your child is learning to find points with two numbers. The first says how far across from 0, and the second says how far up.",
+ "errors": {
+  "up-before-across": {
+   "means": "Your child may be reading the way up first. This is the best-known slip.",
+   "next": "Have your child lay a finger on 0, go across along the bottom first and say that number first."
+  },
+  "one-line-off": {
+   "means": "Your child may be counting lines and taking 0 as 1.",
+   "next": "Count hops from 0, not lines."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have swapped the two numbers, or missed a step on the way.",
+   "next": "Ask of each step, \"Across or up? How many?\" Then put across in first place."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess.",
+   "next": "Draw the walk on squared paper."
+  },
+  "mixes-the-two-axes": {
+   "means": "Your child may see the 0 and mix up the names, or think that a 0 in first place means the x-axis.",
+   "next": "Walk it. For (0, 5) there is no step across and 5 up. Ask, \"Which line are you on?\""
+  },
+  "overlooks-the-zero": {
+   "means": "Your child may think that every point has steps both ways.",
+   "next": "Walk it. Ask, \"Which of the two walks is missing?\""
+  },
+  "any-low-number-is-on-the-axis": {
+   "means": "Your child may be looking for a small number or for the digit 0.",
+   "next": "Ask, \"How many steps up? Is that none?\""
+  },
+  "gets-one-number-right": {
+   "means": "Your child may be stopping after the first number.",
+   "next": "Check both numbers with a finger."
+  }
+ },
+ "tasks": {
+  "name-the-point": {
+   "title": "Name the point",
+   "about": "This checks whether your child can name a drawn point."
+  },
+  "where-does-the-walk-end": {
+   "title": "Where does the walk end?",
+   "about": "This checks whether your child can work out where a walk ends, also from another start."
+  },
+  "on-a-line-or-not": {
+   "title": "On a line or not?",
+   "about": "This checks whether your child can tell points on an axis from other points."
+  },
+  "a-picture-in-numbers": {
+   "title": "A picture in numbers",
+   "materials": "Squared paper, a pencil and a ruler.",
+   "setup": "Each of you draws a grid from 0 to 8, with numbers at the lines. Read these points aloud, one after another: {p}.",
+   "say": "Say, \"Mark each point as I read it and join it to the one before.\" Join {j}. Ask, \"What is it?\" Answer: {a}. Then say, \"Draw a picture on a grid in secret, write the list of points and read it to me.\" Compare the two pictures.",
+   "watch": [
+    {
+     "see": "Gets {a}.",
+     "means": "Your child may read pairs safely.",
+     "next": "Ask, \"What would come out if you swapped all the numbers?\" Guess first, then try. Result: {s}."
+    },
+    {
+     "see": "Gets this instead: {s}.",
+     "means": "Your child has gone up by the first number every time.",
+     "next": "Start again at the first point. Ask, \"Which number is the way across?\""
+    },
+    {
+     "see": "Writes numbers in the spaces.",
+     "means": "That names squares, as on many maps.",
+     "next": "Put 0 where the two lines meet and 1 at the next line."
+    },
+    {
+     "see": "Has one point off, and the picture looks bent.",
+     "means": "There is one slip in counting.",
+     "next": "Ask, \"Which point looks wrong?\" Check that one."
+    },
+    {
+     "see": "Makes a list that does not work for you.",
+     "means": "Somebody must find the slip, and that is a real job.",
+     "next": "Read it back slowly, one point at a time."
+    }
+   ],
+   "values": {
+    "the last one also to the first": "each point to the one before, and the last one also to the first",
+    "the last one to nothing more": "each point to the one before, and stop at the last one"
+   }
+  },
+  "is-that-true-on-the-grid": {
+   "title": "Is that true?",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw a grid from 0 to 8.",
+   "say": "Say, \"Somebody says that {c}. Is that true? Show me on the grid.\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Decides, and shows it with a point.",
+     "means": "Your child may be using the grid as proof.",
+     "next": "Have your child make up a claim for you, true or false."
+    },
+    {
+     "see": "Decides with no reason.",
+     "means": "Ask for more.",
+     "next": "Say, \"Show me a point that proves it.\""
+    },
+    {
+     "see": "Says that it cannot be, because you ask.",
+     "means": "Some of these claims are true.",
+     "next": "Say, \"Try it before you decide.\""
+    },
+    {
+     "see": "Mixes up across and up.",
+     "means": "This is common, also in people who know it.",
+     "next": "Write \"across, up\" under the two numbers."
+    }
+   ]
+  },
+  "find-the-letter": {
+   "title": "Find the letter",
+   "about": "This checks whether your child can find the point that two numbers name."
+  }
+ },
+ "lines": {
+  "walk": "Where do you end up? Tap one. Then tap the check mark.",
+  "walk.why": "Steps right or left change the first number. Steps up or down change the second. You may walk either one first.",
+  "axis": "Where does this point lie? The x-axis goes across, the y-axis goes up. Tap one. Then tap the check mark.",
+  "axis.x": "The second number is 0, so there is no step up. The point stays on the line that goes across.",
+  "axis.y": "The first number is 0, so there is no step to the right. The point stays on the line that goes up.",
+  "axis.none": "Neither number is 0, so the point is away from both lines."
+ }
+}

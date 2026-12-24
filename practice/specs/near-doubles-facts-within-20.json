@@ -1,0 +1,301 @@
+{
+ "topic": "near-doubles-facts-within-20",
+ "understand": {
+  "help": "a sum with two neighbor numbers has a double on each side: one fewer and one more",
+  "way": "from the smaller double go one up, from the bigger double go one down",
+  "two": "numbers two apart can be made into a double by moving one over",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "name": {
+   "claim": "produce",
+   "does": "names a double that helps and uses it"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the slip after the double"
+  },
+  "level": {
+   "claim": "transfer",
+   "does": "turns numbers two apart into a double"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "lay it out with blocks: name the first pile, then touch only the others while counting on"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "put out both piles, move a finger round all of them: how many in all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-double-helps-you",
+   "can": "name",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "5",
+      "b": "6",
+      "l": 5,
+      "lt": 10,
+      "h": 6,
+      "ht": 12,
+      "t": 11
+     },
+     {
+      "a": "6",
+      "b": "7",
+      "l": 6,
+      "lt": 12,
+      "h": 7,
+      "ht": 14,
+      "t": 13
+     },
+     {
+      "a": "7",
+      "b": "8",
+      "l": 7,
+      "lt": 14,
+      "h": 8,
+      "ht": 16,
+      "t": 15
+     },
+     {
+      "a": "8",
+      "b": "9",
+      "l": 8,
+      "lt": 16,
+      "h": 9,
+      "ht": 18,
+      "t": 17
+     },
+     {
+      "a": "9",
+      "b": "10",
+      "l": 9,
+      "lt": 18,
+      "h": 10,
+      "ht": 20,
+      "t": 19
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "none | blocks if child wants them",
+   "setup": "any quiet moment: walking, waiting, at the table",
+   "ask": "say: {a} and {b}. That is not a double, but doubles live next door | ask: which double could help? how do you get from there to {a} and {b}? | answer: {t}; {l} and {l} is {lt}, and one more; or {h} and {h} is {ht}, and one less",
+   "watch": [
+    {
+     "see": "names either double, goes one step the right way",
+     "means": "may use a known sum to find a new one",
+     "next": "ask: does the other double work too?"
+    },
+    {
+     "see": "names a double, then goes the wrong way",
+     "means": "may know that it is one step, not which way",
+     "next": "ask: is {a} and {b} more than your double, or less? show it with two towers"
+    },
+    {
+     "see": "fills up to ten, counts on, counts all from one, or knows it, gets {t}",
+     "means": "right | another good way",
+     "next": "say: that works; ask only for fun: is there a double near it?"
+    },
+    {
+     "see": "does not know the double",
+     "means": "the bigger doubles may still be new",
+     "next": "build it with blocks: two equal towers first, then change one"
+    },
+    {
+     "see": "says nothing for a while",
+     "means": "may be working it out",
+     "next": "no clock and no hurry; thinking time is not a mistake"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "toy-went-next-door",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 6,
+      "b": 7,
+      "says": "6 and 6 is 12, so 6 and 7 is 12 too",
+      "t": 13,
+      "slip": "Toy stopped at the double; 7 is one more than 6"
+     },
+     {
+      "a": 7,
+      "b": 8,
+      "says": "8 and 8 is 16, one more makes 17",
+      "t": 15,
+      "slip": "from the bigger double it has to go down one, not up"
+     },
+     {
+      "a": 8,
+      "b": 9,
+      "says": "8 and 8 is 16, one less makes 15",
+      "t": 17,
+      "slip": "from the smaller double it has to go up one, not down"
+     },
+     {
+      "a": 5,
+      "b": 6,
+      "says": "6 and 6 is 12, so 5 and 6 is 12 too",
+      "t": 11,
+      "slip": "Toy stopped at the double; 5 is one less than 6"
+     },
+     {
+      "a": 7,
+      "b": 6,
+      "says": "7 and 7 is 14, one more makes 15",
+      "t": 13,
+      "slip": "from the bigger double it has to go down one, not up"
+     }
+    ]
+   },
+   "materials": "a soft toy | {t} large blocks, kept back at first | no blocks for towers: two rows on the floor, of spoons or playing cards",
+   "setup": "say: Toy wants to know how many {a} and {b} make, and starts with a double",
+   "ask": "say as Toy: {says}! | ask: the double is right, so what went wrong? how can you show Toy? | answer: {t}; {slip}",
+   "watch": [
+    {
+     "see": "tells what Toy should have done after the double",
+     "means": "may see how the sum and the double differ",
+     "next": "child is Toy and makes a slip for you to find"
+    },
+    {
+     "see": "works out {t} by another way",
+     "means": "right | has the number, not yet the slip",
+     "next": "ask: is Toy too high or too low?"
+    },
+    {
+     "see": "says that the double is wrong",
+     "means": "the double was right this time; may look for the slip in the first place",
+     "next": "check the double with fingers or blocks, then hear Toy again"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "may trust Toy, or have lost the story",
+     "next": "build {a} and {b} as two towers and count"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "make-the-towers-match",
+   "can": "level",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "4",
+      "b": "6",
+      "m": 5,
+      "t": 10
+     },
+     {
+      "a": "5",
+      "b": "7",
+      "m": 6,
+      "t": 12
+     },
+     {
+      "a": "6",
+      "b": "8",
+      "m": 7,
+      "t": 14
+     },
+     {
+      "a": "7",
+      "b": "9",
+      "m": 8,
+      "t": 16
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "{t} large blocks | no blocks for towers: two rows on the floor, of spoons or playing cards",
+   "setup": "two towers, side by side: {a} blocks and {b} blocks; two rows on the floor if towers fall",
+   "ask": "say: these two are not the same. Make them match; no new blocks come in and none go out | ask: what did you do? what double is it now? how many blocks altogether? | then: did the number of blocks change? | answer: move one over; {m} and {m}, that is {t}",
+   "watch": [
+    {
+     "see": "moves one across, tells the double",
+     "means": "may see that moving keeps the total",
+     "next": "say two such numbers with no blocks: what would the double be?"
+    },
+    {
+     "see": "takes blocks off the taller tower and keeps them",
+     "means": "makes them match, but some went out",
+     "next": "say: every block wants a place"
+    },
+    {
+     "see": "moves two, so the other tower is taller",
+     "means": "may move as many as they differ by",
+     "next": "ask: how many over there now? try one at a time"
+    },
+    {
+     "see": "counts all to find the total",
+     "means": "right | a sure way",
+     "next": "ask: did any come in or go out?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "neighbors-of-doubles",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "near"
+    ],
+    "max": 20,
+    "min": 11
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "telling doubles, neighbors and others apart": "doubles-and-near-doubles",
+  "the doubles themselves": "doubles-facts-within-10",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

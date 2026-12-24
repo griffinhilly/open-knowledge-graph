@@ -1,0 +1,109 @@
+{
+ "title": "Counting by twos",
+ "intro": "Your child is learning to count things in pairs, saying one number for every two things. The number said is how many there are so far, not how many pairs.",
+ "errors": {
+  "counts-one-group": {
+   "means": "Your child may be stopping after the first group.",
+   "next": "Point to each group in turn and ask, \"Does this one count too?\""
+  },
+  "one-off": {
+   "means": "This may be a slip in counting.",
+   "next": "Go through it once more, slowly."
+  },
+  "adds-instead": {
+   "means": "Your child may be adding groups and things.",
+   "next": "Draw the groups and ask, \"Is that all of them?\""
+  },
+  "one-group-off": {
+   "means": "Your child may be losing track of the groups.",
+   "next": "Write the total after each group, then count the groups."
+  },
+  "counts-on-by-one": {
+   "means": "Your child may have dropped the jump and gone back to ones.",
+   "next": "Ask how much it is from each number to the next. Add that again."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That is the rule. Now use it once.\""
+  },
+  "counts-the-groups": {
+   "means": "Your child gave the number of plates or rows, and may be counting the groups and not the dots.",
+   "next": "Touch one group and ask, \"How many dots are in here? How many in all of them?\""
+  }
+ },
+ "tasks": {
+  "dots-in-twos": {
+   "title": "Dots in twos",
+   "about": "This checks whether your child can find how many are in pairs."
+  },
+  "find-the-missing-number": {
+   "title": "Find the missing number",
+   "about": "This checks whether your child can go on by 2s, forward and back, from even and odd numbers."
+  },
+  "eyes-and-a-wink": {
+   "title": "Eyes and a wink",
+   "materials": "Paper and pencil.",
+   "setup": "Draw {n} simple faces in a row, two eyes on each.",
+   "say": "Say, \"Count all the eyes by 2s.\" Then cover one eye with a finger and say, \"This one is winking. How many open eyes now? How do you know without starting again?\" There are {T} eyes: {c}. With the wink there are {W}.",
+   "watch": [
+    {
+     "see": "Counts by 2s to {T}, then says {W} at once.",
+     "means": "Your child may know that the count is a total and can be mended by one.",
+     "next": "Ask, \"What if two different faces wink?\""
+    },
+    {
+     "see": "Says {last} after the wink.",
+     "means": "Your child may be taking a whole pair away for one eye.",
+     "next": "Point to the winking face and ask, \"Is one of its eyes still open?\""
+    },
+    {
+     "see": "Says {n} for all the eyes.",
+     "means": "Your child may have counted faces.",
+     "next": "Touch one face and ask, \"How many eyes are here? So what do we say?\""
+    },
+    {
+     "see": "Counts every eye by ones.",
+     "means": "That is right. The count by 2s is not a tool yet.",
+     "next": "Count again together, touching two eyes for each number."
+    },
+    {
+     "see": "Says that a winking eye is still an eye.",
+     "means": "That is true. The question is about open eyes.",
+     "next": "Ask, \"And how many open ones?\""
+    }
+   ]
+  },
+  "twice-too-many": {
+   "title": "Twice too many",
+   "materials": "{n} spoons or other large things that are all alike.",
+   "setup": "Lay {n} spoons in a row, one by one, with gaps. Do not say how many.",
+   "say": "Say, \"Someone touched one spoon for each number and said: {c}. So there are {b} spoons. Can that be right? What happened?\" Then ask, \"Show me how to count them by 2s.\" There are {n}. Every number needs two spoons: {r}.",
+   "watch": [
+    {
+     "see": "Says that each number stands for two spoons.",
+     "means": "Your child may know what the count by 2s means.",
+     "next": "Ask, \"How much too large was {b}? Why just that much?\""
+    },
+    {
+     "see": "Counts by ones and says {n}, without a reason.",
+     "means": "That is right so far.",
+     "next": "Ask, \"Why did the other count come out so large?\""
+    },
+    {
+     "see": "Agrees with {b}.",
+     "means": "The count may still be a chant.",
+     "next": "Push the first two spoons together and ask, \"How many are here? And what did we say at the first spoon?\""
+    },
+    {
+     "see": "Says that you cannot count these by 2s.",
+     "means": "Your child may think only ready-made pairs can be counted so.",
+     "next": "Push them into twos and try."
+    }
+   ]
+  }
+ }
+}

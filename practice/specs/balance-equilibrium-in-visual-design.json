@@ -1,0 +1,433 @@
+{
+ "topic": "balance-equilibrium-in-visual-design",
+ "understand": {
+  "weight": "things in a picture seem to weigh something; big, dark, vivid or far from the middle often seems heavier",
+  "kinds": "mirror halves (symmetrical), parts around a middle point (radial), unlike sides that make up for each other (asymmetrical)",
+  "uneven": "unlike sides are not the same as tipping over",
+  "test": "no scale can weigh a picture: ask people; they often agree, and not always",
+  "purpose": "a picture may tip on purpose"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells the three kinds apart"
+  },
+  "lever": {
+   "claim": "explain",
+   "does": "says how a small thing can level a big one"
+  },
+  "fix": {
+   "claim": "produce",
+   "does": "levels a lopsided picture in more than one way"
+  },
+  "tip": {
+   "claim": "transfer",
+   "does": "makes a picture tip on purpose and says why"
+  }
+ },
+ "errors": {
+  "takes-unlike-for-a-mirror": {
+   "looks": "sees two sides and says mirror",
+   "suggests": "may look for two sides, not for two halves that match",
+   "next": "ask: if you folded it, would the parts land on each other?"
+  },
+  "overlooks-the-middle": {
+   "looks": "misses that the parts go around a middle",
+   "suggests": "may see the mirror halves first",
+   "next": "put a finger on the middle: what happens when you go around it?"
+  },
+  "misses-the-mirror": {
+   "looks": "misses that the halves match",
+   "suggests": "may go too fast",
+   "next": "fold it in your mind: which part lands on which?"
+  }
+ },
+ "lines": {
+  "kind": "which kind of balance fits best?",
+  "kind.mirror": "one half is the mirror picture of the other",
+  "kind.around": "the parts go around a middle point; many such things have mirror halves too, but the middle rules them",
+  "kind.unlike": "the two sides are not alike; one makes up for the other, as on a seesaw"
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-balance",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "mirror": "Two mirror halves",
+     "around": "Parts around a middle point",
+     "unlike": "Two unlike sides"
+    },
+    "items": [
+     {
+      "t": "A butterfly with open wings",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "A door with the same lamp on each side",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "A T-shirt laid out flat",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "A stone lion on the left, his mirror twin on the right",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "Two candles of one kind, one on each side of a clock",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "A castle gate with twin towers",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "A capital letter A",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "An owl that looks straight at you",
+      "g": "mirror",
+      "e": {
+       "around": "misses-the-mirror",
+       "unlike": "misses-the-mirror"
+      }
+     },
+     {
+      "t": "A bicycle wheel with its spokes",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "A daisy, seen from above",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "A pizza cut into eight slices",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "A snow crystal with six arms",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "A round window with glass petals",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "Rings around a stone dropped in a pond",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "A sea star with five arms",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "A round table with eight chairs, evenly set",
+      "g": "around",
+      "e": {
+       "mirror": "overlooks-the-middle",
+       "unlike": "overlooks-the-middle"
+      }
+     },
+     {
+      "t": "One big ship, and across from it three small boats",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     },
+     {
+      "t": "A tall tree here, two low bushes there",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     },
+     {
+      "t": "A fat teapot on this side, three cups on that side",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     },
+     {
+      "t": "A long sofa, and at the far end a slim black lamp",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     },
+     {
+      "t": "A large pale cloud, and far off a small red kite",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     },
+     {
+      "t": "A wide hill, and at the other edge one dark horse",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     },
+     {
+      "t": "A pile of books here, one large globe there",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     },
+     {
+      "t": "A huge gray rock, and far from it a small bright tent",
+      "g": "unlike",
+      "e": {
+       "mirror": "takes-unlike-for-a-mirror",
+       "around": "takes-unlike-for-a-mirror"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-seesaw-for-coins",
+   "can": "lever",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "two pennies, one on the other, 2 inches from the middle",
+      "r": "one penny",
+      "ans": "about 4 inches from the middle"
+     },
+     {
+      "l": "three pennies in a pile, 1 inch from the middle",
+      "r": "one penny",
+      "ans": "about 3 inches from the middle"
+     },
+     {
+      "l": "two pennies in a pile, 3 inches from the middle",
+      "r": "three pennies in a pile",
+      "ans": "about 2 inches from the middle"
+     }
+    ]
+   },
+   "materials": "a stiff 12-inch ruler | a pencil with flat sides | five pennies, all from 1983 or later (cents from before 1982 are heavier: 3.1 grams, not 2.5) | paper and a dark marker",
+   "setup": "lay the ruler across the pencil so that it nearly balances; mark that place | tape the pencil down",
+   "ask": "put {l} | ask: where must {r} go on the other side? bet first | try it | answer: {ans}; it wobbles, so nearly level is good enough | then draw it as a picture: a big gray circle near the middle; where would you put a small black one? | ask: is a picture like a seesaw? what is the same, what is different?",
+   "watch": [
+    {
+     "see": "says that far out counts for more",
+     "means": "has found the rule",
+     "next": "ask: where on a seesaw would you sit against a grown-up?"
+    },
+    {
+     "see": "puts it at the same distance",
+     "means": "goes by number of places, not by weight",
+     "next": "let it tip; then move the lighter side outward"
+    },
+    {
+     "see": "the ruler slides off",
+     "means": "needs a steadier base",
+     "next": "tape the pencil down and move the coins slowly"
+    },
+    {
+     "see": "says that a picture has no weight",
+     "means": "right: it only seems so",
+     "next": "ask three people which side of the drawing looks heavier"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things | wash hands after | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "which-way-does-it-tip",
+   "can": "fix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "one big black shape far to the left",
+      "rule": "add one small thing and move nothing"
+     },
+     {
+      "start": "three big shapes on the right, nothing on the left",
+      "rule": "only move things, add nothing"
+     },
+     {
+      "start": "a big pale shape on the left, a big black one on the right, both equally far out",
+      "rule": "change only colors"
+     }
+    ]
+   },
+   "materials": "one sheet as the frame | shapes cut from black, gray and colored paper, big and small",
+   "setup": "lay on the sheet: {start}",
+   "ask": "ask: if this were a tray on one finger, which way would it tip? | ask two other people, one at a time | your child levels it by this rule: {rule} | ask the two again | then find a second way, by any rule | ask: which way do you like better? why?",
+   "watch": [
+    {
+     "see": "finds two different ways",
+     "means": "knows more than one way to add weight",
+     "next": "ask: could you do it with an empty place?"
+    },
+    {
+     "see": "makes the other side the same",
+     "means": "a mirror always works",
+     "next": "say: now without using the same shape twice"
+    },
+    {
+     "see": "people do not agree",
+     "means": "people differ; that is a finding",
+     "next": "ask each: what pulls you to that side?"
+    },
+    {
+     "see": "fills the whole sheet",
+     "means": "more things on each side, still lopsided maybe",
+     "next": "take things away until only three are left"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "tip-it-on-purpose",
+   "can": "tip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a boat in a storm"
+     },
+     {
+      "scene": "a tower of blocks just before it falls"
+     },
+     {
+      "scene": "someone pulling a very heavy sled"
+     }
+    ]
+   },
+   "materials": "paper | crayons or paper scraps",
+   "setup": "no example first",
+   "ask": "say: make {scene}, and let the picture itself feel as if it could tip | then make it once more, quite calm | show both to somebody and ask only: what is going on? | ask your child: what did you move to make it tip? | ask: when would you not want a level picture?",
+   "watch": [
+    {
+     "see": "moves weight, not only the thing in it",
+     "means": "uses balance as a tool",
+     "next": "ask: what is the smallest change that makes it level again?"
+    },
+    {
+     "see": "only draws a tilted boat",
+     "means": "tells it with the thing",
+     "next": "ask: and where is the empty part of your sheet?"
+    },
+    {
+     "see": "says that tipping is wrong",
+     "means": "has heard a rule",
+     "next": "say: here it is the plan"
+    },
+    {
+     "see": "the viewer sees nothing special",
+     "means": "small difference",
+     "next": "push it further: twice as far to the side"
+    }
+   ],
+   "safety": "pencils and pens: point down when walking about | crayon bits and marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "folding and lines of symmetry": "line-symmetry",
+  "which kind feels formal or lively": "opinions; talk, not a test",
+  "a score for balance": "studies explain it only in part"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+  "https://human.libretexts.org/Bookshelves/Art/Introduction_To_Art_(Jones)/01%3A_Media_and_Techniques/1.03%3A_Principles_of_Design",
+  "https://calder.org/works/hanging-mobile/lobster-trap-and-fish-tail-1939",
+  "https://www.frontiersin.org/articles/10.3389/fpsyg.2016.00335/full",
+  "https://en.wikipedia.org/wiki/Penny_(United_States_coin)"
+ ]
+}

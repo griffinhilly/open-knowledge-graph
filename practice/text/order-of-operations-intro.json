@@ -1,0 +1,139 @@
+{
+ "title": "Order of operations",
+ "intro": "Your child is learning the order people agreed on: parentheses first, then × and ÷, then + and −. Signs on one level go from left to right.",
+ "errors": {
+  "works-left-to-right": {
+   "means": "Your child may read the line like a sentence, so 2 + 3 × 4 gives 20.",
+   "next": "Tell it as a story: 2 single apples and 3 bags of 4."
+  },
+  "adds-or-takes-first": {
+   "means": "Your child may think that + comes first.",
+   "next": "Ring the × and work it out first, then the rest."
+  },
+  "skips-the-parentheses": {
+   "means": "Your child may not know what the parentheses are for.",
+   "next": "Ring the part inside and do it first."
+  },
+  "adds-before-it-takes-away": {
+   "means": "Your child may think that + always beats −.",
+   "next": "They are on one level, so go from the left. Think of $10: spend 4, get 3."
+  },
+  "multiplies-before-it-divides": {
+   "means": "Your child may think that × always beats ÷.",
+   "next": "They are on one level, so go from the left."
+  }
+ },
+ "tasks": {
+  "times-and-parentheses": {
+   "title": "Times and parentheses",
+   "about": "This checks whether your child can work out a line with × and + or −, with and without parentheses."
+  },
+  "signs-on-one-level": {
+   "title": "Signs on one level",
+   "about": "This checks whether your child goes from the left when the signs are on one level, and does parentheses first."
+  },
+  "which-list-is-it": {
+   "title": "Which story is it?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both lines: {e1} and {e2}.",
+   "say": "\"Here are two shopping stories. First: {s1}. Second: {s2}.\" Ask, \"Which line goes with which story? What does each one cost?\" Then ask, \"Can you make up a story of your own for one of them?\" Answer: the {o1} story is {e1} = {v1}. The {o2} story is {e2} = {v2}.",
+   "watch": [
+    {
+     "see": "Matches both and says what belongs together.",
+     "means": "Your child may read the line as a story.",
+     "next": "Ask, \"What would the first line cost with {more}?\""
+    },
+    {
+     "see": "Matches both, and works out one of them wrong.",
+     "means": "The meaning is there, and a step slipped.",
+     "next": "Write the first step under each line."
+    },
+    {
+     "see": "Thinks that both cost the same.",
+     "means": "Your child may not see what the parentheses do.",
+     "next": "Draw both stories, with the price on each thing."
+    },
+    {
+     "see": "Works out the money from the story, not from the line.",
+     "means": "That is sensible, and it is how you can check.",
+     "next": "Ask, \"Where is that step in the line?\""
+    }
+   ]
+  },
+  "make-it-true": {
+   "title": "Make it true",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {e} = {v} on the paper.",
+   "say": "Ask, \"Is it true as it stands? If not, put in one pair of parentheses to make it true. How do you know?\" Answer: {ans} = {v}, and {without}.",
+   "watch": [
+    {
+     "see": "Works out the line first, then tries places for the parentheses.",
+     "means": "Your child may see what they change.",
+     "next": "Ask, \"Which numbers can you get by moving the parentheses?\""
+    },
+    {
+     "see": "Puts them somewhere and does not check.",
+     "means": "Your child may be guessing.",
+     "next": "Ask, \"Work out the part inside first. What do you get?\""
+    },
+    {
+     "see": "{lr}",
+     "means": "{lm}",
+     "next": "{ln}"
+    },
+    {
+     "see": "Puts them where they change nothing.",
+     "means": "They stand around the part that goes first anyway, so the result stays the same.",
+     "next": "Ask, \"What does the line give now? Is it {v}?\""
+    }
+   ],
+   "values": {
+    "works from left to right, says it is true as it stands": "Works from left to right and says it is true as it stands.",
+    "works from left to right, gets 9": "Works from left to right and gets 9.",
+    "works from left to right, gets 11": "Works from left to right and gets 11.",
+    "works from left to right, gets 10": "Works from left to right and gets 10.",
+    "works from left to right, gets 14, says it is not true": "Works from left to right, gets 14 and says it is not true.",
+    "the usual slip: × goes first here": "This is the usual slip. × goes first here.",
+    "right: that is what the line gives without parentheses": "That is right. It is what the line gives without parentheses.",
+    "ask: which sign goes first when there are no parentheses?": "Ask, \"Which sign goes first when there are no parentheses?\"",
+    "ask: what would have to go first to make 3?": "Ask, \"What would have to go first to make 3?\"",
+    "ask: what would have to go first to make 12?": "Ask, \"What would have to go first to make 12?\"",
+    "ask: what would have to go first to make 2?": "Ask, \"What would have to go first to make 2?\""
+   }
+  },
+  "two-answers-one-line": {
+   "title": "Two answers, one line",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {e}. Beside it write: {said}.",
+   "say": "Ask, \"Who read it as people have agreed? What did the other one do?\" Then say, \"Tell that one kindly, so that it is clear.\" Then ask, \"Why is it good that there is one order for everyone?\" Answer: {a}. {why}. The order is an agreement, and without it one line could mean two things.",
+   "watch": [
+    {
+     "see": "Finds both ways and gives the reason.",
+     "means": "Your child may know the rule and what it is for.",
+     "next": "Ask, \"How could we write it so that {b} is right?\""
+    },
+    {
+     "see": "Says that {b} is right.",
+     "means": "{b} is what comes out in another order.",
+     "next": "Do it step by step together, and name the level of each sign."
+    },
+    {
+     "see": "Says that both are right.",
+     "means": "Each worked carefully, but one line needs one meaning.",
+     "next": "Ask, \"What if a shop and a customer read it differently?\""
+    },
+    {
+     "see": "Remembers a saying or a string of letters for the order.",
+     "means": "It can help. It also often makes people put × before ÷ and + before −.",
+     "next": "Ask, \"Which signs are on the same level?\""
+    }
+   ],
+   "values": {
+    "× and ÷ are on one level, so from the left: 3 × 3; 1 comes from doing 4 × 3 first": "× and ÷ are on one level, so from the left: 3 × 3. The 1 comes from doing 4 × 3 first",
+    "+ and − are on one level, so from the left: 6 + 3; 3 comes from doing 4 + 3 first": "+ and − are on one level, so from the left: 6 + 3. The 3 comes from doing 4 + 3 first",
+    "× first: 3 + 8; 14 comes from doing 3 + 4 first": "× goes first: 3 + 8. The 14 comes from doing 3 + 4 first",
+    "÷ first: 20 − 2; 3 comes from doing 20 − 8 first": "÷ goes first: 20 − 2. The 3 comes from doing 20 − 8 first"
+   }
+  }
+ }
+}

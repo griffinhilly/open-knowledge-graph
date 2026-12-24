@@ -1,0 +1,581 @@
+{
+ "topic": "parallel-and-perpendicular-lines",
+ "understand": {
+  "parallel": "lines on one flat surface that never meet, however far they go; the gap stays the same",
+  "perp": "lines that meet at a right angle",
+  "far": "a drawn line goes on past its ends, so look where it would go",
+  "any": "direction, length and where the ends lie do not matter"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells whether two edges or lines are parallel, perpendicular or neither"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a doubtful remark about such lines"
+  },
+  "shape": {
+   "claim": "recognize",
+   "does": "finds the shape with two pairs of parallel sides"
+  },
+  "extend": {
+   "claim": "transfer",
+   "does": "predicts on squared paper whether two short lines will meet, and how"
+  },
+  "fold": {
+   "claim": "produce",
+   "does": "folds perpendicular and parallel lines, and says why it works"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "picks a choice that does not fit",
+   "suggests": "may be guessing",
+   "next": "work this one out together on paper"
+  },
+  "any-crossing-will-do": {
+   "looks": "calls lines that cross at a slant perpendicular",
+   "suggests": "may think that crossing, or nearly a square corner, is enough",
+   "next": "put a paper corner into the crossing"
+  },
+  "does-not-extend": {
+   "looks": "takes lines that do not touch yet for parallel",
+   "suggests": "may forget that lines go on",
+   "next": "lay a ruler along each and follow it"
+  },
+  "mixes-the-two-words": {
+   "looks": "swaps parallel and perpendicular",
+   "suggests": "may know the pictures, not yet the words",
+   "next": "find the two l's side by side in the word parallel: they are parallel themselves"
+  },
+  "misses-the-pair": {
+   "looks": "says neither for a parallel or perpendicular pair",
+   "suggests": "may not picture the edges",
+   "next": "draw the two edges and test with a paper corner"
+  },
+  "wants-equal-length": {
+   "looks": "thinks parallel lines must be equally long",
+   "suggests": "found in a study of sixth graders too",
+   "next": "make one longer: did its direction change?"
+  },
+  "wants-level-ends": {
+   "looks": "thinks parallel lines must start side by side",
+   "suggests": "found in a study of sixth graders too",
+   "next": "measure the gap in two places"
+  },
+  "wants-level-lines": {
+   "looks": "accepts only level and upright lines",
+   "suggests": "may know only the usual picture",
+   "next": "turn the sheet and look again"
+  },
+  "wants-a-full-cross": {
+   "looks": "wants a plus sign",
+   "suggests": "may not see that a T or an L has right angles",
+   "next": "put a paper corner into the L"
+  },
+  "goes-by-the-look": {
+   "looks": "picks a shape with only one pair of parallel sides, or none",
+   "suggests": "may go by the look, or stop after one pair of sides",
+   "next": "lay a ruler along both pairs of opposite sides: would they ever meet?"
+  },
+  "mixes-two-names": {
+   "looks": "taps another four-sided shape",
+   "suggests": "may mix up two names",
+   "next": "check both pairs of opposite sides"
+  },
+  "believes-the-photo": {
+   "looks": "goes by a photo and not by the real thing",
+   "suggests": "may not think of far things looking smaller",
+   "next": "measure the gap at your feet and a few steps on, in a hallway"
+  }
+ },
+ "tasks": [
+  {
+   "id": "parallel-perpendicular-or-neither",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pair",
+    "groups": {
+     "par": "parallel",
+     "perp": "perpendicular",
+     "no": "neither"
+    },
+    "items": [
+     {
+      "t": "the two rails of a straight train track",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the left and right edges of a door",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the top and bottom edges of a page",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the two long sides of a ruler",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the two upright strokes of the letter H",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the lines on writing paper",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "opposite sides of a square",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "two streets that both run north to south",
+      "g": "par",
+      "e": {
+       "perp": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "a flagpole and the level ground",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the top and the left edge of a page",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the two strokes of the letter L",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the two strokes of the letter T",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "clock hands at 3 o'clock",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "a north to south street and an east to west street",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "two sides of a square that meet",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the two strokes of a plus sign",
+      "g": "perp",
+      "e": {
+       "par": "mixes-the-two-words",
+       "no": "misses-the-pair"
+      }
+     },
+     {
+      "t": "the two strokes of the letter V",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     },
+     {
+      "t": "clock hands at 2 o'clock",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     },
+     {
+      "t": "clock hands at 1 o'clock",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     },
+     {
+      "t": "a ladder leaning on a wall, and the wall",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     },
+     {
+      "t": "the two blades of scissors opened a little",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     },
+     {
+      "t": "two sides of a triangle with 3 equal sides",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     },
+     {
+      "t": "the slanting stroke and the top stroke of the letter Z",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     },
+     {
+      "t": "the two straight edges of a thin slice of pizza",
+      "g": "no",
+      "e": {
+       "perp": "any-crossing-will-do",
+       "par": "mixes-the-two-words"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-do-you-say-to-that",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "say",
+    "items": [
+     {
+      "id": "short",
+      "show": "Two level lines run side by side with the same gap. One is 2 inches long, the other 5 inches.",
+      "a": "Yes, length does not matter.",
+      "no": {
+       "No, they must be equally long.": "wants-equal-length",
+       "Only if the longer one is cut.": "wants-equal-length"
+      }
+     },
+     {
+      "id": "shift",
+      "show": "Two lines run side by side with the same gap, but one starts farther to the right.",
+      "a": "Yes, the ends may lie anywhere.",
+      "no": {
+       "No, the ends must be level.": "wants-level-ends",
+       "Yes, if both are equally long.": "wants-equal-length"
+      }
+     },
+     {
+      "id": "slant",
+      "show": "Two lines both slant up to the right, always the same gap apart.",
+      "a": "parallel",
+      "no": {
+       "neither, because they slant": "wants-level-lines",
+       "perpendicular": "mixes-the-two-words"
+      }
+     },
+     {
+      "id": "open",
+      "show": "Two short lines do not touch. The gap at the left is 3 inches, at the right 2 inches.",
+      "a": "No, they will meet farther on.",
+      "no": {
+       "Yes, they do not touch.": "does-not-extend",
+       "No, they must be equally long.": "wants-equal-length"
+      }
+     },
+     {
+      "id": "sixty",
+      "show": "Two lines cross at an angle of 60 degrees.",
+      "a": "No, that takes 90 degrees.",
+      "no": {
+       "Yes, because they cross.": "any-crossing-will-do",
+       "No, lines that cross never are.": "mixes-the-two-words"
+      }
+     },
+     {
+      "id": "tilt",
+      "show": "A square is turned so that it stands on one corner.",
+      "a": "Yes, turning keeps the right angles.",
+      "no": {
+       "No, no side is level now.": "wants-level-lines",
+       "Yes, any two sides that meet are.": "any-crossing-will-do"
+      }
+     },
+     {
+      "id": "tee",
+      "show": "One line ends exactly on another and makes a square corner with it.",
+      "a": "Yes, they meet at a right angle.",
+      "no": {
+       "No, they must cross like a plus sign.": "wants-a-full-cross",
+       "Yes, any lines that touch are.": "any-crossing-will-do"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "In a photo, straight train rails seem to run together far away.",
+      "a": "Yes, it only looks that way in the photo.",
+      "no": {
+       "No, they meet at the end of the track.": "believes-the-photo",
+       "No, they are perpendicular far away.": "mixes-the-two-words"
+      }
+     },
+     {
+      "id": "both",
+      "show": "Lines A and B are both perpendicular to line C, on one sheet of paper.",
+      "a": "parallel",
+      "no": {
+       "perpendicular": "mixes-the-two-words",
+       "crossing, but not perpendicular": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "four",
+      "show": "Two lines cross. One of the four angles is 90 degrees.",
+      "a": "all 90 degrees",
+      "no": {
+       "one is 90, two are smaller": "does-not-know-it-yet",
+       "nobody can tell": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "near",
+      "show": "Two lines cross at an angle of 85 degrees. It looks almost like a square corner.",
+      "a": "No, 85 is not 90.",
+      "no": {
+       "Yes, that is close enough.": "any-crossing-will-do",
+       "Yes, because they cross.": "any-crossing-will-do"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-pairs-of-parallel-sides",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "quadPick",
+   "params": {
+    "names": [
+     "parallelogram"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "will-they-ever-meet",
+   "can": "extend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "4 squares right and 1 up",
+      "b": "8 squares right and 2 up, starting 3 squares lower",
+      "ans": "never: both rise 1 for every 4, so they are parallel, though one is longer"
+     },
+     {
+      "a": "4 squares right and 1 up",
+      "b": "4 squares right and 2 up, starting 3 squares lower",
+      "ans": "yes, farther to the right: the lower one rises faster; not at a right angle"
+     },
+     {
+      "a": "4 squares right and 1 up",
+      "b": "1 square right and 4 down, starting 2 squares above the right end of the first",
+      "ans": "yes, just to the right of the first line, at a right angle: perpendicular"
+     },
+     {
+      "a": "2 squares right and 3 up",
+      "b": "2 squares right and 3 up, starting 4 squares to the right",
+      "ans": "never: they go the same way, so they are parallel"
+     }
+    ]
+   },
+   "materials": "squared paper | ruler | pencil | a sheet with a square corner",
+   "setup": "you draw two short lines from crossing points of the grid | first: {a} | second: {b}",
+   "ask": "ask before touching the ruler: if both go on and on, will they meet? where? at a right angle? | how can the squares help you to tell? | then draw them on with the ruler and test with the paper corner | answer: {ans}",
+   "watch": [
+    {
+     "see": "compares how many squares each line goes across and up",
+     "means": "may have a way to tell the direction",
+     "next": "ask: draw another line parallel to the first"
+    },
+    {
+     "see": "says they are parallel, because they do not touch now",
+     "means": "may think that a line ends where the pencil stopped",
+     "next": "draw both on, one square at a time"
+    },
+    {
+     "see": "says they cannot be parallel, because one is longer or starts elsewhere",
+     "means": "common in studies of older students too",
+     "next": "measure the gap in two places, with the paper corner on one line"
+    },
+    {
+     "see": "the longer lines miss a little",
+     "means": "a thick pencil or a slipped ruler does that",
+     "next": "draw again from grid point to grid point"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fold-lines-that-fit",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "perpendicular to the slanting line",
+      "how": "fold so that the line lies exactly on itself",
+      "why": "the fold lays two neighboring angles exactly on each other; together they make a straight line, so each is 90 degrees"
+     },
+     {
+      "goal": "parallel to the slanting line",
+      "how": "fold so that the line lies on itself, then fold that new line onto itself, somewhere off the first line",
+      "why": "both are perpendicular to the same fold, so they run the same way"
+     }
+    ]
+   },
+   "materials": "a sheet of thin paper | pencil | ruler | a second sheet with a square corner",
+   "setup": "draw one long slanting line, not along any edge",
+   "ask": "say: without ruler or pencil, only by folding, make a line {goal} | give time to try | ask: how do you know that it is right? test it | one way: {how} | why it works: {why}",
+   "watch": [
+    {
+     "see": "lines up the line with itself and holds it against the light",
+     "means": "may see what makes a right angle",
+     "next": "ask: could you fold a square that way?"
+    },
+    {
+     "see": "folds along the edge of the paper",
+     "means": "may think that such lines must be level or upright",
+     "next": "ask: does your fold fit the slanting line?"
+    },
+    {
+     "see": "folds a line that crosses at a slant",
+     "means": "may take any crossing for perpendicular",
+     "next": "put the paper corner into the crossing"
+    },
+    {
+     "see": "is off by a little",
+     "means": "folding is never exact",
+     "next": "press the fold again, more slowly"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "line, ray and segment": "points-lines-rays-segments",
+  "right angles in shapes": "right-angles-in-shapes-3rd"
+ },
+ "sources": [
+  "https://dergipark.org.tr/en/download/article-file/674496"
+ ],
+ "lines": {
+  "say.short": "Are they parallel?",
+  "say.short.why": "parallel is about direction, not about length",
+  "say.shift": "Are they parallel?",
+  "say.shift.why": "the gap stays the same, so they never meet",
+  "say.slant": "What are they?",
+  "say.slant.why": "a line may go in any direction",
+  "say.open": "Are they parallel?",
+  "say.open.why": "the gap shrinks, so they meet farther to the right",
+  "say.sixty": "Are they perpendicular?",
+  "say.sixty.why": "perpendicular needs 90 degrees",
+  "say.tilt": "Are two sides that meet still perpendicular?",
+  "say.tilt.why": "turning a shape does not change its angles",
+  "say.tee": "Are they perpendicular?",
+  "say.tee.why": "a T counts as well as a plus sign",
+  "say.photo": "Are the real rails parallel?",
+  "say.photo.why": "far things look smaller, so the gap looks smaller; the real gap stays the same",
+  "say.both": "What are A and B to each other?",
+  "say.both.why": "both stand square on C, so they run the same way",
+  "say.four": "How big are the other three?",
+  "say.four.why": "neighbors make a straight line together, and 180 less 90 is 90",
+  "pair": "What are these two to each other?",
+  "pair.par": "they run the same way and keep the same gap",
+  "pair.perp": "they meet, or would meet, at a right angle",
+  "pair.no": "they meet, or would meet, but not at a right angle",
+  "say.near": "Are they perpendicular?",
+  "say.near.why": "perpendicular lines meet at exactly 90 degrees"
+ }
+}

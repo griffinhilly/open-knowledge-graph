@@ -1,0 +1,203 @@
+{
+ "title": "First, next, last",
+ "intro": "Your child is learning to use first, next and last for the order things happen in, and to look for clues about what must have happened already. Some steps have to come in one order, and others can swap.",
+ "errors": {
+  "backwards": {
+   "means": "Your child may have started from the end, or missed what is happening.",
+   "next": "Tell what is happening again and ask for the first one only."
+  },
+  "mixed-order": {
+   "means": "Your child may be holding two pictures and not three, or may not have followed the task.",
+   "next": "Start with two pictures, then slide in the third."
+  }
+ },
+ "tasks": {
+  "first-next-last": {
+   "title": "Mixed-up moves",
+   "materials": "Nothing but a clear space.",
+   "setup": "Warm up with the words in plain order: \"First clap, next stamp, last sit down.\" Keep still, and say all of it before your child starts.",
+   "say": "\"{say}.\" Your child does all three. The right order is {order}. Then let your child give you three things to do.",
+   "watch": [
+    {
+     "see": "Does them in the right order.",
+     "means": "Your child may be using the order words.",
+     "next": "Let your child make a mixed-up one for you."
+    },
+    {
+     "see": "Does them in the order you said them.",
+     "means": "Your child may be following your voice and not yet the order words.",
+     "next": "Say it first to last, then try a mixed one again."
+    },
+    {
+     "see": "Does two and forgets one.",
+     "means": "Three may be a lot to hold.",
+     "next": "Use two actions only: \"Last this, first that.\""
+    },
+    {
+     "see": "Starts as soon as you start talking.",
+     "means": "Your child may be eager and not mixed up at all.",
+     "next": "Say, \"Wait for the word go.\""
+    }
+   ],
+   "safety": "Clear the floor and check that feet will not slip.",
+   "values": {
+    "last sit down, first turn around, next wave": "Last sit down, first turn around, next wave",
+    "last clap, first touch your toes, next pat your head": "Last clap, first touch your toes, next pat your head",
+    "next stamp, last clap, but first touch your nose": "Next stamp, last clap, but first touch your nose",
+    "first wave, last jump, next pat your knees": "First wave, last jump, next pat your knees",
+    "turn around, wave, sit down": "turn around, wave, sit down",
+    "toes, head, clap": "touch toes, pat head, clap",
+    "nose, stamp, clap": "touch nose, stamp, clap",
+    "wave, knees, jump": "wave, pat knees, jump"
+   }
+  },
+  "it-changed": {
+   "title": "How it changed",
+   "materials": "Make these beforehand, out of sight: {one}, {two}, and {three}. Also three plates or trays, one for each stage.",
+   "setup": "These show stages of {what}. Put each on its own plate, in a row and mixed up.",
+   "say": "\"This was {what}. Which came first? Next? Last? How can you tell?\" The order is {one}, then {two}, then {three}. A clue: {clue}.",
+   "watch": [
+    {
+     "see": "Gets the order right and tells a clue, perhaps by counting or by more and less.",
+     "means": "Your child may be reasoning about what must have come before.",
+     "next": "Let your child make three stages of something new."
+    },
+    {
+     "see": "Gets the order right with no reason.",
+     "means": "Your child may see it before having the words.",
+     "next": "Ask, \"Could it go the other way? Why not?\""
+    },
+    {
+     "see": "Puts them exactly backwards.",
+     "means": "Your child may know the order and not which end is first.",
+     "next": "Ask how it looked before anyone touched it."
+    },
+    {
+     "see": "Orders them by which one they like best, or lays them anyhow.",
+     "means": "Your child may not have taken it as one thing changing.",
+     "next": "Do it again live and stop at each stage."
+    }
+   ],
+   "safety": "Only you use the scissors. Clear away small bits of paper if your child mouths things.",
+   "values": {
+    "torn paper does not go back to whole; more pieces means later": "torn paper does not become whole again, and more pieces means later",
+    "each picture keeps what was there and adds more; more drawn means later": "each picture keeps what was there and adds more, and more drawn means later",
+    "a cut does not close up again; more cuts means later": "a cut does not close up again, and more cuts means later"
+   }
+  },
+  "what-happened-between": {
+   "title": "The missing middle",
+   "materials": "Paper and a pencil, if you draw.",
+   "setup": "Show your child the start and the end: {show}. First, {start}. Last, {end}.",
+   "say": "\"What could have happened in between?\" Then, \"Tell me first, next, last.\" Any answer is right if it leads from one to the other, for example, {eg}.",
+   "watch": [
+    {
+     "see": "Tells something that leads from first to last.",
+     "means": "Your child may see how one thing brings about the next.",
+     "next": "Ask for a second, different way."
+    },
+    {
+     "see": "Tells what happens afterward.",
+     "means": "Your child may be going on with the story.",
+     "next": "Point to the gap and say, \"Before this one.\""
+    },
+    {
+     "see": "Tells first and last again.",
+     "means": "Your child may not see that something is missing.",
+     "next": "Act it out and stop in the middle."
+    },
+    {
+     "see": "Tells a wild story that still gets there.",
+     "means": "That is good thinking, and it fits.",
+     "next": "Ask what came just before that."
+    }
+   ],
+   "safety": "No pencils for a child who mouths things.",
+   "values": {
+    "draw the two quickly": "draw the two quickly",
+    "tell the two in words": "tell the two in words"
+   }
+  },
+  "could-we-swap": {
+   "title": "Could we swap",
+   "materials": "{need}.",
+   "setup": "Your child does two jobs: first {a}, then {b}. Then put everything back as it was. Over several days, mix pairs where order matters with pairs where it does not.",
+   "say": "\"Now do the second one first. What happens?\" Then, \"Does the order matter for these two? Why?\" The answer: {key}.",
+   "watch": [
+    {
+     "see": "Tries it and tells what happened and why.",
+     "means": "Your child may see what makes an order needed.",
+     "next": "Ask your child to think of two more jobs of the same kind."
+    },
+    {
+     "see": "{ms}",
+     "means": "{mm}",
+     "next": "{mn}"
+    },
+    {
+     "see": "Finds a funny way around it.",
+     "means": "That is good thinking.",
+     "next": "Ask if it does the same job."
+    },
+    {
+     "see": "Does it and does not say why.",
+     "means": "Doing often comes before telling.",
+     "next": "Give a silly reason and let your child fix it."
+    }
+   ],
+   "safety": "Wipe up spilled water, which is slippery.",
+   "values": {
+    "nothing": "nothing extra",
+    "the order matters: the sock cannot go inside once the shoe is on": "the order matters, because the sock cannot go inside once the shoe is on",
+    "either order works: neither needs the other": "either order works, because neither needs the other",
+    "the order matters: the toy cannot come out of a closed box": "the order matters, because the toy cannot come out of a closed box",
+    "the order matters: an empty cup has nothing to drink": "the order matters, because an empty cup has nothing to drink",
+    "says it does not matter, without trying": "Says it does not matter, without trying.",
+    "says it has to be this way round": "Says it has to be this way around.",
+    "may think any order works as long as both get done": "Your child may think any order works as long as both get done.",
+    "the usual way may feel like a rule": "The usual way may feel like a rule.",
+    "try it with the real things: what got in the way?": "Try it with the real things and ask what got in the way.",
+    "do it the other way: did anything go wrong?": "Do it the other way and ask, \"Did anything go wrong?\"",
+    "either order can be done; mittens first makes the hat harder to pull on, and saying so is right": "either order can be done. Mittens first makes the hat harder to pull on, and saying so is right",
+    "the usual way may feel like a rule | if the reason is that mittens make it harder: a good reason": "The usual way may feel like a rule. If the reason is that mittens make it harder, that is a good reason.",
+    "do it the other way: was it harder? could it still be done?": "Do it the other way and ask, \"Was it harder? Could it still be done?\""
+   }
+  },
+  "tell-the-story": {
+   "title": "Tell it back",
+   "materials": "You need {book}.",
+   "setup": "Put any pictures out of sight. Have three big moments in mind: one near the start, one in the middle and one at the end.",
+   "say": "\"{ask}\" Then check together, in the book or by telling it again. Your child may show it with hands or toys.",
+   "watch": [
+    {
+     "see": "Tells three moments, each in its right place.",
+     "means": "Your child may be holding the whole story in order.",
+     "next": "Ask, \"What had to happen before the end?\""
+    },
+    {
+     "see": "Tells a favorite part only.",
+     "means": "That part matters most to your child, which is fine.",
+     "next": "Ask what came just before it, then just after."
+    },
+    {
+     "see": "Gets the beginning and end and loses the middle.",
+     "means": "The middle may be harder to keep.",
+     "next": "Go back to one middle moment and ask where it goes."
+    },
+    {
+     "see": "Makes up a new ending.",
+     "means": "Your child may be playing with the story.",
+     "next": "Enjoy it, then ask how it ended the first time."
+    }
+   ],
+   "values": {
+    "what happened first? next? last?": "What happened first? Next? Last?",
+    "how did it end? what happened just before that? how did it begin?": "How did it end? What happened just before that? How did it begin?"
+   }
+  },
+  "order-the-pictures": {
+   "title": "Three pictures in order",
+   "about": "This checks whether your child can tap three pictures of a change in order, and since that is hard for three-year-olds, a miss may come from handling three pictures even when the idea of order is there."
+  }
+ }
+}

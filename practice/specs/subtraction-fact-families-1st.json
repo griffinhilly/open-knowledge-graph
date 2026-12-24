@@ -1,0 +1,341 @@
+{
+ "topic": "subtraction-fact-families-1st",
+ "understand": {
+  "whole": "a take-away sentence starts with the whole; the two parts can trade places",
+  "pair": "two different parts give two take-away facts: whichever part goes, the other one stays",
+  "think": "a take-away can be answered by asking what goes with this part to make the whole"
+ },
+ "can": {
+  "mend": {
+   "claim": "explain",
+   "does": "puts a mixed-up take-away sentence in order and says why"
+  },
+  "pair": {
+   "claim": "produce",
+   "does": "finds the hidden part, then the other one"
+  },
+  "help": {
+   "claim": "recognize",
+   "does": "chooses the adding sum that answers a take-away"
+  },
+  "sums": {
+   "claim": "recognize",
+   "does": "picks the number that fits a take-away sum or a sum with a gap, total from 11 to 20"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "answer one too many or one too few",
+   "suggests": "may have counted the first number itself, or lost one while counting",
+   "next": "same sum with blocks: say the first number, then count on from the next one"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "may take a number that was heard for the answer, or not know yet what is asked",
+   "next": "lay out the blocks and ask: which ones are we looking for?"
+  },
+  "other-way-round": {
+   "looks": "adds in a take-away",
+   "suggests": "may have missed the sign or the words",
+   "next": "say it as a tiny story: did some come, or did some go?"
+  },
+  "adds-what-it-sees": {
+   "looks": "adds both numbers when one part is missing",
+   "suggests": "may see a plus sign and add, without looking at where the gap is",
+   "next": "lay out the first number, then add blocks one by one until the total is there; how many came?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "toy-dropped-the-slips",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 13,
+      "k": 5,
+      "r": 8
+     },
+     {
+      "n": 11,
+      "k": 4,
+      "r": 7
+     },
+     {
+      "n": 12,
+      "k": 3,
+      "r": 9
+     },
+     {
+      "n": 14,
+      "k": 8,
+      "r": 6
+     },
+     {
+      "n": 16,
+      "k": 7,
+      "r": 9
+     },
+     {
+      "n": 17,
+      "k": 9,
+      "r": 8
+     }
+    ]
+   },
+   "materials": "five paper slips | crayon | a soft toy",
+   "setup": "write on the slips: {k}, {n}, {r}, a minus sign, an equals sign | a line under 6 and under 9 shows which way up they go | lay them like this: {k} − {n} = {r}",
+   "ask": "say: Toy had {n} blocks and gave {k} away; {r} are still here. Toy dropped the slips and put them back like this | read it aloud | ask: does this tell what Toy did? can you put it right? how do you know? | answer: {n} − {k} = {r}",
+   "watch": [
+    {
+     "see": "lays {n} − {k} = {r} and says why",
+     "means": "may know that a take-away starts with all there was",
+     "next": "ask: and if Toy had given away {r}?"
+    },
+    {
+     "see": "lays {n} − {r} = {k}, or {k} = {n} − {r}",
+     "means": "true, and from the same family; it tells of {r} given away",
+     "next": "say the story once more: which number went away?"
+    },
+    {
+     "see": "lays {r} = {n} − {k}",
+     "means": "true: the same take-away, written from the other end",
+     "next": "say: that is right; can you lay it so that it starts with all the blocks Toy had?"
+    },
+    {
+     "see": "puts the slips in another order, and it is not true",
+     "means": "may not know yet what each place means",
+     "next": "say: put down the number Toy had at the start; what happened then?"
+    },
+    {
+     "see": "says it is fine as it is",
+     "means": "may read the numbers and not mind the order",
+     "next": "ask: Toy has only {k} blocks; can Toy give {n} away?"
+    },
+    {
+     "see": "makes an adding sentence from the slips in some way",
+     "means": "sees that the parts and the whole belong together",
+     "next": "right idea; this story is about giving away; where does the minus go?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "now-you-see-the-others",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 11,
+      "k": 3,
+      "r": 8
+     },
+     {
+      "n": 12,
+      "k": 4,
+      "r": 8
+     },
+     {
+      "n": 11,
+      "k": 4,
+      "r": 7
+     },
+     {
+      "n": 12,
+      "k": 5,
+      "r": 7
+     },
+     {
+      "n": 13,
+      "k": 4,
+      "r": 9
+     },
+     {
+      "n": 13,
+      "k": 5,
+      "r": 8
+     }
+    ]
+   },
+   "materials": "{n} large blocks or rolled-up pairs of socks | a box to hide them in",
+   "setup": "child counts all {n}",
+   "ask": "child looks away; you put {k} in the box behind you, {r} stay | ask: how many have I got? how do you know? | answer: {k} | put all back together | child looks away again; this time hide the other {r}, so that {k} stay | say: now you see {k}. How many have I got this time? | answer: {r} | then: can you say both as taking away? | {n} − {k} = {r} and {n} − {r} = {k}",
+   "watch": [
+    {
+     "see": "finds {k} by counting on, by adding or by taking away",
+     "means": "each of these is a right way",
+     "next": "ask: which adding sum goes with it?"
+    },
+    {
+     "see": "knows the second one at once, and says it is the same family",
+     "means": "may see that the two parts trade places",
+     "next": "ask: what if I hide all {n}?"
+    },
+    {
+     "see": "works out the second one from the beginning",
+     "means": "the two facts may not be linked yet",
+     "next": "lay both parts side by side; hide one, then the other"
+    },
+    {
+     "see": "names the number that can be seen",
+     "means": "may tell what is in view",
+     "next": "say: these are here; how many are missing until it is {n} again?"
+    },
+    {
+     "see": "is one off",
+     "means": "may have counted the first number again, or lost one",
+     "next": "say the number you see, then count on from the next one"
+    }
+   ],
+   "safety": "blocks: large blocks, too big to swallow | socks: nothing over a face"
+  },
+  {
+   "id": "which-sum-helps",
+   "can": "help",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 13,
+      "k": 8,
+      "r": 5,
+      "s1": "13 + 8 = 21",
+      "s2": "8 + 5 = 13",
+      "s3": "8 + 3 = 11",
+      "good": "8 + 5 = 13",
+      "big": "13 + 8 = 21",
+      "near": "8 + 3 = 11"
+     },
+     {
+      "n": 11,
+      "k": 7,
+      "r": 4,
+      "s1": "11 + 7 = 18",
+      "s2": "7 + 6 = 13",
+      "s3": "7 + 4 = 11",
+      "good": "7 + 4 = 11",
+      "big": "11 + 7 = 18",
+      "near": "7 + 6 = 13"
+     },
+     {
+      "n": 15,
+      "k": 9,
+      "r": 6,
+      "s1": "9 + 6 = 15",
+      "s2": "15 + 9 = 24",
+      "s3": "9 + 4 = 13",
+      "good": "9 + 6 = 15",
+      "big": "15 + 9 = 24",
+      "near": "9 + 4 = 13"
+     },
+     {
+      "n": 14,
+      "k": 6,
+      "r": 8,
+      "s1": "14 + 6 = 20",
+      "s2": "6 + 5 = 11",
+      "s3": "6 + 8 = 14",
+      "good": "6 + 8 = 14",
+      "big": "14 + 6 = 20",
+      "near": "6 + 5 = 11"
+     },
+     {
+      "n": 16,
+      "k": 9,
+      "r": 7,
+      "s1": "9 + 7 = 16",
+      "s2": "16 + 9 = 25",
+      "s3": "9 + 9 = 18",
+      "good": "9 + 7 = 16",
+      "big": "16 + 9 = 25",
+      "near": "9 + 9 = 18"
+     },
+     {
+      "n": 11,
+      "k": 8,
+      "r": 3,
+      "s1": "11 + 8 = 19",
+      "s2": "8 + 3 = 11",
+      "s3": "8 + 5 = 13",
+      "good": "8 + 3 = 11",
+      "big": "11 + 8 = 19",
+      "near": "8 + 5 = 13"
+     }
+    ]
+   },
+   "materials": "three paper strips | paper, crayon",
+   "setup": "write one sum on each strip: {s1} and {s2} and {s3} | write on the paper: {n} − {k} = ? | lay all of it out",
+   "ask": "read all of it aloud; all three strips are true | ask: which strip tells you the answer? where is it on the strip? | answer: {good}; so {n} − {k} = {r}",
+   "watch": [
+    {
+     "see": "takes {good} and points to {r}",
+     "means": "may see the take-away inside the adding sum",
+     "next": "hide the strips; ask for {n} − {r}"
+    },
+    {
+     "see": "takes {big}",
+     "means": "the same two numbers are in it, but added",
+     "next": "ask: {n} are there and {k} go; can it become more?"
+    },
+    {
+     "see": "takes {near}",
+     "means": "it starts with {k}, but its whole is another number",
+     "next": "ask: which strip is about {n} altogether?"
+    },
+    {
+     "see": "works out {n} − {k} without the strips",
+     "means": "can do the sum in another way",
+     "next": "ask: does one of the strips say the same?"
+    },
+    {
+     "see": "takes {good}, but cannot find the answer on it",
+     "means": "may have matched the numbers {n} and {k}",
+     "next": "lay a finger on {n} and one on {k}: which number is left?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "sum-with-a-gap",
+   "can": "sums",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "take",
+     "missing"
+    ],
+    "max": 20,
+    "min": 11
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "what undoing means": "addition-subtraction-relationship",
+  "the triangle with a covered corner": "in the lesson",
+  "families of doubles": "fact-families",
+  "negative numbers": "later; the card says only that you cannot give away more blocks than you have",
+  "merge": "this page says the same as fact-families; the cards could move there"
+ }
+}

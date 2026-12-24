@@ -19,14 +19,28 @@ status: validated
 # Parts of Speech Overview
 
 ## Core Idea
-The English language has eight main parts of speech—nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions, and interjections—each serving a distinct function in sentences. Understanding these categories is the foundation for understanding how sentences are constructed and how words work together to convey meaning.
+Many school books name eight parts of speech: nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and interjections. Each one is a job a word does in a sentence. Many newer grammars add determiners, such as a, the, this and my, while older ones count these with the adjectives. So do not worry if two books differ. Understanding these categories is the foundation for understanding how sentences are constructed and how words work together to convey meaning.
 
 ## How It's Best Learned
-Study one part of speech at a time, looking for examples in sentences you encounter daily. Create a poster or chart that shows each part of speech with examples.
+Work through these steps:
+
+1. Begin with nouns and verbs in short sentences.
+2. Add words that describe. An adjective describes a noun, as hot does in "The soup is hot." An adverb tells how, when or how often.
+3. Then learn the small words. Pronouns stand in place of a noun. Prepositions and conjunctions link words. An interjection is a sudden cry, such as Wow or Ouch.
+4. Always look at a word inside a sentence, and ask what it does here.
+5. Take one word and give it two jobs: "a fast car" and "she runs fast."
+6. Use three clues: the job, the words beside it and the ending. Made-up words are good practice, as in "The wimply glorp sneeped."
+
+If you are stuck, swap in a word you are sure of. If quickly fits in its place, it may be an adverb. If happy fits, it may be an adjective.
+
+A dictionary lists all the jobs a word can do.
 
 ## Common Misconceptions
-- Every word fits cleanly into one category; in reality, some words can be multiple parts of speech depending on context (e.g., 'fast' as adjective vs. adverb).
-- Parts of speech are determined by their position in the sentence; they are determined by their function.
+- You give one word one label. Fast describes in "a fast runner," and tells how in "she runs fast." Check each sentence.
+- You let the ending decide. Friendly ends in -ly and is an adjective.
+- You let the meaning decide. Jump in "a high jump" is a noun, though something moves.
+- You let the place alone decide. Place is a good clue, but the job counts.
+- You think there is one right list of eight. Books count in different ways.
 
 ## Questions
 
@@ -54,12 +68,12 @@ Study one part of speech at a time, looking for examples in sentences you encoun
 - question: "Whether a word is a noun, verb, adjective, or adverb depends on how it functions in a specific sentence, not on the word itself."
   type: true-false
   answer: true
-  explanation: "This is the central insight of the parts of speech system. Words like 'fast,' 'run,' 'light,' and 'work' can function as different parts of speech in different sentences. Asking 'what work is this word doing here?' — Is it naming something? Describing an action? Modifying a noun? — is more reliable than trying to recall a fixed label. Part of speech is a property of a word's use, not its form."
+  explanation: "This is the central insight of the parts of speech system. Words like 'fast,' 'run,' 'light,' and 'work' can function as different parts of speech in different sentences. Asking 'what work is this word doing here?' — Is it naming something? Describing an action? Modifying a noun? — is more reliable than trying to recall a fixed label. Endings can be a clue, such as -ness for nouns, but the job in the sentence settles it."
 
 - question: "Each English word belongs to exactly one part of speech."
   type: true-false
   answer: false
-  explanation: "Many common English words can function as multiple parts of speech depending on context. 'Fast' is an adjective in 'a fast car' and an adverb in 'drive fast.' 'Run' is a verb in 'I run daily' and a noun in 'a home run.' 'Before' can be a preposition ('before noon'), a conjunction ('before you leave'), or an adverb ('I've seen this before'). The flexibility of English words across categories is the rule, not the exception — rigid, word-specific categories are a simplification that breaks down quickly."
+  explanation: "Many common English words can function as multiple parts of speech depending on context. 'Fast' is an adjective in 'a fast car' and an adverb in 'drive fast.' 'Run' is a verb in 'I run daily' and a noun in 'a home run.' 'Before' can be a preposition ('before noon'), a conjunction ('before you leave'), or an adverb ('I've seen this before'). Many common words have more than one job. Others, such as 'happiness' or 'because,' have only one. So look at the sentence."
 
 - question: "Why is asking 'what work is this word doing in this sentence?' more reliable than trying to remember a fixed part-of-speech label for a word?"
   type: short-answer
@@ -69,10 +83,10 @@ Study one part of speech at a time, looking for examples in sentences you encoun
 
 ## Explainer
 
-Language organizes words into functional categories called **parts of speech** — each category describes the role a word plays in a sentence rather than its meaning alone. The eight main parts of speech in English are nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions, and interjections. Learning to identify them is the first step toward understanding how sentences are built, because each part of speech has characteristic behaviors: where it tends to appear, what it can combine with, and what grammatical relationships it can form.
+Words are sorted into groups called **parts of speech**. Each group is a job a word does in a sentence. The usual school list has eight: nouns, verbs, adjectives, adverbs, pronouns, prepositions, conjunctions and interjections. Some books add a ninth, determiners, such as a, the, this and my. Knowing them helps you see how sentences are built. Each kind of word tends to stand in certain places and to go with certain other words.
 
 **Nouns** name people, places, things, or ideas — "teacher," "city," "freedom." **Verbs** express actions or states — "run," "believe," "seem." **Adjectives** describe or modify nouns — "bright," "heavy," "ancient." **Adverbs** modify verbs, adjectives, or other adverbs, often indicating manner, time, or degree — "quickly," "very," "soon." These four categories carry most of the content in a sentence. The remaining four handle grammatical structure. **Pronouns** replace nouns to avoid repetition — "she," "it," "they." **Prepositions** show relationships between words, often of location or time — "in," "on," "before," "through." **Conjunctions** join words, phrases, or clauses — "and," "but," "because," "although." **Interjections** express sudden emotion and are grammatically independent from the rest of the sentence — "Oh!" "Wow!"
 
 The most important thing to understand early on is that a word's part of speech is not fixed — it depends on how the word is used in context. "Fast" is an adjective in "a fast runner" but an adverb in "she runs fast." "Run" is a verb in "I run every morning" but a noun in "a run in her stocking." This context-dependence means you cannot memorize a word's part of speech in isolation; you must look at how it functions in a particular sentence. Asking "what work is this word doing here?" is more reliable than trying to remember a fixed category label.
 
-Parts of speech matter because they give you the vocabulary to talk about grammar systematically. Once you can identify a noun phrase, a verb phrase, and their relationships, you can understand why some sentences are confusing, why others feel awkward, and how to rewrite them. The categories also let you recognize patterns — many grammar rules apply specifically to conjunctions, or specifically to prepositions. Knowing which category a word belongs to in a given sentence is the first step toward diagnosing and fixing grammatical problems.
+Parts of speech give you words for talking about grammar. With them, you can work out why a sentence is confusing or sounds odd, and how to fix it. Many grammar rules are about one kind of word, such as conjunctions or prepositions. So it helps to know which job a word is doing before you try to fix the sentence.

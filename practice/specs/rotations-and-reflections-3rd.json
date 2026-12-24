@@ -1,0 +1,514 @@
+{
+ "topic": "rotations-and-reflections-3rd",
+ "understand": {
+  "keep": "a flip or a turn changes no length and no angle: it is the same shape",
+  "flip": "a flip over a line gives the mirror picture: every point goes straight across, to the same distance",
+  "turn": "a turn goes round a point; the point can be inside the shape or far away",
+  "tell": "if a tracing fits without being turned over, a turn or a slide was enough; if it must be turned over, there was a flip"
+ },
+ "can": {
+  "enough": {
+   "claim": "recognize",
+   "does": "tells a turned figure from one that was flipped over"
+  },
+  "arrow": {
+   "claim": "recognize",
+   "does": "follows an arrow through turns and flips"
+  },
+  "undo": {
+   "claim": "explain",
+   "does": "finds out what was done to a shape and undoes it"
+  },
+  "pin": {
+   "claim": "produce",
+   "does": "foretells where a turned shape lands"
+  },
+  "twice": {
+   "claim": "transfer",
+   "does": "finds out what two flips do together"
+  }
+ },
+ "errors": {
+  "turns-the-other-way": {
+   "looks": "turns against the way asked",
+   "suggests": "may mix up the direction",
+   "next": "watch the hand of a clock, turn a pencil the same way"
+  },
+  "turns-too-far": {
+   "looks": "makes a half turn for a quarter turn",
+   "suggests": "may not know the size of the turn",
+   "next": "a quarter turn goes from 12 to 3 on a clock"
+  },
+  "stops-too-early": {
+   "looks": "stops before the turn is done",
+   "suggests": "may not count each turn",
+   "next": "do it with a pencil, count aloud"
+  },
+  "nothing-moves": {
+   "looks": "says that it points the same way",
+   "suggests": "may have missed the move",
+   "next": "do it with a paper arrow"
+  },
+  "flips-as-if-turned": {
+   "looks": "changes the wrong direction in a flip",
+   "suggests": "may turn the arrow and not mirror it",
+   "next": "stand a mirror on the line, or fold the paper"
+  },
+  "takes-a-flipped-one": {
+   "looks": "takes a mirror picture for a turned one",
+   "suggests": "may see the same parts and miss which side they are on",
+   "next": "trace the top one, spin the tracing flat on the table: does it fit?"
+  },
+  "takes-a-turned-one": {
+   "looks": "takes a turned one for the flipped one",
+   "suggests": "may see only that it lies another way",
+   "next": "trace the top one, turn the tracing over: does it fit now?"
+  },
+  "takes-another-figure": {
+   "looks": "takes a figure that differs by one square",
+   "suggests": "may look at the rough shape only",
+   "next": "count the squares in each arm and compare them with the top figure"
+  }
+ },
+ "tasks": [
+  {
+   "id": "turned-or-flipped",
+   "can": "enough",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "turnOrFlip",
+   "params": {
+    "ask": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "follow-the-arrow",
+   "can": "arrow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "arrow",
+    "items": [
+     {
+      "id": "m1up",
+      "show": "An arrow points up. It makes a quarter turn clockwise.",
+      "a": "right",
+      "no": {
+       "down": "turns-too-far",
+       "left": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m1right",
+      "show": "An arrow points right. It makes a quarter turn clockwise.",
+      "a": "down",
+      "no": {
+       "left": "turns-too-far",
+       "up": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m1down",
+      "show": "An arrow points down. It makes a quarter turn clockwise.",
+      "a": "left",
+      "no": {
+       "up": "turns-too-far",
+       "right": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m1left",
+      "show": "An arrow points left. It makes a quarter turn clockwise.",
+      "a": "up",
+      "no": {
+       "right": "turns-too-far",
+       "down": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m2up",
+      "show": "An arrow points up. It makes a quarter turn counterclockwise.",
+      "a": "left",
+      "no": {
+       "down": "turns-too-far",
+       "right": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m2right",
+      "show": "An arrow points right. It makes a quarter turn counterclockwise.",
+      "a": "up",
+      "no": {
+       "left": "turns-too-far",
+       "down": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m2down",
+      "show": "An arrow points down. It makes a quarter turn counterclockwise.",
+      "a": "right",
+      "no": {
+       "up": "turns-too-far",
+       "left": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m2left",
+      "show": "An arrow points left. It makes a quarter turn counterclockwise.",
+      "a": "down",
+      "no": {
+       "right": "turns-too-far",
+       "up": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "m3up",
+      "show": "An arrow points up. It makes a half turn.",
+      "a": "down",
+      "no": {
+       "up": "nothing-moves",
+       "right": "stops-too-early"
+      }
+     },
+     {
+      "id": "m3right",
+      "show": "An arrow points right. It makes a half turn.",
+      "a": "left",
+      "no": {
+       "right": "nothing-moves",
+       "down": "stops-too-early"
+      }
+     },
+     {
+      "id": "m3down",
+      "show": "An arrow points down. It makes a half turn.",
+      "a": "up",
+      "no": {
+       "down": "nothing-moves",
+       "left": "stops-too-early"
+      }
+     },
+     {
+      "id": "m3left",
+      "show": "An arrow points left. It makes a half turn.",
+      "a": "right",
+      "no": {
+       "left": "nothing-moves",
+       "up": "stops-too-early"
+      }
+     },
+     {
+      "id": "m4up",
+      "show": "An arrow points up. It is flipped over a line going up and down.",
+      "a": "up",
+      "no": {
+       "down": "flips-as-if-turned",
+       "right": "flips-as-if-turned"
+      }
+     },
+     {
+      "id": "m4right",
+      "show": "An arrow points right. It is flipped over a line going up and down.",
+      "a": "left",
+      "no": {
+       "right": "nothing-moves",
+       "down": "flips-as-if-turned"
+      }
+     },
+     {
+      "id": "m4down",
+      "show": "An arrow points down. It is flipped over a line going up and down.",
+      "a": "down",
+      "no": {
+       "up": "flips-as-if-turned",
+       "left": "flips-as-if-turned"
+      }
+     },
+     {
+      "id": "m4left",
+      "show": "An arrow points left. It is flipped over a line going up and down.",
+      "a": "right",
+      "no": {
+       "left": "nothing-moves",
+       "up": "flips-as-if-turned"
+      }
+     },
+     {
+      "id": "m5up",
+      "show": "An arrow points up. It is flipped over a line going straight across.",
+      "a": "down",
+      "no": {
+       "up": "nothing-moves",
+       "right": "flips-as-if-turned"
+      }
+     },
+     {
+      "id": "m5right",
+      "show": "An arrow points right. It is flipped over a line going straight across.",
+      "a": "right",
+      "no": {
+       "left": "flips-as-if-turned",
+       "down": "flips-as-if-turned"
+      }
+     },
+     {
+      "id": "m5down",
+      "show": "An arrow points down. It is flipped over a line going straight across.",
+      "a": "up",
+      "no": {
+       "down": "nothing-moves",
+       "left": "flips-as-if-turned"
+      }
+     },
+     {
+      "id": "m5left",
+      "show": "An arrow points left. It is flipped over a line going straight across.",
+      "a": "left",
+      "no": {
+       "right": "flips-as-if-turned",
+       "up": "flips-as-if-turned"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-did-i-do",
+   "can": "undo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "move": "turn it a quarter turn, flat on the table",
+      "ans": "a turn; undone by a quarter turn back, or three on",
+      "slip": "calls it a flip",
+      "slipn": "spin it flat on the table: does it fit without being turned over?"
+     },
+     {
+      "move": "turn it a half turn, flat on the table",
+      "ans": "a turn; undone by another half turn, either way",
+      "slip": "calls it a flip",
+      "slipn": "spin it flat on the table: does it fit without being turned over?"
+     },
+     {
+      "move": "lift it and turn it over, left side to the right",
+      "ans": "a flip; undone by the same flip",
+      "slip": "calls it a turn",
+      "slipn": "slide and spin it flat on the table: does it ever fit? it does not"
+     },
+     {
+      "move": "lift it and turn it over, top to bottom",
+      "ans": "a flip; undone by the same flip",
+      "slip": "calls it a turn",
+      "slipn": "slide and spin it flat on the table: does it ever fit? it does not"
+     },
+     {
+      "move": "slide it a little and make no turn",
+      "ans": "a slide: neither turn nor flip; slide it back",
+      "slip": "calls it a turn",
+      "slipn": "ask: does the top of the F point another way now?"
+     }
+    ]
+   },
+   "materials": "a letter F cut from thick paper, as big as a hand, no color on it | a sheet of paper | pencil",
+   "setup": "draw round the F and leave it lying on its outline | your child looks at it, then shuts both eyes or looks away while you {move}",
+   "ask": "ask: what did I do: slide, turn or flip? how can you tell? | then: put it back on its outline with as few moves as you can | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells turn from flip by the arms of the F",
+     "means": "may see that a flip changes left and right",
+     "next": "change places: your child moves it, you find out"
+    },
+    {
+     "see": "gets it back by trying",
+     "means": "fine; the hands may be ahead of the words",
+     "next": "ask: did you have to lift it and turn it over?"
+    },
+    {
+     "see": "{slip}",
+     "means": "may not have the three words apart yet",
+     "next": "{slipn}"
+    },
+    {
+     "see": "undoes it by another way than yours",
+     "means": "right, if it lies on its outline",
+     "next": "ask: is there a shorter way?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-will-it-land",
+   "can": "pin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "turn": [
+      "quarter turn clockwise",
+      "half turn"
+     ]
+    },
+    "rows": [
+     {
+      "dot": "at the foot of the flagpole",
+      "ans": "the foot stays where it is; the rest swings round it"
+     },
+     {
+      "dot": "about 3 inches away from the flag",
+      "ans": "the whole flag moves round the dot and stays just as far from it"
+     },
+     {
+      "dot": "about 1 inch above the top of the flag",
+      "ans": "the whole flag swings round the dot; its top stays nearest to it"
+     }
+    ]
+   },
+   "materials": "thin paper for tracing | a sheet of paper | pencil",
+   "setup": "mark a dot in the middle of the sheet | draw a flag about 1 inch tall, so that the dot is {dot} | lay the thin paper on top, trace flag and dot",
+   "ask": "ask: we hold the dot still with the pencil tip and give the top paper a {turn}. Where will the flag be? draw your guess on the sheet, lightly | turn and look | answer: {ans}",
+   "watch": [
+    {
+     "see": "guess keeps the distance from the dot",
+     "means": "may see the turn as going round a point",
+     "next": "ask: what would a whole turn do?"
+    },
+    {
+     "see": "turns the flag on the spot",
+     "means": "may think that a shape turns only round its own middle",
+     "next": "put a finger on the dot: does the flag stay near it, or go round?"
+    },
+    {
+     "see": "flag in the right place, facing the wrong way",
+     "means": "a common half step",
+     "next": "follow the flagpole only, then the flag"
+    },
+    {
+     "see": "top paper slips",
+     "means": "that happens",
+     "next": "press the pencil tip down firmly, turn slowly"
+    }
+   ],
+   "safety": "pencil tip pointing down at the paper, away from fingers and faces"
+  },
+  {
+   "id": "two-flips-in-a-row",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "lines": "draw one line up and down",
+      "second": "back over the same line",
+      "ans": "none is needed: it is back where it was"
+     },
+     {
+      "lines": "draw two lines up and down, a few inches apart",
+      "second": "over the second line",
+      "ans": "a slide: it faces the same way as at the start"
+     },
+     {
+      "lines": "draw two lines that cross in a square corner",
+      "second": "over the other line",
+      "ans": "a half turn round the point where the lines cross"
+     }
+    ]
+   },
+   "materials": "a letter F cut from thick paper, as big as a hand, no color on it | a large sheet | pencil | ruler",
+   "setup": "{lines} | lay the F beside the first line, draw round it",
+   "ask": "say: flip it over the first line, then {second} | ask before: how will it lie at the end? | do it, draw round it again | ask: which single move would have done the same? | answer: {ans}",
+   "watch": [
+    {
+     "see": "finds the single move, tries it out",
+     "means": "may see moves as things that can be put together",
+     "next": "ask: what will three flips do?"
+    },
+    {
+     "see": "says: two flips, so it must be the mirror picture",
+     "means": "sounds right; the second flip undoes the mirror",
+     "next": "compare the first and the last F: does one fit on the other without being turned over?"
+    },
+    {
+     "see": "flips to the wrong distance",
+     "means": "a flip lands as far behind the line as it was in front",
+     "next": "measure from the line on both sides"
+    },
+    {
+     "see": "needs to do it again",
+     "means": "three pictures are a lot to follow",
+     "next": "number the outlines 1, 2, 3"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "moves on a grid with numbers": "later grades",
+  "lines of symmetry": "line-symmetry"
+ },
+ "sources": [
+  "https://csapps.norfolk.gov.uk/csshared/ecourier2/getfile.asp?id=46757"
+ ],
+ "lines": {
+  "arrow.m1up": "Which way does it point now?",
+  "arrow.m1up.why": "clockwise is the way clock hands go: from up to right",
+  "arrow.m1right": "Which way does it point now?",
+  "arrow.m1right.why": "clockwise is the way clock hands go: from right to down",
+  "arrow.m1down": "Which way does it point now?",
+  "arrow.m1down.why": "clockwise is the way clock hands go: from down to left",
+  "arrow.m1left": "Which way does it point now?",
+  "arrow.m1left.why": "clockwise is the way clock hands go: from left to up",
+  "arrow.m2up": "Which way does it point now?",
+  "arrow.m2up.why": "counterclockwise is against the clock hands: from up to left",
+  "arrow.m2right": "Which way does it point now?",
+  "arrow.m2right.why": "counterclockwise is against the clock hands: from right to up",
+  "arrow.m2down": "Which way does it point now?",
+  "arrow.m2down.why": "counterclockwise is against the clock hands: from down to right",
+  "arrow.m2left": "Which way does it point now?",
+  "arrow.m2left.why": "counterclockwise is against the clock hands: from left to down",
+  "arrow.m3up": "Which way does it point now?",
+  "arrow.m3up.why": "after a half turn it points the opposite way",
+  "arrow.m3right": "Which way does it point now?",
+  "arrow.m3right.why": "after a half turn it points the opposite way",
+  "arrow.m3down": "Which way does it point now?",
+  "arrow.m3down.why": "after a half turn it points the opposite way",
+  "arrow.m3left": "Which way does it point now?",
+  "arrow.m3left.why": "after a half turn it points the opposite way",
+  "arrow.m4up": "Which way does it point now?",
+  "arrow.m4up.why": "this flip trades left and right; up and down stay",
+  "arrow.m4right": "Which way does it point now?",
+  "arrow.m4right.why": "this flip trades left and right; up and down stay",
+  "arrow.m4down": "Which way does it point now?",
+  "arrow.m4down.why": "this flip trades left and right; up and down stay",
+  "arrow.m4left": "Which way does it point now?",
+  "arrow.m4left.why": "this flip trades left and right; up and down stay",
+  "arrow.m5up": "Which way does it point now?",
+  "arrow.m5up.why": "this flip trades up and down; left and right stay",
+  "arrow.m5right": "Which way does it point now?",
+  "arrow.m5right.why": "this flip trades up and down; left and right stay",
+  "arrow.m5down": "Which way does it point now?",
+  "arrow.m5down.why": "this flip trades up and down; left and right stay",
+  "arrow.m5left": "Which way does it point now?",
+  "arrow.m5left.why": "this flip trades up and down; left and right stay"
+ }
+}

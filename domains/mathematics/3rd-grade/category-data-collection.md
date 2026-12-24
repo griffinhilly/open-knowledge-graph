@@ -28,11 +28,23 @@ status: validated
 Categorical data classifies objects into groups by a shared attribute (e.g., favorite color, type of pet). Students collect survey data, organize it in tally charts or frequency tables, and display it as bar graphs or picture graphs. They answer questions by reading and comparing categories in the data.
 
 ## How It's Best Learned
-Conduct class surveys on age-appropriate topics and have students record responses in tally charts. Display data in multiple formats and compare what questions each format answers best.
+1. Think of a question that gets names, not amounts, such as "Which season do you like best?"
+2. Write down the answers people may choose: all four seasons. No two may overlap, and nobody may be left out. Add other if needed.
+3. Try the question on one person, and mend it if they cannot answer.
+4. Ask at least ten people your family knows, with a grown-up's yes, by phone too. Soft toys or counting things works as well. Make a mark for each answer.
+5. Turn the marks into a table with the name of each group, then how many. That number is called the frequency.
+6. Show it as a bar graph or a picture graph, and give it a title.
+7. Say two sentences about it. One has a name: summer is the most common answer. One has a number: 12 people chose summer.
+8. Say who it tells about. It is the people you asked, on that day, and not everybody.
+
+If you are stuck, read one row aloud as a sentence: 12 people said summer.
 
 ## Common Misconceptions
-- Students sometimes confuse the category label with the count.
-- Not tallying every response, especially forgetting the fifth tally mark (crossing four).
+- You give the number when the name is asked, or the name when the number is asked. Which is most common? Summer. How many chose it? 12.
+- You count the groups instead of the people. There are four seasons, but perhaps thirty people, so add the counts.
+- You write choices that overlap, such as apples, bananas or fruit. An apple is a fruit, so mend the list.
+- You add up numbers that are only names, such as bus 5 and bus 12. The total 17 means nothing. Count how often each bus came.
+- You believe the answer holds for everyone. People at a swimming pool are not the whole town.
 
 ## Questions
 
@@ -60,7 +72,7 @@ Conduct class surveys on age-appropriate topics and have students record respons
 - question: "The word 'apple' in a fruit-preference survey is a category label, not a count."
   type: true-false
   answer: true
-  explanation: "Category labels name the groups (apple, banana, orange), while frequencies are the numbers telling you how many responses fell into each group. Keeping these two things distinct is the core skill in reading data displays. Confusing a label for a count is the most common error students make when interpreting graphs."
+  explanation: "Category labels name the groups (apple, banana, orange), while frequencies are the numbers telling you how many responses fell into each group. Keeping these two things distinct is the core skill in reading data displays. Mixing them up leads to answers such as: the most popular fruit is 7."
 
 - question: "Categorical data and numerical data are organized the same way because both can use tally charts."
   type: true-false
@@ -70,15 +82,15 @@ Conduct class surveys on age-appropriate topics and have students record respons
 - question: "What is the difference between a category and a frequency, and why is it important not to confuse them when reading a data display?"
   type: short-answer
   answer: "A category is a named group that responses are sorted into (like 'apple' or 'dog'). A frequency is the count of how many responses belong to that category (like 7 or 12). Confusing them leads to misreading the graph — for example, thinking 'apple' itself is a number, or reporting the wrong category when asked which has the highest count."
-  explanation: "Every data display pairs two things: a label and a value. Getting these confused is the root cause of most errors in data interpretation. The habit of always checking 'what does the label say?' and 'what does the number say?' separately prevents these mistakes at every level of statistics."
+  explanation: "Every data display pairs two things: a label and a value. Mixing them up gives an answer to another question. The habit of always checking 'what does the label say?' and 'what does the number say?' separately helps you to avoid that."
 ```
 
 ## Explainer
 
 You already know how to make tally charts — recording each item in a category with a mark and bundling every fifth mark as a diagonal line through four. Now you're putting that skill to work in a complete data process: deciding what question to ask, collecting the responses, organizing them, displaying them visually, and reading the display to answer questions. This full cycle is the foundation of statistics at any level.
 
-**Categorical data** is data that puts things into named groups, not on a number scale. "What is your favorite fruit?" produces categorical data: apple, banana, mango, orange. (Compare this to "How tall are you?" — that's numerical.) For categorical data, you count how many responses fall into each category. The count for a category is called its **frequency**. A **frequency table** is just a organized list of categories and their frequencies, and a tally chart is the easiest way to build one as you collect data.
+**Categorical data** is data that puts things into named groups, not on a number scale. "What is your favorite fruit?" produces categorical data: apple, banana, mango, orange. (Compare this to "How many pages does this book have?" That is numerical.) For categorical data, you count how many responses fall into each category. The count for a category is called its **frequency**. A **frequency table** is just an organized list  of categories and their frequencies, and a tally chart is the easiest way to build one as you collect data.
 
 Once you have frequencies, you can display the data visually. A **bar graph** uses the length of bars to represent the count for each category. A **picture graph** uses symbols (one symbol = one response, or one symbol = some fixed number of responses). Both formats let you compare categories at a glance — which category has the most? the fewest? how many more does one have than another? These are the questions data displays are designed to answer quickly.
 
-The most important habit in this process is matching the category label to the correct count. "Apple" is not a number — it's a label. The number 7 next to "apple" tells you how many people picked apple. When reading a graph, always check both the label and the scale before drawing any conclusion. Getting these two elements confused is the most common source of errors in data interpretation, at this level and beyond.
+The most important habit in this process is matching the category label to the correct count. "Apple" is not a number — it's a label. The number 7 next to "apple" tells you how many people picked apple. When reading a graph, always check both the label and the scale before drawing any conclusion. If you mix them up, you answer another question than the one that was asked.

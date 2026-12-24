@@ -1,0 +1,355 @@
+{
+ "topic": "addition-strategies-counting-on",
+ "understand": {
+  "hold": "when one number is known, counting can go on from it",
+  "next": "the first word said is the number after it",
+  "start": "either number can be the start; the bigger one leaves fewer to count",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "ear": {
+   "claim": "produce",
+   "does": "goes on counting from a number of things that cannot be seen"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "tells why saying the starting number as step one comes out one too low"
+  },
+  "start": {
+   "claim": "explain",
+   "does": "tries both starts and compares the counts"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "lay it out with blocks: name the first pile, then touch only the others while counting on"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "put out both piles, move a finger round all of them: how many in all?"
+  },
+  "said-the-last-word": {
+   "looks": "picks the number just heard",
+   "suggests": "may be repeating, not going on",
+   "next": "take turns: you say one number, child says the next"
+  },
+  "went-back": {
+   "looks": "picks the number before the last one",
+   "suggests": "may be unsure which way the count goes",
+   "next": "say the last two numbers again, then wait for the next"
+  },
+  "skipped-one": {
+   "looks": "picks the number after the next one",
+   "suggests": "may leave out a number here",
+   "next": "say the three numbers around the gap together"
+  },
+  "far-off": {
+   "looks": "picks a number much too far on",
+   "suggests": "may be guessing",
+   "next": "use a shorter part of the count"
+  },
+  "started-again": {
+   "looks": "picks a number from the start of the count",
+   "suggests": "may know the count only from the start",
+   "next": "say three numbers in a row, stop, let child go on"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-knocks",
+   "can": "ear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 7,
+      "b": 3,
+      "t": 10,
+      "off": 9,
+      "seq": "8, 9, 10"
+     },
+     {
+      "a": 8,
+      "b": 3,
+      "t": 11,
+      "off": 10,
+      "seq": "9, 10, 11"
+     },
+     {
+      "a": 9,
+      "b": 4,
+      "t": 13,
+      "off": 12,
+      "seq": "10, 11, 12, 13"
+     },
+     {
+      "a": 6,
+      "b": 3,
+      "t": 9,
+      "off": 8,
+      "seq": "7, 8, 9"
+     },
+     {
+      "a": 11,
+      "b": 3,
+      "t": 14,
+      "off": 13,
+      "seq": "12, 13, 14"
+     },
+     {
+      "a": 12,
+      "b": 4,
+      "t": 16,
+      "off": 15,
+      "seq": "13, 14, 15, 16"
+     }
+    ]
+   },
+   "materials": "{t} large blocks and two spare ones; no socks here, a sock makes no knock | a box that you cannot see through",
+   "setup": "child counts {a} blocks into the box | box stays out of sight from above, on a chair or held up",
+   "ask": "say: {a} are in there. Listen! | drop in {b} more, one at a time, with a wait after each; do not count aloud and do not say how many | ask: how many are in the box now? how did you find out? | then tip them out and count | answer: {t}; one way: {seq}, one word for each knock",
+   "watch": [
+    {
+     "see": "says the next number at each knock, or tells {t} at the end",
+     "means": "may go on from a number without starting over",
+     "next": "go on: drop in one more, then another, and ask again"
+    },
+    {
+     "see": "says {off}",
+     "means": "may have said {a} at the first knock, or missed one",
+     "next": "say: {a} are in there already; the first knock makes a new one"
+    },
+    {
+     "see": "starts at one again and gets {t}",
+     "means": "right | a sure way, and a lot to keep in mind",
+     "next": "ask: which ones do you know already?"
+    },
+    {
+     "see": "says how many knocks there were",
+     "means": "may keep only the last part",
+     "next": "tip the box so that child can see: are the others still in there?"
+    },
+    {
+     "see": "loses count",
+     "means": "listening and counting together is hard",
+     "next": "drop in only two, and let child put up a finger for each"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks"
+  },
+  {
+   "id": "toy-says-it-too-soon",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 7,
+      "b": 3,
+      "says": "7, 8, 9",
+      "got": 9,
+      "t": 10,
+      "right": "8, 9, 10"
+     },
+     {
+      "a": 9,
+      "b": 4,
+      "says": "9, 10, 11, 12",
+      "got": 12,
+      "t": 13,
+      "right": "10, 11, 12, 13"
+     },
+     {
+      "a": 6,
+      "b": 3,
+      "says": "6, 7, 8",
+      "got": 8,
+      "t": 9,
+      "right": "7, 8, 9"
+     },
+     {
+      "a": 8,
+      "b": 4,
+      "says": "8, 9, 10, 11",
+      "got": 11,
+      "t": 12,
+      "right": "9, 10, 11, 12"
+     },
+     {
+      "a": 12,
+      "b": 3,
+      "says": "12, 13, 14",
+      "got": 14,
+      "t": 15,
+      "right": "13, 14, 15"
+     }
+    ]
+   },
+   "materials": "a soft toy | {t} large blocks | a cloth or a box",
+   "setup": "a pile of {a} and a pile of {b} in front of Toy, the {a} covered with a cloth or a box after counting",
+   "ask": "move Toy along the pile of {b}, touch one block for each word, say as Toy: {says}. It is {got}! | ask: what happened to Toy? how should Toy count? | child shows Toy | answer: {t}; {a} was in already, so touch the others: {right}",
+   "watch": [
+    {
+     "see": "tells that {a} was said too soon",
+     "means": "may know what each count stands for",
+     "next": "child counts, and makes the same slip for you to find"
+    },
+    {
+     "see": "counts all of them from one, gets {t}",
+     "means": "right | may not know yet why Toy is wrong",
+     "next": "lay a hand on the cover: which number is this pile? which number comes with the next block?"
+    },
+    {
+     "see": "says that Toy left out a block",
+     "means": "sounds like it, but each block was touched once",
+     "next": "do it again slowly: which word went with the first block?"
+    },
+    {
+     "see": "agrees with Toy",
+     "means": "may count this way too",
+     "next": "count all of them together, then compare"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "two-places-to-start",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 9,
+      "t": 11,
+      "s1": "3, 4, 5, 6, 7, 8, 9, 10, 11",
+      "s2": "10, 11"
+     },
+     {
+      "a": 3,
+      "b": 8,
+      "t": 11,
+      "s1": "4, 5, 6, 7, 8, 9, 10, 11",
+      "s2": "9, 10, 11"
+     },
+     {
+      "a": 2,
+      "b": 7,
+      "t": 9,
+      "s1": "3, 4, 5, 6, 7, 8, 9",
+      "s2": "8, 9"
+     },
+     {
+      "a": 4,
+      "b": 9,
+      "t": 13,
+      "s1": "5, 6, 7, 8, 9, 10, 11, 12, 13",
+      "s2": "10, 11, 12, 13"
+     },
+     {
+      "a": 3,
+      "b": 10,
+      "t": 13,
+      "s1": "4, 5, 6, 7, 8, 9, 10, 11, 12, 13",
+      "s2": "11, 12, 13"
+     }
+    ]
+   },
+   "materials": "none | paper and pencil if wanted | {t} large blocks and a closed box, if child counts from one",
+   "setup": "say or write: {a} and {b}",
+   "ask": "ask: how many is that? any way you like; how did you do it? | then: try it both ways. Start at {a} and go on. Then start at {b} and go on | put up a finger for each number that you say | ask: same answer? which way had fewer to say? why? | answer: {t} both times; from {b} there are only {a} to say: {s2}; from {a} there are {b}: {s1}",
+   "watch": [
+    {
+     "see": "finds that both give {t}, tells why one is shorter",
+     "means": "may see that the order does not matter and use it",
+     "next": "say a new pair, ask only: where would you start?"
+    },
+    {
+     "see": "gets two different answers",
+     "means": "may have lost count on the longer way, or said the starting number as the first one",
+     "next": "do the longer way together, one finger for each word"
+    },
+    {
+     "see": "starts at the first number each time",
+     "means": "right | gives the same answer, with more to count",
+     "next": "ask: would the other start be allowed? try it"
+    },
+    {
+     "see": "starts at one",
+     "means": "right | a sure way",
+     "next": "put the {b} in a closed box: they are counted already"
+    },
+    {
+     "see": "loses track of the fingers",
+     "means": "keeping count of the counts is the hard part",
+     "next": "you put up the fingers, child says the numbers"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | pencil: sitting down, not for a child who mouths things"
+  },
+  {
+   "id": "what-comes-next",
+   "can": "ear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "nextNumber",
+   "params": {
+    "min": 8,
+    "max": 20,
+    "step": 1,
+    "run": 2
+   },
+   "items": 8
+  },
+  {
+   "id": "small-sums-any-way",
+   "can": "start",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "add"
+    ],
+    "max": 12,
+    "by": [
+     1,
+     3
+    ]
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "a closed box with the rest lying in sight": "combining-sets-pre-addition",
+  "hopping on a number line": "number-line-0-to-20",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}

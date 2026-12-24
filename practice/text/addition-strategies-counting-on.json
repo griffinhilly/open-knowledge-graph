@@ -1,0 +1,145 @@
+{
+ "title": "Counting on to add",
+ "intro": "Your child is learning that when one number is known, counting can go on from it, starting with the number after it. Either number can be the start, and the bigger one leaves fewer to count. Counting all, counting on, using ten or a known sum are all right if they give the right number.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "Lay it out with blocks. Name the first pile, then touch only the others while your child counts on."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Put out both piles and move a finger around all of them. Ask, \"How many in all?\""
+  },
+  "said-the-last-word": {
+   "means": "Your child may be repeating, and not going on.",
+   "next": "Take turns: you say one number and your child says the next."
+  },
+  "went-back": {
+   "means": "Your child may be unsure which way the count goes.",
+   "next": "Say the last two numbers again, then wait for the next."
+  },
+  "skipped-one": {
+   "means": "Your child may leave out a number here.",
+   "next": "Say the three numbers around the gap together."
+  },
+  "far-off": {
+   "means": "Your child may be guessing.",
+   "next": "Use a shorter part of the count."
+  },
+  "started-again": {
+   "means": "Your child may know the count only from the start.",
+   "next": "Say three numbers in a row, stop, and let your child go on."
+  }
+ },
+ "tasks": {
+  "count-the-knocks": {
+   "title": "Count the knocks",
+   "materials": "{t} large blocks and two spare ones, and a box that you cannot see through. Do not use socks here, because a sock makes no knock.",
+   "setup": "Your child counts {a} blocks into the box. Then put it on a chair or hold it up, so that your child cannot see into it from above.",
+   "say": "\"{a} are in there. Listen!\" Drop in {b} more, one at a time, and wait after each. Do not count out loud or say how many. Ask, \"How many are in the box now? How did you find out?\" Then tip them out and count. The answer is {t}. One way is to say one word for each knock: {seq}.",
+   "watch": [
+    {
+     "see": "Says the next number at each knock, or tells {t} at the end.",
+     "means": "Your child may be able to go on from a number without starting over.",
+     "next": "Drop in one more, then another, and ask again."
+    },
+    {
+     "see": "Says {off}.",
+     "means": "Your child may have said {a} at the first knock, or missed one.",
+     "next": "Say, \"{a} are in there already. The first knock makes a new one.\""
+    },
+    {
+     "see": "Starts at one again and gets {t}.",
+     "means": "It is right, and a sure way, with a lot to keep in mind.",
+     "next": "Ask, \"Which ones do you know already?\""
+    },
+    {
+     "see": "Says how many knocks there were.",
+     "means": "Your child may be keeping only the last part.",
+     "next": "Tip the box so that your child can see in. Ask, \"Are the others still in there?\""
+    },
+    {
+     "see": "Loses count.",
+     "means": "Listening and counting together is hard.",
+     "next": "Drop in only two, and let your child put up a finger for each."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks."
+  },
+  "toy-says-it-too-soon": {
+   "title": "Toy starts too soon",
+   "materials": "A soft toy, {t} large blocks, and a cloth or a box.",
+   "setup": "Make a pile of {a} and a pile of {b} in front of the toy. After counting the {a}, cover them with a cloth or a box.",
+   "say": "Call the toy Toy. Move Toy along the pile of {b}, touching one block for each word, and say as Toy, \"{says}. It is {got}!\" Ask, \"What happened to Toy? How should Toy count?\" Your child shows Toy. The answer is {t}. {a} was in already, so touch the others and say {right}.",
+   "watch": [
+    {
+     "see": "Tells that {a} was said too soon.",
+     "means": "Your child may know what each count stands for.",
+     "next": "Let your child count, and make the same slip for you to find."
+    },
+    {
+     "see": "Counts all of them from one and gets {t}.",
+     "means": "It is right. Your child may not know yet why Toy is wrong.",
+     "next": "Lay a hand on the cover. Ask, \"Which number is this pile? Which number comes with the next block?\""
+    },
+    {
+     "see": "Says that Toy left out a block.",
+     "means": "It sounds like it, but each block was touched once.",
+     "next": "Do it again slowly and ask, \"Which word went with the first block?\""
+    },
+    {
+     "see": "Agrees with Toy.",
+     "means": "Your child may count this way too.",
+     "next": "Count all of them together, then compare."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "two-places-to-start": {
+   "title": "Two places to start",
+   "materials": "Nothing, or paper and a pencil if wanted. If your child counts from one, {t} large blocks and a box can help.",
+   "setup": "Say or write \"{a} and {b}\".",
+   "say": "\"How many is that? Work it out any way you like. How did you do it?\" Then say, \"Try it both ways. Start at {a} and go on. Then start at {b} and go on. Put up a finger for each number you say.\" Ask, \"Same answer? Which way had fewer to say? Why?\" The answer is {t} both times. From {b} the count is {s2}, as many numbers as {a}. From {a} it is {s1}, as many numbers as {b}.",
+   "watch": [
+    {
+     "see": "Finds that both ways give {t}, and tells why one is shorter.",
+     "means": "Your child may see that the order does not matter, and use it.",
+     "next": "Say a new pair and ask only, \"Where would you start?\""
+    },
+    {
+     "see": "Gets two different answers.",
+     "means": "Your child may have lost count on the longer way, or said the starting number as the first one.",
+     "next": "Do the longer way together, one finger for each word."
+    },
+    {
+     "see": "Starts at the first number each time.",
+     "means": "It is right. It gives the same answer, with more to count.",
+     "next": "Ask, \"Would the other start be allowed?\" Try it."
+    },
+    {
+     "see": "Starts at one.",
+     "means": "It is right, and a sure way.",
+     "next": "Put the {b} in a closed box and say that they are counted already."
+    },
+    {
+     "see": "Loses track of the fingers.",
+     "means": "Keeping count of the counts is the hard part.",
+     "next": "Put up the fingers yourself while your child says the numbers."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use a pencil sitting down, and not with a child who mouths things."
+  },
+  "what-comes-next": {
+   "title": "What comes next?",
+   "about": "Your child hears a short run of numbers and picks the one that comes next."
+  },
+  "small-sums-any-way": {
+   "title": "Small sums",
+   "about": "Your child picks the total of two small numbers, up to 12."
+  }
+ }
+}

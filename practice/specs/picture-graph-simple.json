@@ -1,0 +1,412 @@
+{
+ "topic": "picture-graph-simple",
+ "understand": {
+  "one": "one picture stands for one thing, one answer or one day",
+  "line": "same start line, same size, same spacing: then longer means more",
+  "read": "the graph answers how many, which has most, how many more",
+  "not": "it tells only what was asked and put on it"
+ },
+ "can": {
+  "build": {
+   "claim": "produce",
+   "does": "lines up real things so that the two groups can be compared"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks a question and gives each answer one picture"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "sees why a longer row may not have more, and mends the graph"
+  },
+  "more": {
+   "claim": "recognize",
+   "does": "tells how many more by matching picture to picture"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells what a graph can and cannot answer"
+  }
+ },
+ "errors": {
+  "says-the-bigger-number": {
+   "looks": "gives the number in the longer row",
+   "suggests": "may hear how many more as how many",
+   "next": "lay two rows of real things side by side; pair them; count only the ones with no partner"
+  },
+  "says-the-smaller-number": {
+   "looks": "gives the number in the shorter row",
+   "suggests": "may count the pairs instead of the ones left over",
+   "next": "pair the two rows with a finger; take the pairs away; count what is left"
+  },
+  "one-off-count": {
+   "looks": "gives one more or one less than the right number",
+   "suggests": "may understand the question but lose a picture while matching or counting",
+   "next": "touch each leftover picture once while counting"
+  }
+ },
+ "tasks": [
+  {
+   "id": "real-things-graph",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "spoons",
+      "m": 5,
+      "b": "rolled-up pairs of socks",
+      "n": 3,
+      "most": "the spoons"
+     },
+     {
+      "a": "large blocks",
+      "m": 4,
+      "b": "spoons",
+      "n": 6,
+      "most": "the spoons"
+     },
+     {
+      "a": "rolled-up pairs of socks",
+      "m": 2,
+      "b": "large blocks",
+      "n": 5,
+      "most": "the blocks"
+     }
+    ]
+   },
+   "materials": "{m} {a} | {n} {b} | a very big sheet of paper, or several taped together | crayon",
+   "setup": "adult draws two columns of six boxes, each about a hand high and a little wider than a spoon, both starting at the same bottom line | things in one mixed pile",
+   "ask": "say: {a} go in this column, {b} in that one. One in each box, start at the bottom | then: how many {a}? how many {b}? which are there most of? how can you tell without counting? | answer: {m} {a}, {n} {b}; most: {most}",
+   "watch": [
+    {
+     "see": "one in each box, from the bottom up, no box left out",
+     "means": "may see how a graph is built",
+     "next": "take one thing away: what changes?"
+    },
+    {
+     "see": "puts two in one box, or leaves a box empty",
+     "means": "may be filling the space",
+     "next": "ask: does each thing have its own box? any empty ones in between?"
+    },
+    {
+     "see": "mixes the two kinds in one column",
+     "means": "the piling up may be the game",
+     "next": "put a picture of the thing under each column"
+    },
+    {
+     "see": "counts well, does not see which is more from the height",
+     "means": "reading the picture is new",
+     "next": "lay a pencil across the top of each column"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks | crayon: not for a child who mouths things"
+  },
+  {
+   "id": "everybody-one-picture",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "q": [
+      "a sunny day or a snowy day",
+      "apples or bananas",
+      "a walk or a story"
+     ],
+     "who": [
+      "the people at home, and soft toys to make up five",
+      "two people by phone, and some soft toys",
+      "soft toys; your child speaks for each one"
+     ]
+    }
+   },
+   "materials": "small paper cards, all the same size | crayon | a sheet of paper with two columns and a start line | paper tape or glue stick",
+   "setup": "ask at least five: {who} | the question: which do you like better, {q}?",
+   "ask": "child asks each one, draws a quick picture of the answer on one card, puts it in its column | halfway, one toy says: I like mine so much, I want two cards! | ask: what do you tell the toy? | at the end: how many were asked? how many cards are up? | right: as many cards as were asked",
+   "watch": [
+    {
+     "see": "gives everyone one card, tells the toy why",
+     "means": "may see that each card stands for one answer",
+     "next": "ask: what does the graph tell about us?"
+    },
+    {
+     "see": "gives the toy a second card",
+     "means": "kind | the graph then tells of someone who is not there",
+     "next": "count the cards, count who was asked: do they match?"
+    },
+    {
+     "see": "draws for a long time on one card",
+     "means": "the drawing matters more just now",
+     "next": "a dot or one line will do; the drawing can go on later"
+    },
+    {
+     "see": "wants own favorite to win",
+     "means": "very natural | a graph shows what people said",
+     "next": "ask: what did most of them say?"
+    }
+   ],
+   "safety": "paper pieces and crayon: not for a child who mouths things | adult does the cutting | keep scissors out of reach | glue: child-safe, not for eating"
+  },
+  {
+   "id": "longer-is-not-more",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "cats",
+      "m": 4,
+      "b": "dogs",
+      "n": 6,
+      "ans": "more dogs: 6 against 4"
+     },
+     {
+      "a": "cups",
+      "m": 3,
+      "b": "hats",
+      "n": 5,
+      "ans": "more hats: 5 against 3"
+     },
+     {
+      "a": "suns",
+      "m": 5,
+      "b": "clouds",
+      "n": 5,
+      "ans": "the same: 5 and 5"
+     },
+     {
+      "a": "apples",
+      "m": 6,
+      "b": "bananas",
+      "n": 7,
+      "ans": "more bananas: 7 against 6"
+     }
+    ]
+   },
+   "materials": "paper | crayon | a soft toy",
+   "setup": "adult draws two rows of simple pictures | top row, spread wide, so that it is the longer row: {m} {a} | bottom row, close together: {n} {b}",
+   "ask": "toy says: the {a} have the longer row, so there are more {a} | ask: what do you tell the toy? | then: how could we draw it, so that the rows show it truly? | answer: {ans}; each picture right below one of the other row, same size, same spacing",
+   "watch": [
+    {
+     "see": "counts or matches, then draws them in line",
+     "means": "may see what lining up is for",
+     "next": "ask: do the pictures have to be the same size too?"
+    },
+    {
+     "see": "agrees with the toy",
+     "means": "may go by how long the row looks",
+     "next": "draw a line from each picture to one in the other row"
+    },
+    {
+     "see": "counts right, does not know how to mend it",
+     "means": "the count is safe | the drawing idea is new",
+     "next": "adult draws a grid: one picture in each box"
+    },
+    {
+     "see": "says the toy is wrong, no reason",
+     "means": "may have learned that toys in games are wrong",
+     "next": "ask: how can the toy find out?"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "until-they-are-level",
+   "can": "more",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "pair": [
+      "suns and clouds",
+      "cats and dogs",
+      "hats and shoes"
+     ]
+    },
+    "rows": [
+     {
+      "m": 5,
+      "n": 3,
+      "d": 2,
+      "s": 8
+     },
+     {
+      "m": 6,
+      "n": 2,
+      "d": 4,
+      "s": 8
+     },
+     {
+      "m": 7,
+      "n": 4,
+      "d": 3,
+      "s": 11
+     },
+     {
+      "m": 4,
+      "n": 1,
+      "d": 3,
+      "s": 5
+     },
+     {
+      "m": 7,
+      "n": 5,
+      "d": 2,
+      "s": 12
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph about {pair}: two columns side by side, same start line, one picture right beside another | tall column {m}, short column {n}",
+   "ask": "ask: how many more pictures does the short column need, to be as tall as the other? | child says first, then draws them | then cover the new ones: so how many more were in the tall column? | answer: {d}",
+   "watch": [
+    {
+     "see": "looks only at the part that sticks out, says {d}",
+     "means": "may match the columns and count the rest",
+     "next": "ask it the other way: how many fewer are in the short one?"
+    },
+    {
+     "see": "says {m}",
+     "means": "may hear: how many are in the tall one",
+     "next": "draw a line across at the top of the short column; count above the line"
+    },
+    {
+     "see": "says {s}",
+     "means": "may have put both together",
+     "next": "say: they already match up to here; what is left?"
+    },
+    {
+     "see": "draws until they are level, then counts the new ones",
+     "means": "a good way to find out",
+     "next": "next time ask for a guess before drawing"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "ask-the-graph",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how many chose apples?",
+      "ans": "4: count the apple column"
+     },
+     {
+      "q": "who chose bananas?",
+      "ans": "the graph does not tell: there are no names on it"
+     },
+     {
+      "q": "how many were asked altogether?",
+      "ans": "6: count all the pictures, 4 and 2"
+     },
+     {
+      "q": "what will they choose tomorrow?",
+      "ans": "the graph does not tell: it is about one day"
+     },
+     {
+      "q": "did they get anything to drink?",
+      "ans": "the graph does not tell: nobody put that on it"
+     },
+     {
+      "q": "how many more chose apples than bananas?",
+      "ans": "2: count the apples that have no banana beside them"
+     }
+    ]
+   },
+   "materials": "paper | crayon",
+   "setup": "adult draws a graph, one picture for each person: 4 apples in one column, 2 bananas in the other, same start line | say: some people were asked which one they want for a snack today",
+   "ask": "say: I ask, you find the answer on the graph and show me where; if it is not there, say: the graph does not tell | ask: {q} | answer: {ans}",
+   "watch": [
+    {
+     "see": "shows where the answer is, or rightly says that the graph does not tell",
+     "means": "may see what a graph is for",
+     "next": "child asks the next question"
+    },
+    {
+     "see": "makes up an answer",
+     "means": "a good story | the graph may not say so",
+     "next": "ask: where can you see that?"
+    },
+    {
+     "see": "says every time that the graph does not tell",
+     "means": "the new sentence is fun",
+     "next": "ask: what can you see here? how many are in this column?"
+    },
+    {
+     "see": "tells what they like best",
+     "means": "the question may bring that to mind",
+     "next": "say: you like that one; what did these people say?"
+    }
+   ],
+   "safety": "crayon: not for a child who mouths things"
+  },
+  {
+   "id": "how-many-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "pictureGraph",
+   "params": {
+    "things": [
+     {
+      "thing": "apple",
+      "plural": "apples"
+     },
+     {
+      "thing": "star",
+      "plural": "stars"
+     },
+     {
+      "thing": "hat",
+      "plural": "hats"
+     },
+     {
+      "thing": "cup",
+      "plural": "cups"
+     },
+     {
+      "thing": "bear",
+      "plural": "bears"
+     },
+     {
+      "thing": "shoe",
+      "plural": "shoes"
+     }
+    ],
+    "max": 7
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "marks instead of pictures": "tally-charts",
+  "a picture that stands for more than one": "picture-graphs-3rd",
+  "the best or right favorite": "nobody can judge that"
+ }
+}

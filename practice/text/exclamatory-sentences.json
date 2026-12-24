@@ -1,0 +1,126 @@
+{
+ "title": "Exclamations",
+ "intro": "Your child is learning two things that share one name: sentences built with what or how, and statements said with strong feeling.",
+ "errors": {
+  "what-or-how-means-question": {
+   "means": "Your child may go by the first word only.",
+   "next": "Say both aloud and ask if the speaker wants an answer."
+  },
+  "misses-the-question": {
+   "means": "Your child may not have looked at the order of the words.",
+   "next": "Try to answer it. If there is an answer to give, it is a question."
+  },
+  "mark-makes-the-kind": {
+   "means": "Your child may go by the mark at the end.",
+   "next": "Cover the mark and ask what the sentence does."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "answer-or-wow": {
+   "title": "Answer or wow",
+   "about": "Your child tells a what or how exclamation from a question by the order of words."
+  },
+  "same-mark-three-kinds": {
+   "title": "Same mark, three kinds",
+   "about": "Your child tells an order, an exclamation and a statement apart."
+  },
+  "make-it-wow": {
+   "title": "Make it wow",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {line}",
+   "say": "Ask, \"Can you say it with What or How at the start, so it shows feeling?\" For you, two good answers are: {a} Then say, \"Now make it a question that begins with How.\" For you: {q} Ask, \"The words are nearly the same. What moved?\"",
+   "watch": [
+    {
+     "see": "Makes both and points to the word that moved.",
+     "means": "Your child may see that the order makes the difference.",
+     "next": "Have your child give you a statement to change."
+    },
+    {
+     "see": "Makes the question when asked for feeling.",
+     "means": "The two look very much alike.",
+     "next": "Say both aloud with the right voice and ask which one waits for an answer."
+    },
+    {
+     "see": "Says a short one, such as What soup! or How funny!",
+     "means": "People say it like that, and it is right in talk.",
+     "next": "Ask for the long form too."
+    },
+    {
+     "see": "Says such sentences sound old.",
+     "means": "That is fair. People use them less than So hot! or That is so hot!",
+     "next": "Ask how your child would say it to a friend, and where the long one would fit."
+    }
+   ]
+  },
+  "one-line-many-voices": {
+   "title": "One line, many voices",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the words with no mark at the end: {line}",
+   "say": "Ask, \"Say it {one}. Now say it {two}.\" Say what you heard. Then ask, \"Write it twice, with the end mark that fits each voice.\" Ask, \"What did the writer lose by using only a mark? How else can a writer show the feeling?\" One way is to tell what the face or the hands did.",
+   "watch": [
+    {
+     "see": "Changes the voice and picks marks to match.",
+     "means": "Your child may link the mark with the voice.",
+     "next": "Write one line of a story around it that shows the feeling."
+    },
+    {
+     "see": "Sounds the same both times.",
+     "means": "Your child may feel shy, or may not hear the difference yet.",
+     "next": "You do both and let your child guess."
+    },
+    {
+     "see": "Puts a mark with a question, such as ?!",
+     "means": "People write that in messages, but not in school reports.",
+     "next": "Ask what it is meant to show."
+    },
+    {
+     "see": "Uses three or more marks.",
+     "means": "Your child wants to be sure it is noticed.",
+     "next": "Ask, \"What would you use for something even bigger?\""
+    }
+   ],
+   "safety": "No shouting close to an ear."
+  },
+  "which-one-earns-it": {
+   "title": "Which one earns it",
+   "materials": "Paper and a pencil.",
+   "setup": "Copy this for your child: {text}",
+   "say": "Say, \"This is {kind}. The writer used the mark every time. You may keep one, or none.\" Ask, \"Which one stays? Why?\" Your child writes the rest with periods and reads it aloud. There is no single right answer. One view: {tip}.",
+   "watch": [
+    {
+     "see": "Chooses and gives a reason about the reader or the moment.",
+     "means": "Your child may be thinking as a writer.",
+     "next": "Look at an advertisement or a message and ask which marks earn their place."
+    },
+    {
+     "see": "Keeps them all.",
+     "means": "Your child may like the energy.",
+     "next": "Read it aloud exactly as marked, shouting each one, and ask how it feels. Not close to an ear."
+    },
+    {
+     "see": "Takes all out.",
+     "means": "That is a good choice for a report. A story or a message may lose something.",
+     "next": "Ask if there is a moment that is bigger than the rest."
+    },
+    {
+     "see": "Chooses a different one from yours.",
+     "means": "That is fine, with a reason.",
+     "next": "Ask how the text changes."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "endmark": "Read the words to yourself. The end mark is missing. Which one belongs there? Tap one. Then tap the check mark.",
+  "endmark.q": "The speaker wants an answer, so it is a question.",
+  "endmark.e": "No answer is wanted. After what or how, the subject comes before the verb.",
+  "kind": "All of these end with the same mark. What does this sentence do? Tap one. Then tap the check mark.",
+  "kind.cmd": "It tells somebody to do something. The mark only makes it stronger.",
+  "kind.what": "It starts with what or how and shows a feeling. It asks for no answer.",
+  "kind.st": "Without the mark it would be plain news. The mark adds the feeling."
+ }
+}

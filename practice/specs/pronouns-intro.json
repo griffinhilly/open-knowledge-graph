@@ -1,0 +1,561 @@
+{
+ "topic": "pronouns-intro",
+ "understand": {
+  "what": "a pronoun stands in for a person, a thing or a whole group of words: the big red bus, it",
+  "clear": "the reader must be able to tell whom or what it stands for; if two fit, name the one you mean",
+  "they": "they can be many, or one person: somebody left their umbrella; Alex uses they",
+  "people": "people choose the pronouns for themselves; if you do not know, use the name or they, or ask kindly",
+  "front": "mostly the name comes first; sometimes the pronoun does: when she woke up, Noor was hungry",
+  "nothing": "I and you need no name before them; it in it is raining stands for nothing"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "finds what a pronoun stands for, or sees that it is not clear"
+  },
+  "swap": {
+   "claim": "recognize",
+   "does": "finds the pronoun that can replace a group of words"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends a text with too few or too many pronouns"
+  },
+  "people": {
+   "claim": "transfer",
+   "does": "writes kindly and clearly about a person met for the first time"
+  },
+  "track": {
+   "claim": "explain",
+   "does": "follows each pronoun back to what it stands for"
+  }
+ },
+ "errors": {
+  "takes-the-nearest-noun": {
+   "looks": "takes the noun that stands closest",
+   "suggests": "often works, not here",
+   "next": "put that noun in place of the pronoun and read it again"
+  },
+  "takes-the-first-noun": {
+   "looks": "takes the first noun of the sentence",
+   "suggests": "often works, not here",
+   "next": "put that noun in place of the pronoun and read it again"
+  },
+  "they-must-be-many": {
+   "looks": "says that they means two or more people",
+   "suggests": "they has done both jobs for hundreds of years",
+   "next": "say: somebody left their hat; how many people?"
+  },
+  "sure-where-it-is-open": {
+   "looks": "picks one where both fit",
+   "suggests": "may read past the doubt",
+   "next": "put in the other one: does it fit too?"
+  },
+  "doubts-where-it-is-clear": {
+   "looks": "says you cannot tell, though only one fits",
+   "suggests": "a careful thought; here the rest of the sentence decides",
+   "next": "put each one in and read it: which makes sense?"
+  },
+  "leaves-one-out": {
+   "looks": "takes only one of the two",
+   "suggests": "may think of the name only",
+   "next": "ask: who does I mean?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close",
+   "suggests": "may see part of the clue only",
+   "next": "put the two side by side and say how they differ"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit",
+   "suggests": "may not know the word yet, or may be guessing",
+   "next": "talk about the right one and use it in a sentence"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-or-what",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "cat",
+      "show": "The cat knocked over the lamp. It licked its paw and ran.",
+      "a": "the cat",
+      "no": {
+       "the lamp": "takes-the-nearest-noun",
+       "you cannot tell": "doubts-where-it-is-clear"
+      }
+     },
+     {
+      "id": "umbrella",
+      "show": "Someone left their umbrella on the bus.",
+      "a": "one person",
+      "no": {
+       "two or more people": "they-must-be-many",
+       "the people on the bus": "they-must-be-many"
+      }
+     },
+     {
+      "id": "alex",
+      "show": "Alex uses the pronoun they. Alex ate lunch, and then they took a nap.",
+      "a": "Alex",
+      "no": {
+       "Alex and some friends": "they-must-be-many",
+       "you cannot tell": "doubts-where-it-is-clear"
+      }
+     },
+     {
+      "id": "boxes",
+      "show": "We could not put the boxes on the shelf, because they were too big.",
+      "a": "the boxes",
+      "no": {
+       "the shelf": "takes-the-nearest-noun",
+       "you cannot tell": "doubts-where-it-is-clear"
+      }
+     },
+     {
+      "id": "shelf",
+      "show": "We could not put the boxes on the shelf, because it was too small.",
+      "a": "the shelf",
+      "no": {
+       "the boxes": "takes-the-first-noun",
+       "you cannot tell": "doubts-where-it-is-clear"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "The cup hit the plate, and it broke.",
+      "a": "you cannot tell",
+      "no": {
+       "the cup": "sure-where-it-is-open",
+       "the plate": "sure-where-it-is-open"
+      }
+     },
+     {
+      "id": "won",
+      "show": "Ben told Omar that he had won.",
+      "a": "you cannot tell",
+      "no": {
+       "Ben": "sure-where-it-is-open",
+       "Omar": "sure-where-it-is-open"
+      }
+     },
+     {
+      "id": "keybag",
+      "show": "Lena put the ring in the bag, and then she lost it.",
+      "a": "you cannot tell",
+      "no": {
+       "the ring": "sure-where-it-is-open",
+       "the bag": "sure-where-it-is-open"
+      }
+     },
+     {
+      "id": "rosa",
+      "show": "Aunt Rosa called the twins, and they told her the news.",
+      "a": "Aunt Rosa",
+      "no": {
+       "the twins": "takes-the-nearest-noun",
+       "you cannot tell": "doubts-where-it-is-clear"
+      }
+     },
+     {
+      "id": "bread",
+      "show": "Priya and I baked bread. We burned it.",
+      "a": "Priya and the speaker",
+      "no": {
+       "Priya alone": "leaves-one-out",
+       "the speaker alone": "leaves-one-out"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "The puppy chased the ball until it went flat.",
+      "a": "the ball",
+      "no": {
+       "the puppy": "takes-the-first-noun",
+       "you cannot tell": "doubts-where-it-is-clear"
+      }
+     },
+     {
+      "id": "puppy",
+      "show": "The puppy chased the ball until it was out of breath.",
+      "a": "the puppy",
+      "no": {
+       "the ball": "takes-the-nearest-noun",
+       "you cannot tell": "doubts-where-it-is-clear"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-small-word-for-a-group",
+   "can": "swap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "swap",
+    "pairs": [
+     {
+      "q": "THE BIG RED BUS is late.",
+      "a": "it",
+      "near": [
+       "they",
+       "them"
+      ]
+     },
+     {
+      "q": "I lost MY LEFT SHOE.",
+      "a": "it",
+      "near": [
+       "them",
+       "they"
+      ]
+     },
+     {
+      "q": "We painted THE OLD DOOR.",
+      "a": "it",
+      "near": [
+       "them",
+       "us"
+      ]
+     },
+     {
+      "q": "THE SOUP IN THAT POT smells good.",
+      "a": "it",
+      "near": [
+       "they",
+       "them"
+      ]
+     },
+     {
+      "q": "THE KEYS are on the table.",
+      "a": "they",
+      "near": [
+       "them",
+       "it"
+      ]
+     },
+     {
+      "q": "MY COUSINS live in Lagos.",
+      "a": "they",
+      "near": [
+       "them",
+       "we"
+      ]
+     },
+     {
+      "q": "LEILA AND OMAR cook well.",
+      "a": "they",
+      "near": [
+       "them",
+       "we"
+      ]
+     },
+     {
+      "q": "Alex uses they and them. ALEX sang well.",
+      "a": "they",
+      "near": [
+       "them",
+       "it"
+      ]
+     },
+     {
+      "q": "PRIYA AND I sang a song.",
+      "a": "we",
+      "near": [
+       "us",
+       "they"
+      ]
+     },
+     {
+      "q": "MY SISTER AND I share a room.",
+      "a": "we",
+      "near": [
+       "us",
+       "they"
+      ]
+     },
+     {
+      "q": "YOU AND YOUR BROTHER can come in.",
+      "a": "you",
+      "near": [
+       "they",
+       "we"
+      ]
+     },
+     {
+      "q": "YOU AND SAM did well.",
+      "a": "you",
+      "near": [
+       "they",
+       "we"
+      ]
+     },
+     {
+      "q": "I saw THE WILD GEESE fly over.",
+      "a": "them",
+      "near": [
+       "they",
+       "it"
+      ]
+     },
+     {
+      "q": "Give this to MY PARENTS.",
+      "a": "them",
+      "near": [
+       "they",
+       "us"
+      ]
+     },
+     {
+      "q": "We met LEILA AND OMAR at the lake.",
+      "a": "them",
+      "near": [
+       "they",
+       "us"
+      ]
+     },
+     {
+      "q": "Grandpa took MY SISTER AND ME along.",
+      "a": "us",
+      "near": [
+       "we",
+       "them"
+      ]
+     },
+     {
+      "q": "The dog followed PRIYA AND ME.",
+      "a": "us",
+      "near": [
+       "we",
+       "them"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "too-many-names",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Kwame took Kwame's kite to the hill. Kwame's kite flew up, and Kwame ran after the kite.",
+      "ex": "if Kwame uses he: Kwame took his kite to the hill. It flew up, and he ran after it"
+     },
+     {
+      "line": "They gave it to them, and then they lost it.",
+      "ex": "The twins gave the map to their cousins, and then the cousins lost it"
+     },
+     {
+      "line": "Ines and Ines's brother found a frog. The frog looked at Ines and Ines's brother, and the frog jumped.",
+      "ex": "if Ines uses she: Ines and her brother found a frog. It looked at them and jumped"
+     },
+     {
+      "line": "She told her that her dog was in her yard.",
+      "ex": "Mei told Ada: your dog is in my yard"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write or read aloud: {line}",
+   "ask": "ask: what is wrong with it? | child mends it: easy to read, and nobody has to wonder who is meant | one way: {ex} | read both aloud: which would you rather hear?",
+   "watch": [
+    {
+     "see": "mends it, and it stays clear",
+     "means": "may keep the reader in mind",
+     "next": "ask: where did you keep the name, and why?"
+    },
+    {
+     "see": "changes every name into a pronoun",
+     "means": "one sort of trouble became the other",
+     "next": "read it to somebody who does not know the story: who did what?"
+    },
+    {
+     "see": "leaves some names in",
+     "means": "names are fine; a few make it clear",
+     "next": "ask: which could go?"
+    },
+    {
+     "see": "asks who the people are",
+     "means": "just the right question for the text full of pronouns",
+     "next": "say: make somebody up"
+    },
+    {
+     "see": "uses another pronoun than the example, such as they for Kwame",
+     "means": "right too: the text does not say which one Kwame uses",
+     "next": "ask: is it still clear who is meant?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "someone-you-do-not-know",
+   "can": "people",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a stranger found your lost hat and left it at the school door with a note",
+      "ex": "Someone found my hat. They left it at the door. I want to thank them"
+     },
+     {
+      "scene": "a new pen pal called Robin will write to you next week",
+      "ex": "Robin will write next week. I hope they like frogs. I will ask Robin which pronoun to use"
+     },
+     {
+      "scene": "Noa, a player on another team, says: I use they",
+      "ex": "Noa scored twice. They are fast. I waved at them"
+     },
+     {
+      "scene": "a doctor nobody has met yet will visit your class",
+      "ex": "The doctor comes on Monday. They will show us how the heart works. We have questions for them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: {scene}",
+   "ask": "child writes two or three sentences about that person | for example: {ex} | ask: how did you choose the small words for the person? what could you do if you were not sure? | three good ways: use the name; use they; ask kindly which pronoun the person uses",
+   "watch": [
+    {
+     "see": "uses they or the name",
+     "means": "may know that one person can be they",
+     "next": "ask: what if you learn later which pronoun they use?"
+    },
+    {
+     "see": "uses he or she straight away",
+     "means": "a guess from a name, a job or a picture; guesses can be wrong",
+     "next": "ask: how do you know? what could you write until you know?"
+    },
+    {
+     "see": "says they is only for many",
+     "means": "was taught so, as many were; dictionaries and style guides list both",
+     "next": "say: somebody forgot their hat"
+    },
+    {
+     "see": "says it is odd to say they for a person",
+     "means": "new habits take practice",
+     "next": "practice with the made-up person; the person decides, and we go along"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "follow-it-back",
+   "can": "track",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "When she woke up, Noor heard a knock. She opened the door.",
+      "ans": "both she: Noor; the first one comes before her name"
+     },
+     {
+      "line": "It is raining. The hens ran to the shed, but it leaked, and they got wet.",
+      "ans": "the first it stands for nothing; the second it: the shed; they: the hens"
+     },
+     {
+      "line": "I have a boat. My brother painted it, and we named it Duck.",
+      "ans": "I: the one who speaks; my: of the one who speaks; it, both times: the boat; we: the speaker and the brother"
+     }
+    ]
+   },
+   "materials": "paper and pencils in two colors",
+   "setup": "write: {line}",
+   "ask": "child puts a ring around each pronoun and draws an arrow to what it stands for | answer: {ans} | then do the same with five lines of a story book | ask: was there one with nowhere to go?",
+   "watch": [
+    {
+     "see": "finds one that comes before its name, or stands for nothing",
+     "means": "may look at the meaning, not only backward",
+     "next": "find another in a book"
+    },
+    {
+     "see": "draws every arrow to the nearest noun",
+     "means": "works often",
+     "next": "put the noun in and read it aloud"
+    },
+    {
+     "see": "passes over my, his or their",
+     "means": "books differ on what to call them; they stand for somebody too",
+     "next": "ask: whose?"
+    },
+    {
+     "see": "says I has no name",
+     "means": "right: I is the one who speaks",
+     "next": "ask: how can we find out who that is?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "he and she in the choosing game": "a name does not tell a person's pronoun",
+  "pronoun and case": "pronoun-case covers I and me; only a few pairs here",
+  "this and that": "determiners-and-articles has them"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Singular_they",
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/personal-pronouns",
+  "https://en.wikipedia.org/wiki/Noun_phrase",
+  "https://en.wikipedia.org/wiki/Subject_(grammar)"
+ ],
+ "lines": {
+  "who.cat": "what ran?",
+  "who.cat.why": "a lamp has no paw",
+  "who.umbrella": "who are they?",
+  "who.umbrella.why": "someone is one person; their is right when you do not know who it is",
+  "who.alex": "who took a nap?",
+  "who.alex.why": "they is the pronoun Alex chose, so it stands for one person here",
+  "who.boxes": "what was too big?",
+  "who.boxes.why": "they were goes with the boxes; one shelf would be it was",
+  "who.shelf": "what was too small?",
+  "who.shelf.why": "it was goes with one thing: the shelf; boxes would be they were",
+  "who.cup": "what broke?",
+  "who.cup.why": "both can break; a clear sentence names it: and the plate broke",
+  "who.won": "who won?",
+  "who.won.why": "Ben may bring good news about himself or about Omar",
+  "who.keybag": "what did Lena lose?",
+  "who.keybag.why": "it fits the ring and the bag; a clear sentence names one",
+  "who.rosa": "who heard the news?",
+  "who.rosa.why": "they stands for the twins, who told; her stands for Aunt Rosa",
+  "who.bread": "who burned the bread?",
+  "who.bread.why": "we stands for the one who speaks and somebody else",
+  "who.ball": "what went flat?",
+  "who.ball.why": "a ball goes flat when the air leaves it",
+  "who.puppy": "who or what was out of breath?",
+  "who.puppy.why": "only the puppy breathes",
+  "swap": "which small word can stand in for the words in capitals, in school writing?",
+  "swap.why": "put the small word in and read the sentence: it must mean the same ones and fit its place"
+ }
+}

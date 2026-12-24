@@ -1,0 +1,123 @@
+{
+ "title": "Movement and rhythm",
+ "intro": "Your child is learning that rhythm is something coming back again and again, with the gaps as part of it, like silence in music. It is regular (the same thing at even gaps), alternating (two or more things take turns) or irregular (the gaps or the things change). Movement in art means the way your eye goes through a picture, even though nothing moves. An artist can invite the eye but not steer it.",
+ "errors": {
+  "overlooks-the-gaps": {
+   "means": "The shapes catch the eye first, so your child may be looking past the gaps.",
+   "next": "Clap it, with each dot as a silence. Ask, \"Are the silences equally long?\""
+  },
+  "overlooks-the-turns": {
+   "means": "Your child may not have checked whether the shapes take turns or are all the same.",
+   "next": "Say the names of the shapes aloud from left to right."
+  }
+ },
+ "tasks": {
+  "read-the-rhythm": {
+   "title": "Read the rhythm",
+   "about": "This checks whether your child can tell regular, alternating and irregular rhythm apart."
+  },
+  "play-the-row": {
+   "title": "Play the row",
+   "materials": "The things for the row ({things}), and a table or a clear floor.",
+   "setup": "You lay the beginning: {start}.",
+   "say": "\"Go on with the row in the same way, until the things are used up. This is music for clapping. Each thing is a clap, each gap is a silence, and different things get different sounds.\" Your child claps it from left to right. Then swap: you clap something slowly and your child lays it. Ask, \"Which kind of rhythm is this?\" Here it is {kind}. Then change one gap and ask, \"How does it sound now?\"",
+   "watch": [
+    {
+     "see": "Keeps silent over the gaps, as long as they are wide.",
+     "means": "Your child sees that empty places count.",
+     "next": "Ask your child to lay a row that is hard to clap."
+    },
+    {
+     "see": "Claps everything evenly.",
+     "means": "Your child may be counting things, not gaps.",
+     "next": "Point along slowly with a finger, also over the empty places."
+    },
+    {
+     "see": "Counts silently in the gaps.",
+     "means": "That is a fine way to do it.",
+     "next": "Write it down with dots so that somebody else can play it."
+    },
+    {
+     "see": "Is shy about clapping.",
+     "means": "Sounds are not needed.",
+     "next": "Tap it with one finger, or nod."
+    }
+   ],
+   "safety": "No socks on a slippery floor. Pick everything up after, so nobody trips.",
+   "values": {
+    "one, gap, one, gap, one, gap: all gaps as wide as a hand": "one, gap, one, gap, one, gap, with all gaps as wide as a hand",
+    "two close together, a wide gap, one, a wide gap, two close together": "two close together, a wide gap, one, a wide gap, two close together",
+    "irregular, or a pattern of its own if it comes back the same way": "irregular, or a pattern of its own if it comes back the same way"
+   }
+  },
+  "a-way-through-still-things": {
+   "title": "A way through the picture",
+   "materials": "Plain paper or old newspaper, torn or cut into about ten pieces, one sheet as a background, and a tiny drawn house or star as the goal.",
+   "setup": "Put the goal near one edge. Nothing in the picture moves: no runners, cars or arrows.",
+   "say": "\"Lay the pieces so that an eye wanders to the goal, with {tool}.\" Then call somebody who has not seen it and ask, \"What did you look at, and in which order? Show me with a finger.\" Ask your child, \"Was that your way?\" Change one thing and ask somebody else. For you: even with famous pictures, people look at the same places in different orders, so a different way is no failure.",
+   "watch": [
+    {
+     "see": "Changes one thing and tests again.",
+     "means": "Your child is working like a designer.",
+     "next": "Ask, \"Which change did the most?\""
+    },
+    {
+     "see": "Draws an arrow or a runner.",
+     "means": "Your child takes movement to mean something that moves.",
+     "next": "Ask, \"Could it work with ten stones?\""
+    },
+    {
+     "see": "Tells the viewer where to look.",
+     "means": "Your child wants it to work.",
+     "next": "Say, \"A picture on a wall cannot speak.\" Let it try alone."
+    },
+    {
+     "see": "Watches the viewer go straight to the goal.",
+     "means": "A strong goal pulls at once.",
+     "next": "Make the goal smaller or paler."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "trees-with-a-beat": {
+   "title": "Trees with a beat",
+   "materials": "A picture of Hunters in the Snow by Pieter Bruegel the Elder, 1565 (Kunsthistorisches Museum, Vienna), which a grown-up opens, or a library book.",
+   "setup": "Look at it in silence for half a minute.",
+   "say": "Ask, \"Where did your eye go first, and then? Show me with a finger.\" Tell your own way too, since it may be another one. Then ask, \"{q}\" One answer: {a}. Then clap the trees from left to right, with longer silences for big gaps.",
+   "watch": [
+    {
+     "see": "Points to something in the picture as a reason.",
+     "means": "Your child is looking for how it is made.",
+     "next": "Ask, \"Cover the trees with a hand. What does your eye do now?\""
+    },
+    {
+     "see": "Tells the story of the hunters.",
+     "means": "That is what a picture is for.",
+     "next": "Ask, \"What makes it look as if they go down the hill?\""
+    },
+    {
+     "see": "Has another way than you.",
+     "means": "People do.",
+     "next": "Ask, \"Which places did we both look at?\""
+    },
+    {
+     "see": "Sees something you did not see.",
+     "means": "There is a lot in it.",
+     "next": "Look for that one together."
+    }
+   ],
+   "values": {
+    "which things come back again and again?": "Which things come back again and again?",
+    "which way do the big trees lead you?": "Which way do the big trees lead you?",
+    "are the gaps between the four big trees in front all alike?": "Are the gaps between the four big trees in front all alike?",
+    "no, the last two on the right stand closest together; so it is an irregular rhythm": "no, the last two on the right stand closest together, so it is an irregular rhythm"
+   }
+  }
+ },
+ "lines": {
+  "which-rhythm": "Each small dot is an empty place. Which rhythm is it? Tap one. Then tap the check mark.",
+  "which-rhythm.reg": "It is the same thing every time, and all gaps are equal.",
+  "which-rhythm.alt": "Two or more things take turns, always in the same order, with equal gaps.",
+  "which-rhythm.irr": "The gaps are not equal."
+ }
+}

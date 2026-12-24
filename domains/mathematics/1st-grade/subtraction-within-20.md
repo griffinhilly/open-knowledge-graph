@@ -28,16 +28,28 @@ status: validated
 Subtracting with minuends to 20 uses strategies including counting back, counting up, and relating to known addition facts. Understanding that subtraction 'undoes' addition is crucial.
 
 ## How It's Best Learned
-Use ten frames, number lines, and physical objects. Model both 'take away' and 'how many more' contexts. Connect explicitly to addition facts.
+Tell a story with blocks: "13 toys are at a party and 4 leave. How many are still there?" Your child finds out in any way, then tells how.
+
+Then ask how many more. Lay out 13 blocks and 8 papers. Every block wants a paper, so how many blocks get none? Lay them out and see. Taking 8 from 13 also gives how many get none: 5. Try both ways.
+
+Next, undo a sum: 8 and 5 is 13, take away 5 and 8 is back. Let your child make up a story for 12 and 8. Later, try one way at a time: back a few steps, up from the smaller number, stop at ten, or use a plus sum.
+
+Taking away and counting the rest is right too. Use no clock: a child who takes long may be working it out.
+
+If your child is stuck, use smaller numbers or act it out. If the answer is one too high, your child may be counting the starting number as the first one gone. Take one block and ask, "How many now?" If "how many more" is heard as "how many", ask, "How many get no paper?"
+
+Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks.
 
 ## Common Misconceptions
-- Counting back incorrectly (counting the starting number).
-- Not recognizing the relationship between subtraction and addition (8-3 and 3+5).
+- Counts the starting number as the first step back: for 13 take away 3 says 13, 12, 11. Show that the first one gone leaves 12.
+- Adds when they should take away. Act it out: some leave. Ask, "Can there be more than before?"
+- Says the bigger number when asked how many more. Match the two rows and look only at the ones without a partner.
+- Counts up from 8 to 13 and says 13. Count the steps together: the answer is 5.
 
 ## Questions
 
 ```yaml
-- question: "A student solves 13 − 8 by counting: '13, 12, 11, 10, 9, 8' and writes the answer as 6. What went wrong?"
+- question: "A student solves 13 − 8 by counting down from 13 to 8. The student says 13, 12, 11, 10, 9, 8, counts six numbers, and writes 6. What went wrong?"
   type: multiple-choice
   options:
     - "The student used the wrong strategy — they should have drawn a ten frame"
@@ -45,7 +57,7 @@ Use ten frames, number lines, and physical objects. Model both 'take away' and '
     - "The student subtracted in the wrong direction — you should always count forward"
     - "The student stopped too early; they should have counted back 9 steps"
   answer: 1
-  explanation: "The classic counting-back error is including the starting number in the count. Counting back 8 from 13 means: 12 (one), 11 (two), 10 (three), 9 (four), 8 (five), 7 (six), 6 (seven), 5 (eight). The answer is 5. Starting the count at '13' means you've only actually subtracted 5, not 6."
+  explanation: "The classic counting-back error is including the starting number in the count. Counting from 13 down to 8 goes: 12 (one), 11 (two), 10 (three), 9 (four), 8 (five). That is five steps, so 13 − 8 = 5. The number 13 is the place to start, not a step. The student said six numbers but took only five steps."
 
 - question: "Which of the following correctly shows that subtraction and addition are inverse operations?"
   type: multiple-choice
@@ -65,7 +77,7 @@ Use ten frames, number lines, and physical objects. Model both 'take away' and '
 - question: "Counting back is typically the most reliable strategy for subtraction within 20."
   type: true-false
   answer: false
-  explanation: "Counting back is error-prone (it's easy to miscount the starting number) and slow when the numbers are far apart. The think-addition strategy, make-ten strategy, and count-up strategy are all often faster and more accurate. For example, 17 − 9 is much easier solved by 'what plus 9 makes 17?' (answer: 8) or by counting up from 9 to 17 (8 steps), rather than counting back 9 steps from 17."
+  explanation: "Counting back is error-prone (it's easy to miscount the starting number) and slow when many have to go. The think-addition strategy, make-ten strategy, and count-up strategy are all often faster and more accurate. For example, to solve 13 − 11, counting up from 11 to 13 takes 2 steps, while counting back takes 11. For 17 − 9, knowing 9 + 8 = 17 helps. Counting back is handy when only 1, 2 or 3 go."
 
 - question: "Why can subtraction mean both 'take away' and 'how far between two numbers'? Give an example of each interpretation for 13 − 8."
   type: short-answer
@@ -77,9 +89,9 @@ Use ten frames, number lines, and physical objects. Model both 'take away' and '
 
 You already know how to subtract within 10 — taking away small numbers from numbers up to 10. Subtracting within 20 extends that skill, but the key leap isn't just using bigger numbers: it's discovering smarter strategies that make the work much easier.
 
-The most powerful strategy is called **think-addition** (or "think of the missing addend"). Instead of counting backward from 13 to find 13 − 8, you ask yourself: "8 plus *what* makes 13?" If you know that 8 + 5 = 13, then 13 − 8 = 5. Subtraction and addition are two sides of the same coin — this is what the Core Idea means when it says subtraction "undoes" addition. Every subtraction fact is secretly an addition fact waiting to be used.
+One very useful strategy is called **think-addition**, or: think of the missing addend. Instead of counting backward from 13 to find 13 − 8, you ask yourself: "8 plus *what* makes 13?" If you know that 8 + 5 = 13, then 13 − 8 = 5. Subtraction and addition are two sides of the same coin — this is what the Core Idea means when it says subtraction "undoes" addition. Every subtraction fact is secretly an addition fact waiting to be used.
 
-A **ten frame** makes this visual. Think of 13 as a full row of 10 plus 3 more. To subtract 5, you first take the 3 from the bottom row, and then take 2 more from the ten — leaving 8. This "make ten" thinking breaks bigger subtractions into two smaller ones you already know. For 15 − 6: take 5 to get to 10, then take 1 more, leaving 9. You're using the structure of 10 as a stepping stone.
+A **ten frame** makes this visual. A ten frame is two rows of five boxes, so 13 is one full frame and 3 more beside it. To subtract 5, first take the 3, then 2 more from the full frame. That leaves 8. This "make ten" thinking breaks bigger subtractions into two smaller ones you already know. For 15 − 6: take 5 to get to 10, then take 1 more, leaving 9. You're using the structure of 10 as a stepping stone.
 
 **Counting up** is another efficient approach. Instead of counting backward from 17 to find 17 − 9, you start at 9 and count up: "10, 11, 12, 13, 14, 15, 16, 17" — that's 8 steps. You arrive at the answer 8 by adding forward rather than subtracting backward. This is especially useful when the two numbers are close together (like 15 − 12), where counting up takes very few steps.
 

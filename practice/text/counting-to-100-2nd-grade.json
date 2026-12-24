@@ -1,0 +1,142 @@
+{
+ "title": "Counting to 100 and past it",
+ "intro": "Your child is learning how the count is built: from twenty on, one to nine come round again after every tens word. The hard places are where a new ten or hundred starts.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child may have lost the way the row runs.",
+   "next": "Ask, \"Do the numbers get larger or smaller?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"That is the rule. Now use it once.\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up rows and steps, or up and down.",
+   "next": "Draw the top two rows of the chart. Point and ask, \"What changes when you go down?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Find the number in a chart first."
+  }
+ },
+ "tasks": {
+  "which-number-is-missing": {
+   "title": "Which number is missing?",
+   "about": "This checks whether your child can go on by ones, forward and back, above all where a new ten or a new hundred starts."
+  },
+  "around-a-number-in-the-chart": {
+   "title": "Neighbors in the chart",
+   "about": "This checks whether your child can find the neighbors of a number in a number chart."
+  },
+  "the-count-that-slipped": {
+   "title": "The count that slipped",
+   "materials": "Paper and pencil.",
+   "setup": "Write the numbers as you say them: {s}.",
+   "say": "Say, \"Someone counted by ones, and this came out. Is each step just one? Where does it go wrong? What should come there?\" Then ask your child to go on with four more. Answer: {w}.",
+   "watch": [
+    {
+     "see": "Finds the place and says {r}.",
+     "means": "Your child may know how the count crosses a ten.",
+     "next": "Ask, \"Where in the count to 100 does this happen again?\""
+    },
+    {
+     "see": "Feels that it is wrong but cannot say what comes.",
+     "means": "Your child may lack the word for the next ten or hundred.",
+     "next": "Count toward that place together, slowly, the same way as the row runs, forward or back."
+    },
+    {
+     "see": "Finds nothing wrong.",
+     "means": "Your child may be going by the sound.",
+     "next": "Write the numbers in a row and ask, \"How far is it from each one to the next?\""
+    },
+    {
+     "see": "Mends it, then goes the other way.",
+     "means": "Your child may have lost the direction.",
+     "next": "Ask, \"Were the numbers getting larger or smaller?\""
+    }
+   ],
+   "values": {
+    "after 90 comes 91; it went on by tens": "after 90 comes 91, but the count went on by tens",
+    "after 100 comes 101; it jumped a whole hundred": "after 100 comes 101, but the count jumped a whole hundred",
+    "after 109 comes 110; a new ten starts, not a new hundred": "after 109 comes 110. A new ten starts, not a new hundred",
+    "after 71, going back, comes 70; it was left out": "after 71, going back, comes 70. It was left out",
+    "after 100, going back, comes 99; it went back a whole ten": "after 100, going back, comes 99, but the count went back a whole ten",
+    "after 60, going back, comes 59; it began again with the sixties": "after 60, going back, comes 59, but the count began again with the sixties"
+   }
+  },
+  "how-few-words-are-enough": {
+   "title": "How few words?",
+   "materials": "Paper and pencil.",
+   "setup": "Make two lists: words that are new, and words made from old ones.",
+   "say": "Say, \"We count to one hundred and write a number word only when it brings a new word. {start}\" Go through them. At twenty-one ask, \"Is this a new word?\" At the end ask, \"Where did new words stop coming so fast? Why?\" It takes 28 words: 19 for one to nineteen, 8 for twenty to ninety, and hundred.",
+   "watch": [
+    {
+     "see": "Sees that from twenty on only the tens words are new.",
+     "means": "Your child may see how the count is built.",
+     "next": "Ask, \"How many more words to count to 999?\" The answer is none."
+    },
+    {
+     "see": "Gets 27 or 29.",
+     "means": "That is close. 27 means one word was left out, often hundred. 29 means one was written twice, or zero was counted.",
+     "next": "Ask, \"Which word did you leave out, or write twice?\""
+    },
+    {
+     "see": "Gets 21 or 22, because thirteen to nineteen sound like parts put together.",
+     "means": "That is a good reason. One to twelve, the eight tens words and hundred are 21, and -teen may count as one more.",
+     "next": "Ask, \"Which two parts do you hear in sixteen?\""
+    },
+    {
+     "see": "Writes twenty-one as a new word.",
+     "means": "That is fair, since it is one written word. Here it is made from two old ones.",
+     "next": "Ask, \"Which two words do you hear in it?\""
+    },
+    {
+     "see": "Asks why eleven and twelve are so odd.",
+     "means": "That is a good question. They are old words that once meant one left and two left, after ten.",
+     "next": "Say thirteen slowly and ask, \"Which two parts do you hear?\""
+    }
+   ],
+   "values": {
+    "guess first: 100 words, 50, or fewer?": "Guess first: 100 words, 50, or fewer?",
+    "guess first: how many words would you have to teach someone who speaks no English?": "Guess first: how many words would you have to teach someone who speaks no English?"
+   }
+  },
+  "how-many-pages-is-that": {
+   "title": "How many pages?",
+   "materials": "A book with at least 110 numbered pages, paper and pencil.",
+   "setup": "Open the book at page {a}.",
+   "say": "Say, \"You read from page {a} to page {b}, both of them too. How many pages do you read? Guess first. How can you be sure? Turn the pages and count, if you like. Both sides of each sheet count.\" The answer is {n}. Then try a small one, from page {a} to page {s}. That is 3 pages.",
+   "watch": [
+    {
+     "see": "Counts the pages and says {n}.",
+     "means": "Your child may be keeping the count apart from the page numbers.",
+     "next": "Ask, \"How could you find it without turning the pages?\""
+    },
+    {
+     "see": "Says {d}.",
+     "means": "Your child may be taking one number from the other and leaving out the first page.",
+     "next": "Try page {a} to {s} and count them on your fingers."
+    },
+    {
+     "see": "Says {b}.",
+     "means": "Your child may be giving the last number seen.",
+     "next": "Ask, \"Did you read the pages before {a} too?\""
+    },
+    {
+     "see": "Loses the count where a new ten starts.",
+     "means": "That is a common place to stumble.",
+     "next": "Say the last three numbers together and go on."
+    },
+    {
+     "see": "Says about half of {n}.",
+     "means": "Your child may be counting sheets, not pages.",
+     "next": "Look at one sheet. Ask, \"Which number is on the front? Which on the back?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "chart": "A number chart has ten numbers in each row. The top row is 1 to 10. Which number is it? Tap one. Then tap the check mark.",
+  "chart.why": "One row down is 10 more, one row up is 10 less. One step right is 1 more, left is 1 less."
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "topic": "sharing-stories-with-others",
+ "understand": {
+  "two-way": "sharing has a teller and a listener; each one has a part",
+  "listener": "the listener may not know what the teller knows, and may need to see or to ask",
+  "enough": "a part of a story is enough",
+  "choice": "both can say not now"
+ },
+ "can": {
+  "show": {
+   "claim": "produce",
+   "does": "holds a book so that the other person can see it"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "takes a part in telling a story to somebody"
+  },
+  "help": {
+   "claim": "transfer",
+   "does": "answers a listener who got lost, then goes on"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks somebody for a story and brings it back"
+  },
+  "pass": {
+   "claim": "produce",
+   "does": "makes something that tells the next reader about a book"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "can-you-see-it",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a grown-up in the family",
+      "a soft toy",
+      "a brother, sister or friend"
+     ],
+     "where": [
+      "across from your child",
+      "on the floor while your child sits on a low chair"
+     ]
+    }
+   },
+   "materials": "a picture book child knows | the listener: {who}",
+   "setup": "listener sits {where} | child has the book",
+   "ask": "ask child to show the pictures to the listener and tell a little about each | reading is not needed | after a page or two, if it helps: can they see it from there? | right: the picture faces the listener",
+   "watch": [
+    {
+     "see": "turns the book round to the listener, or moves closer",
+     "means": "may be thinking of what the other can see",
+     "next": "ask which page the listener should look at longest"
+    },
+    {
+     "see": "looks at the book alone, tells well",
+     "means": "the telling is there | may forget that the listener sees only the back",
+     "next": "sit where the listener sits, look back at the book together"
+    },
+    {
+     "see": "turns it round, then turns it back to see it too",
+     "means": "needs to see it to tell it",
+     "next": "sit side by side instead: both can see"
+    },
+    {
+     "see": "turns the pages fast, says little",
+     "means": "may like showing more than telling",
+     "next": "ask: which page do you want to stop at?"
+    },
+    {
+     "see": "wants to keep the book to self",
+     "means": "may not want to share this one now",
+     "next": "another book, or another day"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "your-part-my-part",
+   "can": "join",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "part": "three knocks on the floor",
+      "story": "A bear was asleep. Knock, knock, knock! It was a mouse, who was cold. The bear moved over. Then, knock, knock, knock! It was a fox, who was cold too. In the end they were all warm, and nobody could turn over."
+     },
+     {
+      "part": "saying: not yet!",
+      "story": "A girl baked bread. Is it ready? said the duck. Not yet! Is it ready? said the pig. Not yet! Then the bread was ready, and the duck and the pig were asleep."
+     },
+     {
+      "part": "a long, low wind sound",
+      "story": "Whoo! The wind blew a hat off a man. Whoo! The wind blew it over a wall. Whoo! The wind blew it into a tree. A bird sat down in it and said: thank you, wind."
+     }
+    ]
+   },
+   "materials": "none | someone to listen, or a row of toys",
+   "setup": "practice once, just the two of you | child's part: {part}, each time it comes",
+   "ask": "tell it together to the listener: {story} | adult stops and looks at child when the part comes | afterward: do you want to swap parts?",
+   "watch": [
+    {
+     "see": "comes in with the part",
+     "means": "sharing the telling",
+     "next": "next time your child takes a bigger part"
+    },
+    {
+     "see": "comes in early, late or all the time",
+     "means": "having fun with it",
+     "next": "nod when it is time"
+    },
+    {
+     "see": "whispers it, or only to you",
+     "means": "may be shy in front of others | still taking part",
+     "next": "keep the listeners to toys for now"
+    },
+    {
+     "see": "goes quiet when the listener comes",
+     "means": "being watched can be a lot",
+     "next": "adult does the part too; no coaxing"
+    },
+    {
+     "see": "takes over the story",
+     "means": "may be ready to tell",
+     "next": "be the one who does the part"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "your-listener-is-lost",
+   "can": "help",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "q": [
+      "Wait, who is that?",
+      "Where are they now?",
+      "Why did they do that?",
+      "I got lost. What happened just before?"
+     ]
+    }
+   },
+   "materials": "none, or a book child has just finished",
+   "setup": "ask first: do you want to tell me one? | child picks a story adult does not know well, or a thing that happened",
+   "ask": "listen without helping | once, in a pause, ask a real question: {q} | then let child go on",
+   "watch": [
+    {
+     "see": "answers, then goes on with the story",
+     "means": "may be thinking of what you know and do not know",
+     "next": "thank them: now I can see it"
+    },
+    {
+     "see": "answers, then loses the thread",
+     "means": "stopping and starting again is hard",
+     "next": "say back the last thing they told"
+    },
+    {
+     "see": "says the same words again",
+     "means": "may not see what you are missing",
+     "next": "ask the same thing with two answers to choose from, such as: the dog or the boy? inside or outside?"
+    },
+    {
+     "see": "says: I do not know",
+     "means": "may never have heard that part | a fair answer",
+     "next": "say: that is fine; what happened then?"
+    },
+    {
+     "see": "is cross at being stopped",
+     "means": "may want to tell it straight through",
+     "next": "listen to the end, ask then"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "have-you-got-one",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a grandparent or other relative, in person or on the phone",
+      "a grown-up friend of the family",
+      "someone who lives with you"
+     ],
+     "q": [
+      "What story did you like when you were small?",
+      "Did something funny ever happen to you?",
+      "Do you know a story I have not heard?"
+     ]
+    }
+   },
+   "materials": "{who}, whom child knows well",
+   "setup": "tell them first that a question is coming: a short story is best, three or four sentences | adult stays near",
+   "ask": "child asks: {q} | child listens | later, adult asks child: what did they tell you? | if they have no story, that is an answer too",
+   "watch": [
+    {
+     "see": "asks, listens, tells you a bit of it",
+     "means": "a story has traveled from one person to the next",
+     "next": "ask who else would like to hear it"
+    },
+    {
+     "see": "asks, then talks about own story",
+     "means": "ideas jump from one to the other",
+     "next": "say: tell them yours next, when theirs is done"
+    },
+    {
+     "see": "asks you to do the asking",
+     "means": "may be shy",
+     "next": "ask it together, or let your child nod you on"
+    },
+    {
+     "see": "listens, tells you only that it was funny",
+     "means": "may have kept the feeling, not what happened",
+     "next": "ask the teller for the best bit again"
+    },
+    {
+     "see": "does not want to",
+     "means": "not today is fine",
+     "next": "tell your child a small one of your own"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-note-for-the-next-one",
+   "can": "pass",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "next": [
+      "someone in the family",
+      "a friend who will borrow it",
+      "your child, a long time from now"
+     ],
+     "what": [
+      "one good bit, without the ending",
+      "who is in it",
+      "how it made your child feel, in colors or a face"
+     ]
+    }
+   },
+   "materials": "a book you own | a strip of paper | crayons",
+   "setup": "a note for the next person who picks up this book: {next} | paper only: no drawing in the book",
+   "ask": "ask: what could you draw so that they know what is in it? | an idea: {what} | child may say words for adult to write | tuck it inside the cover",
+   "watch": [
+    {
+     "see": "draws something from the book",
+     "means": "tells the next reader what to look for",
+     "next": "read it out to them when they find it"
+    },
+    {
+     "see": "draws something else",
+     "means": "the drawing may be the fun part",
+     "next": "ask: where shall we put it?"
+    },
+    {
+     "see": "wants to tell how it ends",
+     "means": "the ending may be the best bit",
+     "next": "ask: should they know it now, or find out?"
+    },
+    {
+     "see": "wants the book kept, not passed on",
+     "means": "may be a treasured one",
+     "next": "choose another book for this"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "saying what a book is about to someone choosing one": "favorite-books (tell a friend)",
+  "telling a whole tale back": "retelling-a-story",
+  "telling about own day": "storytelling-basics",
+  "whether child wants to share": "never judged; not wanting to is fine",
+  "any screen task": "sharing needs another person"
+ }
+}

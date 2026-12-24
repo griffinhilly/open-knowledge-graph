@@ -1,0 +1,301 @@
+{
+ "topic": "illustrations-tell-stories",
+ "understand": {
+  "secret": "a picture can show something the words leave out or even get wrong",
+  "along": "pictures carry a story along from page to page",
+  "between": "some of the story happens between two pictures",
+  "choice": "the artist chose how big, how near and what color, and that changes how it feels"
+ },
+ "can": {
+  "follow": {
+   "claim": "recognize",
+   "does": "follows one small thing through the pictures of a book"
+  },
+  "disagree": {
+   "claim": "explain",
+   "does": "tells what the picture shows when the words say something else"
+  },
+  "between": {
+   "claim": "explain",
+   "does": "works out what could have happened between two pictures"
+  },
+  "choice": {
+   "claim": "explain",
+   "does": "tells how two ways of drawing one scene are different to look at"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "tells a small story in pictures alone"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "where-is-it-now",
+   "can": "follow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a small animal in the background",
+      "a hat, a bag or a toy",
+      "the sun, the moon or the sky",
+      "a person the words never talk about"
+     ]
+    }
+   },
+   "materials": "a picture book: library, borrowed or homemade",
+   "setup": "before you start, look through and choose {thing} that shows on at least three pages",
+   "ask": "show it once on the first page | then ask at each page: where is it now? (say he or she for a person) | then: what is happening to it? | on a page where it does not show, say so before child hunts for long, and ask: where might it be?",
+   "watch": [
+    {
+     "see": "finds it and tells what happens to it",
+     "means": "may be reading a story that is only in the pictures",
+     "next": "tell the whole book again as the story of that one thing"
+    },
+    {
+     "see": "finds it, says nothing more",
+     "means": "finding comes first",
+     "next": "say one thing that is different from the page before; go on"
+    },
+    {
+     "see": "cannot find it",
+     "means": "may be small, or the page may be full",
+     "next": "cover half the page; or choose something bigger"
+    },
+    {
+     "see": "finds something better to follow",
+     "means": "own eyes at work",
+     "next": "follow that one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-words-got-it-wrong",
+   "can": "disagree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "Cat was all alone.",
+      "draw": "a cat, and behind it a box with two eyes looking out",
+      "tells": "someone is hiding in the box"
+     },
+     {
+      "words": "Nobody had been in the garden.",
+      "draw": "a flower, and a row of footprints going past it",
+      "tells": "someone walked by"
+     },
+     {
+      "words": "Pip ate just one cookie.",
+      "draw": "a smiling person next to a big plate with nothing on it but crumbs",
+      "tells": "there may have been many more cookies"
+     },
+     {
+      "words": "The pond was empty.",
+      "draw": "a pond, and in it two round eyes and a fin",
+      "tells": "at least one animal is in the water"
+     }
+    ]
+   },
+   "materials": "paper, a crayon or dark pencil",
+   "setup": "draw it large, half a sheet: {draw} | keep it face down | a plain, wobbly drawing is fine; tell child what the shapes are if they ask",
+   "ask": "say the words: {words} | turn the picture over | ask: what does the picture tell us? | answer: {tells} | then: do the words know that? | swap: child draws a secret for your next words",
+   "watch": [
+    {
+     "see": "finds what does not match",
+     "means": "may see that pictures can tell on their own",
+     "next": "ask: why might the words not say it?"
+    },
+    {
+     "see": "tells what is in the picture, sees no clash",
+     "means": "reads the picture well",
+     "next": "say the words again, slowly, with a finger on the clue"
+    },
+    {
+     "see": "says you drew it wrong",
+     "means": "noticed the clash",
+     "next": "say: maybe the picture knows a secret; what could it be?"
+    },
+    {
+     "see": "cannot tell what the drawing is",
+     "means": "the drawing may be unclear, not the idea",
+     "next": "name each part, then ask again"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "between-two-pages",
+   "can": "between",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "the light or the weather",
+      "where someone is",
+      "what someone is holding or wearing",
+      "how tidy or messy a place is"
+     ]
+    }
+   },
+   "materials": "a picture book | or two photos of the same day",
+   "setup": "choose two pictures that follow each other | from one to the other this should have changed: {look} | look at the first, then the second, then the first again",
+   "ask": "ask: what is different now? | then: what could have happened in between? | anything that fits both pictures is right",
+   "watch": [
+    {
+     "see": "tells something that links the two",
+     "means": "may see that the story goes on between pictures",
+     "next": "draw that missing picture together"
+    },
+    {
+     "see": "tells the difference, not what happened",
+     "means": "seeing it is the first half",
+     "next": "ask: how did it get like that?"
+    },
+    {
+     "see": "tells each picture by itself",
+     "means": "may take them as two separate pictures",
+     "next": "put a finger on the same person in both: here, and then here"
+    },
+    {
+     "see": "remembers it from the words",
+     "means": "knows the story | that is true too",
+     "next": "try two pages from a book you have not read yet"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-ways-to-draw-it",
+   "can": "choice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "words": "Mouse looked up.",
+      "one": "a tiny mouse at the bottom of an empty page",
+      "two": "a mouse so big that it fills the page",
+      "differs": "how big the mouse is"
+     },
+     {
+      "words": "Someone was home.",
+      "one": "a house with straight walls and a straight roof",
+      "two": "a house with walls that lean and wobble",
+      "differs": "straight lines or wobbly ones"
+     },
+     {
+      "words": "Off went the boat.",
+      "one": "a boat on low, flat waves",
+      "two": "the same boat on waves taller than it is",
+      "differs": "how high the waves are"
+     },
+     {
+      "words": "The tree was very old.",
+      "one": "a tree in bright yellow, orange and green",
+      "two": "the same tree all in black or dark blue",
+      "differs": "the colors"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, crayons in light and dark colors",
+   "setup": "draw both, one on each sheet: {one}; {two} | the words for both are: {words}",
+   "ask": "put them side by side, say the words | ask: what is different to look at? | the difference: {differs} | then: what kind of story could this one be in? and that one? | any story is fine if child can point to something in the drawing",
+   "watch": [
+    {
+     "see": "gives the two different stories, points to why",
+     "means": "may see that how it is drawn matters",
+     "next": "ask: how would you draw it?"
+    },
+    {
+     "see": "tells what is different, no story",
+     "means": "sees the choice; the feeling of it can come later",
+     "next": "adult says own story for one, child does the other"
+    },
+    {
+     "see": "says they are the same",
+     "means": "may be looking at what it is, not how it is drawn",
+     "next": "put a finger on the part that differs: {differs}"
+    },
+    {
+     "see": "likes one better",
+     "means": "a good reason to look longer",
+     "next": "ask: which bit do you like?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "no-words-at-all",
+   "can": "tell",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "something grows",
+      "something gets lost",
+      "someone comes to visit",
+      "something falls over"
+     ]
+    }
+   },
+   "materials": "one sheet of paper, folded once | crayons",
+   "setup": "open the sheet so that there are two halves | adult has a sheet too",
+   "ask": "say: we make a story with two pictures and no words | in the story {what} | each of you draws | swap | each tells what they see in the other one's | then the maker tells it",
+   "watch": [
+    {
+     "see": "something changes from the first to the second",
+     "means": "the pictures carry the story",
+     "next": "add a third picture"
+    },
+    {
+     "see": "draws one thing in both halves, or uses one half",
+     "means": "that is a picture too",
+     "next": "ask: and later, what does it look like?"
+    },
+    {
+     "see": "says you read it wrong",
+     "means": "knows what they meant",
+     "next": "say: tell me; what could we add so I see it?"
+    },
+    {
+     "see": "scribbles, then tells a long story",
+     "means": "the story is there",
+     "next": "listen; write nothing on it unless asked"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "what the picture tells that the words leave out, and clues in one picture": "picture-books covers them",
+  "a whole book with no words": "wordless-picture-books covers it",
+  "who drew it": "cover-title-author and author-and-illustrator-roles cover it",
+  "naming watercolor or collage": "words for art classes; seeing the difference comes first",
+  "any screen task": "telling what a picture means needs talk",
+  "which picture is better": "taste; never right or wrong"
+ }
+}

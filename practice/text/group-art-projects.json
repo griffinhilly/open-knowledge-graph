@@ -1,0 +1,171 @@
+{
+ "title": "Making one picture together",
+ "intro": "Several people can make one thing, each doing a part, and they look and talk so that the parts meet or fit. You ask before you change what someone else made; every part changes how the whole looks, and no part is ranked best.",
+ "errors": {},
+ "tasks": {
+  "who-makes-what": {
+   "title": "Who makes what",
+   "materials": "You need paper, crayons or washable markers, and tape.",
+   "setup": "Do this with two or more people. You are one, and a toy with your hand in it or on it can be another.",
+   "say": "\"Let us make one thing together: {whole}. What parts does it need? Who makes what?\" Everyone says their part before anyone starts. Make it {join}. If your child is stuck, you could name {parts}.",
+   "watch": [
+    {
+     "see": "Names a part for each person.",
+     "means": "Your child may be thinking of the whole thing and the people.",
+     "next": "Ask halfway, \"What is still missing?\""
+    },
+    {
+     "see": "Wants to make every part.",
+     "means": "Your child has the whole thing in mind.",
+     "next": "Ask, \"Which part will you start with? Which one could I do for you?\""
+    },
+    {
+     "see": "Two people want the same part.",
+     "means": "This happens in every team.",
+     "next": "Ask them, \"Could there be two? Or could you each do half?\""
+    },
+    {
+     "see": "The parts do not fit in size.",
+     "means": "Nobody looked across yet, or someone enjoys it this way.",
+     "next": "Put them side by side and ask, \"What could we do so they fit?\" A funny shape may stay."
+    },
+    {
+     "see": "Does something else or walks off.",
+     "means": "Joining in can also mean watching.",
+     "next": "Keep a part open, without pushing."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating."
+  },
+  "the-road-goes-on": {
+   "title": "A line across our papers",
+   "materials": "You need {sheets}, one for each person, crayons or washable markers, and tape.",
+   "setup": "Lay the sheets edge to edge. Where two sheets touch, make a small mark across the join, so half of it is on each. Then move the sheets a little apart. With three sheets and only two people, a toy with your hand draws one. A middle sheet has two marks to reach.",
+   "say": "\"Look, {line} goes across all our papers. On yours it has to go to the little mark.\" Everyone draws their own piece and anything beside it. Push the sheets together and ask, \"Can we travel all the way with a finger?\" Tape them at the back if you want to keep it.",
+   "watch": [
+    {
+     "see": "The line meets at the mark.",
+     "means": "Your child may be keeping the other person's paper in mind.",
+     "next": "Try again with no marks and ask, \"How will you know where to go?\""
+    },
+    {
+     "see": "The line stops short or misses.",
+     "means": "For now, your child may be thinking only of their own sheet.",
+     "next": "Travel it with a finger and ask, \"What do we need here?\" Let your child add a bridge."
+    },
+    {
+     "see": "Draws a picture with no line on it.",
+     "means": "Your child has a different idea.",
+     "next": "Ask, \"Where could it go through your picture?\""
+    },
+    {
+     "see": "Draws on over the edge onto the next sheet.",
+     "means": "Your child is following the line.",
+     "next": "Ask your child to check with the other person: \"Is that all right with you?\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use washable, child-safe materials, not for eating."
+  },
+  "bear-wants-to-change-it": {
+   "title": "May I change it",
+   "materials": "You need {pair} and a sheet of paper to put between them.",
+   "setup": "You play both of them at first.",
+   "say": "\"These two are making one picture together. This one wants {wish}. What could this one do or say? Show me with the toy.\" Then the other one answers. For you: one way is to {idea}. Many ways are good.",
+   "watch": [
+    {
+     "see": "Lets the toy ask, or say what it wants.",
+     "means": "Your child may be thinking of the other one too.",
+     "next": "Let the other one say no, and ask, \"What now?\""
+    },
+    {
+     "see": "Lets the toy just do it.",
+     "means": "The wish is strong. For stopping, that can be quite all right.",
+     "next": "Let the other one say, \"{oh}.\" Ask, \"What now?\""
+    },
+    {
+     "see": "Says they should each have their own paper.",
+     "means": "That is one honest answer.",
+     "next": "Agree that this is a way. Ask, \"And if they want one picture?\""
+    },
+    {
+     "see": "Makes the toys fight.",
+     "means": "Fights are fun to play.",
+     "next": "Play it to the end, then ask, \"How does the picture get done?\""
+    }
+   ],
+   "values": {
+    "ask first: may I put a cat in your window?": "ask the maker first whether a cat may go in the window",
+    "oh, that was my house": "Oh, that was my house",
+    "oh, that was my yellow": "Oh, that was my yellow",
+    "oh, I was making the sun": "Oh, I was making the sun",
+    "oh, are you finished? I am still drawing": "Oh, are you finished? I am still drawing"
+   }
+  },
+  "a-part-i-did-not-make": {
+   "title": "A part someone else made",
+   "materials": "You need something that two or more people made together, and tape if it goes on a wall.",
+   "setup": "Before you start, {far}.",
+   "say": "\"Find something here that somebody else made.\" Go first yourself, and name a part without saying how good it is. Then ask, \"{q}\" Everybody has a turn. There is no best part and no counting who did the most.",
+   "watch": [
+    {
+     "see": "Says something about another person's part.",
+     "means": "Your child is looking past their own work.",
+     "next": "Ask the maker, \"Do you want to say something about it?\""
+    },
+    {
+     "see": "Shows only their own part.",
+     "means": "Their own work is dear to them.",
+     "next": "Listen to that first, then ask, \"What is right beside yours?\""
+    },
+    {
+     "see": "Says a part is ugly or wrong.",
+     "means": "An opinion came out hard.",
+     "next": "Say what there is to see, for example, \"There are thick blue lines.\" Move on, with no debate over the maker's head."
+    },
+    {
+     "see": "Does not know who made what.",
+     "means": "It has grown into one thing.",
+     "next": "That is fine. Ask, \"What does it do in the picture?\""
+    }
+   ],
+   "values": {
+    "put it on the floor and stand round it": "put it on the floor and stand around it",
+    "what does that part do in our picture?": "What does that part do in our picture?",
+    "what would be missing if that part were not there?": "What would be missing if that part were not there?",
+    "which part of yours goes well with it?": "Which part of yours goes well with it?"
+   }
+  },
+  "picture-that-stays-out": {
+   "title": "The picture that stays out",
+   "materials": "You need the biggest paper you have, or some sheets taped together, and washable crayons. Between times, put the crayons away out of reach.",
+   "setup": "Leave the paper {where}. Draw only {start}. Only the paper stays out. Hand out crayons when someone wants to add, and stay near.",
+   "say": "\"This one is for everyone who lives here or comes by. Add one thing whenever you like.\" Leave it out for a few days. The rule is that we add, and we do not cover what others made. Look at it together now and then and ask, \"What is new?\"",
+   "watch": [
+    {
+     "see": "Comes back to it and adds.",
+     "means": "A picture can grow over days.",
+     "next": "Ask, \"What did the others do since last time?\""
+    },
+    {
+     "see": "Fills a lot at once.",
+     "means": "Your child has many ideas.",
+     "next": "Agree on one thing at a time, or put a new sheet beside it."
+    },
+    {
+     "see": "Draws over someone's part.",
+     "means": "Your child may not have thought of the rule.",
+     "next": "Say whose it was, and look for a free place together."
+    },
+    {
+     "see": "Nobody else adds anything.",
+     "means": "People are busy.",
+     "next": "Add one small thing each evening for your child to find."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Colors can go through paper onto the wall. No climbing to reach.",
+   "values": {
+    "a hill and nothing else": "a hill"
+   }
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "title": "Taking away within 20",
+ "intro": "Your child is learning that minus can mean how many are left, how many more, or how many are missing. The part that is left and the part that went make the whole again.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step back, or lost one count.",
+   "next": "Let your child stand a toy on the number. The first step is the next number down."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up minus and plus.",
+   "next": "Act it out: some go away. Ask, \"Can there be more than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept one number from the question in mind and not finished, or be guessing.",
+   "next": "Act it out with blocks: \"These went away. How many are still here?\""
+  }
+ },
+ "tasks": {
+  "some-go-home": {
+   "title": "Some go home",
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards. Also paper and a pencil.",
+   "setup": "Say that the blocks stand for {who}. Your child counts all {n}.",
+   "say": "\"There are {n} {who}, and {k} leave. How many are still there? Use blocks, fingers, paper or just your head.\" Then ask, \"How did you work it out?\" The answer is {r}.",
+   "watch": [
+    {
+     "see": "Takes {k} away and counts the rest.",
+     "means": "It is right, and a sure way.",
+     "next": "Ask, \"How could you check it?\" Then put them back."
+    },
+    {
+     "see": "Counts back, counts up, or uses a sum they know, and gets {r}.",
+     "means": "It is right. Your child works with the numbers.",
+     "next": "Ask your child to show it to you with the blocks."
+    },
+    {
+     "see": "Says {off}.",
+     "means": "Your child may have counted {n} as the first one to go.",
+     "next": "Count back together. The first one goes, so now it is one less than {n}."
+    },
+    {
+     "see": "Says {k}.",
+     "means": "Your child may be telling how many went.",
+     "next": "Ask, \"Who is still there?\""
+    },
+    {
+     "see": "Takes a long time.",
+     "means": "Your child may be working it out.",
+     "next": "Use no clock and do not hurry. Thinking time is not a mistake."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use a pencil sitting down."
+  },
+  "who-has-no-partner": {
+   "title": "Who has no paper?",
+   "materials": "{n} large blocks, or other large things that are all alike, such as spoons or playing cards. Also {k} pieces of paper, each big enough for one block.",
+   "setup": "Put the blocks in one row and the papers in another, not side by side. Your child counts both rows: {n} and {k}.",
+   "say": "\"Every block wants a paper to sit on.\" Before moving anything, ask, \"How many blocks will get none?\" Then ask, \"How did you work it out?\" Put one block on each paper and see. Then ask, \"So how many more blocks than papers are there?\" The answer is {r} both times.",
+   "watch": [
+    {
+     "see": "Works out {r} before matching.",
+     "means": "Your child may see the gap between two numbers.",
+     "next": "Ask, \"How many more papers do we need?\""
+    },
+    {
+     "see": "Matches them, then counts the blocks without a paper.",
+     "means": "It is right, and the surest way to compare.",
+     "next": "Ask, \"And if there were one more paper?\""
+    },
+    {
+     "see": "Says {n} when you ask how many more.",
+     "means": "Your child may be hearing \"how many are there\".",
+     "next": "Ask again, \"How many got no paper?\""
+    },
+    {
+     "see": "Says {add}.",
+     "means": "Your child may be adding the two numbers.",
+     "next": "Put a block on each paper and look only at the ones without."
+    },
+    {
+     "see": "Says, \"There are more blocks.\"",
+     "means": "It is true. It tells which has more, and not how many more.",
+     "next": "Ask, \"How many more?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "make-up-a-story-for-it": {
+   "title": "Make up a story",
+   "materials": "{need}.",
+   "setup": "Write or say \"{n} − {k}\". First tell a story of your own, {kind}, using 5 and 2.",
+   "say": "\"Can you tell me a story for {n} and {k}, {kind}?\" Act out with the blocks just what your child says. Ask, \"What is the question in your story? What is the answer?\" The answer is {r}. Every story that uses {n} and {k} and comes to {r} fits.",
+   "watch": [
+    {
+     "see": "Tells a story that fits and asks its question.",
+     "means": "Your child may know what minus is for.",
+     "next": "Ask for the same numbers in another kind of story."
+    },
+    {
+     "see": "Tells a story but leaves out the question.",
+     "means": "The story is there.",
+     "next": "Ask, \"What could we want to know now?\""
+    },
+    {
+     "see": "Tells a story in which more come, up to {n}.",
+     "means": "It fits too, if the story starts with {k}.",
+     "next": "Ask, \"How many came?\""
+    },
+    {
+     "see": "Tells a story in which {k} come to the {n}.",
+     "means": "It is a plus story.",
+     "next": "Act it out and ask, \"Are there more now, or fewer? What should happen instead?\""
+    },
+    {
+     "see": "Finds no story.",
+     "means": "Making one up is hard.",
+     "next": "Start one yourself with these words, and let your child go on: \"{open}\"."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks.",
+   "values": {
+    "there were 13 birds on a roof, and then": "There were 13 birds on a roof, and then",
+    "one child has 13 shells, and another child has 9": "One child has 13 shells, and another child has 9",
+    "there were 12 birds on a roof, and then": "There were 12 birds on a roof, and then",
+    "one child has 12 shells, and another child has 9": "One child has 12 shells, and another child has 9",
+    "there were 14 birds on a roof, and then": "There were 14 birds on a roof, and then",
+    "one child has 14 shells, and another child has 6": "One child has 14 shells, and another child has 6",
+    "there were 11 birds on a roof, and then": "There were 11 birds on a roof, and then",
+    "one child has 11 shells, and another child has 6": "One child has 11 shells, and another child has 6",
+    "there were 15 birds on a roof, and then": "There were 15 birds on a roof, and then",
+    "one child has 15 shells, and another child has 9": "One child has 15 shells, and another child has 9"
+   }
+  },
+  "take-away-to-twenty": {
+   "title": "Take away within 20",
+   "about": "Your child picks what is left in a take-away sum that starts from 11 to 20."
+  }
+ }
+}

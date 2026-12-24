@@ -1,0 +1,428 @@
+{
+ "topic": "movement-and-rhythm",
+ "understand": {
+  "rhythm": "rhythm: something comes back again and again; the gaps are part of it, like silence in music",
+  "kinds": "regular: the same thing at even gaps; alternating: two or more things take turns; irregular: the gaps or the things change",
+  "movement": "movement in this sense is the way your eye goes through a picture; nothing in it needs to move",
+  "maybe": "an artist can invite the eye, not steer it; people look at much the same places, but not in the same order"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "tells regular, alternating and irregular rhythm apart"
+  },
+  "clap": {
+   "claim": "transfer",
+   "does": "turns a row of things into claps, and claps into a row"
+  },
+  "still": {
+   "claim": "produce",
+   "does": "leads an eye through a picture in which nothing moves"
+  },
+  "trees": {
+   "claim": "explain",
+   "does": "finds what comes back in a painting and what it does"
+  }
+ },
+ "errors": {
+  "overlooks-the-gaps": {
+   "looks": "looks at the shapes and not at the gaps",
+   "suggests": "the shapes catch the eye first",
+   "next": "clap it: a dot is a silence. are the silences equally long?"
+  },
+  "overlooks-the-turns": {
+   "looks": "misses that two things take turns, or sees turns where there are none",
+   "suggests": "may not have checked whether the shapes take turns or are all the same",
+   "next": "say the names aloud from left to right"
+  }
+ },
+ "lines": {
+  "which-rhythm": "each small dot is an empty place. which rhythm is it?",
+  "which-rhythm.reg": "the same thing every time, and all gaps are equal",
+  "which-rhythm.alt": "two or more things take turns, always in the same order, with equal gaps",
+  "which-rhythm.irr": "the gaps are not equal"
+ },
+ "tasks": [
+  {
+   "id": "read-the-rhythm",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-rhythm",
+    "silent": true,
+    "groups": {
+     "reg": "Regular",
+     "alt": "Alternating",
+     "irr": "Irregular"
+    },
+    "items": [
+     {
+      "t": "▲·▲·▲·▲·▲·▲",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "■··■··■··■··■",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "●···●···●···●",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "♦·♦·♦·♦·♦·♦",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "●··●··●··●··●",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "▲···▲···▲···▲",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "■·■·■·■·■·■",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "♦··♦··♦··♦··♦",
+      "g": "reg",
+      "e": {
+       "alt": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "▲·●·▲·●·▲·●",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "■··●··■··●··■",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "♦·■·♦·■·♦·■",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "●···▲···●···▲",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "▲·●·■·▲·●·■",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "●··♦··●··♦··●",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "■·▲·■·▲·■·▲",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "♦··●··▲··♦··●··▲",
+      "g": "alt",
+      "e": {
+       "reg": "overlooks-the-turns",
+       "irr": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "▲·▲···▲·▲▲··▲",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "■·■····■··■·····■",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "●●·●····●··●",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "▲·●●···▲··●▲",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "●····●·●●··●",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "■··♦·■■····♦",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "●···▲▲·●··▲····▲",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     },
+     {
+      "t": "♦···♦·♦·····♦♦",
+      "g": "irr",
+      "e": {
+       "reg": "overlooks-the-gaps",
+       "alt": "overlooks-the-gaps"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "play-the-row",
+   "can": "clap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "eight spoons",
+      "start": "one, gap, one, gap, one, gap: all gaps as wide as a hand",
+      "kind": "regular"
+     },
+     {
+      "things": "five spoons and five cups that do not break",
+      "start": "spoon, cup, spoon, cup, all gaps as wide as a hand",
+      "kind": "alternating"
+     },
+     {
+      "things": "eight shoes or socks",
+      "start": "two close together, a wide gap, one, a wide gap, two close together",
+      "kind": "irregular, or a pattern of its own if it comes back the same way"
+     }
+    ]
+   },
+   "materials": "{things} | a table or a clear floor",
+   "setup": "you lay the beginning: {start}",
+   "ask": "your child goes on with the row in the same way, until the things are used up | say: this is music for clapping. each thing is a clap, each gap is a silence, and different things get different sounds | your child claps it from left to right | then the other way round: you clap something slowly, your child lays it | ask: which kind of rhythm is this? | here: {kind} | then: change one gap. how does it sound now?",
+   "watch": [
+    {
+     "see": "keeps silent over the gaps, as long as they are wide",
+     "means": "sees that empty places count",
+     "next": "ask: lay one that is hard to clap"
+    },
+    {
+     "see": "claps everything evenly",
+     "means": "may be counting things, not gaps",
+     "next": "point along slowly with a finger, also over the empty places"
+    },
+    {
+     "see": "counts silently in the gaps",
+     "means": "a fine way to do it",
+     "next": "write it down with dots so that somebody else can play it"
+    },
+    {
+     "see": "is shy about clapping",
+     "means": "sounds are not needed",
+     "next": "tap it with one finger, or nod"
+    }
+   ],
+   "safety": "no socks underfoot on a slippery floor; pick everything up after, so nobody trips"
+  },
+  {
+   "id": "a-way-through-still-things",
+   "can": "still",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "pieces that get smaller step by step"
+     },
+     {
+      "tool": "pieces of one strong color among gray ones"
+     },
+     {
+      "tool": "long pieces that all point the same way, one after the other"
+     }
+    ]
+   },
+   "materials": "paper, plain or old newspaper, torn or cut into about ten pieces | one sheet as a background | a tiny drawn house or star as the goal",
+   "setup": "the goal goes near one edge | nothing in the picture moves: no runners, no cars, no arrows",
+   "ask": "say: lay the pieces so that an eye wanders to the goal, with {tool} | then call somebody who has not seen it | ask them: what did you look at, and in which order? show with a finger | ask your child: was that your way? change one thing and ask somebody else | for you: even with famous pictures, people look at the same places but in different orders; so a different way is no failure",
+   "watch": [
+    {
+     "see": "changes one thing and tests again",
+     "means": "works like a designer",
+     "next": "ask: which change did the most?"
+    },
+    {
+     "see": "draws an arrow or a runner",
+     "means": "means movement as something that moves",
+     "next": "ask: could it work with ten stones?"
+    },
+    {
+     "see": "tells the viewer where to look",
+     "means": "wants it to work",
+     "next": "say: a picture on a wall cannot speak. let it try alone"
+    },
+    {
+     "see": "the viewer goes straight to the goal",
+     "means": "a strong goal pulls at once",
+     "next": "make the goal smaller or paler"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "trees-with-a-beat",
+   "can": "trees",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "which things come back again and again?",
+      "a": "dark tree trunks, hunters, dogs, birds"
+     },
+     {
+      "q": "which way do the big trees lead you?",
+      "a": "toward the right, where the hill goes down to the valley and the ice"
+     },
+     {
+      "q": "are the gaps between the four big trees in front all alike?",
+      "a": "no, the last two on the right stand closest together; so it is an irregular rhythm"
+     }
+    ]
+   },
+   "materials": "a picture of Hunters in the Snow by Pieter Bruegel the Elder, 1565 (Kunsthistorisches Museum, Vienna): a grown-up opens it, or a library book",
+   "setup": "look at it in silence for half a minute",
+   "ask": "ask: where did your eye go first, and then? show me with a finger | tell your own way too: it may be another one | then ask: {q} | one answer: {a} | then clap the trees from left to right, big gaps longer",
+   "watch": [
+    {
+     "see": "points to something in the picture as a reason",
+     "means": "looks for how it is made",
+     "next": "ask: cover the trees with a hand. what does your eye do now?"
+    },
+    {
+     "see": "tells the story of the hunters",
+     "means": "that is what a picture is for",
+     "next": "ask: what makes it look as if they go down the hill?"
+    },
+    {
+     "see": "has another way than you",
+     "means": "people do",
+     "next": "ask: which places did we both look at?"
+    },
+    {
+     "see": "sees something you did not see",
+     "means": "there is a lot in it",
+     "next": "look for that one together"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what an artist wanted your eye to do, as a quiz": "studies find that viewers do not follow one path",
+  "pattern or rhythm, as a sorting game": "the two overlap; the words are used in more than one way",
+  "moving to music": "moving-to-music"
+ },
+ "sources": [
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+  "https://bop.unibe.ch/JEMR/article/view/6922",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7963460/ (summary only)",
+  "https://canon.codart.nl/artwork/hunters-in-the-snow/",
+  "https://www.dailyartmagazine.com/pieter-bruegel-hunters-in-the-snow/"
+ ]
+}

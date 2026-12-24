@@ -1,0 +1,69 @@
+{
+ "topic": "being-read-to",
+ "understand": {
+  "join-in": "a listener can look, point, ask and move",
+  "about-something": "words and pictures tell about people and things that are not here",
+  "again": "hearing a book again can show new things"
+ },
+ "can": {
+  "join": {"claim": "produce", "does": "takes part: points, asks, repeats, reacts"},
+  "recall": {"claim": "explain", "does": "tells or shows something from the book"},
+  "notice": {"claim": "transfer", "does": "finds something new in a book already known"},
+  "choose": {"claim": "transfer", "does": "picks a book and starts a reading time"}
+ },
+ "errors": {},
+ "tasks": [
+  {"id": "pause", "can": "join", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"when": ["at a page the child likes", "before turning a page", "at a surprise in the story"]}},
+   "materials": "any picture book", "setup": "sit so both can see | read slowly",
+   "ask": "stop {when} | wait about five seconds | say nothing",
+   "watch": [
+    {"see": "points, talks or asks", "means": "taking part", "next": "answer, add one new word"},
+    {"see": "turns the page", "means": "wants to know what happens | also taking part", "next": "go on; pause later"},
+    {"see": "waits quietly", "means": "listening is taking part too", "next": "point to one thing you notice, wait again"}],
+   "safety": ""},
+  {"id": "show-me", "can": "recall", "mode": "DO", "judge": "adult", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {"what": ["what happened to someone in the book", "a part that was funny or surprising", "what someone in the book wanted"]}},
+   "materials": "a book just read | toys if wanted", "setup": "book closed",
+   "ask": "ask child to tell or act out: {what} | then open the book, look together",
+   "watch": [
+    {"see": "tells or acts out something from the book", "means": "held the story in mind", "next": "what happened just before that?"},
+    {"see": "tells about own life", "means": "links story to life | good", "next": "and in the book?"},
+    {"see": "says nothing", "means": "may be shy, tired or done", "next": "you tell one part, child finds the page"}],
+   "safety": ""},
+  {"id": "guess-next", "can": "recall", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 2, "gen": "adultCard",
+   "params": {"slots": {}, "rows": [
+     {"when": "just before you turn a page", "fit": "may be following the story"},
+     {"when": "when someone has a problem", "fit": "may be following the story"},
+     {"when": "after you look at the cover", "fit": "may be using clues from the cover | no story heard yet"}]},
+   "materials": "a book that is new to child", "setup": "sit so both can see",
+   "ask": "stop {when} | ask: what do you think will happen? | then read on and find out together",
+   "watch": [
+    {"see": "makes a guess that fits what was seen or heard so far", "means": "{fit}", "next": "ask what made child think so"},
+    {"see": "makes a wild guess", "means": "playing with ideas | fine, there is no wrong guess", "next": "enjoy it, read on, see what happens"},
+    {"see": "does not guess", "means": "may want to hear the story first", "next": "make a guess yourself"}],
+   "safety": ""},
+  {"id": "again", "can": "notice", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 3, "gen": "adultCard",
+   "params": {"slots": {"look": ["the corners of the pictures", "the faces", "what is happening far away in the picture"]}},
+   "materials": "a book child already knows well", "setup": "sit so both can see",
+   "ask": "read it again | look closely at {look} | ask: what is in this picture that we did not notice the other times?",
+   "watch": [
+    {"see": "points out something new", "means": "finding more in a known book", "next": "ask child to tell you about it"},
+    {"see": "says the words along with you", "means": "knows the book well", "next": "stop before a line, let child say it"},
+    {"see": "wants to go on", "means": "enjoying the story itself", "next": "keep reading, look another time"}],
+   "safety": ""},
+  {"id": "you-pick", "can": "choose", "mode": "DO", "judge": "nobody", "medium": "adult", "level": 1, "gen": "adultCard",
+   "params": {"slots": {"place": ["on the bed", "on the floor", "outside on a blanket"]}},
+   "materials": "three books child can reach", "setup": "books laid out {place}",
+   "ask": "ask which one today | let child hold it and turn pages",
+   "watch": [
+    {"see": "picks the same book as always", "means": "likes knowing what comes", "next": "read it; pause before a line child knows"},
+    {"see": "picks a new one", "means": "curious", "next": "look at the cover, guess what it is about"},
+    {"see": "walks off", "means": "not now", "next": "try a shorter book another time"}],
+   "safety": ""}
+ ],
+ "left_out": {
+  "any screen task": "the skill is sharing a book with a person",
+  "sitting still": "not part of listening; moving is fine"
+ }
+}

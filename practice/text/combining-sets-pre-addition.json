@@ -1,0 +1,189 @@
+{
+ "title": "Putting groups together",
+ "intro": "Your child is learning that when two groups come together, altogether means all of them, those that were there and those that came. The total stays the same whichever group came first and however the things lie.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have slipped by one, or may show how many there were first or how many moved.",
+   "next": "Do it again with real things, and touch each one once."
+  },
+  "shows-the-start": {
+   "means": "Your child may not have counted what moved.",
+   "next": "Watch one move together with blocks and a towel, and say what changed."
+  },
+  "shows-what-moved": {
+   "means": "Your child may tell what moved and not what is there now.",
+   "next": "Ask first how many were there, then how many moved, then how many now."
+  }
+ },
+ "tasks": {
+  "more-friends-come-in": {
+   "title": "More friends come in",
+   "materials": "{t} {who}, and {home}.",
+   "setup": "{a} are in already, and your child counts them. {b} wait outside, and your child counts them.",
+   "say": "\"{a} are in, and {b} want to come in.\" Ask for a guess: \"How many will be in altogether?\" Your child brings them in. Ask, \"How many now? How did you find out?\" The answer is {t}.",
+   "watch": [
+    {
+     "see": "Counts them all from one.",
+     "means": "It is the usual first way, and a right one.",
+     "next": "Next round, say how many are in already, then point to the first new one."
+    },
+    {
+     "see": "Starts at {a} and goes on.",
+     "means": "Your child may use the number that is known.",
+     "next": "Ask, \"Could you start with the others instead?\""
+    },
+    {
+     "see": "Says, \"{a} and {b}.\"",
+     "means": "It is true: these are the two parts.",
+     "next": "Ask, \"And all of them together, as one group?\""
+    },
+    {
+     "see": "Says {b}.",
+     "means": "Your child may be counting those that came.",
+     "next": "Draw a finger round them all and say, \"Everybody in here.\""
+    },
+    {
+     "see": "The guess is far off, and the count is right.",
+     "means": "Guessing is newer than counting.",
+     "next": "That is fine. Guess again with one or two coming in."
+    }
+   ],
+   "safety": "Use things too big to swallow. Small objects are a choking risk for a child under 3 or one who mouths things. With the towel and blanket, nothing over a face."
+  },
+  "slide-them-under": {
+   "title": "Under the towel",
+   "materials": "{t} large blocks for you, ten large blocks for your child, and a towel.",
+   "setup": "Your child counts {a} of yours and you cover them. Keep {b} beside the towel.",
+   "say": "While your child watches, slide {b} under the towel, one at a time, saying nothing. Ask, \"Put out as many as are under there now.\" Then ask, \"How do you know?\" Lift and compare. The answer is {t}.",
+   "watch": [
+    {
+     "see": "Puts out {t}.",
+     "means": "Your child may keep both groups in mind.",
+     "next": "Ask, \"What if one more goes under?\""
+    },
+    {
+     "see": "Puts out {b}.",
+     "means": "Your child may show the ones seen last.",
+     "next": "Lift and say, \"These were there too.\" Cover them and try again."
+    },
+    {
+     "see": "Puts out {a}.",
+     "means": "Your child may show the ones that were there first.",
+     "next": "Slide them under once more, saying, \"And one more.\""
+    },
+    {
+     "see": "Is one off.",
+     "means": "Your child may have lost one in mind or while putting out.",
+     "next": "Use {a} and just one more."
+    },
+    {
+     "see": "Uses fingers to keep track.",
+     "means": "It is a good way.",
+     "next": "Ask, \"Which fingers are the first group?\""
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. With the towel, nothing over a face."
+  },
+  "how-many-ways-to-make-it": {
+   "title": "Two baskets",
+   "materials": "{n} rolled-up pairs of socks. Two baskets, boxes or paper circles. Paper and a crayon.",
+   "setup": "Put the socks in a pile. All of them have to go into the two baskets. Agree first that one rolled-up pair counts as one.",
+   "say": "\"Share them out in any way you like.\" Ask, \"How many here? How many there? How many altogether?\" Draw each way as dots. Then ask, \"Is there another way? What is the strangest one?\" There are {k} ways: {ways}, and the same ones the other way round.",
+   "watch": [
+    {
+     "see": "Finds several ways, and knows the total stays {n}.",
+     "means": "Your child may see how parts make a whole.",
+     "next": "Cover one basket and ask, \"How many must be in there?\""
+    },
+    {
+     "see": "Counts all of them again every time.",
+     "means": "Your child is still finding out that the total stays.",
+     "next": "Move one pair across and ask for a guess before counting."
+    },
+    {
+     "see": "Puts all of them in one basket.",
+     "means": "That is right: none and {n} make {n} too.",
+     "next": "Ask, \"How many are in the empty one?\""
+    },
+    {
+     "see": "Finds one way and stops.",
+     "means": "One is a start.",
+     "next": "Move one pair from here to there and ask, \"What do we have now?\""
+    },
+    {
+     "see": "Begins to throw the socks in.",
+     "means": "That is a good way to share them out as well.",
+     "next": "Count what landed in each."
+    }
+   ],
+   "safety": "With the socks, nothing over a face. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "who-put-more-in": {
+   "title": "Who put more in",
+   "materials": "{tt} large blocks, two bowls and a soft toy.",
+   "setup": "Give one bowl to your child and one to Toy.",
+   "say": "Your child puts in {a}, then {b} more. Move Toy so that Toy puts in {b}, then {a} more. Say, \"Toy thinks these cannot be the same, because the numbers came the other way round.\" Ask, \"What do you tell Toy? How can we show it?\" The answer is {t} in each bowl.",
+   "watch": [
+    {
+     "see": "Says they are the same, and why.",
+     "means": "Your child may know that the order does not change the total.",
+     "next": "Ask, \"And if we put them in one at a time?\""
+    },
+    {
+     "see": "Counts both bowls to find out.",
+     "means": "It is a sure way.",
+     "next": "Ask for a guess first next time."
+    },
+    {
+     "see": "Says that one bowl has more.",
+     "means": "Your child may go by the last number heard, or by the look.",
+     "next": "Tip both out and pair them one to one."
+    },
+    {
+     "see": "Gets two different totals by counting.",
+     "means": "It may be a slip.",
+     "next": "Lay both out in rows and count again."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow."
+  },
+  "the-shut-box": {
+   "title": "The shut box",
+   "materials": "{t} large blocks and a box with a lid.",
+   "setup": "Your child counts {a} blocks into the box and shuts the lid. {b} lie beside it.",
+   "say": "\"{a} are in the box, and it stays shut.\" Ask, \"How many blocks altogether, with the ones out here? How can you find out?\" Then open and check. The answer is {t}. One way is to say {a}, then touch the ones outside: {seq}.",
+   "watch": [
+    {
+     "see": "Says {a}, then goes on over the ones outside.",
+     "means": "Your child may let the known number stand for the box.",
+     "next": "Ask, \"What if two more came?\""
+    },
+    {
+     "see": "Taps {a} times on the lid, then goes on.",
+     "means": "It is a clever way to count the hidden ones.",
+     "next": "Ask, \"Could one tap stand for the whole box?\""
+    },
+    {
+     "see": "Says {off}.",
+     "means": "Your child may give the number {a} to the first block outside.",
+     "next": "Say, \"{a} is already in the box. The first one out here is the next number.\""
+    },
+    {
+     "see": "Says {b}.",
+     "means": "Your child may count what can be seen.",
+     "next": "Knock on the box and ask, \"And these?\""
+    },
+    {
+     "see": "Wants to open it and count all.",
+     "means": "Seeing is surer.",
+     "next": "Ask for a guess first, then open."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. Keep fingers out from under the lid."
+  },
+  "more-slide-under": {
+   "title": "More slide under",
+   "about": "Your child sees blocks covered and more slide under, then picks the dots that match how many are there now, up to six."
+  }
+ }
+}

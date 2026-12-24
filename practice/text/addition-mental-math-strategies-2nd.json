@@ -1,0 +1,128 @@
+{
+ "title": "Adding in your head",
+ "intro": "Your child is learning to move some from one number to the other, so that adding gets easier: 28 + 15 is 30 + 13. Every way that gives the right total is right.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may forget that the few came out of the other number, or how many went over.",
+   "next": "Draw two piles and an arrow. Ask, \"How many went over? What is left in the second pile?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Work out the tens of each one first. Ask, \"Which can be right?\""
+  },
+  "forgets-the-new-ten": {
+   "means": "Your child may be leaving out the ten that the ones make.",
+   "next": "Ask, \"8 and 5 make how many? Where did that ten go?\""
+  },
+  "writes-both-digits": {
+   "means": "Your child may be putting the parts side by side.",
+   "next": "Ask, \"Is that number about the size you would expect?\""
+  },
+  "other-sum": {
+   "means": "Your child may not have looked at the sign.",
+   "next": "Read the sum aloud together, with the sign."
+  }
+ },
+ "tasks": {
+  "the-easier-sum": {
+   "title": "Find the easier sum",
+   "about": "This checks whether your child can find the easier sum with the same total."
+  },
+  "just-below-a-ten": {
+   "title": "Just below a ten",
+   "about": "This checks whether your child can add in the head when one number is just below a ten."
+  },
+  "any-two-digit-numbers": {
+   "title": "Two-digit numbers",
+   "about": "This checks whether your child can add two-digit numbers where the ones make a ten."
+  },
+  "some-go-over-to-the-other-pile": {
+   "title": "Move some over",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} and {b} far apart, with a ring around each.",
+   "say": "Say, \"These are two piles of pennies. Move a few to the other pile to make adding easy. Nothing is thrown away. How many would you move? What does each pile hold then? Why is the total still the same?\" One answer: move {d} over to {a}, which gives {u} and {r}, and that makes {t}. Other moves work too.",
+   "watch": [
+    {
+     "see": "Makes {u} and {r} and says that nothing was added or lost.",
+     "means": "Your child may know why the way works.",
+     "next": "Ask, \"Would it work to move some the other way?\""
+    },
+    {
+     "see": "Makes {u}, leaves {b} as it is and says {x}.",
+     "means": "Your child may forget that the other pile got smaller.",
+     "next": "Ask, \"How many pennies are in the other pile now?\""
+    },
+    {
+     "see": "Moves pennies to make {b} a full ten.",
+     "means": "That is right if the total is {t}.",
+     "next": "Ask, \"Which way left you the easier sum?\""
+    },
+    {
+     "see": "Knows that it works but cannot say why.",
+     "means": "Keep asking.",
+     "next": "Draw what is moved as dots, with an arrow from pile to pile."
+    }
+   ]
+  },
+  "choose-the-way-first": {
+   "title": "Choose the way first",
+   "materials": "Nothing, or paper and pencil if wanted.",
+   "setup": "Write {p}, {q} and {r}.",
+   "say": "Say, \"Do not work them out yet. How would you do each one in your head?\" Then have your child work them out. Ask, \"Would you now do one another way?\" Some ways: {p}: {pw}. {q}: {qw}. {r}: {rw}. Every way that gives the right total is right.",
+   "watch": [
+    {
+     "see": "Chooses a way for each and says what in the numbers made it handy.",
+     "means": "Your child may be looking at the numbers first.",
+     "next": "Ask, \"Can you make up a sum with large numbers that is easy in your head?\""
+    },
+    {
+     "see": "Uses one way for all three, all right.",
+     "means": "That is right, and it is a safe way.",
+     "next": "Ask, \"Which one was slow? Could another way be shorter?\""
+    },
+    {
+     "see": "Writes the numbers in columns in the air.",
+     "means": "That is right if the total is right.",
+     "next": "Ask, \"Could you start with the tens?\""
+    },
+    {
+     "see": "Says a total and no way.",
+     "means": "Your child may just know it, or may have guessed.",
+     "next": "Ask, \"How would you show a friend that it is right?\""
+    }
+   ]
+  },
+  "is-that-enough-money": {
+   "title": "Is that enough money?",
+   "materials": "Nothing.",
+   "setup": "At the shop, or with a flyer. Leave out sales tax.",
+   "say": "Say, \"One thing costs ${a}, another ${b}. You have ${h}. Is that enough for both? Try it without paper.\" Ask, \"How did you work it out? How much is left, or missing? How can you check it another way?\" The total is ${t}: {v}.",
+   "watch": [
+    {
+     "see": "Finds ${t} in the head and tells how.",
+     "means": "Your child may be using the way on a real question.",
+     "next": "Change one price by a dollar and ask, \"What now?\""
+    },
+    {
+     "see": "Rounds both prices and is not sure.",
+     "means": "That is a good start. Here it is close.",
+     "next": "Ask, \"How far off is each rounded price?\""
+    },
+    {
+     "see": "Answers yes or no without a total.",
+     "means": "Your child may be guessing.",
+     "next": "Ask, \"About how much is it? More or less than ${h}?\""
+    },
+    {
+     "see": "Gives a total that is ten too low.",
+     "means": "Your child may be losing the ten that the ones make.",
+     "next": "Ask for the ones alone: \"How many?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "easier": "Which sum has the same total and is easier? Tap one. Then tap the check mark.",
+  "easier.why": "A few go over from one number to the other, so one is a full ten. The total stays."
+ }
+}

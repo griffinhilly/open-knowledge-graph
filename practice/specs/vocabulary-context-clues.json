@@ -1,0 +1,423 @@
+{
+ "topic": "vocabulary-context-clues",
+ "understand": {
+  "what": "the words around a new word can tell you something about its meaning",
+  "first": "read the new word itself first: all its letters; the sentence helps with meaning, not with guessing which word is printed",
+  "where": "look before and after it: a meaning, examples, an opposite, or what happens next",
+  "test": "put your meaning in place of the word: does the sentence still work?",
+  "limits": "often the sentence tells only a little, and sometimes it points the wrong way; then look inside the word, ask, or use a dictionary",
+  "slow": "one meeting rarely teaches a word; meeting it again does"
+ },
+ "can": {
+  "clue": {
+   "claim": "recognize",
+   "does": "tells how a sentence helps: meaning, examples or opposite"
+  },
+  "infer": {
+   "claim": "produce",
+   "does": "works out a meaning that fits the whole text, and sees when the text does not tell"
+  },
+  "trust": {
+   "claim": "explain",
+   "does": "says how much a sentence really tells, and checks it"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "writes a sentence that lets a reader work out a word"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "mixes up the kinds of clue",
+   "suggests": "may notice that there is help, not yet what kind",
+   "next": "find the words that help and read only those: is it a meaning, a list or an opposite?"
+  },
+  "half-the-text": {
+   "looks": "picks a meaning that fits only a part of the text, such as shiny for a floor people slip on",
+   "suggests": "may have stopped at the first idea",
+   "next": "read on to the end: what happened next?"
+  },
+  "breaks-the-text": {
+   "looks": "picks a meaning that the text speaks against",
+   "suggests": "may be choosing without trying it in the text",
+   "next": "say the sentence with that meaning in it; does it make sense?"
+  },
+  "misses-the-clue": {
+   "looks": "says there is no way to tell, though something in the text shows it",
+   "suggests": "may look only for a sentence that says the meaning",
+   "next": "ask: what happened because of it?"
+  },
+  "sure-without-a-clue": {
+   "looks": "picks a meaning where the text gives none",
+   "suggests": "may think the text always tells",
+   "next": "try two other meanings in the same place; do they fit too?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-help",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "says": "it says the meaning",
+     "ex": "it gives examples",
+     "opp": "it shows the opposite"
+    },
+    "items": [
+     {
+      "t": "A BURROW is a hole where an animal lives.",
+      "g": "says"
+     },
+     {
+      "t": "The CELLO, a large instrument with strings, stood in a corner.",
+      "g": "says"
+     },
+     {
+      "t": "He is a MASON, a person who builds with stone.",
+      "g": "says"
+     },
+     {
+      "t": "A CANYON, or deep valley with steep sides, lay ahead.",
+      "g": "says"
+     },
+     {
+      "t": "To DAWDLE means to move too slowly.",
+      "g": "says"
+     },
+     {
+      "t": "REPTILES, such as snakes and lizards, have scales.",
+      "g": "ex"
+     },
+     {
+      "t": "Bring UTENSILS: forks, spoons and knives.",
+      "g": "ex"
+     },
+     {
+      "t": "They grow CITRUS fruit, for example lemons and oranges.",
+      "g": "ex"
+     },
+     {
+      "t": "VEHICLES like trucks, vans and buses use this road.",
+      "g": "ex"
+     },
+     {
+      "t": "GEMS, including rubies and emeralds, filled the box.",
+      "g": "ex"
+     },
+     {
+      "t": "Ben is noisy, but his brother is SILENT.",
+      "g": "opp"
+     },
+     {
+      "t": "Unlike her messy desk, her shelf is ORDERLY.",
+      "g": "opp"
+     },
+     {
+      "t": "The water was not warm at all; it was FRIGID.",
+      "g": "opp"
+     },
+     {
+      "t": "Dad was calm, but Uncle Lou was FRANTIC.",
+      "g": "opp"
+     },
+     {
+      "t": "The old rope was weak, but the new one is STURDY.",
+      "g": "opp"
+     }
+    ]
+   }
+  },
+  {
+   "id": "made-up-words",
+   "can": "infer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "made-up",
+    "silent": true,
+    "items": [
+     {
+      "id": "race",
+      "a": "very tired",
+      "no": {
+       "very late": "half-the-text",
+       "no way to tell": "misses-the-clue"
+      },
+      "show": "Lu ran the whole way home. She was so FRUMPLED that she fell asleep in her coat."
+     },
+     {
+      "id": "rice",
+      "a": "very hungry",
+      "no": {
+       "very angry": "half-the-text",
+       "very full already": "breaks-the-text"
+      },
+      "show": "Omar had missed lunch. He was so GLIMPISH that he ate three bowls of rice."
+     },
+     {
+      "id": "floor",
+      "a": "slippery",
+      "no": {
+       "shiny": "half-the-text",
+       "rough and dry": "breaks-the-text"
+      },
+      "show": "The hall looked clean and bright. But the floor was so SKELPY that we slid and nearly fell."
+     },
+     {
+      "id": "box",
+      "a": "heavy",
+      "no": {
+       "small": "half-the-text",
+       "easy to carry": "breaks-the-text"
+      },
+      "show": "The DRONT box was no bigger than a shoe. Still, it took four people to lift it."
+     },
+     {
+      "id": "cave",
+      "a": "dark",
+      "no": {
+       "hot": "half-the-text",
+       "full of light": "breaks-the-text"
+      },
+      "show": "It was warm in the cave, and so VOOMY that we could not see our own hands."
+     },
+     {
+      "id": "jar",
+      "a": "empty",
+      "no": {
+       "full of cookies": "half-the-text",
+       "no way to tell": "misses-the-clue"
+      },
+      "show": "Nan reached into the cookie jar. It was NARP. \"Who ate them all?\" she asked."
+     },
+     {
+      "id": "wall",
+      "a": "tried it",
+      "no": {
+       "stayed on the ground": "half-the-text",
+       "no way to tell": "misses-the-clue"
+      },
+      "show": "Everyone said the wall was too high to climb. Bo PRINDLED anyway, and fell off near the top."
+     },
+     {
+      "id": "puppy",
+      "a": "sad and lonely",
+      "no": {
+       "funny and happy": "half-the-text",
+       "no way to tell": "misses-the-clue"
+      },
+      "show": "The twins laughed at the MURLISH puppy. It sat alone in the rain and cried."
+     },
+     {
+      "id": "tea",
+      "a": "too hot",
+      "no": {
+       "too cold": "breaks-the-text",
+       "no way to tell": "misses-the-clue"
+      },
+      "show": "The tea was FRAB, so Grandpa blew on it and waited. After ten minutes he could drink it."
+     },
+     {
+      "id": "shop",
+      "a": "no way to tell",
+      "no": {
+       "a lamp": "sure-without-a-clue",
+       "a rug for the floor": "sure-without-a-clue"
+      },
+      "show": "The shop sold lamps, rugs and a small TRIVEN. Dad looked at it and went on."
+     },
+     {
+      "id": "hat",
+      "a": "no way to tell",
+      "no": {
+       "very old": "sure-without-a-clue",
+       "much too big for her": "sure-without-a-clue"
+      },
+      "show": "My aunt has a PLONKISH hat. She wears it on Sundays."
+     },
+     {
+      "id": "spoon",
+      "a": "no way to tell",
+      "no": {
+       "silver": "sure-without-a-clue",
+       "very dirty and wet": "sure-without-a-clue"
+      },
+      "show": "Ida put a ZILPY spoon into her bag and ran for the bus."
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-does-it-tell",
+   "can": "trust",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Nadia trudged home through the deep snow. Each step was slow and hard, and her legs ached.",
+      "word": "trudged",
+      "mean": "walked slowly because it was hard work",
+      "help": "a lot: slow, hard, legs ached"
+     },
+     {
+      "text": "The shop sold lamps, rugs and a brass astrolabe.",
+      "word": "astrolabe",
+      "mean": "an old tool for measuring how high the sun or a star stands in the sky",
+      "help": "very little: only that it is a thing made of brass that can be sold"
+     },
+     {
+      "text": "The twins grinned as they looked at the forlorn puppy. What a funny face it had!",
+      "word": "forlorn",
+      "mean": "sad and lonely",
+      "help": "it points the wrong way: grinned and funny make it sound happy"
+     },
+     {
+      "text": "We met a loquacious man on the bus. He talked from the first stop to the last.",
+      "word": "loquacious",
+      "mean": "talking a lot",
+      "help": "a lot: he talked the whole way"
+     },
+     {
+      "text": "Grandpa said the plan was feasible. Then he went back to his soup.",
+      "word": "feasible",
+      "mean": "possible to do",
+      "help": "very little: a plan can be many things"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a dictionary, in print or online, if you have one",
+   "setup": "write the text: {text} | read the hard word aloud for child if needed: {word}",
+   "ask": "ask: what might {word} mean? | which words made you think so? | how sure are you: a lot, a little, not at all? | then check in a dictionary, or tell the meaning: {mean} | how much this text tells: {help} | ask: what can a reader do when the text does not tell?",
+   "watch": [
+    {
+     "see": "points to the words that helped, or says that nothing helps",
+     "means": "may be weighing the clues",
+     "next": "find a new word in a real book and do the same"
+    },
+    {
+     "see": "gives a meaning that fits the text and is not the dictionary one",
+     "means": "a sensible try; some texts mislead or fit many meanings",
+     "next": "say: that fits. shall we check?"
+    },
+    {
+     "see": "is very sure with little to go on",
+     "means": "may think the text always tells",
+     "next": "try two other meanings in the same sentence; do they fit too?"
+    },
+    {
+     "see": "already knows the word",
+     "means": "then there is nothing to work out",
+     "next": "ask: would a person who does not know it find out here?"
+    },
+    {
+     "see": "says: ask somebody, or look it up",
+     "means": "a good answer",
+     "next": "do it together"
+    }
+   ],
+   "safety": "online dictionary: an adult opens the page and stays near"
+  },
+  {
+   "id": "hide-a-meaning",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "something you can eat",
+      "a way of moving",
+      "a way a person can feel",
+      "something you use to clean or mend things"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "you both make up a word that does not exist | child secretly gives it a meaning: {kind}",
+   "ask": "child writes two sentences with the word, so that you can find the meaning without being told | you say what you think it means and which words told you | then change places | ask: which of your words gave it away? what could you take out to make it harder?",
+   "watch": [
+    {
+     "see": "puts in what happens next, or an example",
+     "means": "may know what helps a reader",
+     "next": "make it harder: only one clue"
+    },
+    {
+     "see": "writes: it means ...",
+     "means": "a clue that says the meaning; many books do that too",
+     "next": "ask for one that shows it without saying it"
+    },
+    {
+     "see": "the sentence would fit many words",
+     "means": "easy to do; the writer knows the secret",
+     "next": "name two other meanings that fit; what could you add?"
+    },
+    {
+     "see": "tells the sentences and does not want to write",
+     "means": "the clues are the skill here, not the writing",
+     "next": "you write while child talks"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names for six or seven kinds of clue": "practice in working out meanings helped more than learning the names, says a review reported by Shanahan",
+  "using the sentence to guess which word is printed": "decoding-words covers why not",
+  "word parts such as un- and re-": "a card in decoding-words uses them"
+ },
+ "sources": [
+  "https://www.readingrockets.org/blogs/shanahan-literacy/teaching-students-use-context",
+  "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC-practice-guide-reading-intervention-full-text.pdf",
+  "https://doi.org/10.3102/00346543069003261 (abstract only)"
+ ],
+ "lines": {
+  "kind": "look at the word in capitals. how does the sentence help you with its meaning?",
+  "kind.says": "the sentence tells you what the word means",
+  "kind.ex": "the sentence names some of them, so you can see what they have in common",
+  "kind.opp": "the sentence sets the word against its opposite",
+  "made-up.race": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.race.why": "she ran far and fell asleep in her coat; very tired explains both",
+  "made-up.rice": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.rice.why": "no lunch, then three bowls: he was very hungry",
+  "made-up.floor": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.floor.why": "they slid; shiny fits the bright hall, but slippery is what makes people slide",
+  "made-up.box": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.box.why": "it was small, yet four people had to lift it, so it was heavy",
+  "made-up.cave": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.cave.why": "they could not see their hands, so it was dark; warm is a second fact",
+  "made-up.jar": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.jar.why": "her question tells that all the cookies are gone",
+  "made-up.wall": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.wall.why": "he fell off near the top, so he must have tried",
+  "made-up.puppy": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.puppy.why": "the laughing points the wrong way; alone, rain and cried tell more",
+  "made-up.tea": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.tea.why": "he blew on it and waited; people do that with hot tea",
+  "made-up.shop": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.shop.why": "it is small and it was for sale; that fits hundreds of things",
+  "made-up.hat": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.hat.why": "nothing says what the hat is like; many words would fit",
+  "made-up.spoon": "one word is made up; it is in capitals. what does it mean here, as far as the text tells?",
+  "made-up.spoon.why": "nothing in the text tells what the spoon is like"
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "topic": "distributive-property-intro",
+ "understand": {
+  "split": "one number can be split; each part is multiplied; the products are added",
+  "every": "every group has both parts in it, so both parts are multiplied",
+  "any": "any split works; some are easier",
+  "more": "you can also go a little over and take away: 6 × 19 is 6 × 20 less 6"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "tells 6 groups of 10 and 4 from 6 groups of 10, and 4 more"
+  },
+  "split": {
+   "claim": "produce",
+   "does": "finds the missing part when a product is split"
+  },
+  "work": {
+   "claim": "produce",
+   "does": "types products with a two-digit number"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "cuts a rectangle and shows that the total stays"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the part that was left out and tells how much is missing"
+  },
+  "shop": {
+   "claim": "transfer",
+   "does": "works out a price by choosing a split"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 circles with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the count for each group in a row, then count the groups"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies one part and adds the other just once, so 7 × 14 is 74",
+   "suggests": "may lose that both parts are in every group",
+   "next": "draw 7 rows of 14, cut after 10: how large is the other piece?"
+  },
+  "uses-the-whole-number": {
+   "looks": "types the whole two-digit number where one part is missing",
+   "suggests": "may not see that one part is already used",
+   "next": "look at the part that is there: 14 is 10 and what?"
+  },
+  "gives-the-product": {
+   "looks": "types a product where a part is missing",
+   "suggests": "may work out a step, not look at the gap",
+   "next": "read the line aloud up to the gap: what is still missing?"
+  },
+  "repeats-a-number": {
+   "looks": "types the number of groups again",
+   "suggests": "may look at the numbers in sight, not at the gap",
+   "next": "read the line aloud up to the gap: what is still missing?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "multiplies one part only, or multiplies a part that stands alone",
+   "suggests": "may not picture what is in each bag",
+   "next": "draw the bags with both things in them"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks the sum for one bag only",
+   "suggests": "may be guessing, or count one bag only",
+   "next": "draw all the bags; write a line for each part"
+  }
+ },
+ "tasks": [
+  {
+   "id": "in-every-bag-or-not",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "bags",
+    "fresh": "bags",
+    "things": [
+     [
+      "nuts",
+      "figs"
+     ],
+     [
+      "red beads",
+      "blue beads"
+     ],
+     [
+      "pens",
+      "pencils"
+     ],
+     [
+      "stamps",
+      "stickers"
+     ],
+     [
+      "grapes",
+      "plums"
+     ],
+     [
+      "shells",
+      "stones"
+     ]
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-still-missing",
+   "can": "split",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "splitProduct",
+   "params": {
+    "a": [
+     3,
+     9
+    ],
+    "b": [
+     12,
+     19
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "split-it-and-work-it-out",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     13,
+     29
+    ],
+    "b": [
+     3,
+     7
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cut-it-where-you-like",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 6,
+      "b": 14,
+      "t": 84,
+      "x": "6 × 10 + 6 × 4 = 60 + 24",
+      "y": "6 × 7 + 6 × 7 = 42 + 42"
+     },
+     {
+      "a": 4,
+      "b": 13,
+      "t": 52,
+      "x": "4 × 10 + 4 × 3 = 40 + 12",
+      "y": "4 × 8 + 4 × 5 = 32 + 20"
+     },
+     {
+      "a": 7,
+      "b": 12,
+      "t": 84,
+      "x": "7 × 10 + 7 × 2 = 70 + 14",
+      "y": "7 × 6 + 7 × 6 = 42 + 42"
+     },
+     {
+      "a": 5,
+      "b": 16,
+      "t": 80,
+      "x": "5 × 10 + 5 × 6 = 50 + 30",
+      "y": "5 × 8 + 5 × 8 = 40 + 40"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | scissors",
+   "setup": "draw a rectangle on squared paper, {a} squares high and {b} wide",
+   "ask": "say: how many squares are in it? cut it from top to bottom, along a line, wherever it makes the counting easy | ask: how many in each piece? how do you write that? how many together? | tape or lay it together again, choose another place: what changes, what stays? | answer: always {t} | for example {x}, or {y}",
+   "watch": [
+    {
+     "see": "cuts at an easy place, multiplies both pieces",
+     "means": "may see why both parts are multiplied",
+     "next": "ask: which cut is the easiest for you? why?"
+    },
+    {
+     "see": "counts the squares one by one",
+     "means": "right and slow",
+     "next": "ask: how many rows are in this piece? how many in one row?"
+    },
+    {
+     "see": "multiplies one piece, adds only the width of the other",
+     "means": "the usual slip",
+     "next": "lay the second piece down: is it only one row high?"
+    },
+    {
+     "see": "thinks that the total changes with the cut",
+     "means": "may look at the pieces, not at the whole",
+     "next": "put the pieces together again: did any square get lost?"
+    }
+   ],
+   "safety": "scissors: sitting down, blunt ones | thin paper strips: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "is-anything-missing",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 4,
+      "n": 13,
+      "t": 10,
+      "o": 3,
+      "line": "4 × 13 = 40 + 3 = 43",
+      "ans": "not right: 4 × 10 = 40 and 4 × 3 = 12, together 52; 9 are missing"
+     },
+     {
+      "a": 6,
+      "n": 14,
+      "t": 10,
+      "o": 4,
+      "line": "6 × 14 = 60 + 4 = 64",
+      "ans": "not right: 6 × 10 = 60 and 6 × 4 = 24, together 84; 20 are missing"
+     },
+     {
+      "a": 3,
+      "n": 12,
+      "t": 10,
+      "o": 2,
+      "line": "3 × 12 = 30 + 6 = 36",
+      "ans": "right: 3 × 10 = 30 and 3 × 2 = 6, together 36"
+     },
+     {
+      "a": 5,
+      "n": 17,
+      "t": 10,
+      "o": 7,
+      "line": "5 × 17 = 50 + 7 = 57",
+      "ans": "not right: 5 × 10 = 50 and 5 × 7 = 35, together 85; 28 are missing"
+     },
+     {
+      "a": 7,
+      "n": 15,
+      "t": 10,
+      "o": 5,
+      "line": "7 × 15 = 70 + 35 = 105",
+      "ans": "right: 7 × 10 = 70 and 7 × 5 = 35, together 105"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {line}",
+   "ask": "say: someone worked this out in the head | ask: is it right? show me with bags that each hold {t} nuts and {o} raisins, {a} bags in all | then: what would you tell that person? | answer: {ans}",
+   "watch": [
+    {
+     "see": "draws or tells how many of each are in all the bags",
+     "means": "may see that both parts are in every bag",
+     "next": "ask: write one with a mistake for me to find"
+    },
+    {
+     "see": "works out {a} × {n} another way and compares",
+     "means": "a good check",
+     "next": "ask: where in the line is the raisin part?"
+    },
+    {
+     "see": "says that it is wrong or right, no reason",
+     "means": "one of two answers",
+     "next": "draw two of the bags: what is in each?"
+    },
+    {
+     "see": "counts the raisins of one bag only",
+     "means": "may multiply the first part only",
+     "next": "ask: how many bags have raisins?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "in-your-head-at-the-shop",
+   "can": "shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "6 books, $19 each",
+      "t": 114,
+      "w1": "6 × 20 − 6 × 1",
+      "w2": "6 × 10 + 6 × 9"
+     },
+     {
+      "q": "7 tickets, $12 each",
+      "t": 84,
+      "w1": "7 × 10 + 7 × 2",
+      "w2": "7 × 6, doubled"
+     },
+     {
+      "q": "4 lamps, $25 each",
+      "t": 100,
+      "w1": "4 × 20 + 4 × 5",
+      "w2": "2 × 25, doubled"
+     },
+     {
+      "q": "8 shirts, $15 each",
+      "t": 120,
+      "w1": "8 × 10 + 8 × 5",
+      "w2": "4 × 30"
+     },
+     {
+      "q": "3 coats, $28 each",
+      "t": 84,
+      "w1": "3 × 20 + 3 × 8",
+      "w2": "3 × 30 − 3 × 2"
+     }
+    ]
+   },
+   "materials": "none | paper only for checking",
+   "setup": "say the story, nothing written",
+   "ask": "say: {q} | ask: what is the total? do it in your head, any way you like | then: how did you split it? is there another way? | answer: ${t} | for example {w1}, or {w2}",
+   "watch": [
+    {
+     "see": "chooses a split that suits the numbers, tells it",
+     "means": "may use the idea without being told",
+     "next": "ask: with which price would you do it the other way?"
+    },
+    {
+     "see": "multiplies one part, adds the other just once",
+     "means": "easy to lose in the head",
+     "next": "ask: does every one of them cost that much?"
+    },
+    {
+     "see": "writes it in columns in the head",
+     "means": "works too, more to hold in mind",
+     "next": "ask: which round number is near this price?"
+    },
+    {
+     "see": "goes over to a round number, then takes off too little or too much",
+     "means": "good start",
+     "next": "ask: how much too much for one? and for all of them?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "splits other than tens and ones": "in the cards, and in some tasks of what-is-still-missing (7 × 8 + 7 × ?)",
+  "splitting both numbers": "multi-digit-multiplication",
+  "letters for numbers": "later topic"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10520291"
+ ],
+ "lines": {
+  "bags": "Which one tells how many there are in all?",
+  "bags.why": "what is in every bag is multiplied by the number of bags; what is not in the bags is only added"
+ }
+}

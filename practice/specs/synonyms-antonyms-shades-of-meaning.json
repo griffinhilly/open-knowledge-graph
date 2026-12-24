@@ -1,0 +1,553 @@
+{
+ "topic": "synonyms-antonyms-shades-of-meaning",
+ "understand": {
+  "syn": "synonyms are words with nearly the same meaning: big, large",
+  "ant": "antonyms are opposites: early, late",
+  "go": "words that go together, such as salt and pepper, are neither",
+  "shades": "near-synonyms differ in strength (annoyed, angry, furious) or in feeling (curious, nosy)",
+  "many": "one spelling can have several meanings; the sentence shows which: bat, ring, light",
+  "limits": "many words have no opposite, such as chair; and some rows can be put in order in more than one way"
+ },
+ "can": {
+  "relate": {
+   "claim": "recognize",
+   "does": "tells near-same, opposite and going together apart"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts words in order of strength"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "uses the sentence to find which meaning is meant"
+  },
+  "act": {
+   "claim": "produce",
+   "does": "shows and explains the difference between near words"
+  },
+  "feel": {
+   "claim": "explain",
+   "does": "says what a word choice makes the reader feel"
+  }
+ },
+ "errors": {
+  "opposite-for-same": {
+   "looks": "calls opposites the same",
+   "suggests": "may be noticing only that the two words are linked",
+   "next": "use both in one sentence: can something be full and empty at once?"
+  },
+  "same-for-opposite": {
+   "looks": "calls near-synonyms opposites",
+   "suggests": "may be mixing up the two questions",
+   "next": "swap one word for the other in a sentence; does the meaning stay?"
+  },
+  "goes-together": {
+   "looks": "takes words that go together, such as bread and butter, for same or opposite",
+   "suggests": "may be thinking of things found side by side",
+   "next": "ask: does butter mean bread? is it the reverse of bread?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have started from the other end",
+   "next": "ask which end the question begins with"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two of the three",
+   "suggests": "two of the words may be close in meaning for this child",
+   "next": "use both words in sentences and compare"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks the other meaning of the same word",
+   "suggests": "may know one meaning best and use it everywhere",
+   "next": "read the sentence again and picture it: which one is in the picture?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit",
+   "suggests": "may not know it yet, or may be tapping fast",
+   "next": "read the question again and try each answer in it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-opposite-or-neither",
+   "can": "relate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "pair",
+    "groups": {
+     "syn": "nearly the same",
+     "ant": "opposites",
+     "go": "they only go together"
+    },
+    "items": [
+     {
+      "t": "begin and start",
+      "g": "syn",
+      "e": {
+       "ant": "same-for-opposite"
+      }
+     },
+     {
+      "t": "quick and fast",
+      "g": "syn",
+      "e": {
+       "ant": "same-for-opposite"
+      }
+     },
+     {
+      "t": "big and large",
+      "g": "syn",
+      "e": {
+       "ant": "same-for-opposite"
+      }
+     },
+     {
+      "t": "couch and sofa",
+      "g": "syn",
+      "e": {
+       "ant": "same-for-opposite"
+      }
+     },
+     {
+      "t": "scared and afraid",
+      "g": "syn",
+      "e": {
+       "ant": "same-for-opposite"
+      }
+     },
+     {
+      "t": "rock and stone",
+      "g": "syn",
+      "e": {
+       "ant": "same-for-opposite"
+      }
+     },
+     {
+      "t": "early and late",
+      "g": "ant",
+      "e": {
+       "syn": "opposite-for-same"
+      }
+     },
+     {
+      "t": "full and empty",
+      "g": "ant",
+      "e": {
+       "syn": "opposite-for-same"
+      }
+     },
+     {
+      "t": "push and pull",
+      "g": "ant",
+      "e": {
+       "syn": "opposite-for-same"
+      }
+     },
+     {
+      "t": "buy and sell",
+      "g": "ant",
+      "e": {
+       "syn": "opposite-for-same"
+      }
+     },
+     {
+      "t": "friend and enemy",
+      "g": "ant",
+      "e": {
+       "syn": "opposite-for-same"
+      }
+     },
+     {
+      "t": "top and bottom",
+      "g": "ant",
+      "e": {
+       "syn": "opposite-for-same"
+      }
+     },
+     {
+      "t": "bread and butter",
+      "g": "go",
+      "e": {
+       "syn": "goes-together",
+       "ant": "goes-together"
+      }
+     },
+     {
+      "t": "salt and pepper",
+      "g": "go",
+      "e": {
+       "syn": "goes-together",
+       "ant": "goes-together"
+      }
+     },
+     {
+      "t": "hand and glove",
+      "g": "go",
+      "e": {
+       "syn": "goes-together",
+       "ant": "goes-together"
+      }
+     },
+     {
+      "t": "rain and umbrella",
+      "g": "go",
+      "e": {
+       "syn": "goes-together",
+       "ant": "goes-together"
+      }
+     },
+     {
+      "t": "lock and key",
+      "g": "go",
+      "e": {
+       "syn": "goes-together",
+       "ant": "goes-together"
+      }
+     },
+     {
+      "t": "sing and dance",
+      "g": "go",
+      "e": {
+       "syn": "goes-together",
+       "ant": "goes-together"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "weak-to-strong",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "size",
+      "steps": [
+       "tiny",
+       "small",
+       "big",
+       "gigantic"
+      ]
+     },
+     {
+      "id": "heat",
+      "steps": [
+       "freezing",
+       "cool",
+       "warm",
+       "boiling"
+      ]
+     },
+     {
+      "id": "often",
+      "steps": [
+       "never",
+       "sometimes",
+       "often",
+       "always"
+      ]
+     },
+     {
+      "id": "wet",
+      "steps": [
+       "dry",
+       "damp",
+       "wet",
+       "soaked"
+      ]
+     },
+     {
+      "id": "anger",
+      "steps": [
+       "calm",
+       "annoyed",
+       "angry",
+       "furious"
+      ]
+     },
+     {
+      "id": "speed",
+      "steps": [
+       "crawl",
+       "walk",
+       "jog",
+       "sprint"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-meaning",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "meaning",
+    "pairs": [
+     {
+      "q": "The BAT flew out of the cave.",
+      "a": "an animal with wings",
+      "near": [
+       "a stick for hitting a ball"
+      ]
+     },
+     {
+      "q": "She swung the BAT, but she missed.",
+      "a": "a stick for hitting a ball",
+      "near": [
+       "an animal with wings"
+      ]
+     },
+     {
+      "q": "He wore a gold RING on his thumb.",
+      "a": "jewelry for a finger",
+      "near": [
+       "make a bell sound"
+      ]
+     },
+     {
+      "q": "Did you hear the phone RING?",
+      "a": "make a bell sound",
+      "near": [
+       "jewelry for a finger"
+      ]
+     },
+     {
+      "q": "This bag is LIGHT. I can lift it with one finger.",
+      "a": "not heavy",
+      "near": [
+       "start a flame",
+       "a lamp"
+      ]
+     },
+     {
+      "q": "Turn on the LIGHT. I cannot see.",
+      "a": "a lamp",
+      "near": [
+       "start a flame",
+       "not heavy"
+      ]
+     },
+     {
+      "q": "Dad will LIGHT the candle with a match.",
+      "a": "start a flame",
+      "near": [
+       "a lamp",
+       "not heavy"
+      ]
+     },
+     {
+      "q": "The BARK of the old oak is rough.",
+      "a": "the outside of a tree",
+      "near": [
+       "make the sound of a dog"
+      ]
+     },
+     {
+      "q": "The puppies BARK at the mail truck.",
+      "a": "make the sound of a dog",
+      "near": [
+       "the outside of a tree"
+      ]
+     },
+     {
+      "q": "A big WAVE washed over our feet.",
+      "a": "water that rises and rolls",
+      "near": [
+       "move a hand to greet"
+      ]
+     },
+     {
+      "q": "WAVE to Grandma from the window.",
+      "a": "move a hand to greet",
+      "near": [
+       "water that rises and rolls"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "act-the-difference",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "tiptoe",
+      "b": "walk",
+      "c": "stomp",
+      "d": "how heavy the steps are",
+      "more": "creep, stroll, march"
+     },
+     {
+      "a": "whisper",
+      "b": "talk",
+      "c": "shout",
+      "d": "how loud the voice is",
+      "more": "mutter, chat, yell"
+     },
+     {
+      "a": "nibble",
+      "b": "eat",
+      "c": "gobble",
+      "d": "how fast and how much",
+      "more": "peck, munch, devour"
+     },
+     {
+      "a": "glance",
+      "b": "look",
+      "c": "stare",
+      "d": "how long the eyes stay",
+      "more": "peek, watch, gaze"
+     }
+    ]
+   },
+   "materials": "paper and pencil | pretend food only",
+   "setup": "write each on its own slip: {a}, {b}, {c}",
+   "ask": "child picks a slip in secret and acts it; you say which one it was | then lay the slips in a row and ask: what changes from one end to the other? | here: {d} | then child adds one more word and says where it belongs and why | words to offer: {more} | say: people may place a word differently; the reason counts",
+   "watch": [
+    {
+     "see": "acts them so that you can tell them apart, and names the difference",
+     "means": "may feel the shades, not only the shared meaning",
+     "next": "find the word in a story and swap in a neighbor; what changes?"
+    },
+    {
+     "see": "acts two of them the same way",
+     "means": "may know them as one meaning so far",
+     "next": "act both yourself, side by side"
+    },
+    {
+     "see": "puts a new word in a place you did not expect",
+     "means": "may still be right; ask for the reason",
+     "next": "try both places in a sentence"
+    },
+    {
+     "see": "says: they all mean the same",
+     "means": "is right that they share something",
+     "next": "ask: can you tell a short story in which only one of them fits?"
+    }
+   ],
+   "safety": "clear the floor, soft shoes or bare feet; not close to an ear when shouting; nothing real in the mouth while acting"
+  },
+  {
+   "id": "same-fact-other-feeling",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Our neighbor asks a lot of questions.",
+      "w1": "curious",
+      "w2": "nosy",
+      "d": "curious sounds friendly; nosy says the questions are not welcome"
+     },
+     {
+      "line": "My aunt thinks hard before she spends money.",
+      "w1": "thrifty",
+      "w2": "stingy",
+      "d": "thrifty is praise; stingy says she does not like to share"
+     },
+     {
+      "line": "He does not change his mind, whatever we say.",
+      "w1": "determined",
+      "w2": "stubborn",
+      "d": "determined is praise; stubborn is a complaint"
+     },
+     {
+      "line": "The room is very small and full of things.",
+      "w1": "cozy",
+      "w2": "cramped",
+      "d": "cozy makes you want to stay; cramped makes you want to leave"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say the fact: {line}",
+   "ask": "say: one person says {w1}, another says {w2} | ask: do they talk about the same fact? | what does each one feel about it? | who might say which? | the difference: {d} | then child makes one sentence with each word | ask: how could you check a word you are not sure of? | hear it in other sentences, or look it up",
+   "watch": [
+    {
+     "see": "says what each word makes you feel",
+     "means": "may hear the feeling in a word",
+     "next": "look for such a word in an advertisement or a story"
+    },
+    {
+     "see": "says they mean the same",
+     "means": "right about the fact",
+     "next": "ask: which one would you like somebody to say about you, or about your room?"
+    },
+    {
+     "see": "does not know one of the words",
+     "means": "then it cannot be compared yet",
+     "next": "tell it in a short story, come back another day"
+    },
+    {
+     "see": "likes the word you did not expect",
+     "means": "people do hear words differently",
+     "next": "ask why; both of you may be right"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "words for how bodies look": "left out on purpose; there are kinder examples",
+  "learning lists of synonyms": "comparing two or three in use shows more",
+  "words with a slightly doubtful order, such as chilly and cold": "they belong on the card, where a reason counts, not in a game"
+ },
+ "sources": [
+  "https://www.readingrockets.org/classroom/classroom-strategies/semantic-gradients"
+ ],
+ "lines": {
+  "pair": "how do these two words belong together?",
+  "pair.syn": "you can put one in place of the other and the sentence means nearly the same",
+  "pair.ant": "the two pull in opposite directions",
+  "pair.go": "you often find them side by side, but they are neither the same nor opposites",
+  "size": "put these in order, from the smallest to the biggest",
+  "size.why": "think of real things: which one could sit on a fingertip? which one is bigger than a house?",
+  "heat": "put these in order, from the coldest to the hottest",
+  "heat.why": "think of water: ice first, steam last",
+  "often": "put these in order, from not at all to every time",
+  "often.why": "think of ten days: on how many of them does it happen?",
+  "wet": "put these in order, from no water to full of water",
+  "wet.why": "think of a towel: how much water could you wring out?",
+  "anger": "put these in order, from no anger to the strongest anger",
+  "anger.why": "think of a face: which word goes with the strongest one?",
+  "speed": "put these in order, from the slowest to the fastest",
+  "speed.why": "think of one person going down a path: which way gets them there last, and which way first?",
+  "meaning": "read the sentence to yourself. what does the word in capitals mean there?",
+  "meaning.why": "the same letters can have other meanings; the rest of the sentence shows which one is meant"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "title": "Ordering numbers to 20",
+ "intro": "Your child is learning to put numbers in order by finding the smallest, then the smallest of what is left. A new number has to fit both neighbors, the same row read from the other end is greatest to least, and any number from 10 to 20 is more than any one-digit number.",
+ "errors": {
+  "skips-the-gap": {
+   "means": "Your child may be going on from the end of the row, and not looking at the gap.",
+   "next": "Read the row aloud together and clap once for the gap."
+  },
+  "repeats-a-neighbor": {
+   "means": "Your child may be reading the row and not yet saying what is missing.",
+   "next": "Put a finger on the number before the gap and say what comes then."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or going the wrong way along the row.",
+   "next": "Try a shorter row on paper, with three numbers and one gap."
+  }
+ },
+ "tasks": {
+  "smallest-one-left": {
+   "title": "Smallest one left",
+   "materials": "Four number cards: {mix}. Draw a line under each number to show which way up it goes.",
+   "setup": "Mix the cards up in front of your child. Clear a strip of floor or table for the row.",
+   "say": "\"Put the least first and the greatest last.\" Ask, \"Which is the smallest one here? How do you know?\" Your child lays it at the start of the row. Then ask, \"Which is the smallest one left?\" Go on until none is left. The answer is {ord}.",
+   "watch": [
+    {
+     "see": "Finds the smallest one left each time and says why.",
+     "means": "Your child may have a way that works for any set.",
+     "next": "Try five cards, and you say nothing."
+    },
+    {
+     "see": "{slip}.",
+     "means": "Your child may go by the first digit.",
+     "next": "Ask, \"Which of these two comes before we get to ten?\""
+    },
+    {
+     "see": "Starts with the greatest and works down.",
+     "means": "It is the same order from the other end.",
+     "next": "Say, \"That works too. Now read it to me, least first.\""
+    },
+    {
+     "see": "Puts the cards in order two by two, but the row goes down between one pair and the next.",
+     "means": "Your child may look at two cards only.",
+     "next": "Read the row together from the start. Ask, \"Does it go up at every step?\""
+    },
+    {
+     "see": "Counts from one and takes a card when its number comes.",
+     "means": "It is a sure way.",
+     "next": "Ask, \"Which one could you place without counting?\""
+    }
+   ],
+   "values": {
+    "puts 10 before 6": "Puts 10 before 6",
+    "puts 12 before 5": "Puts 12 before 5",
+    "puts 13 before 2": "Puts 13 before 2",
+    "puts 11 before 4": "Puts 11 before 4"
+   },
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "one-comes-late": {
+   "title": "One comes late",
+   "materials": "Five number cards: {line}, and {late}. Draw a line under each number to show which way up it goes.",
+   "setup": "Lay these in a row with small spaces between, the least at your child's left: {line}. Keep {late} in your hand.",
+   "say": "\"These are in order, and one comes late.\" Show {late}. Ask, \"Where does it go? What tells you so?\" Your child makes room and puts it in. Then say, \"Name another number that could go there.\" The card goes {place}.",
+   "watch": [
+    {
+     "see": "Puts it right and names what is on both sides, or says that nothing is on one side.",
+     "means": "Your child may check a number against its neighbors.",
+     "next": "Try two late cards at once."
+    },
+    {
+     "see": "Puts it beside a number that is close, on the wrong side.",
+     "means": "Your child may know about where it goes, and not which side.",
+     "next": "Ask, \"Is {late} more or less than this one? So which side?\""
+    },
+    {
+     "see": "Lays it at the end without looking.",
+     "means": "The end is the easy place. For some sets it happens to be right.",
+     "next": "Read the row aloud with it in. Ask, \"Does it go up at every step?\""
+    },
+    {
+     "see": "Takes the whole row up and starts again.",
+     "means": "It works, but the order was already there.",
+     "next": "Say, \"Leave these here. Walk your card along the row.\""
+    },
+    {
+     "see": "Cannot name another number for that place.",
+     "means": "It is a harder question.",
+     "next": "Take {late} out and point to its place. Ask, \"What must a number here be more than, or less than?\""
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-card-that-spoils-it": {
+   "title": "One wrong card",
+   "materials": "Five number cards: {shown}. Draw a line under each number to show which way up it goes.",
+   "setup": "Before your child looks, lay the cards just so, from your child's left to right: {shown}.",
+   "say": "\"Toy wanted least to greatest.\" Then, \"One card is in the wrong place. The other four are fine.\" Ask, \"Which one? Where should it go? Move only one card.\" Then ask, \"How did you find it?\" The answer: move {bad} {to}.",
+   "watch": [
+    {
+     "see": "Moves {bad} to its place and checks the row.",
+     "means": "Your child may look at the whole row, not only at two cards.",
+     "next": "Your child sets up a row like this for you."
+    },
+    {
+     "see": "Stops where the row goes down, but blames the card beside {bad}.",
+     "means": "Your child has found the spot, where two cards meet.",
+     "next": "Say, \"Take that one out. Read what is left. Does it go up now?\""
+    },
+    {
+     "see": "Moves {bad}, but not to its place.",
+     "means": "Your child knows that it does not belong. Finding its place is one more step.",
+     "next": "Walk the card along the row together. Stop where the card before it is smaller and the card after it is bigger. At an end, only one side counts."
+    },
+    {
+     "see": "Moves many cards.",
+     "means": "The row ends in order, which is good.",
+     "next": "Lay it again and ask, \"Can you do it with one move?\""
+    },
+    {
+     "see": "Says that the row is fine.",
+     "means": "Your child may check only the first and the last.",
+     "next": "Read it aloud together, with your voice going up when the number goes up."
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things."
+  },
+  "greatest-first-by-phone": {
+   "title": "Orders by phone",
+   "materials": "Put the numbers {mix} on four cards for you. Write them once more, mixed, on one sheet for your child. Draw a line under each number to show which way up it goes.",
+   "setup": "Sit back to back. Your child has the sheet and you have the cards.",
+   "say": "\"We are on the phone. I want the greatest first.\" Then, \"Tell me which card to put down first, and next.\" Lay just what is said, from left to right, and do not help. Turn around and look together. Then ask, \"Now I need the least first. What is the quickest way?\" The answer is {ord}. Least first is the same row read from the other end: {up}.",
+   "watch": [
+    {
+     "see": "Calls them greatest first, then reads the row backward.",
+     "means": "Your child may know that one row holds both orders.",
+     "next": "Try five numbers."
+    },
+    {
+     "see": "Calls them least first.",
+     "means": "It is a true order, though not the one you asked for. The words may be the hard part.",
+     "next": "Say, \"Greatest means the most. Which is the most here?\""
+    },
+    {
+     "see": "Calls them as they stand on the sheet.",
+     "means": "Your child may be reading, not ordering.",
+     "next": "Ask before each one, \"Is any other number greater?\""
+    },
+    {
+     "see": "Leaves one out or calls one twice.",
+     "means": "Keeping track is hard without cards.",
+     "next": "Cross out each number once it is called."
+    },
+    {
+     "see": "Starts again from nothing for least first.",
+     "means": "It works, and it is a longer way.",
+     "next": "Ask, \"Read my row from the other end. What do you see?\""
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "gap-counting-down": {
+   "title": "Gap counting down",
+   "about": "Your child picks the number missing from a short row that counts down, with numbers from 1 to 20."
+  }
+ }
+}

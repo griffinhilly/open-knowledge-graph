@@ -1,0 +1,170 @@
+{
+ "title": "Cover, title and author",
+ "intro": "Your child is learning that a book has a name, its title, and that people made it. The author made up or chose the words and the illustrator made the pictures, and one person may do both. The cover gives clues, though the inside may still surprise.",
+ "errors": {},
+ "tasks": {
+  "book-shop": {
+   "title": "Book shop",
+   "materials": "You need {books}. Homemade books count.",
+   "setup": "Lay the books out with the covers up. Read each title twice, sliding a finger under it.",
+   "say": "You are the customer. Ask, \"May I have the book called ___?\" Say only the title and nothing about what is inside. Your child finds it. Then swap, so your child asks you for a book by its name.",
+   "watch": [
+    {
+     "see": "Finds it, and asks you for one by its title.",
+     "means": "Your child may be using titles as names. A picture on the cover can also give it away.",
+     "next": "Add a fourth book."
+    },
+    {
+     "see": "Asks for one by its picture, such as \"the one with the dog\".",
+     "means": "This is a fair way to ask. Your child knows the book by its picture.",
+     "next": "Say, \"Here it is. It is called ___.\" Say the name together."
+    },
+    {
+     "see": "Tells the story instead of the title.",
+     "means": "The title and the story may still be one thing to your child.",
+     "next": "Say, \"That is what happens. Its name is ___.\""
+    },
+    {
+     "see": "Makes up a title.",
+     "means": "Your child knows that a book has a name.",
+     "next": "Read the real one and ask which your child likes better."
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ]
+  },
+  "two-jobs": {
+   "title": "Two book jobs",
+   "materials": "Paper and crayons.",
+   "setup": "Make a one-page book. The words, one or two sentences about what happens, come from {teller}, and you write them down. The picture is made by {drawer}.",
+   "say": "Say once, \"The author makes the words. The illustrator makes the pictures.\" When you have finished, ask, \"Who was the author?\" Then, \"Who was the illustrator?\" Write both names on the page. For you to know: the author's job was done by {teller}, and the illustrator's by {drawer}.",
+   "watch": [
+    {
+     "see": "Names both jobs right.",
+     "means": "Your child may know that words and pictures are two jobs.",
+     "next": "Swap jobs on a new page and ask again."
+    },
+    {
+     "see": "{mix}",
+     "means": "{why}",
+     "next": "Ask, \"Who thought of the words? Who made the picture?\""
+    },
+    {
+     "see": "Mixes up the two words.",
+     "means": "The jobs may be clear while the names are still new.",
+     "next": "Ask, \"Who made the pictures?\" Then give the name for that job."
+    },
+    {
+     "see": "Wants to do both jobs.",
+     "means": "Many book makers do both.",
+     "next": "Let your child do both on a new page. Then the author and illustrator are one person."
+    }
+   ],
+   "values": {
+    "says you are the author because you held the pen": "Says you are the author because you held the pen.",
+    "writing down and making up look alike": "Writing down words and making them up can look alike.",
+    "says: I am the author, I made it": "Says, \"I am the author, I made it.\"",
+    "the picture is a big part of a page, so a fair idea": "The picture is a big part of the page, so this is a fair idea."
+   },
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "who-is-this": {
+   "title": "Who is this name",
+   "materials": "You need {book}. Check first that the cover names an author.",
+   "setup": "Read the title and the author's name aloud, with a finger under each.",
+   "say": "Point to the name and ask, \"This says ___. Who is that?\" Then, \"What did this person do for the book?\" Wait. Then ask, \"Who thought of the words I read?\" For you to know: a person thought of the words and wrote them, and you only read them out.",
+   "watch": [
+    {
+     "see": "Says the person wrote it or made it up.",
+     "means": "Your child may know that a book comes from someone.",
+     "next": "Ask, \"What would you ask that person?\""
+    },
+    {
+     "see": "Says the person made the pictures.",
+     "means": "That is right if one person did both jobs. Your child knows that a person made the book.",
+     "next": "Look at the cover together for one name or two. Then ask who thought of the words."
+    },
+    {
+     "see": "Says it is someone in the book.",
+     "means": "A name on a book could be anyone's.",
+     "next": "Look for that name inside. Then say what the person did."
+    },
+    {
+     "see": "Says you made up the words.",
+     "means": "You do say the words, so this is common.",
+     "next": "Read the same page twice and point out that the words are the same. Someone wrote them down."
+    },
+    {
+     "see": "Says a shop or a machine made it.",
+     "means": "That is true of the paper.",
+     "next": "Say, \"A machine printed it. A person thought it up.\""
+    },
+    {
+     "see": "Says nothing or walks off.",
+     "means": "Your child may be tired, or the game may be too long.",
+     "next": "Stop there. Another day, do one turn yourself first."
+    }
+   ]
+  },
+  "cover-clues": {
+   "title": "Cover clues",
+   "materials": "A book that is new to your child.",
+   "setup": "To start, {first}.",
+   "say": "Ask, \"What might be in this book?\" Then, \"What makes you think so?\" Read it. Go back to the cover and ask, \"What did it tell us? What did it keep secret?\" Any guess is fine.",
+   "watch": [
+    {
+     "see": "Gives a reason from what you showed or read.",
+     "means": "Your child is using clues.",
+     "next": "Read on and see what was right and what was a surprise."
+    },
+    {
+     "see": "Guesses something with no link to the cover or title.",
+     "means": "Your child has ideas of their own.",
+     "next": "Ask what made your child think so, then read."
+    },
+    {
+     "see": "Tells what is there and makes no guess.",
+     "means": "Noticing comes first, and it is a good start.",
+     "next": "Ask, \"And what might happen inside?\""
+    },
+    {
+     "see": "Wants to open it at once.",
+     "means": "Your child is ready to read.",
+     "next": "Read, and look at the cover at the end."
+    }
+   ]
+  },
+  "my-own-cover": {
+   "title": "Make a book cover",
+   "materials": "Paper folded in half, and crayons.",
+   "setup": "Make a little book about {about}. Your child tells or draws the inside first.",
+   "say": "Ask, \"What is its name?\" Write the title your child gives. Your child draws the cover. Write \"by\" and your child's name. Then read the cover to someone.",
+   "watch": [
+    {
+     "see": "Chooses a title that tells what the book is about.",
+     "means": "Your child may know what a title is for.",
+     "next": "Find a second title that would fit too."
+    },
+    {
+     "see": "Gives a whole sentence or a long tale as the title.",
+     "means": "Your child has a lot to tell.",
+     "next": "Write it down. Long titles exist."
+    },
+    {
+     "see": "Has no title.",
+     "means": "Your child may not need one yet.",
+     "next": "Offer two, and let your child choose or change one."
+    },
+    {
+     "see": "Draws a cover that does not go with the inside.",
+     "means": "It is your child's own choice.",
+     "next": "Ask your child to tell you about it."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

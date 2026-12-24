@@ -1,0 +1,285 @@
+{
+ "topic": "cover-title-author",
+ "understand": {
+  "title": "the title is the name of the book | it is not the whole story",
+  "author": "the author is a person who made up or chose the words | not the one reading aloud",
+  "illustrator": "the illustrator made the pictures | one person may do both jobs",
+  "cover": "the cover gives clues | the inside may still surprise"
+ },
+ "can": {
+  "ask-by-name": {
+   "claim": "recognize",
+   "does": "finds or asks for a book by its title"
+  },
+  "jobs": {
+   "claim": "explain",
+   "does": "says who did the author's job and who did the illustrator's"
+  },
+  "person": {
+   "claim": "explain",
+   "does": "tells what the named person on the cover did"
+  },
+  "clue": {
+   "claim": "transfer",
+   "does": "uses the cover to guess, then checks inside"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "gives own book a title, a cover and a maker's name"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "book-shop",
+   "can": "ask-by-name",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "books": [
+      "three books your child knows well",
+      "three library books that are new to you both",
+      "three books about the same kind of thing, such as animals"
+     ]
+    }
+   },
+   "materials": "{books} | homemade books count",
+   "setup": "lay them out, covers up | read each title twice, sliding a finger under it",
+   "ask": "you are the customer: may I have the book called ...? | say only the title, not what it is about | child finds it | then swap: child asks you for a book by its name",
+   "watch": [
+    {
+     "see": "finds it, and asks for one by title",
+     "means": "may use titles as names | a picture on the cover can also give it away",
+     "next": "add a fourth book"
+    },
+    {
+     "see": "asks for one by its picture, such as the one with the dog",
+     "means": "a fair way to ask | knows the book by its picture",
+     "next": "say: here it is; it is called ...; say the name together"
+    },
+    {
+     "see": "tells the story instead of the title",
+     "means": "title and story may be one thing still",
+     "next": "say: that is what happens; its name is ..."
+    },
+    {
+     "see": "makes up a title",
+     "means": "knows that a book has a name",
+     "next": "read the real one; which do you like better?"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-jobs",
+   "can": "jobs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "teller": "your child",
+      "drawer": "you",
+      "mix": "says you are the author because you held the pen",
+      "why": "writing down and making up look alike"
+     },
+     {
+      "teller": "you",
+      "drawer": "your child",
+      "mix": "says: I am the author, I made it",
+      "why": "the picture is a big part of a page, so a fair idea"
+     }
+    ]
+   },
+   "materials": "paper | crayons",
+   "setup": "make a one-page book | {teller} says what happens, in one or two sentences, and you write it down | {drawer} makes the picture",
+   "ask": "say once: the author makes the words, the illustrator makes the pictures | when done ask: who was the author? who was the illustrator? | write both names on it | answer: author is {teller}, illustrator is {drawer}",
+   "watch": [
+    {
+     "see": "names both jobs right",
+     "means": "may know that words and pictures are two jobs",
+     "next": "swap jobs on a new page, ask again"
+    },
+    {
+     "see": "{mix}",
+     "means": "{why}",
+     "next": "ask: who thought of the words? who made the picture?"
+    },
+    {
+     "see": "mixes the two words",
+     "means": "the jobs may be clear, the names are new",
+     "next": "ask: who made the pictures? then give the name for it"
+    },
+    {
+     "see": "wants to do both jobs",
+     "means": "many book makers do both",
+     "next": "let child do both on a new page: author and illustrator are then one person"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "who-is-this",
+   "can": "person",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "book": [
+      "a picture book with a story",
+      "a book of facts",
+      "a book from the library that is new to you both"
+     ]
+    }
+   },
+   "materials": "{book} | check first that the cover names an author",
+   "setup": "read the title and the author's name aloud, a finger under each",
+   "ask": "ask: this says ...; who is that? what did this person do for the book? | wait | then: who thought of the words I read to you? | answer: a person thought of the words and wrote them; you only read them out",
+   "watch": [
+    {
+     "see": "says the person wrote it or made it up",
+     "means": "may know a book comes from someone",
+     "next": "ask: what would you ask that person?"
+    },
+    {
+     "see": "says the person made the pictures",
+     "means": "right if one person did both jobs | knows that a person made the book",
+     "next": "look at the cover together for one name or two; then ask who thought of the words"
+    },
+    {
+     "see": "says it is someone in the book",
+     "means": "a name on a book could be anyone",
+     "next": "look for that name inside; then say what the person did"
+    },
+    {
+     "see": "says you made up the words",
+     "means": "you do say the words | common",
+     "next": "read the same page twice: same words; someone wrote them down"
+    },
+    {
+     "see": "says made by a shop or a machine",
+     "means": "true of the paper",
+     "next": "say: a machine printed it; a person thought it up"
+    },
+    {
+     "see": "says nothing or walks off",
+     "means": "may be tired, or the game may be too long",
+     "next": "stop there | another day, do one turn yourself first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cover-clues",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "first": [
+      "show only the picture, with the title under your hand",
+      "read only the title, with the picture hidden",
+      "show the whole cover and read the title"
+     ]
+    }
+   },
+   "materials": "a book that is new to child",
+   "setup": "{first}",
+   "ask": "ask: what might be in this book? what makes you think so? | read it | go back to the cover: what did it tell us, what did it keep secret? | any guess is fine",
+   "watch": [
+    {
+     "see": "gives a reason from what you showed",
+     "means": "uses clues",
+     "next": "read, see what was right and what was a surprise"
+    },
+    {
+     "see": "guesses something with no link to what you showed",
+     "means": "has own ideas",
+     "next": "ask what made child think so; then read"
+    },
+    {
+     "see": "tells what is there, makes no guess",
+     "means": "noticing comes first | a good start",
+     "next": "ask: and what might happen inside?"
+    },
+    {
+     "see": "wants to open it at once",
+     "means": "ready to read",
+     "next": "read; look at the cover at the end"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "my-own-cover",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "about": [
+      "something that happened today",
+      "a favorite toy",
+      "a place your child likes",
+      "a made-up animal"
+     ]
+    }
+   },
+   "materials": "paper folded in half | crayons",
+   "setup": "make a little book about {about} | child tells or draws the inside first",
+   "ask": "ask: what is its name? | you write the title child gives | child draws the cover | write: by, and child's name | read the cover to someone",
+   "watch": [
+    {
+     "see": "chooses a title that tells what it is about",
+     "means": "may know what a title is for",
+     "next": "find a second title that would fit too"
+    },
+    {
+     "see": "gives a whole sentence or a long tale as title",
+     "means": "has a lot to tell",
+     "next": "write it; long titles exist"
+    },
+    {
+     "see": "has no title",
+     "means": "may not need one yet",
+     "next": "offer two; child chooses or changes one"
+    },
+    {
+     "see": "draws a cover that does not go with the inside",
+     "means": "own choice",
+     "next": "ask child to tell about it"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any screen task": "needs a real cover; no generator draws one",
+  "which end is the front": "holding-a-book covers it",
+  "how the pictures tell the story": "picture-books and illustrations-tell-stories cover it",
+  "remembering authors' names": "names depend on the books a family has",
+  "books without a named author": "some old tales and small booklets name none; say nobody wrote the name down"
+ }
+}

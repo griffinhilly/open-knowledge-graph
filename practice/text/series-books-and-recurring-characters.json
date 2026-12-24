@@ -1,0 +1,171 @@
+{
+ "title": "Series and people who come back",
+ "intro": "Your child is learning that a series is a group of books that belong together, with the same people, the same place or world, or one long story.",
+ "errors": {
+  "must-start-at-one": {
+   "means": "Your child is being careful. Beginning with book 1 is only needed in some series.",
+   "next": "Ask, \"Does each book finish its own story?\""
+  },
+  "any-order-will-do": {
+   "means": "In many series any order will do, but not here.",
+   "next": "Ask, \"What would you not understand?\""
+  },
+  "sees-only-the-same": {
+   "means": "Your child may look at the thing that comes back.",
+   "next": "Ask, \"What does the person do this time?\""
+  },
+  "takes-the-words": {
+   "means": "Your child may have forgotten what book 1 told.",
+   "next": "Ask, \"When does he do that?\""
+  },
+  "mixes-up-the-people": {
+   "means": "Names are easy to lose.",
+   "next": "Say together what you know about each one."
+  },
+  "all-heroes-grow": {
+   "means": "Your child may think every hero gets older. That is so in some series.",
+   "next": "Read the second sentence again."
+  },
+  "one-hero-only": {
+   "means": "Your child may expect one hero, as many series have.",
+   "next": "Ask, \"What is in all three books?\""
+  },
+  "overlooks-a-small-word": {
+   "means": "Small words such as again are easy to miss.",
+   "next": "Ask, \"Which word tells you about earlier?\""
+  },
+  "gives-it-away": {
+   "means": "Your child may be full of what they know.",
+   "next": "Ask, \"What would you have liked to know before?\""
+  },
+  "must-finish": {
+   "means": "Your child may take reading for a duty.",
+   "next": "Say, \"A series is there for you, not you for it.\""
+  },
+  "does-not-use-the-earlier-books": {
+   "means": "Your child may go by their own taste.",
+   "next": "Ask, \"What has she done every time before?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  }
+ },
+ "tasks": {
+  "where-to-begin": {
+   "title": "Where to begin?",
+   "about": "This checks whether your child can say if a series can be begun anywhere."
+  },
+  "what-stays-what-changes": {
+   "title": "What stays, what changes?",
+   "about": "This checks whether your child can find what stayed, what changed and what an earlier book explains."
+  },
+  "here-they-come-again": {
+   "title": "Here they come again",
+   "materials": "Paper for notes.",
+   "setup": "Your child makes up somebody who will come back three times: {who}. Three things stay the same: something they always carry, something they always say, and something they are afraid of.",
+   "say": "\"Today tell the first small story: {first}.\" On two other days your child tells two more, each with a new trouble. Listen for the three things that stay. After the third ask, \"Did they change, or stay just as they were? Which do you want? Could somebody begin with the third story? What would they not understand?\"",
+   "watch": [
+    {
+     "see": "Brings the three things back, and they matter.",
+     "means": "Your child may see how one gets to know somebody over many books.",
+     "next": "Your child draws the cover of the fourth one."
+    },
+    {
+     "see": "Makes it somebody else each time.",
+     "means": "New ideas are pushing in.",
+     "next": "Read the notes aloud before you begin."
+    },
+    {
+     "see": "Lets the same thing happen again.",
+     "means": "Some real series are like that.",
+     "next": "Ask, \"What if this time what they always carry were lost?\""
+    },
+    {
+     "see": "Wants somebody from a show they love.",
+     "means": "That is fine. Many begin like that.",
+     "next": "Ask for one thing that is new and their own."
+    }
+   ]
+  },
+  "getting-in-at-the-middle": {
+   "title": "In at the middle",
+   "materials": "None.",
+   "setup": "Choose {from}. You are new, and want to start in the middle.",
+   "say": "\"Tell me what I need: who are they, what do they want, what must I know from before? Give no secrets away. If there is one, you may say only that there is one.\" Time to tell it: {time}. Then ask two questions. Your child decides which can be answered without spoiling. Ask, \"What did you leave out, and why?\"",
+   "watch": [
+    {
+     "see": "Says just enough and guards the secret.",
+     "means": "Your child may know what a newcomer needs.",
+     "next": "Do the same for something that you know and your child does not."
+    },
+    {
+     "see": "Tells everything from the beginning.",
+     "means": "It is all dear to them.",
+     "next": "Ask, \"What if I had only one minute before it starts?\""
+    },
+    {
+     "see": "Gives the secret away.",
+     "means": "It is hard to hold back.",
+     "next": "Laugh, and ask, \"How could one hint at it?\""
+    },
+    {
+     "see": "Says that you must begin with book 1.",
+     "means": "Your child may be right for this one.",
+     "next": "Ask, \"What would I miss if I did not?\""
+    }
+   ]
+  },
+  "what-would-they-do": {
+   "title": "What would they do?",
+   "materials": "None.",
+   "setup": "Choose somebody who comes back in many stories, from a book, a comic, a show or your own tales. Now they are here: {place}.",
+   "say": "Ask, \"What would they do, and what would they say?\" After each ask, \"How do you know? What did they do before that was like it?\" Say something they would never do, and your child tells you why not. Then ask, \"What would surprise you, and would you still believe it?\"",
+   "watch": [
+    {
+     "see": "Gives a proof from an earlier story.",
+     "means": "Your child may know the person, not only the name.",
+     "next": "Let two people from different series meet there."
+    },
+    {
+     "see": "Says what they would do themselves.",
+     "means": "That is easy to slip into.",
+     "next": "Ask, \"And is that how they are?\""
+    },
+    {
+     "see": "Knows only how they look.",
+     "means": "Your child has perhaps seen few stories.",
+     "next": "Choose somebody your child knows better."
+    },
+    {
+     "see": "The two of you disagree.",
+     "means": "That is good. Both look for proof.",
+     "next": "Whoever finds two proofs may go on."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "start": "This is what you know about a series. Where can you begin? Tap one. Then tap the check mark.",
+  "start.a": "Each book has its own story and finishes it, so you can begin where you like.",
+  "start.b": "One story goes on from book to book. If you begin later, you miss what came before.",
+  "stay.bell": "What has changed? Tap one. Then tap the check mark.",
+  "stay.bell.why": "It is the same bell and another Dot. Writers often repeat a scene to show a change.",
+  "stay.buttons": "How does Gus feel in book 3? Tap one. Then tap the check mark.",
+  "stay.buttons.why": "Book 1 told us what the counting means. Readers of a series know such signs.",
+  "stay.plum": "What does book 3 give us? Tap one. Then tap the check mark.",
+  "stay.plum.why": "He is the same man. Now we know more about him, so he looks different to us.",
+  "stay.grow": "Who gets older? Tap one. Then tap the check mark.",
+  "stay.grow.why": "In some series the people grow up, and in others time stands still. Both are common.",
+  "stay.town": "What holds this series together? Tap one. Then tap the check mark.",
+  "stay.town.why": "The hero changes, but the place stays. A series can also share a world and not a hero.",
+  "stay.cellar": "What can you guess? Tap one. Then tap the check mark.",
+  "stay.cellar.why": "The word again tells you that there was an earlier time, most likely in book 1 or 2.",
+  "stay.secret": "What can you say without spoiling it? Tap one. Then tap the check mark.",
+  "stay.secret.why": "Your friend can still find out alone. The other two take that away.",
+  "stay.bored": "What can Omar do? Tap one. Then tap the check mark.",
+  "stay.bored.why": "You may leave a series at any time and come back later, or not.",
+  "stay.guess": "What will Ada most likely do? Tap one. Then tap the check mark.",
+  "stay.guess.why": "She has done so five times. But a writer may surprise you."
+ }
+}

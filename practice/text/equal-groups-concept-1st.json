@@ -1,0 +1,149 @@
+{
+ "title": "Equal groups and repeated adding",
+ "intro": "Your child is learning that a picture, words and a sum can tell the same thing: 3 groups of 2 is 2 + 2 + 2.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be adding the number of plates and the number on one plate, or may have miscounted.",
+   "next": "Draw 3 circles with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child may lose track of the groups while counting on.",
+   "next": "Write the count for each group in a row, then count the groups."
+  },
+  "counts-one-group": {
+   "means": "Your child may stop after the first group.",
+   "next": "Point to each group in turn and ask, \"Does this one count too?\""
+  },
+  "one-off": {
+   "means": "Your child may have missed a dot or counted one twice.",
+   "next": "Count each plate aloud, write its number beside it, then add."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may mix up how many groups with how many are in each, or miscount the groups.",
+   "next": "Draw the circles first, then the dots. Write the number of dots in each circle."
+  },
+  "mostly-equal": {
+   "means": "Your child may accept it when most of the numbers are the same.",
+   "next": "Read every number aloud and ask, \"Are they all the same?\""
+  },
+  "goes-by-the-total": {
+   "means": "Your child may be looking at the total, or may think that any sum shows equal groups.",
+   "next": "Draw a circle with dots for each number."
+  },
+  "wrong-group": {
+   "means": "It may be a slip, or a guess between two choices.",
+   "next": "Draw a circle with dots for each number."
+  },
+  "counts-the-groups": {
+   "means": "Your child gave the number of plates or rows, and may be counting the groups and not the dots.",
+   "next": "Touch one group and ask, \"How many dots are in here? How many in all of them?\""
+  }
+ },
+ "tasks": {
+  "dots-on-plates": {
+   "title": "Dots on plates",
+   "about": "This checks whether your child can find the total of a few equal groups in a picture."
+  },
+  "which-sum-fits": {
+   "title": "Which sum fits",
+   "about": "This checks whether your child can link groups in words to the sum that fits."
+  },
+  "equal-or-not": {
+   "title": "Equal or not",
+   "about": "This checks whether your child can tell if a sum shows equal groups."
+  },
+  "how-many-ways": {
+   "title": "How many ways",
+   "materials": "{n} {things}, paper and a pencil.",
+   "setup": "Put all {n} {things} in one pile.",
+   "say": "\"Put all of them into equal groups, with none left over. Write the sum that goes with it.\" Then ask, \"Which other ways can you find? How do you know when you have them all?\" Answer: {ways}.",
+   "watch": [
+    {
+     "see": "Says the groups in words and writes a sum that fits.",
+     "means": "Your child may link things, words and sum.",
+     "next": "Ask, \"Which two of your ways use the same two numbers, changed round?\""
+    },
+    {
+     "see": "Has some left over, or makes one group smaller.",
+     "means": "Your child may accept nearly equal.",
+     "next": "Have your child say how many are in each group, one after the other. Ask, \"Are they all the same?\""
+    },
+    {
+     "see": "Makes one big group, or groups of one.",
+     "means": "That is right. These count too.",
+     "next": "Ask, \"Is there any other way? If not, how can you be sure?\""
+    },
+    {
+     "see": "Writes the number of groups over and over, not the number in each.",
+     "means": "Your child may mix up the two numbers.",
+     "next": "Point to one group and ask, \"How many here?\" Write that number once for each group."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Use large blocks, spoons or socks."
+  },
+  "the-sum-that-does-not-fit": {
+   "title": "The sum that does not fit",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {g} circles with {n} dots in each. Under them write {bad} = {t}.",
+   "say": "\"A child wrote this sum for the picture.\" Ask, \"Is the total right? Does the sum fit the groups? What would you write?\" Then have your child draw the groups that do fit {bad}. Answer: the total {t} is right. {good} fits the {g} circles. {bad} fits {n} circles with {g} dots in each.",
+   "watch": [
+    {
+     "see": "Writes {good} and tells what each number stands for.",
+     "means": "Your child may keep the two numbers apart.",
+     "next": "Let your child make a sum that does not fit, and you mend it."
+    },
+    {
+     "see": "Says the sum is fine because the total is {t}.",
+     "means": "That is true about the total. Your child may not be looking at the groups yet.",
+     "next": "Ring one circle. Ask, \"How many dots are in it? Where is that number in the sum?\""
+    },
+    {
+     "see": "Takes one dot from every circle to make a group of {g}.",
+     "means": "It is a clever way to see {bad} in the same dots.",
+     "next": "Say so. Then ask what one circle shows."
+    },
+    {
+     "see": "Says the total is wrong.",
+     "means": "Your child may have miscounted.",
+     "next": "Count the dots together, then go back to the sum."
+    }
+   ]
+  },
+  "is-that-enough-to-know": {
+   "title": "Is that enough to know?",
+   "materials": "Two sheets of paper, two pencils and a book to stand up as a screen.",
+   "setup": "Sit so that neither of you sees the other one's paper.",
+   "say": "\"Draw equal groups, up to five circles with up to five dots in each. Tell me about them.\" Draw only what you hear, then compare. Next, draw your own and say, \"My circles all have the same number of dots, and {msg}.\" Ask, \"Can you draw it now? What else do you need to know?\" Answer: {need}.",
+   "watch": [
+    {
+     "see": "Tells both numbers, and asks for the missing one.",
+     "means": "Your child may know that two numbers describe equal groups.",
+     "next": "Ask, \"Which two facts did you need?\""
+    },
+    {
+     "see": "Tells only the total, or only one number.",
+     "means": "It is a start. You cannot draw the picture from that.",
+     "next": "Draw a different picture that fits what was said, and show it."
+    },
+    {
+     "see": "Starts to draw at once from your message.",
+     "means": "Your child may fill in the missing number by guessing.",
+     "next": "Show yours. Ask, \"Both fit the words. Why are they different?\""
+    },
+    {
+     "see": "Asks for one fact after another until it is clear.",
+     "means": "That is a good way.",
+     "next": "Ask, \"Could you do it with fewer questions?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fits": "Which sum goes with these groups? Tap one. Then tap the check mark.",
+  "fits.flip": "Which groups does this sum show? Tap one. Then tap the check mark.",
+  "fits.why": "The number in each group is written once for every group.",
+  "equal": "Each number in the sum is one group. Are the groups equal? Tap one. Then tap the check mark.",
+  "equal.yes": "Every number in the sum is the same. So every group is the same size.",
+  "equal.no": "At least one number is different. So the groups are not all the same size."
+ }
+}

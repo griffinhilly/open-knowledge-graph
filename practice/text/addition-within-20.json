@@ -1,0 +1,141 @@
+{
+ "title": "Adding up to 20",
+ "intro": "Your child is learning that altogether means both groups, and that a number from 11 to 19 is ten and some more. If the whole and one part are known, the other part can be found.",
+ "errors": {
+  "one-off": {
+   "means": "Your child may have counted the starting number as the first step, or lost one count.",
+   "next": "For two numbers to add, lay them out, name the first pile, then touch only the others while counting on. For a missing part, lay out the part you know, add blocks up to the whole, and count only the ones that you added."
+  },
+  "other-way-round": {
+   "means": "Your child may have mixed up plus and minus.",
+   "next": "Act it out: more come in. Ask, \"Will there be more or fewer than before?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may have kept only one of the numbers in mind, or be guessing.",
+   "next": "Lay it out with blocks and ask, \"Which numbers do we know? Do we want all of them, or the part that is missing?\""
+  },
+  "adds-what-it-sees": {
+   "means": "Your child may read every sum as \"add what you see\".",
+   "next": "Say it as a story: \"There are 8. There should be 13. How many still have to come?\""
+  }
+ },
+ "tasks": {
+  "your-way-is-fine": {
+   "title": "Your way is fine",
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards. Also paper and a pencil.",
+   "setup": "Say that the blocks stand for {who}.",
+   "say": "\"There are {a} {who}, and {b} more come. How many are there now? Use blocks, fingers, paper or just your head.\" Then ask, \"How did you work it out?\" The answer is {t}.",
+   "watch": [
+    {
+     "see": "Counts both groups from one and gets {t}.",
+     "means": "It is right, and a sure way.",
+     "next": "Ask, \"Is there a group that you do not need to count again?\""
+    },
+    {
+     "see": "Goes on from one of the numbers and gets {t}.",
+     "means": "It is right. Your child keeps one number in mind.",
+     "next": "Ask, \"Could you have started with the other one?\""
+    },
+    {
+     "see": "Uses ten, or a sum they know, and gets {t}.",
+     "means": "It is right. Your child puts numbers together in a handy way.",
+     "next": "Ask your child to show it to you with the blocks."
+    },
+    {
+     "see": "Says {off}.",
+     "means": "Your child may have counted the last one of the first group again.",
+     "next": "Count the first group and cover it. Touch only the ones that came."
+    },
+    {
+     "see": "Takes a long time.",
+     "means": "Your child may be working it out.",
+     "next": "Use no clock and do not hurry. Thinking time is not a mistake."
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks. Use a pencil sitting down."
+  },
+  "how-many-hide-in-the-box": {
+   "title": "Hidden in the box",
+   "materials": "{t} large blocks, or other large things that are all alike, such as spoons or playing cards. Also a box with a lid.",
+   "setup": "Before your child looks, put {h} blocks in the box with the lid on. Set the other {s} beside it.",
+   "say": "\"There are {t} altogether, the ones out here and the ones in the box.\" Your child counts the ones outside: {s}. Ask, \"How many are in the box? How can you find out without opening it?\" Then open and count. The answer is {h}.",
+   "watch": [
+    {
+     "see": "Goes on from {s} to {t}, counts the steps and gets {h}.",
+     "means": "It is right. Your child sees that a part is missing.",
+     "next": "Swap places and let your child hide some for you."
+    },
+    {
+     "see": "Takes {s} away from {t} and gets {h}.",
+     "means": "It is right. Your child uses minus for a missing part.",
+     "next": "Ask, \"Which plus sum goes with it?\""
+    },
+    {
+     "see": "Says {t}.",
+     "means": "Your child may be telling the whole and not the part.",
+     "next": "Sweep a hand over them all and say, \"{t} is all of these and those.\""
+    },
+    {
+     "see": "Says {add}.",
+     "means": "Your child may be adding the two numbers they heard.",
+     "next": "Ask, \"Can there be more in the box than there are altogether?\""
+    },
+    {
+     "see": "Shakes the box.",
+     "means": "Your child wants to know, but cannot tell how many that way.",
+     "next": "Say, \"A good guess first, then we open it.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks."
+  },
+  "the-sum-next-door": {
+   "title": "The sum next door",
+   "materials": "17 large blocks, or other large things that are all alike, such as spoons or playing cards. Keep them back at first.",
+   "setup": "Say, \"{k}. You can believe me, or check it.\"",
+   "say": "\"And {q}? More, less or the same? How do you know?\" Then show it: lay out {build}, and {move}. The answer is {ans}: {why}.",
+   "watch": [
+    {
+     "see": "Compares with the first sum and tells what changed.",
+     "means": "Your child may see how a change in the parts changes the whole.",
+     "next": "Let your child give you a sum and one next door."
+    },
+    {
+     "see": "Works it out from the start and gets {ans}.",
+     "means": "It is right. Your child did not need the first sum.",
+     "next": "Ask, \"Is it more, less or the same as the first? Why?\""
+    },
+    {
+     "see": "{sl}",
+     "means": "{slm}",
+     "next": "{sln}"
+    },
+    {
+     "see": "Guesses more, less or the same, and gives no reason.",
+     "means": "You cannot tell from this whether your child knows it.",
+     "next": "Show it with the blocks and ask, \"What came? What went?\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks or socks.",
+   "values": {
+    "put one more block to the 6": "put one more block with the 6",
+    "put one more block to the 9": "put one more block with the 9",
+    "sees one number change and not the other": "Sees one number change and not the other.",
+    "two changes at once are hard to hold": "Two changes at once are hard to hold.",
+    "lay out both sums, one above the other": "Lay out both sums, one above the other.",
+    "says 12": "Says 12.",
+    "says 13": "Says 13.",
+    "says 17": "Says 17.",
+    "may go one step the wrong way from the first sum": "Your child may go one step the wrong way from the first sum.",
+    "do it with the blocks: are there more now, or fewer?": "Do it with the blocks and ask, \"Are there more now, or fewer?\""
+   }
+  },
+  "sums-to-twenty": {
+   "title": "Sums up to twenty",
+   "about": "Your child picks the total of two numbers, with totals from 11 to 20."
+  },
+  "find-the-missing-part": {
+   "title": "Find the missing part",
+   "about": "Your child picks the missing part when one part and the total are shown."
+  }
+ }
+}

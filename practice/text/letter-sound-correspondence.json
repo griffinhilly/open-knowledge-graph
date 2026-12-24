@@ -1,0 +1,238 @@
+{
+ "title": "Letters and their sounds",
+ "intro": "Your child is learning that a letter on paper stands for a sound we say, and that the letter's name is another thing. With a few letters and their sounds your child can begin to read and write new words.",
+ "errors": {
+  "uses-name-of-w": {
+   "means": "Your child may be using the first sound of the name double-u. For many letters that works.",
+   "next": "Say, \"That is the start of its name.\" In \"web\", w sounds as at the start of \"worm\"."
+  },
+  "uses-name-of-c": {
+   "means": "Your child may be using the start of the name of c, or its second job, as in \"city\". That sound is real, but \"sun\" and \"sock\" are written with s.",
+   "next": "Say, \"It can sound like that, as in city.\" Most often c sounds as at the start of \"cat\". Show c and s side by side with a cup and a sock."
+  },
+  "other-sound": {
+   "means": "Your child may not know this letter's sound yet, or may be guessing.",
+   "next": "Play Label the house with two letters only."
+  }
+ },
+ "tasks": {
+  "label-the-house": {
+   "title": "Label the house",
+   "materials": "Paper slips as big as a hand, each with one small letter: {slips}. Tape. From around home: {things}.",
+   "setup": "Use letters your child has met. Walk to one thing at a time, with all four slips in your child's hand or on the floor in front.",
+   "say": "Say the thing's name in your usual voice, then once more with the start held or said twice. Ask, \"Which letter does it start with?\" Your child sticks that slip on the thing. For you: {ans}. One slip is left over: {spare}.",
+   "watch": [
+    {
+     "see": "Picks the letter that fits.",
+     "means": "Your child may link the first sound with its letter.",
+     "next": "Ask, \"What else could wear this letter?\""
+    },
+    {
+     "see": "Picks the first letter of their own name.",
+     "means": "That is the letter your child knows best.",
+     "next": "Say, \"That is yours. Listen: does this word start like your name?\""
+    },
+    {
+     "see": "Says the first sound but picks another letter.",
+     "means": "Your child hears it; the letter is not fixed yet.",
+     "next": "Offer two slips only, very different in shape."
+    },
+    {
+     "see": "Picks a letter for the end of the word.",
+     "means": "Your child has heard a sound that is there.",
+     "next": "Say, \"Yes, it is in there. Now just the start.\""
+    },
+    {
+     "see": "Takes any slip, or what is left.",
+     "means": "Your child may be guessing.",
+     "next": "Use one thing and two slips, and say both sounds."
+    }
+   ],
+   "safety": "You cut the tape. Make the slips too big to swallow. No climbing to stick them.",
+   "values": {
+    "a hat, a napkin, a foot of yours": "a hat, a napkin and your foot"
+   }
+  },
+  "puppet-asks-the-letter": {
+   "title": "The puppet asks",
+   "materials": "Three paper slips with small letters: {three}. A sock or toy as a puppet.",
+   "setup": "Show one slip at a time, mixed up, with no picture beside it. This time {way}.",
+   "say": "The puppet holds up a letter and asks, \"What sound do you make?\" Your child answers for the letter. For you, each sound is the one at the start of its word: {ans}. Go through the three twice, in another order.",
+   "watch": [
+    {
+     "see": "Says the sound.",
+     "means": "Your child may know this letter and its sound.",
+     "next": "Swap in one new letter and keep the other two."
+    },
+    {
+     "see": "Says the name of the letter.",
+     "means": "That is true, and it is the other thing we know about it.",
+     "next": "Say, \"That is its name. What sound does it make in this word?\" Say the word."
+    },
+    {
+     "see": "Adds a little \"uh\" after the sound.",
+     "means": "This is usual, and it counts.",
+     "next": "Say it back shorter, without correcting."
+    },
+    {
+     "see": "{namesay}.",
+     "means": "Your child is using the name to work it out, which helps for many letters.",
+     "next": "{nametell}"
+    },
+    {
+     "see": "Says the sound of a letter that looks like it.",
+     "means": "The shapes are close.",
+     "next": "Put one of the two away for some days."
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Your child may not know it yet, or may not like being asked.",
+     "next": "Have the puppet say it, sometimes wrongly on purpose, so your child is the teacher."
+    }
+   ],
+   "safety": "Make the slips too big to swallow.",
+   "values": {
+    "says the start of the name of m or s, as at the start of egg": "Says the start of the name of m or s, as at the start of \"egg\"",
+    "says the start of the name of f or n, as at the start of egg": "Says the start of the name of f or n, as at the start of \"egg\"",
+    "says the start of the name of l or r: egg for l, arm for r": "Says the start of the name of l or r: the start of \"egg\" for l, or of \"arm\" for r",
+    "says the first sound of the name": "Says the first sound of the letter's name",
+    "says the first sound of the name: dog for w, ape for h": "Says the first sound of the letter's name: as in \"dog\" for w, or as in \"ape\" for h",
+    "say: the end of its name tells you more. think of moon, or sun": "Say, \"The end of its name tells you more. Think of moon, or sun.\"",
+    "say: the end of its name tells you more. think of fish, or nose": "Say, \"The end of its name tells you more. Think of fish, or nose.\"",
+    "say: the end of its name tells you more. think of leg, or rug": "Say, \"The end of its name tells you more. Think of leg, or rug.\"",
+    "for d, v and j that is the right sound: count it. say: yes, as in dog, van, jam": "For d, v and j that is the sound you want, so count it. Say, \"Yes, as in dog, van, jam.\"",
+    "say: its name does not tell. think of web, or hat | for k the start of the name is the right sound": "Say, \"Its name does not tell. Think of web, or hat.\" For k, the start of the name is the sound you want.",
+    "m as in moon, s as in sun, t as in top": "for m, the start of \"moon\"; for s, the start of \"sun\"; for t, the start of \"top\"",
+    "f as in fish, b as in ball, n as in nose": "for f, the start of \"fish\"; for b, the start of \"ball\"; for n, the start of \"nose\"",
+    "l as in leg, p as in pan, r as in rug": "for l, the start of \"leg\"; for p, the start of \"pan\"; for r, the start of \"rug\"",
+    "d as in dog, v as in van, j as in jam": "for d, the start of \"dog\"; for v, the start of \"van\"; for j, the start of \"jam\"",
+    "h as in hat, w as in web, k as in kite": "for h, the start of \"hat\"; for w, the start of \"web\"; for k, the start of \"kite\""
+   }
+  },
+  "shopping-list": {
+   "title": "The shopping list",
+   "materials": "Paper and a pen. Sit {where}.",
+   "setup": "You write and your child tells you what to write. Keep letters out of sight, so there is nothing to choose from.",
+   "say": "\"We need {item}. What do I write first?\" Wait. Write the letter your child says, or the letter for the sound your child makes, then the rest of the word. Read it back. For you, the first letter is {ans}. Then your child adds something to the list.",
+   "watch": [
+    {
+     "see": "Says the letter, by name or by sound.",
+     "means": "Your child may go from sound to letter without help.",
+     "next": "Ask, \"What else could we buy that starts the same way?\""
+    },
+    {
+     "see": "Says another letter.",
+     "means": "It may be close in sound, or a guess.",
+     "next": "Write it, read it out and ask, \"Is that what we want to buy?\""
+    },
+    {
+     "see": "Says the sound and does not know the letter.",
+     "means": "Your child is halfway there.",
+     "next": "Show two letters and ask, \"Which one?\""
+    },
+    {
+     "see": "Says a letter that would make the same sound.",
+     "means": "This is good thinking, because c, k and s share sounds.",
+     "next": "Say, \"That would sound the same. This word happens to use another one.\""
+    },
+    {
+     "see": "Wants to write.",
+     "means": "Your child is ready to try.",
+     "next": "Let your child write the first letter, any way it comes out."
+    }
+   ],
+   "safety": "Your child sits down while holding the pen.",
+   "values": {
+    "at the kitchen table": "at the kitchen table",
+    "on a sheet stuck low on the wall": "by a sheet of paper stuck low on the wall",
+    "c; k would sound the same": "c (a k would sound the same)"
+   }
+  },
+  "swap-the-first-one": {
+   "title": "Swap the first letter",
+   "materials": "Paper slips with one small letter on each: {letters}.",
+   "setup": "Use only letters your child can already sound out. Build \"{old}\" and read it together, sliding a finger under it.",
+   "say": "\"Watch. I take this one away.\" Put {new} in front and ask, \"What does it say now?\" Your child joins the sounds with no gaps. For you, it is \"{word}\". Then your child swaps a letter and you read; silly words are fine.",
+   "watch": [
+    {
+     "see": "Reads the new word.",
+     "means": "Your child may be using the letters rather than memory.",
+     "next": "Swap in another letter, also one that gives a silly word."
+    },
+    {
+     "see": "Says each sound but cannot join them.",
+     "means": "Your child knows the letters; joining is a skill of its own.",
+     "next": "Sing the sounds into each other while a finger slides under them."
+    },
+    {
+     "see": "Says the old word again.",
+     "means": "Your child may be remembering instead of looking.",
+     "next": "Cover the end, sound the first letter, then uncover."
+    },
+    {
+     "see": "Says a word that rhymes.",
+     "means": "Your child has kept the end and lost the start.",
+     "next": "Point to the first letter and ask, \"What sound?\""
+    },
+    {
+     "see": "Looks at you for the answer.",
+     "means": "Your child is hoping for help.",
+     "next": "Wait five seconds, then say the first sound together."
+    }
+   ],
+   "safety": "Make the slips too big to swallow."
+  },
+  "one-letter-two-jobs": {
+   "title": "One letter, two jobs",
+   "materials": "Paper and a pen.",
+   "setup": "Write \"{one}\" and \"{two}\" one under the other. Point to the first letter of each: they look the same.",
+   "say": "Say both words slowly and ask, \"Do they start with the same sound?\" Then ask, \"Which one starts like {like}?\" For you, it is \"{ans}\". Say, \"{why}.\"",
+   "watch": [
+    {
+     "see": "Hears that they differ.",
+     "means": "Your child listens to the sound as well as the look.",
+     "next": "Look for another such word in a book."
+    },
+    {
+     "see": "Says they are the same, pointing to the letter.",
+     "means": "Your child is correct about the letter.",
+     "next": "Cover the words and say, \"Just listen, eyes closed.\""
+    },
+    {
+     "see": "Is cross that it is not fair.",
+     "means": "It is a fair complaint.",
+     "next": "Say, \"Yes, English does that. Most letters keep to one job at the start of a word.\""
+    },
+    {
+     "see": "Has just begun with letter sounds.",
+     "means": "This can wait.",
+     "next": "Leave it until the first job is easy."
+    }
+   ],
+   "values": {
+    "c has two jobs: most often the one in cat, and the one in city before e, i or y": "The letter c has two jobs. Most often it sounds as in cat. Before e, i or y it sounds as in city",
+    "g has two jobs: most often the one in goat, sometimes the one in giraffe": "The letter g has two jobs. Most often it sounds as in goat, and sometimes as in giraffe",
+    "s and h side by side work as a team and make one new sound": "The letters s and h side by side work as a team and make one new sound",
+    "t and h side by side work as a team and make a new sound": "The letters t and h side by side work as a team and make a new sound"
+   }
+  },
+  "starts-with-this-letter": {
+   "title": "Starts with this letter",
+   "about": "Your child sees a printed letter, without hearing its name, and taps a picture whose name starts with it."
+  }
+ },
+ "lines": {
+  "letter-w": "Look at this letter. Whose name starts with it? Tap the picture.",
+  "letter-w.why": "Worm, wind and whale start with the letter W.",
+  "letter-c": "Look at this letter. Whose name starts with it? Tap the picture.",
+  "letter-c.why": "Cat, cup, cow and carrot start with the letter C.",
+  "letter-m": "Look at this letter. Whose name starts with it? Tap the picture.",
+  "letter-m.why": "Moon, mountain and mittens start with the letter M.",
+  "letter-h": "Look at this letter. Whose name starts with it? Tap the picture.",
+  "letter-h.why": "Hat and heart start with the letter H.",
+  "letter-s": "Look at this letter. Whose name starts with it? Tap the picture.",
+  "letter-s.why": "Sun and sock start with the letter S.",
+  "letter-f": "Look at this letter. Whose name starts with it? Tap the picture.",
+  "letter-f.why": "Fish, frog and flower start with the letter F."
+ }
+}

@@ -23,60 +23,74 @@ status: validated
 # The Seven Design Principles
 
 ## Core Idea
-Design principles guide how visual elements work together to create meaning, interest, and clarity. Balance creates stability or tension, contrast creates visual interest, emphasis directs attention, movement creates flow, pattern and rhythm create structure and predictability, and unity creates coherence. These seven principles—balance, contrast, emphasis, movement, pattern, rhythm, and unity—are not rigid rules but flexible guidelines that transform isolated elements into meaningful, purposeful compositions.
+Principles are ways to put a picture together. This page names seven of them: balance, contrast, emphasis, movement, pattern, rhythm and unity. Other books name other ones too, such as proportion or variety, so the count is not fixed. Principles are tools, not laws. You do not have to use every one in a picture. You choose the ones that help your plan. A single change to a picture can often show you what one of these principles does.
 
 ## How It's Best Learned
-Learn principles by finding real examples in art and design. Create compositions that deliberately violate each principle to understand its purpose, then fix them. Study how each principle interacts with others.
+1. Learn each word with one change, and ask what is different after it.
+   Balance: move a heavy thing to the other side. Contrast: make the ground dark behind pale letters. Emphasis: make one thing much bigger.
+   Movement: draw footprints that lead to a door. Pattern: fish, shell, fish, shell. Rhythm: long gap, short, short. Unity: put the same frame around four pictures.
+2. Arrange things on a shelf by one secret word. Can somebody guess it? Use nothing breakable and nothing hot.
+3. Make a picture with two words turned up and one turned down.
+4. Choose a poster. Which word does the most work? Point to the proof.
+
+Stuck between two words? Say in your own words what has changed, then look for the name. Two words a day are enough, so do not try all seven at once.
 
 ## Common Misconceptions
-- Assuming all seven principles must be used in every design—effective design strategically chooses which principles matter most for the specific context.
-- Thinking principles are rules that can't be broken—experienced designers break rules strategically once they understand the consequences.
+- "All seven must be in every picture." Two or three can be enough.
+- "The principles are laws." They are tools, and artists leave some out on purpose.
+- "Pattern and rhythm are the same." Pattern: a piece comes back again and again. Rhythm: how the gaps go.
+- "Contrast and emphasis are the same." Contrast is a difference anywhere. Emphasis is the one place seen first.
+- "There are exactly seven." Books count in different ways.
 
 ## Questions
 
 ```yaml
-- question: "A designer creates a minimalist poster using only two colors, strong contrast, and lots of empty space — but virtually no pattern, rhythm, or movement. A critic says the design 'breaks the rules' by ignoring five of the seven principles. What is the most accurate response?"
+- question: "A poster has strong contrast and one clear main thing, but no pattern. What is true?"
   type: multiple-choice
   options:
-    - "The critic is right — all seven principles must be present for a design to be effective"
-    - "The designer is wrong — using only two principles makes the composition too limited"
-    - "The critic misunderstands the principles — they are not a checklist, and a strong design may deliberately emphasize just a few"
-    - "The designer should add pattern and rhythm to meet the minimum requirement of four active principles"
+    - "It is not finished"
+    - "It has to get a pattern too"
+    - "It can be a good poster"
+    - "It needs all seven to be good"
   answer: 2
-  explanation: "The key insight is that the seven principles are flexible guidelines, not a required checklist. A minimalist poster might deliberately maximize contrast and unity while suppressing pattern and movement — and be more effective for it. Requiring all seven principles would lead to cluttered, unfocused designs. Experienced designers choose which principles to emphasize based on their communicative goal, just as a writer might use short sentences throughout an essay without violating the rules of writing."
+  explanation: "The principles are tools. You take those that help."
 
-- question: "What is the relationship between design elements (line, shape, color, texture) and design principles (balance, contrast, emphasis, etc.)?"
+- question: "Which of these is a principle, a way to put things together?"
   type: multiple-choice
   options:
-    - "Elements and principles are the same thing, just different names for visual components"
-    - "Elements are the raw materials; principles are how you arrange those materials to create meaning"
-    - "Principles come first, then elements are selected to match them"
-    - "Elements apply to fine art; principles apply only to graphic design"
-  answer: 1
-  explanation: "Elements are your vocabulary — the individual visual building blocks (a red circle, a curved line, a rough texture). Principles are the grammar — the rules for arranging those elements into a composition that communicates effectively. Just as words alone don't make a sentence meaningful, elements alone don't make a composition effective. The principles govern how elements interact: contrast tells you to put different elements against each other; balance tells you how to distribute visual weight; emphasis tells you what to make stand out."
+    - "Red"
+    - "A thin line"
+    - "Balance"
+    - "A circle"
+  answer: 2
+  explanation: "Color, line and shape are elements, what a picture is made of. Balance is about how the parts are arranged."
 
-- question: "An effective design always uses all seven principles — balance, contrast, emphasis, movement, pattern, rhythm, and unity — to ensure nothing is missing."
+- question: "All seven words stand in every book on art, always the same seven."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about the principles. Requiring all seven in every design would produce cluttered, unfocused compositions. Different design contexts call for different principles. A minimalist layout might focus almost entirely on balance and unity. A high-energy poster might prioritize contrast, movement, and rhythm. The principles are more like dials on a mixing board than boxes on a checklist — the skill is knowing which ones to turn up for a specific goal."
+  explanation: "Books differ. Some have proportion or variety in their list."
 
-- question: "Understanding why a design principle works makes it possible to break that principle effectively when the situation calls for it."
+- question: "An artist may make a picture look as if it tips over on purpose."
   type: true-false
   answer: true
-  explanation: "This is the 'earned rule-breaking' idea central to design thinking. A designer who understands that contrast creates visual interest can deliberately suppress contrast to create a calm, low-energy mood — and do so intentionally rather than accidentally. Principles describe what effects different arrangements have on viewers. Once you understand those effects, you can choose to produce them or to deliberately avoid them. Breaking principles without understanding them produces chaos; breaking them with understanding produces creative tension."
+  explanation: "For a storm or a falling tower that can be just right."
 
-- question: "Why are the seven design principles described as 'flexible guidelines' rather than fixed rules that must always be followed?"
+- question: "Ten photos on a page have the same size. You make one five times bigger. Which principle is that, and what does it do?"
   type: short-answer
-  answer: "Because different design goals require different strategies. The principles describe how visual arrangements affect viewers (e.g., contrast creates interest, unity creates coherence), but not every effect is needed in every design. A designer selects which principles to emphasize based on the specific communicative goal, and can break principles strategically once they understand what effect the violation produces."
-  explanation: "The principles are descriptions of visual effects, not prescriptions of what every design must contain. Calling them 'guidelines' rather than rules acknowledges that design is context-dependent: what works for a minimalist logo fails for a dynamic concert poster. Experienced designers internalize the principles precisely so they can deploy and override them deliberately, not because they memorized a checklist."
+  answer: "Emphasis. People see this photo first."
+  explanation: "You could get emphasis in other ways as well, for example with one color or much empty space."
 ```
 
 ## Explainer
 
-From your study of visual perception and communication, you understand that our eyes and brains process visual information in predictable ways — we group similar things, notice differences, and follow paths of visual energy. The **seven design principles** are the toolkit for harnessing those perceptual tendencies to create compositions that communicate clearly and effectively. Think of them as the grammar of visual language: the elements (line, shape, color, value, texture, form, space) are your vocabulary, and the principles are the rules for arranging those words into coherent sentences.
+You have a pile of ten things and a blank sheet. Where will each one go?
 
-**Balance** is about distributing visual weight so the composition feels stable (or intentionally unstable). Symmetrical balance places equal weight on both sides of a central axis; asymmetrical balance uses unequal elements that still feel resolved, like a small dark shape balancing a large light one. **Contrast** creates visual interest through difference — light against dark, large against small, rough against smooth. Without contrast, compositions feel flat and monotonous. **Emphasis** directs the viewer's eye to the most important area by making it stand out through contrast, size, color, or placement — this is your focal point.
+The things are your ingredients, which artists call elements. Principles are what you do with them.
 
-**Movement** guides the viewer's eye through the composition along intentional paths, using lines, edges, color, and directional elements to create visual flow. **Pattern** organizes repeating elements to create visual texture and predictability. **Rhythm** is pattern's dynamic counterpart — the sense of tempo and pacing created by intervals, variation, and repetition. **Unity** ties everything together into a coherent whole, ensuring that all elements feel like they belong in the same composition rather than being randomly assembled.
+Balance means that neither side seems to drag the picture over. Contrast sets clearly different things together, like light by dark or big by small. Emphasis picks one spot to be noticed first. Movement leads the eye along a path. Pattern brings a piece back over and over. Rhythm spaces things like a drum beat: long, short, short. Unity makes all the parts feel like one family.
 
-The crucial thing to understand is that these principles are not a checklist — you do not need all seven in every composition. They are more like dials on a mixing board. For a minimalist poster, you might turn unity and contrast way up while keeping pattern and movement low. For a dynamic album cover, movement and rhythm might dominate. The skill is knowing which principles serve your specific communicative goal and adjusting their presence accordingly. Start by analyzing designs you admire: identify which two or three principles are doing the heaviest lifting, and you will begin to internalize how experienced designers make these choices instinctively.
+It may help to imagine a row of dials, one for each word. You can turn each dial up or down, and turning them all to full is rarely the plan. For a picture of a race, you might crank up contrast and movement. For a quiet lake at evening, you might turn up unity and rhythm instead.
+
+Try one change and watch what happens. Make one photo in a row much bigger, and your eyes go there first. Draw the same frame around four drawings, and they start to look like a set. Draw footprints toward a door, and you find yourself following them.
+
+None of these is a rule you must obey. They are tools in a box. Other books pack the box a bit differently, and artists often leave a tool inside on purpose. When you look at any picture, you can ask which tool is working hardest, and point to the place where you see it.

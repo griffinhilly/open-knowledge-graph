@@ -1,0 +1,664 @@
+{
+ "topic": "picture-graphs-read-create-2nd",
+ "understand": {
+  "key": "each picture stands for what the key says",
+  "diff": "how many more: count the extra pictures, each worth the key; or work out both rows first; both ways are right",
+  "choose": "a key is chosen: large enough to keep rows short, and one that the numbers can be split into",
+  "size": "count pictures; how large or how far apart they are drawn says nothing"
+ },
+ "can": {
+  "more": {
+   "claim": "produce",
+   "does": "finds how many more when a picture is worth 2, 3, 4, 5 or 10"
+  },
+  "key": {
+   "claim": "recognize",
+   "does": "picks a key that needs no cut pictures"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "draws one set of numbers with two keys and gives a reason for the better one"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "explains why larger pictures do not mean more"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "gives the extra pictures without the key, or one whole row, or is one picture off",
+   "suggests": "may pass over the key, give only one row, or count one picture too many or too few",
+   "next": "ring the extra pictures; write under each what it is worth"
+  },
+  "fits-only-some": {
+   "looks": "picks a key that fits one or two of the numbers",
+   "suggests": "may check only the first number",
+   "next": "try the key on each number in turn: does it come out even?"
+  },
+  "wrong-group": {
+   "looks": "picks a key that fits none of the numbers",
+   "suggests": "may be a guess, or a slip in counting by twos, threes or fives",
+   "next": "count aloud by that key: do you land on the number?"
+  },
+  "counts-the-pictures": {
+   "looks": "gives the number of stars",
+   "suggests": "may not look at what one star is worth",
+   "next": "point to the key: how many does one star stand for?"
+  },
+  "adds-instead": {
+   "looks": "adds the two rows",
+   "suggests": "may hear two numbers and add them",
+   "next": "ask: which row is longer, and by how much?"
+  },
+  "reads-one-row": {
+   "looks": "gives the number in the longer row",
+   "suggests": "may stop after reading one row",
+   "next": "read the other row too, then compare"
+  },
+  "one-picture-off": {
+   "looks": "is off by one star",
+   "suggests": "may have lost count",
+   "next": "count the stars again, a finger on each"
+  },
+  "reads-the-wrong-row": {
+   "looks": "gives the number of another row",
+   "suggests": "may lose the row on the way",
+   "next": "lay a ruler under the row that is asked for"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-a-star-worth",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "starGraph",
+   "params": {
+    "labels": [
+     "cats",
+     "dogs",
+     "birds",
+     "fish",
+     "frogs",
+     "bees",
+     "hens"
+    ],
+    "worth": [
+     2,
+     3,
+     4,
+     5,
+     10
+    ],
+    "tall": [
+     1,
+     6
+    ],
+    "asks": [
+     "read",
+     "more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-more-with-a-key",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "more-votes",
+    "pairs": [
+     {
+      "q": "Key: one picture is 2 votes. Red: 3 pictures. Blue: 2 pictures.",
+      "a": "2",
+      "near": [
+       "4",
+       "6"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 votes. Red: 5 pictures. Blue: 3 pictures.",
+      "a": "4",
+      "near": [
+       "6",
+       "10"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 votes. Red: 6 pictures. Blue: 2 pictures.",
+      "a": "8",
+      "near": [
+       "4",
+       "10",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 votes. Red: 7 pictures. Blue: 4 pictures.",
+      "a": "6",
+      "near": [
+       "3",
+       "4"
+      ]
+     },
+     {
+      "q": "Key: one picture is 2 votes. Red: 8 pictures. Blue: 3 pictures.",
+      "a": "10",
+      "near": [
+       "5",
+       "12",
+       "16"
+      ]
+     },
+     {
+      "q": "Key: one picture is 3 votes. Red: 4 pictures. Blue: 3 pictures.",
+      "a": "3",
+      "near": [
+       "6",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: one picture is 3 votes. Red: 6 pictures. Blue: 4 pictures.",
+      "a": "6",
+      "near": [
+       "2",
+       "3"
+      ]
+     },
+     {
+      "q": "Key: one picture is 3 votes. Red: 5 pictures. Blue: 2 pictures.",
+      "a": "9",
+      "near": [
+       "6",
+       "15"
+      ]
+     },
+     {
+      "q": "Key: one picture is 3 votes. Red: 7 pictures. Blue: 3 pictures.",
+      "a": "12",
+      "near": [
+       "4",
+       "15"
+      ]
+     },
+     {
+      "q": "Key: one picture is 3 votes. Red: 9 pictures. Blue: 4 pictures.",
+      "a": "15",
+      "near": [
+       "5",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 votes. Red: 4 pictures. Blue: 3 pictures.",
+      "a": "5",
+      "near": [
+       "10",
+       "20"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 votes. Red: 6 pictures. Blue: 4 pictures.",
+      "a": "10",
+      "near": [
+       "2",
+       "15",
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 votes. Red: 7 pictures. Blue: 4 pictures.",
+      "a": "15",
+      "near": [
+       "3",
+       "10"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 votes. Red: 8 pictures. Blue: 4 pictures.",
+      "a": "20",
+      "near": [
+       "4",
+       "25",
+       "40"
+      ]
+     },
+     {
+      "q": "Key: one picture is 5 votes. Red: 7 pictures. Blue: 2 pictures.",
+      "a": "25",
+      "near": [
+       "5",
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 votes. Red: 3 pictures. Blue: 2 pictures.",
+      "a": "10",
+      "near": [
+       "20",
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 votes. Red: 5 pictures. Blue: 3 pictures.",
+      "a": "20",
+      "near": [
+       "2",
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 votes. Red: 6 pictures. Blue: 3 pictures.",
+      "a": "30",
+      "near": [
+       "3",
+       "20"
+      ]
+     },
+     {
+      "q": "Key: one picture is 10 votes. Red: 7 pictures. Blue: 3 pictures.",
+      "a": "40",
+      "near": [
+       "4",
+       "30"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 votes. Red: 6 pictures. Blue: 4 pictures.",
+      "a": "8",
+      "near": [
+       "2",
+       "12"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 votes. Red: 7 pictures. Blue: 4 pictures.",
+      "a": "12",
+      "near": [
+       "3",
+       "8"
+      ]
+     },
+     {
+      "q": "Key: one picture is 4 votes. Red: 5 pictures. Blue: 1 picture.",
+      "a": "16",
+      "near": [
+       "4",
+       "12"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-key-fits",
+   "can": "key",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which-key",
+    "groups": {
+     "two": "2",
+     "three": "3",
+     "five": "5"
+    },
+    "items": [
+     {
+      "t": "4, 8 and 14",
+      "g": "two",
+      "e": {
+       "three": "wrong-group",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "2, 8 and 16",
+      "g": "two",
+      "e": {
+       "three": "wrong-group",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "4, 14 and 22",
+      "g": "two",
+      "e": {
+       "three": "wrong-group",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "8, 16 and 26",
+      "g": "two",
+      "e": {
+       "three": "wrong-group",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "6, 8 and 14",
+      "g": "two",
+      "e": {
+       "three": "fits-only-some",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "12, 16 and 22",
+      "g": "two",
+      "e": {
+       "three": "fits-only-some",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "4, 10 and 16",
+      "g": "two",
+      "e": {
+       "three": "wrong-group",
+       "five": "fits-only-some"
+      }
+     },
+     {
+      "t": "10, 14 and 18",
+      "g": "two",
+      "e": {
+       "three": "fits-only-some",
+       "five": "fits-only-some"
+      }
+     },
+     {
+      "t": "9, 15 and 21",
+      "g": "three",
+      "e": {
+       "two": "wrong-group",
+       "five": "fits-only-some"
+      }
+     },
+     {
+      "t": "3, 9 and 21",
+      "g": "three",
+      "e": {
+       "two": "wrong-group",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "6, 9 and 15",
+      "g": "three",
+      "e": {
+       "two": "fits-only-some",
+       "five": "fits-only-some"
+      }
+     },
+     {
+      "t": "12, 15 and 27",
+      "g": "three",
+      "e": {
+       "two": "fits-only-some",
+       "five": "fits-only-some"
+      }
+     },
+     {
+      "t": "9, 18 and 33",
+      "g": "three",
+      "e": {
+       "two": "fits-only-some",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "3, 12 and 27",
+      "g": "three",
+      "e": {
+       "two": "fits-only-some",
+       "five": "wrong-group"
+      }
+     },
+     {
+      "t": "15, 21 and 27",
+      "g": "three",
+      "e": {
+       "two": "wrong-group",
+       "five": "fits-only-some"
+      }
+     },
+     {
+      "t": "6, 21 and 30",
+      "g": "three",
+      "e": {
+       "two": "fits-only-some",
+       "five": "fits-only-some"
+      }
+     },
+     {
+      "t": "5, 15 and 25",
+      "g": "five",
+      "e": {
+       "two": "wrong-group",
+       "three": "fits-only-some"
+      }
+     },
+     {
+      "t": "15, 25 and 35",
+      "g": "five",
+      "e": {
+       "two": "wrong-group",
+       "three": "fits-only-some"
+      }
+     },
+     {
+      "t": "10, 15 and 35",
+      "g": "five",
+      "e": {
+       "two": "fits-only-some",
+       "three": "fits-only-some"
+      }
+     },
+     {
+      "t": "5, 20 and 35",
+      "g": "five",
+      "e": {
+       "two": "fits-only-some",
+       "three": "wrong-group"
+      }
+     },
+     {
+      "t": "15, 30 and 55",
+      "g": "five",
+      "e": {
+       "two": "fits-only-some",
+       "three": "fits-only-some"
+      }
+     },
+     {
+      "t": "20, 25 and 45",
+      "g": "five",
+      "e": {
+       "two": "fits-only-some",
+       "three": "fits-only-some"
+      }
+     },
+     {
+      "t": "5, 30 and 35",
+      "g": "five",
+      "e": {
+       "two": "fits-only-some",
+       "three": "fits-only-some"
+      }
+     },
+     {
+      "t": "10, 25 and 55",
+      "g": "five",
+      "e": {
+       "two": "fits-only-some",
+       "three": "wrong-group"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "try-two-keys",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "books read: 12, 18, 6",
+      "k": "2, 3 and 6",
+      "n": "2, 3 and 1"
+     },
+     {
+      "d": "birds seen: 20, 10, 40",
+      "k": "2, 5 and 10",
+      "n": "2, 1 and 4"
+     },
+     {
+      "d": "trees on three streets: 8, 24, 16",
+      "k": "2, 4 and 8",
+      "n": "1, 3 and 2"
+     },
+     {
+      "d": "boats in three bays: 15, 30, 45",
+      "k": "3, 5 and 15",
+      "n": "1, 2 and 3"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the numbers down: {d}",
+   "ask": "ask: which numbers could one picture stand for, so that no picture has to be cut? | some that work: {k} | draw the graph with two of them, each with its key | ask: which one would you hang on the wall? why? | with the largest of these keys the rows have {n} pictures",
+   "watch": [
+    {
+     "see": "finds keys by counting in steps, or by sharing out",
+     "means": "may see that the key must fit every number",
+     "next": "ask: which key would you take if one row had 60?"
+    },
+    {
+     "see": "takes 1",
+     "means": "that always works, with long rows",
+     "next": "ask: how many pictures is that altogether? could you save some?"
+    },
+    {
+     "see": "takes a key that fits only one of the numbers",
+     "means": "may have tested one number",
+     "next": "try it on the smallest number"
+    },
+    {
+     "see": "likes the graph with more pictures better",
+     "means": "a matter of taste; both show the same",
+     "next": "ask: which one is quicker to read? time it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "big-pictures-small-pictures",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 5,
+      "x": "elephants",
+      "y": "mice",
+      "k": 2,
+      "t": "6 elephants and 10 mice: 4 fewer elephants"
+     },
+     {
+      "a": 4,
+      "b": 7,
+      "x": "whales",
+      "y": "crabs",
+      "k": 3,
+      "t": "12 whales and 21 crabs: 9 fewer whales"
+     },
+     {
+      "a": 4,
+      "b": 6,
+      "x": "horses",
+      "y": "hens",
+      "k": 5,
+      "t": "20 horses and 30 hens: 10 fewer horses"
+     },
+     {
+      "a": 2,
+      "b": 6,
+      "x": "bears",
+      "y": "bees",
+      "k": 10,
+      "t": "20 bears and 60 bees: 40 fewer bears"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw two rows from one start line | top row: {a} large {x}, spread out so that it is the longer row | bottom row: {b} small {y}, close together | write the key: one picture is {k} animals",
+   "ask": "say: a friend sees the long row and says: there are more {x} | ask: what do you tell the friend? how many more or fewer are there really? how should the graph be drawn? | answer: {t} | same size, same spacing: then the longer row really has more",
+   "watch": [
+    {
+     "see": "uses the count and the key, and says how to draw it fairly",
+     "means": "may know what counts on a picture graph",
+     "next": "ask: large animals, small pictures: is that allowed? yes, a picture need not show the size"
+    },
+    {
+     "see": "says that the {x} have more because they are bigger",
+     "means": "may mix up the size of the animal with how many",
+     "next": "ask: does the key say anything about size?"
+    },
+    {
+     "see": "gives the difference in pictures only",
+     "means": "may forget the key at the end",
+     "next": "ask: each of these extra pictures is how many animals?"
+    },
+    {
+     "see": "says that the graph is wrong",
+     "means": "it can be read, but it misleads",
+     "next": "ask: what is right on it, and what tricks the eye?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a key of 1 and of 2": "picture-graph-creation-interpretation",
+  "half pictures": "scaled-picture-graphs",
+  "collecting": "tally-chart-data-collection-1st"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/measurement-and-data/pictograph",
+  "https://prek-math-te.stanford.edu/measurement-data/what-children-know-and-need-know-about-data",
+  "https://fpce.uc.pt/iase-web/documents/papers/icots3/BOOK1/A2-5.pdf"
+ ],
+ "lines": {
+  "more-votes": "How many more votes did red get than blue?",
+  "more-votes.why": "count how many more pictures red has, then count each one for what the key says",
+  "which-key": "One picture stands for 2, 3 or 5 things. Which key lets you draw all three numbers with whole pictures only?",
+  "which-key.two": "all three are even numbers; 3 and 5 leave something over in at least one of them",
+  "which-key.three": "all three are in the count by threes; 2 and 5 leave something over in at least one of them",
+  "which-key.five": "all three end in 5 or 0; 2 and 3 leave something over in at least one of them"
+ }
+}

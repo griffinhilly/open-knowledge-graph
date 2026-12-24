@@ -27,12 +27,23 @@ status: draft
 Picture books tell stories with both words and pictures working together. The pictures are not just decoration -- they show you what the characters look like, where the story happens, and how the characters feel. A picture book is a team effort between words and art.
 
 ## How It's Best Learned
-Read a picture book with a grown-up and look carefully at each illustration before turning the page. Talk about what you see in the pictures that the words did not say. Try covering the words and telling the story using just the pictures.
+Use any picture book: library, borrowed or homemade. Family photos with a story told over them work too.
+
+1. Look at one picture before reading. Ask how this one might feel, and what in the picture tells you.
+2. Read the words with the picture hidden and ask what your child sees in their head. Then show it and ask what it tells that the words did not.
+3. With a new book, look at pictures only and ask what is going on. Then read the words and ask what surprised you both.
+4. Later, shut the book and pick someone's name or the color of a coat. Ask who told you, the words or the picture, then go back and check.
+5. Later, write "Someone is at the door." Each of you draws a picture for it, then compare.
+
+Different answers can fit one picture, so ask for the clue. If your child names things one by one, ask what the dog is doing, and then what. If your child only wants the story, read it and look closely next time. If your child is silent, point to one thing you notice and wait.
 
 ## Common Misconceptions
-- Thinking the pictures are just there to look pretty; in good picture books, the illustrations carry important parts of the story.
-- Believing picture books are only for babies; many picture books tell complex stories that older children and adults enjoy.
-- Assuming the words tell you everything; sometimes the pictures show details the words leave out.
+- Your child listens and skips the picture. Stop and find one thing the words did not say.
+- Your child thinks the words tell everything. Hide the picture, read, then look for what is new.
+- Your child thinks the picture is what gets read aloud. Slide a finger under the words, and say that both tell the story.
+- Your child names things but tells no story. Ask what is happening, then what comes next.
+- Your child tells a different story from the pictures than the words do. That is a good use of the pictures; then hear what the writer chose.
+- You may think picture books are only for the youngest. Many suit older children and adults.
 
 ## Questions
 
@@ -75,4 +86,4 @@ Picture books are for **all ages**. Yes, little toddlers enjoy simple picture bo
 
 A cool skill to learn is to **cover the words** and see if you can tell the story using just the pictures! Or look at the pictures **before** you hear the words and imagine what the story might be. Then hear the actual words and see what you guessed right and what surprised you. This helps you understand how powerful the **illustrations** are.
 
-**Picture books** teach us that reading is not just about words. **Art** and **pictures** are part of reading too. When you read a picture book, you are reading with your eyes in two ways: reading the **words** and reading the **pictures**. That makes you a really smart reader!
+A **picture book** gives you two things to follow: **words** and **pictures**. Someone reads the print aloud, and you can study the pictures yourself, before you can read a word. Ask what the words tell, and what the pictures tell. Put the two together and you have the story.

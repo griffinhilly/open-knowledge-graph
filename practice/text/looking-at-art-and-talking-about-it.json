@@ -1,0 +1,157 @@
+{
+ "title": "Looking at art together",
+ "intro": "Your child is learning that looking longer shows more, and that any idea about a picture is welcome. Pointing to what gave the idea helps others see it. Plain words are enough, and someone made each picture and made choices.",
+ "errors": {},
+ "tasks": {
+  "what-is-going-on": {
+   "title": "What is going on",
+   "materials": "You need {picture}.",
+   "setup": "Sit side by side. Cover any title or words. Do not tell what it is meant to be.",
+   "say": "\"What is going on here?\" Wait, and count to ten in your head. Then: \"What do you see that makes you say that? Show me.\" Then: \"What else can you find?\"",
+   "watch": [
+    {
+     "see": "Tells an idea and points to something that goes with it.",
+     "means": "Your child may be linking idea and picture.",
+     "next": "Offer a different idea of your own and point to why."
+    },
+    {
+     "see": "Tells an idea and points to nothing.",
+     "means": "Your child may not know what is being asked.",
+     "next": "Show how with your own idea. Say, \"I think it is cold there, because of this.\" Point, then ask about theirs."
+    },
+    {
+     "see": "Names one thing and stops.",
+     "means": "A fair start.",
+     "next": "Ask, \"What is that one doing?\""
+    },
+    {
+     "see": "Says, I do not know.",
+     "means": "The question may be too big.",
+     "next": "Name one thing you can see, then ask, \"What do you notice?\""
+    },
+    {
+     "see": "Tells about something that is not in the picture.",
+     "means": "It reminded your child of something.",
+     "next": "Listen. Then ask which part made them think of it."
+    }
+   ]
+  },
+  "look-cover-look": {
+   "title": "Look, cover, look",
+   "materials": "You need a picture with plenty in it, and a sheet of paper to cover it.",
+   "setup": "Look together quietly while you count slowly to {n}.",
+   "say": "Cover it. \"What do you remember?\" Take turns, one thing each. Uncover it and look again. \"What is there that we did not say?\"",
+   "watch": [
+    {
+     "see": "Finds something new the second time.",
+     "means": "Looking again paid off.",
+     "next": "Cover it once more and look for {next}."
+    },
+    {
+     "see": "Remembers one or two things.",
+     "means": "That is a lot to hold in mind.",
+     "next": "Use a picture with fewer things in it."
+    },
+    {
+     "see": "Says something that is not there.",
+     "means": "Memory fills gaps, for grown-ups too.",
+     "next": "Look together and see. No harm done."
+    },
+    {
+     "see": "Peeks.",
+     "means": "Your child wants to look, which is the point.",
+     "next": "Let your child look longer, then cover it again."
+    }
+   ]
+  },
+  "which-bit-do-i-mean": {
+   "title": "Which bit do I mean",
+   "materials": "You need any picture with many parts, such as a book page, a poster or a food packet.",
+   "setup": "Sit side by side so you both see all of it. No pointing until the guess.",
+   "say": "\"I am looking at one part.\" Give clues about {clue}, but do not say what it is. Give one clue, then a second. Your child points. Then your child chooses a part and gives you clues.",
+   "watch": [
+    {
+     "see": "Gives clues that let you find it.",
+     "means": "Your child may be thinking about what you need to know.",
+     "next": "Ask for a clue without any color in it."
+    },
+    {
+     "see": "Says the name of the thing.",
+     "means": "Names come first.",
+     "next": "Say, \"Now one more, with no name. What is it like?\""
+    },
+    {
+     "see": "Points instead of telling.",
+     "means": "Your child may know it but not have the words.",
+     "next": "Say the words for your child: \"It is small, near the top.\""
+    },
+    {
+     "see": "Gives a clue that fits many things.",
+     "means": "Your child may not notice the others that fit.",
+     "next": "Point to a wrong one that fits too, and ask, \"This one?\""
+    }
+   ]
+  },
+  "two-of-the-same": {
+   "title": "Two of the same",
+   "materials": "You need two pictures of {thing} by different people, such as from two books.",
+   "setup": "Put them side by side.",
+   "say": "\"Two people made pictures of {thing}. What did they do differently?\" Wait. Things to look at: size, colors, lines and what is left out. Then: \"Which one would you like on your wall?\" Any answer is fine.",
+   "watch": [
+    {
+     "see": "Finds something about how it was made.",
+     "means": "Your child may be seeing the maker's choices.",
+     "next": "Ask, \"How would you make yours?\""
+    },
+    {
+     "see": "Talks about the things, not the making.",
+     "means": "A common place to begin.",
+     "next": "Ask, \"Which one has more lines? Show me.\""
+    },
+    {
+     "see": "Says one is good and one is bad.",
+     "means": "Liking is your child's own.",
+     "next": "Ask, \"Which part do you like? Where is it?\""
+    },
+    {
+     "see": "Says they are the same.",
+     "means": "Your child may be going by the name of the thing.",
+     "next": "Cover all but one part of each and look at those."
+    }
+   ]
+  },
+  "ask-the-artist": {
+   "title": "Ask the maker",
+   "materials": "You need something made by {who}.",
+   "setup": "Whoever made it sits beside it.",
+   "say": "\"You can ask the person who made it anything.\" If your child is stuck, you go first: \"{question}\" Listen to the answer together. The maker may also say, \"I do not know,\" or \"I do not want to tell.\"",
+   "watch": [
+    {
+     "see": "Asks a question of their own.",
+     "means": "Your child is curious about the making.",
+     "next": "Ask, \"What would you ask next?\""
+    },
+    {
+     "see": "Says what they like or do not like.",
+     "means": "That is allowed.",
+     "next": "Ask, \"Which part?\" Then ask the maker about that part."
+    },
+    {
+     "see": "Says it is ugly, or laughs.",
+     "means": "Your child may not be thinking of the maker.",
+     "next": "Say, \"Someone worked on this. Let us ask how it was made.\""
+    },
+    {
+     "see": "Says nothing.",
+     "means": "Listening is joining in.",
+     "next": "Ask your question, and let that be enough."
+    }
+   ],
+   "values": {
+    "how did you make this part?": "How did you make this part?",
+    "which part did you do first?": "Which part did you do first?",
+    "what were you thinking of here?": "What were you thinking of here?"
+   }
+  }
+ }
+}

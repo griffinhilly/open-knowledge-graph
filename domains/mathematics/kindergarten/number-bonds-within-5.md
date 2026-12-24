@@ -26,7 +26,16 @@ status: validated
 Children discover all the ways to partition a number (e.g., 5 = 2+3 = 4+1, etc.). Understanding number bonds develops flexibility in thinking about whole numbers and their parts.
 
 ## How It's Best Learned
-Use five-frames or objects. Show 5 objects split into different groups (2 and 3, 4 and 1, etc.). Draw or record the combinations with drawings.
+Use five socks, spoons or large blocks, two bowls, paper and two crayons. Small objects, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Use things too big to swallow.
+
+1. Hold up one hand with some fingers up and the others folded. How many are up, and how many folded? There are still five.
+2. Share five things into two bowls in any way. Tell both parts and the whole.
+3. Move one from one bowl to the other. What changed? What stayed?
+4. Look for every way and draw each one. Lay the drawings in order, from none and five to five and none. Swapped pairs, such as 2 and 3 and then 3 and 2, use the same two numbers.
+5. Do the same with four and with three.
+6. Hide one part: five in all and three here. How many are hidden?
+
+If your child is stuck, use three things. Move one at a time and count all of them again.
 
 ## Common Misconceptions
 - The two parts of 5 should be the same size. (Parts can be different sizes, such as 4 and 1. Five objects cannot be split into two equal groups without cutting one.)
@@ -45,7 +54,7 @@ Use five-frames or objects. Show 5 objects split into different groups (2 and 3,
     - "9 — because you add 4 and 5 together"
     - "0 — because nothing has been added yet"
   answer: 1
-  explanation: "In a number bond, the two parts must always add up to the whole. Since the whole is 5 and one part is 4, the other part must be 1, because 4 + 1 = 5. The most common mistake is thinking the parts should match (option A) or confusing the parts with the whole (option C)."
+  explanation: "In a number bond, the two parts must always add up to the whole. Since the whole is 5 and one part is 4, the other part must be 1, because 4 + 1 = 5. Parts need not match (option A). Option C adds the whole and a part, and 0 (option D) is the partner of 5, not of 4."
 
 - question: "Which of the following is NOT a valid way to break 5 into two parts?"
   type: multiple-choice
@@ -79,6 +88,6 @@ You already know how to look at a small group of things and know how many there 
 
 Think about 5 red apples in a bowl. You can put 3 on the left and 2 on the right. Or 4 on the left and 1 on the right. Or even all 5 on one side and none on the other. No matter how you split them, you always have 5 total. A **number bond** is a picture of this relationship — a whole number at the top connected to two part numbers below. It shows the **part-part-whole** relationship: the two parts fit together to make the whole.
 
-The key discovery for each number is that there are only a few ways to break it apart. For 5, the bonds are: 0 and 5, 1 and 4, 2 and 3, 3 and 2, 4 and 1, and 5 and 0. Finding all of them teaches you to think in a complete, organized way — not just one split, but all the splits. This organized thinking is the beginning of addition and subtraction facts, which you will use soon.
+There are only a few ways to break a number apart. You can share 5 between a left and a right side in six ways: 0 and 5, 1 and 4, 2 and 3, 3 and 2, 4 and 1, and 5 and 0. If swapped ones count as the same, there are three pairs: 0 and 5, 1 and 4, and 2 and 3. Finding all of them teaches you to think in a complete, organized way — not just one split, but all the splits. This organized thinking is the beginning of addition and subtraction facts, which you will use soon.
 
 One more important idea: the order of the parts doesn't change the whole. 2 and 3 make 5. 3 and 2 also make 5. This is the same group of apples, just rearranged. Noticing this — that swapping the two parts gives the same whole — is your first peek at a big mathematical rule that shows up over and over as you learn more math.

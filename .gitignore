@@ -4,6 +4,10 @@ __pycache__/
 output/
 *.png
 *.html
+# hand-built interactive explainers are source, not build output (copied into output/ by generate_topic_pages.py)
+!explainers/**/*.html
+# hand-built practice page (one shared page for every topic)
+!practice/index.html
 .DS_Store
 Thumbs.db
 nohup*.out

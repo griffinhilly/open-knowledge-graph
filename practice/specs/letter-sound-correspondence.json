@@ -1,0 +1,577 @@
+{
+ "topic": "letter-sound-correspondence",
+ "understand": {
+  "stands": "a letter on paper stands for a sound we say",
+  "name": "the name of a letter and its sound are two things | w is called double-u, and stands for the sound at the start of web",
+  "more": "some letters stand for more than one sound, and some sounds take two letters, such as sh in ship",
+  "use": "with a few letters and their sounds you can read and write new words",
+  "say": "how to say it: hold the sounds you can hold, such as mmm in moon and sss in sun; say the others short, as at the start of top; a little uh after it is fine from a child"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "hears a word, finds the letter for its first sound"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "sees a letter, says its sound"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "tells which letter to write first in a word"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads a word after its first letter was changed"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "hears that one letter can have two jobs"
+  },
+  "picture": {
+   "claim": "recognize",
+   "does": "sees a printed letter, picks the picture whose name starts with it"
+  }
+ },
+ "errors": {
+  "uses-name-of-w": {
+   "looks": "picks a word that starts like the name of w: dog, duck",
+   "suggests": "may be using the first sound of the name double-u; for many letters that works",
+   "next": "say: that is the start of its name. in web it sounds as at the start of worm"
+  },
+  "uses-name-of-c": {
+   "looks": "picks a word that starts like the name of c: sun, sock",
+   "suggests": "may be using the start of the name of c, or its second job, as in city; that sound is real, but sun and sock are written with s",
+   "next": "say: it can sound like that, as in city. most often it sounds as at the start of cat. show c and s side by side with a cup and a sock"
+  },
+  "other-sound": {
+   "looks": "picks a word with another first sound",
+   "suggests": "may not know this letter sound yet, or may be guessing",
+   "next": "play label the house with two letters only"
+  }
+ },
+ "tasks": [
+  {
+   "id": "label-the-house",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "slips": "s, b, t, m",
+      "things": "a sock, a book, a towel",
+      "ans": "s for sock, b for book, t for towel",
+      "spare": "m"
+     },
+     {
+      "slips": "p, l, r, m",
+      "things": "a cold pan, a lid, a rug",
+      "ans": "p for pan, l for lid, r for rug",
+      "spare": "m"
+     },
+     {
+      "slips": "w, b, t, s",
+      "things": "a wall, a bed, a table",
+      "ans": "w for wall, b for bed, t for table",
+      "spare": "s"
+     },
+     {
+      "slips": "h, n, f, t",
+      "things": "a hat, a napkin, a foot of yours",
+      "ans": "h for hat, n for napkin, f for foot",
+      "spare": "t"
+     }
+    ]
+   },
+   "materials": "paper slips as big as a hand with small letters: {slips} | tape | at home: {things}",
+   "setup": "use letters child has met | walk to one thing at a time, all four slips in child's hand or on the floor in front",
+   "ask": "say the word in your usual voice, then once more with the start held or said twice | ask: which letter does it start with? | child sticks that slip on the thing | answer: {ans} | one slip is left over: {spare}",
+   "watch": [
+    {
+     "see": "picks the right letter",
+     "means": "may link the first sound with its letter",
+     "next": "ask: what else could wear this letter?"
+    },
+    {
+     "see": "picks the first letter of own name",
+     "means": "that is the letter child knows best",
+     "next": "say: that is yours. listen: does this word start like your name?"
+    },
+    {
+     "see": "says the right sound, picks another letter",
+     "means": "hears it; the letter is not fixed yet",
+     "next": "put two slips only, very different in shape"
+    },
+    {
+     "see": "picks a letter for the end of the word",
+     "means": "has heard a sound that is there",
+     "next": "say: yes, it is in there. now just the start"
+    },
+    {
+     "see": "takes any slip, or what is left",
+     "means": "may be guessing",
+     "next": "one thing and two slips; say both sounds"
+    }
+   ],
+   "safety": "tape: adult cuts it | slips too big to swallow | no climbing to stick them"
+  },
+  {
+   "id": "puppet-asks-the-letter",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "way": [
+      "the puppet is on your hand",
+      "the puppet is on your child's hand, and asks you every second time"
+     ]
+    },
+    "rows": [
+     {
+      "three": "m, s, t",
+      "ans": "m as in moon, s as in sun, t as in top",
+      "namesay": "says the start of the name of m or s, as at the start of egg",
+      "nametell": "say: the end of its name tells you more. think of moon, or sun"
+     },
+     {
+      "three": "f, b, n",
+      "ans": "f as in fish, b as in ball, n as in nose",
+      "namesay": "says the start of the name of f or n, as at the start of egg",
+      "nametell": "say: the end of its name tells you more. think of fish, or nose"
+     },
+     {
+      "three": "l, p, r",
+      "ans": "l as in leg, p as in pan, r as in rug",
+      "namesay": "says the start of the name of l or r: egg for l, arm for r",
+      "nametell": "say: the end of its name tells you more. think of leg, or rug"
+     },
+     {
+      "three": "d, v, j",
+      "ans": "d as in dog, v as in van, j as in jam",
+      "namesay": "says the first sound of the name",
+      "nametell": "for d, v and j that is the right sound: count it. say: yes, as in dog, van, jam"
+     },
+     {
+      "three": "h, w, k",
+      "ans": "h as in hat, w as in web, k as in kite",
+      "namesay": "says the first sound of the name: dog for w, ape for h",
+      "nametell": "say: its name does not tell. think of web, or hat | for k the start of the name is the right sound"
+     }
+    ]
+   },
+   "materials": "three paper slips with small letters: {three} | a sock or toy as a puppet",
+   "setup": "one slip at a time, mixed up, no picture beside it | {way}",
+   "ask": "the puppet holds up a letter and asks: what sound do you make? | child answers for the letter | answer, each as at the start of the word: {ans} | go through the three twice, in another order",
+   "watch": [
+    {
+     "see": "says the sound",
+     "means": "may know this letter and its sound",
+     "next": "swap in one new letter; keep the other two"
+    },
+    {
+     "see": "says the name of the letter",
+     "means": "right, and it is the other thing we know about it",
+     "next": "say: that is its name. what sound does it make in this word? say the word"
+    },
+    {
+     "see": "adds a little uh, as in buh",
+     "means": "usual, and counts as right",
+     "next": "say it back shorter; do not correct"
+    },
+    {
+     "see": "{namesay}",
+     "means": "is using the name to work it out, which helps for many letters",
+     "next": "{nametell}"
+    },
+    {
+     "see": "says the sound of a letter that looks like it",
+     "means": "the shapes are close",
+     "next": "put one of the two away for some days"
+    },
+    {
+     "see": "says nothing",
+     "means": "may not know it yet, or not like being asked",
+     "next": "the puppet says it wrong or right: child is the teacher"
+    }
+   ],
+   "safety": "slips too big to swallow"
+  },
+  {
+   "id": "shopping-list",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "at the kitchen table",
+      "on a sheet stuck low on the wall"
+     ]
+    },
+    "rows": [
+     {
+      "item": "milk",
+      "ans": "m"
+     },
+     {
+      "item": "soap",
+      "ans": "s"
+     },
+     {
+      "item": "tomatoes",
+      "ans": "t"
+     },
+     {
+      "item": "lemons",
+      "ans": "l"
+     },
+     {
+      "item": "rice",
+      "ans": "r"
+     },
+     {
+      "item": "bananas",
+      "ans": "b"
+     },
+     {
+      "item": "carrots",
+      "ans": "c; k would sound the same"
+     }
+    ]
+   },
+   "materials": "paper and a pen | {where}",
+   "setup": "you write, child tells | no letters in sight to choose from",
+   "ask": "say: we need {item}. what do I write first? | wait | write the letter child says, or the letter for the sound child makes, then the rest of the word | read it back | answer: {ans} | then child adds something to the list",
+   "watch": [
+    {
+     "see": "says the right letter, by name or by sound",
+     "means": "may go from sound to letter without help",
+     "next": "ask: what else could we buy that starts the same way?"
+    },
+    {
+     "see": "says another letter",
+     "means": "may be close in sound, or a guess",
+     "next": "write it and read it out: is that what we want to buy?"
+    },
+    {
+     "see": "says the sound and does not know the letter",
+     "means": "halfway there",
+     "next": "show two letters: which one?"
+    },
+    {
+     "see": "says a letter that would make the same sound",
+     "means": "good thinking: c, k and s share sounds",
+     "next": "say: that would sound right; this word happens to use another one"
+    },
+    {
+     "see": "wants to write",
+     "means": "ready to try",
+     "next": "let child write the first letter, any way it comes out"
+    }
+   ],
+   "safety": "pen: sitting down"
+  },
+  {
+   "id": "swap-the-first-one",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "letters": "s, u, n, r",
+      "old": "sun",
+      "new": "r",
+      "word": "run"
+     },
+     {
+      "letters": "m, a, t, s",
+      "old": "mat",
+      "new": "s",
+      "word": "sat"
+     },
+     {
+      "letters": "p, i, n, f",
+      "old": "pin",
+      "new": "f",
+      "word": "fin"
+     },
+     {
+      "letters": "t, o, p, m",
+      "old": "top",
+      "new": "m",
+      "word": "mop"
+     },
+     {
+      "letters": "h, e, n, t",
+      "old": "hen",
+      "new": "t",
+      "word": "ten"
+     }
+    ]
+   },
+   "materials": "paper slips, one small letter on each: {letters}",
+   "setup": "only with letters child can already sound out | build {old} and read it together, sliding a finger under it",
+   "ask": "say: watch: I take this one away and put {new} in front | ask: what does it say now? | join the sounds, no gaps | answer: {word} | then child swaps, and you read; silly words are fine",
+   "watch": [
+    {
+     "see": "reads the new word",
+     "means": "may be using the letters, not remembering",
+     "next": "swap in another letter, also one that gives a silly word"
+    },
+    {
+     "see": "says each sound, cannot join them",
+     "means": "knows the letters; joining is a skill of its own",
+     "next": "sing them into each other, finger sliding"
+    },
+    {
+     "see": "says the old word again",
+     "means": "may be remembering, not looking",
+     "next": "cover the end, sound the first letter, uncover"
+    },
+    {
+     "see": "says a word that rhymes",
+     "means": "has kept the end and lost the start",
+     "next": "point to the first letter: what sound?"
+    },
+    {
+     "see": "looks at you for the answer",
+     "means": "hoping for help",
+     "next": "wait five seconds, then say the first sound with child"
+    }
+   ],
+   "safety": "slips too big to swallow"
+  },
+  {
+   "id": "one-letter-two-jobs",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "cat",
+      "two": "city",
+      "like": "sun",
+      "ans": "city",
+      "why": "c has two jobs: most often the one in cat, and the one in city before e, i or y"
+     },
+     {
+      "one": "goat",
+      "two": "giraffe",
+      "like": "jam",
+      "ans": "giraffe",
+      "why": "g has two jobs: most often the one in goat, sometimes the one in giraffe"
+     },
+     {
+      "one": "sun",
+      "two": "ship",
+      "like": "shoe",
+      "ans": "ship",
+      "why": "s and h side by side work as a team and make one new sound"
+     },
+     {
+      "one": "top",
+      "two": "thumb",
+      "like": "think",
+      "ans": "thumb",
+      "why": "t and h side by side work as a team and make a new sound"
+     }
+    ]
+   },
+   "materials": "paper and a pen",
+   "setup": "write {one} and {two} under each other | point to the first letter of each: they look the same",
+   "ask": "say both words slowly | ask: do they start with the same sound? | then: which one starts like {like}? | answer: {ans} | say: {why}",
+   "watch": [
+    {
+     "see": "hears that they differ",
+     "means": "listens to the sound, not only to the look",
+     "next": "look for another such word in a book"
+    },
+    {
+     "see": "says they are the same, pointing to the letter",
+     "means": "right about the letter",
+     "next": "cover the words: just listen, eyes closed"
+    },
+    {
+     "see": "is cross that it is not fair",
+     "means": "a fair complaint",
+     "next": "say: yes, English does that. most letters keep to one job at the start of a word"
+    },
+    {
+     "see": "has just begun with letter sounds",
+     "means": "this can wait",
+     "next": "leave it until the first job is easy"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "starts-with-this-letter",
+   "can": "picture",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "pickOne",
+   "items": 8,
+   "params": {
+    "sets": [
+     {
+      "id": "letter-w",
+      "yes": [
+       "worm",
+       "wind",
+       "whale"
+      ],
+      "no": {
+       "dog": "uses-name-of-w",
+       "duck": "uses-name-of-w",
+       "moon": "other-sound",
+       "fish": "other-sound",
+       "hat": "other-sound",
+       "mountain": "other-sound",
+       "carrot": "other-sound",
+       "mittens": "other-sound"
+      },
+      "show": "Ww"
+     },
+     {
+      "id": "letter-c",
+      "yes": [
+       "cat",
+       "cup",
+       "cow",
+       "carrot"
+      ],
+      "no": {
+       "sock": "uses-name-of-c",
+       "sun": "uses-name-of-c",
+       "bell": "other-sound",
+       "moon": "other-sound",
+       "fish": "other-sound",
+       "worm": "other-sound",
+       "heart": "other-sound",
+       "flower": "other-sound"
+      },
+      "show": "Cc"
+     },
+     {
+      "id": "letter-m",
+      "yes": [
+       "moon",
+       "mountain",
+       "mittens"
+      ],
+      "no": {
+       "sun": "other-sound",
+       "ball": "other-sound",
+       "fish": "other-sound",
+       "dog": "other-sound",
+       "worm": "other-sound",
+       "whale": "other-sound",
+       "cup": "other-sound",
+       "frog": "other-sound"
+      },
+      "show": "Mm"
+     },
+     {
+      "id": "letter-h",
+      "yes": [
+       "hat",
+       "heart"
+      ],
+      "no": {
+       "cat": "other-sound",
+       "moon": "other-sound",
+       "bell": "other-sound",
+       "leaf": "other-sound",
+       "cow": "other-sound",
+       "flower": "other-sound",
+       "mountain": "other-sound",
+       "cup": "other-sound"
+      },
+      "show": "Hh"
+     },
+     {
+      "id": "letter-s",
+      "yes": [
+       "sun",
+       "sock"
+      ],
+      "no": {
+       "fish": "other-sound",
+       "ball": "other-sound",
+       "moon": "other-sound",
+       "dog": "other-sound",
+       "cow": "other-sound",
+       "heart": "other-sound",
+       "wind": "other-sound",
+       "flower": "other-sound"
+      },
+      "show": "Ss"
+     },
+     {
+      "id": "letter-f",
+      "yes": [
+       "fish",
+       "frog",
+       "flower"
+      ],
+      "no": {
+       "sun": "other-sound",
+       "bed": "other-sound",
+       "hat": "other-sound",
+       "moon": "other-sound",
+       "heart": "other-sound",
+       "carrot": "other-sound",
+       "whale": "other-sound",
+       "cow": "other-sound"
+      },
+      "show": "Ff"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "hear a single sound, tap the letter": "a browser voice cannot say single sounds; needs recordings",
+  "first sounds with no letters": "covered by phonemic-awareness",
+  "x, q and other odd letters": "leave for later",
+  "middle vowels by ear": "later; accents differ, as with pin and pen"
+ },
+ "lines": {
+  "letter-w": "look at this letter; whose name starts with it? | never say the letter name: child reads the printed letter",
+  "letter-w.why": "worm, wind and whale start with the letter W",
+  "letter-c": "look at this letter; whose name starts with it? | never say the letter name: child reads the printed letter",
+  "letter-c.why": "cat, cup, cow and carrot start with the letter C",
+  "letter-m": "look at this letter; whose name starts with it? | never say the letter name: child reads the printed letter",
+  "letter-m.why": "moon, mountain and mittens start with the letter M",
+  "letter-h": "look at this letter; whose name starts with it? | never say the letter name: child reads the printed letter",
+  "letter-h.why": "hat and heart start with the letter H",
+  "letter-s": "look at this letter; whose name starts with it? | never say the letter name: child reads the printed letter",
+  "letter-s.why": "sun and sock start with the letter S",
+  "letter-f": "look at this letter; whose name starts with it? | never say the letter name: child reads the printed letter",
+  "letter-f.why": "fish, frog and flower start with the letter F"
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "topic": "main-character-vs-supporting",
+ "understand": {
+  "main": "the main character is the one the story is mostly about: whose wish or problem do we follow? who has to choose or change?",
+  "not": "it need not be the first one named, the strongest, the nicest, the one who talks most, or the one who tells the story",
+  "more": "there can be two or more; and readers can disagree, with reasons",
+  "support": "supporting characters matter: they help, get in the way, tell the truth, or show us something about the main one",
+  "test": "take one out: what would happen then?",
+  "turn": "everyone is the main character of their own story; tell it from there and it becomes a new one"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells whom a story is mostly about, against misleading signs"
+  },
+  "does": {
+   "claim": "recognize",
+   "does": "tells what another character does for the goal of the main one"
+  },
+  "without": {
+   "claim": "explain",
+   "does": "says what would change without a supporting character"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "retells a story with another main character"
+  },
+  "book": {
+   "claim": "transfer",
+   "does": "argues who is the main character in a real book or film"
+  }
+ },
+ "errors": {
+  "first-is-main": {
+   "looks": "picks the one who is named first",
+   "suggests": "may be going by the order of names",
+   "next": "ask: whose wish do we follow to the end?"
+  },
+  "teller-is-main": {
+   "looks": "picks the one who tells the story",
+   "suggests": "may take I for the main character; often that is right, not always",
+   "next": "ask: whom is the teller talking about?"
+  },
+  "strongest-or-loudest": {
+   "looks": "picks the most powerful, the nicest or the one who talks most",
+   "suggests": "may think that main means most important in the world",
+   "next": "ask: who has something to win or lose here?"
+  },
+  "title-is-main": {
+   "looks": "picks the one named in the title",
+   "suggests": "a title is a clue, and it can point to a thing or to somebody else",
+   "next": "ask: who does the looking and choosing?"
+  },
+  "thing-for-character": {
+   "looks": "picks a thing or a place",
+   "suggests": "may be naming what the story is about, not whom",
+   "next": "ask: who wants something?"
+  },
+  "only-one-main": {
+   "looks": "picks one of two",
+   "suggests": "may think that a story has just one main character",
+   "next": "ask: could you tell it without the other one?"
+  },
+  "kind-means-help": {
+   "looks": "takes somebody who is kind or means well for a help",
+   "suggests": "may be going by how they are, not by what it does",
+   "next": "ask: is Ida nearer to her goal now?"
+  },
+  "rude-means-harm": {
+   "looks": "takes a rival or a hard truth for a trouble",
+   "suggests": "may be going by how it sounds",
+   "next": "ask: what can Ida do now that she could not before?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-story",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "main",
+    "items": [
+     {
+      "id": "drum",
+      "show": "Old Mr. Reed ran the shop. One day Tasha came in to sell her drum. She wanted money for a bike. At the door she stopped, turned around and took the drum home.",
+      "a": "Tasha",
+      "no": {
+       "Mr. Reed": "first-is-main",
+       "the drum": "thing-for-character"
+      }
+     },
+     {
+      "id": "lake",
+      "show": "I am Finn, and this is about my sister Ada. She wanted to swim across the lake. She failed twice. I held the towel. The third time, she reached the far side.",
+      "a": "Ada",
+      "no": {
+       "Finn": "teller-is-main",
+       "the towel": "thing-for-character"
+      }
+     },
+     {
+      "id": "cook",
+      "show": "The king was the strongest man in the land. His cook, Bo, wanted to see the sea. Bo saved coins for a year and left at night. At last he stood in the waves.",
+      "a": "Bo",
+      "no": {
+       "the king": "strongest-or-loudest",
+       "the sea": "thing-for-character"
+      }
+     },
+     {
+      "id": "cat",
+      "show": "A farmer, his wife and two boys slept. The cat did not. She had heard a mouse in the flour. All night she waited. At dawn she caught it, and nobody ever knew.",
+      "a": "the cat",
+      "no": {
+       "the farmer": "first-is-main",
+       "flour": "thing-for-character"
+      }
+     },
+     {
+      "id": "grim",
+      "show": "Grim wanted to steal the moon. His ladder was too short. His net tore. Kind little Mae said, “You could just look at it.” So he did, every night.",
+      "a": "Grim",
+      "no": {
+       "Mae": "strongest-or-loudest",
+       "the moon": "thing-for-character"
+      }
+     },
+     {
+      "id": "parrot",
+      "show": "The parrot talked all day. “Hurry! Careful! Left!” Jon said little. He had to get the boat home before the storm. He did, with wet feet and a smile.",
+      "a": "Jon",
+      "no": {
+       "the parrot": "strongest-or-loudest",
+       "the storm": "thing-for-character"
+      }
+     },
+     {
+      "id": "tree-house",
+      "show": "Lina wanted the tree house blue. Sam wanted it to stop wobbling. She brought paint, and he brought nails. They argued all morning. Then each of them picked up a brush and a hammer.",
+      "a": "Lina and Sam",
+      "no": {
+       "only Lina": "only-one-main",
+       "the tree house": "thing-for-character"
+      }
+     },
+     {
+      "id": "blue-dog",
+      "show": "The book is called The Blue Dog. Omar finds a toy dog on a bus. All week he looks for its owner. At last he meets a small boy who has been crying.",
+      "a": "Omar",
+      "no": {
+       "the blue dog": "title-is-main",
+       "the small boy": "strongest-or-loudest"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Ms. Bell baked for the race. Mr. Cho hung up flags. At the back stood Ivy, who had never run so far. She came last, and she laughed, because she had not stopped once.",
+      "a": "Ivy",
+      "no": {
+       "Ms. Bell": "first-is-main",
+       "Mr. Cho": "first-is-main"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-they-do",
+   "can": "does",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "does",
+    "groups": {
+     "h": "helps her",
+     "b": "gets in the way",
+     "p": "changes nothing"
+    },
+    "items": [
+     {
+      "t": "Her aunt gives her strong string.",
+      "g": "h"
+     },
+     {
+      "t": "A rival shows her a better knot.",
+      "g": "h",
+      "e": {
+       "b": "rude-means-harm"
+      }
+     },
+     {
+      "t": "A friend says, “Your kite is too heavy.” It is true.",
+      "g": "h",
+      "e": {
+       "b": "rude-means-harm"
+      }
+     },
+     {
+      "t": "A stranger finds her lost kite.",
+      "g": "h"
+     },
+     {
+      "t": "Her brother holds the kite while she runs.",
+      "g": "h"
+     },
+     {
+      "t": "Her best friend sits on the kite by mistake.",
+      "g": "b",
+      "e": {
+       "h": "kind-means-help"
+      }
+     },
+     {
+      "t": "Grandpa hides the kite so that she will rest.",
+      "g": "b",
+      "e": {
+       "h": "kind-means-help"
+      }
+     },
+     {
+      "t": "A goat eats the tail of the kite.",
+      "g": "b"
+     },
+     {
+      "t": "A smiling man at the gate sends her home.",
+      "g": "b",
+      "e": {
+       "h": "kind-means-help"
+      }
+     },
+     {
+      "t": "A boy cuts her line.",
+      "g": "b"
+     },
+     {
+      "t": "A man far away walks his dog.",
+      "g": "p"
+     },
+     {
+      "t": "A woman asks her what time it is.",
+      "g": "p"
+     },
+     {
+      "t": "Her neighbor likes red kites too.",
+      "g": "p"
+     },
+     {
+      "t": "A fisherman waves and rows on.",
+      "g": "p",
+      "e": {
+       "h": "kind-means-help"
+      }
+     },
+     {
+      "t": "A baby sleeps in the shade.",
+      "g": "p"
+     },
+     {
+      "t": "Her cousin flew a kite last summer.",
+      "g": "p"
+     },
+     {
+      "t": "A grumpy man lets her practice in his field.",
+      "g": "h",
+      "e": {
+       "b": "rude-means-harm"
+      }
+     },
+     {
+      "t": "Her little sister finds a hill with more wind.",
+      "g": "h"
+     },
+     {
+      "t": "A kind woman sends her the wrong way by mistake.",
+      "g": "b",
+      "e": {
+       "h": "kind-means-help"
+      }
+     },
+     {
+      "t": "Her uncle borrows the kite and forgets it at work.",
+      "g": "b",
+      "e": {
+       "h": "kind-means-help"
+      }
+     },
+     {
+      "t": "The mayor wears a very tall hat.",
+      "g": "p"
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-one-out",
+   "can": "without",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Nur was afraid of the dark cellar. Her brother Ali laughed at her. Then he saw her face, gave her his lamp and sat down on the top step. Nur went down, one step at a time, and came back with the jam.",
+      "out": "Ali",
+      "then": "without him nobody laughs, and nobody waits on the step; Nur might not go, or would have to find her courage in another way"
+     },
+     {
+      "story": "Every night the baker threw away the old bread. A hungry crow sat on his window and stared. The baker felt watched. He began to put the bread in a box by the door, for anybody. The crow came first.",
+      "out": "the crow",
+      "then": "without it he goes on throwing the bread away; the crow never says a word and still changes him"
+     },
+     {
+      "story": "Pia had a secret: she could not read the signs. Her friend Tom always read them aloud, very loudly. One day Tom was ill. Pia stood at the bus stop, looked at the letters, and tried.",
+      "out": "Tom",
+      "then": "he helps her and also keeps her from trying; she learns when he is away"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read or tell: {story}",
+   "ask": "ask: who is the main character? how do you know? | then: take {out} out of the story. what happens now? | one view: {then} | child tells the story once without {out}, or with somebody else in that place",
+   "watch": [
+    {
+     "see": "says what would no longer happen, or happen in another way",
+     "means": "may see what a supporting character is for",
+     "next": "do the same with a story child knows"
+    },
+    {
+     "see": "says: nothing would change",
+     "means": "may be looking at who is important, not at what they set off",
+     "next": "go through the story and stop where {out} does something"
+    },
+    {
+     "see": "finds a way for the story to work without them",
+     "means": "a good answer; the story has become another one",
+     "next": "ask: is the main character still the same at the end?"
+    },
+    {
+     "see": "picks another main character than you",
+     "means": "may have good reasons",
+     "next": "ask: whose wish do we follow?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "now-it-is-their-story",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "A girl lost her tooth in an apple and looked for it all day.",
+      "who": "the apple seller",
+      "hint": "what did they want that day? what did they see of the girl?"
+     },
+     {
+      "story": "A knight rode out to fight a dragon and came home with a cold.",
+      "who": "the dragon",
+      "hint": "what was the dragon doing when he came?"
+     },
+     {
+      "story": "A boy missed the last bus and walked home in the snow.",
+      "who": "the bus driver",
+      "hint": "did the driver see him? what was the driver in a hurry for?"
+     },
+     {
+      "story": "A dog ran away and was back for dinner.",
+      "who": "the cat of the house",
+      "hint": "was the cat glad?"
+     }
+    ]
+   },
+   "materials": "paper if child wants to write",
+   "setup": "say: {story}",
+   "ask": "say: now tell it so that it is mostly about {who} | if it helps: {hint} | then ask: what became important that was small before? who is only a supporting character now?",
+   "watch": [
+    {
+     "see": "gives the new one a wish or a problem",
+     "means": "may see what makes a main character",
+     "next": "child picks the next one to turn"
+    },
+    {
+     "see": "tells the same story with the name put in",
+     "means": "may think that being there is enough",
+     "next": "ask: what did they want that day?"
+    },
+    {
+     "see": "the old main character takes over again",
+     "means": "easy to happen",
+     "next": "ask: and where is {who} just then?"
+    },
+    {
+     "see": "makes it very short",
+     "means": "fine if it has a wish and an end",
+     "next": "ask for one thing that goes wrong"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "argue-for-your-main",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a book you both know",
+      "a film or a series you both know",
+      "a folk tale, in any language you speak",
+      "a comic"
+     ]
+    }
+   },
+   "materials": "{from}, if you have it here",
+   "setup": "choose {from} | each of you thinks of the main character and does not say it yet",
+   "ask": "both say it | each gives two reasons from the story: whose wish? who chooses? who changes? | then change sides: child argues for a different character | ask: how could we check? | go back and count: on how many pages, or in how many scenes, do we follow each one?",
+   "watch": [
+    {
+     "see": "gives reasons from the story",
+     "means": "may be able to do this with any story",
+     "next": "try one with two main characters"
+    },
+    {
+     "see": "picks their favorite",
+     "means": "liking and main are two things",
+     "next": "ask: I like the funny one best too. whom do we follow?"
+    },
+    {
+     "see": "picks another one than you and has reasons",
+     "means": "readers disagree here; the reasons count",
+     "next": "look for a scene that both of you can use"
+    },
+    {
+     "see": "says there are two or more",
+     "means": "often right",
+     "next": "ask: could you tell it with only one of them?"
+    }
+   ],
+   "safety": "film: an adult chooses it with child"
+  }
+ ],
+ "left_out": {
+  "favorite character": "characters-we-love covers it; never right or wrong",
+  "who tells the story, in detail": "a later topic, point of view"
+ },
+ "sources": [
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf",
+  "https://deepblue.lib.umich.edu/bitstream/2027.42/88014/1/RRQ.38.1.3.pdf (summary only)"
+ ],
+ "lines": {
+  "does": "Ida wants to win the kite contest with her own kite. what does this do for her goal?",
+  "does.h": "it brings her nearer to her goal, even if it is hard to hear or comes from a rival",
+  "does.b": "it makes her goal harder to reach, even if nobody meant harm",
+  "does.p": "it changes nothing for her goal, so it only fills the scene",
+  "main.drum": "who is this story mostly about?",
+  "main.drum.why": "we follow what Tasha wants and what she decides; Mr. Reed is only there when she comes",
+  "main.lake": "who is this story mostly about?",
+  "main.lake.why": "Finn tells it, but the wish and the tries are Ada’s",
+  "main.cook": "who is this story mostly about?",
+  "main.cook.why": "the king is strong, but we follow Bo’s wish until it comes true",
+  "main.cat": "who is this story mostly about?",
+  "main.cat.why": "the people sleep; the cat hears, waits and acts; a main character can be an animal",
+  "main.grim": "who is this story mostly about?",
+  "main.grim.why": "Mae is kind, but the wish, the tries and the change are Grim’s; a main character need not be nice",
+  "main.parrot": "who is this story mostly about?",
+  "main.parrot.why": "the parrot talks most, but Jon has the job to do and does it",
+  "main.tree-house": "who is this story mostly about?",
+  "main.tree-house.why": "both want something and both change; a story can have two main characters",
+  "main.blue-dog": "who is this story mostly about?",
+  "main.blue-dog.why": "the dog is in the title, but Omar does the looking and the finding",
+  "main.race": "who is this story mostly about?",
+  "main.race.why": "Ivy comes in late, but the story follows her to the end; the others get the day ready"
+ }
+}

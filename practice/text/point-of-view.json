@@ -1,0 +1,157 @@
+{
+ "title": "Who tells the story",
+ "intro": "Your child is learning that every story has a teller, and that another teller brings other facts and other feelings.",
+ "errors": {
+  "i-in-the-talk": {
+   "means": "Your child may look for the word I only.",
+   "next": "Cover what stands between the quotation marks and look again."
+  },
+  "he-she-decides": {
+   "means": "Your child may go by he and she, though the teller also says I, my or us.",
+   "next": "Ask, \"Is there an I, my, we or us outside the talk?\""
+  },
+  "feels-close": {
+   "means": "We hear the thoughts, so your child may feel as if that one were talking.",
+   "next": "Ask, \"Does the teller say I, or a name?\""
+  },
+  "teller-knows-all": {
+   "means": "Your child may not ask how the teller could know.",
+   "next": "Ask, \"Did the teller see it, or was the teller told?\""
+  },
+  "mixes-up-who-knows": {
+   "means": "Your child may tell from their own view of the scene.",
+   "next": "Draw the place and put each person in it."
+  },
+  "teller-is-the-author": {
+   "means": "Both speak to us, so they are easy to mix up.",
+   "next": "Ask, \"Can somebody of forty write as a seven-year-old?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "who-tells-it": {
+   "title": "Who tells it?",
+   "about": "This checks whether your child can tell a teller in the story from a voice outside, also with talk in it."
+  },
+  "who-knows-what": {
+   "title": "Who knows what?",
+   "about": "This checks whether your child can say what a teller can know, and where a teller is wrong."
+  },
+  "two-ends-of-the-table": {
+   "title": "Two ends of the table",
+   "materials": "A box so big that neither of you sees over it, {things}, and paper.",
+   "setup": "Stand the closed box in the middle of a table. On your side put {mine}, and on your child's side {yours}, so that each sees only one. Sit at the two ends and do not move.",
+   "say": "\"Each of us says I and tells only what we can see from the chair: I see ...\" Write both down. Ask, \"Who is right?\" Then a voice from the ceiling tells it, with he, she or your names, and both sides at once. Ask, \"What does the voice know that neither of us did?\" Last, \"Tell it so that the listener thinks there is only one thing on the table.\"",
+   "watch": [
+    {
+     "see": "Says what each of you can and cannot see.",
+     "means": "Your child may be ready to ask that of a story.",
+     "next": "Do it with a story and ask who stands where."
+    },
+    {
+     "see": "Tells what is on your side, too.",
+     "means": "Your child knows it is there from before.",
+     "next": "Change the things in secret and play again."
+    },
+    {
+     "see": "Says that both are right.",
+     "means": "Yes, each for one side.",
+     "next": "Ask, \"And who knows the most?\""
+    },
+    {
+     "see": "Mixes I and he in the ceiling voice.",
+     "means": "Switching is hard at first.",
+     "next": "You begin: on one side sits ..."
+    }
+   ],
+   "safety": "If a child under 3 or one who mouths things is near, use nothing small enough to choke on. Use nothing that breaks."
+  },
+  "from-i-to-she": {
+   "title": "A new teller",
+   "materials": "Paper and pencil, or just your voices.",
+   "setup": "Read or write down: {text}",
+   "say": "\"Tell it again {task}.\" Then ask, \"Which words had to change? What could you no longer tell? What could you add?\" One view: {view}. Then ask, \"Which of the two is more exciting here, and why?\"",
+   "watch": [
+    {
+     "see": "Changes the little words and also what is known.",
+     "means": "Your child may see that it is about knowing, not only about he and I.",
+     "next": "Try it with two tellers by turns."
+    },
+    {
+     "see": "Changes I to she and nothing else.",
+     "means": "That is a right first step.",
+     "next": "Ask, \"How does this teller know what she thinks?\""
+    },
+    {
+     "see": "Slips back into I.",
+     "means": "That is easy to do.",
+     "next": "Read it aloud and let the ear find it."
+    },
+    {
+     "see": "Makes up new thoughts for somebody.",
+     "means": "That is good. A new teller brings new things.",
+     "next": "Ask, \"Do they fit what happens?\""
+    }
+   ]
+  },
+  "can-we-trust-the-teller": {
+   "title": "Can we trust the teller?",
+   "materials": "None.",
+   "setup": "Read this in the voice of the teller: {text}",
+   "say": "Ask, \"What does the teller want us to think? What do you think really happened? Which words show it?\" One view: {really}. Ask, \"Is the teller lying, wrong, or leaving something out?\" Then ask, \"Who else was there, and how would they tell it?\" Your child tells it that way.",
+   "watch": [
+    {
+     "see": "Uses the teller's own words against the teller.",
+     "means": "Your child may be reading behind the telling.",
+     "next": "Your child makes up a teller who gives the secret away."
+    },
+    {
+     "see": "Believes every word.",
+     "means": "Most tellers can be believed.",
+     "next": "Ask about one odd word in it."
+    },
+    {
+     "see": "Says that everybody who says I lies.",
+     "means": "That goes too far. Many are honest.",
+     "next": "Ask, \"What in the text would show it?\""
+    },
+    {
+     "see": "Laughs.",
+     "means": "Your child has most likely caught it.",
+     "next": "Ask, \"At which word?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who": "Who tells this? Tap one. Then tap the check mark.",
+  "who.i": "Outside the quotation marks the teller says I, me, my, we, us or our. The teller is a person in the story.",
+  "who.o": "The teller speaks of all of them by name or as he, she and they. An I inside the quotation marks belongs to the one who is speaking.",
+  "who.talk": "The I, me, my, we or our stands inside the quotation marks, so it belongs to the one who is speaking. The teller calls that one by a name.",
+  "knows.box": "Who knows what is in the box? Tap one. Then tap the check mark.",
+  "knows.box.why": "The teller has no idea, and Mia lets the teller guess. So Mia knows more than the teller.",
+  "knows.cat": "Who knows where the cat is? Tap one. Then tap the check mark.",
+  "knows.cat.why": "This teller sees the porch and the kitchen, and tells us. Ned sees only the kitchen.",
+  "knows.fear": "Who tells us that Jo is afraid? Tap one. Then tap the check mark.",
+  "knows.fear.why": "The teller calls her Jo and she, and still knows what she feels inside. A voice outside can do that.",
+  "knows.race": "What do we learn about the teller? Tap one. Then tap the check mark.",
+  "knows.race.why": "The teller believed it, but the brother saw something else. A teller can be honest and wrong.",
+  "knows.grandma": "Who is seven? Tap one. Then tap the check mark.",
+  "knows.grandma.why": "Paul Reed made up somebody to tell it. Author and teller are two.",
+  "knows.window": "What can the teller not know? Tap one. Then tap the check mark.",
+  "knows.window.why": "The teller can see them but not hear them, so we do not hear the words.",
+  "knows.two": "Why do the two stories sound so different? Tap one. Then tap the check mark.",
+  "knows.two.why": "Max does not say that the piece had fallen. What a teller leaves out changes the story.",
+  "knows.dragon": "Who tells it the second time? Tap one. Then tap the check mark.",
+  "knows.dragon.why": "I sneezed, and the barn was gone: only the dragon could say that.",
+  "knows.switch": "What do we know that Ella and Ben do not? Tap one. Then tap the check mark.",
+  "knows.switch.why": "We hear both tellers. Each of them knows only one side."
+ }
+}

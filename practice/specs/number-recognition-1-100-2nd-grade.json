@@ -1,0 +1,575 @@
+{
+ "topic": "number-recognition-1-100-2nd-grade",
+ "understand": {
+  "places": "the left digit counts tens, the right one ones; turned round it is another number",
+  "names": "13 to 19 say the ones first; from 21 the tens word comes first",
+  "size": "a number has a place between 0 and 100",
+  "jobs": "a number can tell how many, how much, or only which one"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads a two-digit number and finds its name"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a spoken number"
+  },
+  "compare": {
+   "claim": "recognize",
+   "does": "compares numbers, also with the same digits"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "says a number so that someone can write it"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "places a number between 0 and 100 and says why"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "tells what a number is used for"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks the name of the number turned round, or mixes up -teen and -ty",
+   "suggests": "may read the ones first, or see the two names as one",
+   "next": "cover the right digit: how many tens?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a name that does not belong",
+   "suggests": "may not read these names yet, or may be guessing",
+   "next": "read the names aloud together"
+  },
+  "writes-what-it-hears": {
+   "looks": "writes each part as it is heard: 407 for forty-seven",
+   "suggests": "may write forty and then seven in full",
+   "next": "lay 40 and 7 on two slips, put the 7 on top of the 0"
+  },
+  "drops-the-empty-place": {
+   "looks": "leaves out the 0: 7 for seventy",
+   "suggests": "may not see that an empty place needs a 0",
+   "next": "draw two boxes, tens and ones; what goes into the empty one?"
+  },
+  "mixes-teen-and-ten": {
+   "looks": "mixes up endings such as -teen and -ty: 17 and 70",
+   "suggests": "may hear the two alike",
+   "next": "say both slowly: which one has seven tens?"
+  },
+  "turns-two-digits-round": {
+   "looks": "writes the digits the other way round: 74 for forty-seven",
+   "suggests": "may be a slip, or may write the ones first",
+   "next": "read aloud what is written: is it what you heard?"
+  },
+  "sign-the-other-way": {
+   "looks": "picks the sign that points the wrong way",
+   "suggests": "may mix up the signs, or compare the ones first",
+   "next": "ask first: which number has more tens? the wide end goes there"
+  },
+  "calls-them-equal": {
+   "looks": "says equal for two different numbers",
+   "suggests": "may be guessing, or see the same digits in another order",
+   "next": "say how many tens each one has"
+  },
+  "misses-equal": {
+   "looks": "picks more or less for two equal numbers",
+   "suggests": "may expect a difference",
+   "next": "read both numbers aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-its-name",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "name",
+    "pairs": [
+     {
+      "q": "13",
+      "a": "thirteen",
+      "near": [
+       "thirty-one",
+       "thirty"
+      ]
+     },
+     {
+      "q": "14",
+      "a": "fourteen",
+      "near": [
+       "forty-one",
+       "forty"
+      ]
+     },
+     {
+      "q": "16",
+      "a": "sixteen",
+      "near": [
+       "sixty-one",
+       "sixty"
+      ]
+     },
+     {
+      "q": "17",
+      "a": "seventeen",
+      "near": [
+       "seventy-one",
+       "seventy"
+      ]
+     },
+     {
+      "q": "19",
+      "a": "nineteen",
+      "near": [
+       "ninety-one",
+       "ninety"
+      ]
+     },
+     {
+      "q": "28",
+      "a": "twenty-eight",
+      "near": [
+       "eighty-two"
+      ]
+     },
+     {
+      "q": "30",
+      "a": "thirty",
+      "near": [
+       "thirteen"
+      ]
+     },
+     {
+      "q": "31",
+      "a": "thirty-one",
+      "near": [
+       "thirteen"
+      ]
+     },
+     {
+      "q": "35",
+      "a": "thirty-five",
+      "near": [
+       "fifty-three"
+      ]
+     },
+     {
+      "q": "40",
+      "a": "forty",
+      "near": [
+       "fourteen"
+      ]
+     },
+     {
+      "q": "41",
+      "a": "forty-one",
+      "near": [
+       "fourteen"
+      ]
+     },
+     {
+      "q": "47",
+      "a": "forty-seven",
+      "near": [
+       "seventy-four"
+      ]
+     },
+     {
+      "q": "50",
+      "a": "fifty",
+      "near": [
+       "fifty-three"
+      ]
+     },
+     {
+      "q": "53",
+      "a": "fifty-three",
+      "near": [
+       "thirty-five"
+      ]
+     },
+     {
+      "q": "59",
+      "a": "fifty-nine",
+      "near": [
+       "ninety-five"
+      ]
+     },
+     {
+      "q": "60",
+      "a": "sixty",
+      "near": [
+       "sixteen"
+      ]
+     },
+     {
+      "q": "61",
+      "a": "sixty-one",
+      "near": [
+       "sixteen"
+      ]
+     },
+     {
+      "q": "69",
+      "a": "sixty-nine",
+      "near": [
+       "ninety-six"
+      ]
+     },
+     {
+      "q": "70",
+      "a": "seventy",
+      "near": [
+       "seventeen"
+      ]
+     },
+     {
+      "q": "71",
+      "a": "seventy-one",
+      "near": [
+       "seventeen"
+      ]
+     },
+     {
+      "q": "74",
+      "a": "seventy-four",
+      "near": [
+       "forty-seven"
+      ]
+     },
+     {
+      "q": "82",
+      "a": "eighty-two",
+      "near": [
+       "twenty-eight"
+      ]
+     },
+     {
+      "q": "90",
+      "a": "ninety",
+      "near": [
+       "nineteen"
+      ]
+     },
+     {
+      "q": "91",
+      "a": "ninety-one",
+      "near": [
+       "nineteen"
+      ]
+     },
+     {
+      "q": "95",
+      "a": "ninety-five",
+      "near": [
+       "fifty-nine"
+      ]
+     },
+     {
+      "q": "96",
+      "a": "ninety-six",
+      "near": [
+       "sixty-nine"
+      ]
+     }
+    ],
+    "silent": true
+   },
+   "items": 8
+  },
+  {
+   "id": "write-what-you-hear",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "hearNumber",
+   "params": {
+    "size": [
+     2,
+     2
+    ],
+    "zero": 0.2
+   },
+   "items": 8
+  },
+  {
+   "id": "which-is-more",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "compareSign",
+   "params": {
+    "size": [
+     2,
+     2
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "tell-it-over-the-phone",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 4,
+      "b": 7,
+      "hi": 74,
+      "lo": 47,
+      "hn": "seventy-four",
+      "ln": "forty-seven",
+      "bt": 7,
+      "at": 4
+     },
+     {
+      "a": 3,
+      "b": 8,
+      "hi": 83,
+      "lo": 38,
+      "hn": "eighty-three",
+      "ln": "thirty-eight",
+      "bt": 8,
+      "at": 3
+     },
+     {
+      "a": 2,
+      "b": 6,
+      "hi": 62,
+      "lo": 26,
+      "hn": "sixty-two",
+      "ln": "twenty-six",
+      "bt": 6,
+      "at": 2
+     },
+     {
+      "a": 5,
+      "b": 9,
+      "hi": 95,
+      "lo": 59,
+      "hn": "ninety-five",
+      "ln": "fifty-nine",
+      "bt": 9,
+      "at": 5
+     },
+     {
+      "a": 1,
+      "b": 6,
+      "hi": 61,
+      "lo": 16,
+      "hn": "sixty-one",
+      "ln": "sixteen",
+      "bt": 6,
+      "at": 1
+     }
+    ]
+   },
+   "materials": "paper and pencil for each of you | two number cards, {a} and {b}, a line under 6 and 9 to show which way up",
+   "setup": "sit back to back, as on the phone",
+   "ask": "child lays the two cards into a number and tells you which one it is; you write what you hear | show it: is it the same? | then the two cards change places | ask: which of the two is larger? why, when the digits are the same? | answer: {hi}, {hn}, is larger than {lo}, {ln}: {bt} tens against {at}",
+   "watch": [
+    {
+     "see": "says both names right and points to the tens",
+     "means": "may link the digits, the name and the size",
+     "next": "ask: can you make a number between the two?"
+    },
+    {
+     "see": "says only the digits, one after the other",
+     "means": "that works on a phone | it does not show the name",
+     "next": "ask: how would you say it as one number?"
+    },
+    {
+     "see": "calls {lo} {hn}",
+     "means": "may turn the digits round",
+     "next": "ask: which digit is on the left? it tells the tens"
+    },
+    {
+     "see": "says {hi} is larger, no reason",
+     "means": "right so far",
+     "next": "lay it out as tens and ones: strips and dots"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-it-live",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 47,
+      "lo": 40,
+      "hi": 50,
+      "r": 50,
+      "sw": 74,
+      "half": "less than half"
+     },
+     {
+      "n": 28,
+      "lo": 20,
+      "hi": 30,
+      "r": 30,
+      "sw": 82,
+      "half": "less than half"
+     },
+     {
+      "n": 82,
+      "lo": 80,
+      "hi": 90,
+      "r": 80,
+      "sw": 28,
+      "half": "more than half"
+     },
+     {
+      "n": 63,
+      "lo": 60,
+      "hi": 70,
+      "r": 60,
+      "sw": 36,
+      "half": "more than half"
+     },
+     {
+      "n": 36,
+      "lo": 30,
+      "hi": 40,
+      "r": 40,
+      "sw": 63,
+      "half": "less than half"
+     },
+     {
+      "n": 91,
+      "lo": 90,
+      "hi": 100,
+      "r": 90,
+      "sw": 19,
+      "half": "more than half"
+     }
+    ]
+   },
+   "materials": "a strip of paper as long as your arm | pencil",
+   "setup": "write 0 at one end and 100 at the other, no other numbers | fold the strip in the middle once and open it: a line for 50",
+   "ask": "write {n} on a slip, do not say it | ask: read this number. Where on the strip does it belong? how do you know? | child makes a mark | then mark {sw} too | ask: why are they in different places, with the same digits? | answer: {n} lies between {lo} and {hi}, nearer to {r} | it is {half} of the way",
+   "watch": [
+    {
+     "see": "uses 50 and the tens to find the place",
+     "means": "may know how large the number is, not only its name",
+     "next": "ask: what number would you put halfway between 0 and 50?"
+    },
+    {
+     "see": "puts {n} and {sw} close together",
+     "means": "may look at the digits and not at their places",
+     "next": "ask: how many tens has each one?"
+    },
+    {
+     "see": "counts little steps from 0 by ones",
+     "means": "right and slow, and the steps often drift",
+     "next": "ask: can you start from 50?"
+    },
+    {
+     "see": "reads it as {sw}",
+     "means": "may read the ones first",
+     "next": "cover the right digit: how many tens? then uncover it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-or-which-one",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "47 chairs in a hall",
+      "y": "bus number 47",
+      "w": "there are not 47 buses because of it; it only tells you which bus"
+     },
+     {
+      "x": "page 53 of a book",
+      "y": "53 pages in a book",
+      "w": "page 53 is a place in the order; 53 pages tell how many"
+     },
+     {
+      "x": "a player with 82 on the shirt",
+      "y": "82 people in a train",
+      "w": "the shirt only tells which player"
+     },
+     {
+      "x": "house number 64",
+      "y": "64 crayons in a box",
+      "w": "the house number tells which house; there may be far fewer houses"
+     },
+     {
+      "x": "a room with the number 36",
+      "y": "36 steps up to a door",
+      "w": "the room number tells which room; there may be only a few rooms"
+     }
+    ]
+   },
+   "materials": "none | later: anything with numbers on it, at home or in the street",
+   "setup": "write the two lines, or say them: {x} | {y}",
+   "ask": "ask: in which of the two does the number tell how many? what does it tell in the other? | answer: {w} | then: find three more numbers with two digits, and say for each: how many, how much, or which one?",
+   "watch": [
+    {
+     "see": "says what each number is for",
+     "means": "may know that numbers do different jobs",
+     "next": "ask: would it make sense to add up two bus numbers?"
+    },
+    {
+     "see": "says that both tell how many",
+     "means": "may take each written number for an amount",
+     "next": "ask: if there were a number 100 there, would there be 100 of them?"
+    },
+    {
+     "see": "reads a found number digit by digit",
+     "means": "may still be learning to read tens and ones together",
+     "next": "ask: what is the number of tens called?"
+    },
+    {
+     "see": "finds a price, a time or an age",
+     "means": "good finds | they tell how much or how long",
+     "next": "ask: how much of what?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "digits said one by one, 407 for forty-seven on a letter, pieces of the chart": "number-recognition-1-100",
+  "what a digit is worth": "place-value-tens-and-ones-2nd-grade"
+ },
+ "sources": [
+  "https://www.frontiersin.org/articles/10.3389/feduc.2021.642153/full",
+  "https://par.nsf.gov/servlets/purl/10506169"
+ ],
+ "lines": {
+  "name": "Read the number. What is it called?",
+  "name.why": "the left digit tells the tens, the right digit the ones; 13 to 19 say the ones first"
+ }
+}

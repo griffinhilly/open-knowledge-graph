@@ -1,0 +1,156 @@
+{
+ "title": "Realistic fiction",
+ "intro": "Your child is learning that realistic fiction is made up, and nothing in it is impossible.",
+ "errors": {
+  "could-is-did": {
+   "means": "These are easy to mix up, because a story can feel so real.",
+   "next": "Ask, \"Did somebody make up these people?\""
+  },
+  "made-up-is-magic": {
+   "means": "Your child may put all made-up things in one pile.",
+   "next": "Ask, \"Which bit could not happen?\""
+  },
+  "misses-the-impossible": {
+   "means": "Your child may have read the ordinary part only.",
+   "next": "Ask, \"Could that happen in your street?\""
+  },
+  "story-shape-is-fiction": {
+   "means": "True things can be told like a story, and your child may take them for made up.",
+   "next": "Ask, \"Does it say that these people lived?\""
+  },
+  "sad-or-rare": {
+   "means": "Your child may take unlikely for impossible.",
+   "next": "Ask, \"Only rare, or could it never be?\""
+  },
+  "long-ago-is-magic": {
+   "means": "Many tales begin long ago, so your child may take it for a fairy tale.",
+   "next": "Ask, \"Did people do that then?\""
+  },
+  "keeps-the-magic": {
+   "means": "Magic is a quick way out.",
+   "next": "Ask, \"Could a real person do that?\""
+  },
+  "goes-by-the-looks": {
+   "means": "Your child may not know where writers tell it.",
+   "next": "Open a book together and look for a note by the writer."
+  }
+ },
+ "tasks": {
+  "three-kinds": {
+   "title": "Three kinds",
+   "about": "This checks whether your child can tell realistic fiction, fantasy and nonfiction apart."
+  },
+  "could-it-still-happen": {
+   "title": "Could it still happen?",
+   "about": "This checks whether your child can find the sentence that makes a story impossible or keeps it possible."
+  },
+  "no-wand": {
+   "title": "No wand",
+   "materials": "None. Paper if you like.",
+   "setup": "Tell this: {tale}",
+   "say": "\"Now the magic is gone, and the trouble is still there. Tell another end that could really happen. It has to take some time, and one thing goes wrong on the way.\" Ask, \"Who could help? What would it cost? Is the trouble all gone, or only smaller?\" Then ask, \"Which end do you like better, and why?\"",
+   "watch": [
+    {
+     "see": "Gives a new end that takes work, help or time.",
+     "means": "Your child may know what makes a story realistic.",
+     "next": "Ask, \"What would the next day be like?\""
+    },
+    {
+     "see": "Lets a rich or lucky stranger solve all of it.",
+     "means": "That is possible, but it is near to a wand.",
+     "next": "Ask, \"And if nobody came?\""
+    },
+    {
+     "see": "Likes the magic one better.",
+     "means": "That is a taste, and a fine one.",
+     "next": "Ask, \"What does the magic give you that the other does not?\""
+    },
+    {
+     "see": "Says that it cannot be solved.",
+     "means": "Some troubles stay.",
+     "next": "Ask, \"How could it get a little better?\""
+    }
+   ]
+  },
+  "somebody-next-door": {
+   "title": "Somebody next door",
+   "materials": "Paper and pencil.",
+   "setup": "Make up a person nobody has met: {who}. Not somebody you know.",
+   "say": "\"Give them a name. What do they carry in their pocket? What are they good at? What can they not do, and hide? What do they want this week?\" Then one small thing goes wrong for them today, and your child tells what they do. Ask as if you had met them, \"And what did they say then?\" Ask, \"Which detail makes them seem real?\" Last, \"Change one thing so that it becomes a fantasy.\"",
+   "watch": [
+    {
+     "see": "Gives the person a strong side and a weak one.",
+     "means": "Your child may see that real people are mixed.",
+     "next": "Let two such people meet."
+    },
+    {
+     "see": "Makes the person perfect, or only bad.",
+     "means": "That is easy to begin with.",
+     "next": "Ask, \"What does nobody know about them?\""
+    },
+    {
+     "see": "Makes up somebody just like a real person.",
+     "means": "That happens. Keep it kind.",
+     "next": "Say, \"Change three things, so that nobody can be hurt by it.\""
+    },
+    {
+     "see": "Tells something of their own through the person.",
+     "means": "Stories are good for that. Do not ask if it is about them.",
+     "next": "Listen, and stay in the story."
+    }
+   ]
+  },
+  "is-that-realistic": {
+   "title": "Is that realistic?",
+   "materials": "None.",
+   "setup": "Say, \"Somebody told me: {claim}\"",
+   "say": "Ask, \"Are they right? How would you test it?\" Two questions help: did somebody make it up, and could it happen? One view: {view}. Then your child finds or makes up a story that shows it. Ask, \"Where is the line for you? What would be too much?\"",
+   "watch": [
+    {
+     "see": "Uses both questions.",
+     "means": "Your child may have a test that works for any story.",
+     "next": "Take a film that you both know and test it."
+    },
+    {
+     "see": "Goes by their own life.",
+     "means": "That is where we all start.",
+     "next": "Ask, \"Could it happen to somebody in another place or time?\""
+    },
+    {
+     "see": "Finds a case in between.",
+     "means": "There are some, and readers do disagree.",
+     "next": "Ask, \"What speaks for each side?\""
+    },
+    {
+     "see": "Agrees with the claim.",
+     "means": "It sounds right.",
+     "next": "Tell the example in the view and ask again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "What kind is this? Tap one. Then tap the check mark.",
+  "kind.r": "The people or what they do are made up, and nothing in it is impossible.",
+  "kind.f": "Something in it could not happen in the real world.",
+  "kind.n": "It tells about real people or things, and nobody made them up.",
+  "turn.cat": "Which next sentence would make this a fantasy? Tap one. Then tap the check mark.",
+  "turn.cat.why": "A cat cannot make a phone call. A torn ear is sad, and still possible.",
+  "turn.ball": "Which next sentence would make this a fantasy? Tap one. Then tap the check mark.",
+  "turn.ball.why": "Shoes do not speak. A goal from the middle is rare, but it happens.",
+  "turn.vance": "Which next sentence would make this a fantasy? Tap one. Then tap the check mark.",
+  "turn.vance.why": "Chairs do not talk. To be 101 with a trumpet is unusual, and possible.",
+  "turn.room": "Which next sentence would make this a fantasy? Tap one. Then tap the check mark.",
+  "turn.room.why": "Nobody can walk through a drawing. The chalk line is odd, but people do such things.",
+  "turn.paper": "Which next sentence would make this a fantasy? Tap one. Then tap the check mark.",
+  "turn.paper.why": "No newspaper can know what he will do. Long ago is not the same as magic.",
+  "turn.park": "Which next sentence keeps it a story that could happen? Tap one. Then tap the check mark.",
+  "turn.park.why": "Then it is a kite. The other two still have a living dragon.",
+  "turn.kind": "What kind of book is it? Tap one. Then tap the check mark.",
+  "turn.kind.why": "Real streets do not make it true. The people are made up.",
+  "turn.class": "Which end fits realistic fiction? Tap one. Then tap the check mark.",
+  "turn.class.why": "The problem is met the way a person can meet it. No spell is needed.",
+  "turn.note": "Where can you find out if the boy really lived? Tap one. Then tap the check mark.",
+  "turn.note.why": "Many writers say at the front or the back what is true and what they made up. A picture or a feeling does not tell you."
+ }
+}

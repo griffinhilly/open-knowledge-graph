@@ -1,0 +1,144 @@
+{
+ "title": "Half past and o'clock",
+ "intro": "Your child is learning to tell o'clock from half past by the long hand: on 12 for o'clock, on 6 for half past. Half past four, four thirty and 4:30 are one time.",
+ "errors": {
+  "takes-the-next-hour": {
+   "means": "Your child may name the number the short hand is moving to.",
+   "next": "Set the o'clock before, move both hands slowly and stop halfway. Ask which number was left behind."
+  },
+  "takes-the-hour-before": {
+   "means": "Your child may count one number too far back, or be guessing.",
+   "next": "Touch the numbers on both sides of the short hand and ask which one it left last."
+  },
+  "reads-the-long-hand": {
+   "means": "Your child may read the number under the long hand.",
+   "next": "Cover the long hand and read the short one first."
+  },
+  "says-the-whole-hour": {
+   "means": "Your child may look at the short hand only.",
+   "next": "Ask, \"Is the long hand at the top or at the bottom?\""
+  }
+ },
+ "tasks": {
+  "four-close-neighbours": {
+   "title": "Four close neighbors",
+   "materials": "Four clocks drawn on paper, each with 1 to 12, and four paper cards: {h}:00, {h}:30, {k}:00 and {k}:30.",
+   "setup": "Draw the hands. For {h}:00 put the short hand on {h} and the long hand on 12. For {h}:30 put the short hand halfway between {h} and {k}, and the long hand on 6. For {k}:00 put the short hand on {k} and the long hand on 12. For {k}:30 put the short hand halfway between {k} and the number after it, and the long hand on 6. Mix up the clocks and cards.",
+   "say": "\"Give each clock its card.\" Then point to one half past and ask, \"How would you say this time? Is there another way to say it?\" The cards go with the clocks as you drew them. Half past {h} is also {h} thirty.",
+   "watch": [
+    {
+     "see": "Pairs all four, and says a half past in two ways.",
+     "means": "Your child may read both kinds of time.",
+     "next": "Take one clock away while your child looks elsewhere. Ask, \"Which time is missing?\""
+    },
+    {
+     "see": "Swaps {h}:30 and {k}:30.",
+     "means": "Your child may take the wrong one of the two numbers beside the short hand.",
+     "next": "Lay the four clocks in order of time and ask, \"Which one comes just after {h}:00?\""
+    },
+    {
+     "see": "Puts a :30 card with an o'clock.",
+     "means": "Your child may look at the short hand only.",
+     "next": "Sort the clocks first: long hand up, long hand down."
+    },
+    {
+     "see": "Has the last pair left over.",
+     "means": "The last one is no choice any more.",
+     "next": "Say, \"Read that one to me. How do you know?\""
+    }
+   ],
+   "safety": "Paper cards are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "the-clock-that-knocks": {
+   "title": "The clock that knocks",
+   "materials": "A paper plate or paper circle with 1 to 12, a clearly long hand and a clearly short hand cut from paper, and a wooden spoon.",
+   "setup": "Agree that the spoon knocks once on the table for each hour. One soft tap with a finger means half an hour has gone by since then. Your child has the paper clock.",
+   "say": "Knock {h} times, slowly. Ask, \"Set the clock. What time is it?\" Wait, then give one soft finger tap. Ask, \"And now?\" Then, \"What will you hear next, and when?\" First it is {h} o'clock, then half past {h}. Next come {k} knocks, at {k} o'clock. \"In half an hour\" is right too. Then your child is the clock and you set the hands.",
+   "watch": [
+    {
+     "see": "Moves both hands at the tap, and knows that {k} knocks come next.",
+     "means": "Your child may hear o'clock and half past as steps of one way around.",
+     "next": "Go on for two more hours without the paper clock."
+    },
+    {
+     "see": "Says 1 o'clock, or {k} o'clock, at the soft tap.",
+     "means": "Your child may count the tap as a knock. The rule is new.",
+     "next": "Make both sounds again and ask, \"Which is the hour, which is the half?\""
+    },
+    {
+     "see": "Moves only the long hand.",
+     "means": "Your child may forget that the short hand moves too.",
+     "next": "Ask, \"Where is the short hand when half of the hour is over?\""
+    },
+    {
+     "see": "Loses count of the knocks.",
+     "means": "That is counting, not the clock.",
+     "next": "Knock again while your child puts out one finger for each."
+    }
+   ],
+   "safety": "Paper hands are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach. Do not knock or tap close to an ear."
+  },
+  "plan-for-an-afternoon": {
+   "title": "Plan for an afternoon",
+   "materials": "Three empty clocks drawn on paper, each with 1 to 12, a pencil and a crayon. Also a paper clock with a long and a short paper hand, if you have one.",
+   "setup": "Your child chooses three things for a real or a made-up afternoon. Do not put hands on the clocks yet.",
+   "say": "\"The first thing is at {a}, the next at {b}, the last at {c}. Draw the hands on each clock, and a small picture beside it.\" Then say, \"Tell a toy, or someone on the phone, what happens when.\" For {a}: {ha}. For {b}: {hb}. For {c}: {hc}. Roughly halfway is right.",
+   "watch": [
+    {
+     "see": "Draws a long and a short hand in the right places, and tells the plan.",
+     "means": "Your child may use both kinds of time.",
+     "next": "Ask, \"What could happen half an hour after the last thing?\""
+    },
+    {
+     "see": "Draws the short hand right on the number at half past.",
+     "means": "Your child may think that it jumps from number to number.",
+     "next": "Look at a clock at half past, or move two paper hands there from the hour before."
+    },
+    {
+     "see": "Draws both hands the same length.",
+     "means": "Drawing them is hard. The idea may be there.",
+     "next": "Ask, \"Which one is the short one?\" Then make it thicker."
+    },
+    {
+     "see": "Tells about the pictures and not about the times.",
+     "means": "The plan is the fun part.",
+     "next": "Ask, \"And when is that? Point to the clock.\""
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things. Paper hands are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "only-the-short-hand-is-left": {
+   "title": "Only the short hand",
+   "materials": "Three clocks drawn on paper, each with 1 to 12, and a pencil. Also a paper clock with a long and a short paper hand, if you have one.",
+   "setup": "Draw only the short hand on each: one just past {h}, only a hair away from it, one halfway between {h} and {k}, and one nearly at {k}, only a hair before it. Lay them down mixed up.",
+   "say": "\"The long hands have fallen off. Which clock shows half past {h}? How can you tell?\" Then, \"Draw the long hand on that one.\" Then, \"Is the long hand on the other two nearer the top or nearer the bottom?\" The one halfway shows half past {h}, with the long hand on 6. On the other two it is nearer the top: just after {h} o'clock and just before {k} o'clock.",
+   "watch": [
+    {
+     "see": "Picks the one halfway, and puts the long hand on 6.",
+     "means": "Your child may see that the two hands belong together.",
+     "next": "Lay the three in order of time."
+    },
+    {
+     "see": "Picks the one just past {h}.",
+     "means": "Your child may think that half past only means past.",
+     "next": "Move two paper hands from {h} o'clock to half past and ask, \"Where is the short one now?\""
+    },
+    {
+     "see": "Picks the one nearly at {k}.",
+     "means": "Your child may think that a lot of the hour must be gone.",
+     "next": "Ask, \"How much of the way has it gone: a little, half, nearly all?\""
+    },
+    {
+     "see": "Picks the right clock, but is not sure about the other long hands.",
+     "means": "This is the hardest part.",
+     "next": "Set {h} o'clock on a paper clock, move the hands on a little and ask, \"Where are they?\""
+    }
+   ],
+   "safety": "Paper hands are a choking risk for a child under 3 or one who mouths things. You do the cutting. Keep scissors out of reach."
+  },
+  "read-the-half": {
+   "title": "Reading half past",
+   "about": "Your child reads half past from a clock."
+  }
+ }
+}

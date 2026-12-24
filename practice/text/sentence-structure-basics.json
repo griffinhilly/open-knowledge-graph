@@ -1,0 +1,174 @@
+{
+ "title": "Whole sentences",
+ "intro": "Your child is learning that a full sentence that tells something has a subject, who or what it is about, and a predicate, the verb and what goes with it.",
+ "errors": {
+  "long-means-whole": {
+   "means": "Your child may be going by the length.",
+   "next": "Ask, for example, \"What does he do? Where is the verb for him?\""
+  },
+  "short-means-piece": {
+   "means": "Your child may be going by the length.",
+   "next": "Ask, \"Who? Does what? Are both there?\""
+  },
+  "forgets-the-listener": {
+   "means": "Your child sees no subject.",
+   "next": "Ask, \"Who should do it?\""
+  },
+  "overlooks-the-waiting-word": {
+   "means": "Your child has found a subject and a verb, but a word such as because makes it wait.",
+   "next": "Read it aloud to somebody and ask, \"What do they ask?\""
+  },
+  "cuts-at-the-first-noun": {
+   "means": "Your child may be taking the noun and leaving its helpers out.",
+   "next": "Ask, \"Which one?\" The added words belong to the subject."
+  },
+  "cuts-after-the-verb": {
+   "means": "Your child may think the verb belongs to its doer.",
+   "next": "Ask, \"Which word tells what is done?\" The predicate begins there."
+  },
+  "cuts-too-late": {
+   "means": "Your child may be looking for two halves of the same length.",
+   "next": "Find the verb first."
+  },
+  "wrong-group": {
+   "means": "Your child may be guessing, or may be going by the word alone.",
+   "next": "Read the whole sentence aloud and ask who or what, and what about them."
+  },
+  "splits-the-subject-part": {
+   "means": "Your child may be going by the sound or the length, and not see that these words belong together.",
+   "next": "Ask, for example, \"Who lives there?\" Say the whole answer."
+  }
+ },
+ "tasks": {
+  "whole-or-piece": {
+   "title": "Whole or piece?",
+   "about": "This checks whether your child can tell a whole sentence from a piece."
+  },
+  "where-to-cut": {
+   "title": "Where to cut",
+   "about": "This checks whether your child can find the place where the subject part ends."
+  },
+  "turn-the-question": {
+   "title": "Turn the question",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this question: {q}",
+   "say": "Say, \"This is a question. Who or what is it about?\" Then say, \"Turn it into an answer.\" The answer: {s}. The subject: {ans}. Ask, \"Which word moved?\"",
+   "watch": [
+    {
+     "see": "Turns it and names the subject.",
+     "means": "Your child may have a way that works for each question.",
+     "next": "Let your child write a question for you."
+    },
+    {
+     "see": "Takes the first word.",
+     "means": "In a plain sentence that often works.",
+     "next": "Ask, \"Is the question about its first word?\""
+    },
+    {
+     "see": "Takes the noun closest to the end.",
+     "means": "The end of a question catches the ear.",
+     "next": "Turn it into an answer and look again."
+    },
+    {
+     "see": "Answers the question.",
+     "means": "That is natural.",
+     "next": "Use the answer: write it as a whole sentence and look for who or what."
+    }
+   ]
+  },
+  "mend-the-piece": {
+   "title": "Mend the piece",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this: {piece}",
+   "say": "Say, \"Somebody began and was called away.\" Ask, \"What is missing: who, what happens, or the other half?\" The answer: {gap}. Say, \"Mend it in two ways, one plain and one funny.\" For example: \"{ex}.\"",
+   "watch": [
+    {
+     "see": "Names what is missing and mends it.",
+     "means": "Your child may see the two parts.",
+     "next": "Let your child tear a sentence for you to mend."
+    },
+    {
+     "see": "Adds words, and it is still a piece.",
+     "means": "More words are not enough.",
+     "next": "Read it aloud and ask, \"And then?\""
+    },
+    {
+     "see": "Says it is fine as it is.",
+     "means": "In a talk or on a sign it can be.",
+     "next": "Ask, \"Where have you seen one?\" Then mend it for school."
+    },
+    {
+     "see": "Puts it in the middle of a sentence.",
+     "means": "That is a clever way.",
+     "next": "Ask, \"Where is the verb of the whole?\""
+    }
+   ]
+  },
+  "the-smallest-whole": {
+   "title": "The smallest whole",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this sentence: {line}",
+   "say": "Say, \"Cross out one word or group at a time. What is left must still be a whole sentence.\" Stop when nothing more can go. The smallest: {core}. Ask, \"What did each lost part tell us?\" Then have your child stretch it again into another sentence.",
+   "watch": [
+    {
+     "see": "Gets to the smallest and names its two parts.",
+     "means": "Your child may see what holds a sentence up.",
+     "next": "Try the first line of a book."
+    },
+    {
+     "see": "Stops early.",
+     "means": "The rest may seem needed.",
+     "next": "Ask, \"Is it still whole without this part?\""
+    },
+    {
+     "see": "Crosses out the verb or the subject.",
+     "means": "Your child may be keeping what seems most important.",
+     "next": "Read what is left aloud and ask, \"Is it whole?\""
+    },
+    {
+     "see": "Keeps the or a small word.",
+     "means": "That is right: English often needs it there.",
+     "next": "Ask, \"How does it sound without it?\""
+    }
+   ],
+   "values": {
+    "The dogs bark; or: Dogs bark": "\"The dogs bark\", or \"Dogs bark\""
+   }
+  }
+ },
+ "lines": {
+  "whole": "Is this a whole sentence in school writing, or a piece of one? Tap one. Then tap the check mark.",
+  "whole.w": "It names somebody or something and tells what they do or are, and it does not wait for more.",
+  "whole.p": "Something is missing: who, or what is done, or the other half.",
+  "whole.cmd": "In a command everybody knows who should do it: the listener. So nothing is missing.",
+  "whole.both": "Because it rained waits, and here comes the other half: we stayed in.",
+  "whole.que": "Turn it into an answer: Noor is at home. Both parts are there.",
+  "whole.verb": "We know who or what. What do they do, or what happens?",
+  "whole.who": "We know what is done or what it is like. Who or what is it about?",
+  "whole.wait": "It has a subject and a verb. Its first word makes us wait for the other half.",
+  "whole.nob": "It only tells where and when. Who does what?",
+  "whole.inner": "The verb in it only tells which one we mean. What does that one do?",
+  "cut.boys": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.boys.why": "Lost is the verb. Who lost? One of the boys.",
+  "cut.fish": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.fish.why": "Swim is the verb. What swims? Fish.",
+  "cut.bit": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.bit.why": "Ran is the main verb. What ran? The dog that bit me.",
+  "cut.aunt": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.aunt.why": "Lives is the verb. Who lives there? My oldest aunt.",
+  "cut.she": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.she.why": "Gave is the verb. Who gave? She.",
+  "cut.coins": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.coins.why": "Are is the verb. What is mine? The coins on the table.",
+  "cut.rain": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.rain.why": "Fell is the verb. What fell? Rain.",
+  "cut.kofi": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.kofi.why": "Sang is the verb. Who sang? Both of them.",
+  "cut.truck": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.truck.why": "Will start is the verb. What will not start? That old red truck.",
+  "cut.we": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.we.why": "Eat is the verb. Who eats? We.",
+  "cut.hill": "Where does the subject part end? Tap one. Then tap the check mark.",
+  "cut.hill.why": "Was is the verb. What was white? The top of the hill."
+ }
+}

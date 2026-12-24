@@ -1,0 +1,153 @@
+{
+ "title": "Problem and solution",
+ "intro": "Your child is learning that a problem is what stands between a character and what they want. The solution is what ends the trouble, and tries that fail are not the solution.",
+ "errors": {
+  "try-for-solution": {
+   "means": "Your child may stop at the first thing somebody does.",
+   "next": "Ask, \"Is the trouble over now?\""
+  },
+  "solution-for-try": {
+   "means": "Your child may have missed the words that say it worked.",
+   "next": "Read the last words again and ask, \"What is different now?\""
+  },
+  "trouble-not-seen": {
+   "means": "Your child may be mixing up what went wrong with what was done.",
+   "next": "Ask, \"Is this what is wrong, or what they do about it?\""
+  },
+  "small-trouble": {
+   "means": "Your child may take the first thing that sounds bad.",
+   "next": "Ask, \"What would still be wrong if that were fixed?\""
+  },
+  "takes-the-words": {
+   "means": "Your child may not look behind the words yet.",
+   "next": "Ask, \"What does the character do at the end? What does that tell us?\""
+  },
+  "not-in-the-text": {
+   "means": "Your child may be telling how such stories usually go.",
+   "next": "Ask, \"Which words say so?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "problem-try-solution": {
+   "title": "Problem, try, solution",
+   "about": "Your child tells a problem, a try that fails and a solution apart."
+  },
+  "what-is-really-wrong": {
+   "title": "What is really wrong",
+   "about": "Your child finds the main problem and what really ended it."
+  },
+  "two-tries-and-a-fix": {
+   "title": "Two tries",
+   "materials": "Paper with four boxes.",
+   "setup": "Label the boxes: problem, first try, second try, how it ends.",
+   "say": "\"This story is about {who}. They want {want}. Draw or write a little in each box, then tell it. Both tries must fail, each for a different reason.\" Ask, \"What did they learn from the first try? Is the problem solved, half solved or not at all?\"",
+   "watch": [
+    {
+     "see": "The second try uses what went wrong in the first.",
+     "means": "Your child may see how a story moves on.",
+     "next": "Your child writes it out or tells it to somebody."
+    },
+    {
+     "see": "Solves it at once.",
+     "means": "Your child may be in a hurry to help.",
+     "next": "Say, \"Oh no, that did not work. Why not?\""
+    },
+    {
+     "see": "Ends with magic or luck.",
+     "means": "That is allowed. Ask how the listener would feel.",
+     "next": "Ask, \"Could they do it themselves? Which end do you like better?\""
+    },
+    {
+     "see": "The ending is sad or open.",
+     "means": "Stories may end like that.",
+     "next": "Ask, \"What would they do the next morning?\""
+    }
+   ]
+  },
+  "solved-for-whom": {
+   "title": "Solved for whom",
+   "materials": "Nothing needed.",
+   "setup": "Read or tell this story: {story}",
+   "say": "\"What was the problem? What was the solution? For whom is it solved? For whom not?\" One view: it is good for {good}. It is not so good for {bad}. Ask, \"Can you think of a solution that is better for both? What would it cost?\"",
+   "watch": [
+    {
+     "see": "Sees both sides.",
+     "means": "Your child may be able to look at a story from more than one place.",
+     "next": "Ask the same about a fairy tale your child knows."
+    },
+    {
+     "see": "Says it is solved, and that is that.",
+     "means": "Your child has followed one side.",
+     "next": "Ask, \"How was the next morning for the others?\""
+    },
+    {
+     "see": "Finds a solution that suits everybody.",
+     "means": "That is good. Look at it closely.",
+     "next": "Ask, \"Who has to do something for it?\""
+    },
+    {
+     "see": "Says who was right.",
+     "means": "That is a fair opinion.",
+     "next": "Ask, \"Could both have a point?\""
+    }
+   ]
+  },
+  "another-way-out": {
+   "title": "Another way out",
+   "materials": "Paper and a pencil.",
+   "setup": "Choose {from}.",
+   "say": "\"Write one line for each: they wanted, the trouble was, they tried, in the end.\" Then ask, \"Where did you find out what the real trouble was? Was it solved alone, with help, by luck or not quite? What else could they have tried? What would have gone wrong with that?\"",
+   "watch": [
+    {
+     "see": "Says the wish, trouble and end in a few words.",
+     "means": "Your child may see the shape of a story.",
+     "next": "Do it with a story that has two problems."
+    },
+    {
+     "see": "Tells the whole story.",
+     "means": "Your child knows it well.",
+     "next": "Ask, \"What if you had only ten words for the trouble?\""
+    },
+    {
+     "see": "Names several problems.",
+     "means": "Long stories have many.",
+     "next": "Ask, \"Which one ends the story when it is solved?\""
+    },
+    {
+     "see": "Says there is no problem.",
+     "means": "Some books have none, such as a poem or a book of facts.",
+     "next": "Ask, \"Does anybody want anything?\" If not, choose another one."
+    }
+   ],
+   "safety": "If it is a film, choose it together."
+  }
+ },
+ "lines": {
+  "part": "Which part of the story is this? Tap one. Then tap the check mark.",
+  "part.p": "This is what is wrong. Nobody has done anything about it yet.",
+  "part.t": "Somebody does something about it, and the trouble is still there.",
+  "part.s": "After this the trouble is over.",
+  "real.dog": "What is the main problem? Tap one. Then tap the check mark.",
+  "real.dog.why": "A shoe is quick to fix. The missing dog cannot wait.",
+  "real.school": "What is probably her real problem? Tap one. Then tap the check mark.",
+  "real.school.why": "She looks at the others and moves closer. That shows what she misses.",
+  "real.map": "What is the main problem? Tap one. Then tap the check mark.",
+  "real.map.why": "The eaten map was funny first. Now they cannot find the way.",
+  "real.bike": "What ended the fight? Tap one. Then tap the check mark.",
+  "real.bike.why": "They fought on after Dad spoke. The plan to share ended it.",
+  "real.giant": "What solved the problem? Tap one. Then tap the check mark.",
+  "real.giant.why": "Shouting did not help. The silence comes after the girl rolls him over.",
+  "real.chess": "How does it end? Tap one. Then tap the check mark.",
+  "real.chess.why": "Nobody says she won. She asks to see the move and plays on.",
+  "real.bridge": "What is the main problem? Tap one. Then tap the check mark.",
+  "real.bridge.why": "Both came and both waited. The note did not say which bridge.",
+  "real.ring": "What brought the ring back? Tap one. Then tap the check mark.",
+  "real.ring.why": "Diving found nothing, and nobody planned the fish. Luck solved it.",
+  "real.tree": "What does Ana do about it? Tap one. Then tap the check mark.",
+  "real.tree.why": "The old tree cannot be saved. Planting the seed is another answer."
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "topic": "looking-at-art-and-talking-about-it",
+ "understand": {
+  "look": "looking again, longer, shows more",
+  "say": "any idea about a picture is welcome; pointing to what gave you the idea helps others see it",
+  "words": "plain words for color, line, size and place are enough",
+  "maker": "someone made it and made choices; you can ask"
+ },
+ "can": {
+  "evidence": {
+   "claim": "explain",
+   "does": "points to something in the picture that goes with own idea"
+  },
+  "more": {
+   "claim": "produce",
+   "does": "looks again and finds something new"
+  },
+  "describe": {
+   "claim": "produce",
+   "does": "describes one part so that someone else can find it"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "says how two pictures of the same thing differ"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks the maker a question about the work"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "what-is-going-on",
+   "can": "evidence",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "picture": [
+      "a page from a picture book you have not read together yet",
+      "a painting or photo in a library book",
+      "a picture on a wall, at home or in a waiting room",
+      "a photo of people you do not know, from a magazine"
+     ]
+    }
+   },
+   "materials": "{picture}",
+   "setup": "sit side by side | cover any title or words | do not tell what it is meant to be",
+   "ask": "ask: what is going on here? | wait, count to ten in your head | then: what do you see that makes you say that? show me | then: what else can you find?",
+   "watch": [
+    {
+     "see": "tells an idea and points to something that goes with it",
+     "means": "may be linking idea and picture",
+     "next": "offer a different idea of your own and point to why"
+    },
+    {
+     "see": "tells an idea and points to nothing",
+     "means": "may not know what is being asked",
+     "next": "show how with an idea of your own: I think it is cold there, because of this; point to it, then ask about theirs"
+    },
+    {
+     "see": "names one thing and stops",
+     "means": "a fair start",
+     "next": "ask: what is that one doing?"
+    },
+    {
+     "see": "says I do not know",
+     "means": "the question may be too big",
+     "next": "name one thing you can see, then ask: what do you notice?"
+    },
+    {
+     "see": "tells about something that is not in the picture",
+     "means": "it reminded them of something",
+     "next": "listen; then ask which part made them think of it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "look-cover-look",
+   "can": "more",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "n": [
+      "ten",
+      "twenty"
+     ],
+     "next": [
+      "something very small",
+      "something in a corner",
+      "something behind another thing"
+     ]
+    }
+   },
+   "materials": "a picture with plenty in it | a sheet of paper to cover it",
+   "setup": "look together quietly while you count slowly to {n}",
+   "ask": "cover it | ask: what do you remember? take turns, one thing each | uncover it and look again | ask: what is there that neither of us said?",
+   "watch": [
+    {
+     "see": "finds something new the second time",
+     "means": "looking again paid off",
+     "next": "cover it once more and look for {next}"
+    },
+    {
+     "see": "remembers one or two things",
+     "means": "a lot to hold in mind",
+     "next": "use a picture with fewer things in it"
+    },
+    {
+     "see": "says something that is not there",
+     "means": "memory fills gaps, for grown-ups too",
+     "next": "look together and see; no harm done"
+    },
+    {
+     "see": "peeks",
+     "means": "wants to look, which is the point",
+     "next": "let them look longer, then cover it again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-bit-do-i-mean",
+   "can": "describe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "clue": [
+      "how big it is and where it is",
+      "its lines, such as wavy, straight or zigzag",
+      "its color and what is next to it"
+     ]
+    }
+   },
+   "materials": "any picture with many parts, such as a book page, a poster or a food packet",
+   "setup": "sit side by side, both can see all of it | no pointing until the guess",
+   "ask": "say: I am looking at one part. I will tell you about {clue}, but not what it is | give one clue, then a second | child points | then child chooses a part and gives you clues",
+   "watch": [
+    {
+     "see": "gives clues that let you find it",
+     "means": "may be thinking about what you need to know",
+     "next": "ask for a clue without any color in it"
+    },
+    {
+     "see": "says the name of the thing",
+     "means": "names come first",
+     "next": "say: now one more, with no name: what is it like?"
+    },
+    {
+     "see": "points instead of telling",
+     "means": "may know it but not have the words",
+     "next": "you say the words for it: it is small, near the top"
+    },
+    {
+     "see": "gives a clue that fits many things",
+     "means": "may not notice the others that fit",
+     "next": "point to a wrong one that fits too: this one?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-of-the-same",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a dog",
+      "a house",
+      "a tree",
+      "the moon"
+     ]
+    }
+   },
+   "materials": "two pictures of {thing} by different people, such as from two books",
+   "setup": "side by side",
+   "ask": "say: here is {thing}, made by two people. ask: what did the two artists do differently? | wait | things to look at: size, colors, lines, what is left out | then: which one would you like to have on your wall? any answer is fine",
+   "watch": [
+    {
+     "see": "finds something about how it was made",
+     "means": "may be seeing the maker's choices",
+     "next": "ask: how would you make yours?"
+    },
+    {
+     "see": "talks about the things, not the making",
+     "means": "a common place to begin",
+     "next": "ask: which one has more lines? show me"
+    },
+    {
+     "see": "says one is good and one is bad",
+     "means": "liking is their own",
+     "next": "ask: which part do you like? where is it?"
+    },
+    {
+     "see": "says they are the same",
+     "means": "may be going by the name of the thing",
+     "next": "cover all but one part of each and look at those"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-the-artist",
+   "can": "ask",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "you, such as a quick drawing",
+      "another child who is there",
+      "someone else at home"
+     ],
+     "question": [
+      "how did you make this part?",
+      "which part did you do first?",
+      "what were you thinking of here?"
+     ]
+    }
+   },
+   "materials": "something made by {who}",
+   "setup": "the one who made it sits beside it",
+   "ask": "say: you can ask the person who made it anything | if stuck, you go first: {question} | listen to the answer together | the maker may also say: I do not know, or I do not want to tell",
+   "watch": [
+    {
+     "see": "asks a question of their own",
+     "means": "curious about the making",
+     "next": "ask: what would you ask next?"
+    },
+    {
+     "see": "says what they like or do not like",
+     "means": "that is allowed",
+     "next": "ask: which part? then ask the maker about that part"
+    },
+    {
+     "see": "says it is ugly, or laughs",
+     "means": "may not think of the maker",
+     "next": "say: someone worked on this; let us ask how it was made"
+    },
+    {
+     "see": "says nothing",
+     "means": "listening is joining in",
+     "next": "ask your question, and let that be enough"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "any score for an opinion": "liking and feeling are the child's own",
+  "what the artist really meant": "often nobody can know",
+  "names of artists and styles": "not needed for looking",
+  "a screen task": "the talk is the skill",
+  "feelings in faces": "covered by making-faces"
+ }
+}

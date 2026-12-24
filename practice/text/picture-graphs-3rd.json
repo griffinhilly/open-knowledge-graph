@@ -1,0 +1,117 @@
+{
+ "title": "Picture graphs with a key",
+ "intro": "Your child is learning to read and draw picture graphs where one picture stands for several things. The key says what one picture is worth.",
+ "errors": {
+  "counts-the-pictures": {
+   "means": "Your child may not be looking at what one star is worth.",
+   "next": "Point to the key and ask, \"How many does one star stand for?\""
+  },
+  "reads-the-wrong-row": {
+   "means": "Your child may be slipping a row up or down on the way across.",
+   "next": "Put a finger under the row and go across."
+  },
+  "one-picture-off": {
+   "means": "Your child may have lost count.",
+   "next": "Count the stars again, with a finger on each."
+  },
+  "adds-instead": {
+   "means": "Your child may be taking the numbers and adding them.",
+   "next": "Ask, \"What happens here?\" Act it out or draw it."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have the idea, with a slip on the way.",
+   "next": "Work it out again and say each step."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be a guess.",
+   "next": "Do one together first."
+  },
+  "counts-a-half-as-whole": {
+   "means": "Your child may miss that a half is worth half as much.",
+   "next": "Cover all but the half star and ask, \"How many is that?\""
+  },
+  "leaves-the-half-out": {
+   "means": "Your child may think a half does not count.",
+   "next": "Cover the whole ones and ask, \"What is the half worth?\""
+  },
+  "reads-one-row": {
+   "means": "Your child may stop after reading one row.",
+   "next": "Read the other row too, then compare."
+  }
+ },
+ "tasks": {
+  "stars-with-harder-keys": {
+   "title": "Read the stars",
+   "about": "This checks whether your child can read whole and half pictures with keys such as 6, 8 and 20."
+  },
+  "find-the-key": {
+   "title": "Find the key",
+   "about": "This checks whether your child can find the key from the pictures and the number."
+  },
+  "same-stars-new-key": {
+   "title": "Same stars, new key",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw these rows, all from one start line: {r}. Write the key: one star is {k}.",
+   "say": "Ask, \"How many are in each row? How far is the first in front of the second?\" Then cross out the key and write: one star is {n}. Before any sum, ask, \"What changes? What stays the same?\" Your child works it out. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Says the order stays and all the numbers change.",
+     "means": "Your child may see what the pictures tell and what the key tells.",
+     "next": "Ask, \"Which key would make the lead exactly 100?\""
+    },
+    {
+     "see": "Says nothing changes, because the stars are the same.",
+     "means": "Your child may be reading the pictures only.",
+     "next": "Ask, \"If each star is a bus with that many people in it, how many are in the row now?\""
+    },
+    {
+     "see": "Adds the new key to the old numbers.",
+     "means": "Your child may think a new key is something extra.",
+     "next": "Go star by star, counting up by the new key."
+    },
+    {
+     "see": "Compares the wrong two rows.",
+     "means": "This is easy to mix up.",
+     "next": "Point to the longest row, then the next longest row."
+    }
+   ]
+  },
+  "can-you-read-it-back": {
+   "title": "Can you read it back?",
+   "materials": "You need two sheets of paper, a pencil, and a reader who has not seen the table. That can be you or somebody else.",
+   "setup": "Give your child this table on a slip of paper: {x}: {t}. The reader does not see it.",
+   "say": "Say, \"Draw a picture graph of this with a key, so that nobody has to draw more than ten pictures in a row.\" Your child draws, and writes the key and the names of the rows. The reader reads the graph and writes the numbers down. Lay both lists side by side and ask, \"Are they the same? If not, did it go wrong in the drawing or in the reading?\" Keys that work are {k}. Others may work too.",
+   "watch": [
+    {
+     "see": "Chooses a key, divides and checks by multiplying back.",
+     "means": "Your child moves both ways between number and picture.",
+     "next": "Ask, \"Which row would be hardest with a key of 20?\""
+    },
+    {
+     "see": "Forgets to write the key.",
+     "means": "This is common, since the one who draws knows it.",
+     "next": "Let the reader say aloud what they see, such as 3 pictures of something."
+    },
+    {
+     "see": "Draws one picture for each.",
+     "means": "This works for small numbers, but here it is too many.",
+     "next": "Ask, \"What if one picture stood for 5, or for some other number?\""
+    },
+    {
+     "see": "A number does not come out even with the key.",
+     "means": "A half may help, or another key.",
+     "next": "Ask, \"What is left over? Is it half of the key?\""
+    },
+    {
+     "see": "Draws pictures of different size, or rows that do not start level.",
+     "means": "Then the eye is misled.",
+     "next": "Ask, \"Can I see at once which row is longest?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "key": "How many people is one picture worth? Tap one. Then tap the check mark.",
+  "key.why": "Share the people out over the pictures. A half picture gets half as many as a whole one."
+ }
+}

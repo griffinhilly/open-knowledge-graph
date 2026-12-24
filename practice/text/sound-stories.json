@@ -1,0 +1,176 @@
+{
+ "title": "Sound stories",
+ "intro": "A sound story tells something with sounds, with few words or none. A sound can stand for anything if those who play agree on it, and two listeners may hear two different stories.",
+ "errors": {},
+ "tasks": {
+  "this-sound-means-bear": {
+   "title": "This sound means bear",
+   "materials": "A cardboard box, and two toys or two scribbled pictures for {a} and {b}.",
+   "setup": "Put the two in front of your child. Agree on this: for {a} you make {sa}, and for {b} you make {sb}. Try each twice, moving the toy or picture along.",
+   "say": "\"Now no words. When you hear one, move it.\" Make one of the two sounds, with your hands behind the box or out of sight if you can. Do about six turns, mixed. Then your child makes the sounds and you move the right one.",
+   "watch": [
+    {
+     "see": "Moves the one that was agreed.",
+     "means": "Your child is linking a sound to a someone.",
+     "next": "Tell a three-sentence story and leave out the names, using only their sounds."
+    },
+    {
+     "see": "Moves both, or always the same one.",
+     "means": "Your child may be enjoying the moving, or the link is new.",
+     "next": "Go back. Say the name with the sound, three times each."
+    },
+    {
+     "see": "Says, \"That is not how it sounds.\"",
+     "means": "Your child has their own idea of it.",
+     "next": "Ask, \"What shall it be?\" Use your child's sound from now on."
+    },
+    {
+     "see": "Makes the sound too.",
+     "means": "Trying it out helps.",
+     "next": "Let your child play it while you move the toy."
+    }
+   ],
+   "safety": "Make soft sounds, not near ears."
+  },
+  "what-happened-in-there": {
+   "title": "What happened in there",
+   "materials": "Your mouth and hands, a floor or table, and a sheet of paper.",
+   "setup": "Your child sits with their back to you, or with eyes closed if they like. Practice the sounds once.",
+   "say": "\"Here is a story with no words.\" Make these sounds: {sounds}. Leave a little silence after each. Do it all twice. Ask, \"What do you think happened?\" Listen to all of it. Then say, \"I was thinking that {mine}.\" \"Yours is a story too.\"",
+   "watch": [
+    {
+     "see": "Tells a story.",
+     "means": "Your child is making meaning out of sounds.",
+     "next": "Ask, \"What came next?\" Make that sound."
+    },
+    {
+     "see": "Names only the sounds, such as knocking or steps.",
+     "means": "Your child hears each one. Joining them up is the next step.",
+     "next": "Ask, \"Who was knocking?\""
+    },
+    {
+     "see": "Tells something quite different from yours.",
+     "means": "Your child hears their own story.",
+     "next": "Do the sounds again and listen for your child's story."
+    },
+    {
+     "see": "Says, \"I don't know.\"",
+     "means": "No picture came.",
+     "next": "Give a start: \"It was night, and somebody ...\""
+    },
+    {
+     "see": "Turns round to look.",
+     "means": "Your child wants to see how you do it.",
+     "next": "Show it, then let your child do one for you."
+    }
+   ],
+   "safety": "Your child may open their eyes or turn round at any time."
+  },
+  "one-sound-many-things": {
+   "title": "One sound, many things",
+   "materials": "What the sound needs: a table, paper or a box.",
+   "setup": "Make this sound together: {sound}.",
+   "say": "\"In a story, what could this be?\" Tell one sentence of a story with the sound. Then say, \"Now a different story. Same sound.\" \"What is it now?\" See how many you can find. If you are stuck, try these: {could}.",
+   "watch": [
+    {
+     "see": "Finds two or more.",
+     "means": "Your child knows that a sound can stand for many things.",
+     "next": "One of you makes it, and the other says which story you are in."
+    },
+    {
+     "see": "Stays with the first idea.",
+     "means": "It fits well for your child.",
+     "next": "Tell a sentence yourself with another idea, and ask for one more."
+    },
+    {
+     "see": "Gives something that does not sound like it, such as a flower growing.",
+     "means": "Anything can stand for anything in a story.",
+     "next": "Use it, and try it in a sentence."
+    },
+    {
+     "see": "Changes the sound to fit.",
+     "means": "Your child listens closely.",
+     "next": "Say what changed, such as, \"Now it is slower.\""
+    }
+   ],
+   "safety": "Make soft sounds, not near ears."
+  },
+  "my-story-in-sounds": {
+   "title": "My story in sounds",
+   "materials": "For the sounds, {use}.",
+   "setup": "Sit on the floor. Choose the idea, or let your child bring one: {idea}.",
+   "say": "\"What do we hear first?\" Your child finds a sound. Ask, \"And then?\" Then ask, \"How does it end?\" Three sounds are enough. Play them in a row with no words. Play it once more for someone, or record it on a phone and listen.",
+   "watch": [
+    {
+     "see": "Finds a sound for each part.",
+     "means": "Your child is thinking of a story as sounds in a row.",
+     "next": "Ask, \"Can we tell the same story again?\""
+    },
+    {
+     "see": "Tells it in words.",
+     "means": "Words come more easily.",
+     "next": "Say, \"Good. Which sound goes with that bit?\" Words and sounds together are fine too."
+    },
+    {
+     "see": "Plays all the sounds at once.",
+     "means": "Your child likes the noise.",
+     "next": "Say, \"That can be the storm. What comes before?\""
+    },
+    {
+     "see": "Plays it differently the second time.",
+     "means": "It is a new story, or the first is forgotten.",
+     "next": "That is no matter. Ask which one to keep."
+    },
+    {
+     "see": "Finds no sound.",
+     "means": "Your child may need a start.",
+     "next": "Make two sounds and let your child choose."
+    }
+   ],
+   "safety": "Use no glass, sharp or small things. Keep sounds soft and away from ears.",
+   "values": {
+    "only your mouths and hands": "just your mouths and hands"
+   }
+  },
+  "new-order-new-story": {
+   "title": "New order, new story",
+   "materials": "{one}, {two} and {three}.",
+   "setup": "Lay the three in a row, left to right as your child sees it. Each one stands for a sound you make with your mouth or hands. Try each sound.",
+   "say": "Touch them in order and make the sounds. Ask, \"What happened?\" One idea is this: {first} Then say, \"Now this one comes first.\" Move the last thing to the front. Make the sounds in the new order. Ask, \"What happens in this story?\" Another is this: {again} Any story that goes with the new order is right.",
+   "watch": [
+    {
+     "see": "Tells a story that has changed with the order.",
+     "means": "Your child sees that the order tells something.",
+     "next": "Let your child put them in their own order, and you tell it."
+    },
+    {
+     "see": "Tells the same story again.",
+     "means": "The first story is strong.",
+     "next": "Touch the first thing and ask, \"What is happening right at the start?\""
+    },
+    {
+     "see": "Tells about one sound only.",
+     "means": "One thing at a time is fine.",
+     "next": "Ask, \"And before that?\""
+    },
+    {
+     "see": "Moves the things and makes sounds.",
+     "means": "Your child is making their own story.",
+     "next": "Listen, and tell it back in words."
+    }
+   ],
+   "safety": "Use nothing small enough to swallow.",
+   "values": {
+    "someone walked, fell into a puddle and laughed": "someone walked, fell into a puddle and laughed.",
+    "someone laughed first, then walked and fell into a puddle": "someone laughed first, then walked and fell into a puddle.",
+    "someone slept, went to the kitchen and ate soup": "someone slept, went to the kitchen and ate soup.",
+    "someone ate soup, fell asleep and then the door opened": "someone ate soup, fell asleep and then the door opened.",
+    "someone knocked, was sad that nobody came, and then the door opened: oh!": "someone knocked, was sad that nobody came, and then the door opened: oh!",
+    "someone was glad to get there, knocked, and was sad because nobody opened": "someone was glad to get there, knocked, and was sad because nobody opened.",
+    "a shoe for steps": "A shoe for steps",
+    "a cushion for a snore": "A cushion for a snore",
+    "a box for knocking": "A box for knocking"
+   }
+  }
+ }
+}

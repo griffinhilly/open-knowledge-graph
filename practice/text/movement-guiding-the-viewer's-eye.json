@@ -1,0 +1,118 @@
+{
+ "title": "Leading the eye",
+ "intro": "Your child is learning that pictures lead the eye with actual lines, such as a road, and with implied lines that nobody drew: the eye makes them from things in a row, a pointing hand or a look. People tend to look where a painted face looks. A picture invites the eye but does not control it, and each viewer goes a bit differently.",
+ "errors": {
+  "needs-ink-for-a-line": {
+   "means": "The eye joins a look or a row of things so well that a line seems to be drawn.",
+   "next": "Ask, \"Could you run a finger along it without crossing empty paper?\""
+  },
+  "overlooks-the-drawn-one": {
+   "means": "Your child may think that only thin pen strokes are lines.",
+   "next": "Ask, \"Is there something all the way along it?\""
+  }
+ },
+ "tasks": {
+  "is-the-line-there": {
+   "title": "Is the line there?",
+   "about": "This checks whether your child can tell a line that is there from one the eye makes."
+  },
+  "where-is-she-looking": {
+   "title": "Where is the figure looking?",
+   "materials": "Two sheets and a pencil or pen.",
+   "setup": "Your child draws a big simple figure in the middle of each sheet, with the same two things ({things}), one at each side. On the first sheet the figure faces straight at us. On the second only one thing is different, and it goes toward one side: {turn}. There are no other differences.",
+   "say": "Show each sheet to a different person for as long as three slow breaths, then turn it over. Ask them, \"What did you see? Say it in the order it comes to mind.\" Ask your child, \"Which thing did they name first? Did the turned one make a difference?\" With so few people it can go either way, so try two more.",
+   "watch": [
+    {
+     "see": "Sees that one change was tested and all else stayed the same.",
+     "means": "Your child is planning a fair test.",
+     "next": "Ask, \"What if the figure looks out of the page?\""
+    },
+    {
+     "see": "Notices that the viewer names the figure first.",
+     "means": "Most people see a face first.",
+     "next": "Look only at which of the two things comes next."
+    },
+    {
+     "see": "Finds that the turned look changes nothing.",
+     "means": "It happens with one or two people, or the other thing is bigger or darker.",
+     "next": "Make the two things equally big and dark, and ask again."
+    },
+    {
+     "see": "Judges the drawing by how well it is done.",
+     "means": "The test needs only a clear look.",
+     "next": "Dots for eyes are enough."
+    }
+   ],
+   "values": {
+    "the eyes: dark dots at one side of each eye": "the eyes, as dark dots at one side of each eye",
+    "the whole head, seen from the side": "the whole head, seen from the side"
+   }
+  },
+  "cover-and-look-again": {
+   "title": "Cover and look again",
+   "materials": "The picture to look at ({pic}) and a small piece of plain paper.",
+   "setup": "Look at it together for half a minute first.",
+   "say": "Ask, \"What does your eye keep going back to?\" Cover just that with the paper and ask, \"And now, where does it go?\" Uncover it and cover something else: a line, a face, the brightest spot. Ask, \"Which part did the most work? How do you know?\" Then swap roles and see whether it is the same for you. Two people may differ, and both are right.",
+   "watch": [
+    {
+     "see": "Covers one part at a time and compares.",
+     "means": "Your child is testing an idea about the picture.",
+     "next": "Ask, \"What one thing would you add, and where?\""
+    },
+    {
+     "see": "Names what the picture is about, not what pulls the eye.",
+     "means": "The story is strong.",
+     "next": "Ask, \"With nearly shut eyes, what is still there?\""
+    },
+    {
+     "see": "Says it changes nothing.",
+     "means": "Another part pulls as strongly.",
+     "next": "Cover two parts."
+    },
+    {
+     "see": "Agrees with whatever you say.",
+     "means": "Your child may be waiting for the right answer.",
+     "next": "Let your child go first, and answer after."
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "Hunters in the Snow by Pieter Bruegel the Elder, 1565: a grown-up opens it, or a library book": "Hunters in the Snow by Pieter Bruegel the Elder, 1565, which a grown-up opens, or a library book"
+   }
+  },
+  "bring-the-eye-back": {
+   "title": "Bring the eye back",
+   "materials": "Paper and a pencil, loose paper scraps to try things out, and crayons.",
+   "setup": "You or your child draws {out}, with much empty space elsewhere. Five lines are enough.",
+   "say": "\"Here the eye may fall off the page. The thing itself stays as it is. What can you add so that an eye comes back in?\" Lay scraps first and draw later, two ways at least. Then ask somebody to show with a finger how they looked. Some ways that may work: something big or dark on the other side, a second figure that looks in, a line that bends back, a tree at the edge. Ask, \"When would you want an eye to leave the page?\"",
+   "watch": [
+    {
+     "see": "Tries two ways and says what each one does.",
+     "means": "Your child is choosing, not only adding.",
+     "next": "Ask, \"Which one is quieter?\""
+    },
+    {
+     "see": "Takes away the thing that leads out.",
+     "means": "It solves the puzzle, though the job was to keep it.",
+     "next": "Say, \"Good for next time. Now try with it still there.\""
+    },
+    {
+     "see": "Puts a wall or a frame at the edge.",
+     "means": "That stops the eye, and it is one good way.",
+     "next": "Ask, \"And where does your eye go after the wall?\""
+    },
+    {
+     "see": "Says it is better when it goes out.",
+     "means": "It is a real choice, and some artists do that.",
+     "next": "Ask, \"What does the viewer think about then?\""
+    }
+   ],
+   "safety": "Small pieces, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "there-or-not": "A line leads your eye here. Is it there in the picture, or does your eye make it? Tap one. Then tap the check mark.",
+  "there-or-not.act": "Something runs all the way along it, without a gap.",
+  "there-or-not.imp": "There are gaps or empty space on the way. Your eye builds the line."
+ }
+}

@@ -20,7 +20,18 @@ status: validated
 A reflection flips a shape over a line (like a mirror). A rotation turns a shape around a point. Both transformations preserve the shape and size. Tracing and folding activities make these concrete.
 
 ## How It's Best Learned
-Have learners trace a shape with no symmetry, such as a flag or the letter L, on tracing paper. To reflect, they flip the tracing over a drawn line and match it up. To rotate, they hold one point down with a pencil tip and turn the paper a quarter or half turn. Then they sort pairs of pictures by asking whether the tracing had to be flipped to match.
+You need thin paper you can see through, a pencil and a ruler. Keep the pencil tip pointing down at the paper, away from fingers and faces.
+
+1. Draw the letter F on a sheet and trace it on the thin paper. F has no line of symmetry, so you can see every flip.
+2. Turn: hold one point down with the pencil tip. Turn the thin paper a quarter turn, then a half turn. Clockwise is the way clock hands go, and counterclockwise is the other way.
+3. Turn again around a dot outside the F. Now the whole letter travels.
+4. Flip: draw a line beside the F and trace the line too. Turn the thin paper over so the line lies on itself. The F faces the other way.
+5. Measure. Each point and its mirror point are the same distance from the line.
+6. Let somebody move your tracing while you look away. Turn or flip? If you can spin it back flat on the table, it was a turn. If you must turn it over, it was a flip.
+
+A flip over a line going up and down trades left and right. A flip over a line going straight across trades up and down.
+
+If you are stuck, cut out a big F with blunt scissors, sitting down, and do every move with your hands first.
 
 ## Common Misconceptions
 - A reflected shape is a different shape because it faces the other way. (A reflection keeps every side length and angle, so the image is the same shape and size, only flipped.)
@@ -62,7 +73,7 @@ Have learners trace a shape with no symmetry, such as a flag or the letter L, on
 
 - question: "How can you tell whether a shape has been reflected or rotated? What is the key difference to look for?"
   type: short-answer
-  answer: "After a reflection, the shape is a mirror image — it appears flipped. An asymmetric shape like the letter 'b' becomes 'd' after a horizontal reflection: left and right are swapped. After a rotation, the shape is tilted at an angle but not flipped — 'b' rotated 180° becomes 'q', which is upside-down but not mirrored. A practical test: place a tracing of the original on top of the transformed shape. If you can match them by spinning the tracing (without lifting and flipping it), it's a rotation. If you must flip the tracing over to match, it's a reflection."
+  answer: "After a reflection, the shape is a mirror image — it appears flipped. The letter 'b' becomes 'd' when it is flipped over a line going up and down: left and right are swapped. After a rotation, the shape is tilted at an angle but not flipped — 'b' rotated 180° becomes 'q', which is upside-down but not mirrored. A practical test: place a tracing of the original on top of the transformed shape. Use a shape with no line of symmetry, such as F. If you can match them by spinning the tracing flat on the table, a turn was enough. If you must turn the tracing over, there was a reflection. For a square or a heart the test cannot tell, since a flip and a turn or slide can look the same."
   explanation: "The flip test is the conceptual core of distinguishing these two transformations. Rotations keep the shape in the same 'handedness' — a right-handed glove rotated is still a right-handed glove. A reflection reverses handedness — a right-handed glove reflected becomes a left-handed glove. This concept of handedness (chirality) will become important in higher geometry and in understanding mirror symmetry in the physical world."
 ```
 
@@ -70,8 +81,8 @@ Have learners trace a shape with no symmetry, such as a flag or the letter L, on
 
 You have already explored **line symmetry** — the idea that some shapes can be folded along a line so that both halves match perfectly. A **reflection** is exactly that fold, applied as a transformation. When you reflect a shape over a line, you get a mirror image on the other side. Every point of the shape travels straight across the line of reflection and lands the same distance on the other side. The line of reflection acts like a mirror, and the resulting shape is a perfect flip of the original.
 
-A **rotation** is different: instead of flipping, you turn. Pick a point — called the **center of rotation** — and spin the shape around it, like the hand of a clock spinning around its center pin. The shape can rotate a quarter turn (90°), a half turn (180°), or any other amount. After rotating, the shape looks like the original tilted at an angle. A square rotated 90° around its center looks the same as before because of its symmetry — but a triangle rotated 90° will appear to be lying on its side.
+A **rotation** is different: instead of flipping, you turn. Pick a point — called the **center of rotation** — and spin the shape around it, like the hand of a clock spinning around its center pin. The shape can rotate a quarter turn (90°), a half turn (180°), or any other amount. After rotating, the shape is the same but usually points another way. After a whole turn, it is back where it was. A square rotated 90° around its center looks the same as before because of its symmetry — but a triangle rotated 90° will appear to be lying on its side.
 
-Here is what makes both transformations special: the shape and size are **preserved**. A reflected triangle is still a triangle with the same side lengths and angles. A rotated hexagon still has six equal sides. Mathematicians call transformations that preserve shape and size **rigid motions** or **isometries** — the figure moves without stretching or shrinking. This is different from scaling (making a shape bigger or smaller), which changes size.
+Here is what makes both transformations special: the shape and size are **preserved**. A reflected triangle is still a triangle with the same side lengths and angles. A rotated hexagon still has six sides of the same lengths as before. Mathematicians call transformations that preserve shape and size **rigid motions** or **isometries** — the figure moves without stretching or shrinking. This is different from scaling (making a shape bigger or smaller), which changes size.
 
 A practical way to tell a reflection from a rotation: after a reflection, the shape appears flipped as if seen in a mirror — letters like "b" become "d." After a rotation, the shape is tilted but not flipped — "b" might appear as "q" (rotated 180°) but nothing is reversed. If you trace a shape on tracing paper, you can physically perform both transformations: fold the paper to reflect, or spin it to rotate.

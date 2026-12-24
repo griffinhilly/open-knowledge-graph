@@ -1,0 +1,155 @@
+{
+ "title": "Adding in either order",
+ "intro": "Your child is learning that two numbers added in either order give the same total, so one sum you know gives you its partner. This does not hold for taking away.",
+ "errors": {
+  "forgets-the-new-ten": {
+   "means": "Your child may be leaving out the ten that the ones make.",
+   "next": "Start at the larger number and count on."
+  },
+  "writes-both-digits": {
+   "means": "Your child may be putting the parts side by side.",
+   "next": "Ask, \"Is that number about the size you would expect?\""
+  },
+  "other-sum": {
+   "means": "Your child may not have looked at the sign.",
+   "next": "Read the sum aloud together, with the sign."
+  },
+  "wrong-group": {
+   "means": "This may be a slip, or a guess between two.",
+   "next": "Work out both sides, or test it with an example."
+  },
+  "overlooks-a-changed-number": {
+   "means": "Your child may be going by the look of the numbers.",
+   "next": "Put a finger on each number and find its partner."
+  },
+  "wants-the-same-numbers": {
+   "means": "Your child may think that only the same numbers give the same amount.",
+   "next": "Work out both sides."
+  },
+  "turns-minus-round-too": {
+   "means": "Your child may be holding the rule for all sums.",
+   "next": "Lay out the first number of things and try to take the second away."
+  },
+  "takes-the-sign-for-here-comes-the-answer": {
+   "means": "Your child may read the equals sign as \"here comes the answer\".",
+   "next": "Cover one side and work out the other. Then change over."
+  },
+  "overlooks-the-signs": {
+   "means": "Your child may not have looked at plus and minus.",
+   "next": "Read both sides aloud, with the signs."
+  }
+ },
+ "tasks": {
+  "small-number-first": {
+   "title": "Small number first",
+   "about": "This checks whether your child can add when the small number comes first."
+  },
+  "same-amount-or-not": {
+   "title": "Same amount or not?",
+   "about": "This checks whether your child can tell if both sides are the same amount, with plus and minus."
+  },
+  "the-short-way-to-count": {
+   "title": "The short way",
+   "materials": "Nothing. Fingers can keep track.",
+   "setup": "Do this anywhere. Say, \"{a} and {b}, how many is that?\"",
+   "say": "Say, \"Don't work it out yet. You could start at {a} or at {b} and count on. How many numbers would you say each way? Which would you take?\" Try both. Ask, \"Did you get the same number? Why?\" From {a} it takes {b} numbers: {f}. From {b} only {a}: {s}. It is {t} both times.",
+   "watch": [
+    {
+     "see": "Starts at {b} and says why.",
+     "means": "Your child may be using turning round as a tool.",
+     "next": "Ask, \"Give me a sum where turning it round helps, and one where it does not.\""
+    },
+    {
+     "see": "Knows {t} without counting.",
+     "means": "That is right. There is no need to count.",
+     "next": "Ask, \"What would you tell someone who counts?\""
+    },
+    {
+     "see": "Starts at {b} but says that the answer will be a different one.",
+     "means": "Your child may see it as another sum.",
+     "next": "Do both, slowly, and compare."
+    },
+    {
+     "see": "Counts {b} itself as the first step and gets one too few.",
+     "means": "That is a usual slip.",
+     "next": "Say, \"We are at {b} now. The next number is the first step.\""
+    }
+   ]
+  },
+  "fold-the-adding-table": {
+   "title": "Fold the adding table",
+   "materials": "Paper and pencil.",
+   "setup": "Draw a square table with 1 to {n} along the top and down the side. Your child fills each box with the total of its two numbers.",
+   "say": "Draw a line through 1 + 1, 2 + 2 and so on, corner to corner. Fold or look across it. Ask, \"Which boxes land on each other? Why? Which have no partner? How many sums do you really have to learn?\" Partners such as 1 + 2 and 2 + 1 match. {d} doubles lie on the line, {p} pairs are partners: {k} different sums, not {all}.",
+   "watch": [
+    {
+     "see": "Says that partners are the same two numbers turned round.",
+     "means": "Your child may see why one sum gives the other.",
+     "next": "Ask, \"Would a table for taking away fold like this?\""
+    },
+    {
+     "see": "Sees equal totals but gives no reason.",
+     "means": "Your child may see the pattern only.",
+     "next": "Point to two partners and have your child read both sums aloud."
+    },
+    {
+     "see": "Says that each sum must be learned.",
+     "means": "Your child may see them as separate facts.",
+     "next": "Ask, \"You know this one. What does it tell you about its partner?\""
+    },
+    {
+     "see": "Says about half of the boxes.",
+     "means": "That is close. The doubles have no partner.",
+     "next": "Count the boxes on the line."
+    },
+    {
+     "see": "Has a box and its partner with different totals.",
+     "means": "There is a slip in one of them.",
+     "next": "Work out both again."
+    }
+   ]
+  },
+  "what-can-be-turned-round": {
+   "title": "What can be turned round?",
+   "materials": "Paper and pencil, and {s} large things such as spoons, forks and socks. They need not be alike. Drawn dots do as well.",
+   "setup": "Write {a} + {b} and {a} − {b}.",
+   "say": "Say, \"You {x}. Can we turn the two round and end up the same? And this: {y}? Which of the two on paper can be turned round? Show me. Find one more thing that can, and one that cannot.\" The first everyday pair cannot, the second can. {a} + {b} and {b} + {a} are both {s}. {a} − {b} is {d}. From {b} things you cannot give {a} away.",
+   "watch": [
+    {
+     "see": "Says that plus can be turned and minus cannot, and shows it.",
+     "means": "Your child may see where the rule stops.",
+     "next": "Ask, \"What goes wrong with the things when we turn it round?\""
+    },
+    {
+     "see": "Says that minus can be turned round too.",
+     "means": "Your child may hold the rule for all sums, or always take the smaller from the larger.",
+     "next": "Lay out {b} things and ask for {a}."
+    },
+    {
+     "see": "Says that {b} − {a} is a number below zero.",
+     "means": "That is right. It is not {d}, so turning round does change it.",
+     "next": "Ask, \"How far below zero?\""
+    },
+    {
+     "see": "Finds a good reason for an everyday pair that you did not expect.",
+     "means": "It counts as right if the end is really the same.",
+     "next": "Ask, \"What is the same at the end, and what is not?\""
+    }
+   ],
+   "safety": "Use large things only. Small ones are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "same": "Is it the same amount on both sides? Tap one. Then tap the check mark.",
+  "same.yes": "Both sides come to the same total.",
+  "same.no": "The two sides come to different amounts.",
+  "same.turned": "The same two numbers are added. Their order does not matter.",
+  "same.total": "The two numbers together make the number on the other side.",
+  "same.other": "One number is 1 larger, the other 1 smaller. So the total stays the same.",
+  "same.minus-same": "Both numbers are 1 larger, so the difference stays the same.",
+  "same.minus-turned": "With minus the order matters. Smaller take away larger differs from larger take away smaller.",
+  "same.changed": "One number is 1 larger on the other side, so the totals differ.",
+  "same.ran-on": "The first number after the equals sign is already the total. Then more is added.",
+  "same.mixed": "One side takes away and the other adds. Work out both."
+ }
+}

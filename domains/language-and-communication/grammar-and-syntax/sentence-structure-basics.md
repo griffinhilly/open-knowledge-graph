@@ -28,47 +28,64 @@ status: validated
 # Basic Sentence Structure: Subject and Predicate
 
 ## Core Idea
-Every complete sentence contains a subject (who or what the sentence is about) and a predicate (what the subject does or is). The simple subject is the core noun or pronoun; the simple predicate is the main verb. Understanding this two-part structure is the foundation for identifying and correcting sentence errors.
+A full sentence that tells something has two parts. The subject is who or what it is about. The predicate is the verb and what goes with it, as in the tall girl / waved at us. In a command the subject is not said, since it is the listener. Length does not matter: Birds sing is whole. Because it rained has both parts and still waits for more. So find the verb, then ask who or what, and see whether anything is missing.
 
 ## How It's Best Learned
-Practice finding the verb first (the predicate), then asking 'who or what performs this action?' to locate the subject. Use sentences of increasing complexity, including inverted sentences like questions.
+Find the verb first. Change the time to spot it: the coins are mine, the coins were mine. If there are two verbs, one may only tell which one we mean, like that bit me in the dog that bit me ran off. Take that part out: the dog ran off. Ran is the main verb.
+
+Ask who or what in front of the verb. What is mine? The coins on the table. That whole answer is the subject part. Draw a line where the predicate begins.
+
+Next, read a piece, such as Ran to the lake, and ask what is missing.
+
+Turn a question into an answer: Are the books yours? The books are yours.
+
+Then shrink a long sentence to its smallest whole.
+
+If you are stuck, read it aloud to somebody as if it were all you want to say. If they ask who? or and then what? it is a piece.
 
 ## Common Misconceptions
-- Mistaking the object of a preposition for the subject (e.g., in 'One of the students was late,' students is not the subject — One is).
-- Confusing the complete subject/predicate with the simple subject/predicate.
+- You go by length. The tall man in the long green coat is a piece, and It snowed is whole.
+- You call Stop! a piece. The listener is the subject.
+- You cut after the first noun. Cut after the whole group: one of the boys / lost a shoe.
+- You take the noun next to the verb for the one it is about. One of the boys lost it, not all the boys.
+- You call because it rained a whole sentence. It waits for the other half.
 
 ## Questions
 
 ```yaml
-- question: "In the sentence 'One of the students forgot her homework,' what is the simple subject?"
+- question: "One of the boys lost a shoe. Who lost a shoe?"
   type: multiple-choice
   options:
-    - "students"
-    - "One"
-    - "homework"
-    - "her"
+    - "all of the boys"
+    - "one boy"
+    - "nobody"
+    - "one of the shoes"
   answer: 1
-  explanation: "'One' is the simple subject — it is the noun that performs the action of forgetting. 'Students' is the object of the preposition 'of' and is part of a prepositional phrase modifying 'One.' This is the classic prepositional-phrase trap: the nearest noun before the verb is not always the subject. The test is to find the verb ('forgot') and ask 'Who forgot?' — the answer is 'One,' not 'students.'"
+  explanation: "The subject part is one of the boys, and its main word is one."
 
-- question: "The predicate of a sentence consists only of the main verb and nothing else."
+- question: "The tall man in the long green coat. This is a whole sentence, because it is long enough."
   type: true-false
   answer: false
-  explanation: "The simple predicate is the main verb alone, but the complete predicate includes the verb plus all words related to it — objects, complements, adverbials. In 'She quickly finished the long report,' the simple predicate is 'finished' and the complete predicate is 'quickly finished the long report.' Both are valid and useful concepts, but they are not the same thing."
+  explanation: "We know who, but we do not know what he does. Birds sing is shorter and whole."
 
-- question: "How would you identify the subject in the inverted question 'Are the books on the shelf yours?'"
+- question: "How can you find the subject of the question Are the books on the shelf yours?"
   type: short-answer
-  answer: "Find the main verb first ('Are'), then rearrange the sentence into statement form: 'The books on the shelf are yours.' The subject is 'books' (or 'The books' as the complete subject). In questions, the subject appears between the auxiliary verb and the main verb, which is why rearranging helps."
-  explanation: "The strategy of restating a question as a declarative sentence is the reliable method for finding subjects in inverted word order. 'Books' performs the state described by 'are,' making it the subject. 'Shelf' is again a prepositional object and a common distractor."
+  answer: "Turn it into an answer: The books on the shelf are yours. Now ask what is yours: the books on the shelf."
+  explanation: "This works for other questions too. Can your brother walk? Your brother can walk."
 ```
 
 ## Explainer
 
-Every complete sentence in English rests on two foundational parts: a subject and a predicate. The subject names who or what the sentence is about; the predicate tells us what the subject does, is, or has done to it. You already know nouns and verbs individually — this topic is about how they combine to form the backbone of a sentence. The simple subject is the core noun or pronoun stripped of any description; the simple predicate is the main verb stripped of auxiliaries and objects. The complete subject is the simple subject plus all its modifiers; the complete predicate is the main verb plus everything attached to it.
+Two parts hold a sentence up. One says who or what. The other says what about them. Look: the tall girl / waved. The soup / is hot. One of the boys / lost a shoe.
 
-The most reliable method for finding these parts is to work verb-first. Locate the main verb — the word that expresses action or state — and you have found the simple predicate. Then ask the question "Who or what [verb]?" to find the simple subject. In "The tired teacher graded the papers," find the verb: "graded." Who graded? "The tired teacher" — so "teacher" is the simple subject and "The tired teacher" is the complete subject. "Graded the papers" is the complete predicate.
+The first part is the subject. The second is the predicate. It begins with its verb, or with a word that goes with the verb.
 
-The classic trap, addressed in the misconceptions, is the prepositional phrase. In "One of the students was absent," many people instinctively pick "students" as the subject because it comes right before the verb and feels like the main noun. But "of the students" is a prepositional phrase — a modifier attached to "One." Strip it out: "One was absent." Now it is clear. Whenever you see a noun inside a phrase beginning with a preposition (of, in, on, by, for, with, etc.), that noun cannot be the subject.
+Where do you cut? Find the verb, then ask who or what. The subject can be long: the dog that bit me / ran off. It can be one word: she / gave the man a map.
 
-Inverted word order — most common in questions — creates a second challenge. "Did she finish the project?" has the subject "she" buried in the middle, after the auxiliary "Did." The fix is simple: mentally convert the question to a statement. "She did finish the project." The subject surfaces at the front. This works for any question and for literary sentences that invert for effect: "Into the room walked the stranger." Rearranged: "The stranger walked into the room." Subject: "stranger."
+Is it whole, or a piece? Birds sing is whole. The tall man in the long green coat is a piece, for what does he do? Stop! is whole, because the listener should do it. Because the bus was late has a subject and a verb, but it is still a piece. We wait for the rest.
 
-Mastering subject-predicate identification sets you up for everything that comes next: subject-verb agreement requires knowing which noun is actually the subject (hint: not the closest one to the verb, but the actual subject). Independent and dependent clauses are defined by whether they have their own subject-predicate pair. Compound sentences join two full subject-predicate units. The two-part structure you are learning now is the atom from which all of English grammar is built.
+Questions turn the order around. Are the books yours? Answer it: the books are yours. Now you can see the subject: the books.
+
+Pieces are everywhere, on signs, in talk and in stories. Writers use them on purpose. In school writing, use whole sentences.
+
+To see the two pillars, shrink a sentence. Late last night the old bridge near our farm fell. What is left? The bridge fell.

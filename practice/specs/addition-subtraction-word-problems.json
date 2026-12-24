@@ -1,0 +1,307 @@
+{
+ "topic": "addition-subtraction-word-problems",
+ "understand": {
+  "three": "every story has three numbers that belong together; any one of them can be the unknown",
+  "whole": "adding finds the whole or the larger amount; taking away finds a part, the smaller amount or the difference",
+  "word": "one word such as more or left does not tell the sum",
+  "check": "the answer must fit the story"
+ },
+ "can": {
+  "solve": {
+   "claim": "produce",
+   "does": "finds the number asked for in stories of many kinds, also when the start, the change or the other amount is not known"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "tells whether an answer can fit the story"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "turns one story into three questions"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "makes a story problem about real things"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "does the sum that one word seems to ask for",
+   "suggests": "may go by a word such as more or left and not by the story",
+   "next": "draw the story as bars: which part is not known?"
+  },
+  "other-way-round": {
+   "looks": "does the other sum",
+   "suggests": "may not have followed what happens in the story",
+   "next": "tell the story in your own words: do we look for all, a part, or a difference?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may have the right sum and a slip in counting",
+   "next": "count it again with drawn dots"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "may not have caught the question",
+   "next": "read only the question again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hear-a-hard-one",
+   "can": "solve",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "storySum",
+   "params": {
+    "max": 20,
+    "only": [
+     "join-end",
+     "compare-bigger",
+     "both-whole",
+     "away-middle",
+     "compare-fewer",
+     "one-each",
+     "away-start",
+     "gave-start",
+     "compare-bigger-turned",
+     "join-start",
+     "join-middle",
+     "both-part",
+     "compare-more",
+     "compare-smaller-turned"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-that-answer-be-true",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "st": "Ben has 14 grapes. Ben eats some. Now Ben has 6 left. How many did Ben eat?",
+      "x": "20",
+      "v": "no: Ben cannot eat more than the 14 there were",
+      "t": "8",
+      "z": "largest"
+     },
+     {
+      "st": "Rosa gives away 7 shells. Now Rosa has 5 left. How many did Rosa have at first?",
+      "x": "2",
+      "v": "no: Rosa had more at first than the 5 left",
+      "t": "12",
+      "z": "smallest"
+     },
+     {
+      "st": "Sam has 11 pens. Sam has 3 more than Mia. How many does Mia have?",
+      "x": "14",
+      "v": "no: Mia has fewer than Sam",
+      "t": "8",
+      "z": "largest"
+     },
+     {
+      "st": "Some frogs sit on a log. 6 more come. Now there are 15. How many were there at first?",
+      "x": "9",
+      "v": "yes: 9 and the 6 that came are 15",
+      "t": "9",
+      "z": "largest"
+     },
+     {
+      "st": "Lina has 8 beads. Lina has 5 fewer than Omar. How many does Omar have?",
+      "x": "3",
+      "v": "no: Omar has more than Lina",
+      "t": "13",
+      "z": "smallest"
+     },
+     {
+      "st": "There are 13 hens and ducks. 7 are hens. How many are ducks?",
+      "x": "6",
+      "v": "yes: 7 hens and 6 ducks are 13",
+      "t": "6",
+      "z": "largest"
+     }
+    ]
+   },
+   "materials": "paper and pencil, if wanted",
+   "setup": "read twice: {st}",
+   "ask": "say: someone says {x}. Do not work it out yet | ask: can that be? how can you tell from the story? | then: how could you make sure? | answer: {v} | the number is {t}",
+   "watch": [
+    {
+     "see": "tells from the story whether it can be, with a reason",
+     "means": "may check an answer against the story",
+     "next": "ask: without working it out, what is the {z} number it could be?"
+    },
+    {
+     "see": "works it out at once and compares",
+     "means": "right | a good check too",
+     "next": "ask: could you also have seen it without working it out?"
+    },
+    {
+     "see": "says yes or no, no reason",
+     "means": "may be guessing",
+     "next": "act the story out up to the question"
+    },
+    {
+     "see": "goes by one word, such as more or left",
+     "means": "that word does not decide it",
+     "next": "ask: who has more? was there more at first, or at the end?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-story-three-questions",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "st": "Maya has 9 stickers. She gives 4 away. Now she has 5.",
+      "s1": "Maya has 9 stickers. She gives 4 away. How many does she have now?",
+      "r1": "9 − 4 = 5",
+      "s2": "Maya has 9 stickers. She gives some away. Now she has 5. How many did she give away?",
+      "r2": "9 − 5 = 4",
+      "s3": "Maya gives 4 stickers away. Now she has 5. How many did she have at first?",
+      "r3": "5 + 4 = 9"
+     },
+     {
+      "st": "8 birds sit in a tree. 5 more come. Now there are 13.",
+      "s1": "8 birds sit in a tree. 5 more come. How many are there now?",
+      "r1": "8 + 5 = 13",
+      "s2": "8 birds sit in a tree. Some more come. Now there are 13. How many came?",
+      "r2": "13 − 8 = 5",
+      "s3": "Some birds sit in a tree. 5 more come. Now there are 13. How many were there at first?",
+      "r3": "13 − 5 = 8"
+     },
+     {
+      "st": "Omar has 12 cards. Lina has 7. Omar has 5 more than Lina.",
+      "s1": "Omar has 12 cards. Lina has 7. How many more does Omar have?",
+      "r1": "12 − 7 = 5",
+      "s2": "Omar has 12 cards. That is 5 more than Lina has. How many does Lina have?",
+      "r2": "12 − 5 = 7",
+      "s3": "Lina has 7 cards. Omar has 5 more than Lina. How many does Omar have?",
+      "r3": "7 + 5 = 12"
+     },
+     {
+      "st": "There are 6 red and 9 blue cups, 15 altogether.",
+      "s1": "There are 6 red and 9 blue cups. How many cups are there?",
+      "r1": "6 + 9 = 15",
+      "s2": "There are 15 cups. 6 are red, the others are blue. How many are blue?",
+      "r2": "15 − 6 = 9",
+      "s3": "There are 15 cups. 9 are blue, the others are red. How many are red?",
+      "r3": "15 − 9 = 6"
+     }
+    ]
+   },
+   "materials": "paper and pencil | three slips of paper to cover a number",
+   "setup": "write the numbers of the story as you tell it | say: {st}",
+   "ask": "say: this story tells everything. Now we hide one number, and somebody has to find it | child hides a number and tells the story so that it asks for that number | then says which sum finds it | do this for each of the three numbers | answer, in any order and in any words: {s1} {r1} | {s2} {r2} | {s3} {r3}",
+   "watch": [
+    {
+     "see": "tells a story that asks for the hidden number, and a sum that finds it",
+     "means": "may see how the three numbers belong together",
+     "next": "ask: which of the three was the hardest to tell? why?"
+    },
+    {
+     "see": "tells the story and lets the hidden number slip out",
+     "means": "easy to do",
+     "next": "say: now I know it already; how can you tell it so that I do not?"
+    },
+    {
+     "see": "finds it with the other sum, such as counting up in place of taking away",
+     "means": "right | there is more than one way",
+     "next": "ask: how would you write what you did?"
+    },
+    {
+     "see": "uses the same sign for all three",
+     "means": "may tie one kind of story to one sign",
+     "next": "play it with fingers or drawn dots: are you looking for all of them, or for a part?"
+    },
+    {
+     "see": "cannot begin",
+     "means": "a hard thing to do",
+     "next": "cover the last number yourself and tell that story first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-question-from-this-room",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "how many there are altogether",
+      "ex": "6 books here, 5 there: how many altogether? 6 + 5 = 11"
+     },
+     {
+      "k": "how many more there are of one kind",
+      "ex": "9 spoons, 6 forks: how many more spoons? 9 − 6 = 3"
+     },
+     {
+      "k": "how many there were before",
+      "ex": "3 socks taken out, 8 still in the drawer: how many before? 8 + 3 = 11"
+     },
+     {
+      "k": "how many are of the other kind",
+      "ex": "12 shoes, 4 are yours: how many are not yours? 12 − 4 = 8"
+     }
+    ]
+   },
+   "materials": "things you can see from where you sit | paper and pencil",
+   "setup": "look around for things you can count, up to 20",
+   "ask": "say: make up a story problem about real things here, for me to solve. It should ask {k} | adult answers, and is wrong once on purpose | ask: is my answer right? how can we check with the real things? | an example: {ex}",
+   "watch": [
+    {
+     "see": "asks a question that fits, and checks it with the things",
+     "means": "may know what such a story needs",
+     "next": "ask for one about the same things with another question"
+    },
+    {
+     "see": "tells the numbers and asks nothing",
+     "means": "may leave the question to you",
+     "next": "ask: what do you want me to find out?"
+    },
+    {
+     "see": "asks something else than what you wanted",
+     "means": "still a good story problem",
+     "next": "answer it, then ask again for the other kind"
+    },
+    {
+     "see": "says the answer in the story",
+     "means": "easy to do",
+     "next": "say: now I know it already; what could you leave out?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "acting stories out, stories without numbers": "addition-subtraction-word-problems-1st",
+  "drawing, stories that cannot be solved": "word-problems-addition-subtraction-1st",
+  "merge": "with those two, three pages teach the same thing"
+ },
+ "sources": [
+  "https://irrc.education.uiowa.edu/node/2496"
+ ]
+}

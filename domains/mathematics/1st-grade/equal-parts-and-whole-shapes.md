@@ -22,12 +22,22 @@ status: validated
 Students learn that shapes can be divided into equal parts (halves, thirds, quarters) and understand that these parts make up the whole when combined. Understanding that 'half' means one of two equal parts is foundational for fractions.
 
 ## How It's Best Learned
-Have the learner fold paper rectangles and circles, then cut along the folds. For halves, they lay one piece on top of the other to check that the two pieces match. Then they cut a second rectangle into two unequal pieces and do the same check. They see that two pieces are not always halves. Last, they fit all the pieces back together to remake each whole.
+You need strips and sheets of paper, scissors and a crayon. Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things. Each time, ask, "How many parts? Are they equal? What is one called?"
+
+1. Halves: your child folds a strip in half and you cut on the fold. Your child lays one piece on the other, and they match.
+2. Not halves: cut a second strip nearer to one end than to the middle and do the same test. There are two pieces, but they are not halves.
+3. Quarters: fold a strip in half, then in half again. Count the parts before you cut.
+4. Thirds: fold a strip like a letter, one end in and the other over it. Slide until the edges meet, then press. This is hard for grown-ups too, and nearly equal is fine.
+5. Cut a paper rectangle from corner to corner. Your child turns one triangle around and lays it on the other. They match, so they are halves.
+6. Last, fit all the parts of one shape together on an outline of the whole. It is no more and no less than before.
+
+If your child is stuck, go back to one strip and two parts. Ask only, "Which piece would you rather have, or does it not matter?"
 
 ## Common Misconceptions
 - Any shape cut into two pieces is cut into halves. (Halves are two pieces of the same size. A big piece and a small piece are not halves.)
 - The halves of a rectangle must always be rectangles, so a triangle cannot be half of a rectangle. (A rectangle cut corner to corner makes two triangles that are halves, and a cut across the middle makes two rectangles that are also halves.)
 - More pieces means more of the shape. (Four quarters put together make the same whole as two halves.)
+- Two cuts across a strip make halves. (Two cuts side by side make three pieces. Count the parts, not the cuts.)
 
 ## Questions
 
@@ -78,5 +88,5 @@ Here is the big idea about parts and wholes: if you put all the equal parts back
 
 You can divide a shape into equal parts in different ways. A rectangle can be cut into 2 equal parts by cutting across the middle (making two wide pieces) or down the middle (making two tall pieces). The shapes of the pieces look different, but both ways make halves — because each piece is still one of two equal parts of the same whole. What matters is the size, not the shape.
 
-Learning to see equal parts in shapes is your first step toward understanding fractions in later grades. When you learn about fractions like ½ or ¼, the bottom number will tell you how many equal parts the whole was cut into, and the top number will tell you how many of those parts you have. Right now, the most important thing to practice is recognizing whether parts are equal — do they all look the same size? — and understanding that all the parts together make one whole.
+Learning to see equal parts in shapes is your first step toward understanding fractions in later grades. When you learn about fractions like ½ or ¼, the bottom number will tell you how many equal parts the whole was cut into, and the top number will tell you how many of those parts you have. Right now, the most important thing to practice is recognizing whether parts are equal — are they all the same size? Test it by laying one on another — and understanding that all the parts together make one whole.
 

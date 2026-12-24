@@ -1,0 +1,287 @@
+{
+ "topic": "picture-books",
+ "understand": {
+  "team": "words and pictures each tell part of the story",
+  "picture-extra": "pictures often show looks, places and feelings the words leave out",
+  "words-extra": "words often tell names, talk and what someone thinks",
+  "many-pictures": "the same words could have had quite another picture"
+ },
+ "can": {
+  "extra": {
+   "claim": "explain",
+   "does": "says what the picture tells that the words did not"
+  },
+  "from-pictures": {
+   "claim": "produce",
+   "does": "tells what is going on from the pictures"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "gives something in the picture as a reason"
+  },
+  "source": {
+   "claim": "transfer",
+   "does": "says whether something came from the words or the picture"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a picture that adds to some words"
+  }
+ },
+ "errors": {},
+ "tasks": [
+  {
+   "id": "listen-then-look",
+   "can": "extra",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "look": [
+      "how someone feels, from the face",
+      "what someone is wearing or holding",
+      "what the place looks like",
+      "something small near the edge"
+     ]
+    }
+   },
+   "materials": "a picture book, from a library or your shelf",
+   "setup": "find a page where the picture shows {look} and the words do not mention it | hide the picture from child",
+   "ask": "read the words | ask: what do you see in your head? | show the picture | ask: what does it tell us that the words did not? | read the words again if needed | one answer: {look}; anything else the words left out is right too",
+   "watch": [
+    {
+     "see": "names something only the picture shows",
+     "means": "may see that pictures add to the story",
+     "next": "next page: guess first what the picture will add"
+    },
+    {
+     "see": "names something the words said too",
+     "means": "found a match | the difference is harder",
+     "next": "say: yes, both tell that; now find a secret the words kept"
+    },
+    {
+     "see": "tells what was in own head",
+     "means": "good listening",
+     "next": "compare: what did the artist choose?"
+    },
+    {
+     "see": "just looks",
+     "means": "taking it in",
+     "next": "name one thing you notice, wait"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "pictures-first",
+   "can": "from-pictures",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "look at the whole book first",
+      "look at the first three pages first",
+      "look at two pages near the middle first"
+     ]
+    }
+   },
+   "materials": "a picture book new to child",
+   "setup": "{how} | cover the words with a strip of paper if they are few, or just do not read them",
+   "ask": "ask child to tell what is going on, page by page | do not correct | then read the words | ask: what was the same? what surprised us?",
+   "watch": [
+    {
+     "see": "links one page to the next",
+     "means": "builds a story from pictures",
+     "next": "ask what happens between two pages"
+    },
+    {
+     "see": "names things one by one: a dog, a tree",
+     "means": "sees the picture, not a story yet",
+     "next": "ask: what is the dog doing? then what?"
+    },
+    {
+     "see": "tells quite another story than the words",
+     "means": "fits the pictures too | not wrong",
+     "next": "enjoy both; which part of the picture gave the idea?"
+    },
+    {
+     "see": "asks you to read it",
+     "means": "wants the words",
+     "next": "read it; try pictures first on a book you know"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-can-you-tell",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "see": "a face or body that shows a feeling",
+      "ask": "how might this one feel?"
+     },
+     {
+      "see": "the place where it happens",
+      "ask": "where are they?"
+     },
+     {
+      "see": "what the weather is like",
+      "ask": "what is it like outside?"
+     },
+     {
+      "see": "someone in the middle of doing something",
+      "ask": "what were they doing just before this?"
+     }
+    ]
+   },
+   "materials": "any picture book, or a photo of people",
+   "setup": "choose a picture where you can see: {see}",
+   "ask": "ask: {ask} | then: what in the picture tells you? | answer: anything child can point to in the picture is a reason",
+   "watch": [
+    {
+     "see": "answers and points to a clue",
+     "means": "reads the picture for reasons",
+     "next": "cover that clue with a finger: could we still tell?"
+    },
+    {
+     "see": "answers, gives no clue",
+     "means": "may know it, the why is harder",
+     "next": "you point to one clue, child finds another"
+    },
+    {
+     "see": "gives a different answer from yours",
+     "means": "pictures can be read in more than one way",
+     "next": "ask for the clue; tell yours"
+    },
+    {
+     "see": "looks to you for the answer",
+     "means": "may think there is one right answer",
+     "next": "say: I wonder too; look at the ..."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-told-us",
+   "can": "source",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fact": "someone's name",
+      "likely": "the words"
+     },
+     {
+      "fact": "the color of someone's clothes",
+      "likely": "the picture"
+     },
+     {
+      "fact": "something that was said",
+      "likely": "the words"
+     },
+     {
+      "fact": "what a room or place looks like",
+      "likely": "the picture"
+     }
+    ]
+   },
+   "materials": "a picture book just read",
+   "setup": "book shut | think of something you both know from it: {fact}",
+   "ask": "say it aloud, then ask: who told us, the words or the picture? | open the book and check: look, then read the page again | answer: often {likely}, but it can be both, so check",
+   "watch": [
+    {
+     "see": "says one and goes to check",
+     "means": "may keep the two apart | with two choices one right answer can be luck",
+     "next": "child thinks of the next one"
+    },
+    {
+     "see": "always says the picture",
+     "means": "sees the picture while hearing the words",
+     "next": "read a line with eyes shut: what do we know now?"
+    },
+    {
+     "see": "says you told us",
+     "means": "true, you read it aloud",
+     "next": "show: I read it here, from these words"
+    },
+    {
+     "see": "says both",
+     "means": "can be quite right",
+     "next": "find it in each"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "same-words-two-pictures",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "words": [
+      "Someone is at the door.",
+      "It was under the bed.",
+      "They ran as fast as they could.",
+      "At last it was ready."
+     ]
+    }
+   },
+   "materials": "two sheets of paper | crayons",
+   "setup": "write the same words on both sheets and read them aloud: {words}",
+   "ask": "each of you draws a picture, no peeking | the picture should show something the words do not say | swap | ask: what do I find out from yours?",
+   "watch": [
+    {
+     "see": "adds something new, such as who or where",
+     "means": "picture tells its own part",
+     "next": "make the next page: what happens then?"
+    },
+    {
+     "see": "draws only what the words say",
+     "means": "that is a picture too",
+     "next": "ask: what else is there? | child may add or not"
+    },
+    {
+     "see": "draws something else",
+     "means": "own idea",
+     "next": "change the words to fit the picture"
+    },
+    {
+     "see": "only scribbles or colors",
+     "means": "enjoying the crayons",
+     "next": "ask child to tell about it; write what child says"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  }
+ ],
+ "left_out": {
+  "any screen task": "sharing a real book is the skill",
+  "how a whole story is told by its art": "illustrations-tell-stories covers it",
+  "books with no words": "wordless-picture-books covers them",
+  "liking the pictures": "taste is never scored",
+  "following the print": "print-concepts covers it"
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "title": "How many: the last number",
+ "intro": "Your child is learning that when each thing gets one number word, the last word tells how many there are in the whole group. The number changes when something comes or goes, and stays when things are only moved or covered.",
+ "errors": {
+  "missed-one": {
+   "means": "Your child may have missed one while counting.",
+   "next": "Use a smaller group and touch each one."
+  },
+  "counted-one-twice": {
+   "means": "Your child may have counted one twice.",
+   "next": "Put the things in a line and start at one end."
+  },
+  "far-off": {
+   "means": "Your child may be guessing, or may not have kept the last number in mind.",
+   "next": "Use fewer things. Say the last number once more, a little louder, then ask how many."
+  },
+  "gave-all": {
+   "means": "Your child may not stop at the number.",
+   "next": "Count out together, stop at the number and close the lid."
+  },
+  "small-number-loose": {
+   "means": "Your child may not have this small number exact yet.",
+   "next": "Show one, then two, of the same thing and name each group."
+  },
+  "off-by-one": {
+   "means": "Your child may have lost track while counting out.",
+   "next": "Count the finished group again together."
+  },
+  "gave-a-handful": {
+   "means": "The number may not mean an exact amount to your child yet.",
+   "next": "Go down to a smaller number."
+  }
+ },
+ "tasks": {
+  "how-many-steps-was-that": {
+   "title": "How many steps",
+   "materials": "Nothing is needed.",
+   "setup": "Try the walk first. It should take your child no more than ten steps. If it takes more, start nearer.",
+   "say": "\"Go {way} in {kind}. Count them out loud.\" At the end ask, \"How many steps was that? Show me with your fingers.\" The right answer is the last number your child said.",
+   "watch": [
+    {
+     "see": "Says the last number again and holds up that many fingers.",
+     "means": "Your child may know that the last number tells about all the steps.",
+     "next": "Ask for a bet on how many it will take with the other kind of step, then try."
+    },
+    {
+     "see": "Goes back and walks it again to find out.",
+     "means": "Your child may hear \"How many?\" as \"Count again.\"",
+     "next": "Say, \"Listen for the number you stop on. It tells us.\""
+    },
+    {
+     "see": "Says another number, or \"a lot.\"",
+     "means": "The last number may not be an answer yet.",
+     "next": "Go three steps only, stop, and say \"three\" together."
+    },
+    {
+     "see": "Steps and words are out of time.",
+     "means": "Keeping them together is another skill.",
+     "next": "Say one word as each foot lands, slowly."
+    },
+    {
+     "see": "Says the right number, with a different number of fingers.",
+     "means": "Showing a number on fingers is a skill too.",
+     "next": "Put the fingers up one by one together."
+    }
+   ],
+   "safety": "Use a clear, dry floor and non-slip feet."
+  },
+  "tell-me-through-the-door": {
+   "title": "Bring me the number",
+   "materials": "{n} {things}, and about twelve things of any kind for you, too big to swallow.",
+   "setup": "Spread the {n} {things} on the floor in one place. Sit where you cannot see them, in the next room or with your back turned, with your own pile.",
+   "say": "\"Go and find out how many there are. Then come and tell me.\" Put out just as many as you are told, no more. Carry yours over and put one beside each. Does every one have a partner? The answer is {n}.",
+   "watch": [
+    {
+     "see": "Comes back and says one number, {n}.",
+     "means": "Your child may know that one number tells about the whole group.",
+     "next": "Swap: you count and your child puts them out."
+    },
+    {
+     "see": "Says the whole count: one, two, three and on.",
+     "means": "All the words are there, and the last one is enough.",
+     "next": "Ask, \"Which of these numbers shall I use?\""
+    },
+    {
+     "see": "Comes back without a number, or says \"a lot.\"",
+     "means": "The number may have got lost on the way.",
+     "next": "Send your child again and say, \"Say it all the way back to me.\""
+    },
+    {
+     "see": "The number is one or two off.",
+     "means": "Your child may have missed one or counted one twice.",
+     "next": "Find the one without a partner. Count again, moving each one aside."
+    },
+    {
+     "see": "Brings the {things} along.",
+     "means": "It is a sure way to show how many.",
+     "next": "Say, \"This time they stay there. Bring me only the number.\""
+    }
+   ],
+   "safety": "Small objects are a choking risk for a child under 3 or one who mouths things. Use large blocks, socks or spoons. Keep the floor clear between the two places."
+  },
+  "behind-the-book": {
+   "title": "Behind the book",
+   "materials": "{n} large blocks for you, ten large blocks for your child, and a big book that can stand open like a wall.",
+   "setup": "Put your blocks behind the book, where your child cannot see them. Your child keeps hands in the lap until you have finished.",
+   "say": "Behind the book, {how}. Then say, \"Put out as many as I have.\" Take the book away and put the two groups side by side. The answer is {n}.",
+   "watch": [
+    {
+     "see": "Puts out {n} and stops.",
+     "means": "Your child may take the last number for the whole group.",
+     "next": "Swap: your child counts behind the book and you put out."
+    },
+    {
+     "see": "Puts out a handful, or all ten.",
+     "means": "The number may not say just how many yet.",
+     "next": "Use only two blocks behind the book."
+    },
+    {
+     "see": "Is one off.",
+     "means": "Your child may have lost the count while putting out.",
+     "next": "Count what is there together, then mend it."
+    },
+    {
+     "see": "Asks you to count again.",
+     "means": "The number may have slipped away while waiting.",
+     "next": "It is a good question, so count again."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow."
+  },
+  "two-toys-two-numbers": {
+   "title": "Two toys disagree",
+   "materials": "{n} large blocks and two soft toys.",
+   "setup": "Put the blocks in a loose group. Nobody adds any or takes any away.",
+   "say": "Speak for the first toy: \"There are {first}.\" Then for the second: \"No, there are {second}.\" Ask, \"They looked at the same blocks. What do you tell them? How can we find out?\" The answer is {n}: {slip}.",
+   "watch": [
+    {
+     "see": "Counts, and tells the toys which number is right.",
+     "means": "Your child may know that one group has one right number.",
+     "next": "Ask, \"How could the other toy have got its number?\""
+    },
+    {
+     "see": "Thinks both are right.",
+     "means": "Your child may feel that everyone has a number of their own.",
+     "next": "Count together twice, slowly. Do you get the same each time?"
+    },
+    {
+     "see": "Chooses a toy and does not count.",
+     "means": "Your child may go by the dearer toy, or the bigger number.",
+     "next": "Ask, \"How could you show the other toy?\""
+    },
+    {
+     "see": "Counts and gets a third number.",
+     "means": "It may be a slip.",
+     "next": "Move each block aside as it gets its number."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow."
+  },
+  "did-the-number-change": {
+   "title": "Did it change",
+   "materials": "{n} large blocks, one more block, a spoon and a small cloth.",
+   "setup": "Your child counts the blocks and says how many.",
+   "say": "While your child watches, {act}. Ask, \"How many are in our group now? Tell me before you count. How do you know?\" Then count and see. The answer is {ans}.",
+   "watch": [
+    {
+     "see": "Tells it without counting, and says why.",
+     "means": "Your child may know what changes a number and what does not.",
+     "next": "Swap: your child makes a change and you have to tell."
+    },
+    {
+     "see": "Tells it without counting, but gives no reason.",
+     "means": "The idea may be there before the words.",
+     "next": "Ask, \"Did anything come? Did anything go?\""
+    },
+    {
+     "see": "Has to count again.",
+     "means": "It is a sure way, and your child is still finding out.",
+     "next": "Ask for a guess first, then count."
+    },
+    {
+     "see": "Gives a number that does not fit.",
+     "means": "Your child may go by how it looks now, or have lost track.",
+     "next": "Undo the change, count, and do it once more slowly."
+    }
+   ],
+   "safety": "Use large blocks, too big to swallow. With the cloth, nothing over a face."
+  },
+  "count-then-choose": {
+   "title": "Count, then choose",
+   "about": "Your child counts dots, then picks how many there were after they are covered."
+  },
+  "put-out-two-to-seven": {
+   "title": "Put out that many",
+   "about": "Your child puts out the number of things asked for, from two to seven."
+  }
+ }
+}

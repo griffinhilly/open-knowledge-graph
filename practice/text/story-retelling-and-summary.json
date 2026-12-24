@@ -1,0 +1,164 @@
+{
+ "title": "Retelling and summing up a story",
+ "intro": "Your child is learning that a retelling follows the story with its good bits, while a summary is much shorter and keeps only what the story cannot do without.",
+ "errors": {
+  "leaves-out-the-end": {
+   "means": "Your child may be used to teasers, which stop before the end.",
+   "next": "Ask, \"How did it come out? Is that in it?\""
+  },
+  "gives-an-opinion": {
+   "means": "Opinion and summary are often asked for together.",
+   "next": "Ask, \"Did that happen, or does somebody think so?\""
+  },
+  "one-scene-only": {
+   "means": "Your child may take the first or the clearest scene.",
+   "next": "Ask, \"What happened after that?\""
+  },
+  "picks-a-detail": {
+   "means": "Interesting bits stick in the mind.",
+   "next": "Ask, \"Would the story change without it?\""
+  },
+  "too-wide": {
+   "means": "Your child may mix up what happens and what it shows.",
+   "next": "Ask, \"Who does what in this sentence?\""
+  },
+  "cuts-the-heart": {
+   "means": "Your child may not have tried the story without that part.",
+   "next": "Tell the story without it and listen together."
+  },
+  "not-in-the-text": {
+   "means": "Your child may be filling a gap with their own ideas.",
+   "next": "Ask, \"Which words say so?\""
+  }
+ },
+ "tasks": {
+  "best-in-one-line": {
+   "title": "Best in one line",
+   "about": "This checks whether your child can find the sentence that holds the whole story."
+  },
+  "what-can-go": {
+   "title": "What can go?",
+   "about": "This checks whether your child can find the part that can go."
+  },
+  "smaller-and-smaller": {
+   "title": "Smaller and smaller",
+   "materials": "Paper and pencil, or fingers for counting sentences.",
+   "setup": "Read or tell this: {story}",
+   "say": "\"Tell it back with all the good bits. Now in three sentences. Now in one.\" After each ask, \"What did you leave out? Is it still the same story?\" A one-line way: {one}. Ask, \"What was a pity to lose? Put that one thing back.\"",
+   "watch": [
+    {
+     "see": "Puts the trouble and the end in the one sentence.",
+     "means": "Your child may be able to weigh what matters.",
+     "next": "Do it with a whole book or a film."
+    },
+    {
+     "see": "Gets shorter by stopping early.",
+     "means": "Your child has the start.",
+     "next": "Ask, \"And how did it end? Something else has to go.\""
+    },
+    {
+     "see": "Makes one very long sentence with many ands.",
+     "means": "That is clever, and still long.",
+     "next": "Say, \"Use only as many words as you have fingers and toes.\""
+    },
+    {
+     "see": "Wants to keep everything.",
+     "means": "Your child loves the story.",
+     "next": "Say, \"The story stays whole. This is only its small picture.\""
+    }
+   ]
+  },
+  "mend-the-summary": {
+   "title": "Mend the summary",
+   "materials": "None. Paper if you like.",
+   "setup": "Read or tell this: {story} Then say, \"Somebody told me it is about this: {bad}\"",
+   "say": "Ask, \"Is that a good summary? What would you change?\" What is wrong with it: {fault}. Your child mends it. Then your child makes a bad one on purpose for a story you both know, and you find the fault.",
+   "watch": [
+    {
+     "see": "Names the fault and mends only that.",
+     "means": "Your child may know what a summary needs.",
+     "next": "Ask, \"Which fault do you make most yourself?\" Say yours, too."
+    },
+    {
+     "see": "Starts again from nothing.",
+     "means": "That is also a way.",
+     "next": "Ask, \"What does yours have that the other did not?\""
+    },
+    {
+     "see": "Says it is fine.",
+     "means": "It does have true things in it.",
+     "next": "Ask, \"Would somebody who had not heard the story know what happened?\""
+    },
+    {
+     "see": "Finds another fault than the one printed.",
+     "means": "Your child may be right.",
+     "next": "Check it against the story."
+    }
+   ]
+  },
+  "same-story-other-ears": {
+   "title": "Other ears",
+   "materials": "None.",
+   "setup": "Choose a story, a film or a chapter that your child knows and enjoys telling. The listener: {who}.",
+   "say": "First ask, \"What does this listener need? The end, or just a taste? Long or short?\" Your child tells it to you as if you were that listener. Ask one question that this listener would ask. Then change the listener and ask, \"What is different now?\" Good for this one: {need}.",
+   "watch": [
+    {
+     "see": "Leaves out or adds with the listener in mind.",
+     "means": "Your child may see that a summary has a purpose.",
+     "next": "Let your child tell it to a real listener by phone."
+    },
+    {
+     "see": "Tells it the same way each time.",
+     "means": "The story comes first, the listener later.",
+     "next": "Be the listener more loudly: I have to go in a minute!"
+    },
+    {
+     "see": "Gives the end away to somebody who wants to read it.",
+     "means": "That happens to everybody.",
+     "next": "Ask, \"Where could you have stopped so that I want the book?\""
+    },
+    {
+     "see": "Tells very little.",
+     "means": "Your child may not know where to begin.",
+     "next": "Ask, \"Who is it about, and what went wrong?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "summ.goat": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.goat.why": "It has the trouble on the cliff and how it ends. The sunny Monday does not matter. Great is what somebody thinks of it.",
+  "summ.bread": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.bread.why": "It goes from the mistake to what came of it. The forgotten salt alone is only the start.",
+  "summ.kite": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.kite.why": "The pushing that fails and the pull that works: that is the whole of it in one line.",
+  "summ.king": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.king.why": "The feasts and the horses are parts. The summary says what they add up to.",
+  "summ.race": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.race.why": "It holds the choice and the end. She did not win.",
+  "summ.door": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.door.why": "It has the riddle, Lu, and what she does in the end.",
+  "summ.fence": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.fence.why": "They put the hammers away, so the quarrel is over. Without that the best part is missing.",
+  "summ.moon": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.moon.why": "It has what he wanted, that it failed, and how it ended. The last choice is a lesson, not a summary.",
+  "summ.letter": "Which is the best summary? Tap one. Then tap the check mark.",
+  "summ.letter.why": "The question is why no answer comes, and the end tells it.",
+  "cut.bell": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.bell.why": "The cold changes nothing. Without the nest and the waiting there is no story.",
+  "cut.hat": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.hat.why": "Brown or blue, it would be the same story.",
+  "cut.cook": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.cook.why": "Tuesday does not matter. Her question is what solves it.",
+  "cut.lamp": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.lamp.why": "The mirror saves the ship. The apple only shows that he took his time.",
+  "cut.dog": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.dog.why": "The mailbox could go. The month of walking is why Dad changed his mind.",
+  "cut.bridge": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.bridge.why": "The ear changes nothing. On a wide road they would not have had to push.",
+  "cut.song": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.song.why": "The cough lets us hear how quiet it was. It is good in the story and not needed in a summary.",
+  "cut.seed": "Which part can a summary leave out? Tap one. Then tap the check mark.",
+  "cut.seed.why": "The dark cupboard is why the beans were pale. Carrying them into the light is the end. Lunch changes nothing."
+ }
+}

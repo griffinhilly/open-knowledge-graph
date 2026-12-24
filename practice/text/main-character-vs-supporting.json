@@ -1,0 +1,172 @@
+{
+ "title": "Main and other characters",
+ "intro": "Your child is learning that the main character is the one the story is mostly about. Other characters matter too, because they help, get in the way or show something.",
+ "errors": {
+  "first-is-main": {
+   "means": "Your child may be going by the order of names.",
+   "next": "Ask, \"Whose wish do we follow to the end?\""
+  },
+  "teller-is-main": {
+   "means": "Your child may take I for the main character. Often that is right, but not always.",
+   "next": "Ask, \"Whom is the teller talking about?\""
+  },
+  "strongest-or-loudest": {
+   "means": "Your child may think main means most important in the world.",
+   "next": "Ask, \"Who has something to win or lose here?\""
+  },
+  "title-is-main": {
+   "means": "A title is a clue, and it can point to a thing or to somebody else.",
+   "next": "Ask, \"Who does the looking and choosing?\""
+  },
+  "thing-for-character": {
+   "means": "Your child may be naming what the story is about, not whom.",
+   "next": "Ask, \"Who wants something?\""
+  },
+  "only-one-main": {
+   "means": "Your child may think a story has just one main character.",
+   "next": "Ask, \"Could you tell it without the other one?\""
+  },
+  "kind-means-help": {
+   "means": "Your child may be going by how a character is, not by what they do.",
+   "next": "Ask, \"Is Ida nearer to her goal now?\""
+  },
+  "rude-means-harm": {
+   "means": "Your child may be going by how it sounds.",
+   "next": "Ask, \"What can Ida do now that she could not before?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "whose-story": {
+   "title": "Whose story",
+   "about": "Your child tells whom a story is mostly about, even when other signs mislead."
+  },
+  "what-do-they-do": {
+   "title": "Helps or hinders",
+   "about": "Your child tells what another character does for the main character's goal."
+  },
+  "take-one-out": {
+   "title": "Take one out",
+   "materials": "Nothing needed.",
+   "setup": "Read or tell this story: {story}",
+   "say": "\"Who is the main character? How do you know?\" Then ask, \"Take {out} out of the story. What happens now?\" One view: {then}. Your child tells the story once without {out}, or with somebody else in that place.",
+   "watch": [
+    {
+     "see": "Says what would no longer happen, or would happen another way.",
+     "means": "Your child may see what a supporting character is for.",
+     "next": "Do the same with a story your child knows."
+    },
+    {
+     "see": "Says, \"Nothing would change.\"",
+     "means": "Your child may be looking at who is important, not at what they set off.",
+     "next": "Go through the story and stop where {out} does something."
+    },
+    {
+     "see": "Finds a way for the story to work without them.",
+     "means": "That is a good answer. The story has become another one.",
+     "next": "Ask, \"Is the main character still the same at the end?\""
+    },
+    {
+     "see": "Picks a different main character from you.",
+     "means": "Your child may have good reasons.",
+     "next": "Ask, \"Whose wish do we follow?\""
+    }
+   ],
+   "values": {
+    "without him nobody laughs, and nobody waits on the step; Nur might not go, or would have to find her courage in another way": "without him nobody laughs or waits on the step, so Nur might not go, or would have to find courage another way",
+    "without it he goes on throwing the bread away; the crow never says a word and still changes him": "without it the baker goes on throwing bread away, so the crow changes him without saying a word",
+    "he helps her and also keeps her from trying; she learns when he is away": "Tom helps Pia and also keeps her from trying, so she learns when he is away"
+   }
+  },
+  "now-it-is-their-story": {
+   "title": "Their story now",
+   "materials": "Paper, if your child wants to write.",
+   "setup": "Say, \"Here is a story: {story}\"",
+   "say": "\"Now tell it so it is mostly about {who}.\" If it helps, ask, \"{hint}\" Then ask, \"What became important that was small before? Who is only a supporting character now?\"",
+   "watch": [
+    {
+     "see": "Gives the new one a wish or a problem.",
+     "means": "Your child may see what makes a main character.",
+     "next": "Your child picks the next one to turn."
+    },
+    {
+     "see": "Tells the same story with the new name put in.",
+     "means": "Your child may think that being there is enough.",
+     "next": "Ask, \"What did they want that day?\""
+    },
+    {
+     "see": "The old main character takes over again.",
+     "means": "That happens easily.",
+     "next": "Ask, \"And where is {who} just then?\""
+    },
+    {
+     "see": "Makes it very short.",
+     "means": "That is fine if it has a wish and an end.",
+     "next": "Ask for one thing that goes wrong."
+    }
+   ],
+   "values": {
+    "what did they want that day? what did they see of the girl?": "What did they want that day? What did they see of the girl?",
+    "what was the dragon doing when he came?": "What was the dragon doing when the knight came?",
+    "did the driver see him? what was the driver in a hurry for?": "Did the driver see the boy? Why was the driver in a hurry?",
+    "was the cat glad?": "Was the cat glad?"
+   }
+  },
+  "argue-for-your-main": {
+   "title": "Say who and why",
+   "materials": "You need {from}, if you have it here.",
+   "setup": "Choose {from}. Each of you thinks of the main character and does not say it yet.",
+   "say": "Both say it. \"Give two reasons from the story. Whose wish is it? Who chooses? Who changes?\" Then your child argues for a different character. Ask, \"How could we check?\" Go back and count the pages or scenes where you follow each one.",
+   "watch": [
+    {
+     "see": "Gives reasons from the story.",
+     "means": "Your child may be able to do this with any story.",
+     "next": "Try one with two main characters."
+    },
+    {
+     "see": "Picks their favorite.",
+     "means": "Liking someone and being the main one are different.",
+     "next": "Say, \"I like the funny one best too. Whom do we follow?\""
+    },
+    {
+     "see": "Picks a different one from you and has reasons.",
+     "means": "Readers disagree here, and the reasons count.",
+     "next": "Look for a scene that both of you can use."
+    },
+    {
+     "see": "Says there are two or more.",
+     "means": "That is often right.",
+     "next": "Ask, \"Could you tell it with only one of them?\""
+    }
+   ],
+   "safety": "If it is a film, choose it together."
+  }
+ },
+ "lines": {
+  "does": "Ida wants to win the kite contest. What does this do? Tap one. Then tap the check mark.",
+  "does.h": "It brings her nearer to her goal, even if it comes from a rival.",
+  "does.b": "It makes her goal harder to reach, even if nobody meant harm.",
+  "does.p": "It changes nothing for her goal. It only fills the scene.",
+  "main.drum": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.lake": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.cook": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.cat": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.grim": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.parrot": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.tree-house": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.blue-dog": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.race": "Who is this story mostly about? Tap one. Then tap the check mark.",
+  "main.drum.why": "We follow what Tasha wants and chooses. Mr. Reed is just there when she comes.",
+  "main.lake.why": "Finn tells it, but the wish and the tries are Ada's.",
+  "main.cook.why": "The king is strong, but we follow Bo's wish until it comes true.",
+  "main.cat.why": "The people sleep. The cat hears, waits and acts. Animals can be main characters.",
+  "main.grim.why": "Mae is kind, but the wish, the tries and the change are Grim's.",
+  "main.parrot.why": "The parrot talks most, but Jon has the job to do and does it.",
+  "main.tree-house.why": "Both want something and both change. A story can have two main characters.",
+  "main.blue-dog.why": "The dog is in the title, but Omar does the looking and finding.",
+  "main.race.why": "Ivy comes in late, but the story follows her to the end."
+ }
+}

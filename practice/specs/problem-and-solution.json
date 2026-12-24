@@ -1,0 +1,527 @@
+{
+ "topic": "problem-and-solution",
+ "understand": {
+  "problem": "the problem is what stands between a character and what they want or need",
+  "find": "ask two things: what does the character want? what is in the way?",
+  "hidden": "it is not always on the first page, and not always what the character says it is",
+  "tries": "between problem and solution there are often tries that fail; they are not the solution",
+  "solution": "the solution is what ends the trouble; it can be an idea, hard work, help, talking, luck, or learning to live with it",
+  "open": "some stories end with the problem half solved or not at all, and one person’s solution can be another’s problem"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells a problem, a try that fails and a solution apart"
+  },
+  "real": {
+   "claim": "recognize",
+   "does": "finds the main problem and what really ended it"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "plans a story with a problem, tries and a solution"
+  },
+  "whom": {
+   "claim": "explain",
+   "does": "says for whom a solution works and at what price"
+  },
+  "book": {
+   "claim": "transfer",
+   "does": "finds them in a real story and thinks of another way out"
+  }
+ },
+ "errors": {
+  "try-for-solution": {
+   "looks": "takes a try that failed for the solution",
+   "suggests": "may stop at the first thing somebody does",
+   "next": "ask: is the trouble over now?"
+  },
+  "solution-for-try": {
+   "looks": "takes the solution for a try that failed",
+   "suggests": "may have missed the words that say it worked",
+   "next": "read the last words again: what is different now?"
+  },
+  "trouble-not-seen": {
+   "looks": "takes the problem for something somebody did about it",
+   "suggests": "may be mixing up what went wrong with what was done",
+   "next": "ask: is this what is wrong, or what they do about it?"
+  },
+  "small-trouble": {
+   "looks": "picks a small bother or a detail",
+   "suggests": "may take the first thing that sounds bad",
+   "next": "ask: what would still be wrong if that were fixed?"
+  },
+  "takes-the-words": {
+   "looks": "believes what a character says is wrong",
+   "suggests": "may not look behind the words yet",
+   "next": "ask: what does the character do at the end? what does that tell us?"
+  },
+  "not-in-the-text": {
+   "looks": "picks something the story does not say",
+   "suggests": "may be telling how such stories usually go",
+   "next": "ask: which words say so?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "problem-try-solution",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "p": "the problem",
+     "t": "a try that fails",
+     "s": "the solution"
+    },
+    "items": [
+     {
+      "t": "The cat is stuck on the roof.",
+      "g": "p",
+      "e": {
+       "t": "trouble-not-seen"
+      }
+     },
+     {
+      "t": "Nia calls the cat. It stays on the roof.",
+      "g": "t",
+      "e": {
+       "s": "try-for-solution"
+      }
+     },
+     {
+      "t": "The neighbor carries the cat down.",
+      "g": "s",
+      "e": {
+       "t": "solution-for-try"
+      }
+     },
+     {
+      "t": "The boat has a hole and is filling up.",
+      "g": "p",
+      "e": {
+       "t": "trouble-not-seen"
+      }
+     },
+     {
+      "t": "They scoop out water, but it comes in faster.",
+      "g": "t",
+      "e": {
+       "s": "try-for-solution"
+      }
+     },
+     {
+      "t": "They plug the hole, and no more water comes in.",
+      "g": "s",
+      "e": {
+       "t": "solution-for-try"
+      }
+     },
+     {
+      "t": "It is the day of the feast, and the bell will not ring.",
+      "g": "p",
+      "e": {
+       "t": "trouble-not-seen"
+      }
+     },
+     {
+      "t": "They pull the rope harder. Still no sound.",
+      "g": "t",
+      "e": {
+       "s": "try-for-solution"
+      }
+     },
+     {
+      "t": "They take a scarf off the bell, and it rings.",
+      "g": "s",
+      "e": {
+       "t": "solution-for-try"
+      }
+     },
+     {
+      "t": "The singer has lost her voice before the show.",
+      "g": "p",
+      "e": {
+       "t": "trouble-not-seen"
+      }
+     },
+     {
+      "t": "She drinks tea with honey. Her voice stays away.",
+      "g": "t",
+      "e": {
+       "s": "try-for-solution"
+      }
+     },
+     {
+      "t": "Her friend sings for her, and the show goes on.",
+      "g": "s",
+      "e": {
+       "t": "solution-for-try"
+      }
+     },
+     {
+      "t": "The baker has no flour, and people are waiting.",
+      "g": "p",
+      "e": {
+       "t": "trouble-not-seen"
+      }
+     },
+     {
+      "t": "He runs to the mill, but it is shut.",
+      "g": "t",
+      "e": {
+       "s": "try-for-solution"
+      }
+     },
+     {
+      "t": "He bakes with corn instead, and everyone eats.",
+      "g": "s",
+      "e": {
+       "t": "solution-for-try"
+      }
+     },
+     {
+      "t": "School starts soon, but the bridge has washed away.",
+      "g": "p",
+      "e": {
+       "t": "trouble-not-seen"
+      }
+     },
+     {
+      "t": "They lay a plank over the river. It ends in the middle.",
+      "g": "t",
+      "e": {
+       "s": "try-for-solution"
+      }
+     },
+     {
+      "t": "The plank was too short, but a boat takes them all across.",
+      "g": "s",
+      "e": {
+       "t": "solution-for-try"
+      }
+     },
+     {
+      "t": "A letter has come, and nobody in town can read its language.",
+      "g": "p",
+      "e": {
+       "t": "trouble-not-seen"
+      }
+     },
+     {
+      "t": "They hold the letter up to the light and still understand nothing.",
+      "g": "t",
+      "e": {
+       "s": "try-for-solution"
+      }
+     },
+     {
+      "t": "A girl who is new in town reads them the whole letter.",
+      "g": "s",
+      "e": {
+       "t": "solution-for-try"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-really-wrong",
+   "can": "real",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "real",
+    "items": [
+     {
+      "id": "dog",
+      "show": "It was a hot day. Leo’s shoe was untied. In an hour the storm would come, and nobody had seen his little dog since breakfast.",
+      "a": "His little dog is missing.",
+      "no": {
+       "His shoe is untied.": "small-trouble",
+       "The day is very hot.": "small-trouble"
+      }
+     },
+     {
+      "id": "school",
+      "show": "Maya said that she hated the new school. She hated the food and the gray walls. At lunch she looked at the others laughing, and moved her chair a little closer.",
+      "a": "She has no friends there yet.",
+      "no": {
+       "The food at the new school is bad.": "takes-the-words",
+       "The walls should be painted.": "takes-the-words"
+      }
+     },
+     {
+      "id": "map",
+      "show": "The goat ate the map. The three hikers laughed. Then the fog came down, and nobody knew which way led home.",
+      "a": "They have lost the way.",
+      "no": {
+       "The goat ate some paper.": "small-trouble",
+       "They laughed at a goat.": "small-trouble"
+      }
+     },
+     {
+      "id": "bike",
+      "show": "Two brothers fought over one bike. “Stop it!” said Dad. They fought on. Then the younger one said, “You ride there, and I ride back.” So they did.",
+      "a": "They shared the bike ride.",
+      "no": {
+       "Dad told them to stop.": "try-for-solution",
+       "They bought another bike.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "giant",
+      "show": "A giant’s snoring shook the village. The people shouted at him. He slept on. A girl pushed him softly until he rolled over. Silence.",
+      "a": "A girl rolled him over.",
+      "no": {
+       "The people shouted at him.": "try-for-solution",
+       "The giant moved far away.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "chess",
+      "show": "Rosa wanted to beat her uncle at chess. She lost again. “Show me the move you made,” she said. He showed her, and they played until dark.",
+      "a": "She has not won, but she is learning.",
+      "no": {
+       "She wins the last game before it is dark.": "not-in-the-text",
+       "She gives up and never plays again.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "Tom’s note said: meet me at the bridge. The town had two bridges. Tom waited at one and Ben at the other. Each of them was angry.",
+      "a": "The note was not clear.",
+      "no": {
+       "Ben did not want to come.": "not-in-the-text",
+       "Both bridges were closed.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "The queen’s ring fell into the sea. Her guards dived for days and found nothing. A year later her cook cut open a fish, and there it was.",
+      "a": "Nothing but plain luck.",
+      "no": {
+       "The guards found it.": "try-for-solution",
+       "The queen’s clever plan.": "not-in-the-text"
+      }
+     },
+     {
+      "id": "tree",
+      "show": "The storm broke Ana’s tree. Nobody could put it back. She found one of its seeds and planted it in the same place.",
+      "a": "She makes a new start.",
+      "no": {
+       "She mends the old tree.": "not-in-the-text",
+       "She buys a bigger tree.": "not-in-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-tries-and-a-fix",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a bear who cannot sleep in winter",
+      "want": "to sleep"
+     },
+     {
+      "who": "a girl whose best friend has moved far away",
+      "want": "to stay friends"
+     },
+     {
+      "who": "a town where every clock shows a different time",
+      "want": "to meet for lunch"
+     },
+     {
+      "who": "a lighthouse keeper whose light has gone out",
+      "want": "to warn the ship"
+     },
+     {
+      "who": "a boy who has told everyone he can juggle, and cannot",
+      "want": "to keep his friends’ trust"
+     }
+    ]
+   },
+   "materials": "paper with four boxes",
+   "setup": "the story is about {who} | they want {want} | boxes: problem, first try, second try, how it ends",
+   "ask": "child draws or writes a few words in each box, and then tells the story | rule: the two tries must not work, and each must fail for a different reason | ask: what did they learn from the first try? | then: is the problem solved, half solved or not at all?",
+   "watch": [
+    {
+     "see": "the second try uses what went wrong in the first",
+     "means": "may see how a story moves on",
+     "next": "child writes it out or tells it to somebody"
+    },
+    {
+     "see": "solves it at once",
+     "means": "may be in a hurry to help",
+     "next": "say: oh no, that did not work. why not?"
+    },
+    {
+     "see": "ends with magic or luck",
+     "means": "allowed; ask what the listener would feel",
+     "next": "ask: is there an end where they do it themselves? which one do you like better?"
+    },
+    {
+     "see": "the ending is sad or open",
+     "means": "stories may end like that",
+     "next": "ask: what would they do the next morning?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "solved-for-whom",
+   "can": "whom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "The mice were afraid of the cat. They hung a bell on her while she slept. Now they heard her every time. The cat never caught anything again, and she was hungry.",
+      "good": "the mice",
+      "bad": "the cat"
+     },
+     {
+      "story": "The new road took the trucks out of the village. It was quiet at last. Mrs. Park closed her café, because no driver stopped there any more.",
+      "good": "the people who wanted quiet",
+      "bad": "Mrs. Park, and the drivers who liked to stop"
+     },
+     {
+      "story": "Two sisters wanted the window bed. They tossed a coin, and Jo won. Bea said it was fair. That night she looked at the wall for a long time.",
+      "good": "Jo, who has the bed, and both of them, because the fight is over",
+      "bad": "Bea, a little, though she agrees that it was fair"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read or tell: {story}",
+   "ask": "ask: what was the problem? what was the solution? | then: for whom is it solved? for whom is it not? | one view: good for {good}; not so good for {bad} | ask: can you think of a solution that is better for both? what would it cost?",
+   "watch": [
+    {
+     "see": "sees both sides",
+     "means": "may be able to look at a story from more than one place",
+     "next": "ask the same about a fairy tale child knows"
+    },
+    {
+     "see": "says it is solved, and that is that",
+     "means": "has followed one side",
+     "next": "ask: how was the next morning for the others?"
+    },
+    {
+     "see": "finds a solution that suits everybody",
+     "means": "good; look at it closely",
+     "next": "ask: who has to do something for it?"
+    },
+    {
+     "see": "says who was right",
+     "means": "a fair opinion",
+     "next": "ask: could both have a point?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "another-way-out",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "from": [
+      "a story you read not long ago",
+      "a film or a cartoon you both know",
+      "a fairy tale you both know",
+      "a true story about somebody who invented or mended something"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "choose {from}",
+   "ask": "child writes in one line each: they wanted; the trouble was; they tried; in the end | then ask: where in the story did you find out what the real trouble was? | was it solved alone, with help, by luck, or not quite? | then: what else could they have tried? what would have gone wrong with that?",
+   "watch": [
+    {
+     "see": "says wish, trouble and end in a few words",
+     "means": "may see the shape of a story",
+     "next": "do it with a story that has two problems"
+    },
+    {
+     "see": "tells the whole story",
+     "means": "knows it well",
+     "next": "ask: if you had only ten words for the trouble?"
+    },
+    {
+     "see": "names several problems",
+     "means": "long stories have many",
+     "next": "ask: which one, when it is solved, ends the story?"
+    },
+    {
+     "see": "says there is no problem",
+     "means": "some books have none, such as a poem or a book of facts",
+     "next": "ask: does anybody want anything? if not, choose another one"
+    }
+   ],
+   "safety": "film: an adult chooses it with child"
+  }
+ ],
+ "left_out": {
+  "beginning, middle and end with toys": "beginning-middle-end covers it",
+  "is luck a bad ending": "a matter of taste; on a card"
+ },
+ "sources": [
+  "https://www.education.ne.gov/wp-content/uploads/2019/03/Improving-Reading-Comprehension-in-Kindergarten-through-3rd-Grade-Recommendation-2.pdf",
+  "https://ies.ed.gov/sites/default/files/rel-west/document/2025/01/Improving%20Reading%20Comprehension%20in%20Kindergarten%20Through%203rd%20Grade.pdf (summary only)"
+ ],
+ "lines": {
+  "part": "which part of the story is this?",
+  "part.p": "this is what is wrong; nobody has done anything about it yet",
+  "part.t": "somebody does something about it, and the trouble is still there",
+  "part.s": "after this the trouble is over",
+  "real.dog": "what is the main problem?",
+  "real.dog.why": "the shoe takes a moment to fix; the missing dog is what he has to do something about, and soon",
+  "real.school": "what is probably her real problem?",
+  "real.school.why": "she talks about food and walls, but she looks at the others and moves closer; that shows what she misses",
+  "real.map": "what is the main problem?",
+  "real.map.why": "the eaten map was funny at first; it becomes a problem because now they cannot find the way",
+  "real.bike": "what ended the fight?",
+  "real.bike.why": "after Dad’s words they fought on; the plan to share is what ended it",
+  "real.giant": "what solved the problem?",
+  "real.giant.why": "the shouting did not help; the silence comes after the girl rolls him over",
+  "real.chess": "how does it end?",
+  "real.chess.why": "nobody says that she won; she asks for the move and plays on; some problems are only half solved at the end",
+  "real.bridge": "what is the main problem?",
+  "real.bridge.why": "both came and both waited; the note did not say which bridge",
+  "real.ring": "what brought the ring back?",
+  "real.ring.why": "the diving found nothing, and nobody planned the fish; in some stories luck solves it",
+  "real.tree": "what does Ana do about it?",
+  "real.tree.why": "the old tree cannot be saved; the seed is another kind of answer"
+ }
+}

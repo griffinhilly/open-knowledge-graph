@@ -30,12 +30,24 @@ status: draft
 Many stories repeat certain words, phrases, or events over and over. When a story says "I'll huff, and I'll puff, and I'll blow your house down" three times, the repetition creates a pattern you can predict and join in on. Patterns make stories fun to listen to because you start to know what comes next and can say it along with the reader.
 
 ## How It's Best Learned
-Read a story with a repeated phrase and invite the child to say the phrase each time it comes around. Clap or stomp along with the rhythm. After hearing the pattern a few times, pause and let the child fill in the next words on their own.
+No book is needed. Tell a tiny story: an ant meets a puddle, a stone and a stick, and each time says, Oh dear, oh my, I will walk on by.
+
+1. Say the line the same way each time, and tap or clap its beat.
+2. The third time, say only the beginning, stop and wait about five seconds. Finish it yourself if need be.
+3. In a story your child knows, change one word of the line. Does your child notice?
+4. Your child adds a round: who comes next? The same thing happens again.
+5. Later, ask what was the same every time and what was different.
+6. Make up a line for getting dressed or a bus ride.
+
+Tell the same story on other days. In one study, three-year-olds learned more new words from the same stories again than from different ones. If your child stays silent, listening is taking part, so say it together or only clap. If your child cannot add a round, you add one and let your child choose who. If your child changes the line, it is a new pattern, so go along with it.
 
 ## Common Misconceptions
-- Thinking repetition means the story is boring; repetition is what makes many stories exciting and memorable.
-- Believing you should not say the words out loud during a read-aloud; joining in on repeated phrases is encouraged.
-- Assuming every story has the same kind of pattern; some repeat words, some repeat events, and some repeat a rhythmic beat.
+- Your child stays quiet when you stop, maybe listening or not sure it is their turn. Begin the line, look at them, then say it together.
+- Your child says the line at the wrong moment because they enjoy it. Agree on a signal, such as a tap.
+- Your child notices only the words. Ask what happens each time, and who is new.
+- Your child is upset when you change the line, liking it the way it goes. Put it right together.
+- Your child thinks talking during a story is rude. Say that in this kind of story you may join in.
+- You may tire of the same story. Wanting it again is fine, and knowing what comes is part of the pleasure.
 
 ## Questions
 
@@ -46,10 +58,10 @@ Read a story with a repeated phrase and invite the child to say the phrase each 
   answer: 1
   explanation: "Repetition is when the story says the same thing again and again. It creates a pattern you can remember!"
 
-- question: "Repetition in stories makes them boring and not fun."
+- question: "A story repeats a line because the teller forgot it was already said."
   type: true-false
   answer: false
-  explanation: "Repetition actually makes stories MORE exciting and memorable! You can say the words along with the reader."
+  explanation: "The teller repeats it on purpose. It helps people remember, and lets them join in."
 
 - question: "Can you think of a repeated phrase from a story? What words or sounds repeat?"
   type: short-answer
@@ -70,12 +82,12 @@ Read a story with a repeated phrase and invite the child to say the phrase each 
 
 ## Explainer
 
-**Repetition** is when a story says the same thing again and again. Maybe a character says the same **phrase** three times, or the same event happens over and over with slight changes. For example, in the Three Little Pigs story, the wolf keeps saying "I'll huff, and I'll puff, and I'll blow your house down!" -- and he says it again and again! That **repetition** is **intentional**. The author put it there on purpose.
+**Repetition** is when a story says or does the same thing again. Sometimes a line comes back, and sometimes the same thing happens again with a small change. In the Three Little Pigs, the wolf says it again at each house: "I'll huff, and I'll puff, and I'll blow your house down!" It is an old story, told by many people, and the line is easy to remember and fun to say.
 
 Why do authors use **repetition**? Because it works! When you hear the same phrase over and over, it gets stuck in your head. You start to **anticipate** it. You know what is coming next. And that is exciting! Instead of sitting passively and listening, you can **join in** and say the words with the grown-up. "I'll huff, and I'll puff..." and you say the last part together. That is so much **fun**!
 
-**Patterns** make stories memorable and exciting. Do not think that **repetition** means the story is boring -- it is the opposite! The repetition keeps you hooked. You want to hear that favorite phrase come around again. You get ready to say it with the reader. It becomes a **game** and a **celebration** of the story.
+A part that comes back helps you **remember** a story. You can get ready for it and say it with the reader. Many children like a line to come round again, and some would rather have something new. Listen for what changes each time: who comes, what is tried and how it ends.
 
 There are different kinds of **patterns** in stories. Some stories repeat the **same words**. Some repeat **events** (the same thing happens three times, maybe with different details). Some stories repeat a **rhythm** or **beat** so you can clap or stomp along. All of these are patterns, and all of them are **beautiful**.
 
-When you hear a story with **repetition**, do **not** be shy. Say the words out loud! Clap along! That is exactly what the author wanted you to do. You are not being rude or interrupting -- you are **participating** in the joy of the story. That is the whole point!
+When a line comes back, you may **join in**: say it, clap it or whisper it. This is not interrupting, because in such stories it is welcome. Listening quietly is fine too. Some days you may want to say it, and other days only hear it.

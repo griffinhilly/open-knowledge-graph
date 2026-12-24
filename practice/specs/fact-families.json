@@ -1,0 +1,343 @@
+{
+ "topic": "fact-families",
+ "understand": {
+  "same": "the facts of one family are one picture said in different ways: two parts and a whole",
+  "members": "a fact belongs when it uses the same three numbers in the same roles; being true is not enough",
+  "doubles": "two different parts give four facts; two equal parts give only two"
+ },
+ "can": {
+  "say": {
+   "claim": "produce",
+   "does": "says adding and take-away facts for one dot picture"
+  },
+  "belong": {
+   "claim": "explain",
+   "does": "finds the true fact that is not from this family, says why"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "finds out how many different facts a family has, doubles too"
+  },
+  "sums": {
+   "claim": "recognize",
+   "does": "picks the number that fits a take-away sum or a sum with a gap, up to 10"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "answer one too many or one too few",
+   "suggests": "may have counted the first number itself, or lost one while counting",
+   "next": "same sum with blocks: say the first number, then count on from the next one"
+  },
+  "repeats-a-number": {
+   "looks": "picks a number that is already in the sum",
+   "suggests": "may take a number that was heard for the answer, or not know yet what is asked",
+   "next": "lay out the blocks and ask: which ones are we looking for?"
+  },
+  "other-way-round": {
+   "looks": "adds in a take-away",
+   "suggests": "may have missed the sign or the words",
+   "next": "say it as a tiny story: did some come, or did some go?"
+  },
+  "adds-what-it-sees": {
+   "looks": "adds both numbers when one part is missing",
+   "suggests": "may see a plus sign and add, without looking at where the gap is",
+   "next": "lay out the first number, then add blocks one by one until the total is there; how many came?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-picture-many-sums",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 5,
+      "b": 2,
+      "n": 7
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "n": 7
+     },
+     {
+      "a": 6,
+      "b": 3,
+      "n": 9
+     },
+     {
+      "a": 3,
+      "b": 5,
+      "n": 8
+     },
+     {
+      "a": 6,
+      "b": 2,
+      "n": 8
+     },
+     {
+      "a": 4,
+      "b": 6,
+      "n": 10
+     }
+    ],
+    "swap": [
+     "a",
+     "b"
+    ]
+   },
+   "materials": "a sheet of paper | crayon",
+   "setup": "draw a line down the middle | {a} big dots on the left, {b} on the right | sit side by side, so that both see it the same way up",
+   "ask": "ask: what adding sum does the picture tell? | turn the sheet round: and now? | child counts all: {n} | lay a hand over one side: ask: which take-away is that? | then the hand on the other side | write down each one | answer: {a} + {b} = {n}, {b} + {a} = {n}, {n} − {a} = {b}, {n} − {b} = {a}, in any order",
+   "watch": [
+    {
+     "see": "finds all four, or nearly all",
+     "means": "may see one picture in several ways",
+     "next": "child draws a new picture and asks you"
+    },
+    {
+     "see": "says the same adding sum after the turn",
+     "means": "right too: read from the other side it is the same sum",
+     "next": "ask: what comes first now, if you start on the left?"
+    },
+    {
+     "see": "says only how many dots can be seen",
+     "means": "that is the end of the sum",
+     "next": "ask: how many were there before I put my hand down? how many are hidden?"
+    },
+    {
+     "see": "starts the take-away with the covered number",
+     "means": "may tell it in the order in which it happened",
+     "next": "ask: how many dots are on the whole sheet? start with that"
+    },
+    {
+     "see": "counts the dots again each time",
+     "means": "still a sure way",
+     "next": "ask: did any dot come or go?"
+    }
+   ],
+   "safety": "crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "the-visitor",
+   "can": "belong",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 4,
+      "n": 7,
+      "all": "7 − 3 = 4, 3 + 4 = 7, 4 − 3 = 1, 7 − 4 = 3, 4 + 3 = 7",
+      "vis": "4 − 3 = 1",
+      "why": "it uses 4 and 3, but not 7"
+     },
+     {
+      "a": 5,
+      "b": 3,
+      "n": 8,
+      "all": "8 − 5 = 3, 5 + 3 = 8, 8 + 3 = 11, 8 − 3 = 5, 3 + 5 = 8",
+      "vis": "8 + 3 = 11",
+      "why": "it uses 8 and 3, but 8 is only a part here"
+     },
+     {
+      "a": 2,
+      "b": 6,
+      "n": 8,
+      "all": "8 − 2 = 6, 2 + 6 = 8, 6 − 2 = 4, 8 − 6 = 2, 6 + 2 = 8",
+      "vis": "6 − 2 = 4",
+      "why": "it uses 6 and 2, but not 8"
+     },
+     {
+      "a": 4,
+      "b": 5,
+      "n": 9,
+      "all": "9 − 4 = 5, 4 + 5 = 9, 9 + 4 = 13, 9 − 5 = 4, 5 + 4 = 9",
+      "vis": "9 + 4 = 13",
+      "why": "it uses 9 and 4, but 9 is only a part here"
+     },
+     {
+      "a": 7,
+      "b": 3,
+      "n": 10,
+      "all": "10 − 7 = 3, 7 + 3 = 10, 7 − 3 = 4, 10 − 3 = 7, 3 + 7 = 10",
+      "vis": "7 − 3 = 4",
+      "why": "it uses 7 and 3, but not 10"
+     },
+     {
+      "a": 6,
+      "b": 3,
+      "n": 9,
+      "all": "9 − 6 = 3, 6 + 3 = 9, 5 + 4 = 9, 9 − 3 = 6, 3 + 6 = 9",
+      "vis": "5 + 4 = 9",
+      "why": "it makes 9 too, but with other parts"
+     }
+    ]
+   },
+   "materials": "five paper strips | crayon | {n} large blocks if wanted",
+   "setup": "write one of these on each strip: {all} | lay them out, mixed",
+   "ask": "read all five aloud | say: all five are true. Four are one family, and one is only visiting | ask: who is the visitor? how can you tell? | answer: {vis}; {why} | then: can you say another fact from the family of the visitor?",
+   "watch": [
+    {
+     "see": "finds {vis}, and says why",
+     "means": "may look at which number is the whole and which are the parts",
+     "next": "child makes five strips with a visitor for you"
+    },
+    {
+     "see": "looks for a mistake in one of the sums",
+     "means": "may think that the visitor must be wrong",
+     "next": "say: they are all right; look at who is in it"
+    },
+    {
+     "see": "takes a take-away strip that is part of the family",
+     "means": "may think that a family has only one kind of sum",
+     "next": "lay blocks out: {a} and {b}; take one of the two groups away: which strips tell about that?"
+    },
+    {
+     "see": "finds it, but cannot say why",
+     "means": "may have seen that it looks different",
+     "next": "say: the other four all have {a}, {b} and {n}; and this one?"
+    },
+    {
+     "see": "takes some strip at random",
+     "means": "five sums are a lot to read",
+     "next": "lay out only three: two of the family and the visitor"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "how-many-in-this-family",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 4,
+      "b": 4,
+      "n": 8,
+      "c": "two",
+      "sent": "4 + 4 = 8, 8 − 4 = 4",
+      "all4": "write them down and look for twins"
+     },
+     {
+      "a": 3,
+      "b": 5,
+      "n": 8,
+      "c": "four",
+      "sent": "3 + 5 = 8, 5 + 3 = 8, 8 − 3 = 5, 8 − 5 = 3",
+      "all4": "write them down and count; next time lay out 4 blocks and 4 blocks"
+     },
+     {
+      "a": 5,
+      "b": 5,
+      "n": 10,
+      "c": "two",
+      "sent": "5 + 5 = 10, 10 − 5 = 5",
+      "all4": "write them down and look for twins"
+     },
+     {
+      "a": 4,
+      "b": 6,
+      "n": 10,
+      "c": "four",
+      "sent": "4 + 6 = 10, 6 + 4 = 10, 10 − 4 = 6, 10 − 6 = 4",
+      "all4": "write them down and count; next time lay out 4 blocks and 4 blocks"
+     },
+     {
+      "a": 3,
+      "b": 3,
+      "n": 6,
+      "c": "two",
+      "sent": "3 + 3 = 6, 6 − 3 = 3",
+      "all4": "write them down and look for twins"
+     },
+     {
+      "a": 2,
+      "b": 4,
+      "n": 6,
+      "c": "four",
+      "sent": "2 + 4 = 6, 4 + 2 = 6, 6 − 2 = 4, 6 − 4 = 2",
+      "all4": "write them down and count; next time lay out 4 blocks and 4 blocks"
+     }
+    ]
+   },
+   "materials": "{n} large blocks | eight spoons | paper, crayon",
+   "setup": "lay out {a} blocks and {b} blocks, a gap between",
+   "ask": "say: soon we write down every adding and take-away fact for these blocks, each one only once | ask: how many different ones will there be? lay down as many spoons as you think | then child says them, adult writes | ask: do the spoons fit? why? | answer: {c}; {sent}",
+   "watch": [
+    {
+     "see": "finds {c} and can say why",
+     "means": "may see what equal or different parts do to a family",
+     "next": "ask: which other blocks would give just as many?"
+    },
+    {
+     "see": "says one fact twice",
+     "means": "easy to do; with equal parts turning round changes nothing on paper",
+     "next": "find the two on the paper: is there any difference?"
+    },
+    {
+     "see": "says that every family has four",
+     "means": "true for two different parts",
+     "next": "{all4}"
+    },
+    {
+     "see": "stops too early",
+     "means": "some facts may not come to mind yet",
+     "next": "take one group away with your hand: what is that called?"
+    },
+    {
+     "see": "turns a fact round, such as {n} = {a} + {b}",
+     "means": "true: the same fact written from the other end",
+     "next": "say so; do not count it again"
+    },
+    {
+     "see": "says a fact with 0, such as {n} − 0 = {n}",
+     "means": "true, but about other parts: all and nothing",
+     "next": "say: that is another family; what does it have in it?"
+    }
+   ],
+   "safety": "large blocks, too big to swallow | crayon bits and marker caps: choking risk under 3 or if child mouths things"
+  },
+  {
+   "id": "sum-with-a-gap",
+   "can": "sums",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "take",
+     "missing"
+    ],
+    "max": 10
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "what undoing means": "addition-subtraction-relationship",
+  "three numbers that belong together, and the missing one by ear": "addition-fact-families-1st",
+  "which number comes first in a take-away": "subtraction-fact-families-1st",
+  "the triangle with a covered corner": "in the lesson"
+ }
+}

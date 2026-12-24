@@ -1,0 +1,125 @@
+{
+ "title": "Making parts belong together",
+ "intro": "Your child is learning what makes things look like one set. Something comes back in all of them, or they lie in one order.",
+ "errors": {
+  "misses-the-shared-color": {
+   "means": "Your child may be looking at the things themselves.",
+   "next": "Ask, \"Which crayon would you need for all of them?\""
+  },
+  "misses-the-shared-shape": {
+   "means": "Your child may be thinking of what the things are for.",
+   "next": "Trace each one in the air."
+  },
+  "misses-the-shared-making": {
+   "means": "Your child may look at what is shown and not how it was made.",
+   "next": "Ask, \"Which tool or stuff was used each time?\""
+  }
+ },
+ "tasks": {
+  "what-ties-them-together": {
+   "title": "What ties them together?",
+   "about": "Your child finds what a set of things shares."
+  },
+  "make-them-a-family": {
+   "title": "Make them a family",
+   "materials": "You need four pictures that have nothing to do with each other, cut from ads or drawn, such as a truck, a fish, a teapot and a cloud, plus crayons, scraps, scissors and a glue stick.",
+   "setup": "Lay the four on one sheet and ask somebody, \"Do they belong together?\"",
+   "say": "Say, \"Tie them together with {tie}. Add or change only one thing on each.\" If an idea is needed, suggest {ex}. Ask the same person and a new one, \"Now? Why?\" Ask your child, \"Did they find the tie?\" Then cover the tie on one of them and ask, \"What happens?\" That one can be the surprise in the picture.",
+   "watch": [
+    {
+     "see": "The tie is small and still works.",
+     "means": "Unity needs only a thread.",
+     "next": "Ask, \"How small can it get?\""
+    },
+    {
+     "see": "Tells a story that ties them.",
+     "means": "That is also a tie, in words.",
+     "next": "Ask, \"Could someone see it who does not hear the story?\""
+    },
+    {
+     "see": "Colors them all over.",
+     "means": "Then they are nearly the same.",
+     "next": "Ask, \"What makes each one still special?\""
+    },
+    {
+     "see": "The viewer sees another tie.",
+     "means": "That is a good find.",
+     "next": "Ask, \"Did you put it there, or was it chance?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Glue stick or white school glue with the AP seal, not for eating. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "and-this-one-too": {
+   "title": "And this one too",
+   "materials": "You need {three} and the rest of the room.",
+   "setup": "Lay the three side by side.",
+   "say": "Ask, \"Why could these three be a set?\" Then say, \"Bring a fourth one that belongs. Now find a second reason, quite different from the first.\" One reason is {one}, another is {two}. Ask, \"With the new reason, does the fourth one still belong, or must it go?\" Your child then lays a set of three for you with a secret reason. Any reason that fits all of them is right.",
+   "watch": [
+    {
+     "see": "Finds two reasons, and changes the fourth.",
+     "means": "Your child sees that ties can differ.",
+     "next": "Ask, \"Which tie can you see from the door?\""
+    },
+    {
+     "see": "Names a use, not a look.",
+     "means": "That is a tie too, but not for the eye.",
+     "next": "Ask, \"What could a stranger see?\""
+    },
+    {
+     "see": "The reason fits only two of the three.",
+     "means": "Your child stopped too soon.",
+     "next": "Ask, \"Does the third one have it too?\""
+    },
+    {
+     "see": "Brings a thing that is just the same.",
+     "means": "That is the safest way.",
+     "next": "Say, \"Now bring one that is as different as can be and still belongs.\""
+    }
+   ],
+   "safety": "Nothing sharp, hot or made of glass. Small pieces: choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "all long and thin": "that all are long and thin",
+    "all of wood": "that all are of wood",
+    "all round": "that all are round",
+    "you can roll them all": "that you can roll them all",
+    "all white": "that all are white",
+    "all light enough to lift with two fingers": "that all can be lifted with two fingers"
+   }
+  },
+  "how-much-the-same": {
+   "title": "How much the same?",
+   "materials": "You need three sheets of one size, paper in several colors, scissors and a glue stick.",
+   "setup": "Cut nine {piece} for each sheet.",
+   "say": "Say, \"On sheet one glue all nine alike. On sheet two make them differ in everything: size, color, way up. On sheet three give all nine something they share, and add one or two surprises.\" Hang them up and ask three people, \"Which would you look at longest? Which looks like a set?\" Write the answers down. Say, \"Nearly shut your eyes. Which one still holds together? What do you say?\" There is no right amount.",
+   "watch": [
+    {
+     "see": "Sheet three has a tie and a surprise.",
+     "means": "Your child works with both.",
+     "next": "Ask, \"What if there were three surprises?\""
+    },
+    {
+     "see": "People like different sheets.",
+     "means": "People differ.",
+     "next": "Ask them what they liked about it."
+    },
+    {
+     "see": "Sheet two looks good all the same.",
+     "means": "There may be a hidden tie.",
+     "next": "Look for it, perhaps the size of the paper or the hand that cut."
+    },
+    {
+     "see": "Gets tired of cutting.",
+     "means": "Twenty-seven are many.",
+     "next": "Cut several layers at once, or take five for each sheet."
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Glue stick or white school glue with the AP seal, not for eating. Small pieces: choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "tie": "What makes these things look like one set? Tap one. Then tap the check mark.",
+  "tie.color": "Their shapes differ, and so does what they are made of, but one color comes back in each.",
+  "tie.shape": "Colors and uses differ, but one shape comes back in each.",
+  "tie.make": "The things differ in color and shape, but all are made in one way."
+ }
+}

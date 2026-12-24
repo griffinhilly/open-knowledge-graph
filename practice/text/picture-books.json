@@ -1,0 +1,162 @@
+{
+ "title": "Picture books",
+ "intro": "Your child is learning that the words and the pictures in a book each tell part of the story. Pictures often show looks, places and feelings the words leave out, while words often tell names, talk and what someone thinks. The same words could have had quite a different picture.",
+ "errors": {},
+ "tasks": {
+  "listen-then-look": {
+   "title": "Listen, then look",
+   "materials": "A picture book, from a library or your shelf.",
+   "setup": "Find a page where the picture shows {look} and the words do not mention it. Hide the picture from your child.",
+   "say": "Read the words. Ask, \"What do you see in your head?\" Show the picture and ask, \"What does it tell us that the words did not?\" Read the words again if needed, so you can find what they left out. For you to know: the picture shows {look}. Anything else the words left out is right too.",
+   "watch": [
+    {
+     "see": "Names something only the picture shows.",
+     "means": "Your child may see that pictures add to the story.",
+     "next": "On the next page, guess first what the picture will add."
+    },
+    {
+     "see": "Names something the words said too.",
+     "means": "Your child found a match. Finding the difference is harder.",
+     "next": "Say, \"Yes, both tell that. Now find a secret the words kept.\""
+    },
+    {
+     "see": "Tells what they pictured in their own head.",
+     "means": "Your child was listening well.",
+     "next": "Compare the two and ask, \"What did the artist choose?\""
+    },
+    {
+     "see": "Just looks.",
+     "means": "Your child is taking it in.",
+     "next": "Name one thing you notice, then wait."
+    }
+   ],
+   "values": {
+    "how someone feels, from the face": "how someone feels (look at the face)"
+   }
+  },
+  "pictures-first": {
+   "title": "Pictures first",
+   "materials": "A picture book that is new to your child.",
+   "setup": "Before any reading, {how} together. If there are only a few words, cover them with a strip of paper, or just do not read them.",
+   "say": "\"Tell me what is going on.\" Go page by page and do not correct. Then read the words. Ask, \"What was the same? What surprised us?\"",
+   "watch": [
+    {
+     "see": "Links one page to the next.",
+     "means": "Your child is building a story from the pictures.",
+     "next": "Ask what happens between two pages."
+    },
+    {
+     "see": "Names things one by one, such as \"a dog, a tree\".",
+     "means": "Your child sees the picture and not a story yet.",
+     "next": "Ask, \"What is the dog doing? Then what?\""
+    },
+    {
+     "see": "Tells quite a different story from the words.",
+     "means": "It may fit the pictures too, so it is not wrong.",
+     "next": "Enjoy both, and ask which part of the picture gave the idea."
+    },
+    {
+     "see": "Asks you to read it.",
+     "means": "Your child wants the words.",
+     "next": "Read it. Another time, try pictures first with a book you both know."
+    }
+   ],
+   "values": {
+    "look at the whole book first": "look through the whole book",
+    "look at the first three pages first": "look at the first three pages",
+    "look at two pages near the middle first": "look at two pages near the middle"
+   }
+  },
+  "how-can-you-tell": {
+   "title": "How can you tell",
+   "materials": "Any picture book, or a photo of people.",
+   "setup": "Choose a picture where you can see {see}.",
+   "say": "Ask, \"{ask}\" Then, \"What in the picture tells you?\" For you to know: anything your child can point to in the picture is a reason.",
+   "watch": [
+    {
+     "see": "Answers and points to a clue.",
+     "means": "Your child is reading the picture for reasons.",
+     "next": "Cover that clue with a finger and ask, \"Could we still tell?\""
+    },
+    {
+     "see": "Answers but gives no clue.",
+     "means": "Your child may know it. Saying why is harder.",
+     "next": "Point to one clue, and let your child find another."
+    },
+    {
+     "see": "Gives a different answer from yours.",
+     "means": "Pictures can be read in more than one way.",
+     "next": "Ask for the clue, then tell yours."
+    },
+    {
+     "see": "Looks to you for the answer.",
+     "means": "Your child may think there is one right answer.",
+     "next": "Say, \"I wonder too.\" Then point to part of the picture and look at it together."
+    }
+   ],
+   "values": {
+    "how might this one feel?": "How might this one feel?",
+    "where are they?": "Where are they?",
+    "what is it like outside?": "What is it like outside?",
+    "what were they doing just before this?": "What were they doing just before this?"
+   }
+  },
+  "who-told-us": {
+   "title": "Who told us",
+   "materials": "A picture book you have just read.",
+   "setup": "Shut the book. Think of something you both know from it: {fact}.",
+   "say": "Say it aloud. Ask, \"Who told us, the words or the picture?\" Open the book to check: look, then read the page again. For you to know: it is often {likely}, but it can be both, so check.",
+   "watch": [
+    {
+     "see": "Says one and goes to check.",
+     "means": "Your child may be keeping the two apart. With two choices, one right answer can be luck.",
+     "next": "Let your child think of the next one."
+    },
+    {
+     "see": "Always says the picture.",
+     "means": "Your child sees the picture while hearing the words.",
+     "next": "Read a line while you both shut your eyes and ask, \"What do we know now?\""
+    },
+    {
+     "see": "Says you told us.",
+     "means": "That is true, because you read it aloud.",
+     "next": "Show the place: \"I read it here, from these words.\""
+    },
+    {
+     "see": "Says both.",
+     "means": "This can be quite right.",
+     "next": "Find it in each."
+    }
+   ]
+  },
+  "same-words-two-pictures": {
+   "title": "One line, two pictures",
+   "materials": "Two sheets of paper and crayons.",
+   "setup": "Write the same words on both sheets and read them aloud: \"{words}\"",
+   "say": "\"We each draw a picture. No peeking.\" Say that the picture should show something the words do not say. Swap, then ask, \"What do I find out from yours?\"",
+   "watch": [
+    {
+     "see": "Adds something new, such as who or where.",
+     "means": "The picture tells its own part.",
+     "next": "Make the next page together: what happens then?"
+    },
+    {
+     "see": "Draws only what the words say.",
+     "means": "That is a picture too.",
+     "next": "Ask, \"What else is there?\" Your child may add something or not."
+    },
+    {
+     "see": "Draws something else.",
+     "means": "Your child has their own idea.",
+     "next": "Change the words to fit the picture."
+    },
+    {
+     "see": "Only scribbles or colors.",
+     "means": "Your child is enjoying the crayons.",
+     "next": "Ask your child to tell you about it, and write down what they say."
+    }
+   ],
+   "safety": "Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "title": "Singing in unison",
+ "intro": "Your child is learning that unison means all sing the same tune at the same time. They share the start, the notes and the end, and nobody covers the others.",
+ "errors": {
+  "together-is-unison": {
+   "means": "Your child may take all singing at the same time for unison. Together is only half of it.",
+   "next": "Ask, \"Do they have the same notes?\""
+  },
+  "same-song-is-unison": {
+   "means": "Your child may take the same song sung in turn for unison, because the song is the same.",
+   "next": "Ask, \"Do they sing at the same moment?\""
+  },
+  "louder-fixes-it": {
+   "means": "Your child may want more sound. Loud feels strong.",
+   "next": "Sing softly together and ask, \"Can you hear the others now?\""
+  },
+  "leaves-someone-out": {
+   "means": "Your child may want a singer to be silent. It looks like the quickest way.",
+   "next": "Ask, \"How can all of them stay in?\""
+  },
+  "not-the-trouble": {
+   "means": "Your child may be changing something that was not the trouble, and may see one remedy for all.",
+   "next": "Ask, \"What exactly was not together?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "same-tune-same-time": {
+   "title": "Same tune, same time?",
+   "about": "This checks whether your child can tell unison from harmony and from taking turns."
+  },
+  "help-the-choir": {
+   "title": "Help the choir",
+   "about": "This checks whether your child can find what a group should change."
+  },
+  "start-breathe-stop": {
+   "title": "Start, breathe, stop",
+   "materials": "Your voices, and a phone that records, if you like.",
+   "setup": "Choose {song}. The sign for the start is {sign}.",
+   "say": "Start together, with no talking before. Sing one verse, breathe at the ends of the lines and stop together. Ask, \"Where were we one voice? Where were we two?\" Do that place again. Swap, so that the other one gives the sign. If you record it, listen for one place that was good, then one to do again.",
+   "watch": [
+    {
+     "see": "Starts with you.",
+     "means": "Your child reads the sign.",
+     "next": "Make the sign smaller."
+    },
+    {
+     "see": "Starts just after you.",
+     "means": "Your child waits to hear you first.",
+     "next": "Breathe in more clearly. The breath is the sign."
+    },
+    {
+     "see": "Runs ahead.",
+     "means": "Your child is excited, or used to another speed.",
+     "next": "Agree on the speed with four taps first."
+    },
+    {
+     "see": "Sings on other notes.",
+     "means": "Your child may not hear you well, or the song is too high.",
+     "next": "Sing softer, begin lower and stand closer."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over. A recording stays with you. Delete it if your child wants."
+  },
+  "meet-on-one-note": {
+   "title": "Meet on one note",
+   "materials": "Your voices.",
+   "setup": "You hum one note, softly, {where}. Say, \"Come to my note, like a car driving into a garage.\"",
+   "say": "Your child begins anywhere and slides up or down until you both sound like one. Hold it together for a breath. Hands may show higher or lower. Then your child holds a note and you slide to it. An octave apart is fine: the two melt together, though one is higher.",
+   "watch": [
+    {
+     "see": "Slides in and stays.",
+     "means": "Your child hears when two become one.",
+     "next": "Start farther away."
+    },
+    {
+     "see": "Stops near it, and the sound wobbles.",
+     "means": "It is almost there. Two close notes make a beating sound.",
+     "next": "Say, \"A tiny bit higher,\" or \"A tiny bit lower.\""
+    },
+    {
+     "see": "Jumps about.",
+     "means": "Your child may be looking for it with the throat, not the ear.",
+     "next": "First listen, then think the note, then hum."
+    },
+    {
+     "see": "Does not want to be heard.",
+     "means": "Singing is private for many.",
+     "next": "Hum with a song on the radio instead, and make no remarks on the voice."
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over. Never tell anybody that they cannot sing."
+  },
+  "one-song-two-ways": {
+   "title": "One song, two ways",
+   "materials": "Two people, better three or four.",
+   "setup": "The song is {song}.",
+   "say": "First sing it in unison, twice. Then sing it as a round: the second voice begins the song {enter}, and goes on to the end. Ask, \"How is it different to sing? What do you listen for each time?\" Answer: in unison you melt in. In a round you hold your own part, and together it makes harmony. Ask, \"What is the same in both?\" Answer: the tune.",
+   "watch": [
+    {
+     "see": "Holds their own part in the round.",
+     "means": "Your child can listen and keep to it.",
+     "next": "Let a third voice come in."
+    },
+    {
+     "see": "Falls into your part.",
+     "means": "That is usual the first few times.",
+     "next": "Stand farther apart, or let your child tap their own beat."
+    },
+    {
+     "see": "Says that the round is not singing together.",
+     "means": "Your child sees that not all sing the same at once.",
+     "next": "Ask, \"What holds the two together?\""
+    }
+   ],
+   "safety": "Sing, do not shout. Nothing loud close to an ear. Keep music at a volume you can talk over."
+  }
+ },
+ "lines": {
+  "uni": "How are they singing? Tap one. Then tap the check mark.",
+  "uni.u": "All have the same notes at the same moment.",
+  "uni.h": "Different notes sound at the same moment and go together.",
+  "uni.a": "They sing in turn, not at the same moment.",
+  "choir.start": "What helps? Tap one. Then tap the check mark.",
+  "choir.start.why": "A shared breath tells everybody when to begin.",
+  "choir.sticks": "What helps? Tap one. Then tap the check mark.",
+  "choir.sticks.why": "If you can hear your neighbors, you are about right.",
+  "choir.drag": "What helps? Tap one. Then tap the check mark.",
+  "choir.drag.why": "A shared beat keeps the speed.",
+  "choir.stars": "What helps? Tap one. Then tap the check mark.",
+  "choir.stars.why": "The end needs a sign, just like the start.",
+  "choir.high": "What helps? Tap one. Then tap the check mark.",
+  "choir.high.why": "The tune stays the same when all begin lower. Pushing can hurt a voice.",
+  "choir.note": "What helps? Tap one. Then tap the check mark.",
+  "choir.note.why": "Listen, hum, then sing, so everybody has the note.",
+  "choir.cannothear": "What should Mia try? Tap one. Then tap the check mark.",
+  "choir.cannothear.why": "To match others you have to hear them.",
+  "choir.unsure": "What helps? Tap one. Then tap the check mark.",
+  "choir.unsure.why": "Finding the note is learned by singing, near somebody you can hear.",
+  "choir.end": "What helps? Tap one. Then tap the check mark.",
+  "choir.end.why": "A sign for the end keeps them together."
+ }
+}

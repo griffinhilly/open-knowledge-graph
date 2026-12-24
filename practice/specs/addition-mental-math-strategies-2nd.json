@@ -1,0 +1,561 @@
+{
+ "topic": "addition-mental-math-strategies-2nd",
+ "understand": {
+  "move": "what one number gets, the other gives: 28 + 15 is 30 + 13",
+  "choose": "the numbers can make one way shorter; every way that gives the right total is right",
+  "tens": "ten more changes only the tens digit, as long as there are fewer than 9 tens"
+ },
+ "can": {
+  "near": {
+   "claim": "produce",
+   "does": "adds in the head when one number is just below a ten"
+  },
+  "any": {
+   "claim": "produce",
+   "does": "adds two-digit numbers where the ones make a ten"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "finds the easier sum with the same total"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why moving some over keeps the total"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses a way and says why"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "adds prices in the head"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "makes the full ten but adds a wrong rest, often the whole other number",
+   "suggests": "may forget that the few came out of the other number, or how many went over",
+   "next": "draw two piles and an arrow: how many went over? what is left in the second pile?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks a sum with another total",
+   "suggests": "may be guessing",
+   "next": "work out the tens of each one first: which can be right?"
+  },
+  "forgets-the-new-ten": {
+   "looks": "ten too small: 28 + 15 is 33",
+   "suggests": "may leave out the ten that the ones make",
+   "next": "ask: 8 and 5 make how many? where did that ten go?"
+  },
+  "writes-both-digits": {
+   "looks": "writes the ones total in full: 28 + 15 is 313",
+   "suggests": "may put the parts side by side",
+   "next": "ask: is that number about the size you would expect?"
+  },
+  "other-sum": {
+   "looks": "does the other sum: adds for minus, or takes away for plus",
+   "suggests": "may not have looked at the sign",
+   "next": "read the sum aloud, with the sign"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-easier-sum",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "easier",
+    "pairs": [
+     {
+      "q": "28 + 13",
+      "a": "30 + 11",
+      "near": [
+       "30 + 13",
+       "30 + 15",
+       "30 + 17"
+      ]
+     },
+     {
+      "q": "28 + 15",
+      "a": "30 + 13",
+      "near": [
+       "30 + 11",
+       "30 + 15",
+       "30 + 17"
+      ]
+     },
+     {
+      "q": "28 + 17",
+      "a": "30 + 15",
+      "near": [
+       "30 + 11",
+       "30 + 13",
+       "30 + 17"
+      ]
+     },
+     {
+      "q": "28 + 19",
+      "a": "30 + 17",
+      "near": [
+       "30 + 11",
+       "30 + 13",
+       "30 + 15"
+      ]
+     },
+     {
+      "q": "39 + 24",
+      "a": "40 + 23",
+      "near": [
+       "40 + 24",
+       "40 + 25",
+       "40 + 26"
+      ]
+     },
+     {
+      "q": "39 + 25",
+      "a": "40 + 24",
+      "near": [
+       "40 + 23",
+       "40 + 25",
+       "40 + 26"
+      ]
+     },
+     {
+      "q": "39 + 26",
+      "a": "40 + 25",
+      "near": [
+       "40 + 23",
+       "40 + 24",
+       "40 + 26"
+      ]
+     },
+     {
+      "q": "39 + 27",
+      "a": "40 + 26",
+      "near": [
+       "40 + 23",
+       "40 + 24",
+       "40 + 25"
+      ]
+     },
+     {
+      "q": "47 + 33",
+      "a": "50 + 30",
+      "near": [
+       "50 + 33",
+       "50 + 36",
+       "50 + 39"
+      ]
+     },
+     {
+      "q": "47 + 36",
+      "a": "50 + 33",
+      "near": [
+       "50 + 30",
+       "50 + 36",
+       "50 + 39"
+      ]
+     },
+     {
+      "q": "47 + 39",
+      "a": "50 + 36",
+      "near": [
+       "50 + 30",
+       "50 + 33",
+       "50 + 39"
+      ]
+     },
+     {
+      "q": "47 + 42",
+      "a": "50 + 39",
+      "near": [
+       "50 + 30",
+       "50 + 33",
+       "50 + 36"
+      ]
+     },
+     {
+      "q": "58 + 24",
+      "a": "60 + 22",
+      "near": [
+       "60 + 24",
+       "60 + 27",
+       "60 + 31"
+      ]
+     },
+     {
+      "q": "58 + 26",
+      "a": "60 + 24",
+      "near": [
+       "60 + 22",
+       "60 + 27",
+       "60 + 31"
+      ]
+     },
+     {
+      "q": "58 + 29",
+      "a": "60 + 27",
+      "near": [
+       "60 + 22",
+       "60 + 24",
+       "60 + 31"
+      ]
+     },
+     {
+      "q": "58 + 33",
+      "a": "60 + 31",
+      "near": [
+       "60 + 22",
+       "60 + 24",
+       "60 + 27"
+      ]
+     },
+     {
+      "q": "19 + 51",
+      "a": "20 + 50",
+      "near": [
+       "20 + 51",
+       "20 + 52",
+       "20 + 53"
+      ]
+     },
+     {
+      "q": "19 + 52",
+      "a": "20 + 51",
+      "near": [
+       "20 + 50",
+       "20 + 52",
+       "20 + 53"
+      ]
+     },
+     {
+      "q": "19 + 53",
+      "a": "20 + 52",
+      "near": [
+       "20 + 50",
+       "20 + 51",
+       "20 + 53"
+      ]
+     },
+     {
+      "q": "19 + 54",
+      "a": "20 + 53",
+      "near": [
+       "20 + 50",
+       "20 + 51",
+       "20 + 52"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "just-below-a-ten",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     28,
+     29
+    ],
+    "b": [
+     13,
+     68
+    ],
+    "trades": [
+     1,
+     1
+    ],
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "any-two-digit-numbers",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     14,
+     69
+    ],
+    "b": [
+     14,
+     69
+    ],
+    "trades": [
+     1,
+     1
+    ],
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "some-go-over-to-the-other-pile",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 28,
+      "b": 15,
+      "u": 30,
+      "d": 2,
+      "r": 13,
+      "t": 43,
+      "x": 45
+     },
+     {
+      "a": 39,
+      "b": 24,
+      "u": 40,
+      "d": 1,
+      "r": 23,
+      "t": 63,
+      "x": 64
+     },
+     {
+      "a": 47,
+      "b": 36,
+      "u": 50,
+      "d": 3,
+      "r": 33,
+      "t": 83,
+      "x": 86
+     },
+     {
+      "a": 58,
+      "b": 27,
+      "u": 60,
+      "d": 2,
+      "r": 25,
+      "t": 85,
+      "x": 87
+     },
+     {
+      "a": 19,
+      "b": 64,
+      "u": 20,
+      "d": 1,
+      "r": 63,
+      "t": 83,
+      "x": 84
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} and {b} far apart, a ring around each",
+   "ask": "say: these are two piles of pennies. Move a few from one pile to the other so that the adding gets easy. Nothing is thrown away | ask: how many would you move? what does each pile hold then? | then: why is the total still the same? | answer: move {d} over to {a}: {u} and {r} | {t} | other moves work too",
+   "watch": [
+    {
+     "see": "makes {u} and {r} and says that nothing was added or lost",
+     "means": "may know why the way works",
+     "next": "ask: would it work to move some the other way?"
+    },
+    {
+     "see": "makes {u} and leaves {b} as it is, says {x}",
+     "means": "may forget that the other pile got smaller",
+     "next": "ask: how many pennies are in the other pile now?"
+    },
+    {
+     "see": "moves pennies to make {b} a full ten",
+     "means": "right if the total is {t}",
+     "next": "ask: which way left you the easier sum?"
+    },
+    {
+     "see": "knows that it works, cannot say why",
+     "means": "ask on",
+     "next": "draw what is moved as dots and an arrow from pile to pile"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "choose-the-way-first",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "39 + 6",
+      "q": "34 + 52",
+      "r": "45 + 45",
+      "pw": "39 is one short of 40",
+      "qw": "tens and tens, ones and ones: no new ten",
+      "rw": "two alike: 90"
+     },
+     {
+      "p": "48 + 5",
+      "q": "63 + 24",
+      "r": "30 + 57",
+      "pw": "48 is two short of 50",
+      "qw": "tens and tens, ones and ones: no new ten",
+      "rw": "30 has no ones: only the tens change"
+     },
+     {
+      "p": "29 + 37",
+      "q": "71 + 8",
+      "r": "25 + 25",
+      "pw": "29 is one short of 30",
+      "qw": "count on, the tens stay",
+      "rw": "two alike: 50"
+     },
+     {
+      "p": "56 + 38",
+      "q": "42 + 35",
+      "r": "60 + 26",
+      "pw": "38 is two short of 40",
+      "qw": "tens and tens, ones and ones: no new ten",
+      "rw": "60 has no ones: only the tens change"
+     }
+    ]
+   },
+   "materials": "none | paper and pencil, if wanted",
+   "setup": "write {p}, {q}, {r}",
+   "ask": "say: do not work them out yet. Tell me for each one how you would do it in your head | then work them out | ask: is there one you would now do in another way? | some ways: {p}: {pw} | {q}: {qw} | {r}: {rw} | every way that gives the right total is right",
+   "watch": [
+    {
+     "see": "chooses a way for each and says what in the numbers made it handy",
+     "means": "may look at the numbers first",
+     "next": "ask: make up a sum that is easy in your head, though the numbers are large"
+    },
+    {
+     "see": "uses one way for all three, all right",
+     "means": "right | a safe way",
+     "next": "ask: which one was slow? could another way be shorter?"
+    },
+    {
+     "see": "writes the numbers in columns in the air",
+     "means": "right if the total is right",
+     "next": "ask: could you start with the tens?"
+    },
+    {
+     "see": "says a total and no way",
+     "means": "may just know it, or have guessed",
+     "next": "ask: how would you show a friend that it is right?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-enough-money",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 19,
+      "b": 24,
+      "h": 45,
+      "t": 43,
+      "v": "yes, with $2 left over"
+     },
+     {
+      "a": 28,
+      "b": 36,
+      "h": 60,
+      "t": 64,
+      "v": "no, $4 too little"
+     },
+     {
+      "a": 39,
+      "b": 45,
+      "h": 85,
+      "t": 84,
+      "v": "yes, with $1 left over"
+     },
+     {
+      "a": 47,
+      "b": 25,
+      "h": 75,
+      "t": 72,
+      "v": "yes, with $3 left over"
+     },
+     {
+      "a": 18,
+      "b": 57,
+      "h": 72,
+      "t": 75,
+      "v": "no, $3 too little"
+     },
+     {
+      "a": 29,
+      "b": 29,
+      "h": 60,
+      "t": 58,
+      "v": "yes, with $2 left over"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "at the shop, or with a flyer; leave out sales tax | say: one thing costs ${a}, another ${b}. You have ${h}",
+   "ask": "ask: is that enough for both? no paper | ask: how did you work it out? | then: how much is left, or missing? | then: how can you check it in another way? | answer: ${t} | {v}",
+   "watch": [
+    {
+     "see": "finds ${t} in the head and tells how",
+     "means": "may use the way on a real question",
+     "next": "change one price by a dollar: what now?"
+    },
+    {
+     "see": "rounds both prices and is not sure",
+     "means": "a good start | here it is close",
+     "next": "ask: how far off is each rounded price?"
+    },
+    {
+     "see": "answers yes or no without a total",
+     "means": "may be guessing",
+     "next": "ask: about how much is it? more or less than ${h}?"
+    },
+    {
+     "see": "gives a total that is ten too low",
+     "means": "may lose the ten that the ones make",
+     "next": "ask for the ones alone: how many?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "small numbers": "mental-math-strategies-addition-1st",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask",
+  "speed": "does not show how the child thinks"
+ },
+ "sources": [
+  "https://theconversation.com/jump-split-or-make-to-the-next-10-strategies-to-teach-maths-have-changed-since-you-were-at-school-150262"
+ ],
+ "lines": {
+  "easier": "Which sum has the same total and is easier?",
+  "easier.why": "a few go over from one number to the other, so one of them is a full ten; the total stays"
+ }
+}

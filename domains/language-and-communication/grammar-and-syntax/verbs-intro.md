@@ -22,11 +22,23 @@ status: validated
 A verb expresses an action (run, write, think) or a state of being (is, seem, become). Every complete sentence requires a verb, making it the grammatical core around which all other elements are arranged. Verbs change form to reflect tense, number, and person.
 
 ## How It's Best Learned
-Act out action verbs physically, then contrast with linking verbs by describing states (I am tired). Practice conjugating high-frequency verbs across persons and tenses.
+Work through these steps:
+
+1. Act a few verbs on a clear floor: jump, whisper, stretch.
+2. Now find verbs in sentences where nothing moves, such as "I have a cold" and "The cat is asleep."
+3. Test a sentence. Say it about yesterday and change as little as you can. The word that changes is the verb: "She wants to run" becomes "She wanted to run." If it is already about the past, say it about tomorrow: "The race was long" becomes "The race will be long." Hit and put look the same in the past, so try tomorrow: "will put."
+4. Tell a link from an action. Put is or are in the verb's place. "The soup tastes salty" becomes "The soup is salty," which still works, so tastes is a link. "The cook tastes the soup" becomes "The cook is the soup," which is silly, so it is an action.
+5. Look for the small verbs: am, is, are, was, have. They are the most used.
+6. Notice that one word can have two jobs: "we water the plants" and "the water is cold."
+
+If you are stuck, find who or what the sentence is about. Then ask what the sentence says about that.
 
 ## Common Misconceptions
-- Students conflate linking verbs (She seems happy) with action verbs, missing that linking verbs connect the subject to a descriptor rather than expressing an action.
-- Infinitive forms (to run) are often misidentified as the verb in a sentence.
+- You think a verb is a doing word. Is, have, know and belong are verbs too, and they are easy to miss.
+- You think a word is always a verb. Water, sleep and play name something in other sentences.
+- You think race and fight must be verbs, since something happens. In "the race was long," race is a noun.
+- You think tastes, looks and feels are always links. In "the cook tastes the soup," tastes is an action.
+- You pick run in "she wants to run." Run is a verb form, but the main verb is wants, the word that changes with time and person.
 
 ## Questions
 
@@ -40,7 +52,7 @@ Act out action verbs physically, then contrast with linking verbs by describing 
 - question: "In the sentence 'She wants to run nearly every morning,' the word 'run' is the main verb of the sentence."
   type: true-false
   answer: false
-  explanation: "'To run' is an infinitive functioning as the object of the verb 'wants,' not the main verb. The main verb is 'wants.' Infinitives (to + verb form) look like verbs but serve as nouns, adjectives, or adverbs in a sentence."
+  explanation: "'To run' is an infinitive functioning as the object of the verb 'wants,' not the main verb. The main verb is 'wants.' In 'to run,' the word 'run' is a form of the verb with no time of its own. Test it: in 'Yesterday she wanted to run,' only 'wants' changed."
 
 - question: "Why is the verb considered the grammatical core of a sentence?"
   type: short-answer
@@ -50,12 +62,12 @@ Act out action verbs physically, then contrast with linking verbs by describing 
 
 ## Explainer
 
-A verb is the engine of a sentence. Where nouns name things and adjectives describe them, verbs put the sentence in motion — they tell us what is happening or what state something is in. Every complete sentence must have one, which is why identifying verbs is one of the most fundamental skills in grammar.
+A verb is the engine of a sentence. Nouns name things, and adjectives describe them. Verbs tell what is happening, or how something is. A complete sentence in school writing has a verb, though in talk we also say Yes, or What a mess, without one.
 
-There are two main categories to understand. **Action verbs** describe something the subject does, either physically (run, throw, write) or mentally (think, believe, imagine). These are usually easy to spot because you can picture the activity. **Linking verbs** are subtler — they do not express an action but instead connect the subject to information *about* the subject. The most common linking verb is *be* in all its forms (am, is, are, was, were), but others include *seem*, *appear*, *become*, *feel*, *look*, *sound*, and *taste*. In "The soup tastes salty," nothing is happening — *tastes* is linking "the soup" to "salty."
+There are two kinds to begin with. **Action verbs** tell what the subject does, with the body (run, throw) or the mind (think, imagine). The other kind is linking verbs. Some verbs are neither: *have*, *know*, *own* and *belong* tell a state. Small helping words can also stand before a verb, as in *is running* and *will go*. **Linking verbs** do not tell an action. They join the subject to a word *about* it. The most common one is *be* (am, is, are, was, were). Others are *seem* and *become*. So are *feel*, *look*, *sound*, *smell* and *taste* when they tell what something is like. Some of these can be actions too, as in "the cook tastes the soup." In "The soup tastes salty," nothing is happening. *Tastes* joins "the soup" to "salty."
 
 A useful test: if you can substitute a form of *be* (is, are, was) and the sentence still makes sense, the verb is probably linking. "She seems tired" → "She is tired" — still logical, so *seems* is linking. "She runs quickly" → "She is quickly" — that breaks down, so *runs* is an action verb.
 
-Verbs also change form to carry important grammatical information. Tense marks time: *she runs* (present), *she ran* (past), *she will run* (future). Number and person agreement tie the verb to its subject: *I am* vs. *she is*, *they were* vs. *he was*. These changes are called conjugations, and learning high-frequency verb conjugations builds the reflexes you need for fluent writing and reading.
+Verbs also change their form. Tense shows time: *she runs* (now), *she ran* (past), *she will run* (future). The verb also has to match its subject: *I am* but *she is*, and *he was* but *they were*. These changes are called conjugations. Learning the forms of common verbs helps you read and write smoothly.
 
-Watch out for infinitives: the phrase "to run" or "to write" looks like a verb but functions differently in a sentence. In "I want to go," the main verb is *want* — "to go" is the object of that wanting, not a second verb. Keeping this distinction clear will help you avoid misidentifying the true verbal core of a sentence.
+In "I want to go," both *want* and *go* are verb forms. *Want* is the main verb, because it changes with time and person: "I wanted to go," "she wants to go." *Go* stays the same after *to*.

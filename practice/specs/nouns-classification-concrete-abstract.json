@@ -1,0 +1,533 @@
+{
+ "topic": "nouns-classification-concrete-abstract",
+ "understand": {
+  "concrete": "a concrete noun names something you can see, hear, touch, smell or taste: a boot, thunder, smoke",
+  "abstract": "an abstract noun names an idea, a feeling, a quality or a time: luck, anger, kindness",
+  "real": "abstract does not mean unreal or rare: time and love are everyday words",
+  "school": "a noun is a person, place or thing leaves out thunder, luck, Monday and anger",
+  "both": "some nouns can be either, by the sentence: the key is lost; the key to playing well",
+  "hard": "some are hard to place: music, a dream, a number; a good reason counts",
+  "use": "show an idea with things one can see or hear"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells concrete from abstract by the sentence"
+  },
+  "scene": {
+   "claim": "recognize",
+   "does": "finds the idea behind something one can see"
+  },
+  "show": {
+   "claim": "produce",
+   "does": "shows an idea without naming it"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "gives reasons for a noun that is hard to place"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "finds out what a picture can and cannot hold"
+  }
+ },
+ "errors": {
+  "cannot-hold-it-so-abstract": {
+   "looks": "calls thunder, wind or smoke abstract",
+   "suggests": "may think of touching only",
+   "next": "ask: could you hear, see, smell or feel it?"
+  },
+  "feels-real-so-concrete": {
+   "looks": "calls anger or love concrete",
+   "suggests": "may take concrete to mean real or strong",
+   "next": "ask: do you see the anger, or a red face?"
+  },
+  "one-word-one-label": {
+   "looks": "goes by the word: gives key the same label in both sentences",
+   "suggests": "may go by the word, not by the sentence",
+   "next": "ask: what does it name here?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may be guessing, or may go by the word alone",
+   "next": "read the whole sentence aloud and ask what the word does there"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks one that is close",
+   "suggests": "may see part of the clue only",
+   "next": "put the two side by side and say how they differ"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit",
+   "suggests": "may not know the word yet, or may be guessing",
+   "next": "talk about the right one and use it in a sentence"
+  }
+ },
+ "tasks": [
+  {
+   "id": "with-the-senses",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "sense",
+    "groups": {
+     "c": "concrete: you can see, hear, touch, smell or taste it",
+     "a": "abstract: an idea, a feeling, a quality or a time"
+    },
+    "items": [
+     {
+      "t": "THUNDER woke the baby.",
+      "g": "c",
+      "e": {
+       "a": "cannot-hold-it-so-abstract"
+      }
+     },
+     {
+      "t": "I smell SMOKE.",
+      "g": "c",
+      "e": {
+       "a": "cannot-hold-it-so-abstract"
+      }
+     },
+     {
+      "t": "A RAINBOW stood over the hill.",
+      "g": "c",
+      "e": {
+       "a": "cannot-hold-it-so-abstract"
+      }
+     },
+     {
+      "t": "She felt the WIND on her face.",
+      "g": "c",
+      "e": {
+       "a": "cannot-hold-it-so-abstract"
+      }
+     },
+     {
+      "t": "The brass KEY is lost.",
+      "g": "c",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "We hung your ART on the wall.",
+      "g": "c",
+      "e": {
+       "a": "one-word-one-label"
+      }
+     },
+     {
+      "t": "He heard a WHISPER.",
+      "g": "c",
+      "e": {
+       "a": "cannot-hold-it-so-abstract"
+      }
+     },
+     {
+      "t": "There is SALT in this soup.",
+      "g": "c"
+     },
+     {
+      "t": "STEAM rose from the pot.",
+      "g": "c",
+      "e": {
+       "a": "cannot-hold-it-so-abstract"
+      }
+     },
+     {
+      "t": "The DOCTOR was late.",
+      "g": "c"
+     },
+     {
+      "t": "We rowed to an ISLAND.",
+      "g": "c"
+     },
+     {
+      "t": "My TOOTH fell out.",
+      "g": "c"
+     },
+     {
+      "t": "Her COURAGE surprised us.",
+      "g": "a",
+      "e": {
+       "c": "feels-real-so-concrete"
+      }
+     },
+     {
+      "t": "Practice is the KEY to playing well.",
+      "g": "a",
+      "e": {
+       "c": "one-word-one-label"
+      },
+      "w": "key"
+     },
+     {
+      "t": "I had no TIME to eat.",
+      "g": "a",
+      "e": {
+       "c": "feels-real-so-concrete"
+      }
+     },
+     {
+      "t": "It was just good LUCK.",
+      "g": "a"
+     },
+     {
+      "t": "His KINDNESS cheered us up.",
+      "g": "a",
+      "e": {
+       "c": "feels-real-so-concrete"
+      }
+     },
+     {
+      "t": "The people asked for FREEDOM.",
+      "g": "a"
+     },
+     {
+      "t": "The IDEA came to her at night.",
+      "g": "a"
+     },
+     {
+      "t": "Her ANGER is gone.",
+      "g": "a",
+      "e": {
+       "c": "feels-real-so-concrete"
+      }
+     },
+     {
+      "t": "TRUST grows slowly.",
+      "g": "a"
+     },
+     {
+      "t": "Nobody knew the TRUTH.",
+      "g": "a"
+     },
+     {
+      "t": "HOPE kept him going.",
+      "g": "a",
+      "e": {
+       "c": "feels-real-so-concrete"
+      }
+     },
+     {
+      "t": "We learned about JUSTICE.",
+      "g": "a"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-idea-behind-it",
+   "can": "scene",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "scene",
+    "pairs": [
+     {
+      "q": "He finds a full wallet and brings it to the owner.",
+      "a": "honesty",
+      "near": [
+       "generosity",
+       "courage"
+      ]
+     },
+     {
+      "q": "She gives her only apple to a new boy who has none.",
+      "a": "generosity",
+      "near": [
+       "honesty",
+       "joy"
+      ]
+     },
+     {
+      "q": "Four of them cut the cake into four equal parts.",
+      "a": "fairness",
+      "near": [
+       "generosity",
+       "patience"
+      ]
+     },
+     {
+      "q": "Nobody else dares. She walks to the microphone and sings alone.",
+      "a": "courage",
+      "near": [
+       "fear",
+       "patience"
+      ]
+     },
+     {
+      "q": "She hides under the bed until the storm is over.",
+      "a": "fear",
+      "near": [
+       "sadness",
+       "anger"
+      ]
+     },
+     {
+      "q": "He looks at an old photo and tears run down.",
+      "a": "sadness",
+      "near": [
+       "fear",
+       "anger"
+      ]
+     },
+     {
+      "q": "She opens every drawer to find out what is inside.",
+      "a": "curiosity",
+      "near": [
+       "boredom",
+       "anger"
+      ]
+     },
+     {
+      "q": "He yawns, looks at the clock and draws lines on the table.",
+      "a": "boredom",
+      "near": [
+       "patience",
+       "anger"
+      ]
+     },
+     {
+      "q": "She waits an hour in line and does not grumble once.",
+      "a": "patience",
+      "near": [
+       "boredom",
+       "sadness"
+      ]
+     },
+     {
+      "q": "His face is red, and he slams the door.",
+      "a": "anger",
+      "near": [
+       "sadness",
+       "boredom"
+      ]
+     },
+     {
+      "q": "The letter came! She jumps, claps and laughs.",
+      "a": "joy",
+      "near": [
+       "friendship",
+       "curiosity"
+      ]
+     },
+     {
+      "q": "For sixty years the two have played cards every Friday.",
+      "a": "friendship",
+      "near": [
+       "joy",
+       "curiosity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "show-it-do-not-say-it",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "courage",
+      "ex": "Her hands shook. She took the microphone and began to sing"
+     },
+     {
+      "w": "patience",
+      "ex": "The bird did not come. He sat still and kept his hand with the seeds open"
+     },
+     {
+      "w": "curiosity",
+      "ex": "He put his ear to the box. Then he looked through the crack"
+     },
+     {
+      "w": "trust",
+      "ex": "He gave her the box with all his letters. He did not ask her to promise anything"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "give child one word in secret: {w} | say: write or tell two sentences that show it. the word itself is not allowed",
+   "ask": "only things somebody could see or hear may come in | you guess the word | for example: {ex} | then trade places | ask: which small thing gave it away?",
+   "watch": [
+    {
+     "see": "uses things one can see or hear",
+     "means": "may know how to carry an idea with things",
+     "next": "look for such a place in a story"
+    },
+    {
+     "see": "uses another idea word, such as brave for courage",
+     "means": "explains the word and does not show it",
+     "next": "ask: what would a camera film?"
+    },
+    {
+     "see": "you guess a neighbor of the word",
+     "means": "the same signs can fit two ideas",
+     "next": "ask: what could we add?"
+    },
+    {
+     "see": "tells of something from home",
+     "means": "real life is the first place to look",
+     "next": "listen; an invented person works as well"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "hard-to-place",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "music",
+      "c": "you hear it",
+      "a": "a tune can be in your head, and nobody hears it"
+     },
+     {
+      "w": "a dream",
+      "c": "the dreamer sees pictures",
+      "a": "nobody else can see or hear it"
+     },
+     {
+      "w": "a hole",
+      "c": "you see it and put your hand in",
+      "a": "it is a place where something is missing"
+     },
+     {
+      "w": "a game",
+      "c": "you see the board and the players",
+      "a": "it is a set of rules; the board can burn and the game is still there"
+     },
+     {
+      "w": "a family",
+      "c": "you see the people",
+      "a": "who belongs to it is a bond you cannot see"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: people do not agree about this noun: {w}",
+   "ask": "child gives one reason why it is concrete and one why it is abstract | for example, concrete: {c}; abstract: {a} | then child decides and says which reason was stronger; you may take the other side",
+   "watch": [
+    {
+     "see": "gives a reason for both sides",
+     "means": "may use the idea as a tool, not as a label",
+     "next": "child picks the next hard noun"
+    },
+    {
+     "see": "decides at once",
+     "means": "one side may seem plain",
+     "next": "say: now talk as if you thought the other thing"
+    },
+    {
+     "see": "says it depends on the sentence",
+     "means": "a strong answer",
+     "next": "ask for the two sentences"
+    },
+    {
+     "see": "asks what the book says",
+     "means": "books do not agree on these",
+     "next": "say so: the reason is what counts"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "draw-the-idea",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "luck",
+      "ex": "a leaf with four parts, which some people take for a lucky sign"
+     },
+     {
+      "w": "freedom",
+      "ex": "a bird that leaves a cage"
+     },
+     {
+      "w": "time",
+      "ex": "a clock"
+     },
+     {
+      "w": "friendship",
+      "ex": "two people side by side"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "say: draw {w}. no letters, no numbers",
+   "ask": "somebody who did not hear the word guesses | then ask: did you draw {w}, or something that makes us think of it? | many draw {ex}",
+   "watch": [
+    {
+     "see": "says that the drawing shows a sign of it",
+     "means": "may see the line between the two kinds",
+     "next": "ask: could you draw a spoon itself?"
+    },
+    {
+     "see": "says: yes, that is {w}",
+     "means": "the picture means it for the child",
+     "next": "ask: if I rub the picture out, is all {w} gone?"
+    },
+    {
+     "see": "says it cannot be drawn",
+     "means": "a good point",
+     "next": "ask: what could you draw so that people think of it?"
+    },
+    {
+     "see": "the guesser is wrong",
+     "means": "pictures of ideas can be read in many ways",
+     "next": "ask what else it could mean"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "pain, heat, hunger": "you sense them inside, and books differ",
+  "collective and proper nouns": "other pages",
+  "music, dream, hole in a game": "no safe answer, so they are in a card"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Noun",
+  "https://news-archive.exeter.ac.uk/2017/december/title_629925_en.html"
+ ],
+ "lines": {
+  "sense": "what does the word in capitals name here?",
+  "sense.c": "at least one sense can reach it",
+  "sense.a": "you can think of it or feel it inside; what you see or hear are only its signs",
+  "sense.key": "here it is no key of metal; it means what helps most, and that is an idea",
+  "scene": "which idea does this show?",
+  "scene.why": "you can see or hear what happens; the idea is the name we give it"
+ }
+}

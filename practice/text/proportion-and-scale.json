@@ -1,0 +1,138 @@
+{
+ "title": "Proportion and scale",
+ "intro": "Your child is learning two ideas. Proportion compares the parts of one thing with each other. Scale compares the whole thing with something else.",
+ "errors": {
+  "uses-one-row-only": {
+   "means": "Your child may think that enlarging means adding the same amount.",
+   "next": "Ask, \"Does that work for the other rows too?\""
+  },
+  "runs-it-the-wrong-way": {
+   "means": "Your child may have mixed up small and big.",
+   "next": "Ask, \"Which side is the small drawing, and which the big one?\""
+  },
+  "looks-down-the-column": {
+   "means": "Your child may be looking for a counting pattern in one column.",
+   "next": "Say, \"Go across, from small to big.\""
+  },
+  "one-off": {
+   "means": "This may be a slip in the multiplication.",
+   "next": "Say the times table for this number together."
+  },
+  "thinks-a-part-changed": {
+   "means": "Your child may notice only the most striking part.",
+   "next": "Ask, \"How many times bigger is each part?\""
+  },
+  "misses-the-changed-part": {
+   "means": "Your child may have read too fast.",
+   "next": "Ask, \"Which part stayed the same?\""
+  }
+ },
+ "tasks": {
+  "enlarge-every-length": {
+   "title": "Every length grows",
+   "about": "Your child finds the number by which all lengths grew and uses it."
+  },
+  "all-or-one-part": {
+   "title": "All parts, or one?",
+   "about": "Your child tells a new scale from a new proportion."
+  },
+  "a-giant-spoon": {
+   "title": "A giant copy",
+   "materials": "You need {thing}, a ruler, a big sheet such as wrapping paper, a pencil and a calculator if you like.",
+   "setup": "Together measure the whole length, the widest place, the narrowest place and one more part.",
+   "say": "Say, \"We make it {x} times as big. Write two columns, real and giant. Multiply every number by {num}. Mark the lengths on the big sheet first, then draw the edge.\" Hang it up, step back and hold the real thing out at arm's length beside it. Ask, \"Do the two have the same look? What if we had multiplied only the length?\" Sketch that small. For you: the artists Claes Oldenburg and Coosje van Bruggen built a real spoon with a cherry, more than 50 feet long, which stands in Minneapolis.",
+   "watch": [
+    {
+     "see": "Multiplies every length.",
+     "means": "Your child keeps the proportion.",
+     "next": "Ask, \"How big would a person have to be to use it?\""
+    },
+    {
+     "see": "Adds the same number to each.",
+     "means": "This is a common idea.",
+     "next": "Compare and ask, \"Does the narrow place still look narrow?\""
+    },
+    {
+     "see": "The length fits, but the width does not.",
+     "means": "One measure was forgotten.",
+     "next": "Measure the widest place again and multiply."
+    },
+    {
+     "see": "Numbers such as 2 and a half inches make trouble.",
+     "means": "Fractions are hard.",
+     "next": "Measure in centimeters or millimeters, or round to the next half."
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "make-it-look-enormous": {
+   "title": "Make it look huge",
+   "materials": "You need {thing}, paper and scissors, a phone for a photo or a sheet with a hole, and {n}.",
+   "setup": "The thing stays as it is.",
+   "say": "Say, \"Make it look as big as a mountain, without changing it. One idea is {n}. Look through the hole, or take a photo from very low.\" Show it to somebody and ask, \"How big is it? How do you know?\" Then add one thing that gives it away, such as a spoon. Ask, \"What told people the size, the thing itself or its neighbors?\"",
+   "watch": [
+    {
+     "see": "Says that the neighbors tell the size.",
+     "means": "Your child has found scale.",
+     "next": "Ask, \"How would you make a big box look tiny?\""
+    },
+    {
+     "see": "The viewer is not fooled.",
+     "means": "Something in the picture gives the real size.",
+     "next": "Look for it at the edges and take it out."
+    },
+    {
+     "see": "Changes the thing itself.",
+     "means": "Your child thinks size sits in the thing.",
+     "next": "Say, \"Only the things around it may change.\""
+    },
+    {
+     "see": "Uses a very low camera.",
+     "means": "That is a good trick.",
+     "next": "Ask, \"Why does that help?\""
+    }
+   ],
+   "safety": "Scissors blunt, sitting down. Small pieces: choking risk for a child under 3 or one who mouths things."
+  },
+  "one-part-on-purpose": {
+   "title": "One part on purpose",
+   "materials": "You need three sheets and a pencil.",
+   "setup": "On the first sheet your child draws {thing}, as usual.",
+   "say": "Say, \"Draw it again with one part much too big. On a third sheet make another part much too small. The rest stays as it was.\" Show them to somebody and ask, \"{say}\" Ask your child, \"Which part did you change? What does that tell? What if you made everything bigger, and not only one part?\" Choose things and made-up animals, not people we know. Nobody's body is a joke.",
+   "watch": [
+    {
+     "see": "One part changed and the rest alike.",
+     "means": "Your child changes proportion on purpose.",
+     "next": "Ask, \"How big may it get before nobody knows it any more?\""
+    },
+    {
+     "see": "The whole thing grew.",
+     "means": "Your child changed the scale.",
+     "next": "Hold the two side by side and ask, \"What stayed the same?\""
+    },
+    {
+     "see": "Says that it is wrong now.",
+     "means": "Your child is used to likeness.",
+     "next": "Ask, \"What is it better at now?\""
+    },
+    {
+     "see": "Wants to draw a person in a funny way.",
+     "means": "It can hurt.",
+     "next": "Offer a made-up animal."
+    }
+   ],
+   "safety": "Pencils and pens: point down when walking about.",
+   "values": {
+    "for whom could this chair be?": "For whom could this chair be?",
+    "what is it good at?": "What is it good at?",
+    "what would happen when you pour?": "What would happen when you pour?",
+    "what is its job?": "What is its job?"
+   }
+  }
+ },
+ "lines": {
+  "ch": "What has happened to it? Tap one. Then tap the check mark.",
+  "ch.all": "Every part grew or shrank by the same number of times. It looks the same, only bigger or smaller.",
+  "ch.part": "One part changed and the others did not. Now it looks different."
+ }
+}

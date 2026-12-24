@@ -1,0 +1,326 @@
+{
+ "topic": "multiplication-introduction-equal-groups",
+ "understand": {
+  "sign": "3 × 4 is short for 3 groups of 4",
+  "jobs": "on this page the first number is how many groups, the second how many in each | other books and countries may read it the other way; the total is the same",
+  "swap": "3 × 4 and 4 × 3: other groups, same total",
+  "only-equal": "× needs equal groups; what is left over is added"
+ },
+ "can": {
+  "choose": {
+   "claim": "recognize",
+   "does": "picks the sign that fits a story"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "works out a small multiplication from its groups"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a multiplication and tells what each number does"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "makes up a story for × and one for + with the same numbers"
+  },
+  "when": {
+   "claim": "explain",
+   "does": "tells when × can be used and what to do when one group is different"
+  }
+ },
+ "errors": {
+  "chooses-another-way": {
+   "looks": "picks a sign that does not fit the story",
+   "suggests": "may go by the numbers or one word, not by what happens",
+   "next": "draw the story: is something added, taken, repeated or shared?"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 circles with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the count for each group in a row, then count the groups"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-sign-fits",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "×",
+     "+",
+     "−"
+    ],
+    "small": [
+     2,
+     6
+    ],
+    "max": 40,
+    "only": [
+     "in-each",
+     "every-day",
+     "join",
+     "more-than",
+     "left"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "small-groups-of",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     5
+    ],
+    "b": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "draw-what-it-says",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 4,
+      "n": 3,
+      "t": 12,
+      "sum": "3 + 3 + 3 + 3"
+     },
+     {
+      "g": 2,
+      "n": 5,
+      "t": 10,
+      "sum": "5 + 5"
+     },
+     {
+      "g": 3,
+      "n": 6,
+      "t": 18,
+      "sum": "6 + 6 + 6"
+     },
+     {
+      "g": 5,
+      "n": 2,
+      "t": 10,
+      "sum": "2 + 2 + 2 + 2 + 2"
+     },
+     {
+      "g": 3,
+      "n": 4,
+      "t": 12,
+      "sum": "4 + 4 + 4"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {g} × {n} on the paper",
+   "ask": "say: draw something that shows this | ask: where is the {g} in your drawing? where is the {n}? | write the long sum under it | then: draw {n} × {g}; what stays the same, what is different? | answer: {g} groups of {n}, {sum} = {t} | {n} × {g} is {n} groups of {g}, also {t}",
+   "watch": [
+    {
+     "see": "draws equal groups, points to both numbers",
+     "means": "may know what each number does",
+     "next": "ask: how would you draw 1 × {n}?"
+    },
+    {
+     "see": "draws {n} groups of {g} first",
+     "means": "read the other way round, as some books do | same total",
+     "next": "say which way this page reads it; then ask for the other one"
+    },
+    {
+     "see": "draws {g} things and {n} things",
+     "means": "may read × as and",
+     "next": "say it as {g} groups of {n}; draw one group first"
+    },
+    {
+     "see": "writes the answer, no groups",
+     "means": "may know the fact, not show the meaning",
+     "next": "ask: how would you show it to someone who has never seen this sign?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-stories",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 3,
+      "n": 5,
+      "t": 15,
+      "s": 8,
+      "mul": "3 bags with 5 plums in each",
+      "add": "3 plums in one bag, 5 in another"
+     },
+     {
+      "g": 4,
+      "n": 2,
+      "t": 8,
+      "s": 6,
+      "mul": "4 bikes with 2 wheels each",
+      "add": "4 bikes in the shed, 2 more outside"
+     },
+     {
+      "g": 2,
+      "n": 6,
+      "t": 12,
+      "s": 8,
+      "mul": "2 boxes with 6 eggs in each",
+      "add": "2 brown eggs and 6 white ones"
+     },
+     {
+      "g": 5,
+      "n": 3,
+      "t": 15,
+      "s": 8,
+      "mul": "5 stools with 3 legs each",
+      "add": "5 tall stools and 3 low ones"
+     }
+    ]
+   },
+   "materials": "paper and pencil, if wanted",
+   "setup": "write {g} × {n} and {g} + {n} side by side",
+   "ask": "say: make up a short story for each | ask: how many are there in each story? | answer: many stories are right | × for example: {mul} ({t}) | + for example: {add} ({s})",
+   "watch": [
+    {
+     "see": "tells a story with the same number in every group, and one that puts two amounts together",
+     "means": "may know what each sign means",
+     "next": "ask: change one word so that the first story does not fit × any more"
+    },
+    {
+     "see": "tells the same kind of story for both",
+     "means": "may not hear the difference between the signs yet",
+     "next": "draw both stories side by side"
+    },
+    {
+     "see": "the × story has groups of different size",
+     "means": "may think that any groups will do",
+     "next": "ask: how many in each? is it the same everywhere?"
+    },
+    {
+     "see": "has no idea for a story",
+     "means": "a story from nothing is hard",
+     "next": "give the things: bags and apples, or cars and wheels"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-we-use-times",
+   "can": "when",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "gr": "3, 3, 3 and 2",
+      "ans": "3 × 3 + 2 = 11",
+      "bad": "writes 4 × 3",
+      "bm": "may not notice that the last bag has only 2",
+      "bn": "ask: how many in each bag? say all four numbers"
+     },
+     {
+      "gr": "4, 4 and 4",
+      "ans": "3 × 4 = 12",
+      "bad": "writes 3 + 4",
+      "bm": "may put a plus between the two numbers",
+      "bn": "ask: how many dots are there really? count one bag, then the next"
+     },
+     {
+      "gr": "5, 5 and 1",
+      "ans": "2 × 5 + 1 = 11",
+      "bad": "writes 3 × 5",
+      "bm": "may not notice that the last bag has only 1",
+      "bn": "ask: how many in each bag? say all three numbers"
+     },
+     {
+      "gr": "2, 2, 2, 2 and 2",
+      "ans": "5 × 2 = 10",
+      "bad": "writes 5 + 2",
+      "bm": "may put a plus between the two numbers",
+      "bn": "ask: how many dots are there really? count one bag, then the next"
+     },
+     {
+      "gr": "6, 6 and 4",
+      "ans": "2 × 6 + 4 = 16",
+      "bad": "writes 3 × 6",
+      "bm": "may not notice that the last bag has only 4",
+      "bn": "ask: how many in each bag? say all three numbers"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw bags with these numbers of dots in them: {gr}",
+   "ask": "ask: can we write this with ×? how? if not all of it, which part? | answer: {ans}",
+   "watch": [
+    {
+     "see": "sees which bags are equal, writes that part with ×",
+     "means": "may know that × needs equal groups",
+     "next": "child draws bags for you: can you use × there?"
+    },
+    {
+     "see": "{bad}",
+     "means": "{bm}",
+     "next": "{bn}"
+    },
+    {
+     "see": "adds all the numbers one by one",
+     "means": "right for the total",
+     "next": "ask: which numbers are the same? how often?"
+    },
+    {
+     "see": "wants to add or move dots so that the bags match",
+     "means": "a good idea, but then it is another picture",
+     "next": "ask: and with the bags just as they are?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "larger products": "multiplication-fluency-facts-2-through-5",
+  "stories for ÷": "division-as-equal-sharing; ÷ is on offer as a sign, never the right one",
+  "3 groups of 4 or 4 groups of 3 as right and wrong": "which number comes first is a custom, so no game marks it",
+  "rows and columns": "arrays-2nd-grade"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/features/introducing-multiplicative-thinking/"
+ ]
+}

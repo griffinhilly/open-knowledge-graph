@@ -1,0 +1,139 @@
+{
+ "title": "Seeing patterns",
+ "intro": "Your child is learning that a pattern follows a rule, and the rule tells what comes next. Some patterns bring back the same part, and others keep changing by one rule.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may not be looking for a rule yet.",
+   "next": "Write the step between each pair of numbers."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be missing the direction.",
+   "next": "Ask, \"Does the row get larger or smaller?\""
+  },
+  "adds-the-first-step-again": {
+   "means": "Your child may be checking only the first step.",
+   "next": "Compare the second step with the first. Ask, \"Is it the same?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may have found the rule and stopped there.",
+   "next": "Say, \"Right, that is the step. Now take it.\""
+  },
+  "looks-at-the-numbers-only": {
+   "means": "Your child may expect numbers to count.",
+   "next": "Read the row aloud. Ask, \"When do you hear the first number again?\""
+  },
+  "expects-the-same-again": {
+   "means": "Your child may know only patterns that repeat.",
+   "next": "Ask, \"Where does the first one come again?\""
+  },
+  "wrong-group": {
+   "means": "This may be a slip or a guess.",
+   "next": "Ask, \"What made you choose that one?\""
+  }
+ },
+ "tasks": {
+  "find-the-missing-number": {
+   "title": "The missing number",
+   "about": "This checks whether your child can find the missing number in a row that follows a rule."
+  },
+  "comes-back-or-goes-on": {
+   "title": "Comes back or goes on?",
+   "about": "This checks whether your child can tell patterns that come back from patterns that go on changing."
+  },
+  "what-stands-far-ahead": {
+   "title": "What is far ahead?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the row: {row}, and so on.",
+   "say": "Ask, \"Which part comes again and again?\" Then ask, \"What is in place {n}? Can you tell without writing them all?\" Answer: {a}. Here is why: {how}. Then check by writing or counting.",
+   "watch": [
+    {
+     "see": "Counts by whole rounds, then goes on.",
+     "means": "Your child may be using the rule, not only what comes next.",
+     "next": "Ask, \"And in place 100?\""
+    },
+    {
+     "see": "Writes the whole row.",
+     "means": "That is right, and sure.",
+     "next": "Ask, \"Now can you find a shorter way that gives the same?\""
+    },
+    {
+     "see": "Says the last one of the round.",
+     "means": "Your child may be stopping at the whole rounds.",
+     "next": "Ask, \"How many places have the whole rounds filled? How many are still to go?\""
+    },
+    {
+     "see": "Cannot say which part repeats.",
+     "means": "What comes next can be right without it.",
+     "next": "Read the row aloud with a pause after each round."
+    }
+   ]
+  },
+  "two-rules-for-one-start": {
+   "title": "Two rules, one start",
+   "materials": "Paper and a pencil.",
+   "setup": "Write only the start: {s}.",
+   "say": "Ask, \"What could come next? What is your rule?\" Then ask, \"Can you find another rule that fits this start as well?\" Two that work: {a}. Or {b}. Then ask, \"Which number would you have to see to know which rule was meant?\"",
+   "watch": [
+    {
+     "see": "Finds two rules and says that the next number would settle it.",
+     "means": "Your child may see that a few numbers do not prove a rule.",
+     "next": "Have your child write a start while you look for two rules."
+    },
+    {
+     "see": "Finds one, and says that there is only one.",
+     "means": "That is how most puzzles are made.",
+     "next": "Ask, \"How did you get from the first number to the second? Is there another way to get there?\""
+    },
+    {
+     "see": "Finds a rule that is not on this card.",
+     "means": "It counts if it gives every number of the start.",
+     "next": "Try it out on the start together."
+    },
+    {
+     "see": "Says that it can be any number.",
+     "means": "That is true if no rule is asked for.",
+     "next": "Ask, \"And with a rule that you can say in one sentence?\""
+    }
+   ]
+  },
+  "patterns-around-you": {
+   "title": "Patterns around you",
+   "materials": "You need {m}.",
+   "setup": "Look at it together.",
+   "say": "Say, \"{q}\" Then ask, \"What stays the same? What changes? What is the rule?\" Then ask, \"How could you spoil this pattern with one change?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Says a rule that lets you tell the next one.",
+     "means": "That is what makes it a pattern.",
+     "next": "Test the rule on a place you have not looked at yet."
+    },
+    {
+     "see": "Names what is there, such as numbers or tiles.",
+     "means": "Your child sees the things, but not yet the rule.",
+     "next": "Ask, \"Close your eyes. What will the next one be? How do you know?\""
+    },
+    {
+     "see": "Finds another pattern in it.",
+     "means": "That is right if the rule holds.",
+     "next": "Check it in three places."
+    },
+    {
+     "see": "Finds a place where the rule breaks.",
+     "means": "Your child has good eyes. Real things are not always regular.",
+     "next": "Ask, \"Why might it be like that?\""
+    }
+   ],
+   "values": {
+    "go down one column.": "Go down one column.",
+    "look at the page numbers on the left side only.": "Look at the page numbers on the left side only.",
+    "find the smallest part that would make the whole thing if you stamped it again and again.": "Find the smallest part that would make the whole thing if you stamped it again and again.",
+    "write down the times when the long hand points to a 5-minute mark, or when the bus comes.": "Write down the times when the long hand points to a 5-minute mark, or when the bus comes."
+   }
+  }
+ },
+ "lines": {
+  "which-kind": "What kind of pattern is this? Tap one. Then tap the check mark.",
+  "which-kind.back": "One part comes back again and again, just the same.",
+  "which-kind.on": "It never comes back to the start. Each step follows from the one before by one rule."
+ }
+}

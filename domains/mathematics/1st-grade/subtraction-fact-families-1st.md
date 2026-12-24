@@ -25,10 +25,18 @@ status: validated
 # Subtraction Fact Families
 
 ## Core Idea
-From the fact family 3 + 5 = 8, we also know 5 + 3 = 8, 8 – 3 = 5, and 8 – 5 = 3. Recognizing that subtraction 'undoes' addition helps students see that learning one addition fact gives them three other facts for free.
+From the fact family 3 + 5 = 8, we also know 5 + 3 = 8, 8 – 3 = 5, and 8 – 5 = 3. Recognizing that subtraction 'undoes' addition helps students see that learning one addition fact with two different parts leads them to three other facts.
 
 ## How It's Best Learned
-Use triangle cards with the whole at the top corner and the two parts at the bottom, such as 8 over 3 and 5. Cover one corner with a thumb and have the learner say the fact that finds it. Covering the 3 gives 8 − 5 = 3, and covering the 8 gives 3 + 5 = 8. Then the learner writes all four facts for the card.
+1. Put 8 blocks in a row, with 3 of them a little apart. Cover the 3 with a cloth: 8 take away 3 leaves 5. Then cover the 5: 8 take away 5 leaves 3. Each time, say the whole, then the part that goes, then the part that stays.
+2. On a triangle card, put 8 on top, 3 and 5 below. Cover the 3: 8 − 5 = 3. Cover the 5: 8 − 3 = 5. Cover the 8: 3 + 5 = 8.
+3. Write the four facts of the card.
+4. Use adding to take away. For 13 − 8, ask, "What goes with 8 to make 13?"
+5. Try totals from 11 to 20, and a double: 4, 4 and 8 has two facts.
+
+Counting back or up is right too. Use large blocks. Small objects, crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.
+
+If your child is stuck, use up to 5 blocks. Hide a part behind your back or in a box and ask how many are missing. Put nothing over a face with the cloth.
 
 ## Common Misconceptions
 - In a fact family, you can write 3 − 8 = 5. (Within these families, the subtraction starts with the whole, the largest number. The correct facts are 8 − 3 = 5 and 8 − 5 = 3.)
@@ -46,7 +54,7 @@ Use triangle cards with the whole at the top corner and the two parts at the bot
     - "16 + 7 = 9"
     - "7 − 16 = 9"
   answer: 1
-  explanation: "Because subtraction undoes addition, every addition fact produces two subtraction facts using the same three numbers. If 7 + 9 = 16, then 16 − 9 = 7 (and also 16 − 7 = 9). The big number (16) always starts the subtraction sentence. No new calculation is needed — the relationship is already encoded in the addition fact you already know."
+  explanation: "Because subtraction undoes addition, an addition fact with two different parts gives two subtraction facts using the same three numbers. If 7 + 9 = 16, then 16 − 9 = 7 (and also 16 − 7 = 9). The big number (16) always starts the subtraction sentence. No new calculation is needed — the relationship is already encoded in the addition fact you already know."
 
 - question: "A student solves 13 − 8 = ? by asking 'What number goes with 8 to make 13?' and answers 5. This strategy works because..."
   type: multiple-choice
@@ -61,7 +69,7 @@ Use triangle cards with the whole at the top corner and the two parts at the bot
 - question: "Subtraction facts should be memorized separately from addition facts because the two operations are unrelated."
   type: true-false
   answer: false
-  explanation: "This is exactly backward. Subtraction is the inverse of addition — it undoes it. Every fact family bundles two addition facts and two subtraction facts from the same three numbers. If you know 6 + 7 = 13 and 7 + 6 = 13, you automatically know 13 − 6 = 7 and 13 − 7 = 6. Learning them separately ignores this relationship and doubles the memorization work unnecessarily."
+  explanation: "This is exactly backward. Subtraction is the inverse of addition — it undoes it. A family with two different parts has two addition facts and two subtraction facts with the same three numbers. If you know 6 + 7 = 13 and 7 + 6 = 13, you can work out 13 − 6 = 7 and 13 − 7 = 6 from them, once you see the link. Learning them separately ignores this relationship and doubles the memorization work unnecessarily."
 
 - question: "In the fact family containing 4, 7, and 11, both '4 + 7 = 11' and '11 − 4 = 7' are correct members of the family."
   type: true-false
@@ -76,10 +84,10 @@ Use triangle cards with the whole at the top corner and the two parts at the bot
 
 ## Explainer
 
-You already know addition fact families — the idea that 3 + 5 = 8 and 5 + 3 = 8 are two ways of writing the same relationship. Subtraction fact families extend that thinking one step further: if you know those two addition facts, you also know 8 − 3 = 5 and 8 − 5 = 3, for free. That's four facts from one group of three numbers.
+You already know addition fact families — the idea that 3 + 5 = 8 and 5 + 3 = 8 are two ways of writing the same relationship. Subtraction fact families extend that thinking one step further: if you know those two addition facts, you can work out 8 − 3 = 5 and 8 − 5 = 3. That's four facts from one group of three numbers.
 
 The reason this works is that **subtraction is the inverse of addition** — it undoes it. Think of it like a door with two sides. Addition pushes the door open (3 and 5 go together to make 8). Subtraction pulls the door back (start with 8, take away 3, and you're back to 5). The same three numbers — 3, 5, and 8 — appear in all four facts. Mathematicians call this a **fact family** because those numbers are always "in the same family" together.
 
-Here's how to see all four members of the family at once. Pick any three numbers where the small two add up to the big one, like 4, 6, and 10. Write both addition orders: 4 + 6 = 10 and 6 + 4 = 10. Then write both subtraction versions by starting from the big number: 10 − 4 = 6 and 10 − 6 = 4. Notice that the big number always appears at the beginning of a subtraction sentence — that's the whole thing you started with before you took something away.
+Here's how to see all four members of the family at once. Choose two different numbers and the number they make together, like 4, 6 and 10. Two equal numbers, such as 4 and 4, would give only two facts. Write both addition orders: 4 + 6 = 10 and 6 + 4 = 10. Then write both subtraction versions by starting from the big number: 10 − 4 = 6 and 10 − 6 = 4. Notice that the big number always appears at the beginning of a subtraction sentence — that's the whole thing you started with before you took something away.
 
-This insight makes you a faster mathematician. Instead of memorizing subtraction facts separately from addition facts, you can retrieve them from the same mental "family." When you see 13 − 7 = ?, you can ask yourself: "What goes with 7 to make 13?" — turning the subtraction into a missing-addend problem. Because you already know 7 + 6 = 13 from your addition work, you immediately know the answer is 6. Fact families are your shortcut to knowing subtraction without having to learn it all over again.
+This helps when you do not know a subtraction fact. Instead of memorizing subtraction facts separately from addition facts, you can retrieve them from the same mental "family." When you see 13 − 7 = ?, you can ask yourself: "What goes with 7 to make 13?" — turning the subtraction into a missing-addend problem. Because you already know 7 + 6 = 13 from your addition work, you can see that the answer is 6. Fact families help with subtraction, and seeing the link takes practice.

@@ -1,0 +1,295 @@
+{
+ "topic": "doubles-and-near-doubles",
+ "understand": {
+  "double": "a double is the same number twice",
+  "near": "when the two numbers are one apart, a double is close by",
+  "step": "one more in one group makes one more altogether; one fewer makes one fewer",
+  "ways": "counting all from one, counting on, using ten, using a known sum: every way that gives the right number is right"
+ },
+ "can": {
+  "change": {
+   "claim": "explain",
+   "does": "uses a double to tell the total after one block comes or goes"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "hears two numbers and tells whether they are the same, one apart or neither"
+  },
+  "split": {
+   "claim": "produce",
+   "does": "splits a number into two parts that are as near to equal as possible"
+  }
+ },
+ "errors": {
+  "one-off": {
+   "looks": "picks the number one below or one above the right one",
+   "suggests": "may have counted the starting number as the first step, or lost one count",
+   "next": "lay it out with blocks: name the first pile, then touch only the others while counting on"
+  },
+  "other-way-round": {
+   "looks": "picks what is left when one number is taken from the other",
+   "suggests": "may have mixed up plus and minus",
+   "next": "act it out: more come in; will there be more or fewer than before?"
+  },
+  "repeats-a-number": {
+   "looks": "picks one of the two numbers in the sum",
+   "suggests": "may have kept only one part in mind, or be guessing",
+   "next": "put out both piles, move a finger round all of them: how many in all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-comes-one-goes",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 3,
+      "t": 6,
+      "do": "put one more block on one tower",
+      "e": 7,
+      "dir": "one more than the double",
+      "wrong": 5,
+      "all": 7
+     },
+     {
+      "n": 4,
+      "t": 8,
+      "do": "take one block off one tower",
+      "e": 7,
+      "dir": "one fewer than the double",
+      "wrong": 9,
+      "all": 8
+     },
+     {
+      "n": 5,
+      "t": 10,
+      "do": "put one more block on one tower",
+      "e": 11,
+      "dir": "one more than the double",
+      "wrong": 9,
+      "all": 11
+     },
+     {
+      "n": 6,
+      "t": 12,
+      "do": "take one block off one tower",
+      "e": 11,
+      "dir": "one fewer than the double",
+      "wrong": 13,
+      "all": 12
+     },
+     {
+      "n": 4,
+      "t": 8,
+      "do": "put one more block on one tower",
+      "e": 9,
+      "dir": "one more than the double",
+      "wrong": 7,
+      "all": 9
+     },
+     {
+      "n": 5,
+      "t": 10,
+      "do": "take one block off one tower",
+      "e": 9,
+      "dir": "one fewer than the double",
+      "wrong": 11,
+      "all": 10
+     }
+    ]
+   },
+   "materials": "{all} large blocks | no blocks for towers: two rows on the floor, of spoons or playing cards",
+   "setup": "child builds two towers of {n}, side by side, and tells how many blocks that is: {t}",
+   "ask": "while child watches: {do} | ask: how many blocks are there in both towers now? how do you know? | then count and see | answer: {e}, {dir}",
+   "watch": [
+    {
+     "see": "says {e}, starts from {t}",
+     "means": "may use the double as a help",
+     "next": "ask: what would you do to get back to a double?"
+    },
+    {
+     "see": "counts all the blocks again, gets {e}",
+     "means": "right | a sure way with more counting",
+     "next": "ask: how many were there before? what did I do?"
+    },
+    {
+     "see": "says {wrong}",
+     "means": "may have gone the wrong way from {t}",
+     "next": "ask: are there more blocks than before, or fewer?"
+    },
+    {
+     "see": "says {t}",
+     "means": "may not have seen that the total changed",
+     "next": "do it again slowly, count both towers"
+    },
+    {
+     "see": "does not know the double",
+     "means": "the double comes first",
+     "next": "build and count smaller twin towers"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "twins-neighbors-or-neither",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "3 and 3; 4 and 5; 2 and 6; 8 and 7; 5 and 5; 6 and 3",
+      "ans": "together, one step, sit, one step, together, sit"
+     },
+     {
+      "list": "6 and 5; 4 and 4; 9 and 2; 7 and 7; 3 and 4; 5 and 8",
+      "ans": "one step, together, sit, together, one step, sit"
+     },
+     {
+      "list": "2 and 7; 9 and 8; 6 and 6; 5 and 4; 3 and 8; 9 and 9",
+      "ans": "sit, one step, together, one step, sit, together"
+     },
+     {
+      "list": "5 and 6; 1 and 9; 2 and 2; 7 and 3; 8 and 8; 7 and 6",
+      "ans": "one step, sit, together, sit, together, one step"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "clear floor | agree: same number twice: feet together; numbers one apart: one foot a step ahead; anything else: sit down | try each once",
+   "ask": "say the pairs one at a time, and wait after each; do not move your own feet: {list} | after some of them, right or wrong, ask: how did you know? | answer: {ans}",
+   "watch": [
+    {
+     "see": "makes the right move for each, tells how it knew",
+     "means": "may see how the two numbers are related",
+     "next": "child calls the pairs, you move, and get one wrong on purpose"
+    },
+    {
+     "see": "does one step for every pair that is not a double",
+     "means": "may take near to mean: not the same",
+     "next": "count from one number to the other: is it just one step?"
+    },
+    {
+     "see": "sits for two numbers one apart when the bigger one is said first",
+     "means": "may know neighbors only in counting order",
+     "next": "say the pair both ways round"
+    },
+    {
+     "see": "waits and watches you for the move",
+     "means": "cannot tell from this whether child knows it",
+     "next": "turn away, or let a toy call"
+    },
+    {
+     "see": "mixes up the moves",
+     "means": "the rule of the game may be the hard part",
+     "next": "point instead: same, one apart, neither"
+    }
+   ],
+   "safety": "clear floor | room to sit down without bumping"
+  },
+  {
+   "id": "two-towers-from-one-pile",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 7,
+      "ans": "3 and 4, one apart; no blocks are left",
+      "near": "the doubles next to it are 3 and 3, that is 6, and 4 and 4, that is 8"
+     },
+     {
+      "n": 9,
+      "ans": "4 and 5, one apart; no blocks are left",
+      "near": "the doubles next to it are 4 and 4, that is 8, and 5 and 5, that is 10"
+     },
+     {
+      "n": 11,
+      "ans": "5 and 6, one apart; no blocks are left",
+      "near": "the doubles next to it are 5 and 5, that is 10, and 6 and 6, that is 12"
+     },
+     {
+      "n": 13,
+      "ans": "6 and 7, one apart; no blocks are left",
+      "near": "the doubles next to it are 6 and 6, that is 12, and 7 and 7, that is 14"
+     },
+     {
+      "n": 8,
+      "ans": "4 and 4, a double",
+      "near": "take one block off a tower: 4 and 3, that is 7"
+     },
+     {
+      "n": 10,
+      "ans": "5 and 5, a double",
+      "near": "take one block off a tower: 5 and 4, that is 9"
+     }
+    ]
+   },
+   "materials": "{n} large blocks and one spare | no blocks for towers: two rows on the floor, of spoons or playing cards",
+   "setup": "{n} blocks in a pile, counted by child",
+   "ask": "say: build two towers with all the blocks, as close to the same height as you can | ask first: do you think that they will be the same? | child builds | ask: how many in each? which double is this, or which double is it next to? | answer: {ans} | for going on: {near}",
+   "watch": [
+    {
+     "see": "says before building how many in each, and it fits",
+     "means": "may know how this number splits",
+     "next": "try the number one bigger"
+    },
+    {
+     "see": "puts one on each tower in turn",
+     "means": "a way that works every time",
+     "next": "ask before the last block: what will happen?"
+    },
+    {
+     "see": "if one is left over: leaves it out to make the towers match",
+     "means": "makes a double, but the game was to use them all",
+     "next": "ask: where could that one go?"
+    },
+    {
+     "see": "builds the towers, does not know a double to go with them",
+     "means": "the doubles may still be new",
+     "next": "cover the extra block, if there is one: how many are left in the two equal towers?"
+    }
+   ],
+   "safety": "small objects | choking risk under 3 or if child mouths things | use large blocks or socks"
+  },
+  {
+   "id": "doubles-and-their-neighbors",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sumPick",
+   "params": {
+    "kinds": [
+     "double",
+     "near"
+    ],
+    "max": 20
+   },
+   "items": 8
+  }
+ ],
+ "left_out": {
+  "the doubles up to 5 and 5": "doubles-facts-within-10",
+  "naming the double that helps, numbers two apart": "near-doubles-facts-within-20",
+  "this page as a whole": "the two pages above cover it; it could be split between them",
+  "which way the child used on the screen": "a right answer does not show it; the cards ask"
+ }
+}
