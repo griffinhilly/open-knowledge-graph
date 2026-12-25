@@ -20,24 +20,38 @@ status: draft
 # Respecting Differences
 
 ## Core Idea
-People differ in how they look, what they believe, how their families work, what they find easy or hard, and what they enjoy. Respecting differences means treating people fairly and with dignity even when — especially when — they are different from you. Respecting differences does not mean pretending everyone is the same; it means valuing what makes each person unique.
+People differ in how they look, speak, believe, eat and live, and in what is easy or hard for them. Respect means treating people as fairly as you would like to be treated, also when they are not like you. You may notice a difference and say it plainly. It is unkind to say that somebody is worth less for it. Ask the person, and remember that one person does not stand for a whole group. You need not agree with everybody or do as they do, and nobody has to respect something that hurts people.
 
 ## How It's Best Learned
-Create 'same and different' activities where children compare themselves to a partner and notice both shared traits and unique ones. Read stories about children from different backgrounds and discuss what they can learn from each other. Set a class norm: 'Different does not mean wrong — it means interesting.'
+1. Do not hush your child who says something true about a person. Answer in plain words: "Yes, she uses a wheelchair to get around."
+2. Later, at home, talk about what is a fact and what looks down on somebody: "He stutters" or "He should talk properly."
+3. Use the words people use for themselves, and ask when you are not sure. Some say "a person with a disability", and some say "a disabled person" or "a deaf person".
+4. Change things, not people. Ask, "How could this game work for somebody who is blind, or who speaks another language?"
+5. Look at your own ways too. What might a guest find strange here?
+6. Read books in which all sorts of children have ordinary adventures, not only troubles.
+
+If your child has said something hurtful, stay calm. Say what was hurtful in it, and ask what could be said now.
+
+If your child is treated worse for who they are, it is not their job to explain it. Go to the school, and to the next person if nobody acts.
+
+If you are stuck, ask, "How would you like to be asked about it?"
 
 ## Common Misconceptions
-- Thinking respecting differences means you have to like everything about everyone; respect means treating people fairly, not agreeing with all their choices.
-- Believing that pointing out differences is rude; noticing differences is natural — what matters is whether you treat people fairly.
-- Assuming that people who are different from you have nothing in common with you; shared human experiences connect people across all differences.
+- Your child thinks one may not say that somebody is different. Say, "You may, in plain and kind words."
+- Your child feels sorry for everybody with a disability. Say, "Ask what they like to do. It is a life, not a sad story."
+- Your child has met one person and thinks that all are like that. Say, "That was one person."
+- Your child thinks, "Our way is the normal one." Ask, "Normal for whom?"
+- Your child thinks one must like or copy everything. Say, "No. Be fair and polite, and that is enough."
+- Your child thinks every custom has to be respected. Say, "Not one that hurts or scares somebody. Tell me."
 
 ## Questions
 
 ```yaml
 - question: "What does respecting differences mean?"
   type: multiple-choice
-  options: ["Pretending everyone is exactly the same", "Treating people fairly and with dignity even when they are different from you", "Only being friends with people who are exactly like you", "Ignoring anyone who is different"]
+  options: ["Pretending that everybody is exactly the same as you are", "Treating people fairly, also when they are not like you", "Being friends only with people who are like you", "Never saying that people are different"]
   answer: 1
-  explanation: "Respecting differences means treating people fairly and with dignity even when they are different from you. It means valuing what makes each person unique."
+  explanation: "People are not all the same, and you may see that. What counts is that everybody is treated fairly." 
 
 - question: "Respecting someone's differences means you have to like everything about them."
   type: true-false
@@ -49,28 +63,36 @@ Create 'same and different' activities where children compare themselves to a pa
   answer: false
   explanation: "Noticing differences is natural. What matters is whether you treat people fairly and with dignity, not whether you point out differences."
 
-- question: "Someone at school is different from you in many ways. What is respectful behavior?"
+- question: "Kim uses a wheelchair. She is stuck at a heavy door. What is respectful?"
   type: multiple-choice
-  options: ["Make fun of them for being different", "Treat them fairly and kindly, even though you are different", "Avoid them because they are too different", "Tell them they should try to be more like you"]
-  answer: 1
-  explanation: "Treating people fairly and with kindness, regardless of differences, is what respecting differences looks like."
+  options: ["Push her chair through quickly", "Look away, so that she is not ashamed", "Ask: shall I hold the door?", "Tell her how brave she is"]
+  answer: 2
+  explanation: "She knows best what helps. The chair is like a part of her body, so nobody pushes it without being asked. Looking away leaves her stuck. She is not being brave, she wants to get through a door." 
 
-- question: "Describe something that makes you different from some of your friends. How do those differences affect your friendship?"
+- question: "A game of musical chairs is planned. Leo, who is deaf, wants to play. What could be changed?"
   type: short-answer
-  answer: "My friend loves sports and I love art. We are different in what we enjoy, but we still care about each other and have fun together."
-  explanation: "A good answer shows awareness that people can have real differences and still be good friends. It demonstrates that differences do not have to divide people."
+  answer: "Somebody waves a flag or switches a lamp off when it is time to sit, and everybody watches for it."
+  explanation: "A good answer changes the game and not the person. Leo can then win like all the others. Best of all, ask him what works." 
 ```
 
 ## Explainer
 
-**People differ in how they look, what they believe, how their families work, what they find easy or hard, what they enjoy, and so much more**. Some differences you can see right away — skin color, the kind of clothes someone wears, how someone's body moves. Other differences are hidden — what religion someone practices, what makes them feel scared or happy, what their family situation is like. Both visible and hidden differences are real and normal.
+Look around on a bus. People differ in height, skin, hair, language and clothes. They differ in how they move, what they believe and what they eat. Much of it you cannot see.
 
-**Respecting differences means treating people fairly and with dignity even when — especially when — they are different from you**. It does not mean pretending everyone is the same or that you have to like everything about everyone. It means saying 'You are different from me, and that is okay. You deserve kindness and respect just like everyone does.'
+You may notice it, and a plain word is not rude. "Leo is deaf." "Ben needs more time to read." "Omar eats no pork."
 
-**Different does not mean wrong**. Just because someone looks different, speaks differently, celebrates differently, or believes differently does not mean any of those things are bad. Different just means different. And diversity — having lots of different kinds of people together — makes groups stronger and more interesting.
+It is rude to look down on somebody: "That is weird." "Normal people eat with a fork." Even praise can do it: "You are good at math for a girl." Pity can too: "Poor Leo."
 
-One powerful thing about respecting differences is that **you often find commonalities despite the differences**. Even if someone is very different from you in some ways, you probably share basic human experiences. You both feel scared sometimes. You both want friends. You both want people to listen to you and care about you. Those shared experiences can create connection even when you are very different.
+Ask the person, not somebody about them. "How do you say your name?" "Shall I hold the door?" The person may also say, "I do not want to talk about it."
 
-**Learning from people who are different from you makes you smarter and kinder**. When you have a friend whose family celebrates a holiday you do not celebrate, you get to learn about that holiday and why it matters. When you know someone whose brain works differently from yours, you understand that there are many ways to be smart. When you spend time with people who look different from you, you realize that beauty and goodness come in many different packages.
+**Hands off.** Hair, a wheelchair and a hearing aid belong to the person.
 
-**Respecting differences starts with noticing them, being curious about them, and then choosing to treat people fairly**. You might ask questions respectfully. You might listen to their stories. You might learn about their traditions. You might discover that even though you are different, you have way more in common than you thought. And you definitely treat them with the same kindness and respect you would want for yourself.
+One person is not a whole group. Luis from Brazil loves soccer, and Rosa from Brazil may love chess.
+
+Often a thing shuts people out, not the person. It may be a den up a ladder, music as the signal in a game, or only ham rolls. Things can be changed: a den on the ground, a flag as the signal, cheese rolls.
+
+You need not like everything or do it too. You can sit quietly while others pray, or eat no meat beside somebody who does.
+
+**One thing gets no respect: hurting.** If somebody says "it is our custom", and it hurts or scares people, tell a grown-up.
+
+If somebody treats you worse for who you are, that is wrong, and it is not your fault. Tell a grown-up, and the next one if the first does not help.

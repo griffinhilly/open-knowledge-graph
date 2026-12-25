@@ -1,0 +1,560 @@
+{
+ "topic": "respecting-differences",
+ "understand": {
+  "what": "people differ in looks, language, belief, food, family, in what is easy or hard for them; to respect somebody is to treat them as fairly as you want to be treated",
+  "see": "one may notice a difference and say it plainly; it turns unkind when one says that somebody is worth less, is strange, or ought to be like me",
+  "ask": "ask the person, not somebody about them; the person may also say: I do not want to talk about it",
+  "one": "one person does not stand for a whole group: Rosa from Brazil likes what Rosa likes",
+  "fit": "often it is the game, the step or the plan that shuts somebody out, not the person; those can be changed",
+  "limit": "respect does not mean to like or do everything the same; and a custom that hurts somebody need not be respected: tell a grown-up"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "tells a plain fact about a difference from a judgment"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "picks a way that asks the person or lets them join in, and stops at harm"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "changes a game so that everybody has a real part in it"
+  },
+  "ways": {
+   "claim": "transfer",
+   "does": "finds the shared need under different ways of doing"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "finds what is right and what is wrong in a saying about respect"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "hears-praise-or-pity-as-respect": {
+   "looks": "takes pity or sideways praise for a plain fact",
+   "suggests": "the voice of such sentences is friendly",
+   "next": "ask: what does it say about all the others like this person?"
+  },
+  "takes-a-plain-word-for-rude": {
+   "looks": "takes a plain fact for an insult",
+   "suggests": "may have heard: one does not say that",
+   "next": "ask: does the sentence say that it is bad?"
+  },
+  "decides-for-them": {
+   "looks": "decides for the person without asking",
+   "suggests": "wants to help or to save time",
+   "next": "ask: who knows best what this person needs?"
+  },
+  "leaves-them-out": {
+   "looks": "picks a way in which the person is not part of it",
+   "suggests": "may think that nothing else can be done",
+   "next": "ask: what could we change so that all can join in?"
+  },
+  "must-be-like-me": {
+   "looks": "wants everybody to do it the same way",
+   "suggests": "own ways feel like the right ones",
+   "next": "ask: does it hurt anybody if they do it their way?"
+  },
+  "one-is-like-all": {
+   "looks": "thinks that one person shows how a whole group is",
+   "suggests": "has met only one",
+   "next": "ask: are all people on your street alike?"
+  },
+  "respects-harm": {
+   "looks": "lets something hurtful pass because it is a custom",
+   "suggests": "may have learned: respect everything",
+   "next": "ask: does it hurt or scare somebody?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "says-it-or-looks-down",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "see",
+    "groups": {
+     "say": "says how it is",
+     "low": "looks down on somebody"
+    },
+    "items": [
+     {
+      "t": "Omar eats no pork.",
+      "g": "say"
+     },
+     {
+      "t": "Raj stutters.",
+      "g": "say",
+      "e": {
+       "low": "takes-a-plain-word-for-rude"
+      }
+     },
+     {
+      "t": "Leo is deaf and talks with his hands.",
+      "g": "say",
+      "e": {
+       "low": "takes-a-plain-word-for-rude"
+      }
+     },
+     {
+      "t": "Ana wears a headscarf.",
+      "g": "say"
+     },
+     {
+      "t": "Eva is the shortest in the class.",
+      "g": "say",
+      "e": {
+       "low": "takes-a-plain-word-for-rude"
+      }
+     },
+     {
+      "t": "Tom’s family does not celebrate birthdays.",
+      "g": "say"
+     },
+     {
+      "t": "Ben needs more time to read a page.",
+      "g": "say",
+      "e": {
+       "low": "takes-a-plain-word-for-rude"
+      }
+     },
+     {
+      "t": "Zoe’s skin is darker than mine.",
+      "g": "say",
+      "e": {
+       "low": "takes-a-plain-word-for-rude"
+      }
+     },
+     {
+      "t": "Mia eats rice with her hand.",
+      "g": "say"
+     },
+     {
+      "t": "Kim uses a wheelchair.",
+      "g": "say",
+      "e": {
+       "low": "takes-a-plain-word-for-rude"
+      }
+     },
+     {
+      "t": "Nia speaks two languages at home.",
+      "g": "say"
+     },
+     {
+      "t": "Omar’s lunch is weird.",
+      "g": "low"
+     },
+     {
+      "t": "Poor Leo can never have any fun.",
+      "g": "low",
+      "e": {
+       "say": "hears-praise-or-pity-as-respect"
+      },
+      "w": "pity"
+     },
+     {
+      "t": "You are good at math for a girl.",
+      "g": "low",
+      "e": {
+       "say": "hears-praise-or-pity-as-respect"
+      },
+      "w": "for"
+     },
+     {
+      "t": "Ana would look nicer without that scarf.",
+      "g": "low",
+      "e": {
+       "say": "hears-praise-or-pity-as-respect"
+      },
+      "w": "nicer"
+     },
+     {
+      "t": "Normal people eat with a fork.",
+      "g": "low",
+      "e": {
+       "say": "hears-praise-or-pity-as-respect"
+      },
+      "w": "normal"
+     },
+     {
+      "t": "Raj should learn to talk properly.",
+      "g": "low",
+      "w": "proper"
+     },
+     {
+      "t": "Ben is too slow for our team.",
+      "g": "low",
+      "w": "slow"
+     },
+     {
+      "t": "What a silly name you have!",
+      "g": "low"
+     },
+     {
+      "t": "Dancing is not for real boys.",
+      "g": "low",
+      "w": "real"
+     },
+     {
+      "t": "Your skin is dark, but you are pretty.",
+      "g": "low",
+      "e": {
+       "say": "hears-praise-or-pity-as-respect"
+      },
+      "w": "but"
+     },
+     {
+      "t": "People from there are all loud.",
+      "g": "low",
+      "w": "all"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-is-fair-to-this-person",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "name",
+      "show": "The new boy says his name. You are not sure that you can say it.",
+      "a": "Ask him and try it again",
+      "no": {
+       "Give him an easier name for school": "must-be-like-me",
+       "Say: hey, you": "leaves-them-out"
+      }
+     },
+     {
+      "id": "rolls",
+      "show": "You plan a party. All the rolls have ham on them. Omar eats no pork.",
+      "a": "Get some with cheese, too",
+      "no": {
+       "Tell him that one ham roll will not hurt": "must-be-like-me",
+       "Do not ask him": "leaves-them-out"
+      }
+     },
+     {
+      "id": "den",
+      "show": "Your den is up a ladder. Kim uses a wheelchair and would like to play.",
+      "a": "Build a den on the ground",
+      "no": {
+       "Kim may guard the ladder from below": "leaves-them-out",
+       "Carry her up": "decides-for-them"
+      }
+     },
+     {
+      "id": "braids",
+      "show": "You think that Zoe’s braids are beautiful.",
+      "a": "Tell her, and keep your hands off",
+      "no": {
+       "Feel them for a moment while she is reading": "decides-for-them",
+       "Say: why is it not like mine?": "must-be-like-me"
+      }
+     },
+     {
+      "id": "deaf",
+      "show": "Leo is deaf. A woman stands beside him and puts his signs into words. You have a question for Leo.",
+      "a": "Look at Leo and ask him",
+      "no": {
+       "Ask the woman what Leo would like": "decides-for-them",
+       "Go and ask somebody else": "leaves-them-out"
+      }
+     },
+     {
+      "id": "pray",
+      "show": "You eat at Ana’s home. Her family says a prayer first. Yours does not.",
+      "a": "Sit quietly until they begin to eat",
+      "no": {
+       "Start eating, as you do at home": "must-be-like-me",
+       "Tell them to skip it": "must-be-like-me"
+      }
+     },
+     {
+      "id": "read",
+      "show": "Ben likes to read aloud, and he reads slowly.",
+      "a": "Give him the time he needs",
+      "no": {
+       "Say every hard word before he gets to it": "decides-for-them",
+       "Skip him": "leaves-them-out"
+      }
+     },
+     {
+      "id": "brazil",
+      "show": "Luis from Brazil loves soccer. Now Rosa from Brazil joins the class.",
+      "a": "Ask Rosa what she likes to do",
+      "no": {
+       "Put her on the soccer team at once": "one-is-like-all",
+       "Tell all: she is a soccer star": "one-is-like-all"
+      }
+     },
+     {
+      "id": "pinch",
+      "show": "Sam pinches every new child hard. He says: that is how we do it here, respect it.",
+      "a": "It hurts, so it has to stop",
+      "no": {
+       "One must respect each custom": "respects-harm",
+       "The new ones will get used to it": "respects-harm"
+      }
+     },
+     {
+      "id": "meat",
+      "show": "Mia thinks that nobody should eat meat. Tom has chicken in his lunch box.",
+      "a": "Both keep their view and eat together",
+      "no": {
+       "Tom has to eat somewhere else from now on": "leaves-them-out",
+       "Mia has to try his chicken": "must-be-like-me"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "change-the-game",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Eva, who uses a wheelchair",
+      "who2": "Eva",
+      "game": "tag on the grass",
+      "ideas": "play on smooth ground; tag with a soft foam noodle, on wheels or arms only; everybody has to stay on the lines"
+     },
+     {
+      "who": "Raj, who is blind",
+      "who2": "Raj",
+      "game": "memory with picture cards",
+      "ideas": "cards one can feel: cloth, foil, sandpaper, string glued on; everybody plays by touch"
+     },
+     {
+      "who": "Leo, who is deaf",
+      "who2": "Leo",
+      "game": "musical chairs",
+      "ideas": "a lamp or a waving flag shows when to sit; everybody watches the flag"
+     },
+     {
+      "who": "Lin, who has just begun to learn English",
+      "who2": "Lin",
+      "game": "guess the word",
+      "ideas": "draw it or act it out; teams of two; words in both languages"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; the things for one game, if you want to try it",
+   "setup": "a made-up child would like to play: {who} | the game: {game}",
+   "ask": "ask: what in this game shuts {who2} out: the person, or the rule? | child changes one rule or one thing, not the person | the test: can {who2} win, choose and be needed, and not only watch or keep score? | some ideas: {ideas} | try your new game if you like | ask: is it still fun for the others? | ask: whom should one ask before all this? answer: the child it is for",
+   "watch": [
+    {
+     "see": "changes the rule for everybody",
+     "means": "may see that the game can fit people",
+     "next": "ask: which game that you like shuts somebody out?"
+    },
+    {
+     "see": "gives the person an extra job, such as keeping score",
+     "means": "means well, but it is still outside",
+     "next": "ask: would you like to do that all afternoon?"
+    },
+    {
+     "see": "says: we let {who2} win",
+     "means": "wants to be kind",
+     "next": "ask: would you like to win like that?"
+    },
+    {
+     "see": "says that this child cannot play at all",
+     "means": "has perhaps not seen it done",
+     "next": "say: people with every kind of body play games; ask: what could we change?"
+    }
+   ],
+   "safety": "no pretending to be blind, deaf or in a wheelchair: it shows only what is hard on the first day | no real child is used as the example | moving games: clear floor, away from stairs and streets"
+  },
+  {
+   "id": "one-need-many-ways",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "say hello to somebody you like",
+      "ways": "wave, bow, shake hands, a kiss on the cheek, hands together and a nod, a word"
+     },
+     {
+      "need": "get soup or rice into your mouth",
+      "ways": "a spoon, chopsticks, a piece of flat bread, the right hand, drinking from the bowl"
+     },
+     {
+      "need": "tell somebody something without your voice",
+      "ways": "signs of a sign language, writing, pointing at pictures, a tablet that speaks, a look"
+     },
+     {
+      "need": "keep your head warm, covered or neat",
+      "ways": "a cap, a headscarf, a turban, braids, a hood; some for the weather, some for belief, some because one likes it"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the need: {need}",
+   "ask": "write it in the middle of the page | around it, find at least four ways in which people do it, here or elsewhere | some ways: {ways} | ask: which one is yours? would it look strange to somebody? to whom? | ask: is there one that is better for everybody? (mostly not: each fits a place or a habit) | choose one you do not know and find out more together",
+   "watch": [
+    {
+     "see": "finds the same need in all of them",
+     "means": "may see what people share",
+     "next": "ask: which need do all people have that you have never seen written down?"
+    },
+    {
+     "see": "says that one way is yucky or wrong",
+     "means": "it is new to them",
+     "next": "say: new; not wrong; what might they say about ours?"
+    },
+    {
+     "see": "says: they all do that there",
+     "means": "has one picture of a whole country",
+     "next": "say: some people there do; and some people here do, too"
+    },
+    {
+     "see": "your child does it another way than the others at school",
+     "means": "may know how it feels to be looked at",
+     "next": "say: that is one of the ways; tell more only if you like"
+    }
+   ],
+   "safety": "nobody dresses up as another people | food: check allergies"
+  },
+  {
+   "id": "is-that-respect",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "I do not see any differences. To me all people are the same.",
+      "view": "it means well: all are worth the same; but if I do not see that Kim needs a ramp, she stays outside"
+     },
+     {
+      "claim": "Respect means that I have to like everything about you.",
+      "view": "no; I can think otherwise and still be fair and polite"
+     },
+     {
+      "claim": "I am only being honest: your lunch stinks.",
+      "view": "one may keep a thought to oneself when nobody asked and it only hurts"
+     },
+     {
+      "claim": "One must never ask anyone about it.",
+      "view": "a kind question is fine, to the person, once, at a quiet moment; not to a stranger’s body, and a no is an answer"
+     },
+     {
+      "claim": "It is our custom, so nobody may say anything against it.",
+      "view": "most customs are nobody else’s business; one that hurts or scares somebody is"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody tells you: {claim}",
+   "ask": "ask: is there something right in it? what is missing? | one view: {view} | child answers the person in one or two sentences | ask: do you know a case where it is hard?",
+   "watch": [
+    {
+     "see": "finds both sides",
+     "means": "can think beyond a slogan",
+     "next": "ask: what would you put on the wall instead?"
+    },
+    {
+     "see": "only agrees or only disagrees",
+     "means": "the sentence sounds sure of itself",
+     "next": "tell a small case in which it goes wrong"
+    },
+    {
+     "see": "says that others treat them worse because of who they are",
+     "means": "needs you now",
+     "next": "stop; listen; say: that is wrong, and it is not your fault; I will talk to the school | if the first one there does not help, the next one"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "talk only"
+  }
+ ],
+ "left_out": {
+  "families of many kinds": "family-structures and understanding-different-families",
+  "what is fair when needs differ": "understanding-fairness",
+  "tell us how you are different": "nobody has to put themselves on show"
+ },
+ "sources": [
+  "https://www.seattlechildrens.org/health-safety/parenting/respecting-differences-disabilities/",
+  "https://www.care.com/c/discuss-disabilities-with-kids (summary only: take your cue from the person)",
+  "plain reasoning for the scenes"
+ ],
+ "lines": {
+  "see": "does this say how it is, or does it look down on somebody?",
+  "see.say": "it tells a fact and does not say that it is bad; plain words about a difference are allowed",
+  "see.low": "it says that the person, or the way they do it, is not as good",
+  "see.pity": "it sounds kind, yet it says that a deaf life is a sad one; ask Leo what he enjoys",
+  "see.for": "it sounds like praise, but it says that girls are not good at math",
+  "see.nicer": "it is her head and her choice; nobody asked",
+  "see.normal": "people eat with forks, chopsticks, bread or hands; each is normal somewhere",
+  "see.proper": "Raj does talk properly; some words take him longer",
+  "see.slow": "reading or running slowly does not say what somebody can add to a team",
+  "see.real": "every boy is a real boy, dancing or not",
+  "see.but": "the word but says that dark skin is a fault; it is not",
+  "see.all": "no country or street has only one kind of people",
+  "fit.name": "What do you do?",
+  "fit.name.why": "his name belongs to him; trying shows respect, also when it takes three tries",
+  "fit.rolls": "What is fair?",
+  "fit.rolls.why": "one small change, and he can eat with all the others",
+  "fit.den": "What is fair?",
+  "fit.den.why": "the ladder keeps her out, and a den can stand on the ground; nobody lifts her or her chair without being asked",
+  "fit.braids": "What do you do?",
+  "fit.braids.why": "hair is part of her body; nobody touches it without being asked to",
+  "fit.deaf": "What do you do?",
+  "fit.deaf.why": "he is the one you talk with; she passes on what both of you say",
+  "fit.pray": "What do you do?",
+  "fit.pray.why": "you need not pray with them; a minute of quiet gives them room for what matters to them",
+  "fit.read": "What is fair?",
+  "fit.read.why": "slow is a speed; he can ask when he wants help",
+  "fit.brazil": "What do you do?",
+  "fit.brazil.why": "Luis can tell you about Luis; only Rosa can tell you about Rosa",
+  "fit.pinch": "What is right?",
+  "fit.pinch.why": "respect is for people; a custom that hurts somebody does not get it, and a grown-up should know about it",
+  "fit.meat": "What is fair?",
+  "fit.meat.why": "they see it differently, and nobody makes the other one do anything"
+ }
+}

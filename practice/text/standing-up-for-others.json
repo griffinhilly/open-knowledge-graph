@@ -1,0 +1,172 @@
+{
+ "title": "Standing up for others",
+ "intro": "Your child is learning to do something so that a person who is treated unfairly is not alone with it. There are many safe ways, your child's own safety comes first, and stopping it is a job for grown-ups.",
+ "errors": {
+  "wrong-group": {
+   "means": "The two groups may not be clear to your child yet, or it may be a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "steps-into-danger": {
+   "means": "Your child may think that courage means to go in.",
+   "next": "Ask, \"Who can do that without getting hurt?\" Then say, \"Go and get that person.\""
+  },
+  "gives-its-power-away": {
+   "means": "Your child may think that only grown-ups count, and that a safe small thing is not for children.",
+   "next": "Ask, \"What does it change for the one who is alone?\""
+  },
+  "looks-away": {
+   "means": "Your child may be afraid, or think that somebody else will do it.",
+   "next": "Ask, \"How would the person know that anybody saw it?\""
+  },
+  "pays-back": {
+   "means": "Your child wants it to be fair, and picks being mean back.",
+   "next": "Say, \"Then two people are hurt. What helps the first one?\""
+  },
+  "takes-over": {
+   "means": "Your child may want to help fast, and decide for the person who was hurt.",
+   "next": "Ask, \"What would that person like?\""
+  }
+ },
+ "tasks": {
+  "yours-or-a-grown-ups": {
+   "title": "Yours, or a grown-up's?",
+   "about": "This checks whether your child can tell what a child can safely do from what grown-ups must do."
+  },
+  "what-could-one-do-here": {
+   "title": "What could one do here?",
+   "about": "This checks whether your child can choose a safe and fair move when somebody is treated badly."
+  },
+  "what-would-you-like-me-to-do": {
+   "title": "What would you like?",
+   "materials": "Nothing is needed.",
+   "setup": "These are made-up children. You play the time after it, never the hurting. Tell this story: {story} Say, \"You come to {who}, and I am {who}.\"",
+   "say": "Your child finds a first sentence and one question. Answer, \"{wish}\" Your child finds out what to do with that. Ask, \"What did you want to do before you asked?\" Then take the other case: {who} is in danger or is being hurt. Say, \"Then you tell a grown-up at once, also if {who} says to tell nobody. Say to {who}: I am going to get help.\"",
+   "watch": [
+    {
+     "see": "Asks and goes by the answer.",
+     "means": "Your child lets the person decide.",
+     "next": "Ask, \"What if {who} says, leave me alone?\""
+    },
+    {
+     "see": "Has a big plan at once.",
+     "means": "Your child wants to help.",
+     "next": "Say, as {who}, \"Please, not so loud.\" Then ask, \"What could be smaller?\""
+    },
+    {
+     "see": "Does not know what to say.",
+     "means": "Neither do many grown-ups.",
+     "next": "Try, \"That was not all right. Shall I stay or go?\""
+    },
+    {
+     "see": "Says that nobody asked them, back then.",
+     "means": "Your child is telling you something.",
+     "next": "Listen and say, \"I am sorry that nobody came.\" Ask whether it still goes on. If so, talk to the school."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "You play the time after it, never the hurting. These are made-up children.",
+   "values": {
+    "do not talk about it; just walk to the bus with me": "Do not talk about it. Just walk to the bus with me.",
+    "can you be on a team with me tomorrow? and I do not want to tell the teacher alone": "Can you be on a team with me tomorrow? And I do not want to tell the teacher alone.",
+    "say to me that it was mean; I thought nobody had noticed": "Say to me that it was mean. I thought nobody had noticed."
+   }
+  },
+  "a-rule-that-shuts-somebody-out": {
+   "title": "A rule that shuts someone out",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Standing up for somebody can also be done with a pencil.\" Tell the case: {case}.",
+   "say": "Ask, \"Who is shut out? Did somebody want that, or did nobody think of it?\" Ask the people it is about first. Here one of them says, \"{voice}.\" Your child writes four sentences: what is so, whom it shuts out, what could be done, and thank you, please answer. Ask, \"Who can change it?\" One idea: {idea}. Ask, \"What do we do if no answer comes?\" (write again, find more people, ask somebody else). If there is a real case near you, write a real letter together.",
+   "watch": [
+    {
+     "see": "Asks for something one can do.",
+     "means": "Your child may see how things are changed.",
+     "next": "Ask, \"Who else would sign it?\""
+    },
+    {
+     "see": "Scolds the whole page long.",
+     "means": "Your child is angry about it.",
+     "next": "Ask, \"Which sentence would make you want to help?\""
+    },
+    {
+     "see": "Says that children cannot change that.",
+     "means": "Your child may often have heard it.",
+     "next": "Say, \"Children have written such letters. One does not always win, but nobody can answer a letter that was not written.\""
+    }
+   ],
+   "safety": "For a real letter, you read it with your child and send it. Put no home address, no photo of your child and no names of other children in it.",
+   "values": {
+    "I use a walker, and I would like to sit with my friends": "I use a walker, and I would like to sit with my friends",
+    "my parents read Arabic; they did not know that there was a trip": "My parents read Arabic. They did not know that there was a trip",
+    "I love stories, but I read slowly": "I love stories, but I read slowly"
+   }
+  },
+  "when-a-grown-up-does-it": {
+   "title": "When a grown-up does it",
+   "materials": "Nothing is needed.",
+   "setup": "Talk. This is no quiz. Tell this story: {story}",
+   "say": "Say, \"Grown-ups can do wrong, too: a teacher, a coach, somebody in the family.\" Ask, \"What could {who} do?\" Answer: not argue and not step in, but get away and tell another grown-up. Say, \"{who} said: {said}.\" Then tell what came of it: {end}. Ask, \"What if that grown-up says you must be mistaken?\" Answer: tell the next one. Ask, \"Which two grown-ups could {who} tell, in two different places?\" Say, \"You can always tell me, about anybody, and I will listen.\"",
+   "watch": [
+    {
+     "see": "Says to tell another grown-up, and another.",
+     "means": "Your child may know what to do.",
+     "next": "Ask, \"What would the first sentence be?\""
+    },
+    {
+     "see": "Says one may not speak badly of grown-ups.",
+     "means": "Your child has perhaps been told so.",
+     "next": "Say, \"Telling that somebody hurts a child is not speaking badly. It is getting help.\""
+    },
+    {
+     "see": "Asks whether you would believe them.",
+     "means": "Your child may be testing whether it is safe to tell.",
+     "next": "Say, \"Yes. You can tell me now or later, and I will help.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "These are made-up children. Never ask, \"Has that happened to you?\" If your child tells you of such a thing, do not question or test it: listen, believe and act.",
+   "values": {
+    "the helper on bus 4 pulled Ali’s ear this morning, by the front door": "The helper on bus 4 pulled Ali’s ear this morning, by the front door",
+    "Sam told me that he is locked out at night; I am worried; please help him": "Sam told me that he is locked out at night. I am worried. Please help him",
+    "the trainer says mean things about Lea’s body, each Tuesday, before all of us": "The trainer says mean things about Lea’s body, each Tuesday, before all of us",
+    "Ben’s mother said: good that you told me; she called people whose job it is to keep children safe": "Ben’s mother said it was good that Ben told her, and she called people whose job it is to keep children safe",
+    "the first grown-up said: he does not mean it; Ana told her aunt, and her aunt went to the club": "the first grown-up said he did not mean it, so Ana told her aunt, and her aunt went to the club"
+   }
+  }
+ },
+ "lines": {
+  "job": "Somebody is treated badly. Who does this? Tap one. Then tap the check mark.",
+  "job.you": "It is safe, and it shows the person that somebody is on their side.",
+  "job.big": "It can get somebody hurt, or it needs somebody with the right to decide.",
+  "job.fetch": "Getting help is one of the strongest things a child can do.",
+  "job.second": "Telling again is right. Go on until somebody helps.",
+  "job.hitting": "It is not safe for a child. Get away and tell another grown-up at once. Call 911 if there is danger now.",
+  "move.blame": "What helps Raj? Tap one. Then tap the check mark.",
+  "move.blame.why": "You know something that the others do not. It is safe to say it, and it clears him.",
+  "move.joke": "What helps Ben? Tap one. Then tap the check mark.",
+  "move.joke.why": "Nobody looks at him any more, and the joke has lost its audience.",
+  "move.gossip": "What is fair to Mia? Tap one. Then tap the check mark.",
+  "move.gossip.why": "A story about somebody who is not there can be stopped with one sentence.",
+  "move.ask": "What could you do first? Tap one. Then tap the check mark.",
+  "move.ask.why": "She decides what helps, since many people do not like a big scene. Then a grown-up should hear of it.",
+  "move.fight": "What do you do? Tap one. Then tap the check mark.",
+  "move.fight.why": "Nobody steps into a fight. The fastest help is a grown-up. Call 911 if there is danger and nobody comes.",
+  "move.coach": "What can you do? Tap one. Then tap the check mark.",
+  "move.coach.why": "A grown-up may not do that. Children do not have to argue with one, since another grown-up does it. Tell Omar that it was wrong.",
+  "move.dislike": "What do you do? Tap one. Then tap the check mark.",
+  "move.dislike.why": "One need not like somebody to treat them fairly. Hiding glasses is something a grown-up has to know.",
+  "move.afraid": "What can you do and stay safe? Tap one. Then tap the check mark.",
+  "move.afraid.why": "Being afraid makes sense. Telling needs no fight, and you can sit beside Zoe when you feel safe.",
+  "move.goes-on": "What is true? Tap one. Then tap the check mark.",
+  "move.goes-on.why": "You did the right thing. Stopping it is the grown-ups’ job, and a second or third one may act.",
+  "move.language": "What helps Lin? Tap one. Then tap the check mark.",
+  "move.language.why": "Now she knows, and she knows who is on her side. If they go on with it, tell a teacher."
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "topic": "citizenship-and-being-a-good-neighbor",
+ "understand": {
+  "two": "citizen has two meanings: somebody who belongs to a country by law, with rights such as voting in national elections when grown up; and, in everyday talk, somebody who does their part for the place where they live",
+  "all": "everybody who lives in a place can do their part and be a good neighbor, whatever the law calls them; nobody has to tell about papers",
+  "shared": "shared things belong to all, so they need everybody’s care: a bench, a stairway, the quiet at night",
+  "small": "small things count: they are felt every day",
+  "ask": "help is good when the other one wants it: ask first; whatever has to do with neighbors, you do together with your grown-up",
+  "away": "things that can hurt are no job for you: broken glass, needles, trash by the road; stay away and tell a grown-up"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells what one can do alone, what needs a question first and what one leaves to grown-ups"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "says whom a deed helps, and what the two meanings of citizen are"
+  },
+  "shared": {
+   "claim": "transfer",
+   "does": "plans how a shared thing stays good for all"
+  },
+  "notice": {
+   "claim": "produce",
+   "does": "notices what is good and what is missing in a place"
+  },
+  "thanks": {
+   "claim": "produce",
+   "does": "finds out who does the unseen work and says thanks"
+  }
+ },
+ "errors": {
+  "helps-without-asking": {
+   "looks": "would start to help without asking",
+   "suggests": "helping seems good in any case",
+   "next": "ask: does this person want it? who has to know where you are?"
+  },
+  "takes-on-danger": {
+   "looks": "would do something that is dangerous",
+   "suggests": "wants to be helpful or brave",
+   "next": "say: here your job is to stay away and tell"
+  },
+  "does-not-dare": {
+   "looks": "leaves something that one can well do",
+   "suggests": "may think that only grown-ups count",
+   "next": "ask: what could go wrong here? nothing? then you can"
+  },
+  "only-with-papers": {
+   "looks": "thinks that only citizens by law can do their part",
+   "suggests": "the word has two meanings",
+   "next": "ask: does the clean bench care who wiped it?"
+  },
+  "mixes-the-two-meanings": {
+   "looks": "mixes belonging by law with doing one’s part",
+   "suggests": "it is the same word",
+   "next": "ask: is this about the law, or about what somebody does?"
+  },
+  "someone-else-will": {
+   "looks": "leaves it to somebody else",
+   "suggests": "many people share it",
+   "next": "ask: and if all think so?"
+  },
+  "only-if-seen": {
+   "looks": "counts only what is seen, big or praised",
+   "suggests": "big things are in the news",
+   "next": "ask: whose day gets better by it?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-ask-or-tell",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "do",
+    "groups": {
+     "d": "I can just do it",
+     "a": "I ask my grown-up first",
+     "t": "I stay away and tell a grown-up"
+    },
+    "items": [
+     {
+      "t": "the door that you are closing late at night",
+      "g": "d",
+      "e": {
+       "a": "does-not-dare",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "your own wrapper, and a trash can beside you",
+      "g": "d",
+      "e": {
+       "a": "does-not-dare",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "wait for your turn at the slide",
+      "g": "d",
+      "e": {
+       "a": "does-not-dare",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "your muddy shoes, before the shared stairs",
+      "g": "d",
+      "e": {
+       "a": "does-not-dare",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "put the library book back on the cart",
+      "g": "d",
+      "e": {
+       "a": "does-not-dare",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "your own music, louder than it need be",
+      "g": "d",
+      "e": {
+       "a": "does-not-dare",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "say thank you to your teacher",
+      "g": "d",
+      "e": {
+       "a": "does-not-dare",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "a neighbor’s letter that came to your mailbox",
+      "g": "a",
+      "e": {
+       "d": "helps-without-asking",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "the cat next door, while its people are away",
+      "g": "a",
+      "e": {
+       "d": "helps-without-asking",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "carry a bag for the man from upstairs",
+      "g": "a",
+      "e": {
+       "d": "helps-without-asking",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "beans to plant in the shared garden",
+      "g": "a",
+      "e": {
+       "d": "helps-without-asking",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "a get-well card for a neighbor",
+      "g": "a",
+      "e": {
+       "d": "helps-without-asking",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "lend your bike to somebody down the street",
+      "g": "a",
+      "e": {
+       "d": "helps-without-asking",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "help set up chairs for the block party",
+      "g": "a",
+      "e": {
+       "d": "helps-without-asking",
+       "t": "does-not-dare"
+      }
+     },
+     {
+      "t": "broken glass beside the bench",
+      "g": "t",
+      "e": {
+       "d": "takes-on-danger",
+       "a": "takes-on-danger"
+      }
+     },
+     {
+      "t": "a needle in the grass",
+      "g": "t",
+      "e": {
+       "d": "takes-on-danger",
+       "a": "takes-on-danger"
+      }
+     },
+     {
+      "t": "a wire hanging down after a storm",
+      "g": "t",
+      "e": {
+       "d": "takes-on-danger",
+       "a": "takes-on-danger"
+      }
+     },
+     {
+      "t": "a strange bottle with something in it",
+      "g": "t",
+      "e": {
+       "d": "takes-on-danger",
+       "a": "takes-on-danger"
+      }
+     },
+     {
+      "t": "trash along the busy road",
+      "g": "t",
+      "e": {
+       "d": "takes-on-danger",
+       "a": "takes-on-danger"
+      }
+     },
+     {
+      "t": "a dog running about with no owner",
+      "g": "t",
+      "e": {
+       "d": "takes-on-danger",
+       "a": "takes-on-danger"
+      }
+     },
+     {
+      "t": "smoke coming out of a trash can",
+      "g": "t",
+      "e": {
+       "d": "takes-on-danger",
+       "a": "takes-on-danger"
+      },
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-day-gets-better",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "whose",
+    "items": [
+     {
+      "id": "paper",
+      "show": "Mia lives in our town. By law she is a citizen of another country. She waters the trees on our street.",
+      "a": "She does her part here.",
+      "no": {
+       "She may not do that.": "only-with-papers",
+       "It does not count.": "only-with-papers"
+      }
+     },
+     {
+      "id": "vote",
+      "show": "In the United States, somebody must be grown up and a citizen to vote for president.",
+      "a": "the one in the law",
+      "no": {
+       "the one about helping and being kind to others": "mixes-the-two-meanings",
+       "both at once": "mixes-the-two-meanings"
+      }
+     },
+     {
+      "id": "good",
+      "show": "“Ben is a good citizen,” says the teacher. “He always leaves the reading corner tidy.”",
+      "a": "somebody who does their part",
+      "no": {
+       "somebody who may vote": "mixes-the-two-meanings",
+       "somebody with a passport": "mixes-the-two-meanings"
+      }
+     },
+     {
+      "id": "tap",
+      "show": "The faucet in the park has been dripping for weeks. Everybody sees it. “Somebody will have told them,” says each one.",
+      "a": "Nobody has told them.",
+      "no": {
+       "The city has known about it for weeks.": "someone-else-will",
+       "It will stop by itself.": "someone-else-will"
+      }
+     },
+     {
+      "id": "mow",
+      "show": "Mr. Lee likes to do his garden himself, slowly. Leo wants to surprise him and pull all the weeds.",
+      "a": "go with his dad and ask Mr. Lee",
+      "no": {
+       "start early, while Mr. Lee is still asleep": "helps-without-asking",
+       "tell all his friends": "helps-without-asking"
+      }
+     },
+     {
+      "id": "bench",
+      "show": "All may use the bench in the yard. Nobody owns it alone.",
+      "a": "all who use it",
+      "no": {
+       "nobody, for it is not theirs": "someone-else-will",
+       "whoever sat on it last, all alone": "someone-else-will"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "Ida’s ball thumps on the wall. Behind it a nurse sleeps by day, because she works at night.",
+      "a": "play at the other end of the yard",
+      "no": {
+       "go on, for nobody sleeps by day": "not-in-the-story",
+       "never play again": "does-not-dare"
+      }
+     },
+     {
+      "id": "small",
+      "show": "Tom holds the heavy door for a woman with a stroller. No one claps.",
+      "a": "Yes, her day got easier.",
+      "no": {
+       "No, only big things do.": "only-if-seen",
+       "Yes, if someone claps.": "only-if-seen"
+      }
+     },
+     {
+      "id": "new",
+      "show": "A family has moved in upstairs. Finn would like to say welcome.",
+      "a": "go up together with his mother",
+      "no": {
+       "go up alone to look": "helps-without-asking",
+       "wait till they seem nice": "does-not-dare"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "In the park Zoe sees a broken bottle. Small children play close by.",
+      "a": "fetch a grown-up",
+      "no": {
+       "pick up the pieces, very carefully": "takes-on-danger",
+       "push them under the bush with her shoe": "takes-on-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-plan-for-something-shared",
+   "can": "shared",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the hooks and shoes by the door at home",
+      "users": "one comes home with wet things, one is always in a hurry, one cannot reach the top"
+     },
+     {
+      "thing": "the table where all eat, draw and work",
+      "users": "one needs quiet, one needs space, one sets the plates"
+     },
+     {
+      "thing": "a made-up yard with one bench, one tree and one patch of grass",
+      "users": "an old man who wants to rest, two who play ball, somebody with a baby who sleeps"
+     },
+     {
+      "thing": "a made-up reading corner with ten books and two pillows",
+      "users": "one reads for hours, one only wants the pictures, one never puts anything back"
+     }
+    ]
+   },
+   "materials": "paper and pencil | four toy figures or buttons",
+   "setup": "something shared: {thing} | who uses it: {users}",
+   "ask": "place a figure for each user | your child lets each one say what they need and what bothers them | then makes a plan: what goes where, what does each one do, two rules at most | test it: play one day with the figures: does it work for all? | change one thing | ask: what happens if one does not keep to it? what if everyone thinks: somebody else will do it?",
+   "watch": [
+    {
+     "see": "thinks of the one who says little",
+     "means": "sees all who share it",
+     "next": "ask: how did you notice?"
+    },
+    {
+     "see": "one figure gives all the orders",
+     "means": "that is quick",
+     "next": "ask: what would the others say after a week?"
+    },
+    {
+     "see": "writes nine rules",
+     "means": "wants it to be really good",
+     "next": "ask: which two would do nearly everything?"
+    }
+   ],
+   "safety": "small buttons out of reach of a child under 3 or one who mouths things"
+  },
+  {
+   "id": "two-pairs-of-eyes-on-a-place",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "the street, seen from the window",
+      "the stairway or the hall of your building, or the way up to your door",
+      "the library or another place indoors that you go to together"
+     ],
+     "for": [
+      "somebody in a wheelchair",
+      "somebody who is new here and cannot read the signs",
+      "a toddler",
+      "somebody who is tired and carries a lot"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "you go or look together: {place} | imagine being {for}",
+   "ask": "each looks for three things: something that is good here; something that is in the way; somebody who does work here that one hardly notices | only look and draw; touch and pick up nothing | at home compare: what did only one of you see? | choose one thing that you can do yourselves, such as moving your own bikes out of the way | and one that a grown-up can report: whom would you tell? write or draw the message together, and you send it",
+   "watch": [
+    {
+     "see": "sees something with the eyes of the other one",
+     "means": "thinks of others who use the place",
+     "next": "ask: who could change that?"
+    },
+    {
+     "see": "sees only what is bad",
+     "means": "faults are easier to spot",
+     "next": "ask: what would you miss if it were gone?"
+    },
+    {
+     "see": "wants to repair or clean it on the spot",
+     "means": "wants to help",
+     "next": "say: today we only look; what is ours to do?"
+    }
+   ],
+   "safety": "window closed or guarded | on the way your child stays beside you, away from cars, and touches no trash"
+  },
+  {
+   "id": "thanks-for-unseen-work",
+   "can": "thanks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "work": "the stairway or the hallway is clean each week",
+      "q": "when do they do it? what makes it harder?"
+     },
+     {
+      "work": "the trash is gone in the morning",
+      "q": "what time do they start? what should not be in the bags?"
+     },
+     {
+      "work": "the library books are back in order",
+      "q": "how do they know where each one goes?"
+     },
+     {
+      "work": "at home the towels are always clean",
+      "q": "how many steps does it take, from the hook back to the hook?"
+     }
+    ]
+   },
+   "materials": "paper and pencils",
+   "setup": "something that just seems to happen: {work}",
+   "ask": "ask: who does it? what would it look like after a month if nobody did it? draw that | what one would like to know: {q} | your child makes a thank-you card: what you do; what is better because of it | then: what could we do to make this work a bit easier? do it for a week | you hand over the card, or you do it together, if it is somebody you know",
+   "watch": [
+    {
+     "see": "writes what is better because of it",
+     "means": "sees what the work is good for",
+     "next": "say: they will know that you really looked"
+    },
+    {
+     "see": "writes just: thank you",
+     "means": "a start",
+     "next": "ask: for what? how would they know that you mean them?"
+    },
+    {
+     "see": "had thought that it happened by itself",
+     "means": "most of us do",
+     "next": "look for one more such thing"
+    }
+   ],
+   "safety": "no visit and no letter to strangers without you"
+  }
+ ],
+ "left_out": {
+  "picking up litter outside": "needles, broken glass, traffic: replaced by looking and by a plan",
+  "who in the family is a citizen, where somebody comes from": "private",
+  "how one becomes a citizen, voting rights in other countries": "too much here",
+  "interview with a stranger": "no contact with strangers"
+ },
+ "sources": [
+  "https://www.uscis.gov/citizenship/learn-about-citizenship/should-i-consider-us-citizenship (opened: only citizens vote in federal elections, serve on federal juries and hold most federal offices)",
+  "review/2026-12-24-danger/danger-4.json",
+  "practice/SAFETY-FACTS.md, row on old batteries, broken glass, trash"
+ ],
+ "lines": {
+  "do": "what is right here for you?",
+  "do.d": "it is your own doing and hurts nobody",
+  "do.a": "it has to do with a neighbor or with a place away from home: your grown-up knows of it and comes along",
+  "do.t": "it can hurt you, or somebody needs a grown-up fast",
+  "do.r21": "get well away and tell a grown-up at once; they call 911",
+  "whose.paper": "which is true?",
+  "whose.paper.why": "everybody who lives somewhere can care for the place",
+  "whose.vote": "which meaning of citizen is this?",
+  "whose.vote.why": "here the word says who belongs to a country by law",
+  "whose.good": "which meaning is this?",
+  "whose.good.why": "the teacher speaks about what Ben does",
+  "whose.tap": "what is likely?",
+  "whose.tap.why": "if all wait for somebody, nobody calls; you tell your grown-up, and your grown-up calls the city",
+  "whose.mow": "what should Leo do first?",
+  "whose.mow.why": "perhaps Mr. Lee wants no help, or he loves some of these weeds",
+  "whose.bench": "who should take care of it?",
+  "whose.bench.why": "shared things last when everybody does a little",
+  "whose.ball": "what would a good neighbor do?",
+  "whose.ball.why": "both get what they need: Ida plays, and the nurse sleeps",
+  "whose.small": "does that count?",
+  "whose.small.why": "it is measured by the one who was helped",
+  "whose.new": "what is a good way?",
+  "whose.new.why": "a friendly hello, with a grown-up; no visits alone in somebody’s home",
+  "whose.glass": "what is Zoe’s part?",
+  "whose.glass.why": "she stays away from the glass; the grown-up clears it up and keeps the little ones back"
+ }
+}

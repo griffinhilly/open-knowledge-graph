@@ -1,0 +1,140 @@
+{
+ "title": "Asking why",
+ "intro": "Your child is learning that there are three kinds of why: what made it happen, what it is for, and why it is right to do. An answer can be true and still be of the wrong kind.",
+ "errors": {
+  "cause-for-purpose": {
+   "means": "Both answers begin with because, so they can sound alike.",
+   "next": "Ask, \"Did something push it to happen, or does somebody want something with it?\""
+  },
+  "reason-for-cause": {
+   "means": "Both kinds answer why.",
+   "next": "Ask, \"Does it tell what happened, or why one should?\""
+  },
+  "purpose-everywhere": {
+   "means": "Most things around us were made for something.",
+   "next": "Ask, \"Who made it, and did they want something with it?\""
+  },
+  "only-one-answer": {
+   "means": "In a quiz there is one right answer, and your child may expect that here.",
+   "next": "Ask, \"Do the two answer the same question?\""
+  },
+  "true-but-beside-it": {
+   "means": "The sentence is true, so it may seem fine.",
+   "next": "Read question and answer together, one after the other."
+  },
+  "no-answer-no-use": {
+   "means": "In school most questions have one answer.",
+   "next": "Ask, \"Which of these ideas is better, and why?\""
+  }
+ },
+ "tasks": {
+  "which-kind-of-why": {
+   "title": "Which kind of why?",
+   "about": "This checks whether your child can tell which kind of why an answer belongs to."
+  },
+  "does-the-answer-fit": {
+   "title": "Does the answer fit?",
+   "about": "This checks whether your child can see when an answer is of the wrong kind."
+  },
+  "one-thing-three-whys": {
+   "title": "One thing, three whys",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this in the middle of a sheet: {thing}. Draw three arms: what made it so, what is it for, and why should we.",
+   "say": "Ask, \"Can you find one why for each arm?\" If your child is stuck, offer these: \"{c}\" \"{p}\" \"{r}\" Then you both answer one of each. Ask, \"Which one could we look up or test? For which one do people give reasons and may still differ?\" Your child marks the one they like best and follows it one more step.",
+   "watch": [
+    {
+     "see": "Asks three questions that need three kinds of answer.",
+     "means": "Your child has the kinds clear.",
+     "next": "Try something in nature, such as a cloud. Ask, \"Which arm stays empty?\""
+    },
+    {
+     "see": "Asks what it is for on all three arms.",
+     "means": "Made things invite that.",
+     "next": "Ask, \"How did it come to be here?\""
+    },
+    {
+     "see": "Gives an answer that jumps to another arm.",
+     "means": "The kinds slide easily.",
+     "next": "Say, \"Good answer. To which question?\""
+    }
+   ]
+  },
+  "the-answer-in-the-wrong-box": {
+   "title": "Answer in the wrong box",
+   "materials": "You need nothing for this.",
+   "setup": "Read it out. Somebody asks, \"{ask}\" Somebody answers, \"{got}\"",
+   "say": "Ask, \"Is the answer true? Does it fit? What was asked, and what came back?\" Our view: the one who answered was {kind}. Your child gives an answer that fits. One way is \"{better}\" Then turn it around and ask, \"To which question would the first answer have been a good one?\" Make up one of these for each other.",
+   "watch": [
+    {
+     "see": "Finds the question that the odd answer would fit.",
+     "means": "Your child sees that a question calls for a kind of answer.",
+     "next": "Collect odd ones for a day."
+    },
+    {
+     "see": "Says the answer is silly.",
+     "means": "Your child feels that something is off.",
+     "next": "Ask, \"Is it false, or only in the wrong place?\""
+    },
+    {
+     "see": "Says it is a lie, then.",
+     "means": "Your child is mixing up not fitting with not true.",
+     "next": "Say, \"It can be true and not help.\""
+    }
+   ]
+  },
+  "a-why-with-no-last-word": {
+   "title": "No last word",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Nobody can give us the last word on this one: {q}\"",
+   "say": "Each of you writes two ideas. Some that people have had: {ideas}. For each idea ask, \"What speaks for it? What makes it shaky?\" Something to know: {look}. Put the ideas in order. Ask, \"Which one do you find strongest today? What would you need to know to go on?\" Nobody has to end with the same answer.",
+   "watch": [
+    {
+     "see": "Gives an idea and says what makes it shaky.",
+     "means": "Your child can weigh a view without a sure answer.",
+     "next": "Say, \"Keep the sheet, and we look again in a month.\""
+    },
+    {
+     "see": "Says then all ideas are just as good.",
+     "means": "No sure answer can look like no difference.",
+     "next": "Ask, \"Is 'because cheese is yellow' as good as the others?\""
+    },
+    {
+     "see": "Asks what you believe.",
+     "means": "Your child wants to know you.",
+     "next": "Tell it as yours: \"I think so, and others think otherwise.\""
+    },
+    {
+     "see": "Is troubled by the question.",
+     "means": "Big questions can feel huge.",
+     "next": "Stop, and do something with your hands together."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "why": "Read the why and its answer. What does the answer tell? Tap one. Then tap the check mark.",
+  "why.c": "Something happened before, and it brought this about.",
+  "why.p": "Somebody made it or put it there for this use.",
+  "why.r": "It says why one should do it, or why it was good to do.",
+  "fit.rocks": "What is wrong with that? Tap one. Then tap the check mark.",
+  "fit.rocks.why": "Rocks break and wear down into their shapes. Nobody planned them. Ask what made them pointy.",
+  "fit.bird": "Who is right? Tap one. Then tap the check mark.",
+  "fit.bird.why": "One tells what made the hole. The other tells what it is for.",
+  "fit.burn": "What does Sam still not know? Tap one. Then tap the check mark.",
+  "fit.burn.why": "The cook said something true and did not answer the question.",
+  "fit.tent": "What is wrong with the answer? Tap one. Then tap the check mark.",
+  "fit.tent.why": "A should-question asks for a reason to do it. One such reason: Kim has no tent, and it will rain.",
+  "fit.rain": "Which answer fits? Tap one. Then tap the check mark.",
+  "fit.rain.why": "Rain is good for gardens, but it does not fall for them. The question asks what makes it fall.",
+  "fit.past": "Which one asks what made something happen? Tap one. Then tap the check mark.",
+  "fit.past.why": "Something happened, and one looks for what brought it about.",
+  "fit.brake": "Which one asks what something is for? Tap one. Then tap the check mark.",
+  "fit.brake.why": "Brakes were made for a use: to stop.",
+  "fit.join": "Which one asks for a reason to do something? Tap one. Then tap the check mark.",
+  "fit.join.why": "It asks what speaks for doing it.",
+  "fit.all": "Is it worth asking? Tap one. Then tap the check mark.",
+  "fit.all.why": "One can still find out which ideas hold together and which do not.",
+  "fit.window": "Which answer tells why Tom wanted to? Tap one. Then tap the check mark.",
+  "fit.window.why": "Kim tells how it opened. What Tom wanted is another answer, and both can be true."
+ }
+}

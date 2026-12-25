@@ -1,0 +1,512 @@
+{
+ "topic": "national-symbols-and-landmarks",
+ "understand": {
+  "stands": "a symbol is a thing that stands for something one cannot see; a landmark is a place that people remember and visit; some are both",
+  "made": "somebody chose or made each of them at some time, for some reason; many are younger than one thinks",
+  "shift": "the meaning can change: the Liberty Bell got its name from people who fought slavery; the bald eagle became the national bird by law only in December 2024",
+  "views": "one place can mean pride to some and loss to others: Mount Rushmore was carved into the Black Hills, which were taken from the Lakota",
+  "own": "one may love a symbol, be sad about it, or both; nobody has to",
+  "world": "other countries have theirs; learn them without ranking"
+ },
+ "can": {
+  "know": {
+   "claim": "recognize",
+   "does": "knows a dozen symbols and landmarks by what is special about them"
+  },
+  "mean": {
+   "claim": "recognize",
+   "does": "asks who made a symbol, when, and what it means to whom"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "designs a symbol and says what it stands for"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "gives two views of one landmark, both fairly"
+  },
+  "coin": {
+   "claim": "transfer",
+   "does": "reads symbols on coins or bills"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "knows part of the story",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  },
+  "always-been-so": {
+   "looks": "thinks the symbol was always there and always meant the same",
+   "suggests": "has known it all its life",
+   "next": "ask: who chose it, and when?"
+  },
+  "only-one-meaning": {
+   "looks": "thinks a symbol means the same to all",
+   "suggests": "has heard one story",
+   "next": "ask: who may feel different when they see it?"
+  },
+  "just-a-thing": {
+   "looks": "sees only stone, cloth or metal",
+   "suggests": "nobody told what it stands for",
+   "next": "ask: why would people travel far to see it?"
+  },
+  "story-is-proof": {
+   "looks": "takes a nice story for a fact",
+   "suggests": "it is told everywhere",
+   "next": "ask: how old is that story?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "sym",
+    "pairs": [
+     {
+      "q": "A copper woman with a torch, a present from France",
+      "a": "the Statue of Liberty",
+      "near": [
+       "the Eiffel Tower",
+       "the Lincoln Memorial"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Cracked and silent today, named by people who fought slavery",
+      "a": "the Liberty Bell",
+      "near": [
+       "the Statue of Liberty",
+       "the Washington Monument"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "A bird on the seal of the United States since 1782",
+      "a": "the bald eagle",
+      "near": [
+       "the maple leaf",
+       "the Liberty Bell"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "A seated president in a stone hall; Martin Luther King Jr. spoke on the steps",
+      "a": "the Lincoln Memorial",
+      "near": [
+       "the Washington Monument",
+       "Mount Rushmore"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "A tall white needle whose stone changes color partway up",
+      "a": "the Washington Monument",
+      "near": [
+       "the Eiffel Tower",
+       "the Lincoln Memorial"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Four presidents’ heads in a mountain that is sacred to the Lakota",
+      "a": "Mount Rushmore",
+      "near": [
+       "Uluru",
+       "the Lincoln Memorial"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "Built of iron in Paris for a fair, and meant to come down",
+      "a": "the Eiffel Tower",
+      "near": [
+       "the Washington Monument",
+       "the Taj Mahal"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "A white tomb in India that an emperor had built for his wife",
+      "a": "the Taj Mahal",
+      "near": [
+       "Great Zimbabwe",
+       "the Lincoln Memorial"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "Built in China piece by piece, over some 2,000 years",
+      "a": "the Great Wall",
+      "near": [
+       "Great Zimbabwe",
+       "Machu Picchu"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "A red shape from a tree on the flag of Canada",
+      "a": "the maple leaf",
+      "near": [
+       "the bald eagle",
+       "Mount Rushmore"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "A huge red rock in Australia that the Anangu look after",
+      "a": "Uluru",
+      "near": [
+       "Mount Rushmore",
+       "Machu Picchu"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "A stone city that gave an African country its name",
+      "a": "Great Zimbabwe",
+      "near": [
+       "the Taj Mahal",
+       "the Great Wall"
+      ],
+      "w": "m12"
+     },
+     {
+      "q": "A town of the Inca high in the mountains of Peru",
+      "a": "Machu Picchu",
+      "near": [
+       "the Great Wall",
+       "Uluru"
+      ],
+      "w": "m13"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-does-it-mean-to-whom",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mean",
+    "items": [
+     {
+      "id": "bell",
+      "show": "In the 1830s people who fought slavery made the old bell in Philadelphia their sign and called it the Liberty Bell.",
+      "a": "Words about liberty for all",
+      "no": {
+       "Words about the president": "just-a-thing",
+       "Nothing, for it had always had this name": "always-been-so"
+      }
+     },
+     {
+      "id": "rush",
+      "show": "Many visitors at Mount Rushmore feel proud. Many Lakota people feel hurt: the hills were promised to them in 1868 and taken in 1877.",
+      "a": "One place can mean two things",
+      "no": {
+       "The visitors are right, for there are more of them": "only-one-meaning",
+       "Nobody may like it": "only-one-meaning"
+      }
+     },
+     {
+      "id": "chain",
+      "show": "At the feet of the Statue of Liberty lies a broken chain. From below one can hardly see it.",
+      "a": "The end of slavery",
+      "no": {
+       "A chain that the builders forgot there": "just-a-thing",
+       "A ship": "story-is-proof"
+      }
+     },
+     {
+      "id": "poem",
+      "show": "The poem about the poor and tired people who come by ship was put inside the statue in 1903. She had stood there since 1886.",
+      "a": "Meaning can be added later",
+      "no": {
+       "The statue was always about newcomers": "always-been-so",
+       "The poem is wrong": "only-one-meaning"
+      }
+     },
+     {
+      "id": "green",
+      "show": "On old pictures the Statue of Liberty is brown, not green.",
+      "a": "Copper changes color in the air",
+      "no": {
+       "Somebody painted her": "story-is-proof",
+       "The pictures are of another statue": "always-been-so"
+      }
+     },
+     {
+      "id": "flag",
+      "show": "The flag had 13 stars once. Today it has 50.",
+      "a": "A star is added",
+      "no": {
+       "Nothing, for the flag has always been the same": "always-been-so",
+       "A stripe goes": "just-a-thing"
+      }
+     },
+     {
+      "id": "eiffel",
+      "show": "When the Eiffel Tower was built, famous artists wrote that it was ugly. Today it stands for Paris.",
+      "a": "How people see it",
+      "no": {
+       "The tower, for it was rebuilt in stone": "always-been-so",
+       "Nothing, for all have always loved it": "only-one-meaning"
+      }
+     },
+     {
+      "id": "southafrica",
+      "show": "In 1994 all people in South Africa could vote for the first time, whatever their skin color. The country got a new flag.",
+      "a": "For a new beginning",
+      "no": {
+       "It was dirty": "just-a-thing",
+       "Flags must be changed now and then": "story-is-proof"
+      }
+     },
+     {
+      "id": "zimb",
+      "show": "For years the white government in Rhodesia would not let books say that Africans had built Great Zimbabwe.",
+      "a": "It did not fit their story",
+      "no": {
+       "They had found out who really built it": "story-is-proof",
+       "It did not matter to anybody": "just-a-thing"
+      }
+     },
+     {
+      "id": "anthem",
+      "show": "At a game some stand and sing the anthem. Mia’s friend stays quiet, for her faith asks it of her.",
+      "a": "Both may do as they do",
+      "no": {
+       "All must sing, or they have to leave": "only-one-meaning",
+       "It is only a song and means nothing": "just-a-thing"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "a-sign-for-an-island",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "isle": "fishers and bakers live there, and half of the people came by ship not long ago",
+      "but": "I see only fish; where are we who bake?"
+     },
+     {
+      "isle": "two villages that long had a quarrel and now have one school",
+      "but": "that is the color of the other village"
+     },
+     {
+      "isle": "people who lived there first, and others who once took the land and now want to do better",
+      "but": "our people had a sign for this island long ago; did you ask us?"
+     }
+    ]
+   },
+   "materials": "paper, crayons",
+   "setup": "an island has become a country: {isle}",
+   "ask": "child asks three islanders first, you answer as each of them: what are you proud of? what do you not want to forget? | child draws a flag or a sign with at most three colors and one shape | tells what each part stands for | then one islander says: {but} | child decides: change it or keep it, and says why | ask: would somebody understand it without words?",
+   "watch": [
+    {
+     "see": "each part stands for something",
+     "means": "has got what a symbol is",
+     "next": "ask: what will people think of it in 100 years?"
+    },
+    {
+     "see": "it is pretty, and that is all",
+     "means": "likes to draw",
+     "next": "ask: what does the blue stand for?"
+    },
+    {
+     "see": "gets cross about the islander",
+     "means": "had worked hard",
+     "next": "say: real flags took long quarrels, too; Canada argued for months"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-people-one-place",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "Mount Rushmore",
+      "a": "four presidents stand there for the country; my grandfather helped to carve it",
+      "b": "I am Lakota; the Black Hills are sacred to us; a treaty promised them to us, and they were taken"
+     },
+     {
+      "place": "Uluru",
+      "a": "I had saved for years to climb it once",
+      "b": "I am Anangu; the rock is sacred to us; we ask guests not to climb"
+     },
+     {
+      "place": "the US Capitol with its bronze statue Freedom",
+      "a": "here our laws are made, and Freedom stands on top",
+      "b": "Philip Reid, who helped to cast that statue, was enslaved while he worked on it"
+     }
+    ]
+   },
+   "materials": "none; a picture from a library book if you like",
+   "setup": "the place: {place}",
+   "ask": "read out both: 1 {a} | 2 {b} | child says each view in its own words, so that the person would say: yes, that is what I mean | ask: what do both know? where do they differ? | child writes a sign for visitors with four sentences, so that both are on it | ask: what could be done so that it gets fairer? what have people really asked for?",
+   "watch": [
+    {
+     "see": "gives both views fairly",
+     "means": "can stand in two places",
+     "next": "ask: which one did you know before?"
+    },
+    {
+     "see": "tells only one",
+     "means": "it is closer to them",
+     "next": "say the other one again in the first person: I…"
+    },
+    {
+     "see": "asks which one is right",
+     "means": "wants it settled",
+     "next": "say: the facts can be checked; how one feels about them can differ"
+    }
+   ],
+   "safety": "you may tell your own view last; your child need not share it"
+  },
+  {
+   "id": "money-in-your-hand",
+   "can": "coin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "which year is on it, and how old were you then?"
+     },
+     {
+      "q": "which animal or plant do you find, and why that one?"
+     },
+     {
+      "q": "which words are not in English? look them up together"
+     }
+    ]
+   },
+   "materials": "a few coins or a bill; a magnifying glass, not in the sun",
+   "setup": "look closely: child describes first and names later | then this question: {q}",
+   "ask": "ask: what is on the front, what on the back? who, what, which words? | which part is a person, which a symbol, which a place? | ask: who may have chosen that? what did they want us to think of? | ask: who or what is not on it? | child draws the back of a new coin and says what it stands for",
+   "watch": [
+    {
+     "see": "sees that somebody chose it",
+     "means": "reads it as a message",
+     "next": "ask: who should be on the next one?"
+    },
+    {
+     "see": "says only: that is a man",
+     "means": "does not know him",
+     "next": "read the words around him together"
+    }
+   ],
+   "safety": "coins are a choking risk for a child under 3 or one who mouths things: count them before and after; wash hands"
+  }
+ ],
+ "left_out": {
+  "my country is the best": "love of a country needs no ranking",
+  "pledges and how to fold a flag": "other lessons; and nobody is made to",
+  "spinning wheel on the flag of India": "wrong on the page: it is a wheel with 24 spokes, the Ashoka Chakra"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+  "https://en.wikipedia.org/wiki/Liberty_Bell",
+  "https://en.wikipedia.org/wiki/Bald_eagle",
+  "https://en.wikipedia.org/wiki/Lincoln_Memorial",
+  "https://en.wikipedia.org/wiki/Washington_Monument",
+  "https://en.wikipedia.org/wiki/Mount_Rushmore",
+  "https://en.wikipedia.org/wiki/United_States_v._Sioux_Nation_of_Indians",
+  "https://en.wikipedia.org/wiki/Eiffel_Tower",
+  "https://en.wikipedia.org/wiki/Taj_Mahal",
+  "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+  "https://en.wikipedia.org/wiki/Flag_of_Canada",
+  "https://en.wikipedia.org/wiki/Uluru",
+  "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+  "https://en.wikipedia.org/wiki/Machu_Picchu",
+  "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+  "https://en.wikipedia.org/wiki/Flag_of_India",
+  "https://en.wikipedia.org/wiki/Flag_of_South_Africa",
+  "https://en.wikipedia.org/wiki/Statue_of_Freedom",
+  "https://www.nps.gov/stli/learn/historyculture/abolition.htm",
+  "https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm",
+  "https://www.pbs.org/newshour/arts/north_america-july-dec11-blackhills_08-23",
+  "https://en.wikipedia.org/wiki/West_Virginia_State_Board_of_Education_v._Barnette",
+  "https://en.wikipedia.org/wiki/Quechuan_languages",
+  "https://www.nps.gov/inde/learn/historyculture/stories-libertybell.htm",
+  "https://www.nps.gov/wamo/faqs.htm",
+  "https://home.nps.gov/articles/000/mount-rushmore-national-memorial-501080.htm",
+  "https://www.congress.gov/118/plaws/publ206/PLAW-118publ206.htm (summary only)",
+  "https://cambridge.org/core/journals/antiquity/article/new-ams-dates-for-machu-picchu-results-and-implications/323804857B6EE4DD85B5B337F9E3C933 (summary only: in use by about 1420)"
+ ],
+ "lines": {
+  "sym.m1": "dedicated in New York in 1886; a broken chain at the feet stands for the end of slavery",
+  "sym.m2": "it hangs in Philadelphia; words about liberty for all are written on it",
+  "sym.m3": "by law it has been the national bird only since December 2024",
+  "sym.m4": "opened in 1922; the “I Have a Dream” speech was in 1963",
+  "sym.m5": "the money ran out for more than 20 years; then the stone came from another place",
+  "sym.m6": "carved from 1927 to 1941; the Lakota call the mountain Six Grandfathers and want the Black Hills back",
+  "sym.m7": "built from 1887 to 1889; it should have stood for 20 years",
+  "sym.m8": "begun about 1631 for Mumtaz Mahal",
+  "sym.m9": "the best-known parts are from the Ming time, 1368 to 1644",
+  "sym.m10": "this flag dates from 1965",
+  "sym.m11": "the land was given back to the Anangu in 1985; climbing ended in 2019, as they had asked",
+  "sym.m12": "built by ancestors of the Shona people from the 1000s on; Shona people live there today",
+  "sym.m13": "Machu Picchu was built in the 1400s; millions of people in the Andes speak Quechua, the language of the Inca, today",
+  "sym": "which one is it?",
+  "sym.why": "look for what fits only this one",
+  "mean.bell": "What had they read on it?",
+  "mean.bell.why": "liberty for all the inhabitants, it says; and millions of people were still enslaved",
+  "mean.rush": "What is true?",
+  "mean.rush.why": "in 1980 the Supreme Court said that money was owed for the land; the Lakota have not taken it; they want the hills",
+  "mean.chain": "What does it stand for?",
+  "mean.chain.why": "the Frenchman who thought of the statue was against slavery",
+  "mean.poem": "What do we learn?",
+  "mean.poem.why": "Emma Lazarus wrote it in 1883; people arriving by ship made it come true for the statue",
+  "mean.green": "Why?",
+  "mean.green.why": "after about 20 years she was green all over; the green layer protects the copper",
+  "mean.flag": "What may happen if a state is added?",
+  "mean.flag.why": "the 13 stripes stand for the first 13 states; the flag of today is from 1960",
+  "mean.eiffel": "What has changed?",
+  "mean.eiffel.why": "a thing can become a symbol, though nobody planned it",
+  "mean.southafrica": "Why a new one?",
+  "mean.southafrica.why": "the old flag stood for a government that had kept Black people down",
+  "mean.zimb": "Why did they want that?",
+  "mean.zimb.why": "ancestors of the Shona built it; those in power sometimes bend history; the free country took its name",
+  "mean.anthem": "What is right?",
+  "mean.anthem.why": "in the US public schools may not force anybody to salute the flag; one can be quiet and kind beside it"
+ }
+}

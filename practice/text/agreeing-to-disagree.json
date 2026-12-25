@@ -1,0 +1,160 @@
+{
+ "title": "Agreeing to disagree",
+ "intro": "Your child is learning that two people can give their reasons, listen, and still see something differently while staying friendly. First they look at what kind of disagreement it is, since some can be checked and some must be stopped.",
+ "errors": {
+  "drops-a-fact": {
+   "means": "Keeping the peace may seem more important to your child than the answer.",
+   "next": "Ask, \"Could we go and look?\""
+  },
+  "taste-is-a-fact": {
+   "means": "One's own taste can feel like the truth.",
+   "next": "Ask, \"Which tool could measure it?\""
+  },
+  "leaves-it-open": {
+   "means": "Your child may not see that something has to happen now.",
+   "next": "Ask, \"What will happen in five minutes if nobody decides?\""
+  },
+  "drops-safety": {
+   "means": "Your child may have heard that everybody may think what they like.",
+   "next": "Say, \"Thinking is free. Hurting is not.\" Ask, \"Who gets hurt here?\""
+  },
+  "win-or-lose": {
+   "means": "A talk often feels like a contest.",
+   "next": "Ask, \"What do you know now that you did not know before?\""
+  },
+  "quiet-is-agreeing": {
+   "means": "The quarrel is over, so it may look settled to your child.",
+   "next": "Ask, \"What does the quiet one think now?\""
+  },
+  "twists-the-other-view": {
+   "means": "Your child may be guessing why the other one thinks so.",
+   "next": "Ask, \"Would they say: yes, that is what I mean?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "what-kind-is-it": {
+   "title": "What kind is it?",
+   "about": "This checks whether your child can tell what kind of disagreement two people are having."
+  },
+  "what-did-the-talk-bring": {
+   "title": "What did the talk bring?",
+   "about": "This checks whether your child can see what a talk has brought and what it still needs."
+  },
+  "where-do-we-part": {
+   "title": "Where do we part?",
+   "materials": "Paper and two pencils.",
+   "setup": "Read out the question: {q} Each of you takes a side. It need not be your own.",
+   "say": "Each says a view and two reasons. Draw two circles that overlap. In the middle write what you both think or want, and in the outer parts what only one of you thinks. Ask, \"Where do our ways part? Can we look that up, or do we care about it differently?\" One possible point: {part}. End with \"I see that ..., and I still think ...\" or \"You have changed my mind, because ...\"",
+   "watch": [
+    {
+     "see": "Finds something for the middle.",
+     "means": "Your child sees that two sides share much.",
+     "next": "Ask, \"Does that make the rest easier to talk about?\""
+    },
+    {
+     "see": "Leaves the middle empty.",
+     "means": "Your child is looking only for the difference.",
+     "next": "Ask, \"What would both of us be sorry about?\""
+    },
+    {
+     "see": "Says your view in a way you do not mean.",
+     "means": "Your child is guessing at it.",
+     "next": "Say, \"Nearly. I mean ...\" Let your child try again."
+    },
+    {
+     "see": "Wants to know who won.",
+     "means": "Your child may be thinking of a contest.",
+     "next": "Say, \"Nobody. What do we know now that we did not know before?\""
+    }
+   ]
+  },
+  "the-line-that-spoiled-it": {
+   "title": "The line that spoiled it",
+   "materials": "You need nothing for this.",
+   "setup": "Read this talk aloud, line by line, with two voices: {talk}",
+   "say": "Ask, \"At which line does it go wrong? Why there?\" One answer is {line}. Your child says a better line for that place. One way is \"{mend}\". Then play the talk again with the new line and go on as it comes. Ask, \"Do they agree now? Do they have to?\"",
+   "watch": [
+    {
+     "see": "Finds a better line that keeps the view.",
+     "means": "Your child can differ and stay friendly.",
+     "next": "Ask, \"How would the other one answer that?\""
+    },
+    {
+     "see": "Gives in with the new line.",
+     "means": "Your child may think that peace means giving in.",
+     "next": "Ask, \"What does this person really want? May they say so?\""
+    },
+    {
+     "see": "Picks another line than ours.",
+     "means": "Your child can be right too, with a reason.",
+     "next": "Try both and compare."
+    },
+    {
+     "see": "Tells of a quarrel at school.",
+     "means": "The talk reminded your child of it.",
+     "next": "Listen first. Mend the made-up quarrel, not your child's."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "The people are made up. Do not take a quarrel your child had this week."
+  },
+  "which-ending-fits": {
+   "title": "Which ending fits?",
+   "materials": "Four slips of paper that say: look it up, let it be, find a way for both, and stop and get help.",
+   "setup": "Read this story: {story} Say, \"They have talked, and they still disagree.\"",
+   "say": "Your child picks the slip that fits, says why, and acts the last minute of the talk. Ask, \"What do they say to each other?\" One way: {way}. Ask, \"What would go wrong with one of the other slips?\" Then your child makes up a disagreement for you, and you pick.",
+   "watch": [
+    {
+     "see": "Picks a slip and tells what would go wrong with another.",
+     "means": "Your child knows what each ending is good for.",
+     "next": "Ask, \"Is there a case for two slips at once?\""
+    },
+    {
+     "see": "Picks \"let it be\" each time.",
+     "means": "Your child wants peace.",
+     "next": "Ask, \"Is anybody hurt? Can it be looked up? Does something have to happen now?\""
+    },
+    {
+     "see": "Wants a grown-up for each story.",
+     "means": "That is the safe way.",
+     "next": "Say, \"For that slip, yes. What could these two do by themselves?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Two people disagree. What kind of disagreement is it? Tap one. Then tap the check mark.",
+  "kind.look": "You can look, count, measure or read it up. Then it is settled.",
+  "kind.each": "It is about what each one likes. Both can be right for themselves.",
+  "kind.both": "Only one of the two can happen. They need a way to choose, such as taking turns.",
+  "kind.stop": "Nobody may hurt others, whatever anybody thinks. It stops, and you tell a trusted grown-up.",
+  "talk.fair": "Which sentence tells Ben's view fairly? Tap one. Then tap the check mark.",
+  "talk.fair.why": "These are his own words. Ben never said the other two.",
+  "talk.give": "What has happened? Tap one. Then tap the check mark.",
+  "talk.give.why": "Saying yes when you think no hides your view. It does not change it.",
+  "talk.fall": "What came of the talk? Tap one. Then tap the check mark.",
+  "talk.fall.why": "A talk can be worth it, although both keep their view.",
+  "talk.bus": "What is better? Tap one. Then tap the check mark.",
+  "talk.bus.why": "You can check the time of a bus. Views and votes do not move the bus.",
+  "talk.still": "What has Omar done? Tap one. Then tap the check mark.",
+  "talk.still.why": "Omar says both things: I understand, and I think otherwise.",
+  "talk.time": "What could end it well? Tap one. Then tap the check mark.",
+  "talk.time.why": "One thing must happen now. Taking turns lets both keep their taste.",
+  "talk.name": "What is right? Tap one. Then tap the check mark.",
+  "talk.name.why": "It hurts Raj. That is no matter of taste.",
+  "talk.rain": "What does this show? Tap one. Then tap the check mark.",
+  "talk.rain.why": "When you hear a good reason, you may change your mind. That is one thing talking is good for.",
+  "talk.keep": "May she keep her view? Tap one. Then tap the check mark.",
+  "talk.keep.why": "Listening means you take reasons seriously. It does not mean giving in.",
+  "talk.arm": "What should Zoe do? Tap one. Then tap the check mark.",
+  "talk.arm.why": "Hurting is never a matter of opinion. If the first grown-up does not help, she tells the next one."
+ }
+}

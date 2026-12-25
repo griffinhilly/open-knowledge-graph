@@ -1,0 +1,153 @@
+{
+ "title": "What makes you you?",
+ "intro": "Your child is learning that the same can mean the very same one or one just like it, and that somebody can change a lot and still be the very same. People who study it still differ on what keeps you one person.",
+ "errors": {
+  "changed-so-another": {
+   "means": "It looks so different now.",
+   "next": "Ask, \"Was there ever a moment when one went and another came?\""
+  },
+  "alike-so-the-same": {
+   "means": "Nobody could tell the two apart.",
+   "next": "Ask, \"Could you put both side by side on the table?\""
+  },
+  "the-other-view": {
+   "means": "One view can feel more natural than the other.",
+   "next": "Say the view once more in one sentence, then look at the case."
+  },
+  "only-the-outside": {
+   "means": "Names and looks are how we know people.",
+   "next": "Ask, \"What if somebody wears a mask?\""
+  },
+  "all-is-new": {
+   "means": "The change is large.",
+   "next": "Ask, \"What is still there?\""
+  },
+  "open-so-anything-goes": {
+   "means": "Nobody has the last word, so any answer may seem fine.",
+   "next": "Ask, \"Which view has a harder time with this case?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "the-very-same-or-just-like-it": {
+   "title": "Very same, or alike?",
+   "about": "This checks whether your child can tell the very same one from one just like it."
+  },
+  "what-would-this-view-say": {
+   "title": "What would it say?",
+   "about": "This checks whether your child can say what a view says about a case."
+  },
+  "what-stays-when-it-changes": {
+   "title": "What stays?",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Think of {thing}.\"",
+   "say": "Your child draws it then and now. Write \"changed\" in the middle and \"still there\" beside it. Some things that changed: {changed}. Ask, \"So why do we say that it is still the same one?\" Some reasons: {stays}. Ask, \"What would have to happen for you to say it is not the same one any more? Does the reason work for a person, too?\"",
+   "watch": [
+    {
+     "see": "Finds a reason that is not a look.",
+     "means": "Your child sees that something can go on through change.",
+     "next": "Ask, \"Does it have to go on without a break?\""
+    },
+    {
+     "see": "Says then it is another one.",
+     "means": "Your child has a point.",
+     "next": "Ask, \"From which day on?\""
+    },
+    {
+     "see": "Says it is the name.",
+     "means": "That is the first thing one finds.",
+     "next": "Ask, \"What if another team took the same name?\""
+    }
+   ]
+  },
+  "swapped-overnight": {
+   "title": "Swapped overnight",
+   "materials": "You need nothing, or two hats.",
+   "setup": "Tell a made-up story: during the night {a} and {b} have swapped bodies, and the memories went along.",
+   "say": "Act the morning after: {scene}. Each says what they want for breakfast. Then stop and ask, \"Where is {a} now? Show me.\" Somebody says, \"Where the memories are.\" Somebody else says, \"Where the body is.\" Your child finds one reason for each. Ask, \"Who should sleep in whose bed tonight? Who has to say sorry for yesterday's broken pot?\" Then swap them back.",
+   "watch": [
+    {
+     "see": "Gives a reason for both sides.",
+     "means": "Your child has tried on two views.",
+     "next": "Ask, \"Which one is harder to give up?\""
+    },
+    {
+     "see": "Only plays.",
+     "means": "Playing comes first.",
+     "next": "Let it run, and ask just one question at the end."
+    },
+    {
+     "see": "Is sure of one side.",
+     "means": "Many people are.",
+     "next": "Ask, \"What would somebody say who sees it the other way?\""
+    },
+    {
+     "see": "Does not like the idea.",
+     "means": "It can be eerie.",
+     "next": "Stop, and make the animals swap only their hats."
+    }
+   ]
+  },
+  "a-portrait-with-no-face": {
+   "title": "A portrait with no face",
+   "materials": "Paper and pencils.",
+   "setup": "Make a portrait of {who}, without a face and without a name. The way to do it: {how}.",
+   "say": "You both make one. Show them and ask, \"What does it tell? What does a photo tell that this does not? If one of these things were gone, would it still be this person?\" Nobody has to show it, and nobody has to say anything private.",
+   "watch": [
+    {
+     "see": "Puts in what the person does or cares for.",
+     "means": "Your child looks past the outside.",
+     "next": "Ask, \"What might be different in ten years?\""
+    },
+    {
+     "see": "Draws only clothes and hair.",
+     "means": "That is what one sees.",
+     "next": "Ask, \"And in the dark, on the phone?\""
+    },
+    {
+     "see": "Would rather not do it about themselves.",
+     "means": "That is fine.",
+     "next": "Choose somebody in a book."
+    },
+    {
+     "see": "Says something bad about themselves.",
+     "means": "It may be a bad day, or more.",
+     "next": "Do not argue. Say what you see and like. If it comes again and again, talk to the doctor or somebody at school."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "same": "Is it the very same one, or are there two that are alike? Tap one. Then tap the check mark.",
+  "same.s": "There was only one all the time. It may have changed.",
+  "same.a": "You could put both side by side.",
+  "view.baby1": "Was the baby Kim, by this view? Tap one. Then tap the check mark.",
+  "view.baby1.why": "For this view memory is not needed.",
+  "view.baby2": "What trouble does this view get into? Tap one. Then tap the check mark.",
+  "view.baby2.why": "Most people would say that it was Kim. So the view has to be made better.",
+  "view.chain": "How can memory still join ten to four? Tap one. Then tap the check mark.",
+  "view.chain.why": "It goes link by link, ten to seven and seven to four. That is the better form of the view.",
+  "view.sleep": "For which view is this a hard case? Tap one. Then tap the check mark.",
+  "view.sleep.why": "The body lies there all night. Memory has a gap, and one must say why you are still you.",
+  "view.prince1": "Where is the prince, by this view? Tap one. Then tap the check mark.",
+  "view.prince1.why": "Where the memories are, there he is. The thinker John Locke told such a story.",
+  "view.prince2": "Where is the prince, by this view? Tap one. Then tap the check mark.",
+  "view.prince2.why": "The body stayed where it was. The shoemaker only thinks that he is a prince.",
+  "view.name": "What has changed? Tap one. Then tap the check mark.",
+  "view.name.why": "A name can matter a great deal to somebody. It is still the same person who has it.",
+  "view.cells": "What is true? Tap one. Then tap the check mark.",
+  "view.cells.why": "One often hears that the whole body is new after seven years. That is not so.",
+  "view.max": "In what way is he right? Tap one. Then tap the check mark.",
+  "view.max.why": "Somebody else can mean: not like before. It is still Max who was shy.",
+  "view.open": "What follows from that? Tap one. Then tap the check mark.",
+  "view.open.why": "Each view explains some cases well and has trouble with others."
+ }
+}

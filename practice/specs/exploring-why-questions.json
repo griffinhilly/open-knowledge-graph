@@ -1,0 +1,573 @@
+{
+ "topic": "exploring-why-questions",
+ "understand": {
+  "three": "three kinds of why: what made it happen? what is it for? why is it right or wise to do it?",
+  "fit": "an answer can be true and still be of the wrong kind",
+  "both": "one thing can have several kinds of answer at once, and they do not fight each other",
+  "made": "things people make are for something; rocks, rain and clouds were not made for something: ask what made them so",
+  "open": "some whys have no answer that all accept; one can still find better and worse ideas",
+  "chain": "every answer can get its own why; watch whether the kind of question changes"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells which kind of why an answer belongs to"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "sees when an answer is of the wrong kind"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "asks three kinds of why about one thing"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a question that got the wrong kind of answer"
+  },
+  "open": {
+   "claim": "transfer",
+   "does": "weighs ideas on a why that has no sure answer"
+  }
+ },
+ "errors": {
+  "cause-for-purpose": {
+   "looks": "takes what made it happen for what it is for",
+   "suggests": "both begin with because",
+   "next": "ask: did something push it to happen, or does somebody want something with it?"
+  },
+  "reason-for-cause": {
+   "looks": "mixes a reason for doing something with what made something happen",
+   "suggests": "both answer why",
+   "next": "ask: does it tell what happened, or why one should?"
+  },
+  "purpose-everywhere": {
+   "looks": "says what something in nature is for",
+   "suggests": "most things around us were made for something",
+   "next": "ask: who made it, and did they want something with it?"
+  },
+  "only-one-answer": {
+   "looks": "thinks that only one of two answers can be right",
+   "suggests": "in a quiz there is one",
+   "next": "ask: do the two answer the same question?"
+  },
+  "true-but-beside-it": {
+   "looks": "picks a true sentence that does not answer the question",
+   "suggests": "it is true, so it seems fine",
+   "next": "read question and answer together, one after the other"
+  },
+  "no-answer-no-use": {
+   "looks": "thinks that a question without a sure answer is worthless",
+   "suggests": "in school most questions have one",
+   "next": "ask: which of these ideas is better, and why?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-why",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "groups": {
+     "c": "what made it happen",
+     "p": "what it is for",
+     "r": "why it is right to do"
+    },
+    "items": [
+     {
+      "t": "Why is the path wet? The sprinkler ran.",
+      "g": "c",
+      "e": {
+       "p": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why did Leo sneeze? Pepper got into his nose.",
+      "g": "c",
+      "e": {
+       "p": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why is the bread hard? It lay in the open for days.",
+      "g": "c",
+      "e": {
+       "p": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why did the kite come down? The wind dropped.",
+      "g": "c",
+      "e": {
+       "p": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why does the nail rust? Water and air got to it.",
+      "g": "c",
+      "e": {
+       "p": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why is the hall dark? A bulb burned out.",
+      "g": "c",
+      "e": {
+       "p": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why did Ana slip? There was ice on the step.",
+      "g": "c",
+      "e": {
+       "p": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why does a cup have a handle? It lets you hold hot tea.",
+      "g": "p",
+      "e": {
+       "c": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why is there a bell on the desk? It calls the clerk.",
+      "g": "p",
+      "e": {
+       "c": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why does the boat have a sail? To catch the wind.",
+      "g": "p",
+      "e": {
+       "c": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why does a key have teeth? They fit one lock.",
+      "g": "p",
+      "e": {
+       "c": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why did they put salt on the road? To melt the ice.",
+      "g": "p",
+      "e": {
+       "c": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why is there a lamp over the step? It shows the edge at night.",
+      "g": "p",
+      "e": {
+       "c": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why does the jar have a lid? It keeps the ants out.",
+      "g": "p",
+      "e": {
+       "c": "cause-for-purpose",
+       "r": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why does Mia give the ball back? It belongs to Ben.",
+      "g": "r",
+      "e": {
+       "c": "reason-for-cause",
+       "p": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why was Tom right to wait? The others had come first.",
+      "g": "r",
+      "e": {
+       "c": "reason-for-cause",
+       "p": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why is it wrong to laugh at him? It hurts him.",
+      "g": "r",
+      "e": {
+       "c": "reason-for-cause",
+       "p": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why does Ida keep her word? Sam is counting on it.",
+      "g": "r",
+      "e": {
+       "c": "reason-for-cause",
+       "p": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why should we all wash up? We all ate.",
+      "g": "r",
+      "e": {
+       "c": "reason-for-cause",
+       "p": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why is it unfair to peek? The others do not.",
+      "g": "r",
+      "e": {
+       "c": "reason-for-cause",
+       "p": "reason-for-cause"
+      }
+     },
+     {
+      "t": "Why did Raj tell the truth? She had a right to know.",
+      "g": "r",
+      "e": {
+       "c": "reason-for-cause",
+       "p": "reason-for-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-answer-fit",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fit",
+    "items": [
+     {
+      "id": "rocks",
+      "show": "Ben says: “Rocks are pointy so that animals do not sit on them.”",
+      "a": "Nobody made them for that.",
+      "no": {
+       "They keep off only birds.": "purpose-everywhere",
+       "They are there for fun.": "purpose-everywhere"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "Why is there a hole in the birdhouse? Ana: “A drill made it.” Leo: “So that birds can get in.”",
+      "a": "both, each in one way",
+      "no": {
+       "Ana, for a drill makes holes": "only-one-answer",
+       "Leo, for it is about birds": "only-one-answer"
+      }
+     },
+     {
+      "id": "burn",
+      "show": "Sam asks: “Why did the bread burn?” The cook says: “Burned bread is a pity.”",
+      "a": "what made it burn",
+      "no": {
+       "whether it is a pity": "true-but-beside-it",
+       "what bread is good for": "cause-for-purpose"
+      }
+     },
+     {
+      "id": "tent",
+      "show": "“Why should I share my tent?” “Because tents are made of cloth.”",
+      "a": "It is no reason to share.",
+      "no": {
+       "It leaves out the color.": "true-but-beside-it",
+       "Nobody can answer that.": "no-answer-no-use"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "Why does it rain?",
+      "a": "Drops in clouds grow heavy.",
+      "no": {
+       "Gardens need it.": "purpose-everywhere",
+       "It is fair to the farmers.": "reason-for-cause"
+      }
+     },
+     {
+      "id": "past",
+      "show": "Here are three questions about a school.",
+      "a": "Why did the old school close?",
+      "no": {
+       "Why are there schools?": "cause-for-purpose",
+       "Why is it good to help in school?": "reason-for-cause"
+      }
+     },
+     {
+      "id": "brake",
+      "show": "Here are three questions about a bike.",
+      "a": "Why do bikes have brakes?",
+      "no": {
+       "Why did the brake snap today?": "cause-for-purpose",
+       "Why should I lend you my bike?": "reason-for-cause"
+      }
+     },
+     {
+      "id": "join",
+      "show": "Here are three questions about a club.",
+      "a": "Why should we let her join?",
+      "no": {
+       "Why did she come late?": "reason-for-cause",
+       "Why does the hut have a bolt?": "cause-for-purpose"
+      }
+     },
+     {
+      "id": "all",
+      "show": "Why is there anything at all? People have asked this for thousands of years. No answer has been accepted by all.",
+      "a": "Yes, one can weigh ideas on it.",
+      "no": {
+       "No, for nobody will ever have a sure answer.": "no-answer-no-use",
+       "Yes, it is in any book.": "only-one-answer"
+      }
+     },
+     {
+      "id": "window",
+      "show": "Why did Tom open the window? Kim says: “His hand turned the handle.”",
+      "a": "It was too hot for him.",
+      "no": {
+       "The window is made of glass.": "true-but-beside-it",
+       "The handle was easy to turn.": "cause-for-purpose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-three-whys",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a bridge",
+      "c": "why does it not fall down? how was it built?",
+      "p": "what do people want with it?",
+      "r": "why should the town pay for it?"
+     },
+     {
+      "thing": "a birthday cake",
+      "c": "why did it rise?",
+      "p": "what are the candles for?",
+      "r": "why should everybody get a piece?"
+     },
+     {
+      "thing": "a fence",
+      "c": "why is it leaning?",
+      "p": "what is it for?",
+      "r": "why is it right, or not, to climb over it?"
+     },
+     {
+      "thing": "a school bell",
+      "c": "why does it make a sound?",
+      "p": "what is it for?",
+      "r": "why should people listen to it?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the word in the middle of a sheet: {thing} | draw three arms: what made it so? what is it for? why should we?",
+   "ask": "your child finds one why for each arm | if stuck: {c} | {p} | {r} | then answer one of each, both of you | ask: which one could we look up or test? for which one do people give reasons and may still differ? | your child marks the one they like best and follows it one more step",
+   "watch": [
+    {
+     "see": "three questions that need three kinds of answer",
+     "means": "has the kinds clear",
+     "next": "try something in nature, such as a cloud: which arm stays empty?"
+    },
+    {
+     "see": "all three ask what it is for",
+     "means": "made things invite that",
+     "next": "ask: how did it come to be here?"
+    },
+    {
+     "see": "the answer jumps to another arm",
+     "means": "the kinds slide easily",
+     "next": "say: good answer; to which question?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-answer-in-the-wrong-box",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ask": "Why did you break the plate?",
+      "got": "Because plates are for eating from.",
+      "kind": "asked what made it happen, got what it is for",
+      "better": "My sleeve caught on it."
+     },
+     {
+      "ask": "Why do clocks have hands?",
+      "got": "Because somebody screwed them on.",
+      "kind": "asked what it is for, got what made it so",
+      "better": "They point to the time."
+     },
+     {
+      "ask": "Why should I help you carry it?",
+      "got": "Because you have two arms.",
+      "kind": "asked for a reason to do it, got a true fact beside it",
+      "better": "It is too heavy for one, and I helped you yesterday."
+     },
+     {
+      "ask": "Why are there hills here?",
+      "got": "So that we can go sledding.",
+      "kind": "asked what made it so, got a use; nobody made the hills for sledding",
+      "better": "The ground was pushed up or worn down over a very long time."
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read it out: somebody asks: {ask} | somebody answers: {got}",
+   "ask": "ask: is the answer true? does it fit? what was asked, and what came back? | our view: {kind} | your child gives an answer that fits | one way: {better} | then turn it around: to which question would the first answer have been a good one? | make up one of these for each other",
+   "watch": [
+    {
+     "see": "finds the question that the odd answer would fit",
+     "means": "sees that a question calls for a kind of answer",
+     "next": "collect odd ones for a day"
+    },
+    {
+     "see": "says: the answer is silly",
+     "means": "feels that something is off",
+     "next": "ask: is it false, or only in the wrong place?"
+    },
+    {
+     "see": "says: so it is a lie",
+     "means": "mixes not fitting with not true",
+     "next": "say: it can be true and not help"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-why-with-no-last-word",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Why do people make music?",
+      "ideas": "it joins people; it is fun; it says what words cannot",
+      "look": "part of it can be studied: where, when and with whom people sing"
+     },
+     {
+      "q": "Why do we dream?",
+      "ideas": "the brain sorts the day; it practices; it is by chance",
+      "look": "people study sleep, and they have not settled it"
+     },
+     {
+      "q": "Why be kind when nobody sees it?",
+      "ideas": "somebody is helped all the same; I know it; I want to be such a person",
+      "look": "here people give reasons; no tool can measure it"
+     },
+     {
+      "q": "Why is there something and not nothing?",
+      "ideas": "it has always been so; it had a beginning that we do not know; the question may be one that nobody can answer",
+      "look": "thinkers have asked it for thousands of years; families and faiths have answers of their own"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: nobody can give us the last word on this one: {q}",
+   "ask": "each of you writes two ideas | some that people have had: {ideas} | then for each idea: what speaks for it? what makes it shaky? | {look} | put them in order: which one do you find strongest today? | ask: what would you need to know to go on? | nobody has to end with the same answer",
+   "watch": [
+    {
+     "see": "gives an idea and says what makes it shaky",
+     "means": "can weigh a view without a sure answer",
+     "next": "say: keep the sheet and look again in a month"
+    },
+    {
+     "see": "says: then all ideas are just as good",
+     "means": "no sure answer looks like no difference",
+     "next": "ask: is “because cheese is yellow” as good as the others?"
+    },
+    {
+     "see": "asks what you believe",
+     "means": "wants to know you",
+     "next": "tell it as yours: I think so, and others think otherwise"
+    },
+    {
+     "see": "is troubled by the question",
+     "means": "big questions can feel huge",
+     "next": "stop; do something with your hands together"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a reason is at all": "in asking-why",
+  "answers of a faith to the last questions": "families have their own",
+  "four kinds of cause by name": "Aristotle’s four are more than this age needs"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/aristotle-causality/ (opened)",
+  "https://www.bu.edu/cdl/files/2013/08/1999_Kelemen_PointyRocks.pdf (opened, first pages: children in first, second and fourth grade explained rocks by a purpose more often than adults)"
+ ],
+ "lines": {
+  "why": "read the why and its answer: what does the answer tell?",
+  "why.c": "something happened before, and it brought this about",
+  "why.p": "somebody made it or put it there for this use",
+  "why.r": "it says why one should, or why it was good to do it",
+  "fit.rocks": "what is wrong with that?",
+  "fit.rocks.why": "rocks break and wear down into their shapes; nobody planned them; ask what made them pointy",
+  "fit.bird": "who is right?",
+  "fit.bird.why": "one tells what made the hole, the other what it is for",
+  "fit.burn": "what does Sam still not know?",
+  "fit.burn.why": "the cook said something true and did not answer the question",
+  "fit.tent": "what is wrong with the answer?",
+  "fit.tent.why": "a should-question asks for a reason to do it, such as: Kim has none, and it will rain",
+  "fit.rain": "which answer fits?",
+  "fit.rain.why": "rain is good for gardens, but it does not fall for them; the question asks what makes it fall",
+  "fit.past": "which one asks what made something happen?",
+  "fit.past.why": "something happened, and one looks for what brought it about",
+  "fit.brake": "which one asks what something is for?",
+  "fit.brake.why": "brakes were made for a use: to stop",
+  "fit.join": "which one asks for a reason to do something?",
+  "fit.join.why": "it asks what speaks for doing it",
+  "fit.all": "is it worth asking?",
+  "fit.all.why": "one can still find out which ideas hold together and which do not",
+  "fit.window": "which answer tells why Tom wanted to?",
+  "fit.window.why": "Kim tells how it opened; what Tom wanted is another answer, and both can be true"
+ }
+}

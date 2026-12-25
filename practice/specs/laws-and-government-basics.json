@@ -1,0 +1,570 @@
+{
+ "topic": "laws-and-government-basics",
+ "understand": {
+  "law": "a law is a rule that a government makes for all who live in or visit a place; a house rule or a game rule holds only there",
+  "three": "in the United States three branches share the work: lawmakers make laws, the president and the offices carry them out, courts decide what a law means in a case; so no one has all the power",
+  "levels": "there are laws of the whole country, of a state and of a city or town",
+  "path": "a law of the country goes a long way: idea, committee, a vote in both chambers, the president’s signature or no",
+  "change": "laws are made by people; some have been unfair, and people can change them: with votes, with letters, in court",
+  "all": "laws hold for those who govern, too",
+  "elsewhere": "other countries share the work in other ways"
+ },
+ "can": {
+  "jobs": {
+   "claim": "recognize",
+   "does": "tells making, carrying out and deciding apart"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "says whether it is a law, and who can change it"
+  },
+  "path": {
+   "claim": "explain",
+   "does": "puts the way of a law in order"
+  },
+  "draft": {
+   "claim": "produce",
+   "does": "writes a law that people can follow, and tests it"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "plays the three jobs with one law"
+  }
+ },
+ "errors": {
+  "makes-and-carries-out": {
+   "looks": "mixes making a law with carrying it out",
+   "suggests": "both are the government",
+   "next": "ask: does the law exist already?"
+  },
+  "carries-out-and-decides": {
+   "looks": "mixes carrying out with deciding in court",
+   "suggests": "both have to do with a law that exists",
+   "next": "ask: is there somebody who hears both sides?"
+  },
+  "one-person-decides": {
+   "looks": "thinks that one person decides it all",
+   "suggests": "in stories a king does",
+   "next": "ask: who else has to say yes?"
+  },
+  "any-rule-is-a-law": {
+   "looks": "takes every rule for a law",
+   "suggests": "both say what one must do",
+   "next": "ask: who made it, and for whom does it hold?"
+  },
+  "laws-cannot-change": {
+   "looks": "thinks that laws are fixed or always fair",
+   "suggests": "they are printed and sound strict",
+   "next": "ask: who wrote it? can they write another one?"
+  },
+  "not-for-the-powerful": {
+   "looks": "thinks that those who govern need not obey",
+   "suggests": "in stories it is so",
+   "next": "ask: what would happen if that were allowed?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the three in the opposite order",
+   "suggests": "may have read the question the other way around",
+   "next": "say the first word of the question again: where do we start?"
+  },
+  "swaps-two-steps": {
+   "looks": "one of the three is in the wrong place",
+   "suggests": "two of them may seem close",
+   "next": "compare just two: which comes first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "make-carry-out-decide",
+   "can": "jobs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "job",
+    "groups": {
+     "m": "making laws",
+     "c": "carrying laws out",
+     "d": "deciding in court"
+    },
+    "items": [
+     {
+      "t": "Congress votes on a new law about clean rivers.",
+      "g": "m",
+      "e": {
+       "c": "makes-and-carries-out",
+       "d": "wrong-group"
+      }
+     },
+     {
+      "t": "A committee changes two lines of a bill.",
+      "g": "m",
+      "e": {
+       "c": "makes-and-carries-out",
+       "d": "wrong-group"
+      }
+     },
+     {
+      "t": "The city council argues about a law on bike helmets.",
+      "g": "m",
+      "e": {
+       "c": "makes-and-carries-out",
+       "d": "wrong-group"
+      }
+     },
+     {
+      "t": "A senator writes down an idea for a law.",
+      "g": "m",
+      "e": {
+       "c": "makes-and-carries-out",
+       "d": "wrong-group"
+      }
+     },
+     {
+      "t": "State lawmakers vote to change an old law.",
+      "g": "m",
+      "e": {
+       "c": "makes-and-carries-out",
+       "d": "wrong-group"
+      }
+     },
+     {
+      "t": "Both chambers agree on the same words.",
+      "g": "m",
+      "e": {
+       "c": "makes-and-carries-out",
+       "d": "wrong-group"
+      }
+     },
+     {
+      "t": "The council makes it a law that dogs need a leash.",
+      "g": "m",
+      "e": {
+       "c": "makes-and-carries-out",
+       "d": "wrong-group"
+      }
+     },
+     {
+      "t": "An officer stops a car that is going too fast.",
+      "g": "c",
+      "e": {
+       "m": "makes-and-carries-out",
+       "d": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "Workers put up the new speed signs.",
+      "g": "c",
+      "e": {
+       "m": "makes-and-carries-out",
+       "d": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "An inspector checks whether a kitchen is clean enough.",
+      "g": "c",
+      "e": {
+       "m": "makes-and-carries-out",
+       "d": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "The mayor’s office sends out the dog tags.",
+      "g": "c",
+      "e": {
+       "m": "makes-and-carries-out",
+       "d": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "A park ranger tells campers where fires are not allowed.",
+      "g": "c",
+      "e": {
+       "m": "makes-and-carries-out",
+       "d": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "The tax office collects the taxes.",
+      "g": "c",
+      "e": {
+       "m": "makes-and-carries-out",
+       "d": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "The president picks people to run the big offices.",
+      "g": "c",
+      "e": {
+       "m": "makes-and-carries-out",
+       "d": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "A judge listens to both sides of a quarrel over a fence.",
+      "g": "d",
+      "e": {
+       "m": "wrong-group",
+       "c": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "A jury talks about whether the proof is good enough.",
+      "g": "d",
+      "e": {
+       "m": "wrong-group",
+       "c": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "Judges say what an unclear word in a law means.",
+      "g": "d",
+      "e": {
+       "m": "wrong-group",
+       "c": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "A court finds that a law breaks the Constitution.",
+      "g": "d",
+      "e": {
+       "m": "wrong-group",
+       "c": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "The judge says how much the driver has to pay.",
+      "g": "d",
+      "e": {
+       "m": "wrong-group",
+       "c": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "Two neighbors get an answer about who owns the well.",
+      "g": "d",
+      "e": {
+       "m": "wrong-group",
+       "c": "carries-out-and-decides"
+      }
+     },
+     {
+      "t": "A higher court looks at a case once more.",
+      "g": "d",
+      "e": {
+       "m": "wrong-group",
+       "c": "carries-out-and-decides"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "law-or-not-and-who-can-change-it",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "law",
+    "items": [
+     {
+      "id": "sock",
+      "show": "At Kim’s home nobody wears shoes on the rug.",
+      "a": "No, it is a house rule.",
+      "no": {
+       "Yes, for all who live there have to obey it.": "any-rule-is-a-law",
+       "It turns into one when written down.": "any-rule-is-a-law"
+      }
+     },
+     {
+      "id": "belt",
+      "show": "In this state everybody in a car must wear a seat belt. Ben’s aunt is only visiting from far away.",
+      "a": "Yes, while she is here.",
+      "no": {
+       "No, she is a guest.": "any-rule-is-a-law",
+       "Only if she wants to.": "any-rule-is-a-law"
+      }
+     },
+     {
+      "id": "bill",
+      "show": "The president would like a new law for the whole country.",
+      "a": "Both chambers must pass it.",
+      "no": {
+       "Nothing, for the president’s word is the law at once.": "one-person-decides",
+       "They read it aloud.": "one-person-decides"
+      }
+     },
+     {
+      "id": "veto",
+      "show": "The president says no to a bill: a veto.",
+      "a": "No, Congress can vote again.",
+      "no": {
+       "Yes, the last word is the president’s.": "one-person-decides",
+       "No, the president may change it alone.": "one-person-decides"
+      }
+     },
+     {
+      "id": "old",
+      "show": "Until 1920 many states of the United States did not let women vote. Then the Constitution was changed.",
+      "a": "Unfair laws can be changed.",
+      "no": {
+       "A law is always fair.": "laws-cannot-change",
+       "Laws never change.": "laws-cannot-change"
+      }
+     },
+     {
+      "id": "mayor",
+      "show": "The mayor parks where nobody may park.",
+      "a": "No, it holds for the mayor, too.",
+      "no": {
+       "Yes, for the mayor is in charge of the whole city.": "not-for-the-powerful",
+       "No, only the governor may.": "not-for-the-powerful"
+      }
+     },
+     {
+      "id": "leash",
+      "show": "The leash law of our town is unclear. Is a rope a leash? Two people quarrel over it in court.",
+      "a": "the judge",
+      "no": {
+       "whoever of the two speaks louder": "not-in-the-story",
+       "the officer in the park": "carries-out-and-decides"
+      }
+     },
+     {
+      "id": "light",
+      "show": "Our street needs a traffic light.",
+      "a": "the city or town",
+      "no": {
+       "the president": "one-person-decides",
+       "the highest court": "carries-out-and-decides"
+      }
+     },
+     {
+      "id": "sad",
+      "show": "Leo finds a law unfair.",
+      "a": "write to the lawmakers",
+      "no": {
+       "act as if there were no such law": "laws-cannot-change",
+       "nothing, for it is printed in the book": "laws-cannot-change"
+      }
+     },
+     {
+      "id": "why",
+      "show": "Why do three branches share the work, and not one person?",
+      "a": "so no one gets too much power",
+      "no": {
+       "so that it all goes fast": "one-person-decides",
+       "so that more have a job": "not-in-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-way-of-a-law",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "country",
+      "steps": [
+       "somebody has an idea and writes a bill",
+       "a committee studies the bill",
+       "the House and the Senate each vote yes",
+       "two versions are made into one text",
+       "the president signs it"
+      ]
+     },
+     {
+      "id": "town",
+      "steps": [
+       "people complain about dogs in the garden beds",
+       "a council member writes down a plan",
+       "people speak at the meeting",
+       "the council votes yes",
+       "signs go up in the park",
+       "an officer reminds somebody without a leash"
+      ]
+     },
+     {
+      "id": "court",
+      "steps": [
+       "two people quarrel over a fence",
+       "one of them goes to court",
+       "the judge hears both sides",
+       "the judge decides",
+       "the loser asks a higher court"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-law-with-holes",
+   "can": "draft",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "law": "No vehicles in the park.",
+      "cases": "a wheelchair; an ambulance; a toy car; a skateboard; a truck that waters the trees"
+     },
+     {
+      "law": "Be quiet after nine.",
+      "cases": "a crying baby; a smoke alarm; a party on New Year’s Eve; a night bird; somebody who calls for help"
+     },
+     {
+      "law": "Every pet must be on a leash.",
+      "cases": "a goldfish; a cat on the roof; a guide dog at work; a parrot; a dog in its own yard"
+     },
+     {
+      "law": "All must pay to ride the bus.",
+      "cases": "a baby; somebody whose purse was stolen; the driver; a police officer at work; a dog"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a law for a made-up town: {law}",
+   "ask": "read out one case after another: {cases} | each time your child decides as a judge: does the law hold here? what is it for? | then your child is a lawmaker: write the law anew so that it says what is meant, in two sentences at most | you look for a new hole | after three rounds stop | ask: why are real laws so long? who should be able to understand them?",
+   "watch": [
+    {
+     "see": "asks what the law is for",
+     "means": "reads as a judge does",
+     "next": "ask: and if the words say something else?"
+    },
+    {
+     "see": "holds to the letter: no ambulance",
+     "means": "a rule is a rule",
+     "next": "ask: would the lawmakers have wanted that?"
+    },
+    {
+     "see": "adds more and more exceptions",
+     "means": "sees the holes",
+     "next": "ask: is there one word that would cover them all?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-hats",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "town": [
+      "a town of snails",
+      "a town on a raft",
+      "a town where nobody sleeps",
+      "a town under a big tree"
+     ],
+     "about": [
+      "noise",
+      "who may use the only well",
+      "where one may dry the laundry"
+     ]
+    }
+   },
+   "materials": "three hats, or three slips: makes laws | carries them out | decides in court",
+   "setup": "a made-up place: {town} | a law is needed about {about}",
+   "ask": "round 1, with the first hat: your child proposes a law, you are against it; change it until both could live with it | round 2, second hat: how do people hear about it? who looks after it? what does it cost? | round 3, third hat: you play somebody who is said to have broken it, and you have a good excuse; your child hears both sides and decides | then ask: what if one person wore all three hats? play that for two minutes: what goes wrong? | ask: who could stop this person?",
+   "watch": [
+    {
+     "see": "listens to the excuse before deciding",
+     "means": "has understood the third hat",
+     "next": "ask: what if you were the judge’s best friend?"
+    },
+    {
+     "see": "wants all three hats",
+     "means": "being in charge is fun",
+     "next": "play somebody who is treated unfairly: where can I complain?"
+    },
+    {
+     "see": "the penalty is very hard",
+     "means": "wants to be obeyed",
+     "next": "ask: does it fit the deed? would you want it for yourself?"
+    },
+    {
+     "see": "is worried about papers or police at home",
+     "means": "may have a reason",
+     "next": "do not ask on; say: you do not have to tell; listen, and find someone your family trusts"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "parties, elections of our day, living politicians": "current disputes",
+  "whether somebody’s family has papers, has been to court or in jail": "private",
+  "what other countries do in detail": "one line only"
+ },
+ "sources": [
+  "https://www.usa.gov/branches-of-government (opened)",
+  "https://www.usa.gov/how-laws-are-made (opened)",
+  "https://www.archives.gov/milestone-documents/19th-amendment (opened: 1920; many women were still kept from voting by state laws)",
+  "https://en.wikipedia.org/wiki/No_vehicles_in_the_park (not opened; the puzzle is an old one from law schools)"
+ ],
+ "lines": {
+  "job": "which job is this?",
+  "job.m": "a new law is thought up, argued over or voted on",
+  "job.c": "the law is there already, and somebody sees to it that it works",
+  "job.d": "a judge or a jury looks at one case, or at what a law means",
+  "law.sock": "is that a law?",
+  "law.sock.why": "the family made it, and it holds only there; the government did not make it",
+  "law.belt": "does it hold for her?",
+  "law.belt.why": "a law holds for all who are in the place, visitors too",
+  "law.bill": "what has to happen in Congress?",
+  "law.bill.why": "the House and the Senate vote; the president can sign or refuse; no one makes a law alone",
+  "law.veto": "is that always the end of it?",
+  "law.veto.why": "if two thirds in both chambers vote yes, the bill becomes law all the same",
+  "law.old": "what does this show?",
+  "law.old.why": "people had fought for it for many years; even then, unfair rules in some states kept many from voting for a long time",
+  "law.mayor": "may the mayor do that?",
+  "law.mayor.why": "those who govern have to obey the laws as well",
+  "law.leash": "who decides what it means here?",
+  "law.leash.why": "courts say what a law means in a case; if the council does not like it, it can write the law anew",
+  "law.light": "whom would you mostly ask first?",
+  "law.light.why": "town streets are mostly the business of the town; some roads belong to the state",
+  "law.sad": "what may he and his family do?",
+  "law.sad.why": "one can write, speak at a meeting, gather names; grown-up citizens can vote",
+  "law.why": "what is the main reason?",
+  "law.why.why": "each can stop the others from going too far; it takes longer, and that is on purpose",
+  "country": "how does a law for the whole United States come about? which comes first?",
+  "country.why": "many bills stop somewhere on the way; that is meant to be so",
+  "town": "how does a made-up town get a leash law? which comes first?",
+  "town.why": "first the reason, then the law, then the carrying out",
+  "court": "how does a quarrel go through court? which comes first?",
+  "court.why": "both are heard before anybody decides"
+ }
+}

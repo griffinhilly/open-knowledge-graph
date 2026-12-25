@@ -19,43 +19,52 @@ status: draft
 # What Makes Something Fair
 
 ## Core Idea
-Fairness is something everyone cares about, but it is harder to define than you might think. Does fair mean everyone gets the same thing? Or does it mean everyone gets what they need? What if two people both deserve something but there is only one? Thinking carefully about what "fair" really means helps you make better decisions, understand disagreements, and see why people sometimes argue even when they all want to be fair.
+Fair can mean the same for each, more for who needs more, more for who did more, or the same chance for each. Each idea gives another result, and you can work it out. Ask two things. Was the way of deciding fair? Can people live with what came out? Bad luck is not the same as unfair. People who all want to be fair can still differ.
 
 ## How It's Best Learned
-Present real-life scenarios and discuss whether they are fair: a teacher gives extra time to a student with a broken arm; a parent splits a cake equally but one child is hungrier; two kids both want the last swing. Use role-playing to let students argue different sides.
+1. Share something with somebody. One makes two parts, and the other one chooses first.
+2. What will the one who divides try to do? Why?
+3. Then take 24 slips for 24 loaves and three made-up people. One worked 1 hour, one 2 and one 3.
+4. Share them the same for each: 8, 8, 8. Then share by the work: 4, 8, 12.
+5. For each way ask: who objects, and what would they say?
+6. Think of a rule and speak for the one who comes off worse.
+
+If you get stuck, ask: would I still like the rule if I were the other one?
+
+If somebody treats you worse because of your skin, your language, your faith, a disability, or because you are a girl or a boy, tell a grown-up you trust.
 
 ## Common Misconceptions
-- That "fair" always means "equal" -- sometimes treating people differently is actually the fair thing to do.
-- That there is always one obviously fair answer -- many situations have multiple reasonable ways to be fair.
-- That if something feels unfair to you, it is definitely unfair -- your feelings matter, but fairness also requires looking at the whole picture.
+- You may think: fair is always the same for each. That is one idea. Need and work are others.
+- You may think: I lost, so it was unfair. If the rules held for all, it was bad luck or a good opponent.
+- You may think: the same rule for all is enough. A book on the top shelf is out of reach for somebody in a wheelchair.
+- You may think: whoever wants something else is unfair. Two people can both want to be fair and weigh things differently.
+- You may think: it does not count if only I find it unfair. Say what happened and what you would like. Ask for the reason.
 
 ## Questions
 
 ```yaml
-- question: "Does 'fair' always mean 'everyone gets exactly the same thing'?"
+- question: "Ana baked for 3 hours, Ben for 2, Kim for 1. There are 12 muffins. They share by the work done. How many does Ana get?"
   type: multiple-choice
   options:
-    - "Yes -- fair always means equal"
-    - "No -- sometimes fair means giving people what they need, which might be different amounts"
-    - "Fair means the oldest person gets the most"
-    - "Fair means the person who complains the loudest gets what they want"
+    - "4"
+    - "6"
+    - "3"
   answer: 1
-  explanation: "Fairness and equality are related but not the same. Sometimes fair means equal shares. But sometimes fair means giving different people different things based on their needs or circumstances."
+  explanation: "That is 6 hours for 12 muffins, so 2 for each hour. With the same for each, Ana would get 4. Each idea of fair gives another result."
 
 - question: "If something feels unfair to you, it is always unfair."
   type: true-false
   answer: false
   explanation: "Your feelings are important and worth paying attention to. But fairness also requires looking at the full picture, including other people's needs and the reasons behind a decision. Sometimes something feels unfair to you but makes sense when you see the bigger picture."
 
-- question: "A teacher lets a student with a broken writing hand use a computer for a test while others write by hand. Is this fair?"
+- question: "All may take a book from the top shelf. Kim is in a wheelchair and cannot reach it. What gives Kim the same chance?"
   type: multiple-choice
   options:
-    - "No -- everyone should do the test the same way"
-    - "Yes -- the student needs the computer to have an equal chance to show what they know"
-    - "No -- it gives the computer student an unfair advantage"
-    - "It depends on whether the computer student is a faster typer"
-  answer: 1
-  explanation: "Fairness here means giving everyone an equal chance to demonstrate their knowledge. The student with the broken hand would be at a disadvantage without the computer, so providing it levels the playing field."
+    - "putting the books on a lower shelf"
+    - "the same rule, said again to all"
+    - "more time at the top shelf"
+  answer: 0
+  explanation: "The rule was the same for all, and it still left Kim out. Here one changes the thing, not the person."
 
 - question: "There is always one clearly fair answer to every situation."
   type: true-false
@@ -70,10 +79,20 @@ Present real-life scenarios and discuss whether they are fair: a teacher gives e
 
 ## Explainer
 
-You have probably said "that's not fair!" at some point -- maybe when a sibling got a bigger piece of cake, or when a game's rules seemed to favor one player. But have you ever stopped to think about what **"fair"** actually means? It turns out this is one of the trickiest questions in all of philosophy.
+"That is not fair!" What does it mean?
 
-Most people start by thinking that fair means **equal** -- everyone gets the same thing. And sometimes that is exactly right. If you are sharing a pizza with a friend, cutting it in half seems fair. But now imagine one of you just ate a huge lunch and the other person is really hungry. Is splitting it exactly in half still the fairest option? Maybe the hungry person should get more. Now fair means something different -- it means giving each person **what they need**.
+Take 12 muffins and three bakers who worked 3 hours, 2 hours and 1 hour. With the same for each, they get 4, 4 and 4. By the work done, they get 6, 4 and 2. And what if one of them has had nothing to eat all day? Then need has a word to say.
 
-It gets even more complicated. What about a race where one runner has longer legs? What about a spelling bee where one kid speaks English at home and another does not? What about a classroom where some students learn faster than others? In all these cases, treating everyone identically might actually create **unfairness** by ignoring real differences between people. This is why philosophers sometimes distinguish between **equality** (everyone gets the same) and **equity** (everyone gets what they need to have a fair chance).
+None of these is always right. For a prize one thinks of what somebody did. For medicine one thinks of need.
 
-Here is what makes fairness really interesting: even when everyone involved genuinely wants to be fair, they might disagree about what fairness looks like. That is because fairness depends on what you think matters most -- equal shares, equal chances, or equal outcomes? **There is not always one right answer.** But thinking carefully about fairness, listening to different perspectives, and being willing to change your mind when you hear a good reason -- that is what it means to take fairness seriously.
+The way counts, too. You can draw lots with all the names in the hat. You can take turns. One can cut and the other one can choose. Why does cutting and choosing work? The one who cuts gets what is left.
+
+If the way was fair and you lost, that is bad luck. It may still make you sad.
+
+It is unfair when somebody peeked, a vote was not counted, or the rule was changed in the middle.
+
+The same rule can still leave somebody out, like a book on the top shelf and a wheelchair. Then change the shelf.
+
+Nobody may treat you worse because of your skin, your language, your faith, a disability, or because you are a girl or a boy. That is not your fault. Tell a grown-up you trust.
+
+To object well, say what happened, why it seems unfair, and what you would like.

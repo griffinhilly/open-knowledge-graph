@@ -1,0 +1,558 @@
+{
+ "topic": "what-makes-something-beautiful",
+ "understand": {
+  "three": "three views: beauty is in the thing; it is in the one who looks or listens; it comes about when the two meet",
+  "follows": "each view has something that follows from it, and something that is hard for it",
+  "open": "the question is open: thinkers have differed for more than two thousand years",
+  "reasons": "one can give reasons that point to something in the thing: its lines swing like a wave; “because it is” is no reason, and the price is none",
+  "more": "not only things to look at: a tune, a smell, an idea, a kind deed",
+  "look": "looking longer or knowing more can change what one finds",
+  "people": "it is about things, not about rating people’s faces or bodies"
+ },
+ "can": {
+  "view": {
+   "claim": "recognize",
+   "does": "tells which view somebody speaks for"
+  },
+  "follow": {
+   "claim": "explain",
+   "does": "says what follows from a view"
+  },
+  "slow": {
+   "claim": "produce",
+   "does": "finds more by looking longer"
+  },
+  "show": {
+   "claim": "produce",
+   "does": "chooses things and gives reasons"
+  },
+  "eyes": {
+   "claim": "transfer",
+   "does": "tries to see what somebody else finds beautiful"
+  }
+ },
+ "errors": {
+  "thing-and-looker-swapped": {
+   "looks": "takes one view for the opposite one",
+   "suggests": "both speak about the same shell",
+   "next": "ask: would it still be beautiful with nobody there?"
+  },
+  "overlooks-that-it-takes-two": {
+   "looks": "overlooks that the speaker names both",
+   "suggests": "one half is easier to hear",
+   "next": "ask: does the speaker name one or two?"
+  },
+  "not-what-this-view-says": {
+   "looks": "gives an answer that this view would not give",
+   "suggests": "may be giving their own",
+   "next": "say the view again in one sentence, then ask: and so?"
+  },
+  "only-for-the-eyes": {
+   "looks": "thinks of looks only",
+   "suggests": "beautiful is mostly said of what one sees",
+   "next": "ask: what is beautiful with your eyes shut?"
+  },
+  "price-or-fame": {
+   "looks": "goes by money or a famous name",
+   "suggests": "it seems to be a proof",
+   "next": "ask: what in the thing itself do you see?"
+  },
+  "no-reason-given": {
+   "looks": "takes repeating for a reason",
+   "suggests": "it feels plain",
+   "next": "ask: which part of it?"
+  },
+  "all-must-agree": {
+   "looks": "thinks that one of two people must be wrong, or that nobody may differ",
+   "suggests": "with sums it is so",
+   "next": "ask: what does each one notice?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-beauty-live",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "beau",
+    "groups": {
+     "t": "in the thing",
+     "v": "in the one who looks or listens",
+     "b": "it takes both"
+    },
+    "items": [
+     {
+      "t": "“The shell is beautiful, even if nobody ever finds it.”",
+      "g": "t",
+      "e": {
+       "v": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“Who does not see it has overlooked something.”",
+      "g": "t",
+      "e": {
+       "v": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“Sunsets were beautiful before there were people.”",
+      "g": "t",
+      "e": {
+       "v": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“Its beauty is a part of it, like its weight.”",
+      "g": "t",
+      "e": {
+       "v": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“On an empty island this flower is just as beautiful.”",
+      "g": "t",
+      "e": {
+       "v": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“The tune is beautiful, also when all are asleep.”",
+      "g": "t",
+      "e": {
+       "v": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“The picture is beautiful, whatever anyone says.”",
+      "g": "t",
+      "e": {
+       "v": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“The shell is a shell. The beauty is my feeling.”",
+      "g": "v",
+      "e": {
+       "t": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“With nobody there, nothing would be beautiful.”",
+      "g": "v",
+      "e": {
+       "t": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“For me it is beautiful, and for you it is not. Fine.”",
+      "g": "v",
+      "e": {
+       "t": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“Beauty is like a tickle: the feather does not have it.”",
+      "g": "v",
+      "e": {
+       "t": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“Your heart makes it beautiful, not the paint.”",
+      "g": "v",
+      "e": {
+       "t": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“Nothing is beautiful by itself. We only find it so.”",
+      "g": "v",
+      "e": {
+       "t": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“Beauty is in my head, not in the hills.”",
+      "g": "v",
+      "e": {
+       "t": "thing-and-looker-swapped",
+       "b": "wrong-group"
+      }
+     },
+     {
+      "t": "“The shell brings the shape, and I bring the eyes.”",
+      "g": "b",
+      "e": {
+       "t": "overlooks-that-it-takes-two",
+       "v": "overlooks-that-it-takes-two"
+      }
+     },
+     {
+      "t": "“It needs a song, and it needs someone who listens.”",
+      "g": "b",
+      "e": {
+       "t": "overlooks-that-it-takes-two",
+       "v": "overlooks-that-it-takes-two"
+      }
+     },
+     {
+      "t": "“Something in the picture calls, something in me answers.”",
+      "g": "b",
+      "e": {
+       "t": "overlooks-that-it-takes-two",
+       "v": "overlooks-that-it-takes-two"
+      }
+     },
+     {
+      "t": "“Take away the stars or take away us, and it is gone.”",
+      "g": "b",
+      "e": {
+       "t": "overlooks-that-it-takes-two",
+       "v": "overlooks-that-it-takes-two"
+      }
+     },
+     {
+      "t": "“Beauty is a meeting, like a handshake.”",
+      "g": "b",
+      "e": {
+       "t": "overlooks-that-it-takes-two",
+       "v": "overlooks-that-it-takes-two"
+      }
+     },
+     {
+      "t": "“The flower does its part, and so do you.”",
+      "g": "b",
+      "e": {
+       "t": "overlooks-that-it-takes-two",
+       "v": "overlooks-that-it-takes-two"
+      }
+     },
+     {
+      "t": "“Half of it is in the tune, and half is in my ear.”",
+      "g": "b",
+      "e": {
+       "t": "overlooks-that-it-takes-two",
+       "v": "overlooks-that-it-takes-two"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-it",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "foll",
+    "items": [
+     {
+      "id": "valley",
+      "show": "One view says: beauty is in the thing itself. In a far valley grows a flower that nobody has ever seen.",
+      "a": "It can be beautiful all the same.",
+      "no": {
+       "It needs somebody to see it.": "not-what-this-view-says",
+       "It is not beautiful.": "not-what-this-view-says"
+      }
+     },
+     {
+      "id": "valley2",
+      "show": "One view says: beauty is only in the one who looks. In a far valley grows a flower that nobody has ever seen.",
+      "a": "It is not beautiful so far.",
+      "no": {
+       "It has been beautiful all along.": "not-what-this-view-says",
+       "It is beautiful, for it is a flower.": "not-what-this-view-says"
+      }
+     },
+     {
+      "id": "song",
+      "show": "One view says: beauty is only in the one who listens. Ana has tears in her eyes at a song. Ben yawns.",
+      "a": "neither of them",
+      "no": {
+       "Ben, for the song is beautiful": "all-must-agree",
+       "Ana, for it is only a song": "all-must-agree"
+      }
+     },
+     {
+      "id": "song2",
+      "show": "One view says: beauty is in the thing itself. Ana finds a song beautiful. Ben hears nothing in it.",
+      "a": "He may have missed something.",
+      "no": {
+       "For him it is not beautiful.": "not-what-this-view-says",
+       "He is no friend of hers.": "all-must-agree"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "Kim says: “This bridge is beautiful.” Leo asks why.",
+      "a": "Its lines swing like a wave.",
+      "no": {
+       "It is beautiful because it just is.": "no-reason-given",
+       "It cost forty million dollars.": "price-or-fame"
+      }
+     },
+     {
+      "id": "shut",
+      "show": "You shut your eyes.",
+      "a": "a tune",
+      "no": {
+       "a rainbow": "only-for-the-eyes",
+       "a painted wall": "only-for-the-eyes"
+      }
+     },
+     {
+      "id": "sad",
+      "show": "A slow song is sad. Nora plays it again and again.",
+      "a": "Yes, it can move us.",
+      "no": {
+       "No, for sad is sad.": "no-reason-given",
+       "Only if all agree.": "all-must-agree"
+      }
+     },
+     {
+      "id": "museum",
+      "show": "A museum paid a lot for a painting. Tom has looked at it for a long time and does not like it.",
+      "a": "Tom may see it that way.",
+      "no": {
+       "So much money proves that it is beautiful.": "price-or-fame",
+       "Tom is not clever.": "all-must-agree"
+      }
+     },
+     {
+      "id": "proof",
+      "show": "A woman who works with numbers calls a short piece of thinking “beautiful.”",
+      "a": "It is simple, and all of it fits.",
+      "no": {
+       "It has curly gold letters.": "only-for-the-eyes",
+       "She means tasty.": "only-for-the-eyes"
+      }
+     },
+     {
+      "id": "city",
+      "show": "Sam found the noise of the city ugly. For a week Sam wrote down every sound. Now Sam finds some of them beautiful.",
+      "a": "the way Sam listens",
+      "no": {
+       "the noise of the city": "thing-and-looker-swapped",
+       "nothing, it was a joke": "not-in-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-minutes-on-one-thing",
+   "can": "slow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a crumpled sheet of paper in the light of a lamp",
+      "more": "edges, shadows, tiny hills"
+     },
+     {
+      "thing": "a leaf held up against the light of the window",
+      "more": "veins like roads, tiny holes, a lighter edge"
+     },
+     {
+      "thing": "the palm of your own hand",
+      "more": "lines, colors, how it changes when it closes"
+     },
+     {
+      "thing": "a drop of water on a plate",
+      "more": "the bright dot, the round rim, things upside down in it"
+     }
+    ]
+   },
+   "materials": "{thing} | a clock",
+   "setup": "before you start each of you says: beautiful, not beautiful, or hard to say",
+   "ask": "look for three minutes and say one thing at a time that you notice, in turns | when it gets quiet, wait; then more comes | some have found: {more} | then ask: what would you say now: beautiful or not? has anything changed: the thing, or how you look? | whoever still finds it dull says one thing that they noticed",
+   "watch": [
+    {
+     "see": "finds something after the quiet",
+     "means": "looking takes time",
+     "next": "ask: would you have seen it in ten seconds?"
+    },
+    {
+     "see": "still finds it dull",
+     "means": "that is a fair result",
+     "next": "ask: what would you rather look at for three minutes? do that one"
+    },
+    {
+     "see": "says beautiful to please you",
+     "means": "it may sound like the right answer",
+     "next": "say something that you find dull about it"
+    }
+   ],
+   "safety": "do not look into the lamp or at the sun; a hand is looked at, not judged"
+  },
+  {
+   "id": "a-museum-on-the-windowsill",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "theme": "things nobody meant to be beautiful",
+      "eg": "a spring from a pen, a bottle cap, a leaf with a hole"
+     },
+     {
+      "theme": "beautiful with your eyes shut",
+      "eg": "rustling paper, a smooth stone, a smell of orange peel"
+     },
+     {
+      "theme": "beautiful and old",
+      "eg": "a worn wooden spoon, a faded cloth, a key"
+     },
+     {
+      "theme": "beautiful because of a story",
+      "eg": "a ticket, a mended cup, a drawing by somebody"
+     }
+    ]
+   },
+   "materials": "a shelf or a table | small cards and a pencil",
+   "setup": "open a museum with five things | its name: {theme}",
+   "ask": "your child looks for the things at home; some that would do: {eg} | writes a card for each one: beautiful because ... | rule: the reason must point to something that a visitor can see, hear, feel or be told | then you are the visitor: ask at one thing: I do not see it; can you show me? | at the end choose one thing each to add, and say why",
+   "watch": [
+    {
+     "see": "the reason points to something in the thing",
+     "means": "one can talk about beauty",
+     "next": "ask: could somebody notice that and still not like it?"
+    },
+    {
+     "see": "writes: because it is nice",
+     "means": "that is how it starts",
+     "next": "ask: which part? what if that part were gone?"
+    },
+    {
+     "see": "asks: is it right?",
+     "means": "looks for a key",
+     "next": "say: there is none; is the reason clear to a visitor?"
+    }
+   ],
+   "safety": "only your own things; small ones out of reach of a child under 3 or one who mouths things"
+  },
+  {
+   "id": "borrow-somebody-else-s-eyes",
+   "can": "eyes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "a grown-up at home",
+      "an older person",
+      "somebody your child’s age",
+      "a person who makes things: a cook, a gardener, a singer"
+     ],
+     "what": [
+      "a piece of music",
+      "a place",
+      "something for everyday use"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "the person: {who}; you both know them well | the question: is there {what} that you find beautiful?",
+   "ask": "your child asks: what in it? since when? was there a time when you did not find it so? | listens to the end and writes down one sentence | then goes to it or listens to it, if one can, and looks for exactly that | tells the person: I found it, or: I do not find it yet | ask at home: does one have to like it to understand it? is it in the thing, in the person, or both?",
+   "watch": [
+    {
+     "see": "finds what the other one meant",
+     "means": "can follow another eye or ear",
+     "next": "ask: do you like it, too, now? one need not"
+    },
+    {
+     "see": "says: that is not beautiful",
+     "means": "one’s own taste is quick",
+     "next": "ask: what did the other one say about it? can you find that part?"
+    },
+    {
+     "see": "the person does not want to say",
+     "means": "it can be private",
+     "next": "say thank you and ask somebody else"
+    }
+   ],
+   "safety": "only people you both know well; you are there"
+  }
+ ],
+ "left_out": {
+  "which view is right": "an open question",
+  "who is beautiful": "people are not rated here",
+  "which picture or song is better": "a matter of taste; looking-at-art-and-talking-about-it helps to describe",
+  "the word aesthetics": "may stand in the page, is not asked"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/beauty/ (opened)"
+ ],
+ "lines": {
+  "beau": "where is beauty for this speaker?",
+  "beau.t": "for this speaker it is there, whether anybody notices it or not",
+  "beau.v": "for this speaker it is a feeling in a person, not a part of the thing",
+  "beau.b": "this speaker names both: the thing and the one who meets it",
+  "foll.valley": "what does this view say?",
+  "foll.valley.why": "for this view nobody has to look",
+  "foll.valley2": "what does this view say?",
+  "foll.valley2.why": "for this view it takes somebody who feels it",
+  "foll.song": "who is wrong, by this view?",
+  "foll.song.why": "each one feels what they feel; this view knows no wrong here",
+  "foll.song2": "what could this view say about Ben?",
+  "foll.song2.why": "if beauty is in the song, one can overlook it; perhaps he hears it on the third listen",
+  "foll.bridge": "which answer gives a reason?",
+  "foll.bridge.why": "the reason points to something that Leo can look at, too",
+  "foll.shut": "what can you still find beautiful?",
+  "foll.shut.why": "beauty is not only for the eyes: sounds, smells and ideas, too",
+  "foll.sad": "can something sad be beautiful?",
+  "foll.sad.why": "many people seek out sad songs and stories because these move them",
+  "foll.museum": "what is fair to say?",
+  "foll.museum.why": "a price tells what somebody paid; Tom could say what he sees, and hear what others see",
+  "foll.proof": "what may she mean?",
+  "foll.proof.why": "people also call ideas beautiful, often when something hard becomes clear in a few steps",
+  "foll.city": "what has changed?",
+  "foll.city.why": "the sounds are the same; attention can change what one finds"
+ }
+}

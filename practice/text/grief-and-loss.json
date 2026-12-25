@@ -1,0 +1,239 @@
+{
+ "title": "Grief and loss",
+ "intro": "Your child is learning what grief is: what people feel after losing somebody or something that mattered. Your child also learns plain words for dying, that they did not cause it, and that there is no right way to feel.",
+ "errors": {},
+ "tasks": {
+  "clear-words-for-a-hard-question": {
+   "title": "Clear words, hard question",
+   "materials": "Nothing is needed.",
+   "setup": "Tell this story: Mia's old dog Bo was very ill and has died. Mia asks, \"{q}\" The first answer is, \"{soft}\" The second is, \"{true}\"",
+   "say": "Read both answers. Ask, \"What might Mia think after the first one?\" Some children may think this: \"{trap}\" Ask, \"Which one is clearer? How would you say it to Mia in your own words?\" Say, \"It is fine to say died and dead. It is also fine to say: I do not know.\" Ask, \"Is there anything you would like to know about it?\" Answer in short, true sentences, and stop when your child has had enough.",
+   "watch": [
+    {
+     "see": "Uses the words dead or died calmly.",
+     "means": "Your child may have a clear picture.",
+     "next": "Ask nothing more. Your child may lead."
+    },
+    {
+     "see": "Says that Bo is asleep or will come back.",
+     "means": "Your child has perhaps heard it told so.",
+     "next": "Say, \"A sleeping dog breathes and wakes up. Bo's body has stopped working, and it does not start again.\""
+    },
+    {
+     "see": "Asks the same question again and again.",
+     "means": "That is usual. It takes time to take in.",
+     "next": "Answer again in the same words."
+    },
+    {
+     "see": "Asks something you cannot answer.",
+     "means": "Your child is thinking about it.",
+     "next": "Say, \"I do not know. People believe different things about that. In our family some of us think this,\" and tell what that is."
+    },
+    {
+     "see": "Becomes quiet, or walks away.",
+     "means": "Your child may have had enough, or may be thinking of somebody.",
+     "next": "Let it be, and say, \"You can ask me at any time.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use this on an ordinary day. If somebody close to your child has died, left or is very ill right now, leave the card, talk about that itself, and go by what your child asks. Your child need not tell anything of their own. Never say asleep, put to sleep, gone away or lost: a child may wait, or be afraid of going to sleep.",
+   "values": {
+    "he may wake up; sleeping is dangerous": "He may wake up. Sleeping is dangerous.",
+    "perhaps it is true, and nobody wants to tell me": "Perhaps it is true, and nobody wants to tell me.",
+    "that cannot be right; what else is not true?": "That cannot be right. What else is not true?",
+    "the doctor may do that to me when I go to sleep": "The doctor may do that to me when I go to sleep."
+   }
+  },
+  "no-right-way": {
+   "title": "No right way",
+   "materials": "Paper and crayons, if your child likes.",
+   "setup": "Tell this story: the grandmother of four cousins has died. Today {one}.",
+   "say": "Ask, \"Does {who} miss Grandma?\" We cannot see it from outside, and it may well be so. Some reasons may be these: {maybe}. Ask, \"What could somebody say or do who sits beside {who}?\" One way is to {near}. Say, \"There is no right way, and no date by which it has to be over. It can be gone for an hour and come back.\" Your child may draw how a day like that goes up and down.",
+   "watch": [
+    {
+     "see": "Says that can be grief too.",
+     "means": "Your child may see that grief has many faces.",
+     "next": "Ask, \"And what if {who} does it another way tomorrow?\""
+    },
+    {
+     "see": "Says {who} did not love Grandma.",
+     "means": "Many people think so.",
+     "next": "Say, \"One can love somebody very much and laugh or play. It comes and goes.\""
+    },
+    {
+     "see": "Says what one ought to feel.",
+     "means": "Your child may have heard that.",
+     "next": "Say, \"Nobody has to cry, and nobody has to stop crying.\""
+    },
+    {
+     "see": "Tells of somebody of their own.",
+     "means": "Your child trusts you with it.",
+     "next": "Listen, and say the name of the one who died or left. Give no advice, and do not say, \"You will get over it.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use this on an ordinary day. If somebody close to your child has died, left or is very ill right now, leave the card, talk about that itself, and go by what your child asks. Your child need not tell anything of their own. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "Ana laughs loudly at lunch after the funeral": "Ana laughs loudly at lunch after the funeral",
+    "she remembered something funny that Grandma did; her body needed a rest from being sad": "she remembered something funny that Grandma did, or her body needed a rest from being sad",
+    "he is angry that she is dead; everything feels too much": "he is angry that she is dead, and everything feels too much",
+    "she can only think of it for a little at a time; playing helps her": "she can only think of it for a little at a time, and playing helps her",
+    "worry and sadness can be felt in the body; he may be afraid that somebody else will die": "worry and sadness can be felt in the body, and he may be afraid that somebody else will die",
+    "laugh with her; nobody has to be sad all day": "laugh with her, since nobody has to be sad all day",
+    "say: it is a hard day, and I am here; but nobody gets hurt": "say that it is a hard day and that you are here, but that nobody gets hurt",
+    "play along; she will come when she wants to talk": "play along, and she will come when she wants to talk",
+    "stay with him and tell a grown-up, who also asks whether he is ill": "stay with him and tell a grown-up, who also asks whether he is ill"
+   }
+  },
+  "it-was-not-because-of-you": {
+   "title": "It was not because of you",
+   "materials": "Nothing is needed.",
+   "setup": "Tell this story: {story} {who} thinks, \"{thinks}.\"",
+   "say": "Ask, \"What would you like to say to {who}?\" Say it clearly: \"No, it was not because of you.\" Then give the reason: {no}. Ask, \"Why do children think such a thing?\" One answer: when nobody explains it, one looks for a reason, and the nearest one is oneself. Ask, \"Whom could {who} tell this thought to?\"",
+   "watch": [
+    {
+     "see": "Says it is not the child's fault, and why.",
+     "means": "Your child may see that thoughts and noise do not cause such things.",
+     "next": "Ask, \"How often may {who} need to hear it?\" The answer is many times."
+    },
+    {
+     "see": "Says maybe a little.",
+     "means": "Your child may be looking for a reason too.",
+     "next": "Say, \"No, not a little. Grown-ups decide such things, and illness comes from illness.\""
+    },
+    {
+     "see": "Asks whether it was so with somebody of their own.",
+     "means": "Your child may carry such a thought.",
+     "next": "Stop the story and say clearly, \"It was not because of you.\" Tell what you know in short, true words."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use this on an ordinary day. If somebody close to your child has died, left or is very ill right now, leave the card, talk about that itself, and go by what your child asks. Your child need not tell anything of their own.",
+   "values": {
+    "if I had tidied my room, they would not have quarreled": "If I had tidied my room, they would not have quarreled",
+    "it was because I shouted at him": "It was because I shouted at him",
+    "I was too loud, so they gave me away": "I was too loud, so they gave me away",
+    "grown-ups part because of things between the grown-ups; no child causes it, and no child can mend it": "grown-ups part because of things between the grown-ups. A child does not cause it, and a child cannot mend it",
+    "his heart was ill; cross words do not make a heart stop; he knew many other days with her too": "his heart was ill, and cross words do not make a heart stop. He knew many other days with her too",
+    "grown-ups and a judge decide where a child lives; it is not a punishment, and he may miss both homes": "grown-ups and a judge decide where a child lives. It is not a punishment, and he may miss both homes"
+   }
+  },
+  "beside-somebody-who-grieves": {
+   "title": "Beside someone who grieves",
+   "materials": "Nothing is needed, or paper if you like.",
+   "setup": "Tell this story: {story} Then say, \"Tomorrow you see {who} again.\"",
+   "say": "Ask, \"What could one say? It may be short.\" Your child tries it while you are {who} and only nod. Then say, \"Hear these two. First: {push} Second: {near}\" Ask, \"How might each one feel to {who}? What could one do and not say?\" Some ideas are to {do}. Ask, \"And in two months, when all the others have stopped asking?\" Say, \"You cannot make it go away, and nobody expects it of you.\"",
+   "watch": [
+    {
+     "see": "Says something short and true.",
+     "means": "That is often enough.",
+     "next": "Ask, \"What if {who} does not want to talk?\" One can stay near, or say, \"I will ask you again.\""
+    },
+    {
+     "see": "Wants to cheer {who} up at once.",
+     "means": "Your child means it well.",
+     "next": "Ask, \"How is it when one is sad and somebody says, smile?\""
+    },
+    {
+     "see": "Is afraid to say the wrong thing.",
+     "means": "So are most grown-ups.",
+     "next": "Say, \"You can say just that: I do not know what to say, but I am here.\""
+    },
+    {
+     "see": "Is worried about a friend who says dark things.",
+     "means": "Your child may know something serious.",
+     "next": "Listen, and say, \"That is for grown-ups, and I will help. If a friend wants to die or to hurt themselves, a grown-up is told at once, promise or no promise.\" Call or text 988, day or night. Call 911 if it is happening now."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use this on an ordinary day. If somebody close to your child has died, left or is very ill right now, leave the card, talk about that itself, and go by what your child asks. Your child need not tell anything of their own.",
+   "values": {
+    "keep a seat free; bring the homework; ask him to play as before": "keep a seat free, bring the homework and ask him to play as before",
+    "draw him; listen to a rabbit story, twice too": "draw him, and listen to a rabbit story, twice too",
+    "go with him to post a card; sit beside him on the bus": "go with him to post a card, and sit beside him on the bus"
+   }
+  },
+  "something-to-remember-by": {
+   "title": "Something to remember by",
+   "materials": "What you have at home: paper, a box, a pencil.",
+   "setup": "Do this only if your child would like it, and no is fine. It can be for a person, an animal, a home or a place, near or long ago. Today's idea: {idea}.",
+   "say": "Your child decides who or what it is for, and need not say. You may make one too. Say the name aloud, if you both like. Ask only, \"Where shall it live?\" Do not say, \"Do not be sad,\" or, \"They would want you to smile.\"",
+   "watch": [
+    {
+     "see": "Makes it and tells a story.",
+     "means": "Your child likes to remember.",
+     "next": "Listen. You may add one small thing that you remember."
+    },
+    {
+     "see": "Cries.",
+     "means": "Your child may be missing somebody, and crying is all right.",
+     "next": "Stay and say, \"I am here.\" Offer tissues, and a hug if your child wants one."
+    },
+    {
+     "see": "Does not want to.",
+     "means": "That is a full answer.",
+     "next": "Put it away and say, \"If you ever want to.\""
+    },
+    {
+     "see": "Thinks of nobody.",
+     "means": "That may be so.",
+     "next": "Make something for a place or a day that was good."
+    },
+    {
+     "see": "Does not sleep or eat well for many weeks, will not go to school, or keeps away from everybody.",
+     "means": "The grief may be too heavy for you to carry alone with your child.",
+     "next": "Talk to your child's doctor or a counselor. A grief group for children can help. Do not wait for a certain date."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "No candle: a child does not handle fire. Scissors are blunt, used sitting down. For keepsakes that cannot be replaced, use a copy.",
+   "values": {
+    "write or draw three small things that one could hear, smell or see": "write or draw three small things that one could hear, smell or see",
+    "fill a small box with things and slips of paper": "fill a small box with things and slips of paper",
+    "write a letter that nobody posts": "write a letter that nobody posts",
+    "find a song that belongs to them and listen to it together": "find a song that belongs to them and listen to it together",
+    "write or draw how a favorite dish of theirs is made": "write or draw how a favorite dish of theirs is made"
+   }
+  }
+ }
+}

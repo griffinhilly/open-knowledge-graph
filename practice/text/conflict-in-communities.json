@@ -1,0 +1,145 @@
+{
+ "title": "Conflicts where people live",
+ "intro": "Your child is learning that a conflict is there when people want things that do not go together, or seem not to. Behind what somebody demands there is a reason, and the reasons may fit together.",
+ "errors": {
+  "takes-demand-for-reason": {
+   "means": "People begin with what they demand.",
+   "next": "Ask, \"Why do they want that? Is the answer in the sentence?\""
+  },
+  "takes-reason-for-demand": {
+   "means": "A reason can sound like a wish, too.",
+   "next": "Ask, \"Does it tell the other one what to do?\""
+  },
+  "one-must-lose": {
+   "means": "A conflict can look like a game to be won.",
+   "next": "Ask, \"How will the other one act next week?\""
+  },
+  "half-for-each": {
+   "means": "Half and half sounds fair.",
+   "next": "Ask, \"What does each one need it for?\""
+  },
+  "talk-it-out-with-a-bully": {
+   "means": "Talking is mostly good.",
+   "next": "Say, \"Here a grown-up has to step in.\""
+  },
+  "just-swallow-it": {
+   "means": "Quiet can look like peace.",
+   "next": "Ask, \"How will it be for this one tomorrow?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "demand-or-reason": {
+   "title": "Demand or reason?",
+   "about": "This checks whether your child can tell a demand from the reason behind it."
+  },
+  "which-way-fits": {
+   "title": "Which way fits?",
+   "about": "This checks whether your child can find the way out that fits the reasons."
+  },
+  "two-doors-one-wall": {
+   "title": "Two doors, one wall",
+   "materials": "Four slips of paper.",
+   "setup": "Tell of two made-up neighbors: {a}, and {b}. Write what each one wants on a slip each. Put the reasons on two more slips, turned over: {ra}, and {rb}.",
+   "say": "You play the two neighbors, and your child is the one in the middle. First, each neighbor tells their side and nobody cuts in. Second, your child repeats, \"So for you it is about ...\" Third, and only then, look for five ways out, silly ones too. Turn over the reasons and ask, \"Which way fits both?\" One way: {way}. Ask, \"What if no way fits both?\" Then there are turns, lots, or asking somebody both trust.",
+   "watch": [
+    {
+     "see": "Repeats what each one said.",
+     "means": "Your child listens before solving.",
+     "next": "As the neighbor say, \"Yes, that is just it.\""
+    },
+    {
+     "see": "Decides at once who is right.",
+     "means": "Your child wants to end it.",
+     "next": "As the other neighbor say, \"You have not heard me yet.\""
+    },
+    {
+     "see": "Finds only half for each.",
+     "means": "That is a well-known way out.",
+     "next": "Ask, \"What do they need it for?\""
+    },
+    {
+     "see": "Says that it is like that at home.",
+     "means": "The talk is close to life.",
+     "next": "Listen, and do not make a game of it. If your child is afraid of somebody, get help."
+    }
+   ],
+   "safety": "Use made-up people only."
+  },
+  "say-it-so-they-can-hear-it": {
+   "title": "Say it so they hear",
+   "materials": "You need nothing for this.",
+   "setup": "Say this angry sentence in a funny voice: \"{angry}\"",
+   "say": "Your child turns it into a sentence with three parts: what happened, how it is for me, and what I would like. One way: \"{better}\" Say both to each other. Ask, \"Which one would make you want to listen? What may the other one answer?\" It may be no. Then your child makes up an angry sentence, and you turn it around. Ask, \"When is a loud STOP right?\" When somebody hurts you or does not stop.",
+   "watch": [
+    {
+     "see": "Says what happened with no name-calling.",
+     "means": "Your child keeps the deed and the person apart.",
+     "next": "Ask, \"Which word made the difference?\""
+    },
+    {
+     "see": "Says \"I feel that you are mean.\"",
+     "means": "It sounds like the new way and is the old one.",
+     "next": "Ask, \"What did they do?\" Say just that."
+    },
+    {
+     "see": "Finds it silly.",
+     "means": "It sounds stiff.",
+     "next": "Say it in your own words. Only the three parts count."
+    }
+   ],
+   "safety": "When somebody hurts or scares your child, nice sentences are not the job. Your child should stop, get away and tell a grown-up."
+  },
+  "one-yard-four-wishes": {
+   "title": "One yard, four wishes",
+   "materials": "A big sheet of paper and pencils. Also four slips that say: we want to play ball, we want to grow vegetables, we want to sit in peace, and we want to hold parties.",
+   "setup": "Make up a place: {place}. Four groups get one slip each.",
+   "say": "Your child asks each group why, and writes a reason on the slip while you answer for them. Then your child draws a plan. Ask, \"What can be in one place at different times? What needs its own corner?\" Each group says one thing it likes and one thing that is hard for it. Change the plan once. Then tell this: {extra}. Ask, \"What now? Who should decide in the end, by a vote, by lots or in a council? What would the smallest group say to that?\"",
+   "watch": [
+    {
+     "see": "Uses time, not only space.",
+     "means": "Your child finds more than half and half.",
+     "next": "Ask, \"Who sees to it that they keep to it?\""
+    },
+    {
+     "see": "Gives the largest group everything.",
+     "means": "Most votes can feel like fair.",
+     "next": "Ask as the smallest group, \"And we?\""
+    },
+    {
+     "see": "Wants all to be glad.",
+     "means": "That is kind, and not always possible.",
+     "next": "Ask, \"Who gets less here? How could one tell them?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "dem": "What do we hear, a demand or the reason behind one? Tap one. Then tap the check mark.",
+  "dem.f": "It says what the other one must do or leave.",
+  "dem.g": "It says what somebody needs, or is worried about.",
+  "fits.orange": "What fits both reasons? Tap one. Then tap the check mark.",
+  "fits.orange.why": "Each one gets all of what they need. Half each would leave both with too little.",
+  "fits.drums": "What fits both reasons? Tap one. Then tap the check mark.",
+  "fits.drums.why": "Kim still plays, and the baby sleeps.",
+  "fits.window": "What fits both? Tap one. Then tap the check mark.",
+  "fits.window.why": "Air comes in, and the papers stay where they are.",
+  "fits.field": "What is fair here? Tap one. Then tap the check mark.",
+  "fits.field.why": "Sometimes nothing fits both at once. Then turns or lots are a fair way.",
+  "fits.pushed": "What is right? Tap one. Then tap the check mark.",
+  "fits.pushed.why": "These two are not equals in a quarrel. Tom is being hurt again and again. Once would be enough to tell. It is not his fault.",
+  "fits.hear": "What should somebody do? Tap one. Then tap the check mark.",
+  "fits.hear.why": "Silence is no yes. The playground touches Mrs. Oak more than anybody.",
+  "fits.say": "Which sentence will help most? Tap one. Then tap the check mark.",
+  "fits.say.why": "It says what happened and what Eva would like, and it calls Raj no names.",
+  "fits.good": "What does this show? Tap one. Then tap the check mark.",
+  "fits.good.why": "Because they argued, they looked at the yard anew.",
+  "fits.calm": "What is a good next step? Tap one. Then tap the check mark.",
+  "fits.calm.why": "You listen better when you are calm. But the talk does take place.",
+  "fits.mid": "What is Zoe's job? Tap one. Then tap the check mark.",
+  "fits.mid.why": "The two find their own way. Zoe sees to it that both are heard."
+ }
+}

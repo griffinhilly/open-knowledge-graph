@@ -1,0 +1,515 @@
+{
+ "topic": "history-all-around-us",
+ "understand": {
+  "where": "history is in words, food, signs, keyboards, games and habits, not only in old houses and museums",
+  "words": "words tell who met whom: English took words from Inuit, Taíno, Nahua, Hawaiian, Arabic, Hindi and many other speakers",
+  "reasons": "odd things often have a reason that is over; the thing stayed",
+  "change": "things that feel as old as the hills may be young, and the other way around; a custom may have begun last year",
+  "check": "a good story about where something comes from may be wrong; look it up in two places",
+  "now": "what is ordinary today will be interesting later, and it is the ordinary that nobody writes down"
+ },
+ "can": {
+  "words": {
+   "claim": "recognize",
+   "does": "finds out from its meaning who gave English a word"
+  },
+  "why": {
+   "claim": "recognize",
+   "does": "asks what lies behind an everyday thing"
+  },
+  "shelf": {
+   "claim": "transfer",
+   "does": "follows an everyday thing back through time"
+  },
+  "day": {
+   "claim": "produce",
+   "does": "writes down an ordinary day for people in 100 years"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "checks a nice story about where something comes from"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "knows part of the story",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  },
+  "always-been-so": {
+   "looks": "thinks a thing was always as it is now",
+   "suggests": "has known it so all its life",
+   "next": "ask: when did somebody do it for the first time?"
+  },
+  "only-museums": {
+   "looks": "thinks everyday things have no history",
+   "suggests": "history sounds like kings",
+   "next": "ask: who made this, and how was it before?"
+  },
+  "story-is-proof": {
+   "looks": "takes a good story for a fact",
+   "suggests": "it explains so nicely",
+   "next": "ask: who says so? where could we check?"
+  },
+  "old-means-better": {
+   "looks": "thinks the first way is the only right one",
+   "suggests": "wants to know what is real",
+   "next": "ask: who does it differently, and do they like it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-gave-us-this-word",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "word",
+    "pairs": [
+     {
+      "q": "kayak: a hunting boat of skins in the Arctic",
+      "a": "the Inuit",
+      "near": [
+       "Hawaiians",
+       "the Taíno"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "barbecue: from the wooden rack for roasting on a Caribbean island",
+      "a": "the Taíno",
+      "near": [
+       "the Nahua",
+       "the Inuit"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "tomato: from tomatl, a fruit grown in Mexico",
+      "a": "the Nahua",
+      "near": [
+       "the Taíno",
+       "speakers of Hindi"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "ukulele: a small guitar played on islands in the Pacific",
+      "a": "Hawaiians",
+      "near": [
+       "Aboriginal people of Australia",
+       "speakers of Swahili"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "boomerang: a throwing stick from near Sydney",
+      "a": "Aboriginal people of Australia",
+      "near": [
+       "the Inuit",
+       "Hawaiians"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "safari: a journey, in East Africa",
+      "a": "speakers of Swahili",
+      "near": [
+       "speakers of Arabic",
+       "speakers of Greek"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "algebra: from al-jabr, in a math book from Baghdad",
+      "a": "speakers of Arabic",
+      "near": [
+       "speakers of Swahili",
+       "speakers of Greek"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "shampoo: from a word for pressing and rubbing, in India",
+      "a": "speakers of Hindi",
+      "near": [
+       "speakers of Arabic",
+       "the Nahua"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "kindergarten: a garden of children",
+      "a": "speakers of German",
+      "near": [
+       "speakers of Czech",
+       "speakers of Greek"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "robot: from robota, forced work, in a play from Prague",
+      "a": "speakers of Czech",
+      "near": [
+       "speakers of German",
+       "speakers of Greek"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "telephone: from tele, far, and phone, voice",
+      "a": "speakers of Greek",
+      "near": [
+       "speakers of German",
+       "speakers of Czech"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "llama: an animal that carries loads in the Andes",
+      "a": "speakers of Quechua",
+      "near": [
+       "the Nahua",
+       "the Taíno"
+      ],
+      "w": "m12"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-is-it-like-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "odd",
+    "items": [
+     {
+      "id": "stop",
+      "show": "In old photos from about 1940 the stop signs in the US are yellow.",
+      "a": "Signs can change over the years",
+      "no": {
+       "The photos show it wrong": "always-been-so",
+       "Stop signs have always been red": "always-been-so"
+      }
+     },
+     {
+      "id": "keys",
+      "show": "The top row of letters on a keyboard begins with Q W E R T Y. It was made for a typing machine in the 1870s.",
+      "a": "People were used to it",
+      "no": {
+       "It is the only order that works": "always-been-so",
+       "The first computers needed exactly this order of letters": "always-been-so"
+      }
+     },
+     {
+      "id": "broadway",
+      "show": "Broadway in New York runs crooked through straight streets. Part of it follows a path of the Lenape.",
+      "a": "People walked here before the city",
+      "no": {
+       "Streets are laid out crooked for fun": "only-museums",
+       "The Lenape built New York": "story-is-proof"
+      }
+     },
+     {
+      "id": "thursday",
+      "show": "Thursday is named after Thunor, a god of thunder. Hardly anybody thinks of him today.",
+      "a": "A word can outlive what it meant",
+      "no": {
+       "People who say Thursday believe in him": "story-is-proof",
+       "The name must be new": "always-been-so"
+      }
+     },
+     {
+      "id": "curb",
+      "show": "At many corners the sidewalk slopes down to the street. People in wheelchairs asked and fought for that.",
+      "a": "Many people, also with strollers",
+      "no": {
+       "Only people in wheelchairs": "only-museums",
+       "Nobody, for it was always like that": "always-been-so"
+      }
+     },
+     {
+      "id": "recipe",
+      "show": "Mia’s great-grandmother made the soup with turnips. Mia’s father makes it with corn.",
+      "a": "Both, for recipes change",
+      "no": {
+       "Only the old one, for it was first": "old-means-better",
+       "Neither, for real recipes stay the same": "always-been-so"
+      }
+     },
+     {
+      "id": "newcustom",
+      "show": "Two years ago a class began to plant a bulb for each new child. Now all say: we always do that.",
+      "a": "Yes, but it is a young one",
+      "no": {
+       "No, it is too new": "only-museums",
+       "Yes, it has always been there": "always-been-so"
+      }
+     },
+     {
+      "id": "hopscotch",
+      "show": "A website says: Roman soldiers played hopscotch. Researchers found no proof for that. In English it is first named in the 1600s.",
+      "a": "It was played by the 1600s",
+      "no": {
+       "Roman soldiers played it, for it says so": "story-is-proof",
+       "It was invented in the year 1600": "story-is-proof"
+      }
+     },
+     {
+      "id": "boring",
+      "show": "Leo writes down what he ate, what it cost and what he played on Tuesday. Ida says: “Who wants to read that?”",
+      "a": "People in 100 years",
+      "no": {
+       "Nobody, for nothing special happened": "only-museums",
+       "Only Leo’s teacher": "only-museums"
+      }
+     },
+     {
+      "id": "potato",
+      "show": "Potatoes were first grown in the Andes, in South America. About 1550 nobody in Ireland had seen one.",
+      "a": "It is younger than one may think",
+      "no": {
+       "It is as old as Ireland": "always-been-so",
+       "It cannot be called Irish, for potatoes are not": "old-means-better"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "a-well-traveled-shelf",
+   "can": "shelf",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "chocolate: cacao was used in what is now Ecuador more than 5,000 years ago; later sweet chocolate in Europe was made with sugar that enslaved people had to grow"
+     },
+     {
+      "start": "popcorn: people in Peru popped corn thousands of years ago"
+     },
+     {
+      "start": "a potato: first grown high in the Andes, 7,000 or more years ago"
+     },
+     {
+      "start": "a sticky note: in 1968 somebody wanted a very strong glue and got a weak one"
+     }
+    ]
+   },
+   "materials": "three things from a kitchen shelf or a drawer; the internet or a library book, together",
+   "setup": "child picks three things; you begin with: {start}",
+   "ask": "for each: where was it made? what is it made of? where was that first grown or thought of? | child guesses first, then you look it up in two places | draw a line for each on a sheet: who had it first, who carried it, how it came to you | not every trip was fair: ask did anybody have to work for it without pay | ask: which one has the longest trip? what surprised you?",
+   "watch": [
+    {
+     "see": "asks back more than once",
+     "means": "has got the trick",
+     "next": "ask: and before that?"
+    },
+    {
+     "see": "stops at: from the store",
+     "means": "that is what one sees",
+     "next": "say: the store got it from somewhere; what does the label say?"
+    },
+    {
+     "see": "finds two sources that differ",
+     "means": "is doing real work",
+     "next": "say: so we write: maybe; which one tells how it knows?"
+    }
+   ],
+   "safety": "you take the things down; no knives, cans with sharp edges, cleaning things or medicine | the internet with you beside it"
+  },
+  {
+   "id": "one-ordinary-day",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "day": "today",
+      "look": "what was for breakfast; what a snack costs; a sound in the street",
+      "when": "one year"
+     },
+     {
+      "day": "a Saturday",
+      "look": "a game and its rules; what was on a screen; what broke",
+      "when": "five years"
+     },
+     {
+      "day": "a school day",
+      "look": "what is in the bag; a joke; what one does while waiting",
+      "when": "ten years"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, an envelope",
+   "setup": "the day is {day}",
+   "ask": "child writes or draws what nobody would think of writing down: {look} | under each thing one sentence for somebody who has never seen it | date on it: day, month, year | ask: which word will they not understand? explain it | ask: what does this page not tell? whose day would look different? | into the envelope; write on it: open in {when}",
+   "watch": [
+    {
+     "see": "explains something ordinary",
+     "means": "sees its own time from outside",
+     "next": "ask: what will they find funny?"
+    },
+    {
+     "see": "writes only about something special",
+     "means": "thinks the rest is boring",
+     "next": "ask: what did you do with your hands today? what did you hear?"
+    },
+    {
+     "see": "does not want you to read it",
+     "means": "it is private",
+     "next": "leave it closed"
+    }
+   ],
+   "safety": "no address, no full names, no numbers; the child decides who reads it"
+  },
+  {
+   "id": "is-that-really-so",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "George Washington Carver invented peanut butter",
+      "truth": "no: others made it before him; he taught farmers much about peanuts and soil"
+     },
+     {
+      "tale": "the Liberty Bell cracked because it rang so hard for independence on July 4, 1776",
+      "truth": "no: the big crack came in the first half of the 1800s; and that it rang on that very day was made up in a story of 1847"
+     },
+     {
+      "tale": "Roman soldiers played hopscotch",
+      "truth": "nobody knows; there is no proof; the first notes in English are from the 1600s"
+     },
+     {
+      "tale": "ketchup was first made of tomatoes",
+      "truth": "no: older recipes used mushrooms, oysters or walnuts; the word may come from a fish sauce in China"
+     }
+    ]
+   },
+   "materials": "the internet or a library, together; paper",
+   "setup": "read it out like news: {tale}",
+   "ask": "ask: do you believe it? how sure, from 0 to 10? | ask: who could know? where may it be written down? | look in two places together: a museum, a dictionary, an encyclopedia | then: {truth} | ask: how sure are you now? why do people like to tell the first story? | child writes it anew with one of these words in it: proved, likely, nobody knows",
+   "watch": [
+    {
+     "see": "changes its number",
+     "means": "lets a source count",
+     "next": "ask: what would you need to see for a 10?"
+    },
+    {
+     "see": "says: then all is made up",
+     "means": "is let down by the first story",
+     "next": "say: no: some we know well; how can one tell?"
+    },
+    {
+     "see": "believes the nicer one",
+     "means": "it is nicer",
+     "next": "say: you may like it as a story; which one do we put in the book?"
+    }
+   ],
+   "safety": "the internet with you beside it"
+  }
+ ],
+ "left_out": {
+  "old buildings, street names and signs in your town": "community-history has them",
+  "the way to school, an object from home with a family story": "taken out: tells strangers where a child is, and not every family has or wants to show such things"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kayak",
+  "https://en.wikipedia.org/wiki/Barbecue",
+  "https://en.wikipedia.org/wiki/Tomato",
+  "https://en.wikipedia.org/wiki/Ukulele",
+  "https://en.wikipedia.org/wiki/Boomerang",
+  "https://en.wikipedia.org/wiki/Safari",
+  "https://en.wikipedia.org/wiki/Algebra",
+  "https://en.wikipedia.org/wiki/Shampoo",
+  "https://en.wikipedia.org/wiki/Kindergarten",
+  "https://en.wikipedia.org/wiki/Robot",
+  "https://en.wikipedia.org/wiki/Telephone",
+  "https://en.wikipedia.org/wiki/Llama (opened: word from Quechua, pack animal)",
+  "https://en.wikipedia.org/wiki/Stop_sign",
+  "https://en.wikipedia.org/wiki/QWERTY",
+  "https://en.wikipedia.org/wiki/Broadway_(Manhattan)",
+  "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week",
+  "https://en.wikipedia.org/wiki/Curb_cut",
+  "https://en.wikipedia.org/wiki/Hopscotch",
+  "https://en.wikipedia.org/wiki/Potato",
+  "https://en.wikipedia.org/wiki/Popcorn",
+  "https://en.wikipedia.org/wiki/Chocolate",
+  "https://en.wikipedia.org/wiki/Post-it_note",
+  "https://en.wikipedia.org/wiki/Ketchup",
+  "https://en.wikipedia.org/wiki/Liberty_Bell",
+  "https://en.wikipedia.org/wiki/George_Washington_Carver",
+  "https://en.wikipedia.org/wiki/Lenape",
+  "https://en.wikipedia.org/wiki/Nahuatl",
+  "from memory, please check: al- words; telescope",
+  "https://www.liverpoolmuseums.org.uk/stories/sugar-tea-and-pottery (opened: enslaved African people grew the cane; refined sugar was sold in Europe)",
+  "https://www.nps.gov/inde/learn/historyculture/stories-libertybell.htm"
+ ],
+ "lines": {
+  "word.m1": "Inuit and their neighbors in the Arctic have built kayaks for thousands of years, and Inuit live there today",
+  "word.m2": "the Spanish took over the word; people in the Caribbean who are Taíno keep the name alive today",
+  "word.m3": "the Aztecs spoke Nahuatl; more than a million people in Mexico speak it today",
+  "word.m4": "people from Portugal brought a small guitar in the 1800s; Hawaiians made it their own and named it",
+  "word.m5": "the word comes from an Aboriginal language of the Sydney region",
+  "word.m6": "Swahili had taken the word from Arabic; words travel more than once",
+  "word.m7": "many words that begin with al- came from Arabic",
+  "word.m8": "first it meant a massage; washing hair came later",
+  "word.m9": "a teacher named Fröbel thought up the name in 1840",
+  "word.m10": "the play is from 1920; the robots in it look like people",
+  "word.m11": "it was put together from two old Greek words; so was the word telescope, for seeing far",
+  "word.m12": "it came by way of Spanish; the Inca spoke Quechua, and millions of people in the Andes speak it today",
+  "word": "who gave English this word?",
+  "word.why": "the clue names a place or a piece of the old language",
+  "odd.stop": "What does it show?",
+  "odd.stop.why": "red paint faded too quickly then; since 1954 they have been red",
+  "odd.keys": "Why is it still so?",
+  "odd.keys.why": "the machine is gone, the row stayed; keyboards in France begin with A Z E R T Y",
+  "odd.broadway": "What do we learn?",
+  "odd.broadway.why": "the path was older than the city; Lenape people were pushed out of their homeland, and their nations live today in Oklahoma, Wisconsin and Ontario",
+  "odd.thursday": "What does that show?",
+  "odd.thursday.why": "Monday is the day of the moon; names stay when the reason is forgotten",
+  "odd.curb": "Who has it easier now?",
+  "odd.curb.why": "one group pushed for it, and all who roll something use it",
+  "odd.recipe": "Which one is the real soup?",
+  "odd.recipe.why": "people cook with what there is; each change tells about a time and a place",
+  "odd.newcustom": "Is it a tradition?",
+  "odd.newcustom.why": "each custom had a first time; this one is lucky: somebody knows when",
+  "odd.hopscotch": "What do we say?",
+  "odd.hopscotch.why": "a nice story is no proof; and the first note about a thing is not its first day",
+  "odd.boring": "Who may like to read it?",
+  "odd.boring.why": "ordinary days are what we would most like to know about the past, and few wrote them down",
+  "odd.potato": "What about Irish potato soup?",
+  "odd.potato.why": "farmers in what is now Peru and Bolivia grew potatoes for thousands of years; ships brought them to Europe later"
+ }
+}

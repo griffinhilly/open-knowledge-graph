@@ -1,0 +1,176 @@
+{
+ "title": "Timelines: what came first, and how long ago",
+ "intro": "Your child is learning that a timeline puts events in order and says when each was. The same length on the line always means the same time, somebody chooses what goes on it, and earlier does not mean the reason for.",
+ "errors": {
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet, or it may be a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair, or may be guessing.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  },
+  "bc-backward": {
+   "means": "Your child may take the larger BC number for the later year, since with other years that is so.",
+   "next": "Draw it: going left from year 1, the numbers grow."
+  },
+  "order-without-distance": {
+   "means": "Your child may know the order and not how far apart the events are. On many timelines all gaps look alike.",
+   "next": "Ask, \"How many years is that?\" Lay one step for each hundred."
+  },
+  "before-so-because": {
+   "means": "Your child may take what came first for the reason. One thing after the other sounds like a story.",
+   "next": "Ask, \"How could the first have led to the second?\""
+  },
+  "one-at-a-time": {
+   "means": "Your child may think one thing had to end before the next began, since a line looks like a row of beads.",
+   "next": "Draw both as bars, one under the other."
+  },
+  "all-of-it-is-there": {
+   "means": "Your child may think a timeline shows everything, because it looks finished.",
+   "next": "Ask, \"Who chose these?\""
+  },
+  "too-small-unit": {
+   "means": "Your child may not feel yet how long it is.",
+   "next": "Ask, \"How many of them would you need?\""
+  },
+  "too-big-unit": {
+   "means": "Your child may not feel yet how short it is.",
+   "next": "Ask, \"Would you see two events apart?\""
+  }
+ },
+ "tasks": {
+  "put-in-order": {
+   "title": "Put them in order",
+   "about": "This checks whether your child can put dated events in order, also with BC years."
+  },
+  "which-unit-fits": {
+   "title": "Which steps fit?",
+   "about": "This checks whether your child can choose hours, years or hundreds of years for a timeline."
+  },
+  "read-the-line": {
+   "title": "Read the line",
+   "about": "This checks whether your child can read gaps, overlaps and missing things on a timeline."
+  },
+  "walk-through-time": {
+   "title": "Walk through time",
+   "materials": "A roll of toilet paper with at least 50 sheets, slips of paper, a pencil, and books to hold it down.",
+   "setup": "Lay the roll along a hallway or outside, away from the stairs. One sheet is 100 years, and the end with you is today. Nobody runs on it, since it slips.",
+   "say": "Your child writes slips: first flight, 1903; printing press, about 1440; Cahokia, a large city on the Mississippi, about 1050; Claudia's birthday invitation, about 100; Cleopatra dies, 30 BC; the Great Pyramid, about 2600 BC. For each, your child guesses the spot, then counts sheets: \"How many hundreds back?\" Walk beside it, not on it. {walk}. Ask, \"Where is it crowded, and where empty? What could be in the empty part? How many sheets for a grown-up of 50?\" (half a sheet)",
+   "watch": [
+    {
+     "see": "Is amazed at the distance to the pyramid.",
+     "means": "Your child sees that long ago is not one time.",
+     "next": "Say, \"The first dinosaurs would need about two million sheets.\""
+    },
+    {
+     "see": "Puts all slips an equal way apart.",
+     "means": "Your child thinks of order only.",
+     "next": "Count sheets for the first two together."
+    },
+    {
+     "see": "Gets stuck at 30 BC.",
+     "means": "Counting past year 1 is new.",
+     "next": "Count to year 1 first, which is about 20 sheets, and then on."
+    }
+   ],
+   "safety": "Nobody runs on it, since it slips. Keep it off the stairs, and take it up at the end.",
+   "values": {
+    "at each sheet one name of a person who may have lived then, made up or real": "At each sheet, say the name of a person who may have lived then, made up or real",
+    "at each slip: what did people there not know yet?": "At each slip, ask what people there did not know yet",
+    "at each slip: what did they have for supper, perhaps?": "At each slip, ask what they may have had for supper",
+    "stop where you would like to spend one day, and say why": "Stop where you would like to spend one day, and say why"
+   }
+  },
+  "two-lines-one-story": {
+   "title": "Two lines, one story",
+   "materials": "Paper, a ruler and a pencil.",
+   "setup": "Here are two made-up people. {a}. {b}. Each gets one line, one under the other, with {scale}.",
+   "say": "Your child draws both lines to scale, with a dot for a day and a bar for a stretch. Ask, \"When were both alive? How old was the second one when {when}? Could they have met? Where?\" Your child makes up one more event for each and puts it in at the right spot. Ask, \"What is not on these lines, though it mattered to them?\"",
+   "watch": [
+    {
+     "see": "Draws a bar where the lines overlap.",
+     "means": "Your child sees time side by side.",
+     "next": "Ask, \"What else was going on in the world then?\""
+    },
+    {
+     "see": "Starts both lines at the same edge.",
+     "means": "Your child takes birth for the zero.",
+     "next": "Say, \"The same year has to lie under the same year.\""
+    },
+    {
+     "see": "Wants to do a line about their own life.",
+     "means": "Your child likes that.",
+     "next": "Do it gladly if your child asks. Your child alone chooses what goes on it."
+    }
+   ],
+   "safety": "These are made-up lives. Nobody has to give a birth date, a move or a loss. Some children do not know their beginnings."
+  },
+  "who-chose-the-dots": {
+   "title": "Who chose the dots?",
+   "materials": "Two strips of paper, a pencil, and a library book or the internet, used together.",
+   "setup": "The stretch is 1900 to 2000. Strip one is about {one}, and strip two about {two}.",
+   "say": "Each of you takes one strip and finds five events with a year, without showing it. Lay the strips side by side. Ask, \"Is one of them wrong? Would you think they are about the same 100 years? Does something on one touch something on the other? How could we find out whether it led to it?\" Together, choose five for one strip and ask, \"What had to go, and who may mind?\"",
+   "watch": [
+    {
+     "see": "Gives a reason for each choice.",
+     "means": "Your child sees that a timeline is made.",
+     "next": "Ask, \"What would somebody in Kenya or Peru have put in?\""
+    },
+    {
+     "see": "Puts on whatever turns up first.",
+     "means": "Your child is quick.",
+     "next": "Ask, \"Which of them changed something for many people?\""
+    },
+    {
+     "see": "Says the second happened because of the first.",
+     "means": "Your child looks for a story.",
+     "next": "Ask, \"How?\" If you cannot say how, write \"before\"."
+    }
+   ],
+   "safety": "Use the internet together."
+  }
+ },
+ "lines": {
+  "old": "Which one is the earliest? Tap them in order. Then tap the check mark.",
+  "old.why": "Before year 1 the numbers count down. So 2600 BC is earlier than 196 BC.",
+  "world": "Which one is the earliest? Tap them in order. Then tap the check mark.",
+  "world.why": "More than 300 years lie between the first two, and about 80 between the last two.",
+  "signs": "Which one is the earliest? Tap them in order. Then tap the check mark.",
+  "signs.why": "These are four ways to send words, all within 55 years.",
+  "travel": "Which one is the earliest? Tap them in order. Then tap the check mark.",
+  "travel.why": "From the first flight to the moon it took 66 years. Before that, nearly 600 years passed on this line.",
+  "rights": "Which one is the earliest? Tap them in order. Then tap the check mark.",
+  "rights.why": "More than 100 years lie between the first and the last.",
+  "backward": "Which one is the earliest? Tap them in order. Then tap the check mark.",
+  "backward.why": "BC years count down to year 1, and then the years count up. There is no year zero.",
+  "unit": "You draw a timeline of it. Which steps do you mark? Tap one. Then tap the check mark.",
+  "unit.h": "It all happens within one day.",
+  "unit.y": "It takes some years, at most a lifetime.",
+  "unit.c": "It is much longer than one life.",
+  "line.cleo": "To which is Cleopatra closer in time? Tap one. Then tap the check mark.",
+  "line.cleo.why": "Cleopatra lived about 2,570 years after the pyramid, and about 2,000 years before the moon landing.",
+  "line.same": "What does that tell? Tap one. Then tap the check mark.",
+  "line.same.why": "Things happen at the same time in different places. People there may know nothing of each other.",
+  "line.lives": "Were they alive at the same time? Tap one. Then tap the check mark.",
+  "line.lives.why": "Both were alive from 1867 to 1913. Draw two bars, one under the other, and look where they lie side by side.",
+  "line.gap": "What is not right? Tap one. Then tap the check mark.",
+  "line.gap.why": "Ten years and a hundred years cannot be the same length. The second gap must be ten times as long.",
+  "line.cause": "Did the flight make him swim? Tap one. Then tap the check mark.",
+  "line.cause.why": "First and then does not mean because. One has to show how one led to the other.",
+  "line.missing": "What is wrong with it? Tap one. Then tap the check mark.",
+  "line.missing.why": "Whoever draws the line chooses where it starts. Menominee people live in Wisconsin today.",
+  "line.crowd": "What does that mean? Tap one. Then tap the check mark.",
+  "line.crowd.why": "What is close to us is easier to find. Ask what else happened in the empty stretch.",
+  "line.bc": "Which one is older? Tap one. Then tap the check mark.",
+  "line.bc.why": "Before year 1 a larger number lies further back. Between the two jars are 400 years.",
+  "line.century": "Which year fits? Tap one. Then tap the check mark.",
+  "line.century.why": "The first hundred years are the 1st century. So the 18th goes from 1701 to 1800, and the 1700s belong to it.",
+  "line.stretch": "How do you draw that? Tap one. Then tap the check mark.",
+  "line.stretch.why": "A dot is for something that happened on one day. A bar shows how long it went on."
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "title": "Maps of places, old and new",
+ "intro": "Your child is learning that a map shows a place at one time, and that somebody made it for something. Two maps of one place may differ because the place has changed, or because the mapmaker chose to show other things.",
+ "errors": {
+  "shares-too-much": {
+   "means": "Your child may be proud of the map, and not think of what strangers could learn from it.",
+   "next": "Ask, \"What could a stranger find out from it?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of the story and mix up two maps that are alike in some way.",
+   "next": "Put the two side by side and ask, \"Which word in the clue fits only one of them?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this kind of map yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  },
+  "wrong-group": {
+   "means": "The two groups may not be clear to your child yet, or it may be a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "map-is-the-place": {
+   "means": "Your child may take a map for a photo and think that what is not on it is not there.",
+   "next": "Ask, \"What did this map want to help with?\""
+  },
+  "forgets-the-date": {
+   "means": "Your child may not have looked for the date, and so takes an old map for today.",
+   "next": "Ask, \"When was it made? What may have changed?\""
+  },
+  "only-one-right-map": {
+   "means": "Your child may have mostly seen one kind of map, and think one is right and the other wrong.",
+   "next": "Ask, \"What is each one good for?\""
+  }
+ },
+ "tasks": {
+  "changed-or-drawn-differently": {
+   "title": "Changed, or drawn differently?",
+   "about": "This checks whether your child can tell a change in a place from a change in how a map shows it."
+  },
+  "which-map-helps": {
+   "title": "Which map helps?",
+   "about": "This checks whether your child can choose the kind of map that answers a question."
+  },
+  "what-does-this-map-tell": {
+   "title": "What does this map tell?",
+   "about": "This checks whether your child can read what a map says about its date and its maker, and what it leaves out."
+  },
+  "one-town-three-dates": {
+   "title": "One town, three dates",
+   "materials": "Three thin sheets of paper that you can see through, a pencil and crayons.",
+   "setup": "Make up the town, not the real one: {town}. The dates are 1880, 1950 and today. Each sheet has the same river and the same hill, traced.",
+   "say": "Your child draws 1880 first: a key with five signs, a north arrow, the date, then the town. Then say, \"Lay the next sheet on top. Trace what stayed, add what is new and leave out what is gone.\" Do the same for today. Take the maps and say what must have happened between them. Ask, \"What stayed on all three? Who gained, and who lost? What happened that no map shows?\"",
+   "watch": [
+    {
+     "see": "Lets things stay, go and come.",
+     "means": "Your child thinks about time, not only about space.",
+     "next": "Ask, \"Why did the road go around here?\""
+    },
+    {
+     "see": "Draws three quite different towns.",
+     "means": "Your child may have forgotten to trace.",
+     "next": "Say, \"The river stays. What else would people not tear down?\""
+    },
+    {
+     "see": "Leaves out the date and the key.",
+     "means": "Your child knows it all without them.",
+     "next": "Read it wrong on purpose: \"Is this a cow or a church?\""
+    }
+   ],
+   "safety": "Use a made-up town, not the real one."
+  },
+  "then-and-now-in-the-library": {
+   "title": "Then and now",
+   "materials": "An old and a new map of your county or city center, and a list for notes. Look for them together at the library, a historical society or usgs.gov, where old maps are free.",
+   "setup": "Choose the city center, or a place with a river or a railroad. You need not look at your own street.",
+   "say": "Say, \"Find {find} on both maps.\" Then make three lists: stayed, gone and new. Pick one thing that is gone and ask, \"What may have happened? Where could we look it up?\" Ask, \"Does the old map name the people who lived here first?\" Look it up on the page of a Native nation of your area. Ask, \"What will be on the map in 50 years?\"",
+   "watch": [
+    {
+     "see": "Finds something on both maps to start from.",
+     "means": "Your child knows how to lay them side by side.",
+     "next": "Ask, \"Which way did the town grow?\""
+    },
+    {
+     "see": "Gets lost.",
+     "means": "The maps have different sizes.",
+     "next": "Look for the river or the railroad on both, and go on from there."
+    },
+    {
+     "see": "Says that the old one is wrong.",
+     "means": "Your child takes today for the right one.",
+     "next": "Ask, \"Was it right in its year?\""
+    }
+   ],
+   "safety": "Do not mark your home, your school or your way on it, and do not post it. Use the internet together, with no address typed in. Old paper maps stay on the table, and you turn them with clean, dry hands."
+  },
+  "leave-out-on-purpose": {
+   "title": "Leave out on purpose",
+   "materials": "Paper and a pencil.",
+   "setup": "The place is a made-up park with a pond, two gates, a playground, steps, a ramp, benches, a hill, a café and six big trees. One map is for {one}, the other for {two}.",
+   "say": "Your child draws both maps, each with no more than six things on it. Take them without being told which is which, and say who each one is for. Ask, \"What did you leave out here, and why? Is one of them wrong? Who might be cross that something is missing?\"",
+   "watch": [
+    {
+     "see": "Leaves out different things.",
+     "means": "Your child sees that a map has a job.",
+     "next": "Ask, \"What would a map for a dog look like?\""
+    },
+    {
+     "see": "Puts everything on both.",
+     "means": "Your child does not want to leave anything out.",
+     "next": "Say, \"Only six things.\" Then ask what {one} would need most."
+    },
+    {
+     "see": "Makes one pretty and one poor.",
+     "means": "Your child may think there is one real map.",
+     "next": "Ask which one {two} would take along."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "two": "Two maps of one place. What is different? Tap one. Then tap the check mark.",
+  "two.place": "Something there is really different: built, filled in, moved, joined or renamed.",
+  "two.map": "The place is the same. Somebody chose to show it in another way.",
+  "which": "Which map helps here? Tap one. Then tap the check mark.",
+  "which.why": "Ask yourself what this map shows, and what it leaves out.",
+  "which.m1": "A weather map shows what weather is on its way.",
+  "which.m2": "Climate is what the weather is usually like over many years.",
+  "which.m3": "A subway map shows the order of the stops. The lines are drawn straighter than they are.",
+  "which.m4": "The lines on a trail map show how high the ground is. Close lines mean steep.",
+  "which.m5": "A road map shows roads and how far it is.",
+  "which.m6": "A floor plan shows the inside of one building.",
+  "which.m7": "Only a map from that time can show it.",
+  "which.m8": "A photo from space shows trees and roofs. It has no names on it unless somebody adds them.",
+  "which.m9": "A globe shows the whole Earth, and nothing is stretched. A flat map has to stretch something, and Greenland often looks far too big.",
+  "which.m10": "A map of the states shows borders, which nobody can see on the ground.",
+  "told.notshown": "What do you say? Tap one. Then tap the check mark.",
+  "told.notshown.why": "What is not on a map can still be there.",
+  "told.date": "What has happened? Tap one. Then tap the check mark.",
+  "told.date.why": "Look for the date first. Perhaps there is a bridge now.",
+  "told.nodate": "When was it made, most likely? Tap one. Then tap the check mark.",
+  "told.nodate.why": "What is on it and what is missing give a first and a last year. Careful: things can also be left out.",
+  "told.catawba": "What does it show best? Tap one. Then tap the check mark.",
+  "told.catawba.why": "It shows who was linked with whom, like a subway map. The Catawba Nation lives in South Carolina today.",
+  "told.babylon": "Who made it, most likely? Tap one. Then tap the check mark.",
+  "told.babylon.why": "People often draw their own place large and in the middle.",
+  "told.fire": "Why did they need that? Tap one. Then tap the check mark.",
+  "told.fire.why": "These maps were made for fire insurance. Today people use them to find out what stood where.",
+  "told.empty": "What was empty? Tap one. Then tap the check mark.",
+  "told.empty.why": "Many maps by settlers left Native people out. Shoshone people live today in Wyoming, Idaho, Nevada and other states.",
+  "told.subway": "What is wrong with the map? Tap one. Then tap the check mark.",
+  "told.subway.why": "A subway map is made for riding, not for walking.",
+  "told.post": "What is best? Tap one. Then tap the check mark.",
+  "told.post.why": "Strangers could read from it where she is and when. A map of a made-up town can go up."
+ }
+}

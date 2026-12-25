@@ -22,61 +22,85 @@ status: draft
 # Opinions and Evidence
 
 ## Core Idea
-There is a big difference between an opinion based on nothing and an opinion based on evidence. Evidence means facts, observations, or experiences that support what you believe. When you back up your opinions with evidence, your thinking becomes stronger and more persuasive. Learning to ask "what is my evidence for this?" is one of the most important thinking habits you can develop.
+Evidence is something that makes a claim more likely or less likely. A clue can speak for a claim, against it, or say nothing about it. Look for all three, also against your own view. Many cases compared fairly are stronger than one good story. When better evidence comes, you may change your view. That is what evidence is for.
 
 ## How It's Best Learned
-Play "Opinion Court" where students present an opinion and must back it up with at least two pieces of evidence. Classmates can challenge the evidence by asking questions. Practice distinguishing between strong evidence (observations, data, reliable sources) and weak evidence (rumors, feelings alone, "everyone says so").
+1. Take a small claim that one can count: the letter e comes up more often than a.
+2. Say what you think and how sure you are: a little, fairly or very.
+3. Before you start, say how you will find out.
+4. Draw two columns, for and against. Write down every result, also when it does not fit.
+5. Look again. What do you think now, and how sure are you?
+6. Finish the sentence: I think ..., because ..., though ...
+
+Taste needs no evidence, as when somebody says that blue is the nicest color.
+
+If you get stuck, ask: what would I expect to find if it were not true?
 
 ## Common Misconceptions
-- That all opinions are equally strong regardless of evidence -- opinions supported by good evidence are much stronger than those based on nothing.
-- That evidence has to be scientific data -- personal experience, careful observation, and trustworthy sources all count as evidence.
-- That having evidence makes you automatically right -- evidence makes your opinion stronger, but new evidence can always change the picture.
+- You may think: I am sure, so it is true. How sure you are is no clue. How do you know?
+- You may think: ten people say it. If they all heard it from you, that is one.
+- You may think: it worked once, so it works. My bean grew with plant food. Beans also grow without it.
+- You may think: I collect what fits. Write down the other days too.
+- You may think: with good evidence I can never be wrong. Something new can turn up.
+- You may think: not certain means useless. It is still much better than a guess.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between an opinion with evidence and an opinion without evidence?"
+- question: "The claim: a raccoon tipped our trash can last night. Which clue speaks for it?"
   type: multiple-choice
   options:
-    - "There is no difference -- all opinions are equal"
-    - "An opinion with evidence is supported by facts, observations, or experiences, making it stronger and more trustworthy"
-    - "Only scientists can have opinions with evidence"
-    - "Opinions without evidence are always more creative"
+    - "Raccoons have rings on their tails."
+    - "There are raccoon tracks beside it."
+    - "The can was on its side before dark."
   answer: 1
-  explanation: "Evidence gives an opinion something to stand on. An unsupported opinion is just a claim; a supported opinion shows thinking and can be examined and discussed meaningfully."
+  explanation: "You would expect tracks if a raccoon came. The rings change nothing. A can that lay there before dark speaks against it."
 
 - question: "All opinions are equally valid, no matter what evidence they are based on."
   type: true-false
   answer: false
   explanation: "While everyone has the right to their opinion, opinions backed by strong evidence are more reliable than opinions based on nothing. 'I think it will rain because the sky is dark and the forecast says so' is a stronger opinion than 'I think it will rain because I feel like it.'"
 
-- question: "Which of these is the strongest piece of evidence for the opinion 'dogs make good pets'?"
+- question: "Which is the strongest evidence for: our bus is often late?"
   type: multiple-choice
   options:
-    - "'Everyone says dogs are great'"
-    - "'Studies show that dog owners report higher levels of companionship and daily exercise'"
-    - "'I just think dogs are cool'"
-    - "'My uncle has a dog'"
+    - "One long wait last week in the rain"
+    - "A list of 20 days, late on 12"
+    - "All my friends say so"
   answer: 1
-  explanation: "Research findings are strong evidence because they go beyond one person's experience or popularity. Your uncle having a dog is relevant but limited, and 'everyone says so' and 'I just think' are not evidence at all."
+  explanation: "It counts many days, the good ones as well. One bad day is one case. Friends may only repeat it."
 
 - question: "Having strong evidence for your opinion means you are definitely right and can never be wrong."
   type: true-false
   answer: false
   explanation: "Evidence makes your opinion stronger, but new evidence can always come along that changes the picture. Being willing to update your views when better evidence appears is a sign of good thinking, not weakness."
 
-- question: "Pick an opinion you hold and list two pieces of evidence that support it. Then describe what evidence might change your mind."
+- question: "Choose a claim that one can count. What would speak for it, and what would speak against it?"
   type: short-answer
-  answer: "A good answer states an opinion, provides two specific pieces of supporting evidence, and honestly considers what could change the person's mind. For example: 'I think reading is important. Evidence: studies show it improves vocabulary and understanding, and my own experience is that I understand topics better after reading about them. I might change my mind if someone showed me that other methods of learning were just as effective for all the same skills.'"
-  explanation: "A strong answer demonstrates the ability to support an opinion with evidence AND shows intellectual humility by considering what would change the person's thinking."
+  answer: "Most cars on our street are dark. For it: more than half in ten minutes. Against it: less than half."
+  explanation: "Say before you count what would speak against it. Then you cannot fool yourself."
 ```
 
 ## Explainer
 
-Imagine two kids arguing about whether video games are good for you. One says, "Video games are great because I like them!" The other says, "Video games can be good because research shows they improve problem-solving skills and hand-eye coordination, though too much screen time can cause problems." **Which argument is more convincing?** The second one, right? And the reason is **evidence**.
+The trash can lies on its side. Ana says, "A raccoon did it!" How can we find out?
 
-**Evidence** is anything that supports a claim: facts you can check, things you have observed, research other people have done, or experiences that are relevant. When you support your opinions with evidence, you are not just saying what you believe -- you are showing **why** you believe it. This makes your thinking stronger and allows other people to understand and engage with your ideas, even if they disagree.
+Tracks of a raccoon beside it speak for it.
 
-Not all evidence is equally strong. "My friend told me" is weaker than "I read about a study that found..." Your own experience is valuable evidence, but it is limited because it is just one person's experience. **The strongest evidence** comes from multiple sources that point in the same direction. If your own experience, a book you read, and something your teacher explained all agree, that is pretty strong.
+A storm that blew over all the cans speaks against it.
 
-Here is the really important part: being evidence-based does not mean being close-minded. It means the **opposite**. When you care about evidence, you are always open to changing your mind if better evidence comes along. You are not stubbornly clinging to an opinion no matter what -- you are holding your opinions based on the best information you have right now, and **updating when you learn something new**. That is what the best thinkers in the world do.
+"The can is green" says nothing. Neither does "I am completely sure".
+
+That is evidence: a clue that makes a claim more likely or less likely.
+
+Be careful when you keep only what fits. Whoever writes down only the won games will think that the sock brings luck.
+
+One case is little. Your bean grew with plant food. Would it have grown without? Compare two like beans.
+
+Where did you ask? In a chess club most people like chess.
+
+Good evidence makes a view strong, not certain. If a film turns up that shows a dog, change your mind. That is not losing.
+
+For "blue is the nicest color" nobody needs evidence.
+
+A good sentence is: I think ..., because ..., though ...

@@ -19,28 +19,41 @@ status: draft
 # Where Information Comes From
 
 ## Core Idea
-Information comes from many sources — books, websites, TV, teachers, family members, friends, and social media. Some sources are more trustworthy than others. Reliable sources check their facts carefully, while unreliable sources may share mistakes or opinions as if they were facts. Learning to evaluate where information comes from helps you figure out what to believe and what to question.
+Each piece of information has come a way before it got to you. At the start somebody saw it, measured it or worked it out, and others passed it on. The best question is: how do they know? No source is best for everything. Use a timetable for the bus, a dictionary for a word, and ask somebody who was there for what it was like. Check important things with a second source that has not copied from the first.
 
 ## How It's Best Learned
-Give children the same question (like "How far is the moon?") and have them look it up in different sources — a textbook, a website, a social media post. Compare the answers and discuss which sources seem most reliable and why. Practice asking "Who wrote this? How do they know? What evidence do they give?" Create a class chart ranking source types by reliability.
+1. Take a fact, such as: the Moon is on average about 239,000 miles away.
+2. Write it on the right of a sheet.
+3. Ask: from whom do we have it? Write that to its left. And they?
+4. Go on until somebody saw it, measured it or decided it. Put a question mark where you do not know.
+5. Ask: where could a mistake have slipped in? What can we check ourselves? Do not climb or open anything to check.
+6. Then tell a long sentence on from one to the next, and compare the end with the beginning.
+
+A grown-up does the searching online, and you need no account.
+
+If you get stuck, ask: was this person there?
+
+If a page or a message frightens you, stop and show it to a grown-up you trust.
 
 ## Common Misconceptions
-- Children may think all printed or published information is automatically true.
-- Some children believe that if a friend or family member tells them something, it must be correct.
-- Children may not realize that even trustworthy sources can occasionally make mistakes.
+- You may think: it is printed, so it is true. Books can have mistakes too, and they can be out of date.
+- You may think: ten pages say it. If all ten copied from one, that is one source.
+- You may think: whoever was there knows it all. They know what it was like, and saw only a part.
+- You may think: whoever sounds sure is right. Ask how they know.
+- You may think: a chatbot looks everything up. It puts together words that sound right. It can make things up.
+- You may think: a source with a mistake is worthless. Use it, and check what matters.
 
 ## Questions
 
 ```yaml
-- question: "Which source is typically the most reliable for a school research project?"
+- question: "A guide from 1998 says: the museum opens at ten. What should you check?"
   type: multiple-choice
   options:
-    - "A random post on social media"
-    - "Something your friend heard from someone else"
-    - "A book or article written by an expert and checked by editors"
-    - "A comment on a video"
-  answer: 2
-  explanation: "A book or article written by an expert and reviewed by editors is typically the most reliable source. Experts study their topic for years, and editors check the facts before publishing. Social media posts, rumors from friends, and video comments are not checked for accuracy and are less reliable."
+    - "nothing, it is printed"
+    - "whether that is still so"
+    - "who drew the cover"
+  answer: 1
+  explanation: "Opening times change. For a poem from 1998 the date would not matter. It depends on the question."
 
 - question: "If something is on the internet, it is definitely true."
   type: true-false
@@ -52,15 +65,14 @@ Give children the same question (like "How far is the moon?") and have them look
   answer: "Who wrote or said this — are they an expert? How do they know — did they do research or are they guessing? Do other reliable sources say the same thing? You could also ask: Is this a fact or an opinion? Does this source have a reason to mislead me?"
   explanation: "A good answer includes questions about the author's qualifications, the evidence behind the claim, and whether other sources agree. These are basic tools of critical thinking and media literacy."
 
-- question: "Why is it helpful to check more than one source before believing information?"
+- question: "Ten pages say that the old tower has 300 steps. All ten copied it from one page. How many sources are that, really?"
   type: multiple-choice
   options:
-    - "Because checking sources is fun"
-    - "Because a single source might have mistakes, but if several reliable sources agree, the information is more likely to be accurate"
-    - "Because you should never believe anything"
-    - "It is not helpful — one source is always enough"
+    - "ten"
+    - "one"
+    - "none, pages lie"
   answer: 1
-  explanation: "Any single source can make a mistake. But if several reliable, independent sources all report the same information, you can be much more confident it is accurate. Checking multiple sources is one of the best ways to separate fact from fiction."
+  explanation: "If the first one is wrong, all are. Somebody who has counted the steps would be a second source."
 
 - question: "Your teacher and a library book are both examples of information sources."
   type: true-false
@@ -70,12 +82,26 @@ Give children the same question (like "How far is the moon?") and have them look
 
 ## Explainer
 
-Every day, you receive information from all around you. Your teacher tells you facts in class. You read things in books. Your parents share what they know. You see things on TV, hear things on the radio, and read things on websites and social media. All of these are **sources of information** — places where facts, ideas, and stories come from.
+The old tower has 300 steps. You read it. But how did it get into the book?
 
-But here is the important question: **how do you know which information to trust?** Not all sources are equally reliable. A **textbook** written by a scientist and checked by editors is more reliable than a random post on social media. An **encyclopedia** is more reliable than something your friend heard from someone who heard it from someone else. A **news report** from a well-known organization that checks its facts is more reliable than a video made by someone who has no expertise on the topic.
+At the beginning of each piece of information there is somebody who saw it, measured it or worked it out from traces.
 
-To figure out whether a source is trustworthy, you can ask yourself some simple questions. **Who** said or wrote this? Are they an expert on the topic, or just a random person sharing their opinion? **How** do they know? Did they do research, conduct experiments, or are they just guessing? Do **other reliable sources** say the same thing? If three different trustworthy sources all agree, the information is probably accurate. If only one source is saying something and nobody else backs it up, be cautious.
+Then it goes on. It is told, written and copied. On each step something can change.
 
-It also helps to understand the difference between **facts** and **opinions**. A fact is something that can be checked and proven — like "water boils at 212 degrees Fahrenheit." An opinion is what someone thinks or feels — like "summer is the best season." Both are fine, but they are different. Problems arise when opinions are presented as if they were facts. Good sources are clear about what is a proven fact and what is the author's interpretation or opinion.
+So the best question is: how do they know?
 
-Learning to **evaluate sources** is a skill that will serve you for your entire life. In a world overflowing with information, the people who do best are not the ones who know the most facts — they are the ones who know how to tell good information from bad.
+Ten pages that copied from one count as one.
+
+Which source is best depends on the question. Use the timetable for the bus, a dictionary for a word and a map for the way. Use a calendar for the weekday, a thermometer for how warm it is now and a forecast for tomorrow. A manual tells you about a device, and an encyclopedia gives a first overview. A diary tells what somebody felt. The index finds a page in a book, the newspaper has last night's game, and the library catalog shows what you can borrow.
+
+What was the storm like? Ask somebody who was there. How many roofs were lost? Ask an office that counted. One who was there saw only a part.
+
+Look at the date. Opening times from 1998 may be wrong. A poem is not.
+
+A chatbot writes sentences that sound right. Sometimes it makes up a book that does not exist. So check.
+
+The Moon is on average 238,855 miles away. Another book gives another number, because the distance changes. So two numbers need not mean that one of them lies.
+
+All sources make mistakes. Good ones say how they know, and correct them.
+
+Nobody can check everything. Check what matters, and ask somebody you trust.

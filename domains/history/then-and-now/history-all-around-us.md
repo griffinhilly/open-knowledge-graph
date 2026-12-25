@@ -22,40 +22,51 @@ status: draft
 # History All Around Us
 
 ## Core Idea
-History is not just in books and museums — it is all around you, every day. The streets you walk on, the buildings in your neighborhood, the traditions your family keeps, and even the food you eat all have histories. Old buildings, street names, monuments, family recipes, and community traditions are all living pieces of the past. Once you learn to look for history in your everyday life, you will see it everywhere.
+History is in ordinary things: words, food, signs, keyboards, games and habits. Many things look odd because the reason for them is over and the thing stayed. Words show who met whom. Today’s ordinary things will be history, too.
 
 ## How It's Best Learned
-Take a neighborhood walk and have children point out things that might have a history (old buildings, monuments, historical markers, street names). Create a "history scavenger hunt" list of things to find in the local area. Have children bring an object from home that has a story and share it with the class. Make a map of historical spots in the neighborhood. Discuss: what around us right now will be "history" in 100 years?
+1. Pick one ordinary thing, such as a word, a snack, a sign or a game. You need no old things and no family story for this.
+2. Ask, "Who made it first? Where? How did it get here? Why is it like that?"
+3. Guess before you look it up.
+4. Look in two places, with a grown-up beside you on the internet.
+5. Draw its trip on a sheet.
+6. Write proved, likely or nobody knows.
+7. Write down one ordinary day of your own, with the date, and put it in an envelope for later. Leave out your address, full names and numbers. You decide who reads it.
+
+If you are stuck, take a word such as kayak, tomato or robot. A good dictionary tells where it comes from.
 
 ## Common Misconceptions
-- Children may think history only exists in museums and textbooks (history is everywhere in daily life).
-- Some children believe their own neighborhood is too ordinary to have any history (every place has a history, even the most everyday-looking ones).
-- Children may not realize that things they do today will be considered history by people in the future.
+- Your child thinks things were always as they are. Tell them that stop signs in the US were yellow until the 1950s.
+- Your child thinks history needs something famous. Point to the row of letters on a keyboard, which is from the 1870s.
+- Your child thinks a custom must be very old. Explain that each one had a first time.
+- Your child thinks the oldest way is the only right one. Talk about how recipes change with what there is.
+- Your child thinks a good story is a true one. Tell them that nobody has proof that Roman soldiers played hopscotch.
+- Your child thinks today is boring. Say that ordinary days are what people later want to know about.
 
 ## Questions
 
 ```yaml
-- question: "Where can you find history in your everyday life?"
+- question: "Which of these has a history?"
   type: multiple-choice
-  options: ["Only in museums and libraries", "In the buildings, streets, traditions, objects, and stories all around you", "Only in other countries", "Only on the internet"]
+  options: ["Only the things that a museum keeps safe", "A tomato, a stop sign and the word robot", "Only things that kings and presidents used", "Only things that are over 100 years old"]
   answer: 1
-  explanation: "History is everywhere — in the old buildings you walk past, the names of streets, the traditions your family celebrates, the food you eat, and the stories your relatives tell. You do not have to go to a museum to find history."
+  explanation: "Tomatoes were grown in Mexico long before they came to Europe. Stop signs in the US used to be yellow. The word robot comes from a Czech play." 
 
 - question: "Your neighborhood is too ordinary to have any real history."
   type: true-false
   answer: false
   explanation: "Every neighborhood has a history. The buildings were built by someone for a reason. The streets were named after something or someone. People have lived, worked, and made changes in your area for years or even centuries. No place is too ordinary for history."
 
-- question: "Name something in your daily life that has a history behind it."
+- question: "Pick a food, a word or a game. What could you ask to find out its history?"
   type: short-answer
-  answer: "The school building has a history — someone decided to build it, chose the location, and it has been used by many students over the years. The street it is on was named for a reason too."
-  explanation: "A good answer identifies a specific everyday thing — a building, a street name, a family tradition, a recipe, a park — and explains that it has a story behind it. The key idea is that ordinary things have histories worth exploring."
+  answer: "Popcorn. Who popped corn first? Where was it? How did it get here?"
+  explanation: "A good answer names one thing and asks who, where, when or why. People in Peru popped corn thousands of years ago." 
 
-- question: "What might people 100 years from now find interesting about our daily lives today?"
+- question: "Which page would tell people in 100 years most about an ordinary day?"
   type: multiple-choice
-  options: ["Nothing — our lives are too boring", "The technology we use, the clothes we wear, the food we eat, and how we spend our time", "Only our buildings", "Only our cars"]
-  answer: 1
-  explanation: "People in the future will likely be fascinated by many aspects of our lives — our smartphones, social media, the way we travel, what we eat, how we entertain ourselves, and how our homes and schools look. Just as we find life 100 years ago fascinating, future people will find our time interesting too."
+  options: ["A page that says nothing special happened", "A photo of a well-known statue in the park", "A list of what you ate, played and paid", "The names of all the presidents there were"]
+  answer: 2
+  explanation: "Famous things get written down anyway. Ordinary things are soon forgotten." 
 
 - question: "Things happening today will never be considered 'history' by future generations."
   type: true-false
@@ -65,12 +76,27 @@ Take a neighborhood walk and have children point out things that might have a hi
 
 ## Explainer
 
-Close your eyes and think about your walk to school — or your bus ride, or your car ride. What do you pass along the way? Maybe an old brick building with a date carved above the door. Maybe a street named after someone you have never heard of. Maybe a park with a statue or a plaque. These things might seem ordinary, but every single one of them has a **story** — a history — waiting to be discovered.
+You need no museum to find history. Look at a keyboard. The row Q W E R T Y was made for typing machines in the 1870s. The machines are gone, and the row stayed. Stop signs in the US were yellow until the 1950s. Broadway in New York runs crooked because part of it follows an old path of the Lenape. Lenape people live today in Oklahoma, Wisconsin and Ontario.
 
-**History is not locked away** in museums and textbooks. It is woven into the fabric of your everyday life. The building where you buy groceries might have been a different kind of store 50 years ago. The park where you play might have once been farmland. The road you drive on might follow a path that was first a **Native American trail**, then a colonial road, then a paved highway. Layers of history are all around you, one on top of another.
+**Words are little suitcases.** Here are some and the people they came from:
 
-Your **family** carries history too. The recipes your family cooks might have been handed down for generations. The traditions you celebrate connect you to people who lived long before you. Even the language you speak and the words you use have changed over centuries. You are living inside history right now.
+- **kayak** from the Inuit in the Arctic
+- **barbecue** from the Taíno in the Caribbean
+- **tomato** from the Nahua of Mexico
+- **ukulele** from Hawaiians
+- **boomerang** from Aboriginal people of Australia
+- **llama** from speakers of Quechua in the Andes
+- **safari** from speakers of Swahili in East Africa
+- **algebra** from speakers of Arabic
+- **shampoo** from speakers of Hindi in India
+- **kindergarten** from speakers of German
+- **robot** from speakers of Czech
+- **telephone**, put together from two Greek words, far and voice
 
-Here is a fun way to think about it: everything you do today will one day be history for someone in the future. The phone you use, the clothes you wear, the games you play, the way your school looks — all of it will seem old-fashioned to children living 100 years from now. They will study **our time** the same way we study life 100 years ago. That means you are not just learning history — you are **making history** every day.
+All these peoples live today, and many speak these languages.
 
-Once you start looking for history in your daily life, you cannot stop seeing it. Every old building, every street name, every family story is a **thread** connecting the present to the past. The world is a living history museum, and you are walking through it every single day.
+Food travels too. Potatoes were first grown in the Andes in South America. Some trips were not fair: enslaved people had to grow the sugar for Europe’s sweet chocolate.
+
+Be careful with good stories, and look them up in two places.
+
+**Your own day is history as well.** Write down what you ate, played and heard, with the date. What would someone find surprising in it 100 years from now?

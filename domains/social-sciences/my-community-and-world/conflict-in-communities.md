@@ -21,28 +21,38 @@ status: draft
 # Conflict in Communities
 
 ## Core Idea
-Conflict happens when people disagree or want different things. It is a normal part of life in any community. Conflict is not always bad — it can lead to better ideas and solutions when handled well. The key is how people deal with conflict: using words instead of actions, listening to the other side, and looking for compromises that work for everyone.
+A conflict is there when people want things that do not seem to go together. It is normal wherever people share a place. Behind each demand there is a reason, so ask for it. Sometimes both reasons fit together. If not, there are turns, lots, meeting in the middle, or somebody both trust. If somebody hurts you, even once, or keeps scaring you, that is not a conflict to talk out alone: tell a grown-up you trust.
 
 ## How It's Best Learned
-Role-play common conflict scenarios (two children want the same toy, neighbors disagree about a noisy dog) and practice resolution steps. Teach and practice "I feel" statements ("I feel frustrated when..."). Read stories where characters resolve conflicts peacefully. Create a class conflict resolution poster with agreed-upon steps. Play cooperative games that require negotiation.
+1. Think of two made-up neighbors. One drums at six, and the other has a baby that goes to sleep at six.
+2. Write down what each one demands.
+3. Turn the slip over and ask why. Write down the reason.
+4. Look for five ways out, silly ones too.
+5. Which one fits both reasons? Here it is to drum at four.
+6. Practice saying it: what happened, how it is for me, what I would like. Use no names.
+
+If you get stuck, ask: what do they need it for?
+
+If somebody hurts you or keeps scaring you, do not talk it out alone. Stop, get away, and tell a grown-up you trust.
 
 ## Common Misconceptions
-- Children may think conflict is always bad and should be avoided completely.
-- Some children believe the only way to win a conflict is for the other person to lose.
-- Children may think conflicts can only be solved by an adult (teacher, parent) stepping in.
+- You may think: one wins, one loses. If one needs the peel and one needs the juice, both can have all they need.
+- You may think: half each is always best. Ask first what each one needs it for.
+- You may think: if nobody shouts, there is no conflict. Somebody may have given up saying it.
+- You may think: conflict is always bad. Two groups argued about a yard, and now it is better than before.
+- You may think: I have to settle everything myself. If somebody hurts or threatens you, even once, or keeps picking on you, a grown-up has to step in.
 
 ## Questions
 
 ```yaml
-- question: "What is conflict?"
+- question: "'I work at night and sleep in the morning.' What do we hear?"
   type: multiple-choice
   options:
-    - "When everyone agrees on everything"
-    - "When people disagree or want different things"
-    - "When someone is mean for no reason"
-    - "When there are no rules"
+    - "a demand: do this!"
+    - "a reason: why it matters"
+    - "an insult: how mean you are"
   answer: 1
-  explanation: "Conflict is what happens when people disagree or want different things. It is a normal part of life — whenever people live and work together, they will sometimes have different opinions, needs, or goals. The important thing is how the conflict is handled."
+  explanation: "The demand might be: no drums in the morning! The reason tells what somebody needs. With reasons one finds more ways out."
 
 - question: "Conflict is always a bad thing."
   type: true-false
@@ -54,30 +64,43 @@ Role-play common conflict scenarios (two children want the same toy, neighbors d
   answer: "First, stay calm and do not yell or get physical. Second, explain how you feel using 'I feel' statements, like 'I feel upset when you take my turn.' Third, listen to your friend's side of the story. Then try to find a compromise that works for both of you, like taking turns or finding a different solution."
   explanation: "A good answer includes staying calm, communicating feelings, listening to the other person, and trying to find a fair solution. These are the basic building blocks of conflict resolution."
 
-- question: "What is a compromise?"
+- question: "Ana needs the peel of the last orange for a cake. Ben wants the juice. What fits both reasons?"
   type: multiple-choice
   options:
-    - "When one person gets everything they want and the other gets nothing"
-    - "When both people give up a little so that each person gets something"
-    - "When people stop talking to each other"
-    - "When an adult decides who is right"
+    - "Cut it in half, so that both get the same."
+    - "Ana gets the peel, and Ben gets the juice."
+    - "Whoever saw it first gets the whole orange."
   answer: 1
-  explanation: "A compromise is when both people give up something so they can both get something. Nobody gets everything they want, but everybody gets something. For example, if two friends cannot agree on a game to play, they might compromise by playing one game first and then the other."
+  explanation: "Each gets all they need. If nothing fits both, there are turns, lots or the middle. The middle, where both give up a bit, is called a compromise."
 
-- question: "You can solve some conflicts on your own without an adult stepping in."
-  type: true-false
-  answer: true
-  explanation: "Many conflicts between children can be solved without an adult. If you stay calm, explain your feelings, listen to the other person, and look for a fair solution, you can often work things out on your own. Of course, if a conflict involves safety or someone being hurt, you should always get an adult."
+- question: "For weeks a bigger boy has been pushing Tom around. Tom is scared. What is right?"
+  type: multiple-choice
+  options:
+    - "Tom talks it out with the boy alone."
+    - "Tom tells a grown-up, who steps in."
+    - "Tom waits until it stops by itself."
+  answer: 1
+  explanation: "This is not a conflict between two equals. Somebody is being hurt again and again. Once would be enough to tell a grown-up. It is not Tom's fault. Many other conflicts you can settle yourselves."
 ```
 
 ## Explainer
 
-Imagine you and your friend both want to use the last computer at the same time. Or your neighbor's loud music is keeping your family awake. Or two groups in your community disagree about whether to build a new parking lot or a new playground. These are all examples of **conflict** — situations where people disagree or want different things.
+Kim drums at six. Next door a baby goes to sleep at six. There it is: a conflict.
 
-Conflict is a completely **normal** part of life. Whenever people live, learn, or work together, they will sometimes have different needs, opinions, or goals. That is not a bad thing — in fact, if everyone always agreed on everything, we would never hear new ideas or find better ways of doing things. The problem is not conflict itself. The problem is when conflict is handled **badly** — with yelling, name-calling, or fighting.
+It is there when people want things that do not seem to go together. That is normal, in every stairway and every town.
 
-The good news is that there are **skills** for handling conflict well. The first skill is to **stay calm**. When you are angry, your brain has trouble thinking clearly. Take a deep breath. Count to ten. Wait until you can speak without shouting. The second skill is to **use words to explain how you feel**. Instead of saying "You are so mean," try "I feel upset when you do not let me have a turn." This is called an **"I feel" statement**, and it works much better because it explains your feelings without attacking the other person.
+First one hears demands. "No drums!" "I will play when I want!"
 
-The third skill is to **listen**. Really listen to what the other person is saying and try to understand their point of view. You might discover that they have a good reason for wanting what they want. The fourth skill is to **look for a compromise** — a solution where both people give up a little bit so that each person gets something. If you both want the computer, maybe you take turns. If neighbors disagree about noise, maybe they agree on quiet hours after a certain time.
+Ask why. The baby needs sleep, and Kim needs an hour to practice. These two can go together if Kim plays at four. So look for the reason behind the demand.
 
-Not every conflict can be solved this way, and sometimes you need an **adult** to help — especially if someone is being hurt or bullied. But many everyday conflicts can be resolved when people are willing to stay calm, communicate honestly, listen carefully, and find a fair middle ground.
+If nothing fits both, take turns, draw lots, meet in the middle, or ask somebody whom both trust.
+
+Say it so that the other one can listen: what happened, how it is for you, what you would like. "The bike stood in front of my door, I could not get out, please use the rack."
+
+If you are very angry, take a break first. Then do talk.
+
+Where many live together, ask everybody it touches, also the quiet ones. Silence is no yes.
+
+A conflict can bring something new, such as a hedge with quiet on one side and ball games on the other.
+
+Some things are not such a conflict. If somebody hurts or threatens you, even once, or keeps picking on you, tell a grown-up you trust, and go on until one helps. It is not your fault.

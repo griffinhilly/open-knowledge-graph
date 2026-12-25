@@ -1,0 +1,134 @@
+{
+ "title": "Opinions and evidence",
+ "intro": "Your child is learning that evidence is something that makes a claim more likely or less likely. A clue can also speak against your own view, and a good thinker changes the view when better evidence comes.",
+ "errors": {
+  "says-nothing-taken-as-proof": {
+   "means": "The sentence is about the same thing, or somebody is very sure.",
+   "next": "Ask, \"Would it be just as true if the raccoon had not been there?\""
+  },
+  "for-and-against-swapped": {
+   "means": "Your child may be thinking of the clue and not of the claim.",
+   "next": "Say the claim again, then ask, \"Does this make it more likely?\""
+  },
+  "overlooks-a-clue": {
+   "means": "The link takes a step of thinking.",
+   "next": "Ask, \"What would we expect to find if it was the raccoon?\""
+  },
+  "one-case-is-enough": {
+   "means": "One good story can feel strong.",
+   "next": "Ask, \"How many times? How many people?\""
+  },
+  "sure-or-loud-is-proof": {
+   "means": "It sounds strong.",
+   "next": "Ask, \"How do they know?\""
+  },
+  "only-what-fits": {
+   "means": "We like to be right.",
+   "next": "Ask, \"Were there other days? What happened then?\""
+  },
+  "never-moves": {
+   "means": "Your child may feel that changing a view is losing.",
+   "next": "Ask, \"What would have to happen for you to change it?\""
+  },
+  "evidence-is-useless": {
+   "means": "Not certain can sound like worthless.",
+   "next": "Ask, \"Is it better than a guess?\""
+  }
+ },
+ "tasks": {
+  "who-tipped-the-can": {
+   "title": "Who tipped the can?",
+   "about": "This checks whether your child can tell if a clue speaks for a claim, against it or neither."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks whether your child can say what is missing in a piece of evidence."
+  },
+  "two-columns-for-one-claim": {
+   "title": "For and against",
+   "materials": "Paper and a pencil. Also a clock for the songs, a book for the letters, or two sheets of paper for the throwing.",
+   "setup": "Write this claim at the top: {claim}. Draw two columns, for and against.",
+   "say": "First you each say whether it is true and how sure you are: a little, fairly or very. Before you start, say how you will find out: {how}. Put each result into its column, also when it does not fit. Ask, \"What do you think now? How sure? Would ten more change it? Where would it be different?\" Finish with one sentence: \"I think ..., because ..., though ...\"",
+   "watch": [
+    {
+     "see": "Writes down what does not fit, too.",
+     "means": "Your child plays fair against their own view.",
+     "next": "Say exactly that: \"You wrote down the one that did not fit.\""
+    },
+    {
+     "see": "Leaves out a result and says that one does not count.",
+     "means": "Your child wants the claim to win.",
+     "next": "Ask, \"Did we say before that it would not count?\""
+    },
+    {
+     "see": "Is surer than the numbers allow.",
+     "means": "One good run can feel strong.",
+     "next": "Do it again and compare."
+    },
+    {
+     "see": "Is sad to have been wrong.",
+     "means": "Being right feels good.",
+     "next": "Say, \"We know more than before. That was the aim.\""
+    }
+   ],
+   "safety": "A screen does not stop a fall. Keep the window closed, open less than 4 inches, or guarded. Keep away from blind and curtain cords. No climbing on sills. Count from inside, not at the curb."
+  },
+  "make-it-stronger": {
+   "title": "Make it stronger",
+   "materials": "Paper and a pencil.",
+   "setup": "Somebody says, \"{weak}\"",
+   "say": "Ask, \"What is the claim? What is the evidence? What is weak about it: one case, who says it, only what fits, or nothing to compare with?\" Make a plan for better evidence. Ask, \"Whom or what would you count, how many, and compared with what?\" Some thoughts: {strong}. Ask, \"What result would speak against it?\" You do not have to carry the plan out.",
+   "watch": [
+    {
+     "see": "Names a result that would speak against it.",
+     "means": "Your child knows that a claim must be able to fail.",
+     "next": "Ask, \"And what would you say then?\""
+    },
+    {
+     "see": "Says so it is false.",
+     "means": "Weak evidence can look like a wrong claim.",
+     "next": "Say, \"We do not know yet. Weak evidence is not the same as false.\""
+    },
+    {
+     "see": "Wants to ask more friends.",
+     "means": "More is better, but your child may not ask which ones.",
+     "next": "Ask, \"Whom would you leave out if you asked only friends?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "can": "The claim: a raccoon tipped our trash can last night. What does this clue do? Tap one. Then tap the check mark.",
+  "can.f": "You would expect this if a raccoon did it.",
+  "can.a": "This does not fit, or it points to something else.",
+  "can.n": "It would be just the same, raccoon or not.",
+  "can.r5": "A raccoon would look for food. This alone does not prove it, for a dog would too.",
+  "can.r6": "Raccoons are mostly awake at night. It fits, though it is not much.",
+  "can.r7": "It shows that one comes here. It does not prove last night.",
+  "can.r10": "Then it did not happen in the night.",
+  "can.r13": "A raccoon would most likely have torn the bag open.",
+  "can.r17": "How someone feels about raccoons does not tip a can.",
+  "can.r19": "Being sure is no clue. How do you know?",
+  "can.r21": "They know only what you told them.",
+  "miss.plant": "What would help most to find out? Tap one. Then tap the check mark.",
+  "miss.plant.why": "Beans grow without plant food too. Only a fair comparison shows what the food does.",
+  "miss.sock": "What is missing on the list? Tap one. Then tap the check mark.",
+  "miss.sock.why": "With only the days that fit, every sock looks lucky.",
+  "miss.chess": "What is wrong? Tap one. Then tap the check mark.",
+  "miss.chess.why": "People in a chess club like chess. Ask in other places too.",
+  "miss.path": "What was unfair? Tap one. Then tap the check mark.",
+  "miss.path.why": "Two things were changed at once: the path and the speed.",
+  "miss.park": "What is the best thing to say? Tap one. Then tap the check mark.",
+  "miss.park.why": "Five mornings are good evidence. Evidence is there so that you can change your view.",
+  "miss.bridge": "Can that still turn out wrong? Tap one. Then tap the check mark.",
+  "miss.bridge.why": "Good evidence makes a view strong. It does not make it certain.",
+  "miss.blue": "Who has to bring evidence? Tap one. Then tap the check mark.",
+  "miss.blue.why": "It says what somebody likes. No clue can settle it.",
+  "miss.late": "Which is the strongest evidence? Tap one. Then tap the check mark.",
+  "miss.late.why": "It counts many days, the good ones as well.",
+  "miss.uncle": "What does the uncle's dog show? Tap one. Then tap the check mark.",
+  "miss.uncle.why": "One case shows that it can happen. It does not show how it mostly is.",
+  "miss.feel": "Whose view was better backed? Tap one. Then tap the check mark.",
+  "miss.feel.why": "A guess can come out right by luck. Next time Eva's way will help more often."
+ }
+}

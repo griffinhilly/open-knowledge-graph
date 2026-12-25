@@ -1,0 +1,182 @@
+{
+ "title": "Respecting differences",
+ "intro": "Your child is learning that people differ in many ways, and that respecting somebody means treating them as fairly as you want to be treated. One may say a difference plainly, without saying that anybody is worth less.",
+ "errors": {
+  "wrong-group": {
+   "means": "The two groups may not be clear to your child yet, or it may be a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "hears-praise-or-pity-as-respect": {
+   "means": "Your child may take pity or sideways praise for a plain fact, since the voice of such sentences is friendly.",
+   "next": "Ask, \"What does it say about all the others like this person?\""
+  },
+  "takes-a-plain-word-for-rude": {
+   "means": "Your child may have heard that one does not say that, and take a plain fact for an insult.",
+   "next": "Ask, \"Does the sentence say that it is bad?\""
+  },
+  "decides-for-them": {
+   "means": "Your child may want to help or to save time, and decide for the person without asking.",
+   "next": "Ask, \"Who knows best what this person needs?\""
+  },
+  "leaves-them-out": {
+   "means": "Your child may think that nothing else can be done than to go on without the person.",
+   "next": "Ask, \"What could we change so that all can join in?\""
+  },
+  "must-be-like-me": {
+   "means": "Your child's own ways may feel like the right ones.",
+   "next": "Ask, \"Does it hurt anybody if they do it their way?\""
+  },
+  "one-is-like-all": {
+   "means": "Your child may have met only one person, and think this shows how the whole group is.",
+   "next": "Ask, \"Are all people on your street alike?\""
+  },
+  "respects-harm": {
+   "means": "Your child may have learned to respect everything, and let something hurtful pass because it is a custom.",
+   "next": "Ask, \"Does it hurt or scare somebody?\""
+  }
+ },
+ "tasks": {
+  "says-it-or-looks-down": {
+   "title": "Says it, or looks down?",
+   "about": "This checks whether your child can tell a plain fact about a difference from words that look down on somebody."
+  },
+  "what-is-fair-to-this-person": {
+   "title": "What is fair?",
+   "about": "This checks whether your child can choose what is fair to a person who differs in some way."
+  },
+  "change-the-game": {
+   "title": "Change the game",
+   "materials": "Paper and a pencil, and the things for one game if you want to try it.",
+   "setup": "Tell this story: a made-up child would like to play. It is {who}. The game is {game}.",
+   "say": "Ask, \"What in this game shuts {who2} out: the person, or the rule?\" Your child changes one rule or one thing, not the person. The test: can {who2} win, choose and be needed, and not only watch or keep score? Some ideas: {ideas}. Try the new game if you like. Ask, \"Is it still fun for the others? Whom should one ask before all this?\" The answer is the child it is for.",
+   "watch": [
+    {
+     "see": "Changes the rule for everybody.",
+     "means": "Your child may see that the game can fit people.",
+     "next": "Ask, \"Which game that you like shuts somebody out?\""
+    },
+    {
+     "see": "Gives the person an extra job, such as keeping score.",
+     "means": "Your child means well, but the person is still outside.",
+     "next": "Ask, \"Would you like to do that all afternoon?\""
+    },
+    {
+     "see": "Says to let {who2} win.",
+     "means": "Your child wants to be kind.",
+     "next": "Ask, \"Would you like to win like that?\""
+    },
+    {
+     "see": "Says that this child cannot play at all.",
+     "means": "Your child has perhaps not seen it done.",
+     "next": "Say, \"People with every kind of body play games.\" Ask, \"What could we change?\""
+    }
+   ],
+   "safety": "No pretending to be blind, deaf or in a wheelchair: it shows only what is hard on the first day. No real child is used as the example. For moving games, clear the floor and play away from stairs and streets.",
+   "values": {
+    "play on smooth ground; tag with a soft foam noodle, on wheels or arms only; everybody has to stay on the lines": "play on smooth ground, tag with a soft foam noodle on wheels or arms only, and have everybody stay on the lines",
+    "cards one can feel: cloth, foil, sandpaper, string glued on; everybody plays by touch": "cards one can feel, with cloth, foil, sandpaper or string glued on, and everybody plays by touch",
+    "a lamp or a waving flag shows when to sit; everybody watches the flag": "a lamp or a waving flag shows when to sit, and everybody watches it",
+    "draw it or act it out; teams of two; words in both languages": "draw it or act it out, play in teams of two, and use words in both languages"
+   }
+  },
+  "one-need-many-ways": {
+   "title": "One need, many ways",
+   "materials": "Paper and a pencil.",
+   "setup": "The need is to {need}. Write it in the middle of the page.",
+   "say": "Around it, find at least four ways in which people do it, here or elsewhere. Some ways: {ways}. Ask, \"Which one is yours? Would it look strange to somebody? To whom? Is there one that is better for everybody?\" Mostly not, since each fits a place or a habit. Choose one you do not know and find out more together.",
+   "watch": [
+    {
+     "see": "Finds the same need in all of them.",
+     "means": "Your child may see what people share.",
+     "next": "Ask, \"Which need do all people have that you have never seen written down?\""
+    },
+    {
+     "see": "Says that one way is yucky or wrong.",
+     "means": "It is new to your child.",
+     "next": "Say, \"New, not wrong. What might they say about ours?\""
+    },
+    {
+     "see": "Says that they all do that there.",
+     "means": "Your child has one picture of a whole country.",
+     "next": "Say, \"Some people there do, and some people here do, too.\""
+    },
+    {
+     "see": "Does it another way than the others at school.",
+     "means": "Your child may know how it feels to be looked at.",
+     "next": "Say, \"That is one of the ways. Tell more only if you like.\""
+    }
+   ],
+   "safety": "Nobody dresses up as another people. With food, check allergies."
+  },
+  "is-that-respect": {
+   "title": "Is that respect?",
+   "materials": "Nothing is needed.",
+   "setup": "Say that somebody tells you, \"{claim}\"",
+   "say": "Ask, \"Is there something right in it? What is missing?\" One view: {view}. Your child answers the person in one or two sentences. Ask, \"Do you know a case where it is hard?\"",
+   "watch": [
+    {
+     "see": "Finds both sides.",
+     "means": "Your child can think beyond a slogan.",
+     "next": "Ask, \"What would you put on the wall instead?\""
+    },
+    {
+     "see": "Only agrees or only disagrees.",
+     "means": "The sentence sounds sure of itself.",
+     "next": "Tell a small case in which it goes wrong."
+    },
+    {
+     "see": "Says that others treat them worse because of who they are.",
+     "means": "Your child needs you now.",
+     "next": "Stop and listen. Say, \"That is wrong, and it is not your fault. I will talk to the school.\" If the first one there does not help, go to the next one."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "This is for talking only.",
+   "values": {
+    "it means well: all are worth the same; but if I do not see that Kim needs a ramp, she stays outside": "it means well, since all are worth the same, but if I do not see that Kim needs a ramp, she stays outside",
+    "no; I can think otherwise and still be fair and polite": "no, I can think otherwise and still be fair and polite",
+    "one may keep a thought to oneself when nobody asked and it only hurts": "one may keep a thought to oneself when nobody asked and it only hurts",
+    "a kind question is fine, to the person, once, at a quiet moment; not to a stranger’s body, and a no is an answer": "a kind question is fine, to the person, once, at a quiet moment, but not about a stranger’s body, and a no is an answer",
+    "most customs are nobody else’s business; one that hurts or scares somebody is": "most customs are nobody else’s business, but one that hurts or scares somebody is"
+   }
+  }
+ },
+ "lines": {
+  "see": "Does this say how it is, or does it look down on somebody? Tap one. Then tap the check mark.",
+  "see.say": "It tells a fact and does not say that it is bad. Plain words about a difference are allowed.",
+  "see.low": "It says that the person, or the way they do it, is not as good.",
+  "see.pity": "It sounds kind, yet it says that a deaf life is a sad one. Ask Leo what he enjoys.",
+  "see.for": "It sounds like praise, but it says that girls are not good at math.",
+  "see.nicer": "It is her head and her choice. Nobody asked.",
+  "see.normal": "People eat with forks, chopsticks, bread or hands. Each is normal somewhere.",
+  "see.proper": "Raj does talk properly. Some words take him longer.",
+  "see.slow": "Reading or running slowly does not say what somebody can add to a team.",
+  "see.real": "Every boy is a real boy, dancing or not.",
+  "see.but": "The word but says that dark skin is a fault. It is not.",
+  "see.all": "No country or street has only one kind of people.",
+  "fit.name": "What do you do? Tap one. Then tap the check mark.",
+  "fit.name.why": "His name belongs to him. Trying shows respect, also when it takes three tries.",
+  "fit.rolls": "What is fair? Tap one. Then tap the check mark.",
+  "fit.rolls.why": "With one small change, he can eat with all the others.",
+  "fit.den": "What is fair? Tap one. Then tap the check mark.",
+  "fit.den.why": "The ladder keeps her out, and a den can stand on the ground. Nobody lifts her or her chair without being asked.",
+  "fit.braids": "What do you do? Tap one. Then tap the check mark.",
+  "fit.braids.why": "Hair is part of her body. Nobody touches it without being asked to.",
+  "fit.deaf": "What do you do? Tap one. Then tap the check mark.",
+  "fit.deaf.why": "Leo is the one you talk with. The woman passes on what both of you say.",
+  "fit.pray": "What do you do? Tap one. Then tap the check mark.",
+  "fit.pray.why": "You need not pray with them. A minute of quiet gives them room for what matters to them.",
+  "fit.read": "What is fair? Tap one. Then tap the check mark.",
+  "fit.read.why": "Slow is a speed. Ben can ask when he wants help.",
+  "fit.brazil": "What do you do? Tap one. Then tap the check mark.",
+  "fit.brazil.why": "Luis can tell you about Luis. Only Rosa can tell you about Rosa.",
+  "fit.pinch": "What is right? Tap one. Then tap the check mark.",
+  "fit.pinch.why": "Respect is for people. A custom that hurts somebody does not get it, and a grown-up should know about it.",
+  "fit.meat": "What is fair? Tap one. Then tap the check mark.",
+  "fit.meat.why": "They see it differently, and nobody makes the other one do anything."
+ }
+}

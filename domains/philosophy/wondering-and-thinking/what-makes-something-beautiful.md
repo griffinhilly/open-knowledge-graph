@@ -18,43 +18,54 @@ status: draft
 # What Makes Something Beautiful
 
 ## Core Idea
-Why do some things -- a sunset, a song, a painting -- make us feel something special inside? What makes something beautiful? Is beauty something that lives in the object itself, or is it something that happens inside the person looking at it? People around the world and throughout history have disagreed about what is beautiful, which makes this one of the most fascinating questions in philosophy. The study of beauty is called aesthetics.
+What makes a shell, a tune or an idea beautiful? Some say it is in the thing. Some say it is in the one who looks or listens. Some say it takes both. People have thought about it for more than two thousand years and still differ. You can say why you find something beautiful, and look at it with somebody else's eyes.
 
 ## How It's Best Learned
-Show students a variety of images, songs, or artworks and have each person pick which they find most beautiful and explain why. Compare choices and discuss: Is there something all "beautiful" things share? Why did people choose differently? Can something be beautiful to one person and not to another?
+1. Take something plain, such as a crumpled sheet of paper under a lamp.
+2. Say beautiful, not beautiful, or hard to say.
+3. Look for three minutes and say one thing after another that you notice.
+4. Say again. Has anything changed, the paper or the way you look?
+5. Make a small museum of five things that nobody meant to be beautiful. Write: beautiful because ...
+6. Ask somebody you know well what they find beautiful, and look for just that.
+
+If you get stuck, ask: which part of it?
+
+We talk about things, not about people's faces or bodies.
+
+Do not look into the lamp, and never look at the sun. Small things are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
-- That beauty is just about how things look -- beauty can be found in sounds, ideas, actions, and even mathematical patterns.
-- That if you do not find something beautiful, nobody should -- different people genuinely experience beauty differently.
-- That opinions about beauty do not matter because they are "just opinions" -- thinking carefully about why something strikes you as beautiful is real philosophical thinking.
+- You may think: beautiful is only for the eyes. A tune, a smell or an idea can be beautiful.
+- You may think: it was expensive, so it is beautiful. A price tells what somebody paid.
+- You may think: it is all taste, so there is nothing to say. You can show what you see: its lines swing like a wave.
+- You may think: beautiful means cheerful. Sad songs can be beautiful.
+- You may think: I did not like it at once, so that is that. Look again for three minutes.
 
 ## Questions
 
 ```yaml
-- question: "Where does beauty come from?"
+- question: "'The shell brings the shape, and I bring the eyes.' Where is beauty for this speaker?"
   type: multiple-choice
   options:
-    - "Beauty is only in the object itself and has nothing to do with the person looking at it"
-    - "Philosophers debate whether beauty is in the object, in the viewer, or in the relationship between them"
-    - "Beauty does not exist -- it is just a word people use"
-    - "Only experts can decide what is beautiful"
-  answer: 1
-  explanation: "This is one of the central questions of aesthetics. Some philosophers say beauty is an objective property of things; others say it depends entirely on the viewer; many say it arises from the interaction between the two."
+    - "only in the shell"
+    - "only in the one who looks"
+    - "in the two of them together"
+  answer: 2
+  explanation: "The speaker names two things. Others say that it is only in the shell, or only in us. People still differ."
 
 - question: "Beauty is only about how things look."
   type: true-false
   answer: false
   explanation: "Beauty can be found in many places: in music, in a mathematical proof, in an act of kindness, in a well-told story. Visual appearance is just one kind of beauty."
 
-- question: "Two friends look at the same painting. One says it is beautiful; the other says it is not. Which statement is correct?"
+- question: "One view says: beauty is only in the one who listens. Ana loves a song, and Ben yawns. Who is wrong, by this view?"
   type: multiple-choice
   options:
-    - "Only the first friend is correct"
-    - "Only the second friend is correct"
-    - "Both could be expressing genuine responses -- people can honestly experience beauty differently"
-    - "Neither is correct because beauty is not real"
-  answer: 2
-  explanation: "People genuinely experience beauty differently based on their background, experiences, and personal taste. Both friends are expressing real responses to the artwork, and neither is wrong."
+    - "Ben, for not liking it"
+    - "neither one of the two"
+    - "Ana, for it is only a song"
+  answer: 1
+  explanation: "By this view each one has a feeling, and a feeling is not wrong. Somebody with another view could say: perhaps Ben has missed something."
 
 - question: "Thinking carefully about why you find something beautiful is a form of philosophical thinking."
   type: true-false
@@ -69,10 +80,22 @@ Show students a variety of images, songs, or artworks and have each person pick 
 
 ## Explainer
 
-Think about the most beautiful thing you have ever seen, heard, or experienced. Maybe it was a sunset that turned the whole sky orange and pink. Maybe it was a piece of music that gave you chills. Maybe it was watching someone do something incredibly kind. Whatever it was, you felt something special -- a kind of wonder or awe. But what was it about that thing that made you feel that way? **What makes something beautiful?**
+A shell lies on an empty beach. Nobody will ever find it. Is it beautiful?
 
-This question is at the heart of a branch of philosophy called **aesthetics**. Philosophers have been debating it for thousands of years, and they still do not fully agree. Some say that beauty is **in the object itself** -- that a beautiful sunset has certain qualities (colors, patterns, light) that are objectively beautiful. Others say beauty is **in the eye of the beholder** -- that nothing is beautiful on its own; it is our response that makes it beautiful. And many philosophers think the truth is somewhere in between: beauty arises in the **meeting** between a thing and a person.
+Some say yes. The beauty is in the shell, in its shape and its shine. Long ago, Plato and Augustine thought in that direction.
 
-Here is something interesting: beauty is not just about how things look. A mathematician might call an equation "beautiful" because it is simple and elegant. A musician might find beauty in a melody that makes people cry. You might find beauty in the way your grandparent tells a story, or in the way snow looks on tree branches, or in a really clever joke. **Beauty shows up everywhere**, in forms you might not expect.
+Some say no. Beauty is a feeling in us. The thinker Hume wrote that it is in the mind that looks.
 
-One of the most wonderful things about beauty is that people disagree about it -- and that is okay. Your friend might love a song that you think is boring. You might find a painting amazing that your sister walks right past. These differences do not mean someone is wrong. They mean that each person brings their own experiences, feelings, and ways of seeing to the world. **Thinking about why you find something beautiful is itself a beautiful kind of thinking** -- it means you are paying close attention to the world and to your own inner life.
+Some say it takes both, a shell and somebody who looks.
+
+Each view has something hard. If beauty is in the thing, why do we differ? If it is only in us, why do so many people like the evening sky?
+
+Nobody has settled it. You may weigh the views and change yours.
+
+One can give reasons, such as: its lines swing like a wave. "It was expensive" is no reason, and "because it is" is none either.
+
+Beauty is not only for the eyes. A tune, the smell of rain, a short clever idea or a kind deed can be beautiful. Sad things can be beautiful, too.
+
+Look longer. Sam wrote down the sounds of the city for a week, and then some of them were beautiful.
+
+This is about things and deeds. Nobody has to be pretty.

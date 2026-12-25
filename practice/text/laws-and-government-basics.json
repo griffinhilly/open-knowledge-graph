@@ -1,0 +1,143 @@
+{
+ "title": "Laws and government basics",
+ "intro": "Your child is learning that a law is a rule a government makes for all who live in or visit a place. In the United States three branches share the work, so no one has all the power.",
+ "errors": {
+  "makes-and-carries-out": {
+   "means": "Both are done by the government.",
+   "next": "Ask, \"Does the law exist already?\""
+  },
+  "carries-out-and-decides": {
+   "means": "Both have to do with a law that exists.",
+   "next": "Ask, \"Is there somebody who hears both sides?\""
+  },
+  "one-person-decides": {
+   "means": "In stories a king decides it all.",
+   "next": "Ask, \"Who else has to say yes?\""
+  },
+  "any-rule-is-a-law": {
+   "means": "Both say what one must do.",
+   "next": "Ask, \"Who made it, and for whom does it hold?\""
+  },
+  "laws-cannot-change": {
+   "means": "Laws are printed and sound strict.",
+   "next": "Ask, \"Who wrote it? Can they write another one?\""
+  },
+  "not-for-the-powerful": {
+   "means": "In stories those who govern need not obey.",
+   "next": "Ask, \"What would happen if that were allowed?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way around.",
+   "next": "Say the first words of the question again and ask, \"Where do we start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Two of the steps may seem close.",
+   "next": "Compare just those two and ask, \"Which comes first?\""
+  }
+ },
+ "tasks": {
+  "make-carry-out-decide": {
+   "title": "Make, carry out, decide",
+   "about": "This checks whether your child can tell making a law, carrying it out and deciding a case apart."
+  },
+  "law-or-not-and-who-can-change-it": {
+   "title": "Is it a law?",
+   "about": "This checks whether your child can say whether something is a law and who can change it."
+  },
+  "the-way-of-a-law": {
+   "title": "The way of a law",
+   "about": "This checks whether your child can put the way of a law in order."
+  },
+  "a-law-with-holes": {
+   "title": "A law with holes",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this law for a made-up town: {law}",
+   "say": "Read out one case after another: {cases}. Each time your child decides as a judge. Ask, \"Does the law hold here? What is it for?\" Then your child is a lawmaker and writes the law anew so that it says what is meant, in two sentences at most. You look for a new hole. Stop after three rounds. Ask, \"Why are real laws so long? Who should be able to understand them?\"",
+   "watch": [
+    {
+     "see": "Asks what the law is for.",
+     "means": "Your child reads as a judge does.",
+     "next": "Ask, \"And if the words say something else?\""
+    },
+    {
+     "see": "Holds to the letter and says no ambulance.",
+     "means": "To your child a rule is a rule.",
+     "next": "Ask, \"Would the lawmakers have wanted that?\""
+    },
+    {
+     "see": "Adds more and more exceptions.",
+     "means": "Your child sees the holes.",
+     "next": "Ask, \"Is there one word that would cover them all?\""
+    }
+   ]
+  },
+  "three-hats": {
+   "title": "Three hats",
+   "materials": "Three hats, or three slips that say: makes laws, carries them out, decides in court.",
+   "setup": "Make up a place: {town}. A law is needed about {about}.",
+   "say": "With the first hat your child proposes a law and you are against it. Change it until you could both live with it. With the second hat ask, \"How do people hear about it? Who looks after it? What does it cost?\" With the third hat you play somebody who is said to have broken it, and you have a good excuse. Your child hears both sides and decides. Ask, \"What if one person wore all three hats?\" Play that for two minutes and ask, \"What goes wrong? Who could stop this person?\"",
+   "watch": [
+    {
+     "see": "Listens to the excuse before deciding.",
+     "means": "Your child has understood the third hat.",
+     "next": "Ask, \"What if you were the judge's best friend?\""
+    },
+    {
+     "see": "Wants all three hats.",
+     "means": "Being in charge is fun.",
+     "next": "Play somebody who is treated unfairly and asks, \"Where can I complain?\""
+    },
+    {
+     "see": "Gives a very hard penalty.",
+     "means": "Your child wants to be obeyed.",
+     "next": "Ask, \"Does it fit the deed? Would you want it for yourself?\""
+    },
+    {
+     "see": "Is worried about papers or police at home.",
+     "means": "There may be a reason.",
+     "next": "Do not ask on. Say, \"You do not have to tell.\" Listen, and find someone your family trusts."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "Which job is this? Tap one. Then tap the check mark.",
+  "job.m": "A new law is thought up, argued over or voted on.",
+  "job.c": "The law is there already, and somebody sees to it that it works.",
+  "job.d": "A judge or a jury looks at one case, or at what a law means.",
+  "law.sock": "Is that a law? Tap one. Then tap the check mark.",
+  "law.sock.why": "The family made it, and it holds only there. The government did not make it.",
+  "law.belt": "Does it hold for her? Tap one. Then tap the check mark.",
+  "law.belt.why": "A law holds for all who are in the place, visitors too.",
+  "law.bill": "What has to happen in Congress? Tap one. Then tap the check mark.",
+  "law.bill.why": "The House and the Senate vote. The president can sign or refuse. No one makes a law alone.",
+  "law.veto": "Is that always the end of it? Tap one. Then tap the check mark.",
+  "law.veto.why": "If two thirds in both chambers vote yes, the bill becomes law all the same.",
+  "law.old": "What does this show? Tap one. Then tap the check mark.",
+  "law.old.why": "People had fought for it for many years. Even then, unfair rules in some states kept many from voting for a long time.",
+  "law.mayor": "May the mayor do that? Tap one. Then tap the check mark.",
+  "law.mayor.why": "Those who govern have to obey the laws as well.",
+  "law.leash": "Who decides what it means here? Tap one. Then tap the check mark.",
+  "law.leash.why": "Courts say what a law means in a case. If the council does not like it, it can write the law anew.",
+  "law.light": "Whom would you mostly ask first? Tap one. Then tap the check mark.",
+  "law.light.why": "Town streets are mostly the business of the town. Some roads belong to the state.",
+  "law.sad": "What may he and his family do? Tap one. Then tap the check mark.",
+  "law.sad.why": "One can write, speak at a meeting or gather names. Grown-up citizens can vote.",
+  "law.why": "What is the main reason? Tap one. Then tap the check mark.",
+  "law.why.why": "Each can stop the others from going too far. It takes longer, and that is on purpose.",
+  "country": "How does a law for the whole United States come about? Which comes first? Tap them in order. Then tap the check mark.",
+  "country.why": "Many bills stop somewhere on the way. That is meant to be so.",
+  "town": "How does a made-up town get a leash law? Which comes first? Tap them in order. Then tap the check mark.",
+  "town.why": "First comes the reason, then the law, then the carrying out.",
+  "court": "How does a quarrel go through court? Which comes first? Tap them in order. Then tap the check mark.",
+  "court.why": "Both are heard before anybody decides."
+ }
+}

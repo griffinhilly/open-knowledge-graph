@@ -1,0 +1,151 @@
+{
+ "title": "People from history",
+ "intro": "Your child is learning about real people of the past who are still remembered for something they did. The people lived in very different times and places, none was perfect, and hardly any did it alone.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of the story and mix up two people who are alike in some way.",
+   "next": "Put the two side by side and ask, \"Which word in the clue fits only one of them?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this person yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  },
+  "perfect-hero": {
+   "means": "Your child may think a remembered person did only good. Books for children often leave the rest out.",
+   "next": "Ask, \"What would the people who were hurt by it say?\""
+  },
+  "all-bad": {
+   "means": "Your child may be angry about something unfair and drop everything the person did.",
+   "next": "Say that both are true, and say one sentence with \"and\" in it."
+  },
+  "alone": {
+   "means": "Your child may think one person did it all. Stories like one hero.",
+   "next": "Ask, \"Who else had to be there?\""
+  },
+  "only-the-famous": {
+   "means": "Your child may think only rulers or famous people count. They are the ones with statues.",
+   "next": "Ask, \"Who did the work? Who began it?\""
+  },
+  "story-is-proof": {
+   "means": "Your child may take a nice story for a fact, since it is told everywhere.",
+   "next": "Ask, \"Who wrote it down, and when?\""
+  }
+ },
+ "tasks": {
+  "who-did-this": {
+   "title": "Who did this?",
+   "about": "This checks whether your child can tell which real person did what."
+  },
+  "a-whole-person": {
+   "title": "The whole person",
+   "about": "This checks whether your child can keep both the good deed and the wrong in view, and ask who helped and how we know."
+  },
+  "one-sentence-with-and": {
+   "title": "One sentence with \"and\"",
+   "materials": "Paper and a pencil.",
+   "setup": "Read out: \"{who} {did}. But {but}.\"",
+   "say": "Ask your child for one sentence that has both in it, joined by \"and\". Ask, \"Who would be sad if we left out the first half? Who, if we left out the second?\" Then say, \"A stamp has room for eight words. Which eight?\" Ask, \"Should such a person get a statue?\" You two may differ, and each gives one reason.",
+   "watch": [
+    {
+     "see": "Keeps both halves.",
+     "means": "Your child can admire and judge at once.",
+     "next": "Ask, \"Do we know what this person thought about it later?\""
+    },
+    {
+     "see": "Says that was normal then.",
+     "means": "Your child has heard it said.",
+     "next": "Ask, \"Normal for whom? What would the person who was hurt by it say?\""
+    },
+    {
+     "see": "Wants to throw the person out.",
+     "means": "Your child feels how unfair it was.",
+     "next": "Say, \"That makes sense. And what would we lose if nobody knew the other thing?\""
+    }
+   ],
+   "safety": "These are real people of the past. This is hard and true: say it plainly, without cruel details."
+  },
+  "tell-it-as-a-story": {
+   "title": "Tell it as a story",
+   "materials": "One book from the library about the person, paper and a pencil.",
+   "setup": "Your child picks a person from the lesson or from the library. For this time, {twist}.",
+   "say": "Ask your child to find four things: \"When and where? What was hard? Who helped? What is different today because of it?\" Your child writes each on a slip, puts the slips in an order that makes a good story, and tells it in two minutes. Ask one question the story does not answer, and look for it together. Ask, \"How does the book know that?\"",
+   "watch": [
+    {
+     "see": "Tells it with a hard spot and a helper.",
+     "means": "Your child sees a person, not a statue.",
+     "next": "Ask, \"Which question would you ask this person?\""
+    },
+    {
+     "see": "Reads out a list of dates.",
+     "means": "That is what the book gives.",
+     "next": "Ask, \"What did a day look like for this person?\""
+    },
+    {
+     "see": "Makes up what is missing.",
+     "means": "Your child likes a full story.",
+     "next": "Say, \"Good guess,\" and put a question mark on that slip."
+    }
+   ],
+   "safety": "Your child tells it in their own words: no costume, and no playing with the accent, skin color or dress of another people. Read the book first, because some lives have cruel parts."
+  },
+  "somebody-nobody-wrote-about": {
+   "title": "Who else was there?",
+   "materials": "Paper and a pencil.",
+   "setup": "Read out: {line}",
+   "say": "Ask, \"Who had to be there so that it could happen?\" Find at least four, also people who cooked, carried, taught or paid. Your child gives one of them a name and writes three sentences as this person would tell it. Mark it \"made up\". Ask, \"Which of these people could we find out about for real? Where?\" For you: {real}.",
+   "watch": [
+    {
+     "see": "Finds people behind the scene.",
+     "means": "Your child knows that no one does it alone.",
+     "next": "Ask, \"Whose name should be on the sign, too?\""
+    },
+    {
+     "see": "Finds only helpers who are rich or in charge.",
+     "means": "These are the ones named in books.",
+     "next": "Ask, \"Who carried it? Who made the food?\""
+    },
+    {
+     "see": "Mixes up made up and real.",
+     "means": "The story feels real to your child.",
+     "next": "Write \"made up\" on the page."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "did": "Who was it? Tap one. Then tap the check mark.",
+  "did.why": "Look for the word that fits only this person.",
+  "did.m1": "Harriet Tubman had escaped from slavery herself. She went back about 13 times. In the Civil War she was a scout.",
+  "did.m2": "Sequoyah finished the signs in 1821. Soon many Cherokee people could read. People of the Cherokee Nation use the signs today.",
+  "did.m3": "Mary Anning was about 12 when her family dug out an ichthyosaur. The Geological Society of London took no women then.",
+  "did.m4": "From 1325 on, Ibn Battuta went through Africa and Asia. Then he told his story to a writer.",
+  "did.m5": "Murasaki Shikibu wrote The Tale of Genji. She learned Chinese although girls were not supposed to.",
+  "did.m6": "Louis Braille became blind as a small boy. He worked out the dots as a teenager. They are used all over the world.",
+  "did.m7": "Marie Curie won the prizes in 1903 and 1911. She was born in Warsaw and worked in Paris.",
+  "did.m8": "Wangari Maathai began the Green Belt Movement. In 2004 she was the first African woman to win the Nobel Peace Prize.",
+  "did.m9": "In 1977 Judith Heumann stayed for more than three weeks, with about 100 others or more. As a child she was kept out of school because she used a wheelchair.",
+  "did.m10": "American flying schools turned Bessie Coleman down as a Black woman. She got her license in 1921.",
+  "did.m11": "This was in Montgomery, Alabama, in March 1955. Claudette Colvin was arrested. Later she spoke in the court case that ended the rule.",
+  "did.m12": "Wong Kim Ark was born in San Francisco to Chinese parents. In 1898 the Supreme Court said that he was a citizen.",
+  "whole.jefferson": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "whole.jefferson.why": "Both are true. People who fought slavery later used his own words against it.",
+  "whole.then": "What is a good answer? Tap one. Then tap the check mark.",
+  "whole.then.why": "Enslaved people ran away, fought and wrote about it. Other people of that time said it aloud, too.",
+  "whole.franklin": "What does it show? Tap one. Then tap the check mark.",
+  "whole.franklin.why": "One can be glad about the change and still name what he did before.",
+  "whole.johnson": "What is missing if a book names only Glenn? Tap one. Then tap the check mark.",
+  "whole.johnson.why": "Glenn asked for her himself. Many other people worked on the flight as well.",
+  "whole.peanut": "What do we do with the story? Tap one. Then tap the check mark.",
+  "whole.peanut.why": "Carver taught poor farmers how to keep their soil good, for one thing by growing peanuts.",
+  "whole.trips": "Was she less brave? Tap one. Then tap the check mark.",
+  "whole.trips.why": "Going back even once could have cost her life. A real person needs no made-up number.",
+  "whole.colvin": "What can we learn from that? Tap one. Then tap the check mark.",
+  "whole.colvin.why": "Both were brave. The leaders then chose whose story to tell.",
+  "whole.seacole": "What helped people to remember her? Tap one. Then tap the check mark.",
+  "whole.seacole.why": "People who write down their story are easier to remember. Many others did not get the chance.",
+  "whole.kid": "What is true? Tap one. Then tap the check mark.",
+  "whole.kid.why": "Most of what happened was done by people whose names we do not know.",
+  "whole.wilson": "How do we tell about him? Tap one. Then tap the check mark.",
+  "whole.wilson.why": "Both are true. Black leaders told him at the time that it was wrong."
+ }
+}

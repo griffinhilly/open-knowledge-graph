@@ -1,0 +1,551 @@
+{
+ "topic": "what-makes-you-you",
+ "understand": {
+  "same": "the same has two meanings: the very same one, and one just like it",
+  "change": "a thing or a person can change a lot and still be the very same one",
+  "views": "what keeps you one person? one view: this living body that grows up; another: memories and thoughts that hang together like a chain",
+  "hard": "each view has a hard case: nobody remembers being a baby; in deep sleep nobody remembers anything",
+  "open": "people who study it still differ; that does not mean that you are nobody, or that any answer will do",
+  "worth": "a person counts just as much with a new name, another look, or when they forget a lot"
+ },
+ "can": {
+  "same": {
+   "claim": "recognize",
+   "does": "tells the very same one from one just like it"
+  },
+  "view": {
+   "claim": "explain",
+   "does": "says what a view says about a case"
+  },
+  "thing": {
+   "claim": "produce",
+   "does": "finds what stays when nearly everything changes"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "tries the views on a funny story"
+  },
+  "page": {
+   "claim": "produce",
+   "does": "shows something of a person without name or face"
+  }
+ },
+ "errors": {
+  "changed-so-another": {
+   "looks": "takes something that has changed for another one",
+   "suggests": "it looks so different",
+   "next": "ask: was there ever a moment when one went and another came?"
+  },
+  "alike-so-the-same": {
+   "looks": "takes two that are alike for one",
+   "suggests": "nobody could tell them apart",
+   "next": "ask: could you put both side by side on the table?"
+  },
+  "the-other-view": {
+   "looks": "gives what the other view says",
+   "suggests": "one view feels more natural",
+   "next": "say the view once more in one sentence, then look at the case"
+  },
+  "only-the-outside": {
+   "looks": "goes by name or looks",
+   "suggests": "that is how we know people",
+   "next": "ask: what if somebody wears a mask?"
+  },
+  "all-is-new": {
+   "looks": "thinks that nothing of the old is left",
+   "suggests": "the change is large",
+   "next": "ask: what is still there?"
+  },
+  "open-so-anything-goes": {
+   "looks": "thinks that an open question has no better and worse answers",
+   "suggests": "nobody has the last word",
+   "next": "ask: which view has a harder time with this case?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-very-same-or-just-like-it",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "same",
+    "groups": {
+     "s": "the very same one",
+     "a": "two that are alike"
+    },
+    "items": [
+     {
+      "t": "the small puppy in spring and the big dog it became",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "your bike before and after it was painted",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "the oak by the gate, green in July and bare in January",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "the book you lent to Ben and got back",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "the moon last Friday and the moon tonight",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "Grandma on the phone and Grandma at the door",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "the caterpillar and the butterfly it turned into",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "the letter you mailed and the one Aunt Jo opens",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "a candle at noon and the short stump in the evening",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "Leo with long hair and Leo after the haircut",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "your cup, whole and then with a chip",
+      "g": "s",
+      "e": {
+       "a": "changed-so-another"
+      }
+     },
+     {
+      "t": "your ball and one of the same kind in the store",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "twins in matching coats",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "two pennies from the same year",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "a key and its spare",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "your copy of a book and the copy in the library",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "two eggs in one carton",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "a lost toy bear and the new one, bought because it looks alike",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "the chair you sit on and the one beside it",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "two cookies from one cutter",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "two bees from one hive",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     },
+     {
+      "t": "a drawing and the print from the copy machine",
+      "g": "a",
+      "e": {
+       "s": "alike-so-the-same"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-this-view-say",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "view",
+    "items": [
+     {
+      "id": "baby1",
+      "show": "One view: you are this living body, from baby to old age. Kim cannot remember being a baby.",
+      "a": "Yes, the same body grew up.",
+      "no": {
+       "No, Kim has forgotten it.": "the-other-view",
+       "Yes, Kim looks the same.": "only-the-outside"
+      }
+     },
+     {
+      "id": "baby2",
+      "show": "One view, in its simplest form: you are the one whose days you can remember. Kim cannot remember being a baby.",
+      "a": "The baby would not be Kim.",
+      "no": {
+       "The baby would have had another name.": "only-the-outside",
+       "It gets into none.": "the-other-view"
+      }
+     },
+     {
+      "id": "chain",
+      "show": "Leo is ten and remembers being seven. At seven he remembered being four. Now he has forgotten being four.",
+      "a": "by a chain, over seven",
+      "no": {
+       "by an old photo in the drawer": "only-the-outside",
+       "by nothing": "all-is-new"
+      }
+     },
+     {
+      "id": "sleep",
+      "show": "In deep sleep without dreams you remember nothing and think nothing.",
+      "a": "the one about memory",
+      "no": {
+       "the one about the body": "the-other-view",
+       "for neither of the two": "open-so-anything-goes"
+      }
+     },
+     {
+      "id": "prince1",
+      "show": "In an old thinker’s story a prince wakes up in a shoemaker’s body, with all his memories. One view: you are your memories and thoughts.",
+      "a": "in the shoemaker’s body",
+      "no": {
+       "still in the bed in the castle": "the-other-view",
+       "nowhere, he has turned into nobody": "all-is-new"
+      }
+     },
+     {
+      "id": "prince2",
+      "show": "In a story a prince’s memories wake up in a shoemaker’s body. One view: you are your living body.",
+      "a": "in his old body",
+      "no": {
+       "in the shoemaker’s body": "the-other-view",
+       "in both of them": "open-so-anything-goes"
+      }
+     },
+     {
+      "id": "name",
+      "show": "Ana wants to be called Robin from now on. All her friends do it.",
+      "a": "only the name",
+      "no": {
+       "which person she is": "only-the-outside",
+       "all that she remembers": "not-in-the-story"
+      }
+     },
+     {
+      "id": "cells",
+      "show": "Many tiny building blocks of the body are replaced again and again. Others, such as many in the brain, stay for a whole life.",
+      "a": "Part is new, and part stays.",
+      "no": {
+       "After a time all is new.": "all-is-new",
+       "Nothing in us ever changes.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "max",
+      "show": "At five Max was shy and loved trains. At ten he is loud and loves drums. “I am somebody else now!” he says.",
+      "a": "He has changed a lot.",
+      "no": {
+       "There are two of him now.": "changed-so-another",
+       "The shy one never lived.": "all-is-new"
+      }
+     },
+     {
+      "id": "open",
+      "show": "People who study this still differ on what makes somebody the same person.",
+      "a": "One can weigh the views.",
+      "no": {
+       "Any answer will do.": "open-so-anything-goes",
+       "Nobody is anybody.": "all-is-new"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-stays-when-it-changes",
+   "can": "thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a soccer team that has been playing for forty years",
+      "changed": "every player, the coach, the shirts",
+      "stays": "the name, the town, one season follows on the other, people who hand it on"
+     },
+     {
+      "thing": "a river",
+      "changed": "the water, each second",
+      "stays": "the bed it runs in, the way from the hills to the sea"
+     },
+     {
+      "thing": "a family recipe",
+      "changed": "the pot, the cook, a spice or two",
+      "stays": "the main steps; it was handed on from one to the next"
+     },
+     {
+      "thing": "a tree that was planted long ago",
+      "changed": "its height, all the leaves",
+      "stays": "the same roots and trunk, growing on without a break"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "think of {thing}",
+   "ask": "draw it then and now | write in the middle: changed, and beside it: still there | some that changed: {changed} | ask: so why do we say that it is still the same one? | some reasons: {stays} | ask: what would have to happen for you to say: that is not the same one any more? | then: does the reason work for a person, too?",
+   "watch": [
+    {
+     "see": "finds a reason that is not a look",
+     "means": "sees that something can go on through change",
+     "next": "ask: does it have to go on without a break?"
+    },
+    {
+     "see": "says: then it is another one",
+     "means": "has a point",
+     "next": "ask: from which day on?"
+    },
+    {
+     "see": "says: the name",
+     "means": "the first thing one finds",
+     "next": "ask: what if another team took the same name?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "swapped-overnight",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the cook",
+      "b": "the cat",
+      "scene": "the cat sits in the chef’s chair, thinks of soup and cannot hold a pencil for the recipe"
+     },
+     {
+      "a": "the very old turtle",
+      "b": "the fast young rabbit",
+      "scene": "the turtle wants to race; the rabbit takes one step an hour and thinks about lettuce"
+     },
+     {
+      "a": "the robot that counts stars",
+      "b": "the gardener",
+      "scene": "the robot smells at the roses; the gardener counts the leaves"
+     }
+    ]
+   },
+   "materials": "none, or two hats",
+   "setup": "a made-up story: during the night {a} and {b} have swapped bodies; the memories went along",
+   "ask": "act the morning after: {scene} | each says what they want for breakfast | then stop: ask: where is {a} now? show me | somebody says: where the memories are | somebody else says: where the body is | your child finds one reason for each | ask: who should sleep in whose bed tonight? who has to say sorry for yesterday’s broken pot? | then swap them back",
+   "watch": [
+    {
+     "see": "gives a reason for both sides",
+     "means": "has tried on two views",
+     "next": "ask: which one is harder to give up?"
+    },
+    {
+     "see": "only plays",
+     "means": "playing comes first",
+     "next": "let it run; ask just one question at the end"
+    },
+    {
+     "see": "is sure of one side",
+     "means": "many are",
+     "next": "ask: what would somebody say who sees it the other way?"
+    },
+    {
+     "see": "does not like the idea",
+     "means": "it can be eerie",
+     "next": "stop, and make the animals swap only their hats"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-portrait-with-no-face",
+   "can": "page",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "how": [
+      "draw five things that belong to this person",
+      "draw a map with places this person likes",
+      "write what this person would say in the rain, at a feast and in a traffic jam",
+      "choose three sounds and a color"
+     ],
+     "who": [
+      "somebody in a book",
+      "somebody you make up",
+      "yourself, if you like"
+     ]
+    }
+   },
+   "materials": "paper and pencils",
+   "setup": "a portrait of {who}, without a face and without a name | the way: {how}",
+   "ask": "both of you make one | show them: what does it tell? what does a photo tell that this does not? | ask: if one of these things were gone, would it still be this person? | nobody has to show it, and nobody has to say anything private",
+   "watch": [
+    {
+     "see": "puts in what the person does or cares for",
+     "means": "looks past the outside",
+     "next": "ask: what might be different in ten years?"
+    },
+    {
+     "see": "draws only clothes and hair",
+     "means": "that is what one sees",
+     "next": "ask: and in the dark, on the phone?"
+    },
+    {
+     "see": "would rather not do it about oneself",
+     "means": "that is fine",
+     "next": "choose somebody in a book"
+    },
+    {
+     "see": "says something bad about oneself",
+     "means": "may be a bad day, or more",
+     "next": "do not argue; say what you see and like; if it comes again and again, talk to the doctor or somebody at school"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "a boat whose planks are all replaced": "ship-of-theseus-for-kids",
+  "faith, a soul, what comes after life": "families have their own answers",
+  "baby photos, names, where somebody comes from": "can be painful or private; never needed here",
+  "losing all memory": "too close to illness in a family; one line in the lesson says that such a person counts just as much"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/identity-personal/ (opened)",
+  "https://cordis.europa.eu/article/id/24286 (opened: cells in the outer brain as old as the person; skin, blood and gut lining much younger)",
+  "https://en.wikipedia.org/wiki/Childhood_amnesia (opened: most first memories date from the age of 3 to 4)"
+ ],
+ "lines": {
+  "same": "is it the very same one, or are there two that are alike?",
+  "same.s": "there was only one all the time; it may have changed",
+  "same.a": "one could put both side by side",
+  "view.baby1": "was the baby Kim, by this view?",
+  "view.baby1.why": "for this view memory is not needed",
+  "view.baby2": "what trouble does this view get into?",
+  "view.baby2.why": "most people would say that it was Kim; so the view has to be made better",
+  "view.chain": "how can memory still join ten to four?",
+  "view.chain.why": "link by link: ten to seven, seven to four; that is the better form of the view",
+  "view.sleep": "for which view is this a hard case?",
+  "view.sleep.why": "the body lies there all night; memory has a gap, and one must say why you are still you",
+  "view.prince1": "where is the prince, by this view?",
+  "view.prince1.why": "where the memories are, there he is; the thinker John Locke told such a story",
+  "view.prince2": "where is the prince, by this view?",
+  "view.prince2.why": "the body stayed where it was; the shoemaker only thinks that he is a prince",
+  "view.name": "what has changed?",
+  "view.name.why": "a name can matter a great deal to somebody; it is still the same person who has it",
+  "view.cells": "what is true?",
+  "view.cells.why": "one often hears that the whole body is new after seven years; that is not so",
+  "view.max": "in what way is he right?",
+  "view.max.why": "somebody else can mean: not like before; it is still Max who was shy",
+  "view.open": "what follows from that?",
+  "view.open.why": "each view explains some cases well and has trouble with others"
+ }
+}

@@ -21,61 +21,82 @@ status: draft
 # Can Animals Think?
 
 ## Core Idea
-Do animals have thoughts and feelings like we do? A dog seems happy to see you. A crow can solve puzzles. An octopus can open jars. But are they really thinking, or just reacting? This question has fascinated philosophers and scientists for centuries. The answer is more complicated than a simple yes or no -- it depends on what we mean by "thinking" and how we can know what is going on inside another mind.
+Do animals think? A crow solves a puzzle, and an octopus opens a jar. We see what they do. What goes on in their minds is something we conclude. Thinking is many things: remembering, finding a way, learning, solving a new problem, knowing oneself. So the better question is: what kinds of thinking can this animal do, and how could we find out? People who study it still differ on some of this.
 
 ## How It's Best Learned
-Watch short videos of animals solving problems (crows using tools, elephants recognizing themselves in mirrors, dogs responding to emotions). Discuss: What does this behavior tell us? Could it be thinking, or could there be a simpler explanation? Compare what different animals can do and discuss what "thinking" means.
+1. Take something an animal does, such as: the cat comes when a can is opened.
+2. Say what a camera would show, and only that.
+3. Find two explanations: a simple one and one with more thinking in it.
+4. Plan a test on paper, in which you change one thing.
+5. Before the test, say what you would see if the simple one is right.
+6. With a grown-up, look up what happened when somebody really tested it.
+
+Try it on yourself too. Do a small puzzle without a word. How did you think?
+
+If you get stuck, ask: how could it happen without any thinking?
+
+Look at wild animals from a distance, and never touch, chase, feed or pick them up. No tests on a pet without a grown-up. Do nothing that scares the animal, takes away its food or hurts it.
 
 ## Common Misconceptions
-- That animals either think exactly like humans or do not think at all -- the truth is probably somewhere in between, and it varies greatly between species.
-- That if an animal cannot talk, it cannot think -- many kinds of thinking do not require language.
-- That we can easily know what animals are thinking -- understanding another mind, even a human one, is genuinely difficult.
+- You may think: the dog looks sorry, so it is sorry. You see its face and its tail. Sorry is your guess.
+- You may think: an animal that cannot talk cannot think. A baby looks for a hidden ball before it has words.
+- You may think: animals think just like us. The horse Hans seemed to do sums, but he watched people's bodies.
+- You may think: it failed, so it is dumb. Perhaps the test did not fit. Dogs go by smell, not by mirrors.
+- You may think: one crow is clever, so all crows are. Ask how many were tested.
 
 ## Questions
 
 ```yaml
-- question: "Why is the question 'can animals think?' so difficult to answer?"
+- question: "Which sentence tells only what one can see?"
   type: multiple-choice
   options:
-    - "Because nobody has ever studied animals"
-    - "Because we cannot directly access what is happening inside an animal's mind, and 'thinking' can mean many different things"
-    - "Because animals have told us they do not think"
-    - "Because only humans have brains"
+    - "The dog is sorry about the shoe."
+    - "The dog lies down and looks away."
+    - "The dog knows it was wrong."
   answer: 1
-  explanation: "We can observe animal behavior but cannot directly experience their inner mental life. Plus, 'thinking' can mean many things -- problem-solving, planning, feeling emotions, being self-aware -- and animals may have some of these abilities but not others."
+  explanation: "A camera could show it. Sorry and knowing are guesses about its mind. They may be right, and one has to find out in another way."
 
 - question: "If an animal cannot speak a human language, it cannot think."
   type: true-false
   answer: false
   explanation: "Language is one form of thinking, but not the only one. Animals demonstrate many forms of intelligence -- problem-solving, tool use, social cooperation, memory -- that do not require human language."
 
-- question: "A crow drops stones into a tube of water to raise the water level so it can reach a floating treat. What does this suggest?"
+- question: "Crows had learned to drop stones into tubes. Then they could choose a tube with water or one with sand. Most stones went into the water. What does this show?"
   type: multiple-choice
   options:
-    - "The crow got lucky"
-    - "The crow may be using reasoning to solve a problem, suggesting some form of thinking"
-    - "Someone trained the crow to do exactly this trick"
-    - "Crows are smarter than all other animals including humans"
+    - "They understand water as we do."
+    - "They saw a difference."
+    - "It was luck."
   answer: 1
-  explanation: "When animals consistently solve novel problems, it suggests they are doing something beyond simple instinct or luck. The crow appears to understand cause and effect and plan a solution -- which looks a lot like thinking."
+  explanation: "About three of four stones went into the water, too many for luck. In another test they did not see that a narrow tube is quicker. So they understood a part of it."
 
 - question: "All animals think in exactly the same way that humans do."
   type: true-false
   answer: false
   explanation: "Different species have very different kinds of minds. Some animals are excellent at spatial reasoning, others at social intelligence, others at problem-solving. Animal thinking is diverse and often very different from human thinking."
 
-- question: "Do you think your pet or a favorite animal can think? What evidence would you use to support your answer?"
+- question: "Choose something that an animal does. Give a simple explanation, one with more thinking in it, and a test."
   type: short-answer
-  answer: "A good answer takes a position and supports it with specific observations. For example: 'I think my dog can think because she learns new tricks, remembers where her toys are hidden, and acts differently around different people -- she is gentle with my baby sister but playful with me. These behaviors suggest she is paying attention and making choices, not just reacting automatically.'"
-  explanation: "A strong answer cites specific behaviors as evidence and connects them to what 'thinking' might mean, showing the ability to reason about a philosophical question using observations."
+  answer: "The cat comes when I open a can. Simple: that sound always came before food. More: it remembers what is in the can. Test: a grown-up opens a can of beans."
+  explanation: "In a good test one thing is changed, and the two explanations lead to different results."
 ```
 
 ## Explainer
 
-Look at a dog wagging its tail when its owner comes home. Is the dog **happy**? It sure looks like it. Now watch a spider building a web. Is the spider thinking about where to put each strand? That seems less likely -- it might just be following instinct. The question of whether animals can think is one of the most fascinating puzzles in philosophy and science, and it is much harder to answer than you might expect.
+A dog wags its tail when you come. Is it happy? You see the tail. Happy is your guess, perhaps a good one.
 
-The biggest challenge is what philosophers call the **problem of other minds**: you cannot get inside someone else's head. You know you are thinking because you experience it from the inside. But you cannot directly experience what a dog, a dolphin, or a bee experiences. All you can do is observe their behavior and try to figure out what might be going on inside. When a chimpanzee uses a stick to fish termites out of a mound, is it thinking and planning? Or is it doing something more like a reflex?
+You cannot look into another mind, not even a human one. You look at what others do and say.
 
-Scientists have discovered that many animals are much smarter than people used to believe. **Crows** can solve multi-step puzzles and even make their own tools. **Elephants** seem to grieve when a family member dies. **Dolphins** can recognize themselves in a mirror, which suggests some kind of self-awareness. **Octopuses** can unscrew jar lids and escape from aquariums. These behaviors are hard to explain without something that looks like thinking.
+More than a hundred years ago, a horse called Hans tapped out answers to sums. A researcher let him answer when he could not see the person who asked. Then he was nearly always wrong. Hans had watched people: they relaxed when he reached the right number. That was clever, and it was not arithmetic.
 
-But here is the key insight: **thinking is not just one thing.** There are many kinds of thinking -- problem-solving, planning, feeling emotions, being aware of yourself, understanding others. An animal might be excellent at some of these and have none of the others. A bee can navigate complex routes but probably does not wonder about the meaning of life. The question is not really "can animals think or not?" but rather "**what kinds of thinking can different animals do?**" That is a question scientists are still working to answer, and every new discovery makes it more interesting.
+So ask two things. Is there a simpler explanation? What happens if I change one thing?
+
+Some crows had learned to drop stones into tubes. Later they chose water rather than sand. They did not choose the narrow tube, which was quicker, more often. They understood a part of it.
+
+There is a small jumping spider called Portia. It walks a long way around to its prey, even when it cannot see the prey on the way. It may plan.
+
+One wasp did the same steps about forty times. Some wasps of a related kind did not.
+
+Thinking is many things. You do some of it without words, and animals may too.
+
+What does it feel like to be a bee? Nobody knows for sure. It is still a good question.

@@ -1,0 +1,630 @@
+{
+ "topic": "what-makes-a-good-friend",
+ "understand": {
+  "deeds": "what makes a good friend shows in what somebody does again and again: listens, is honest, keeps a promise, is glad for you, says sorry",
+  "honest": "a good friend can say something true that is not nice to hear, kindly and to you alone; true and cruel are two things; and a lie to be nice can leave you worse off",
+  "not": "being popular, giving presents, always agreeing or being good at sports do not tell it",
+  "slip": "nobody is a good friend all the time; look at the whole, not at one bad day",
+  "secret": "a good friend keeps private things to himself or herself; but tells a grown-up at once when somebody is in danger or is being hurt",
+  "both": "it goes both ways; people want different things from a friend: one wants to talk, one wants to run about"
+ },
+ "can": {
+  "honest": {
+   "claim": "recognize",
+   "does": "tells kind honesty from cruelty and from a nice lie"
+  },
+  "deeds": {
+   "claim": "recognize",
+   "does": "goes by what somebody does, not by shine"
+  },
+  "rank": {
+   "claim": "explain",
+   "does": "chooses which quality counts in a situation, and says why"
+  },
+  "glad": {
+   "claim": "produce",
+   "does": "finds honest words when a friend gets what one wanted"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "says something true and hard to a friend, kindly"
+  },
+  "me": {
+   "claim": "produce",
+   "does": "may think about one thing it gives to friends"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "takes-cruel-for-honest": {
+   "looks": "takes a cruel sentence for an honest one",
+   "suggests": "it does say something true",
+   "next": "ask: could one say the same so that it helps?"
+  },
+  "takes-a-lie-for-kind": {
+   "looks": "takes a nice lie for real kindness",
+   "suggests": "it sounds friendly",
+   "next": "ask: what happens when the friend finds out?"
+  },
+  "takes-honest-for-cruel": {
+   "looks": "takes kind honesty for meanness",
+   "suggests": "true words can sting",
+   "next": "ask: does it help the friend? is it said kindly?"
+  },
+  "goes-by-shine": {
+   "looks": "goes by popularity, presents or skill",
+   "suggests": "these are easy to see",
+   "next": "ask: what did this person do when somebody needed them?"
+  },
+  "one-slip-and-out": {
+   "looks": "ends a friendship over one mistake",
+   "suggests": "may be hurt by something like it",
+   "next": "ask: what happened afterward? and how is it on other days?"
+  },
+  "keeps-a-dangerous-secret": {
+   "looks": "keeps a promise although somebody is in danger",
+   "suggests": "wants to be loyal",
+   "next": "say: a grown-up has to know, promise or no promise"
+  },
+  "wants-always-yes": {
+   "looks": "thinks a friend has to agree or give in",
+   "suggests": "arguing feels dangerous",
+   "next": "ask: can you like somebody and still say no?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "true-kind-or-not",
+   "can": "honest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "say",
+    "groups": {
+     "true": "true and kind",
+     "cruel": "meant to hurt",
+     "lie": "nice, but not true"
+    },
+    "items": [
+     {
+      "t": "Burned cake: “The edge is black, the middle is good.”",
+      "g": "true",
+      "e": {
+       "cruel": "takes-honest-for-cruel",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Burned cake: “Black, like all that you bake.”",
+      "g": "cruel",
+      "e": {
+       "true": "takes-cruel-for-honest",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Burned cake: “It is perfect, not burned at all!”",
+      "g": "lie",
+      "e": {
+       "true": "takes-a-lie-for-kind",
+       "cruel": "wrong-group"
+      }
+     },
+     {
+      "t": "Muddled story: “I got lost. Who is Max?”",
+      "g": "true",
+      "e": {
+       "cruel": "takes-honest-for-cruel",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Muddled story: “Nobody will ever want to read this.”",
+      "g": "cruel",
+      "e": {
+       "true": "takes-cruel-for-honest",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Muddled story: “I understood every single word!”",
+      "g": "lie",
+      "e": {
+       "true": "takes-a-lie-for-kind",
+       "cruel": "wrong-group"
+      }
+     },
+     {
+      "t": "Food on the tooth, whispered: “There is spinach on it.”",
+      "g": "true",
+      "e": {
+       "cruel": "takes-honest-for-cruel",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Food on the tooth, shouted: “Look, all of you, spinach!”",
+      "g": "cruel",
+      "e": {
+       "true": "takes-cruel-for-honest",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Food on the tooth: “No, nothing there, go on stage.”",
+      "g": "lie",
+      "e": {
+       "true": "takes-a-lie-for-kind",
+       "cruel": "wrong-group"
+      }
+     },
+     {
+      "t": "Missed goal: “You missed it. It was a hard shot.”",
+      "g": "true",
+      "e": {
+       "cruel": "takes-honest-for-cruel",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Missed goal: “We lost, and it is all your fault.”",
+      "g": "cruel",
+      "e": {
+       "true": "takes-cruel-for-honest",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Missed goal: “I am sure that it was in!”",
+      "g": "lie",
+      "e": {
+       "true": "takes-a-lie-for-kind",
+       "cruel": "wrong-group"
+      }
+     },
+     {
+      "t": "No wish to play: “Not today. I need some quiet.”",
+      "g": "true",
+      "e": {
+       "cruel": "takes-honest-for-cruel",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "No wish to play: “Not with you, you bore me.”",
+      "g": "cruel",
+      "e": {
+       "true": "takes-cruel-for-honest",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "No wish to play: “I cannot, I have a fever.”",
+      "g": "lie",
+      "e": {
+       "true": "takes-a-lie-for-kind",
+       "cruel": "wrong-group"
+      }
+     },
+     {
+      "t": "A joke that hurt: “That one hurt me. Please stop.”",
+      "g": "true",
+      "e": {
+       "cruel": "takes-honest-for-cruel",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "A joke that hurt: “And your face is a joke!”",
+      "g": "cruel",
+      "e": {
+       "true": "takes-cruel-for-honest",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "A joke that hurt: “Ha ha, tell it again!”",
+      "g": "lie",
+      "e": {
+       "true": "takes-a-lie-for-kind",
+       "cruel": "wrong-group"
+      }
+     },
+     {
+      "t": "Wrong notes: “The end was off. The start was lovely.”",
+      "g": "true",
+      "e": {
+       "cruel": "takes-honest-for-cruel",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Wrong notes: “A cat sings better than you.”",
+      "g": "cruel",
+      "e": {
+       "true": "takes-cruel-for-honest",
+       "lie": "wrong-group"
+      }
+     },
+     {
+      "t": "Wrong notes: “Every note was right!”",
+      "g": "lie",
+      "e": {
+       "true": "takes-a-lie-for-kind",
+       "cruel": "wrong-group"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-shows-a-good-friend",
+   "can": "deeds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "shows",
+    "items": [
+     {
+      "id": "popular",
+      "show": "Everybody wants to sit with Kai. Kai laughs at Ben’s stutter. Lou has few friends and waits until Ben has finished.",
+      "a": "Lou, who waits and listens",
+      "no": {
+       "Kai, for so many like to be near him": "goes-by-shine",
+       "Neither of them, for Lou has few friends": "goes-by-shine"
+      }
+     },
+     {
+      "id": "gift",
+      "show": "Zoe gives Mia stickers each day. When Mia plays with Ana, Zoe wants them all back.",
+      "a": "The stickers have a price",
+      "no": {
+       "Zoe is the best friend that one can have": "goes-by-shine",
+       "Mia must be loyal": "wants-always-yes"
+      }
+     },
+     {
+      "id": "agree",
+      "show": "Tom always says: yes, you are right, whatever Omar says. Leo sometimes says: I see it differently.",
+      "a": "Leo can be a good friend, too",
+      "no": {
+       "Only Tom is a real friend to Omar": "wants-always-yes",
+       "Leo wants to quarrel": "wants-always-yes"
+      }
+     },
+     {
+      "id": "slip",
+      "show": "Eva has helped Kim all year. Yesterday she forgot to save her a seat. She said sorry.",
+      "a": "She made a mistake",
+      "no": {
+       "She was no friend": "one-slip-and-out",
+       "She is the kind who always forgets one": "one-slip-and-out"
+      }
+     },
+     {
+      "id": "glad",
+      "show": "Finn won the drawing prize. Raj had wanted it, too. He says: I wish I had won. Your fox is great.",
+      "a": "He is honest, and glad for Finn as well",
+      "no": {
+       "He is no friend, for he is jealous of Finn": "one-slip-and-out",
+       "He does not mean it": "one-slip-and-out"
+      }
+     },
+     {
+      "id": "danger",
+      "show": "Nora whispers: sometimes I want to hurt myself. Promise that you will not tell! You promised.",
+      "a": "Tell a grown-up, today",
+      "no": {
+       "Keep the promise, for a friend never tells": "keeps-a-dangerous-secret",
+       "Wait and see": "keeps-a-dangerous-secret"
+      }
+     },
+     {
+      "id": "crush",
+      "show": "Ivo has told you that he still sleeps with a toy rabbit. The others would laugh.",
+      "a": "Keep it private",
+      "no": {
+       "Tell it, but only to the nice ones": "goes-by-shine",
+       "Tell him that it is for babies": "takes-cruel-for-honest"
+      }
+     },
+     {
+      "id": "no",
+      "show": "Ana asks to copy your homework. You say: no, but I will help you with the first one.",
+      "a": "Yes, a friend may say no",
+      "no": {
+       "No, a friend gives you what you ask for": "wants-always-yes",
+       "Only if Ana is glad": "wants-always-yes"
+      }
+     },
+     {
+      "id": "different",
+      "show": "Sam likes to run and climb. Lin likes to talk and draw. They meet on Tuesdays and take turns choosing.",
+      "a": "Yes, they make room for both",
+      "no": {
+       "No, for friends must like the same things": "wants-always-yes",
+       "Only if one of them gives in": "wants-always-yes"
+      }
+     },
+     {
+      "id": "sport",
+      "show": "Ben is the best player. When Kim falls, he plays on. Omar misses every ball. When Kim falls, he stops.",
+      "a": "Omar looks after Kim",
+      "no": {
+       "Ben is the better friend, for he is better": "goes-by-shine",
+       "Omar does not want to win": "goes-by-shine"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-matters-most-here",
+   "can": "rank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "you are on a trip and it rains for three days",
+      "then": "you have broken something and are afraid to say so"
+     },
+     {
+      "when": "you want to put on a play",
+      "then": "your dog is ill"
+     },
+     {
+      "when": "you are new in town",
+      "then": "you are about to do something silly"
+     }
+    ]
+   },
+   "materials": "six slips of paper: honest | funny | listens | keeps promises | brave | likes the same things as I do",
+   "setup": "the situation: {when} | you two need a friend for it",
+   "ask": "each puts the six slips in a row, without looking at the other one’s: what matters most here goes to the top | compare: where do we differ? | tell each other why your top slip is on top | then another situation: {then}; what moves? | ask: is there a slip that is near the top both times? is one missing? write it | there is no right row",
+   "watch": [
+    {
+     "see": "moves slips when the situation changes",
+     "means": "may see that people need different things",
+     "next": "ask: does one friend have to be all of it?"
+    },
+    {
+     "see": "puts funny on top each time",
+     "means": "likes to laugh with friends",
+     "next": "ask: and on a day when nothing is funny?"
+    },
+    {
+     "see": "says: my friend is none of that",
+     "means": "may be cross today, or it may be more",
+     "next": "listen; ask: is it like that every time or was it today?"
+    },
+    {
+     "see": "has nobody in mind",
+     "means": "nobody has to",
+     "next": "stay with the made-up friend"
+    }
+   ],
+   "safety": "about friends in general; no list of who at school is a good friend"
+  },
+  {
+   "id": "glad-for-you",
+   "can": "glad",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ida",
+      "other": "Mia",
+      "story": "Ida and Mia both wanted the lead in the play. Mia got it.",
+      "way": "I wanted it too, and I am a bit sad; you will be a good queen"
+     },
+     {
+      "who": "Leo",
+      "other": "Omar",
+      "story": "Omar gets a dog. Leo has wished for one for years.",
+      "way": "I am so jealous! what is his name? may I come and see him?"
+     },
+     {
+      "who": "Kim",
+      "other": "Zoe",
+      "story": "Zoe learned to swim this summer. Kim still cannot.",
+      "way": "you did it! I am not there yet; will you tell me how the first time was?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the story: {story} | your child is {who}; you are {other}, happy about it",
+   "ask": "ask first: what two feelings may {who} have? | then your child says something to {other} that is honest and kind | one way: {way} | you answer as {other} | ask: does {who} have to hide that it hurts? to whom could {who} tell that part? | swap roles",
+   "watch": [
+    {
+     "see": "finds room for both feelings",
+     "means": "may see that they can live side by side",
+     "next": "ask: what if {other} talks about it all week?"
+    },
+    {
+     "see": "says only: great, great",
+     "means": "thinks one must hide it",
+     "next": "say: you may tell the other part to me"
+    },
+    {
+     "see": "makes it small: that is nothing much",
+     "means": "it stings",
+     "next": "ask: how will that be for {other}? what is true and still kind?"
+    }
+   ],
+   "safety": "a made-up story"
+  },
+  {
+   "id": "how-would-you-say-it",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "the friend always tells the end of the film first",
+      "way": "please do not tell me the end; I like to be surprised"
+     },
+     {
+      "case": "the friend’s sweater is on inside out, and photos are taken in five minutes",
+      "way": "psst, your sweater is inside out"
+     },
+     {
+      "case": "the friend copies all your drawings",
+      "way": "I like it when we draw together; I would like you to make one of your own"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the case: {case} | you are the friend",
+   "ask": "ask: does the friend need to know it? what happens if nobody says it? | your child says it: only the two of you hear it, short, about the thing and not about the person | one way: {way} | you say honestly how it felt | try once more if you like | ask: when is it better to say nothing? (when nobody asked, nothing can be changed, and it only hurts)",
+   "watch": [
+    {
+     "see": "says it short and kindly",
+     "means": "can be honest without hurting",
+     "next": "ask: what could the friend answer?"
+    },
+    {
+     "see": "says nothing",
+     "means": "does not want to hurt",
+     "next": "ask: what would you want a friend to do if it were you?"
+    },
+    {
+     "see": "says it so that it hurts",
+     "means": "may not have noticed",
+     "next": "say how it landed; ask: which word was it?"
+    },
+    {
+     "see": "talks about a friend who hurts them",
+     "means": "needs you",
+     "next": "stop; that is not about finding kind words; listen and help"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "small everyday things; nothing about looks or weight"
+  },
+  {
+   "id": "me-as-a-friend",
+   "can": "me",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "on a walk",
+      "mine": "I listen well, and I am always late"
+     },
+     {
+      "when": "while you cook",
+      "mine": "I make my friends laugh, and I forget to call back"
+     },
+     {
+      "when": "before bedtime",
+      "mine": "I keep promises, and I find it hard to say sorry"
+     }
+    ]
+   },
+   "materials": "paper and pencil, if your child likes",
+   "setup": "only if your child would like to | {when} | you begin with something true about yourself: {mine}",
+   "ask": "ask: what do you like to give to a friend: jokes, time, ideas, quiet? | ask: is there one small thing you would like to get better at? | no list of faults; no: you should | who has no friend just now can think of a brother, a neighbor, a cat, or somebody to come",
+   "watch": [
+    {
+     "see": "finds something",
+     "means": "knows a good side",
+     "next": "say where you have seen it, if that is true"
+    },
+    {
+     "see": "says: I am a bad friend",
+     "means": "may be sore about something",
+     "next": "ask: what happened? talk about that one thing, not about the whole person"
+    },
+    {
+     "see": "says: nobody wants to be my friend",
+     "means": "is telling you something heavy",
+     "next": "listen; do not say: of course they do; ask the teacher what they see; making-friends has small steps"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "nobody marks it"
+  }
+ ],
+ "left_out": {
+  "once or again and again": "healthy-friendships",
+  "the small things that keep a friendship": "keeping-friends",
+  "is this real friend a good one?": "nobody can score that from outside"
+ },
+ "sources": [
+  "https://bps.org.uk/psychologist/childrens-friendships (read by an earlier batch)",
+  "https://988lifeline.org/",
+  "plain reasoning"
+ ],
+ "lines": {
+  "say": "a friend says this. how is it?",
+  "say.true": "it says what is so and leaves the friend able to do something with it",
+  "say.cruel": "whether true or not, it is said so that it hurts",
+  "say.lie": "it feels nice for a moment, and the friend does not learn what is so",
+  "shows.popular": "Who treats Ben as a friend would?",
+  "shows.popular.why": "how many friends somebody has tells nothing about how they treat you",
+  "shows.gift": "What does it show?",
+  "shows.gift.why": "a present is free; it does not buy whom you play with",
+  "shows.agree": "What is true?",
+  "shows.agree.why": "friends may think differently; and somebody who always says yes may be hiding something",
+  "shows.slip": "What does it tell about Eva?",
+  "shows.slip.why": "one slip with a sorry is small beside a whole year",
+  "shows.glad": "What does Raj show?",
+  "shows.glad.why": "one can be let down and still be glad for a friend",
+  "shows.danger": "What does a good friend do now?",
+  "shows.danger.why": "this is too heavy for a child; a grown-up has to help at once; you can call or text 988, day or night, and 911 if there is danger now",
+  "shows.crush": "What does a good friend do?",
+  "shows.crush.why": "it is private and hurts nobody; it is Ivo’s to tell",
+  "shows.no": "Is that what a good friend does?",
+  "shows.no.why": "a no with an offer is honest and helps more than a copied page",
+  "shows.different": "Can they be good friends?",
+  "shows.different.why": "many friends like the same things, and they need not",
+  "shows.sport": "What do we see?",
+  "shows.sport.why": "being good at a game and being good to people are two things"
+ }
+}

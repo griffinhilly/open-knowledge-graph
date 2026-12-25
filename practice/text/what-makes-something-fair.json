@@ -1,0 +1,142 @@
+{
+ "title": "What makes something fair?",
+ "intro": "Your child is learning that fair can mean the same for each, more by need or by work done, or the same chance for each. Each idea gives another result, and bad luck is not the same as unfair treatment.",
+ "errors": {
+  "bad-luck-is-unfair": {
+   "means": "Losing by luck feels just as bad as being treated unfairly.",
+   "next": "Ask, \"Who did it? Could anybody have done it otherwise?\""
+  },
+  "unfair-is-just-luck": {
+   "means": "Your child may be used to it.",
+   "next": "Ask, \"Did somebody decide this? Would they want it for themselves?\""
+  },
+  "uses-another-idea": {
+   "means": "One idea can feel like the only one.",
+   "next": "Read which idea is asked for, and say it in your own words."
+  },
+  "slips-in-the-sum": {
+   "means": "Your child may have lost the thread.",
+   "next": "Draw it, with one circle for each part."
+  },
+  "same-rule-is-enough": {
+   "means": "Same can sound like fair.",
+   "next": "Ask, \"Can each one really do it?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "unfair-or-bad-luck": {
+   "title": "Unfair or bad luck?",
+   "about": "This checks whether your child can tell unfair treatment from bad luck."
+  },
+  "what-does-this-idea-give": {
+   "title": "What does it give?",
+   "about": "This checks whether your child can work out what each idea of fair gives."
+  },
+  "one-cuts-one-chooses": {
+   "title": "One cuts, one chooses",
+   "materials": "You need {stuff}. For paper, use scissors with blunt ends.",
+   "setup": "Two people share this: {stuff}. The rule is that one makes two parts and the other one chooses first.",
+   "say": "Before you begin ask, \"What will the one who divides try to do? Why?\" Do it, then swap jobs with something new. Ask, \"Were the parts the same? Was each of you content?\" Something to notice is that {note}. Ask, \"Would you rather divide or choose? Why? How could three people do it?\"",
+   "watch": [
+    {
+     "see": "Divides by what the other one likes.",
+     "means": "Your child has understood that people value things differently.",
+     "next": "Ask, \"Did you gain by it, or did both?\""
+    },
+    {
+     "see": "Cuts one part much bigger.",
+     "means": "Your child did not think ahead.",
+     "next": "Let it run. The next cut will be another one."
+    },
+    {
+     "see": "Says exactly half is the only fair way.",
+     "means": "Fair means the same to your child.",
+     "next": "Ask, \"Half of the length, or half of the stars?\""
+    }
+   ],
+   "safety": "Scissors are blunt, and whoever uses them sits down. Use playdough from a shop, or a recipe that cooks the dough, never dough made with raw flour: it can carry germs and hands go to mouths. It is not for eating. Many contain wheat, so check for allergy. Keep it from pets (salt). Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "twenty-four-three-ways": {
+   "title": "24 loaves, three ways",
+   "materials": "24 slips of paper for 24 loaves, and paper and a pencil.",
+   "setup": "Ana, Ben and Kim are to share 24 loaves of bread. {work}, and {need}.",
+   "say": "Your child shares them three times and writes it down: the same for each, by the work, and by need. Answer: {all}. For each way ask, \"Who is glad? Who objects, and what would that one say?\" Ask, \"Which way would you choose here? Would you choose the same for a prize? For medicine? Could one mix two ways?\" One mix is enough for all first, and the rest by work.",
+   "watch": [
+    {
+     "see": "Finds who objects each time.",
+     "means": "Your child sees that every idea has a price.",
+     "next": "Ask, \"Is there a way with which all three can live?\""
+    },
+    {
+     "see": "Shares by the same idea each time.",
+     "means": "One idea feels like fair itself.",
+     "next": "Say, \"Play by this rule just once. What comes out?\""
+    },
+    {
+     "see": "Gets a sum that does not come out.",
+     "means": "The numbers got in the way.",
+     "next": "Lay the slips one round at a time: one for each hour, or one for each person at home."
+    }
+   ]
+  },
+  "speak-for-the-one-who-lost": {
+   "title": "Speak for the loser",
+   "materials": "You need nothing for this.",
+   "setup": "Read this: {case}",
+   "say": "You speak for the rule, and your child speaks for the one who comes off worse. Your child begins, \"It is not fair, because ...\" One way is \"{voice}\". You answer once, honestly. Then ask, \"Was the way of deciding unfair, or the result, or is it just bad luck?\" Find a change that you could both live with. Swap roles with a rule of your own.",
+   "watch": [
+    {
+     "see": "Gives a reason and not only \"Unfair!\"",
+     "means": "Your child can speak for somebody.",
+     "next": "Say, \"This reason made me think.\""
+    },
+    {
+     "see": "Says at once what the rule-maker wants to hear.",
+     "means": "Your child may want to be on the strong side.",
+     "next": "Ask, \"How is it to sit in the back each time?\""
+    },
+    {
+     "see": "Finds that it was only bad luck.",
+     "means": "Your child can be right.",
+     "next": "Ask, \"What could one still do for the one who is sad?\""
+    },
+    {
+     "see": "Tells of being treated unfairly.",
+     "means": "Your child needs a calm ear.",
+     "next": "Listen and write down what happened. If it is about skin, language, faith, a disability, or being a girl or a boy, or if somebody is hurting your child, talk to the school or whoever is in charge now, and go on until it stops."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "luck": "Was somebody treated unfairly, or was it bad luck? Tap one. Then tap the check mark.",
+  "luck.u": "Somebody decided or did this, and could have done it fairly.",
+  "luck.l": "It is sad, and nobody was unfair.",
+  "luck.r6": "Nobody may be shut out for that. It is not her fault, and a grown-up must know.",
+  "luck.r11": "How somebody speaks is no reason to shut them out. A grown-up must know.",
+  "give.bake1": "How many does Ana get? Tap one. Then tap the check mark.",
+  "give.bake1.why": "6 hours of work and 12 muffins make 2 for each hour. Ana worked 3 hours: 6.",
+  "give.bake2": "How many does Kim get? Tap one. Then tap the check mark.",
+  "give.bake2.why": "There are 2 muffins for each hour. Kim worked 1 hour: 2.",
+  "give.bake3": "How many does Ana get? Tap one. Then tap the check mark.",
+  "give.bake3.why": "12 muffins for 3 people make 4 each, whoever worked longer.",
+  "give.beds": "How many go to the warm cabin? Tap one. Then tap the check mark.",
+  "give.beds.why": "By need the cold cabin gets more. Half and half would be 5 each.",
+  "give.read": "How many minutes does Sam get? Tap one. Then tap the check mark.",
+  "give.read.why": "4, 4, 4 and 8 make 20, and 8 is twice 4.",
+  "give.wait": "Who is next? Tap one. Then tap the check mark.",
+  "give.wait.why": "Ben came first, so he has waited longest.",
+  "give.cut": "Why will Leo try to cut it evenly? Tap one. Then tap the check mark.",
+  "give.cut.why": "If one piece is smaller, Leo will most likely be left with it. So the rule helps him to be fair.",
+  "give.hat": "Why do many people call this fair? Tap one. Then tap the check mark.",
+  "give.hat.why": "The way was fair, though fifteen are sad. That is bad luck.",
+  "give.shelf": "What gives Kim the same chance? Tap one. Then tap the check mark.",
+  "give.shelf.why": "The rule was the same for all, and it still left Kim out.",
+  "give.pay": "What may Ida say? Tap one. Then tap the check mark.",
+  "give.pay.why": "The same for each is one idea, and pay for what you had is another. They can talk about it."
+ }
+}

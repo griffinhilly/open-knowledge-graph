@@ -21,24 +21,38 @@ status: draft
 # What Makes a Good Friend
 
 ## Core Idea
-A good friend is someone who treats you with respect, listens to you, keeps your secrets, is honest even when it is hard, and is happy for your successes rather than jealous. Good friendship is a two-way street — you have to be a good friend to have good friends. Learning to recognize the qualities of a good friend helps you choose relationships that lift you up rather than bring you down.
+What makes a good friend shows in what somebody does again and again. A good friend listens, is honest and kind, keeps promises, is glad for you and says sorry. A good friend keeps private things private. But if somebody is in danger, is being hurt or wants to hurt themselves, a good friend tells a grown-up at once. Nobody manages it every day, and one slip does not end it. It goes both ways.
 
 ## How It's Best Learned
-Create a 'good friend checklist' as a class — listing qualities like trustworthy, kind, good listener, honest, supportive. Compare this list to examples from books or real life. Reflect on whether you show these qualities to your own friends. Discuss that no one is a perfect friend all the time, and what matters is the overall pattern.
+1. Use made-up friends. Make no list of who at school is a good friend.
+2. Look at deeds. Who waits, who listens, who stops when somebody falls?
+3. Compare three ways to speak about a burned cake: true and kind, cruel, and a nice lie.
+4. Talk about two feelings at once: "I am glad for you, and I wanted it too."
+5. Say the exception for secrets clearly. Private things stay private. Danger goes to a grown-up, promise or no promise.
+6. Say the other side too. "You may say no to a friend. A friend who hurts you again and again is not yours to mend. Tell me."
+
+Show it yourself. Tell your child of a friend who told you something true.
+
+If your child has no friend just now, that can hurt, and it does not mean that something is wrong with them. Listen, and ask the teacher.
+
+If you are stuck, ask, "What did somebody once do that did you good?"
 
 ## Common Misconceptions
-- Thinking a good friend is someone who always agrees with you; real friends can disagree respectfully and still care about you.
-- Believing popularity makes someone a good friend; the number of friends someone has tells you nothing about how they treat the people close to them.
-- Assuming that if a friend makes a mistake, they are not a real friend; everyone makes mistakes — what matters is whether they own up to it and try to do better.
+- Your child thinks a friend always says yes. Say, "A friend may say no and think differently."
+- Your child thinks honest means saying everything that comes to mind. Ask, "Does it help, and is it kind?"
+- Your child thinks one must fib to be nice. Ask, "What would you want to know if it were your cake?"
+- Your child thinks popular people or people who give presents are better friends. Ask, "What do they do when you need them?"
+- Your child thinks one mistake means somebody is not a real friend. Ask, "What happened afterward?"
+- Your child thinks a friend keeps every secret. Say, "Not when somebody is hurt or in danger. Tell a grown-up at once."
 
 ## Questions
 
 ```yaml
-- question: "What makes someone a good friend?"
+- question: "Which of these shows a good friend best?"
   type: multiple-choice
-  options: ["Always agreeing with you", "Treating you with respect, listening, and being honest", "Being the most popular person in school", "Never saying anything that might hurt your feelings"]
+  options: ["Agrees with everything that you say", "Listens to you, and is honest and kind", "Has more friends than anybody else at school", "Gives you something nice each day"]
   answer: 1
-  explanation: "A good friend treats you with respect, listens to you, keeps your secrets, is honest, and is happy for your successes. Good friendship is built on trust and care."
+  explanation: "Friends may think differently. How many friends or presents somebody has does not tell how they treat you."
 
 - question: "A good friend must always agree with everything you say."
   type: true-false
@@ -50,30 +64,40 @@ Create a 'good friend checklist' as a class — listing qualities like trustwort
   answer: false
   explanation: "Everyone makes mistakes. What matters is whether your friend owns up to it, apologizes, and tries to do better. That is when you know someone is a real friend."
 
-- question: "Your friend says something mean to you by accident. What would a good friend do?"
+- question: "Your friend Eva whispers: somebody hurts me at home, but keep it secret! What does a good friend do?"
   type: multiple-choice
-  options: ["Never admit they made a mistake", "Listen to your feelings, say sorry, and try not to do it again", "Blame you for being too sensitive", "Stop being your friend"]
-  answer: 1
-  explanation: "A good friend listens when you are hurt, takes responsibility, and shows they care about your feelings. That is how friendships get stronger after mistakes."
+  options: ["Keep the secret, because a promise is a promise", "Ask her family whether it is true", "Tell a grown-up that you trust, that same day", "Wait until she tells it to somebody herself"]
+  answer: 2
+  explanation: "This is too heavy for children, and Eva needs help. It does not count as breaking a promise. Do not ask the people at her home. If the first grown-up does not help, tell the next one. Call 911 if there is danger now." 
 
-- question: "What qualities make someone a good friend to you?"
+- question: "Ben’s cake is burned at the edge. He asks: is it good? What could a good friend say?"
   type: short-answer
-  answer: "My best friend listens to me, keeps my secrets, makes me laugh, and is honest with me. She is also happy when good things happen to me."
-  explanation: "A good answer shows awareness of multiple positive qualities and demonstrates understanding of what makes a friendship feel safe and genuine."
+  answer: "The edge is a bit black, and the middle tastes good."
+  explanation: "A good answer is true and kind. Saying perfect! would be a nice lie, and saying black as always would only hurt." 
 ```
 
 ## Explainer
 
-**A good friend is someone who treats you with respect, listens to you, keeps your secrets, is honest even when it is hard, and is happy for your successes rather than jealous**. Good friends are not perfect — they are just people who genuinely care about your wellbeing and show it through their actions.
+Kai has many friends and laughs at Ben's stutter. Lou has few and waits until Ben has finished. Who treats Ben as a friend would? Look at what people do.
 
-**Good friendship is a two-way street**. You have to be a good friend to have good friends. If you want a friend who is honest with you, you have to be honest with them. If you want a friend who listens, you have to listen to them. If you want a friend who is there for you, you have to be there for them. The quality of your friendships usually reflects the kind of friend you are.
+Listening, keeping a promise, stopping when you fall and saying sorry show a **good friend**. Being popular, giving presents or always agreeing do not.
 
-**Learning to recognize the qualities of a good friend** helps you choose relationships that lift you up rather than bring you down. A good friend makes you feel better about yourself, not worse. They are excited about your successes. They have your back. They tell you the truth even when it is not what you want to hear. They forgive you when you mess up, and you forgive them too.
+Be **honest and kind**. Say your friend's cake is burned.
 
-**A good friend can disagree with you and still care about you**. In fact, a real friend might tell you something you do not want to hear if they think it is important. They might say 'I do not think that choice is a good idea' or 'That hurt my feelings' because they care enough to be honest. This takes more courage than just agreeing with everything you say.
+- "It is perfect!" is a nice lie.
+- "Black as always!" hurts.
+- "The edge is black, the middle is good" is true and kind.
 
-**Popularity has nothing to do with being a good friend**. Someone can have a hundred friends but treat them all badly. Someone can have just one or two friends but be an amazing, loyal, caring friend to them. **What matters is how someone treats the people close to them, not how many people they know**. Quality over quantity is the rule with friendships.
+Tell it to your friend alone.
 
-**Everyone makes mistakes in friendships**. Sometimes you say something mean, or you forget to include someone, or you break a promise. What makes someone a good friend is whether they own up to their mistakes, genuinely apologize, and try to do better next time. That is when friendships become deeper and more real.
+Friends may think differently, like different things and say no.
 
-**The best friendships are ones where both people bring out the best in each other**. You make each other braver. You make each other kinder. You make each other laugh. You trust each other. You celebrate each other's wins. You support each other through hard times. That is what good friendship looks like.
+Your friend wins the prize that you wanted. You can be sad and glad at the same time, and you may say both.
+
+Nobody is a good friend every day. If somebody forgets something and says sorry, look at the whole year.
+
+**Secrets.** A crush or a toy rabbit in bed stays between you. But if a friend is hurt by somebody, is in danger, or wants to hurt themselves, tell a grown-up at once, whatever you promised. In the US you can also call or text 988, day or night. Call 911 if there is danger now.
+
+If somebody hurts or scares you again and again, that is not friendship, and you need not mend it. Tell a grown-up, and the next one if the first does not help.
+
+No close friend at the moment? That happens to many people, and it does not mean that something is wrong with you. Talk to somebody you trust.

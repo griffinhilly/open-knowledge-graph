@@ -1,0 +1,146 @@
+{
+ "title": "Friendship and good character",
+ "intro": "Your child is learning what can hold friends together: fun, being useful to each other, and wishing the other one well. Character shows in what somebody does again and again.",
+ "errors": {
+  "fun-for-use": {
+   "means": "Fun and help can happen in the same hour.",
+   "next": "Ask, \"Would they still meet if it were no fun? If it were no help?\""
+  },
+  "deep-taken-for-fun": {
+   "means": "Fun is easier to see than wishing somebody well.",
+   "next": "Ask, \"What does this one get out of it? Nothing? Then what is it?\""
+  },
+  "sweet-but-false": {
+   "means": "Being nice can feel like being good.",
+   "next": "Ask, \"What will happen when your friend finds out?\""
+  },
+  "true-but-cruel": {
+   "means": "The sentence holds something true.",
+   "next": "Ask, \"Is it about the thing, or about the whole person?\""
+  },
+  "goes-along": {
+   "means": "A friend may seem to be one who joins in.",
+   "next": "Ask, \"What could happen? Who would be sorry?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  }
+ },
+ "tasks": {
+  "what-holds-them-together": {
+   "title": "What holds them together?",
+   "about": "This checks whether your child can tell what holds two friends together in a story."
+  },
+  "true-and-kind": {
+   "title": "True and kind",
+   "about": "This checks whether your child can find the sentence that is both true and kind."
+  },
+  "words-or-deeds": {
+   "title": "Words or deeds?",
+   "materials": "You need nothing for this.",
+   "setup": "Say, \"A made-up person, {who}, says: {says}. This is what {who} did: {did}.\"",
+   "say": "Ask, \"Is {who} {quality}? What makes you say so, the words or the deeds? Is this enough to know? What else would you want to see?\" Then turn it around: \"What would somebody do who really is {quality}? Find two small things.\" Ask, \"Can one be {quality} on Monday and not on Tuesday? What then?\"",
+   "watch": [
+    {
+     "see": "Goes by the deeds.",
+     "means": "Your child sees where character shows.",
+     "next": "Ask, \"And what if somebody only does it when others look?\""
+    },
+    {
+     "see": "Goes by the words.",
+     "means": "We often believe what people say of themselves.",
+     "next": "Ask, \"How would a friend of theirs tell it?\""
+    },
+    {
+     "see": "Says it is a bad person.",
+     "means": "Your child is judging the whole person by one thing.",
+     "next": "Say, \"This was one thing. What could they do tomorrow?\""
+    },
+    {
+     "see": "Starts to list deeds of a real child.",
+     "means": "The talk is close to life.",
+     "next": "Stay with the made-up person. Make no lists about real children."
+    }
+   ]
+  },
+  "when-it-is-hard": {
+   "title": "When it is hard",
+   "materials": "Paper and a pencil.",
+   "setup": "Make up two people, using no names of children you know. This makes it hard: {hard}.",
+   "say": "Your child tells or draws the story up to the hard place. Stop there and ask, \"What would be easy? What would a good friend do? Why is that hard?\" One idea is {idea}. Then your child tells it to the end. Ask, \"What did the other one feel? Would they still be friends? Which of the three was in it: fun, being useful, or wishing the other one well?\"",
+   "watch": [
+    {
+     "see": "Lets the friend in the story do something that costs something.",
+     "means": "Your child knows that friendship is more than fun.",
+     "next": "Ask, \"What helped them to do it?\""
+    },
+    {
+     "see": "Ends everything well at once.",
+     "means": "Your child likes good endings.",
+     "next": "Ask, \"And if the friend is cross at first?\""
+    },
+    {
+     "see": "Lets the good friend give in to everything.",
+     "means": "Your child may think that a friend never says no.",
+     "next": "Ask, \"What may this friend say no to?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up people. Your child need not tell about real friends."
+  },
+  "one-small-thing-to-practice": {
+   "title": "One small thing",
+   "materials": "You need nothing for this.",
+   "setup": "You both practice the same thing for three days: {thing}. This is how: {how}.",
+   "say": "Say, \"Friends are people we practice with, at home too.\" In the evening each of you may say, \"Once it worked, once I forgot.\" There is no counting and there are no points. After three days ask, \"Was it easier on the third day? What got in the way?\" Choose something else, or stop.",
+   "watch": [
+    {
+     "see": "Notices when it did not work.",
+     "means": "That is how practice goes.",
+     "next": "Tell of a time when you forgot."
+    },
+    {
+     "see": "Wants points or a prize.",
+     "means": "Your child is used to that.",
+     "next": "Say, \"This one has no points. How was it for the other person?\""
+    },
+    {
+     "see": "Says \"I have no friends.\"",
+     "means": "It may be so, and it may be only today.",
+     "next": "Listen. The number says nothing about how good a person is, and practice at home counts just as much."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "hold": "What does this sentence say about what holds the two together? Tap one. Then tap the check mark.",
+  "hold.f": "It tells of something they enjoy together.",
+  "hold.u": "Each one gets some help or some thing out of it.",
+  "hold.w": "It tells of liking who the other one is, or of wishing them well. Nobody gets anything for it.",
+  "kind.song": "Which answer is true and kind? Tap one. Then tap the check mark.",
+  "kind.song.why": "It says what is good and what still needs work, so Ben can practice.",
+  "kind.tooth": "Which one is true and kind? Tap one. Then tap the check mark.",
+  "kind.tooth.why": "Said softly, it helps in time and shames nobody.",
+  "kind.rude": "Which one is true and kind? Tap one. Then tap the check mark.",
+  "kind.rude.why": "It is about what was done, and it says that it can be put right.",
+  "kind.horse": "Which one is true and kind? Tap one. Then tap the check mark.",
+  "kind.horse.why": "It is honest about what you saw, and it names something good.",
+  "kind.roof": "What does a good friend say? Tap one. Then tap the check mark.",
+  "kind.roof.why": "A good friend does not go along with danger. A grown-up must know at once.",
+  "kind.race": "Which one is true and kind? Tap one. Then tap the check mark.",
+  "kind.race.why": "It tells what happened, and Zoe can do something with it.",
+  "kind.cover": "What does an honest friend say? Tap one. Then tap the check mark.",
+  "kind.cover.why": "It says no to the lie and does not run Raj down. If he is in trouble or danger, a grown-up helps.",
+  "kind.gift": "Which one is true and kind? Tap one. Then tap the check mark.",
+  "kind.gift.why": "You can thank for the thought without saying something false.",
+  "kind.joke": "Which one is true and kind? Tap one. Then tap the check mark.",
+  "kind.joke.why": "It is true, with a smile, and hurts nobody.",
+  "kind.story": "Which one is true and kind? Tap one. Then tap the check mark.",
+  "kind.story.why": "It is true, and Nora can still do something about it."
+ }
+}

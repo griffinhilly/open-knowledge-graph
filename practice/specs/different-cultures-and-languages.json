@@ -1,0 +1,505 @@
+{
+ "topic": "different-cultures-and-languages",
+ "understand": {
+  "culture": "a culture is what a group of people share and pass on: language, stories, manners, food, what is polite; it changes, too",
+  "many": "one country can have many languages and many ways of life; one language can be at home in many countries; a person can belong to several",
+  "not": "a country is not a type: never “the people there are all ...”; ask who, where, and when",
+  "words": "words travel: English has taken words from very many languages",
+  "sign": "sign languages are full languages with their own grammar; there is not one for the whole world",
+  "other": "what is usual for one is new for another, both ways; one can learn it by looking and asking politely",
+  "number": "people speak a little more than 7,000 languages today; the count changes, for it is not always clear what is one language"
+ },
+ "can": {
+  "words": {
+   "claim": "recognize",
+   "does": "matches a word with the language it came from"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "tells a fair sentence about people from one that lumps them together"
+  },
+  "hello": {
+   "claim": "transfer",
+   "does": "learns a greeting with its rules"
+  },
+  "home": {
+   "claim": "explain",
+   "does": "sees the rules in what seems natural"
+  },
+  "code": {
+   "claim": "transfer",
+   "does": "finds out how a language is built"
+  }
+ },
+ "errors": {
+  "one-country-one-language": {
+   "looks": "thinks that each country has one language",
+   "suggests": "on maps it often looks so",
+   "next": "ask: who else lives there? and here?"
+  },
+  "all-the-same-there": {
+   "looks": "lumps all the people of a country together",
+   "suggests": "one picture stands for all",
+   "next": "ask: all of them? would that be true of our street?"
+  },
+  "mine-is-normal": {
+   "looks": "takes the way one knows for the normal one",
+   "suggests": "one does not notice one’s own way",
+   "next": "ask: how would our way look to them?"
+  },
+  "sign-is-only-gestures": {
+   "looks": "thinks that signing is gestures, or English with the hands",
+   "suggests": "one sees only hands",
+   "next": "say: it has its own words and rules, just as spoken ones do"
+  },
+  "never-changes": {
+   "looks": "thinks that a culture stays as it was",
+   "suggests": "one often sees old pictures",
+   "next": "ask: what was different here when your grandparents were small?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "words-that-traveled",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "trav",
+    "pairs": [
+     {
+      "q": "tsunami: harbor and wave",
+      "a": "Japanese",
+      "near": [
+       "Hawaiian",
+       "Taíno"
+      ]
+     },
+     {
+      "q": "shampoo: from a word for rub or press",
+      "a": "Hindi",
+      "near": [
+       "Turkish",
+       "Swahili"
+      ]
+     },
+     {
+      "q": "tomato: from the Aztecs, who said tomatl",
+      "a": "Nahuatl",
+      "near": [
+       "Taíno",
+       "Spanish"
+      ]
+     },
+     {
+      "q": "canoe: from an island people of the Caribbean",
+      "a": "Taíno",
+      "near": [
+       "Nahuatl",
+       "Hawaiian"
+      ]
+     },
+     {
+      "q": "kayak: from hunters in the far north of Canada",
+      "a": "Inuktitut",
+      "near": [
+       "Norwegian",
+       "Nahuatl"
+      ]
+     },
+     {
+      "q": "robot: from a play; the word there meant forced work",
+      "a": "Czech",
+      "near": [
+       "German",
+       "Norwegian"
+      ]
+     },
+     {
+      "q": "safari: means journey, from East Africa",
+      "a": "Swahili",
+      "near": [
+       "Hindi",
+       "Turkish"
+      ]
+     },
+     {
+      "q": "kindergarten: garden of children",
+      "a": "German",
+      "near": [
+       "Czech",
+       "Norwegian"
+      ]
+     },
+     {
+      "q": "yogurt: from a word for something thickened",
+      "a": "Turkish",
+      "near": [
+       "Hindi",
+       "Czech"
+      ]
+     },
+     {
+      "q": "ski: from a word for a split piece of wood",
+      "a": "Norwegian",
+      "near": [
+       "German",
+       "Inuktitut"
+      ]
+     },
+     {
+      "q": "ukulele: jumping flea",
+      "a": "Hawaiian",
+      "near": [
+       "Japanese",
+       "Swahili"
+      ]
+     },
+     {
+      "q": "mosquito: little fly",
+      "a": "Spanish",
+      "near": [
+       "Nahuatl",
+       "German"
+      ]
+     },
+     {
+      "q": "boomerang: from people around what is now Sydney",
+      "a": "Dharug",
+      "near": [
+       "Hawaiian",
+       "Inuktitut"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-it-fair-to-say",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "say",
+    "items": [
+     {
+      "id": "swiss",
+      "show": "In Switzerland people speak German, French, Italian or Romansh, depending on where they live. Many speak still others at home.",
+      "a": "One country can have many languages.",
+      "no": {
+       "Everybody there speaks a language called Swiss.": "one-country-one-language",
+       "One of the four must be the real one.": "one-country-one-language"
+      }
+     },
+     {
+      "id": "india",
+      "show": "Ana has read that India has hundreds of languages. She meets a girl from India.",
+      "a": "Which languages do you like to speak?",
+      "no": {
+       "Can you say something in Indian for me?": "one-country-one-language",
+       "Why do you not speak Indian?": "one-country-one-language"
+      }
+     },
+     {
+      "id": "asl",
+      "show": "Ben says: “Sign language is English with the hands, and it is the same all over the world.”",
+      "a": "There are many, each with its own rules.",
+      "no": {
+       "Ben is right, hands are the same.": "sign-is-only-gestures",
+       "It is no real language.": "sign-is-only-gestures"
+      }
+     },
+     {
+      "id": "hongi",
+      "show": "Among the Māori of New Zealand, people greet each other at a formal welcome with the hongi: they press noses together. It stands for sharing the breath of life.",
+      "a": "It is a greeting with a meaning.",
+      "no": {
+       "Everyone in New Zealand greets that way all day long.": "all-the-same-there",
+       "A handshake is normal, that is not.": "mine-is-normal"
+      }
+     },
+     {
+      "id": "whistle",
+      "show": "On La Gomera, a Spanish island with deep valleys, people can whistle Spanish over long distances. Children learn it at school.",
+      "a": "It carries real sentences.",
+      "no": {
+       "It just means hello or watch out.": "does-not-know-it-yet",
+       "It calls the dogs and the goats, no more than that.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "jambo",
+      "show": "In a book it says: “In Africa people say jambo.”",
+      "a": "Africa has very many languages.",
+      "no": {
+       "Nothing, jambo is African.": "all-the-same-there",
+       "Africa speaks Swahili.": "one-country-one-language"
+      }
+     },
+     {
+      "id": "house",
+      "show": "Kim saw a photo of one old wooden house in Norway. “In Norway all live in wooden houses like that,” says Kim.",
+      "a": "pictures of other homes there",
+      "no": {
+       "nothing, for a photo cannot lie": "all-the-same-there",
+       "a sharper photo of the same house": "all-the-same-there"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Leo speaks Spanish with his grandmother and English at school. He likes both.",
+      "a": "He can be at home in both.",
+      "no": {
+       "He has to choose one.": "one-country-one-language",
+       "Only one of them counts.": "mine-is-normal"
+      }
+     },
+     {
+      "id": "shoes",
+      "show": "Ida visits Mei. At the door Mei takes off her shoes. At Ida’s home all keep theirs on.",
+      "a": "look, or ask how they do it",
+      "no": {
+       "tell Mei that at home shoes stay on": "mine-is-normal",
+       "keep them on, for that is normal": "mine-is-normal"
+      }
+     },
+     {
+      "id": "old",
+      "show": "In a film all people in a village wear old costumes and dance. The film was made at a festival.",
+      "a": "how they celebrate there",
+      "no": {
+       "how all of them dress on every day of the year": "all-the-same-there",
+       "that nothing has changed": "never-changes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-greeting-has-rules",
+   "can": "hello",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "greet": "in Swahili in East Africa: one says hujambo, the other answers sijambo",
+      "rule": "question and answer belong together; to an older person one says shikamoo"
+     },
+     {
+      "greet": "in Japan: a bow; the more respect, the lower",
+      "rule": "back straight, eyes down; it can also say thank you or sorry"
+     },
+     {
+      "greet": "in American Sign Language: the flat hand starts near the forehead and moves out, a bit like a salute",
+      "rule": "the face signs along; to get the attention of a Deaf person one waves or taps the shoulder lightly"
+     },
+     {
+      "greet": "in France among people who know each other: bonjour, and in many places cheek beside cheek",
+      "rule": "how many times differs from place to place; one may also shake hands or just say it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a greeting: {greet} | say who uses it, and where",
+   "ask": "try it with each other, slowly and with respect, as you would learn a dance step | its rules: {rule} | then look at your own: how do you greet at home, at school, on the phone? | ask: what rules does ours have? who starts? how close does one stand? what would seem rude? | write the rules down for somebody who has never seen it | nobody has to be touched who does not want to",
+   "watch": [
+    {
+     "see": "finds rules in the greeting at home",
+     "means": "sees that one’s own way is a way, too",
+     "next": "ask: who taught you that?"
+    },
+    {
+     "see": "giggles",
+     "means": "new things feel funny",
+     "next": "say: ours may look funny to them; try it once more, politely"
+    },
+    {
+     "see": "says: they are weird",
+     "means": "takes the known way for the normal one",
+     "next": "play a visitor who has never seen a handshake: why do you shake my arm?"
+    },
+    {
+     "see": "says: we do it in another way",
+     "means": "families and places differ",
+     "next": "be glad and learn it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "visitor-from-far-away",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "how one eats at your table",
+      "how one waits in line at the store",
+      "how one celebrates a birthday at your home",
+      "what one does at the movies"
+     ],
+     "ask": [
+      "why do you all look at the same wall?",
+      "who told you when to begin?",
+      "what happens if somebody does it in another way?"
+     ]
+    }
+   },
+   "materials": "none",
+   "setup": "you are a visitor who has never seen this: {what}",
+   "ask": "your child explains it to you, step by step | you ask politely, and really do not know: {ask} | after five questions swap roles | ask: which rule did you find that nobody ever says aloud? | ask: do all people on our street do it like this? how could one find out without being rude? | say: every group has such rules; those of others stand out, one’s own do not",
+   "watch": [
+    {
+     "see": "finds a rule that nobody says aloud",
+     "means": "can look at one’s own way from outside",
+     "next": "ask: what is it good for?"
+    },
+    {
+     "see": "says: that is just how it is",
+     "means": "one’s own way feels like nature",
+     "next": "ask: did babies know that?"
+    },
+    {
+     "see": "tells how others do it",
+     "means": "compares",
+     "next": "ask: how do you know? all of them, or one family?"
+    }
+   ],
+   "safety": "if your family has just moved, or lives with several ways: your child tells only what they like"
+  },
+  {
+   "id": "crack-the-language",
+   "can": "code",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "mtu = person; watu = people; mwanafunzi = student; wanafunzi = students; mwalimu = teacher",
+      "q": "what might teachers be?",
+      "a": "walimu: m- or mw- at the start for one, wa- for several",
+      "lang": "Swahili"
+     },
+     {
+      "list": "ev = house; evler = houses; at = horse; atlar = horses; göl = lake",
+      "q": "what might lakes be?",
+      "a": "göller: one adds -ler or -lar; which one depends on the vowel before it",
+      "lang": "Turkish"
+     },
+     {
+      "list": "buku = book; buku-buku = books; rumah = house",
+      "q": "what might houses be?",
+      "a": "rumah-rumah: one says it twice; often one just says it once, if it is clear",
+      "lang": "Indonesian"
+     },
+     {
+      "list": "gato = cat; gatos = cats; flor = flower; flores = flowers; árbol = tree",
+      "q": "what might trees be?",
+      "a": "árboles: -s after a vowel, -es after most other sounds",
+      "lang": "Spanish"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down the words, without the name of the language: {list}",
+   "ask": "say: this is a code; how does it say more than one? | your child compares and marks what changes | then: {q} | answer: {a} | the language is {lang}: ask who speaks it, and find a place on a map where one can hear it | ask: how does English do it? is that the only way? (one mouse, two mice) | make up a third way to say more than one",
+   "watch": [
+    {
+     "see": "finds the change and uses it",
+     "means": "thinks like a language researcher",
+     "next": "ask: how sure are you, with so few words?"
+    },
+    {
+     "see": "adds an -s",
+     "means": "the way one knows",
+     "next": "say: that is the English way; look at what this one does"
+    },
+    {
+     "see": "already speaks this language",
+     "means": "is the expert here",
+     "next": "let your child be the teacher, if they like; otherwise take another one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tasting food in class": "allergies; dropped and not replaced by other food",
+  "what the child’s family speaks, where it comes from": "only if the child wants to tell",
+  "faith": "private; culture-and-society has more",
+  "which language is the oldest, hardest or most beautiful": "no fair answer"
+ },
+ "sources": [
+  "word origins, opened: https://en.wikipedia.org/wiki/List_of_English_words_of_Japanese_origin , https://en.wikipedia.org/wiki/List_of_English_words_from_Indigenous_languages_of_the_Americas , https://en.wikipedia.org/wiki/List_of_English_words_of_Hindi_or_Urdu_origin , https://en.wikipedia.org/wiki/Ukulele , https://en.wikipedia.org/wiki/Yogurt , https://en.wikipedia.org/wiki/Ski , https://en.wikipedia.org/wiki/Safari , https://en.wikipedia.org/wiki/Robot , https://en.wikipedia.org/wiki/Mosquito , https://en.wikipedia.org/wiki/Kindergarten , https://en.wikipedia.org/wiki/Boomerang",
+  "https://en.wikipedia.org/wiki/Languages_of_Switzerland (opened)",
+  "https://en.wikipedia.org/wiki/Languages_of_India (opened)",
+  "https://en.wikipedia.org/wiki/Hongi (opened)",
+  "https://en.wikipedia.org/wiki/Jambo_(greeting) (opened)",
+  "https://ich.unesco.org/ page on the whistled language of La Gomera (opened)",
+  "https://www.nidcd.nih.gov/health/american-sign-language (opened)",
+  "https://www.ethnologue.com/ (would not open; search summary only: a little over 7,100 living languages) | https://en.wikipedia.org/wiki/Language (opened: about 7,500, spoken or signed): so we say more than 7,000",
+  "https://en.wikipedia.org/wiki/Swahili_grammar (opened in part: mtu, watu, mwanafunzi, wanafunzi)",
+  "https://en.wikipedia.org/wiki/Bowing_in_Japan (opened)",
+  "https://en.wiktionary.org/wiki/mwalimu (opened: walimu) | https://en.wikipedia.org/wiki/Turkish_grammar (opened: -ler after e, i, ö, ü; -lar after a, ı, o, u; evler) | https://en.wikipedia.org/wiki/Indonesian_language (opened: said twice, often left out) | https://en.wikipedia.org/wiki/Spanish_nouns (opened: -s after a vowel, -es after a consonant) | https://en.wikipedia.org/wiki/Cheek_kissing (opened: France, the number differs by place) | https://babysignlanguage.com/dictionary/hello (opened: a little salute, moving out from the head)"
+ ],
+ "lines": {
+  "trav": "which language did this English word come from?",
+  "trav.why": "English took the word from there, sometimes by way of other languages",
+  "say.swiss": "which is true?",
+  "say.swiss.why": "the law of the country names all four",
+  "say.india": "what is a good question?",
+  "say.india.why": "there is no language called Indian; the girl may say as much as she likes, or nothing",
+  "say.asl": "what is true?",
+  "say.asl.why": "American Sign Language has its own grammar; British Sign Language is another language",
+  "say.hongi": "which sentence is fair?",
+  "say.hongi.why": "it belongs to the Māori and to certain moments; a handshake looks just as odd to those who do not know it",
+  "say.whistle": "what does the whistling do?",
+  "say.whistle.why": "the sounds of Spanish are turned into whistles, and so one can say almost anything",
+  "say.jambo": "what is wrong with that?",
+  "say.jambo.why": "Swahili is one of them, spoken in East Africa; and there people greet each other mostly in other ways than just jambo",
+  "say.house": "what is missing?",
+  "say.house.why": "one picture shows one house; there are apartment buildings, too",
+  "say.two": "which is true?",
+  "say.two.why": "many people live with two languages or more",
+  "say.shoes": "what is a good thing to do?",
+  "say.shoes.why": "one is a guest; and in Ida’s home Mei can ask the same",
+  "say.old": "what does the film show?",
+  "say.old.why": "festival clothes are for festivals; people’s everyday life changes, there as here"
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "topic": "opinions-and-evidence",
+ "understand": {
+  "bears": "evidence is something that makes a claim more likely or less likely; a true sentence that changes nothing is not evidence for it",
+  "against": "look for what speaks against your own view, too; a list of only the fitting cases proves little",
+  "much": "one case is little; many cases, compared fairly, are more",
+  "fair": "to know whether something helps, you need something like it to compare with",
+  "sure": "being sure, or saying it loudly, or many repeating it, is not evidence",
+  "move": "strong evidence makes a view stronger, not certain; when better evidence comes, a good thinker changes the view",
+  "taste": "pure taste needs no evidence"
+ },
+ "can": {
+  "bears": {
+   "claim": "recognize",
+   "does": "tells whether a clue speaks for a claim, against it or neither"
+  },
+  "weak": {
+   "claim": "explain",
+   "does": "says what is missing in a piece of evidence"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "collects evidence for and against a claim and then decides"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "makes weak evidence stronger"
+  }
+ },
+ "errors": {
+  "says-nothing-taken-as-proof": {
+   "looks": "takes a sentence that changes nothing for evidence",
+   "suggests": "it is about the same thing, or somebody is very sure",
+   "next": "ask: would it be just as true if the raccoon had not been there?"
+  },
+  "for-and-against-swapped": {
+   "looks": "takes a clue the wrong way around",
+   "suggests": "may be thinking of the clue, not of the claim",
+   "next": "say the claim again, then: does this make it more likely?"
+  },
+  "overlooks-a-clue": {
+   "looks": "thinks that a clue says nothing",
+   "suggests": "the link takes a step of thinking",
+   "next": "ask: what would we expect to find if it was the raccoon?"
+  },
+  "one-case-is-enough": {
+   "looks": "builds on a single case",
+   "suggests": "one good story feels strong",
+   "next": "ask: how many times? how many people?"
+  },
+  "sure-or-loud-is-proof": {
+   "looks": "goes by how sure or how many people are",
+   "suggests": "it sounds strong",
+   "next": "ask: how do they know?"
+  },
+  "only-what-fits": {
+   "looks": "does not miss the cases that do not fit",
+   "suggests": "we like to be right",
+   "next": "ask: were there other days? what happened then?"
+  },
+  "never-moves": {
+   "looks": "keeps the view whatever comes",
+   "suggests": "may feel that changing is losing",
+   "next": "ask: what would have to happen for you to change it?"
+  },
+  "evidence-is-useless": {
+   "looks": "throws evidence away because it is not perfect",
+   "suggests": "not certain sounds like worthless",
+   "next": "ask: is it better than a guess?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-tipped-the-can",
+   "can": "bears",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "can",
+    "groups": {
+     "f": "speaks for it",
+     "a": "speaks against it",
+     "n": "says nothing about it"
+    },
+    "items": [
+     {
+      "t": "There are raccoon tracks in the mud beside the can.",
+      "g": "f",
+      "e": {
+       "a": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "A film from midnight shows a raccoon at the can.",
+      "g": "f",
+      "e": {
+       "a": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "Hair from a raccoon is stuck to the lid.",
+      "g": "f",
+      "e": {
+       "a": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "Last night a neighbor saw a raccoon run off with a chicken bone.",
+      "g": "f",
+      "e": {
+       "a": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "The food is gone, and the paper is all there.",
+      "g": "f",
+      "e": {
+       "a": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The can fell at one, when raccoons are awake.",
+      "g": "f",
+      "e": {
+       "a": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A raccoon was filmed at this can last week, too.",
+      "g": "f",
+      "e": {
+       "a": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A storm blew over all the cans on the street.",
+      "g": "a",
+      "e": {
+       "f": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "Nothing had left tracks in the fresh snow around it.",
+      "g": "a",
+      "e": {
+       "f": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "The can was already on its side before dark.",
+      "g": "a",
+      "e": {
+       "f": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "There is a mark from a tire on the can.",
+      "g": "a",
+      "e": {
+       "f": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "Leo says that he bumped into it with his bike.",
+      "g": "a",
+      "e": {
+       "f": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "The bag inside is whole, and it smells of fish.",
+      "g": "a",
+      "e": {
+       "f": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The film shows a dog at the can, and nobody else.",
+      "g": "a",
+      "e": {
+       "f": "for-and-against-swapped",
+       "n": "overlooks-a-clue"
+      }
+     },
+     {
+      "t": "The can is green.",
+      "g": "n",
+      "e": {
+       "f": "says-nothing-taken-as-proof",
+       "a": "says-nothing-taken-as-proof"
+      }
+     },
+     {
+      "t": "Raccoons have rings on their tails.",
+      "g": "n",
+      "e": {
+       "f": "says-nothing-taken-as-proof",
+       "a": "says-nothing-taken-as-proof"
+      }
+     },
+     {
+      "t": "I cannot stand raccoons.",
+      "g": "n",
+      "e": {
+       "f": "says-nothing-taken-as-proof",
+       "a": "says-nothing-taken-as-proof"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The lid has a blue handle.",
+      "g": "n",
+      "e": {
+       "f": "says-nothing-taken-as-proof",
+       "a": "says-nothing-taken-as-proof"
+      }
+     },
+     {
+      "t": "I am completely sure of it.",
+      "g": "n",
+      "e": {
+       "f": "says-nothing-taken-as-proof",
+       "a": "says-nothing-taken-as-proof"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "My cousin has a toy raccoon.",
+      "g": "n",
+      "e": {
+       "f": "says-nothing-taken-as-proof",
+       "a": "says-nothing-taken-as-proof"
+      }
+     },
+     {
+      "t": "Ten people repeat what I said.",
+      "g": "n",
+      "e": {
+       "f": "says-nothing-taken-as-proof",
+       "a": "says-nothing-taken-as-proof"
+      },
+      "w": "r21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-missing",
+   "can": "weak",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "miss",
+    "items": [
+     {
+      "id": "plant",
+      "show": "“This plant food works! I gave it to my bean, and the bean grew.”",
+      "a": "a second bean without the food",
+      "no": {
+       "a photo of the tall bean": "one-case-is-enough",
+       "more people who like it": "sure-or-loud-is-proof"
+      }
+     },
+     {
+      "id": "sock",
+      "show": "Kim calls one sock lucky. Kim writes down each game that was won with it.",
+      "a": "the games that were lost",
+      "no": {
+       "a better name for the sock": "sure-or-loud-is-proof",
+       "nothing, for the list proves it": "only-what-fits"
+      }
+     },
+     {
+      "id": "chess",
+      "show": "Ten children in the chess club were asked for their favorite game. Nine said chess. “Most children like chess best!”",
+      "a": "They asked only at the chess club.",
+      "no": {
+       "Nine out of ten is not yet most.": "one-case-is-enough",
+       "Nothing, for nine out of ten is most.": "sure-or-loud-is-proof"
+      }
+     },
+     {
+      "id": "path",
+      "show": "Ben ran the short path and walked the long one. “The short one took half the time!”",
+      "a": "Ben ran only one of them.",
+      "no": {
+       "Ben was not sure enough.": "sure-or-loud-is-proof",
+       "Nothing, he tried both.": "only-what-fits"
+      }
+     },
+     {
+      "id": "park",
+      "show": "Ida thinks that the park is empty in the morning. On five mornings she counts more than twenty people.",
+      "a": "I was wrong about that.",
+      "no": {
+       "My opinion is mine.": "never-moves",
+       "I counted wrong.": "never-moves"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "Three good clues say that the bridge is closed today.",
+      "a": "Yes, something new may turn up.",
+      "no": {
+       "No, with three clues it is certain now.": "sure-or-loud-is-proof",
+       "Yes, so clues are useless.": "evidence-is-useless"
+      }
+     },
+     {
+      "id": "blue",
+      "show": "“Blue is the nicest color.”",
+      "a": "nobody, for it is taste",
+      "no": {
+       "everybody who says it out loud": "sure-or-loud-is-proof",
+       "all who like red": "sure-or-loud-is-proof"
+      }
+     },
+     {
+      "id": "late",
+      "show": "The claim: “Our bus is often late.”",
+      "a": "a list of 20 days, late on 12",
+      "no": {
+       "one long wait last week in the rain": "one-case-is-enough",
+       "all my friends say so": "sure-or-loud-is-proof"
+      }
+     },
+     {
+      "id": "uncle",
+      "show": "“Dogs are easy to keep. My uncle’s dog is no trouble.”",
+      "a": "that a dog can be easy to keep",
+      "no": {
+       "that all dogs are easy to keep": "one-case-is-enough",
+       "nothing at all": "evidence-is-useless"
+      }
+     },
+     {
+      "id": "feel",
+      "show": "Eva: “It will rain, for the sky is dark and the radio said so.” Finn: “It will rain, I just feel it.” It rains.",
+      "a": "Eva’s, she had reasons.",
+      "no": {
+       "both the same, for both were right": "only-what-fits",
+       "Finn’s, for he was so sure of himself": "sure-or-loud-is-proof"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-columns-for-one-claim",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "the letter e comes up more often than the letter a",
+      "how": "count both in ten lines of a book"
+     },
+     {
+      "claim": "most cars on our street are dark",
+      "how": "count from the window for ten minutes; say first what dark means"
+     },
+     {
+      "claim": "a paper ball flies farther than a flat sheet",
+      "how": "throw each one five times and lay a sock where it lands"
+     },
+     {
+      "claim": "songs on the radio are longer than three minutes",
+      "how": "time five songs in a row; take each one, not only those that fit"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a clock for the songs, a book for the letters, two sheets of paper for the throwing",
+   "setup": "write the claim at the top: {claim} | draw two columns: for, against",
+   "ask": "first each says: true or not, and how sure: a little, fairly, very | say how you will find out before you start: {how} | put each result into its column, also when it does not fit | then: what do you think now? how sure? | ask: would ten more change it? where would it be different? | one sentence: I think ..., because ..., though ...",
+   "watch": [
+    {
+     "see": "writes down what does not fit, too",
+     "means": "plays fair against oneself",
+     "next": "say exactly that: you wrote down the one that did not fit"
+    },
+    {
+     "see": "leaves out a result: that one does not count",
+     "means": "wants the claim to win",
+     "next": "ask: did we say before that it would not count?"
+    },
+    {
+     "see": "is surer than the numbers allow",
+     "means": "one good run feels strong",
+     "next": "do it again and compare"
+    },
+    {
+     "see": "is sad to have been wrong",
+     "means": "being right feels good",
+     "next": "say: we know more than before; that was the aim"
+    }
+   ],
+   "safety": "window closed or guarded; count from inside, not at the curb"
+  },
+  {
+   "id": "make-it-stronger",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "weak": "Carrots make you see better. My grandmother said so.",
+      "strong": "ask how she knows, what doctors write, and whether it is so for all or only for those who lack something in their food"
+     },
+     {
+      "weak": "This pen is better. It is in the ad.",
+      "strong": "write a page with each pen and compare; the ad wants to sell"
+     },
+     {
+      "weak": "It always rains on weekends.",
+      "strong": "mark every day for eight weeks, weekdays as well"
+     },
+     {
+      "weak": "Children who play an instrument are better at math. I know two of them.",
+      "strong": "ask many, with and without an instrument; and think whether the one brings the other, or something else brings both"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: {weak}",
+   "ask": "ask: what is the claim? what is the evidence? | what is weak about it: one case, who says it, only what fits, nothing to compare with? | make a plan for better evidence: whom or what would you count, how many, compared with what? | some thoughts: {strong} | ask: what result would speak against it? | you do not have to carry it out",
+   "watch": [
+    {
+     "see": "names a result that would speak against it",
+     "means": "knows that a claim must be able to fail",
+     "next": "ask: and what would you say then?"
+    },
+    {
+     "see": "says: so it is false",
+     "means": "weak evidence looks like a wrong claim",
+     "next": "say: we do not know yet; weak evidence is not the same as false"
+    },
+    {
+     "see": "wants to ask more friends",
+     "means": "more is better, but which ones?",
+     "next": "ask: whom would you leave out if you asked only friends?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "opinions on politics, faith, health of the family": "private",
+  "what can be checked and what is taste, who says it": "in media-and-news and where-information-comes-from",
+  "giving a reason for an opinion": "in giving-reasons-for-opinions"
+ },
+ "sources": [
+  "https://undsci.berkeley.edu/ (not opened)",
+  "https://en.wikipedia.org/wiki/Confirmation_bias (not opened)",
+  "https://theconversation.com/mondays-medical-myth-eating-carrots-will-improve-your-eyesight-3458 (opened: carrots help sight only where vitamin A is lacking)",
+  "plain reasoning; the clues are made up"
+ ],
+ "lines": {
+  "can": "the claim: a raccoon tipped our trash can last night. what does this clue do?",
+  "can.f": "you would expect this if a raccoon did it",
+  "can.a": "this does not fit, or it points to something else",
+  "can.n": "it would be just the same, raccoon or not",
+  "can.r5": "a raccoon would look for food; it does not prove it alone, for a dog would, too",
+  "can.r6": "raccoons are mostly awake at night; it fits, though it is not much",
+  "can.r7": "it shows that one comes here; it does not prove last night",
+  "can.r10": "then it was not in the night",
+  "can.r13": "a raccoon would most likely have torn it open",
+  "can.r17": "how one feels about raccoons does not tip a can",
+  "can.r19": "being sure is no clue; how do you know?",
+  "can.r21": "they know only what you told them",
+  "miss.plant": "what would help most to find out?",
+  "miss.plant.why": "beans grow without it, too; only a fair comparison shows what the food does",
+  "miss.sock": "what is missing on the list?",
+  "miss.sock.why": "with only the fitting days, every sock looks lucky",
+  "miss.chess": "what is wrong?",
+  "miss.chess.why": "people in a chess club like chess; ask in other places, too",
+  "miss.path": "what was unfair?",
+  "miss.path.why": "two things were changed at once: the path and the speed",
+  "miss.park": "what is the best thing to say?",
+  "miss.park.why": "five mornings are good evidence; changing the view is what it is for",
+  "miss.bridge": "can that still turn out wrong?",
+  "miss.bridge.why": "good evidence makes a view strong; it does not make it certain",
+  "miss.blue": "who has to bring evidence?",
+  "miss.blue.why": "it says what somebody likes; no clue can settle it",
+  "miss.late": "which is the strongest evidence?",
+  "miss.late.why": "it counts many days, the good ones as well",
+  "miss.uncle": "what does the uncle’s dog show?",
+  "miss.uncle.why": "one case shows that it can happen; it does not show how it mostly is",
+  "miss.feel": "whose view was better backed?",
+  "miss.feel.why": "a guess can come out right by luck; next time Eva’s way will help more often"
+ }
+}

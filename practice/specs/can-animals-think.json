@@ -1,0 +1,541 @@
+{
+ "topic": "can-animals-think",
+ "understand": {
+  "see": "we see what an animal does; what goes on in its mind is something we conclude",
+  "simple": "before saying it understands, ask: is there a simpler explanation? then change one thing and look again",
+  "many": "thinking is not one thing: remembering, finding a way, learning, solving a new problem, knowing oneself; an animal may do one of them and not another",
+  "gaps": "a clever animal can fail a test, and a failed test may be a bad test for that animal",
+  "words": "one can think without words",
+  "open": "how it feels to be a bat or a bee nobody knows for sure; people who study it still differ"
+ },
+ "can": {
+  "seen": {
+   "claim": "recognize",
+   "does": "tells what was seen from what was concluded"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "says what a test shows and what it does not show"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "finds two explanations and a test between them"
+  },
+  "kinds": {
+   "claim": "transfer",
+   "does": "says what one would have to see for one kind of thinking"
+  },
+  "words": {
+   "claim": "explain",
+   "does": "notices thinking that needs no words"
+  }
+ },
+ "errors": {
+  "guess-taken-for-seen": {
+   "looks": "takes a conclusion for something seen",
+   "suggests": "we read faces and tails without noticing",
+   "next": "ask: what exactly did it do? could a camera show it?"
+  },
+  "seen-taken-for-guess": {
+   "looks": "takes something seen for a guess",
+   "suggests": "the action may look clever",
+   "next": "ask: could a camera show it?"
+  },
+  "just-like-us": {
+   "looks": "gives the animal human thoughts at once",
+   "suggests": "it looks like what we do",
+   "next": "ask: is there a simpler explanation?"
+  },
+  "no-mind-at-all": {
+   "looks": "says that the animal cannot think at all",
+   "suggests": "may have heard: it is only instinct",
+   "next": "ask: what did it do that was new?"
+  },
+  "more-than-the-test": {
+   "looks": "concludes more than the test shows",
+   "suggests": "one good result feels like the whole answer",
+   "next": "ask: how many animals? which task?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "seen-or-concluded",
+   "can": "seen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "seen",
+    "groups": {
+     "s": "a camera could show it",
+     "g": "a guess about its mind"
+    },
+    "items": [
+     {
+      "t": "The dog wags its tail at the door.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The crow drops a stone into the tube.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The cat looks away when I call.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The octopus unscrews the lid.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The bee flies back to the same flower.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The horse taps its hoof four times.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The parrot says “good night.”",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The rat takes the left path nine times out of ten.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The elephant touches the mark on its head.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The squirrel digs where it had buried a nut.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The dog crawls behind the sofa.",
+      "g": "s",
+      "e": {
+       "g": "seen-taken-for-guess"
+      }
+     },
+     {
+      "t": "The dog is sorry about the shoe.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The crow is proud of its trick.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The cat ignores me to tease me.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The octopus is bored in its tank.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The bee loves the blue flower.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The horse knows what four means.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The parrot wants to be polite.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The rat has a plan.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The elephant knows that it is looking at itself.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The squirrel is afraid of a hungry winter.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     },
+     {
+      "t": "The dog thinks that nobody can see it.",
+      "g": "g",
+      "e": {
+       "s": "guess-taken-for-seen"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-test-show",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "test",
+    "items": [
+     {
+      "id": "hans",
+      "show": "Hans the horse tapped the answers to sums with his hoof. When he could not see the person who asked, he was nearly always wrong.",
+      "a": "to watch people’s bodies",
+      "no": {
+       "to add and take away numbers": "just-like-us",
+       "nothing at all, he was lucky": "no-mind-at-all"
+      }
+     },
+     {
+      "id": "sand",
+      "show": "Crows had learned to drop stones into tubes. Now one tube held water, one held sand, and food lay on top of both. Most stones went into the water.",
+      "a": "They saw a difference.",
+      "no": {
+       "They understand water as we do.": "just-like-us",
+       "They dropped the stones by luck.": "no-mind-at-all"
+      }
+     },
+     {
+      "id": "wide",
+      "show": "The same crows could choose a wide or a narrow tube. In the narrow one the water rises faster. They did not choose it more often.",
+      "a": "They do not grasp all of it.",
+      "no": {
+       "They are dumb.": "no-mind-at-all",
+       "They like the harder way.": "just-like-us"
+      }
+     },
+     {
+      "id": "wasp",
+      "show": "A wasp laid her prey at her hole and went in to look. A man moved the prey a little. She pulled it back and looked again, about forty times.",
+      "a": "She kept to fixed steps.",
+      "no": {
+       "No insect can ever learn.": "more-than-the-test",
+       "She teased him.": "just-like-us"
+      }
+     },
+     {
+      "id": "portia",
+      "show": "A small jumping spider sees prey. It walks a long way around, loses sight of the prey, and comes out behind it.",
+      "a": "It may plan a way ahead.",
+      "no": {
+       "It talks to itself in words.": "just-like-us",
+       "It only waits.": "no-mind-at-all"
+      }
+     },
+     {
+      "id": "mirror",
+      "show": "Dogs do not look at a spot on their fur in the mirror. But they sniff smells and know their own.",
+      "a": "A mirror may not suit dogs.",
+      "no": {
+       "Dogs do not know who they are.": "more-than-the-test",
+       "Dogs know mirrors as we do.": "just-like-us"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Three elephants got a mark on the head and a mirror. One of them touched the mark again and again.",
+      "a": "One of three did it.",
+      "no": {
+       "Elephants know who they are.": "more-than-the-test",
+       "Elephants cannot.": "no-mind-at-all"
+      }
+     },
+     {
+      "id": "jar",
+      "show": "An octopus in a tank unscrews a jar and takes out the crab.",
+      "a": "It can solve this task.",
+      "no": {
+       "It thinks like us.": "just-like-us",
+       "That was only luck.": "no-mind-at-all"
+      }
+     },
+     {
+      "id": "baby",
+      "show": "A baby who cannot talk yet sees a ball roll under a cloth. The baby lifts the cloth.",
+      "a": "One can think without words.",
+      "no": {
+       "The baby knows the word ball.": "more-than-the-test",
+       "Without words nobody can think.": "no-mind-at-all"
+      }
+     },
+     {
+      "id": "rex",
+      "show": "Rex waits at the door at five, when Kim comes home. Kim says: “He can tell the time.” Ben says: “He hears your bus.”",
+      "a": "Kim comes home on foot.",
+      "no": {
+       "They ask Rex the time.": "just-like-us",
+       "They watch once more.": "more-than-the-test"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-explanations",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "the cat runs to the kitchen when a can is opened",
+      "simple": "the sound has always come before food",
+      "more": "it remembers what is in cans",
+      "test": "a grown-up opens a can of beans; or opens the cat food very quietly"
+     },
+     {
+      "what": "the dog looks guilty when you see the chewed shoe",
+      "simple": "it reacts to your stern face and voice",
+      "more": "it knows that it did something wrong",
+      "test": "look stern when nothing is chewed, and see whether it looks the same"
+     },
+     {
+      "what": "a pigeon walks to people who sit on benches",
+      "simple": "crumbs often lie there",
+      "more": "it knows which people are kind",
+      "test": "watch from far away, and see whether it goes to empty benches with crumbs, too"
+     },
+     {
+      "what": "a goldfish swims up when somebody comes near",
+      "simple": "a shadow has always come before food",
+      "more": "it knows this one person",
+      "test": "let somebody else come, in other clothes, with no food"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: people tell that {what} | this is a test on paper: you only plan it",
+   "ask": "ask: what might go on in the animal? find two explanations, a simple one and one with more thinking in it | some: simple: {simple}; more: {more} | then plan a test: what do we change, and only that? | what would we see if the simple one is right? what if the other one is? | one test: {test} | ask: would one animal be enough?",
+   "watch": [
+    {
+     "see": "finds a test in which the two differ",
+     "means": "thinks like a researcher",
+     "next": "ask: what else could it be?"
+    },
+    {
+     "see": "has only the clever explanation",
+     "means": "it is the nicer story",
+     "next": "ask: how could it happen without any thinking?"
+    },
+    {
+     "see": "has only the simple one",
+     "means": "may have heard that animals only react",
+     "next": "ask: what would you have to see to change your mind?"
+    },
+    {
+     "see": "wants to try it on a pet",
+     "means": "good idea, with care",
+     "next": "a grown-up decides; nothing that scares the animal, takes away its food or hurts it"
+    }
+   ],
+   "safety": "a plan on paper; look at animals from a distance, and touch, chase or feed no wild ones"
+  },
+  {
+   "id": "what-would-we-have-to-see",
+   "can": "kinds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "remembering something",
+      "eg": "a bird goes back to the place where it hid seeds days ago, and not to other places"
+     },
+     {
+      "kind": "learning from others",
+      "eg": "one opens a box; those who watched can do it sooner than those who did not"
+     },
+     {
+      "kind": "finding a new way when the old one is blocked",
+      "eg": "the usual path is shut, and it takes a detour it never took before"
+     },
+     {
+      "kind": "wanting to help another",
+      "eg": "it opens a door for another one, though it gets nothing for it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: thinking is many things | today we take one: {kind}",
+   "ask": "your child chooses an animal and draws two pictures: what would it do if it can do this? what would it do if it cannot? | one idea: {eg} | ask: could it do the same without this kind of thinking? how would we rule that out? | ask: can a human baby do it? can a computer? | end: what does our word thinking mean, then? say it in your own words; people who study this differ, too",
+   "watch": [
+    {
+     "see": "the two pictures show a real difference",
+     "means": "has turned a big word into something one can look for",
+     "next": "ask: how often would it have to happen?"
+    },
+    {
+     "see": "says: we can just see that it thinks",
+     "means": "it feels clear",
+     "next": "ask: what would somebody say who does not believe it?"
+    },
+    {
+     "see": "asks what it feels like for the animal",
+     "means": "a very old question",
+     "next": "say: nobody knows for sure; ask: how do I know what it is like for you?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "thinking-without-a-word",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "task": "you draw a simple maze; your child looks for the way with the eyes only, then draws it"
+     },
+     {
+      "task": "put three spoons, three forks and three pencils in a row, with one pattern in it that has one mistake; your child mends it"
+     },
+     {
+      "task": "cut a sheet of paper into five pieces; your child puts it together again"
+     },
+     {
+      "task": "hum the start of a song you both know and stop; your child goes on in the head and shows with a finger when it would end"
+     }
+    ]
+   },
+   "materials": "depends on the task: paper, pencil, spoons and forks, scissors for you",
+   "setup": "rule: from now on nobody says a word, also not whispered",
+   "ask": "{task} | when it is done, talk again: did you hear words in your head, or did you see or feel it? | some people say: words; some: pictures; both are fine | ask: so what does it mean when an animal has no words? what can it still do, and what may be hard without words?",
+   "watch": [
+    {
+     "see": "says: I just saw it",
+     "means": "has noticed thinking without words",
+     "next": "ask: when do you need words?"
+    },
+    {
+     "see": "says: I talked in my head",
+     "means": "many people do",
+     "next": "try again while humming, so that the words are busy"
+    },
+    {
+     "see": "cannot say how",
+     "means": "it is hard to notice",
+     "next": "fine; do another one and stop in the middle to ask"
+    }
+   ],
+   "safety": "you do any cutting; table forks only"
+  }
+ ],
+ "left_out": {
+  "whether animals may be eaten or kept": "families differ; another question",
+  "tests on real pets": "only on paper; a grown-up decides about the animal",
+  "which animal is the smartest": "there is not one scale"
+ },
+ "sources": [
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0092895 (opened)",
+  "https://en.wikipedia.org/wiki/Clever_Hans (opened)",
+  "https://en.wikipedia.org/wiki/Mirror_test (opened)",
+  "https://en.wikipedia.org/wiki/Portia_(spider) (opened)",
+  "https://genent.cals.ncsu.edu/bug-bytes/elements-of-behavior/sand-wasp (opened)",
+  "https://en.wikipedia.org/wiki/Animal_cognition (opened in part)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3966847/ (would not open; same study as the first)"
+ ],
+ "lines": {
+  "seen": "could a camera show this, or is it a guess about the animal’s mind?",
+  "seen.s": "one could see or hear it, count it or film it",
+  "seen.g": "one cannot film a thought or a feeling; it may be true, and we have to find it out in a roundabout way",
+  "test.hans": "what had Hans learned?",
+  "test.hans.why": "people held themselves stiffly and relaxed at the right tap, without knowing it; seeing that is clever too, and it is not arithmetic",
+  "test.sand": "what does this show?",
+  "test.sand.why": "about three of four stones went into the water, too many for luck; how much they understood takes more tests",
+  "test.wide": "what does this add?",
+  "test.wide.why": "they were good at one part and not at another; thinking can have gaps",
+  "test.wasp": "what can we say about her?",
+  "test.wasp.why": "this wasp repeated her steps; some wasps of a related kind did it in other ways, so one wasp does not speak for all",
+  "test.portia": "what does this speak for?",
+  "test.portia.why": "it goes on although it cannot see the prey; many had thought that spiders could only react",
+  "test.mirror": "what is fair to say?",
+  "test.mirror.why": "dogs go by smell; a test must fit the animal",
+  "test.three": "what may one write?",
+  "test.three.why": "three animals are few; say how many did what",
+  "test.jar": "what does this show?",
+  "test.jar.why": "turning a lid takes several steps; what it is like for the octopus we do not know",
+  "test.baby": "what does this show?",
+  "test.baby.why": "the baby remembers the ball and looks for it, without a word",
+  "test.rex": "how could they find out?",
+  "test.rex.why": "without the bus, one of the two explanations falls away; change one thing and look"
+ }
+}

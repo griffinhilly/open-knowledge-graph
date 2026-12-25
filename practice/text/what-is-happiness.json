@@ -1,0 +1,172 @@
+{
+ "title": "What is happiness?",
+ "intro": "Your child is learning that happy can mean a good feeling right now or being content with life on the whole. Having something is different from being happy with it.",
+ "errors": {
+  "moment-for-life": {
+   "means": "One word is used for both.",
+   "next": "Ask, \"Is this about now, or about the whole of it?\""
+  },
+  "having-is-happy": {
+   "means": "Having something and being happy often come together.",
+   "next": "Ask, \"Does the sentence say how it feels?\""
+  },
+  "money-is-all": {
+   "means": "Wishes can feel like that.",
+   "next": "Ask, \"Do you know a story of somebody who had all of it and was not glad?\""
+  },
+  "money-is-nothing": {
+   "means": "It is often said that money does not matter.",
+   "next": "Ask, \"And if there is not enough for food or a doctor?\""
+  },
+  "never-sad": {
+   "means": "In pictures happy people always smile.",
+   "next": "Ask, \"Can both be true on one day?\""
+  },
+  "goes-with-is-brings": {
+   "means": "When two things go together, it is the nearest guess that one brings the other.",
+   "next": "Ask, \"Could it be the other way around?\""
+  },
+  "mine-is-for-all": {
+   "means": "Your child knows their own likes best.",
+   "next": "Ask, \"What would this person say?\""
+  },
+  "mixes-up-the-views": {
+   "means": "The two views are close.",
+   "next": "Say the view again in one sentence first."
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "moment-life-or-having": {
+   "title": "Moment, life or having?",
+   "about": "This checks whether your child can tell a good moment, a life on the whole and having something apart."
+  },
+  "what-does-it-really-say": {
+   "title": "What does it say?",
+   "about": "This checks whether your child can say what a view or a study says, and no more."
+  },
+  "how-long-does-it-last": {
+   "title": "How long does it last?",
+   "materials": "A long strip of paper and two colored pencils.",
+   "setup": "Say, \"Made-up Pip gets two things: {a} and {b}.\" Draw a line along the strip with day 1, day 7, day 30 and a year.",
+   "say": "Your child draws two curves. Ask, \"How glad is Pip about each on day 1, on day 7, on day 30, and after a year? Why does the curve go up or down?\" One way to see it: {t}. Ask, \"Does a short joy count less? What could make a joy come back?\" You draw your own curves, and you compare.",
+   "watch": [
+    {
+     "see": "Lets one curve come up again.",
+     "means": "Your child sees that some joys return.",
+     "next": "Ask, \"What does Pip have to do for it?\""
+    },
+    {
+     "see": "Keeps both lines at the top.",
+     "means": "Today it may feel as if the joy would last.",
+     "next": "Ask, \"Which present from long ago is still great? Which one lies in a drawer?\""
+    },
+    {
+     "see": "Draws the opposite of yours.",
+     "means": "People differ.",
+     "next": "That is fine. Ask for the reason, and change nothing."
+    },
+    {
+     "see": "Says short joys are bad.",
+     "means": "Your child may wish for one right answer.",
+     "next": "Say, \"An ice cream may be just an ice cream.\""
+    }
+   ]
+  },
+  "a-good-year-for-somebody-else": {
+   "title": "A year for someone else",
+   "materials": "Paper and a pencil.",
+   "setup": "Read out this made-up person: {who}.",
+   "say": "Plan first a good day, then a good year for this person. The rule is to plan what this person would like, not what you would like. Some ideas: {more}. Put in one day on which things go wrong, and ask, \"What helps then?\" Ask, \"What in the plan costs money? What does not? How could we find out whether we were right?\" One way is to ask the person.",
+   "watch": [
+    {
+     "see": "Plans things that they would not like themselves.",
+     "means": "Your child can look from somebody else's side.",
+     "next": "Ask, \"How did you know?\""
+    },
+    {
+     "see": "Fills the plan with presents.",
+     "means": "Presents are easy to think of.",
+     "next": "Ask, \"What does this person do all day?\""
+    },
+    {
+     "see": "Makes every day fun.",
+     "means": "Happy may sound like always.",
+     "next": "Ask, \"What if one night the light goes out, or the soup burns?\""
+    },
+    {
+     "see": "Begins to talk about being unhappy.",
+     "means": "The talk has opened a door.",
+     "next": "Listen. If it goes on for weeks, or your child no longer enjoys anything, ask the doctor or somebody at school."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ],
+   "safety": "Use only made-up people. Your child need not say how happy they are."
+  },
+  "two-views-one-life": {
+   "title": "Two views, one life",
+   "materials": "Two slips of paper. One says \"Happiness is feeling good.\" The other says \"Happiness is living well: using what you can do, being good to others.\"",
+   "setup": "Read about a made-up life: {life}",
+   "say": "Lay down the first slip and ask, \"What would somebody say who believes this?\" Then lay down the second. Some thoughts on feeling good: {one}. On living well: {two}. Ask, \"Which view fits this life better? Is something missing in both?\" Your child writes a third slip that begins \"Happiness is ...\" Then you test it on the same life.",
+   "watch": [
+    {
+     "see": "Speaks for a view that is not their own.",
+     "means": "Your child can keep a view and a person apart.",
+     "next": "Ask, \"What is the best thing in that view?\""
+    },
+    {
+     "see": "Says the person is happy and that is that.",
+     "means": "Your child may have one picture of happy.",
+     "next": "Ask, \"What would the other slip say?\""
+    },
+    {
+     "see": "Writes a third slip that fits only one person.",
+     "means": "That is a start.",
+     "next": "Try it on another life and mend it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "hap": "What does this sentence tell us? Tap one. Then tap the check mark.",
+  "hap.m": "It tells of a moment.",
+  "hap.l": "It looks at a long time, good days and bad.",
+  "hap.h": "It does not say how it feels. One would have to ask.",
+  "says.bike": "What does this show? Tap one. Then tap the check mark.",
+  "says.bike.why": "The joy was real. It got smaller as the bike became normal.",
+  "says.money": "What is a fair sentence? Tap one. Then tap the check mark.",
+  "says.money.why": "On average is not each one. With too little for food or a doctor, money matters a great deal.",
+  "says.meal": "What else could be behind it? Tap one. Then tap the check mark.",
+  "says.meal.why": "Two things go together. It takes more study to tell which one brings the other, or both a bit.",
+  "says.move": "Can both be true? Tap one. Then tap the check mark.",
+  "says.move.why": "A day is small in a whole life. And sad may be sad.",
+  "says.bridge": "What would he say about that day? Tap one. Then tap the check mark.",
+  "says.bridge.why": "For Aristotle the doing counted, not only the feeling.",
+  "says.sofa": "What does this view say? Tap one. Then tap the check mark.",
+  "says.sofa.why": "For this view only the feeling counts. You may see it otherwise.",
+  "says.sofa2": "What would he say? Tap one. Then tap the check mark.",
+  "says.sofa2.why": "Rest is fine. A whole year of it leaves out what Max can do, and the others.",
+  "says.gift": "What is a fair sentence? Tap one. Then tap the check mark.",
+  "says.gift.why": "The effect is small and was not found each time. Giving is also good for the one who gets it.",
+  "says.quiet": "What does Ida overlook? Tap one. Then tap the check mark.",
+  "says.quiet.why": "People differ. Ida could ask.",
+  "says.ask": "How do they mostly find out? Tap one. Then tap the check mark.",
+  "says.ask.why": "They ask, for example, how good your life is from 0 to 10. A smile or a big car does not tell."
+ }
+}

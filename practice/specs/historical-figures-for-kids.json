@@ -1,0 +1,523 @@
+{
+ "topic": "historical-figures-for-kids",
+ "understand": {
+  "who": "a historical figure is a real person from the past whom people still remember for something he or she did; made-up heroes are not",
+  "all": "not only kings and presidents: a cook, a girl of 15, a woman who sold fossils, a man who made signs so that his people could write their own language",
+  "whole": "nobody was perfect; one can admire a deed and name a wrong in the same breath; owning people was wrong then too, and many said so",
+  "not-alone": "hardly anybody did it alone; ask who helped, and who was left out of the story",
+  "told": "stories about famous people get prettier with time; ask: how do we know that?",
+  "when": "they lived in very different times and places"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "knows a dozen people by what they did"
+  },
+  "whole": {
+   "claim": "recognize",
+   "does": "keeps deed, fault and helpers in view together"
+  },
+  "told-whole": {
+   "claim": "explain",
+   "does": "praises a deed and names a wrong in one breath"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "finds out about one person and tells it with a beginning, a hard spot and a helper"
+  },
+  "missing": {
+   "claim": "transfer",
+   "does": "asks who is missing from a story about a famous person"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "knows part of the story",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  },
+  "perfect-hero": {
+   "looks": "thinks a remembered person did only good",
+   "suggests": "books for children often leave the rest out",
+   "next": "ask: what would the people who were hurt by it say?"
+  },
+  "all-bad": {
+   "looks": "drops everything the person did because of a fault",
+   "suggests": "is angry about something unfair",
+   "next": "say: both are true; say one sentence with \"and\""
+  },
+  "alone": {
+   "looks": "thinks one person did it all",
+   "suggests": "stories like one hero",
+   "next": "ask: who else had to be there?"
+  },
+  "only-the-famous": {
+   "looks": "thinks only rulers or famous people count",
+   "suggests": "they have the statues",
+   "next": "ask: who did the work? who began it?"
+  },
+  "story-is-proof": {
+   "looks": "takes a nice story for a fact",
+   "suggests": "it is told everywhere",
+   "next": "ask: who wrote it down, and when?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-did-this",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "did",
+    "pairs": [
+     {
+      "q": "Led about 70 people out of slavery, in the dark, over many trips",
+      "a": "Harriet Tubman",
+      "near": [
+       "Claudette Colvin",
+       "Wong Kim Ark"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Made a set of signs so that Cherokee could be written",
+      "a": "Sequoyah",
+      "near": [
+       "Louis Braille",
+       "Murasaki Shikibu"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Dug sea reptiles out of the cliffs as a girl",
+      "a": "Mary Anning",
+      "near": [
+       "Marie Curie",
+       "Bessie Coleman"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "Left Morocco at 21 and traveled for almost 30 years",
+      "a": "Ibn Battuta",
+      "near": [
+       "Sequoyah",
+       "Murasaki Shikibu"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Wrote a very long novel in Japan a thousand years ago",
+      "a": "Murasaki Shikibu",
+      "near": [
+       "Ibn Battuta",
+       "Mary Anning"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Invented an alphabet of dots for fingertips",
+      "a": "Louis Braille",
+      "near": [
+       "Sequoyah",
+       "Marie Curie"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "Studied glowing metals and won two Nobel Prizes",
+      "a": "Marie Curie",
+      "near": [
+       "Wangari Maathai",
+       "Mary Anning"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Got women in Kenya to plant millions of trees",
+      "a": "Wangari Maathai",
+      "near": [
+       "Judith Heumann",
+       "Marie Curie"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "Sat in a government office for weeks, for the rights of disabled people",
+      "a": "Judith Heumann",
+      "near": [
+       "Claudette Colvin",
+       "Wangari Maathai"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "Learned to fly in France because no school in the US took her",
+      "a": "Bessie Coleman",
+      "near": [
+       "Harriet Tubman",
+       "Mary Anning"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "Kept her bus seat at 15, months before Rosa Parks",
+      "a": "Claudette Colvin",
+      "near": [
+       "Judith Heumann",
+       "Bessie Coleman"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "A cook who went to court: born here means citizen",
+      "a": "Wong Kim Ark",
+      "near": [
+       "Ibn Battuta",
+       "Harriet Tubman"
+      ],
+      "w": "m12"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "a-whole-person",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "whole",
+    "items": [
+     {
+      "id": "jefferson",
+      "show": "Thomas Jefferson wrote that all men are created equal. In his life he held about 600 people in slavery.",
+      "a": "Great words, and he did a great wrong",
+      "no": {
+       "He wrote great words, so he was a good man in everything": "perfect-hero",
+       "His words are worth nothing": "all-bad"
+      }
+     },
+     {
+      "id": "then",
+      "show": "Tim says: “Back then nobody knew that slavery was wrong.”",
+      "a": "The enslaved people knew it well",
+      "no": {
+       "Right, nobody could know that in those days": "perfect-hero",
+       "Right, for it was the law": "perfect-hero"
+      }
+     },
+     {
+      "id": "franklin",
+      "show": "Benjamin Franklin owned enslaved people for years. As an old man he led a group that wanted to end slavery.",
+      "a": "People can change, and the wrong stays",
+      "no": {
+       "He was always against it": "perfect-hero",
+       "It does not count, for he had owned people": "all-bad"
+      }
+     },
+     {
+      "id": "johnson",
+      "show": "John Glenn flew around the Earth in 1962. Before that Katherine Johnson checked the numbers for his flight.",
+      "a": "Those who helped",
+      "no": {
+       "Nothing, for he was the one who flew": "alone",
+       "The names of other famous pilots": "only-the-famous"
+      }
+     },
+     {
+      "id": "peanut",
+      "show": "Many people say that George Washington Carver invented peanut butter. It was made before him.",
+      "a": "Drop it, and tell what he did do",
+      "no": {
+       "Keep it, for everybody tells it like that": "story-is-proof",
+       "Say that he did nothing at all": "all-bad"
+      }
+     },
+     {
+      "id": "trips",
+      "show": "An old book says that Harriet Tubman freed 300 people. Researchers who counted again found about 70.",
+      "a": "No, and the true number is better",
+      "no": {
+       "Yes, for 70 is much less than 300": "perfect-hero",
+       "No, so we can go on saying 300 as before": "story-is-proof"
+      }
+     },
+     {
+      "id": "colvin",
+      "show": "Claudette Colvin kept her bus seat nine months before Rosa Parks. Many books name only Rosa Parks.",
+      "a": "More people took part than we hear of",
+      "no": {
+       "Rosa Parks was not brave at all": "all-bad",
+       "The books name everybody who matters in history": "only-the-famous"
+      }
+     },
+     {
+      "id": "wilson",
+      "show": "Woodrow Wilson won the Nobel Peace Prize for his part in founding the League of Nations. His government also made Black and white office workers work apart.",
+      "a": "With both facts",
+      "no": {
+       "Only with the first one, for he won a prize": "perfect-hero",
+       "Not at all": "all-bad"
+      }
+     },
+     {
+      "id": "seacole",
+      "show": "Mary Seacole from Jamaica wanted to nurse soldiers in a war. She was turned away. She went with her own money, and later she wrote a book about it.",
+      "a": "She told her own story",
+      "no": {
+       "She never made a mistake": "perfect-hero",
+       "She was famous before she went there": "only-the-famous"
+      }
+     },
+     {
+      "id": "kid",
+      "show": "Ana says: “I did nothing famous. I am not part of history.”",
+      "a": "History is full of people like Ana",
+      "no": {
+       "Right, for only famous people are part of it": "only-the-famous",
+       "She has to become famous first": "only-the-famous"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-sentence-with-and",
+   "can": "told-whole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "George Washington",
+      "did": "led the army that won independence, and went home after eight years as president",
+      "but": "he held people in slavery until he died; his will said that some of them should go free"
+     },
+     {
+      "who": "Thomas Jefferson",
+      "did": "wrote most of the Declaration of Independence",
+      "but": "he held about 600 people in slavery over his life"
+     },
+     {
+      "who": "Benjamin Franklin",
+      "did": "helped to found a library, a fire company and the country",
+      "but": "he owned enslaved people for many years; as an old man he worked against slavery"
+     },
+     {
+      "who": "Woodrow Wilson",
+      "did": "helped to found the League of Nations, so that countries would talk before they fight",
+      "but": "his government made Black and white office workers work apart; Black leaders told him to his face that it was wrong"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "read out: {who}: {did} | {but}",
+   "ask": "child says one sentence that has both in it, joined by \"and\" | ask: who would be sad if we left out the first half? who, if we left out the second? | now a stamp has room for eight words: which eight? | ask: should such a person get a statue? you two may differ; each gives one reason",
+   "watch": [
+    {
+     "see": "keeps both halves",
+     "means": "can admire and judge at once",
+     "next": "ask: do we know what this person thought about it later?"
+    },
+    {
+     "see": "says: that was normal then",
+     "means": "has heard it said",
+     "next": "ask: normal for whom? what would the person say who was hurt by it?"
+    },
+    {
+     "see": "wants to throw the person out",
+     "means": "feels how unfair it was",
+     "next": "say: that makes sense; and what would we lose if nobody knew the other thing?"
+    }
+   ],
+   "safety": "about real people of the past; this is hard and true: say it plainly, without cruel details"
+  },
+  {
+   "id": "tell-it-as-a-story",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "twist": "begin with the hard spot"
+     },
+     {
+      "twist": "tell it as the helper would have told it"
+     },
+     {
+      "twist": "leave out the name; the others guess who it is"
+     },
+     {
+      "twist": "pick somebody who was under 20 at the time"
+     }
+    ]
+   },
+   "materials": "one book from the library about the person; paper, a pencil",
+   "setup": "child picks a person from the lesson or from the library | for this time: {twist}",
+   "ask": "child looks for four things: when and where? what was hard? who helped? what is different today because of it? | writes each on a slip | lays the slips in an order that makes a good story, and tells it in two minutes | you ask one question that the story does not answer | look for it together | ask: how does the book know that?",
+   "watch": [
+    {
+     "see": "tells it with a hard spot and a helper",
+     "means": "sees a person, not a statue",
+     "next": "ask: which question would you ask this person?"
+    },
+    {
+     "see": "reads out a list of dates",
+     "means": "that is what the book gives",
+     "next": "ask: what did a day look like for this person?"
+    },
+    {
+     "see": "makes up what is missing",
+     "means": "likes a full story",
+     "next": "say: good guess; put a question mark on that slip"
+    }
+   ],
+   "safety": "told in the child’s own words: no costume, no playing with accent, skin color or dress of another people | you read the book first: some lives have cruel parts"
+  },
+  {
+   "id": "somebody-nobody-wrote-about",
+   "can": "missing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "“Khufu built the Great Pyramid.”",
+      "real": "thousands of workers, about 4,600 years ago; Khufu was the king who wanted a tomb"
+     },
+     {
+      "line": "“Bessie Coleman learned to fly.”",
+      "real": "she had saved money, taken French lessons and had help from people in Chicago"
+     },
+     {
+      "line": "“Neil Armstrong walked on the moon.”",
+      "real": "Buzz Aldrin was with him, Michael Collins flew around the moon, and hundreds of thousands of people had worked on it"
+     },
+     {
+      "line": "“Ibn Battuta wrote a book about his travels.”",
+      "real": "he told it from memory, and a writer named Ibn Juzayy wrote it down"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "read out: {line}",
+   "ask": "ask: who had to be there so that it could happen? find at least four, also people who cooked, carried, taught or paid | child gives one of them a name and writes three sentences as this person would tell it | mark it: made up | ask: which of these people could we find out about for real? where? | for you: {real}",
+   "watch": [
+    {
+     "see": "finds people behind the scene",
+     "means": "knows that no one does it alone",
+     "next": "ask: whose name should be on the sign, too?"
+    },
+    {
+     "see": "finds only helpers who are rich or in charge",
+     "means": "these are named in books",
+     "next": "ask: who carried it? who made the food?"
+    },
+    {
+     "see": "mixes up made up and real",
+     "means": "the story feels real",
+     "next": "write: made up, on the page"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "explorers who \"discovered\" places": "people already lived there",
+  "living persons": "their stories are not finished",
+  "dates to learn": "only in the reasons, not asked"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Harriet_Tubman",
+  "https://en.wikipedia.org/wiki/Sequoyah",
+  "https://en.wikipedia.org/wiki/Mary_Anning",
+  "https://en.wikipedia.org/wiki/Ibn_Battuta",
+  "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+  "https://en.wikipedia.org/wiki/Louis_Braille",
+  "https://en.wikipedia.org/wiki/Marie_Curie",
+  "https://en.wikipedia.org/wiki/Wangari_Maathai",
+  "https://en.wikipedia.org/wiki/Judith_Heumann",
+  "https://en.wikipedia.org/wiki/Bessie_Coleman",
+  "https://en.wikipedia.org/wiki/Claudette_Colvin",
+  "https://en.wikipedia.org/wiki/United_States_v._Wong_Kim_Ark",
+  "https://en.wikipedia.org/wiki/Thomas_Jefferson",
+  "https://en.wikipedia.org/wiki/Benjamin_Franklin",
+  "https://en.wikipedia.org/wiki/Katherine_Johnson",
+  "https://en.wikipedia.org/wiki/George_Washington_Carver",
+  "https://en.wikipedia.org/wiki/Mary_Seacole",
+  "https://www.nps.gov/hatu/planyourvisit/upload/MD_TubmanFactSheet_MythsFacts_2.pdf",
+  "https://en.wikipedia.org/wiki/George_Washington",
+  "from memory, please check: how many people worked on Apollo 11",
+  "https://en.wikipedia.org/wiki/Woodrow_Wilson",
+  "https://www.pbs.org/wgbh/americanexperience/features/wilson-and-race-relations",
+  "https://www.nps.gov/people/judy-heumann.htm",
+  "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+  "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html",
+  "https://www.benjaminfranklinhouse.org/education/benjamin-franklin-and-slavery/",
+  "https://www.womenshistory.org/education-resources/biographies/bessie-coleman"
+ ],
+ "lines": {
+  "did.m1": "she had escaped from slavery herself and went back about 13 times; in the Civil War she was a scout",
+  "did.m2": "finished in 1821; soon many Cherokee people could read; people of the Cherokee Nation use the signs today",
+  "did.m3": "she was about 12 when her family dug out an ichthyosaur; the Geological Society of London took no women then",
+  "did.m4": "from 1325 on he went through Africa and Asia, and then told his story to a writer",
+  "did.m5": "The Tale of Genji; she learned Chinese although girls were not supposed to",
+  "did.m6": "he became blind as a small boy and worked it out as a teenager; it is used all over the world",
+  "did.m7": "in 1903 and 1911; born in Warsaw, worked in Paris",
+  "did.m8": "the Green Belt Movement; in 2004 she was the first African woman to win the Nobel Peace Prize",
+  "did.m9": "in 1977, for more than three weeks, with about 100 others or more; as a child she was kept out of school because she used a wheelchair",
+  "did.m10": "American flying schools turned her down as a Black woman; she got her license in 1921",
+  "did.m11": "in Montgomery, Alabama, in March 1955; she was arrested, and later spoke in the court case that ended the rule",
+  "did.m12": "born in San Francisco to Chinese parents; in 1898 the Supreme Court said that he was a citizen",
+  "did": "who was it?",
+  "did.why": "look for the word that fits only this person",
+  "whole.jefferson": "Which sentence is fair?",
+  "whole.jefferson.why": "both are true; people who fought slavery later used his own words against it",
+  "whole.then": "What is a good answer?",
+  "whole.then.why": "they ran away, fought and wrote about it; other people of that time said it aloud, too",
+  "whole.franklin": "What does it show?",
+  "whole.franklin.why": "one can be glad about the change and still name what he did before",
+  "whole.johnson": "What is missing if a book names only Glenn?",
+  "whole.johnson.why": "he asked for her himself; many other people worked on it as well",
+  "whole.peanut": "What do we do with the story?",
+  "whole.peanut.why": "he taught poor farmers how to keep their soil good, for one thing by growing peanuts",
+  "whole.trips": "Was she less brave?",
+  "whole.trips.why": "going back even once could have cost her life; a real person needs no made-up number",
+  "whole.colvin": "What can we learn from that?",
+  "whole.colvin.why": "both were brave; the leaders then chose whose story to tell",
+  "whole.seacole": "What helped people to remember her?",
+  "whole.seacole.why": "people who write down their story are easier to remember; many others did not get the chance",
+  "whole.kid": "What is true?",
+  "whole.kid.why": "most of what happened was done by people whose names we do not know",
+  "whole.wilson": "How do we tell about him?",
+  "whole.wilson.why": "both are true; Black leaders told him at the time that it was wrong"
+ }
+}

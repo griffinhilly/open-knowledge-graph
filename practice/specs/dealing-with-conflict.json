@@ -1,0 +1,486 @@
+{
+ "topic": "dealing-with-conflict",
+ "understand": {
+  "what": "a conflict = two people want different things, or see one thing in two ways; it happens between people who like each other",
+  "kinds": "three kinds, three tools: a question of fact: look it up; a mix-up: ask what was meant; two different wishes: make a plan",
+  "why": "behind each demand is a reason; two demands may clash while the two reasons fit together",
+  "pause": "nobody listens well while very angry: take a break and say when you will go on",
+  "end": "a quarrel may end with a plan, with a sorry, or with: we see it differently",
+  "not": "somebody with more power hurts, scares or shuts out another: that is not a conflict to talk out; the one who is hurt gets help from a grown-up; the same goes when it is a grown-up who hurts"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a question of fact, a mix-up and two wishes apart"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks a next step that lets both be heard, and sees when it is no quarrel"
+  },
+  "why": {
+   "claim": "produce",
+   "does": "asks for the reason and finds a plan that serves both"
+  },
+  "meant": {
+   "claim": "explain",
+   "does": "finds two meanings in one sentence and asks which one was meant"
+  },
+  "not": {
+   "claim": "explain",
+   "does": "says why hurt is not something the hurt child has to settle"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "one-must-win": {
+   "looks": "picks a way in which one side loses for nothing",
+   "suggests": "may think that a quarrel needs a winner",
+   "next": "ask: what does each of them need it for?"
+  },
+  "goes-on-hot": {
+   "looks": "goes on while somebody is too angry to listen",
+   "suggests": "may want it over quickly",
+   "next": "ask: who can hear anything right now?"
+  },
+  "guesses-the-meaning": {
+   "looks": "decides alone what the other one meant",
+   "suggests": "a guess can feel like knowing",
+   "next": "ask: how could we find out what they meant?"
+  },
+  "settles-harm-alone": {
+   "looks": "asks the hurt child to work it out with the one who hurts",
+   "suggests": "may have heard: there are always two sides",
+   "next": "say: being hurt or scared is not a quarrel; whom could they tell?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-quarrel",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "look": "look it up",
+     "mix": "ask what was meant",
+     "wish": "make a plan for both"
+    },
+    "items": [
+     {
+      "t": "Is a whale a fish? You say yes, I say no.",
+      "g": "look"
+     },
+     {
+      "t": "7 × 8: I have 54, and you have 56.",
+      "g": "look"
+     },
+     {
+      "t": "I think practice starts at four. You think at five.",
+      "g": "look"
+     },
+     {
+      "t": "You want to bet that Peru is in Africa.",
+      "g": "look",
+      "w": "bet"
+     },
+     {
+      "t": "Is the library open today? We do not agree.",
+      "g": "look"
+     },
+     {
+      "t": "I count six legs on a spider. You count eight.",
+      "g": "look"
+     },
+     {
+      "t": "You say the bus is number 12. I say 21.",
+      "g": "look"
+     },
+     {
+      "t": "You meant the back gate. I stood at the front.",
+      "g": "mix"
+     },
+     {
+      "t": "I asked for the bowls. You brought balls.",
+      "g": "mix"
+     },
+     {
+      "t": "You laughed at a joke. I thought it was at me.",
+      "g": "mix"
+     },
+     {
+      "t": "My bag looks like yours, and you took mine home.",
+      "g": "mix",
+      "w": "bag"
+     },
+     {
+      "t": "You wrote: fine. Now I wonder if you are cross.",
+      "g": "mix"
+     },
+     {
+      "t": "I said Sam, and you called the other Sam.",
+      "g": "mix"
+     },
+     {
+      "t": "You want to help and clear away my half-built tower.",
+      "g": "mix",
+      "w": "tower"
+     },
+     {
+      "t": "I like the window open. You are cold.",
+      "g": "wish"
+     },
+     {
+      "t": "One swing, and we both ran to it.",
+      "g": "wish"
+     },
+     {
+      "t": "Your music is fun for you and too loud for me.",
+      "g": "wish"
+     },
+     {
+      "t": "You say soup, I say rice, and we have one pot.",
+      "g": "wish"
+     },
+     {
+      "t": "We would both love to feed the cat.",
+      "g": "wish"
+     },
+     {
+      "t": "You feel like talking. I would rather read.",
+      "g": "wish"
+     },
+     {
+      "t": "I play to win. You play just for fun.",
+      "g": "wish"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-now-in-this-quarrel",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "now",
+    "items": [
+     {
+      "id": "box",
+      "show": "Ida and Ben both want the big box. Ida needs the lid for a roof. Ben needs the bottom for a boat.",
+      "a": "Lid for Ida, bottom for Ben",
+      "no": {
+       "Ida gets it all, for she asked first": "one-must-win",
+       "Nobody gets it": "one-must-win"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "Raj is so angry that he shouts. Kim would like to explain how it was.",
+      "a": "A break, and a time to go on",
+      "no": {
+       "Kim shouts back until he can hear her": "goes-on-hot",
+       "Kim explains it now": "goes-on-hot"
+      }
+     },
+     {
+      "id": "text",
+      "show": "Eva writes: do what you want. Leo does not know whether she is cross.",
+      "a": "Ask her how she meant it",
+      "no": {
+       "Decide that she is cross, and not answer": "guesses-the-meaning",
+       "Write back: I will!": "goes-on-hot"
+      }
+     },
+     {
+      "id": "rule",
+      "show": "Omar learned that you may jump twice in this game. Ana learned: only once.",
+      "a": "Agree on one rule, then play",
+      "no": {
+       "Each plays by the rule from home": "one-must-win",
+       "Take the rule of the one who is louder": "one-must-win"
+      }
+     },
+     {
+      "id": "differ",
+      "show": "Tom thinks that cats are the best pets. Mia thinks that dogs are. They have talked for ten minutes.",
+      "a": "Both go on thinking what they think",
+      "no": {
+       "With one of them giving in at last": "one-must-win",
+       "With the end of the friendship": "one-must-win"
+      }
+     },
+     {
+      "id": "ball",
+      "show": "Every day two older boys take Sam’s ball and laugh. Sam is afraid of them.",
+      "a": "Sam gets help from a grown-up",
+      "no": {
+       "Sam asks the boys for their side of it": "settles-harm-alone",
+       "Sam offers a plan": "settles-harm-alone"
+      }
+     },
+     {
+      "id": "uncle",
+      "show": "When Nora’s uncle is angry, he grabs her arm so that it hurts. He says: we only had a quarrel.",
+      "a": "Tell a grown-up she trusts",
+      "no": {
+       "Find a fair plan with her uncle": "settles-harm-alone",
+       "Be quieter": "settles-harm-alone"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "In the middle of a quarrel with Ana, Finn sees that the date on the ticket is not what he said.",
+      "a": "Say: you were right about that",
+      "no": {
+       "Quickly bring up something that she got wrong": "one-must-win",
+       "Say nothing": "one-must-win"
+      }
+     },
+     {
+      "id": "old",
+      "show": "Zoe and Ivo quarrel about the paint. Then Zoe says: and last year you broke my ruler!",
+      "a": "Stay with the paint for now",
+      "no": {
+       "Count up what she broke last year": "one-must-win",
+       "Talk about all the old things at once": "goes-on-hot"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Kim and Leo have tried three plans for the computer. Each time it ended in tears.",
+      "a": "Ask a grown-up to help find a plan",
+      "no": {
+       "The one who cries less may have the computer": "one-must-win",
+       "Try it again, louder": "goes-on-hot"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-do-you-need-it-for",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "the chair by the window",
+      "a": "I want to see when the bus comes",
+      "b": "I need light to draw",
+      "plan": "the one who draws takes the chair, the other one stands beside it and looks out"
+     },
+     {
+      "thing": "the big blanket",
+      "a": "I am cold",
+      "b": "I need a roof for my den",
+      "plan": "the blanket becomes the roof, and the cold one sits in the den; or a sheet makes the roof"
+     },
+     {
+      "thing": "the last egg box",
+      "a": "I want to sort my buttons in it",
+      "b": "I want its lid to paint on",
+      "plan": "cut off the lid"
+     }
+    ]
+   },
+   "materials": "two slips of paper, a pencil",
+   "setup": "you both want the same thing: {thing} | write on your slip, unseen: {a} | on your child’s slip: {b} | nobody shows the slip",
+   "ask": "first each of you only says: I want it! three times | ask: how far did we get? | now ask each other: what do you need it for? | then find a plan in which both reasons count | one way: {plan} | ask: which question changed it?",
+   "watch": [
+    {
+     "see": "asks for the reason and then finds a plan",
+     "means": "may see that a reason is easier to serve than a demand",
+     "next": "ask: is there a second plan that works as well?"
+    },
+    {
+     "see": "gives the thing away at once",
+     "means": "may want peace, or may be used to giving in",
+     "next": "say: that is kind; and what about your reason? it counts too"
+    },
+    {
+     "see": "says: then we cut it in two",
+     "means": "one kind of fair, and sometimes right",
+     "next": "ask: would half of it help either of us?"
+    },
+    {
+     "see": "finds no plan",
+     "means": "happens in real life too",
+     "next": "ask: could one of us have it now and the other one later? or do we see it differently today?"
+    }
+   ],
+   "safety": "only made-up quarrels about things; no quarrel that is still sore"
+  },
+  {
+   "id": "one-sentence-two-meanings",
+   "can": "meant",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "line": "Do what you want.",
+      "ways": "friendly: you may choose; cross: I do not care about you"
+     },
+     {
+      "line": "Nice hat.",
+      "ways": "I like it; I am making fun of it"
+     },
+     {
+      "line": "I will do it myself.",
+      "ways": "I would like to try; you are doing it badly"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say this sentence twice, once meant in each way: {line} | the two ways: {ways}",
+   "ask": "ask: what is different: the words, the voice or the face? | which one could start a quarrel? | now imagine it as a message on a screen: what is missing? | child finds a question that clears it up | one way: how do you mean that? | swap: child says it, you ask",
+   "watch": [
+    {
+     "see": "hears both meanings",
+     "means": "may see how a mix-up starts",
+     "next": "ask: do you know another sentence like that?"
+    },
+    {
+     "see": "hears only the mean one",
+     "means": "may have heard it that way before",
+     "next": "say it again in the other way, slowly; ask: could it also be this?"
+    },
+    {
+     "see": "asks: why did you say that?!",
+     "means": "a question, but it sounds like blame",
+     "next": "try: how do you mean that? listen to which one you would rather answer"
+    },
+    {
+     "see": "says that somebody means it badly every time",
+     "means": "may be telling you something",
+     "next": "stop the game, listen; if somebody keeps hurting your child, it is not a mix-up: talk to the school"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "shake-hands-and-make-up",
+   "can": "not",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "story": "Three children trip Leo every day on the stairs.",
+      "says": "There are always two sides. Shake hands and make up.",
+      "way": "it is three against one, every day; I do not want to meet them; I want it to stop"
+     },
+     {
+      "who": "Ana",
+      "story": "The older girl next door makes Ana hand over her snack and says: or else.",
+      "says": "Find a plan together, you two.",
+      "way": "she scares me; I need you to stop it"
+     },
+     {
+      "who": "Omar",
+      "story": "A grown-up in the family slaps Omar when they disagree.",
+      "says": "You two always quarrel.",
+      "way": "that is not a quarrel, I am being hit; please help me"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk, this is no quiz | tell the story: {story} | somebody says to {who}: {says}",
+   "ask": "ask: do both have the same power here? | say: this is not a quarrel; {who} does not have to talk it out, find a plan, shake hands or forgive | ask: what could {who} say, and to whom? | one way: {way} | say: if the first grown-up does not help, tell the next one, until somebody does | ask: what would you like the grown-up to do?",
+   "watch": [
+    {
+     "see": "says that it is not {who}’s job",
+     "means": "may see the difference between a quarrel and being hurt",
+     "next": "ask: name two people {who} could tell, in two different places"
+    },
+    {
+     "see": "says: maybe {who} did something first",
+     "means": "is a common thought",
+     "next": "say: whatever came before, nobody may hurt or scare somebody; {who} did nothing that makes it all right"
+    },
+    {
+     "see": "wants {who} to hit back",
+     "means": "wants it to be fair",
+     "next": "say: I see why; that can get somebody badly hurt; get away and tell"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up children; your child need not tell anything real | nobody is ever made to meet the person who hurts them"
+  }
+ ],
+ "left_out": {
+  "the first words after a quarrel": "keeping-friends has the card",
+  "saying sorry": "healthy-friendships and apologizing-and-forgiveness",
+  "one plan for two at home": "family-feelings-and-dynamics has the game",
+  "a quarrel that the child has right now": "never used for practice"
+ },
+ "sources": [
+  "https://www.vic.gov.au/mediation-in-schools",
+  "https://www.cdc.gov/youth-violence/about/about-bullying.html (opened by an earlier batch, for bullying-awareness)"
+ ],
+ "lines": {
+  "kind": "two people quarrel. which tool fits best?",
+  "kind.look": "only one answer can be right, and a book, a timetable or a count can show which",
+  "kind.mix": "one person meant something else than the other one understood; asking clears it up",
+  "kind.wish": "nobody is wrong here; they like or need different things",
+  "kind.bet": "a map settles it, however much somebody wants to bet",
+  "kind.bag": "nobody wanted to take anything: ask, and swap the bags back",
+  "kind.tower": "the helper thought that the tower was finished; one question would have shown it",
+  "now.box": "What could they do?",
+  "now.box.why": "they want one box for two reasons, and the reasons fit together",
+  "now.hot": "What helps now?",
+  "now.hot.why": "he cannot listen yet; a time to go on shows that nobody is running away",
+  "now.text": "What can Leo do?",
+  "now.text.why": "four words on a screen can mean several things; only Eva knows which",
+  "now.rule": "What could they do?",
+  "now.rule.why": "games are played in different ways; what counts is one rule for both",
+  "now.differ": "How may it end?",
+  "now.differ.why": "this is about taste; friends may see it differently",
+  "now.ball": "What should happen?",
+  "now.ball.why": "two older boys against one, day after day: that is not a quarrel, and it is not Sam’s job to solve it",
+  "now.uncle": "What can Nora do?",
+  "now.uncle.why": "a grown-up may not hurt a child; it is not Nora’s fault; if the first one does not help, she tells the next one",
+  "now.wrong": "What can Finn do?",
+  "now.wrong.why": "saying so ends the quarrel, and people trust him more the next time",
+  "now.old": "What helps?",
+  "now.old.why": "one quarrel at a time can be solved",
+  "now.three": "What now?",
+  "now.three.why": "asking for help is part of solving it"
+ }
+}

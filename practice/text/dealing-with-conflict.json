@@ -1,0 +1,161 @@
+{
+ "title": "Dealing with a quarrel",
+ "intro": "Your child is learning that people who like each other can want different things, that different kinds of quarrel need different tools, and that being hurt or scared by someone with more power is not a quarrel to talk out.",
+ "errors": {
+  "wrong-group": {
+   "means": "The three groups may not be clear to your child yet, or it may be a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "one-must-win": {
+   "means": "Your child may think that a quarrel needs a winner.",
+   "next": "Ask, \"What does each of them need it for?\""
+  },
+  "goes-on-hot": {
+   "means": "Your child may want it over quickly, while somebody is still too angry to listen.",
+   "next": "Ask, \"Who can hear anything right now?\""
+  },
+  "guesses-the-meaning": {
+   "means": "Your child may be deciding alone what the other one meant. A guess can feel like knowing.",
+   "next": "Ask, \"How could we find out what they meant?\""
+  },
+  "settles-harm-alone": {
+   "means": "Your child may have heard that there are always two sides.",
+   "next": "Say, \"Being hurt or scared is not a quarrel. Whom could they tell?\""
+  }
+ },
+ "tasks": {
+  "what-kind-of-quarrel": {
+   "title": "What kind of quarrel?",
+   "about": "This checks whether your child can tell a question of fact, a mix-up and two different wishes apart."
+  },
+  "what-now-in-this-quarrel": {
+   "title": "What now?",
+   "about": "This checks whether your child can choose a next step, and see when a grown-up is needed."
+  },
+  "what-do-you-need-it-for": {
+   "title": "What do you need it for?",
+   "materials": "Two slips of paper and a pencil.",
+   "setup": "Use made-up quarrels about things, none that is still sore. You both want {thing}. Write \"{a}\" on your slip and \"{b}\" on your child's slip. Nobody shows their slip.",
+   "say": "First each of you only says \"I want it\" three times. Ask, \"How far did we get?\" Then say, \"Let's ask each other: what do you need it for?\" Find a plan in which both reasons count. One way is this: {plan}. Ask, \"Which question changed it?\"",
+   "watch": [
+    {
+     "see": "Asks for the reason and then finds a plan.",
+     "means": "Your child may see that a reason is easier to serve than a demand.",
+     "next": "Ask, \"Is there a second plan that works as well?\""
+    },
+    {
+     "see": "Gives the thing away at once.",
+     "means": "Your child may want peace, or may be used to giving in.",
+     "next": "Say, \"That is kind. And what about your reason? It counts too.\""
+    },
+    {
+     "see": "Says to cut it in two.",
+     "means": "That is one kind of fair, and sometimes right.",
+     "next": "Ask, \"Would half of it help either of us?\""
+    },
+    {
+     "see": "Finds no plan.",
+     "means": "That happens in real life too.",
+     "next": "Ask, \"Could one of us have it now and the other one later? Or do we see it differently today?\""
+    }
+   ],
+   "safety": "Use only made-up quarrels about things, and no quarrel that is still sore."
+  },
+  "one-sentence-two-meanings": {
+   "title": "One sentence, two meanings",
+   "materials": "Nothing is needed.",
+   "setup": "Say this sentence twice, once meant in each way: \"{line}\" The two ways are {ways}.",
+   "say": "Ask, \"What is different: the words, the voice or the face? Which one could start a quarrel?\" Then ask, \"Now imagine it as a message on a screen. What is missing?\" Your child finds a question that clears it up, such as \"How do you mean that?\" Swap: your child says the sentence, and you ask.",
+   "watch": [
+    {
+     "see": "Hears both meanings.",
+     "means": "Your child may see how a mix-up starts.",
+     "next": "Ask, \"Do you know another sentence like that?\""
+    },
+    {
+     "see": "Hears only the mean one.",
+     "means": "Your child may have heard it that way before.",
+     "next": "Say it again in the other way, slowly, and ask, \"Could it also be this?\""
+    },
+    {
+     "see": "Asks, \"Why did you say that?\"",
+     "means": "It is a question, but it sounds like blame.",
+     "next": "Try \"How do you mean that?\" and listen for which one you would rather answer."
+    },
+    {
+     "see": "Says each time that somebody means it badly.",
+     "means": "Your child may be telling you something.",
+     "next": "Stop the game and listen. If somebody keeps hurting your child, it is not a mix-up: talk to the school."
+    }
+   ],
+   "values": {
+    "friendly: you may choose; cross: I do not care about you": "friendly, for \"you may choose\", and cross, for \"I do not care about you\"",
+    "I like it; I am making fun of it": "\"I like it\" and \"I am making fun of it\"",
+    "I would like to try; you are doing it badly": "\"I would like to try\" and \"you are doing it badly\""
+   }
+  },
+  "shake-hands-and-make-up": {
+   "title": "Is this a quarrel?",
+   "materials": "Nothing is needed.",
+   "setup": "Talk. This is no quiz. These are made-up children, and your child need not tell anything real. Tell the story: \"{story}\" Then somebody says to {who}, \"{says}\"",
+   "say": "Ask, \"Do both have the same power here?\" Say, \"This is not a quarrel. {who} does not have to talk it out, find a plan, shake hands or forgive.\" Ask, \"What could {who} say, and to whom?\" One way: \"{way}\" Say, \"If the first grown-up does not help, tell the next one, until somebody does.\" Ask, \"What would you like the grown-up to do?\"",
+   "watch": [
+    {
+     "see": "Says that it is not the hurt child's job.",
+     "means": "Your child may see the difference between a quarrel and being hurt.",
+     "next": "Ask, \"Name two people {who} could tell, in two different places.\""
+    },
+    {
+     "see": "Says maybe {who} did something first.",
+     "means": "That is a common thought.",
+     "next": "Say, \"Whatever came before, nobody may hurt or scare somebody. {who} did nothing that makes it all right.\""
+    },
+    {
+     "see": "Wants {who} to hit back.",
+     "means": "Your child wants it to be fair.",
+     "next": "Say, \"I see why. That can get somebody badly hurt. Get away and tell.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "These are made-up children. Your child need not tell anything real. Nobody is ever made to meet the person who hurts them.",
+   "values": {
+    "it is three against one, every day; I do not want to meet them; I want it to stop": "It is three against one, every day. I do not want to meet them. I want it to stop.",
+    "she scares me; I need you to stop it": "She scares me. I need you to stop it.",
+    "that is not a quarrel, I am being hit; please help me": "That is not a quarrel. I am being hit. Please help me."
+   }
+  }
+ },
+ "lines": {
+  "kind": "Two people quarrel. Which tool fits best? Tap one. Then tap the check mark.",
+  "kind.look": "Only one answer can be right, and a book, a timetable or a count can show which.",
+  "kind.mix": "One person meant something else than the other one understood. Asking clears it up.",
+  "kind.wish": "Nobody is wrong here. They like or need different things.",
+  "kind.bet": "A map settles it, however much somebody wants to bet.",
+  "kind.bag": "Nobody wanted to take anything. Ask, and swap the bags back.",
+  "kind.tower": "The helper thought that the tower was finished. One question would have shown it.",
+  "now.box": "What could they do? Tap one. Then tap the check mark.",
+  "now.box.why": "They want one box for two reasons, and the reasons fit together.",
+  "now.hot": "What helps now? Tap one. Then tap the check mark.",
+  "now.hot.why": "Raj cannot listen yet. A time to go on shows that nobody is running away.",
+  "now.text": "What can Leo do? Tap one. Then tap the check mark.",
+  "now.text.why": "Four words on a screen can mean several things. Only Eva knows which.",
+  "now.rule": "What could they do? Tap one. Then tap the check mark.",
+  "now.rule.why": "Games are played in different ways. What counts is one rule for both.",
+  "now.differ": "How may it end? Tap one. Then tap the check mark.",
+  "now.differ.why": "This is about taste. Friends may see it differently.",
+  "now.ball": "What should happen? Tap one. Then tap the check mark.",
+  "now.ball.why": "Two older boys against one, day after day, is not a quarrel. It is not Sam’s job to solve it.",
+  "now.uncle": "What can Nora do? Tap one. Then tap the check mark.",
+  "now.uncle.why": "A grown-up may not hurt a child. It is not Nora’s fault. If the first one does not help, she tells the next one.",
+  "now.wrong": "What can Finn do? Tap one. Then tap the check mark.",
+  "now.wrong.why": "Saying so ends the quarrel, and people trust him more the next time.",
+  "now.old": "What helps? Tap one. Then tap the check mark.",
+  "now.old.why": "One quarrel at a time can be solved.",
+  "now.three": "What now? Tap one. Then tap the check mark.",
+  "now.three.why": "Asking for help is part of solving it."
+ }
+}

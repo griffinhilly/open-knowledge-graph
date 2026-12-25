@@ -23,55 +23,78 @@ status: draft
 # Historical Figures for Kids
 
 ## Core Idea
-Throughout history, certain people have done things that changed the world — inventing new tools, standing up for what is right, discovering new places, or leading their communities through difficult times. Learning about historical figures helps us understand how individual people shaped the world we live in. These people were real — they were once children too, with dreams, challenges, and choices to make.
+A historical figure is a real person from the past who is remembered for something he or she did. Some were rulers, and others were cooks, farmers, scientists, writers or children. They come from every part of the world. Nobody was perfect, and one can admire a deed and name a wrong. Hardly anybody did it alone.
 
 ## How It's Best Learned
-Read age-appropriate biographies and picture books about historical figures from diverse backgrounds. Have children pick a figure to research and present to the class as a short "living biography" (dressing up and speaking as that person). Create a class timeline showing when different historical figures lived. Discuss: what qualities made these people important?
+1. Choose one person and get a book from the library with a grown-up. Ask the grown-up to read it first, because some lives have cruel parts. Choose people from different places, and somebody who was not in charge.
+2. Look for four things. When and where? What was hard? Who helped? What is different because of it?
+3. Write each on a slip, and tell it in two minutes in your own words. You need no costume. Do not play with the accent, skin color or dress of another people.
+4. Look for the other side. Did this person do something wrong? Say both in one sentence with "and".
+5. Ask, "How does the book know that?" Pretty stories are not always true.
+6. Put your people on a line in the order in which they lived.
+
+If you are stuck, ask, "Who had to help so that this could happen?"
 
 ## Common Misconceptions
-- Children may think historical figures were perfect people who never made mistakes (they were real people with strengths and weaknesses).
-- Some children believe only kings and presidents made history (ordinary people, including women, children, and people from all backgrounds, have changed the world).
-- Children may think historical figures lived in the same time period (they lived across many different centuries and places).
+- Your child thinks famous people were perfect. Say that Thomas Jefferson wrote that all men are created equal, and he held about 600 people in slavery in his life. Both are true. Say it plainly, without cruel details.
+- Your child thinks nobody knew then that it was wrong. Tell them that the enslaved people knew it, and others said it, too.
+- Your child thinks one person did it alone. Ask, "Who helped?"
+- Your child thinks only rulers count. Tell them that Wong Kim Ark was a cook, and his court case still matters.
+- Your child thinks every well-known story is true. George Washington Carver did not invent peanut butter. He taught farmers to keep their soil good.
+- Your child thinks they all lived at the same time. Murasaki Shikibu lived about 900 years before Bessie Coleman.
 
 ## Questions
 
 ```yaml
-- question: "Why do we learn about historical figures?"
+- question: "Thomas Jefferson wrote: all men are created equal. He also held about 600 people in slavery. What is a fair way to tell it?"
   type: multiple-choice
-  options: ["Only because we have to for a test", "To understand how real people's actions and ideas shaped the world we live in", "Because they were all perfect role models", "Only to memorize their birthdays"]
-  answer: 1
-  explanation: "We learn about historical figures because their actions, ideas, and decisions helped shape the world. By understanding what they did and why, we can learn about history and be inspired by their examples."
+  options: ["Tell only the good, as he was president", "Tell neither part, so nobody is upset", "Tell the good words and the wrong deed", "Say that nobody knew better back then"]
+  answer: 2
+  explanation: "Both are true. Enslaved people and others of that time did say that slavery was wrong." 
 
 - question: "Only kings and presidents are considered important historical figures."
   type: true-false
   answer: false
   explanation: "Historical figures include people from all walks of life — scientists, inventors, artists, teachers, activists, explorers, and ordinary people who did extraordinary things. You do not have to be a king or president to change the world."
 
-- question: "What is one quality that many important historical figures share?"
+- question: "A book says: he did it all alone. Why should you ask more?"
   type: short-answer
-  answer: "Many important historical figures showed courage — they were brave enough to try new things, stand up for what was right, or keep going even when things were hard."
-  explanation: "A good answer names a quality like courage, determination, curiosity, kindness, or creativity. The key idea is that historical figures succeeded not because they were superhuman, but because they had qualities that helped them make a difference."
+  answer: "Almost nobody does something big alone. Somebody taught, paid, cooked, carried or helped."
+  explanation: "When John Glenn flew around the Earth in 1962, Katherine Johnson had checked the numbers for his flight. Many others had worked on it." 
 
 - question: "Historical figures were once children, just like you."
   type: true-false
   answer: true
-  explanation: "Every historical figure started life as a child. They went to school (or wished they could), played with friends, had families, and slowly grew into the people who would change history. Learning about their childhoods can be especially interesting."
+  explanation: "Every historical figure was once small. Some went to school, some had to work, and some were not free. Learning about their childhoods can be especially interesting."
 
-- question: "Which of these best describes a historical figure?"
+- question: "Which of these is a historical figure?"
   type: multiple-choice
-  options: ["A character in a fairy tale", "A real person from the past whose actions had an important impact on the world", "A fictional superhero", "A person who is alive today"]
-  answer: 1
-  explanation: "A historical figure is a real person from the past — not fictional — whose actions, ideas, or achievements had an important effect on the world. They are studied because their lives help us understand history."
+  options: ["Mary Anning, who dug up fossils", "A dragon slayer in a fairy tale", "A superhero from a comic book", "A talking animal in an old story"]
+  answer: 0
+  explanation: "Mary Anning was a real person. She lived in England from 1799 to 1847. The others are made up." 
 ```
 
 ## Explainer
 
-History is full of people who did amazing things. Some **invented** tools and machines that changed how we live. Some **stood up** for fairness and equal rights when others would not. Some **explored** unknown places and made incredible discoveries. Some **led** their communities through wars, crises, and change. These people are called **historical figures**, and learning about them is one of the most exciting parts of studying history.
+A **historical figure** is a real person from the past whom we still remember for something he or she did. Made-up heroes do not count. Here are twelve real people.
 
-What makes someone a historical figure? It is not about being perfect. Historical figures were real people with real strengths and real weaknesses. What makes them worth studying is that their **actions had a lasting impact** on the world. Benjamin Franklin's experiments with electricity helped lead to a technology we use every day. Harriet Tubman's bravery helped dozens of enslaved people escape to freedom. Marie Curie's scientific discoveries advanced our understanding of the world.
+- **Harriet Tubman** led about 70 people out of slavery on about 13 trips.
+- **Sequoyah** made signs for writing Cherokee, finished in 1821. People of the Cherokee Nation use them today.
+- **Mary Anning** dug sea reptiles out of the cliffs in England as a girl.
+- **Ibn Battuta** left Morocco at 21, in 1325, and traveled for almost 30 years.
+- **Murasaki Shikibu** wrote a very long novel in Japan about 1,000 years ago.
+- **Louis Braille**, who was blind, made an alphabet of raised dots.
+- **Marie Curie** studied glowing metals and won two Nobel Prizes.
+- **Wangari Maathai** got women in Kenya to plant millions of trees.
+- **Judith Heumann** used a wheelchair. In 1977 she sat in a government office for more than three weeks with others, for the rights of disabled people.
+- **Bessie Coleman** learned to fly in France, because flying schools in the US turned her away as a Black woman.
+- **Claudette Colvin**, 15 years old, kept her bus seat nine months before Rosa Parks.
+- **Wong Kim Ark** was a cook born in San Francisco. He went to court, and in 1898 the Supreme Court said that he was a citizen.
 
-One important thing to remember is that historical figures came from **all kinds of backgrounds**. They were men and women, from different countries and cultures, rich and poor, famous and unknown. Some were leaders of nations, but many were ordinary people who did extraordinary things. A teacher who started a school for girls, a farmer who invented a better plow, a child who spoke out against injustice — all of these people made history.
+Nobody was perfect. Thomas Jefferson wrote that all men are created equal, and he held about 600 people in slavery. When you tell about him, say both.
 
-Historical figures also lived at very **different times in history**. Some lived thousands of years ago, some lived hundreds of years ago, and some lived within your grandparents' lifetime. Placing them on a timeline helps us see who came first and how their achievements connect to each other.
+Nobody did it alone, either. When you hear about one hero, ask, "Who helped?" Ask also, "Who was left out of the story?"
 
-When you learn about a historical figure, try to imagine what it was like to be that person. What challenges did they face? What choices did they have to make? What would you have done in their place? Thinking about these questions helps history come alive and shows us that **one person really can make a difference**.
+Stories about famous people can get prettier with time, so ask, "How do we know that?" The true number is better than a prettier one.
+
+Which of these people would you like to find out more about?

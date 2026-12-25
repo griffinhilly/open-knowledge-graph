@@ -1,0 +1,154 @@
+{
+ "title": "History all around us",
+ "intro": "Your child is learning that history is in everyday things: words, food, signs, keyboards, games and habits, as well as old houses and museums. Odd things often have a reason that is over, while the thing has stayed.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of the story and mix up two peoples or things that are alike in some way.",
+   "next": "Put the two side by side and ask, \"Which word in the clue fits only one of them?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this one yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  },
+  "always-been-so": {
+   "means": "Your child may think a thing was always as it is now, having known it that way all along.",
+   "next": "Ask, \"When did somebody do it for the first time?\""
+  },
+  "only-museums": {
+   "means": "Your child may think everyday things have no history. History can sound like something about kings.",
+   "next": "Ask, \"Who made this, and how was it before?\""
+  },
+  "story-is-proof": {
+   "means": "Your child may take a good story for a fact, since it explains things so nicely.",
+   "next": "Ask, \"Who says so? Where could we check?\""
+  },
+  "old-means-better": {
+   "means": "Your child may think the first way is the only right one, while wanting to know what is real.",
+   "next": "Ask, \"Who does it differently, and do they like it?\""
+  }
+ },
+ "tasks": {
+  "who-gave-us-this-word": {
+   "title": "Who gave us this word?",
+   "about": "This checks whether your child can match an English word with the people whose language it came from."
+  },
+  "why-is-it-like-that": {
+   "title": "Why is it like that?",
+   "about": "This checks whether your child can explain why everyday things are the way they are, and weigh a story about them."
+  },
+  "a-well-traveled-shelf": {
+   "title": "A well-traveled shelf",
+   "materials": "Three things from a kitchen shelf or a drawer, and the internet or a library book to use together.",
+   "setup": "Your child picks three things. Here is one you can try first, also if it is not on your shelf, {start}. The part after the colon is for you, so let your child guess before you tell it.",
+   "say": "For each thing ask, \"Where was it made? What is it made of? Where was that first grown or thought of?\" Your child guesses first, then you look in two places. Your child draws a line for each: who had it first, who carried it, how it came to you. Ask, \"Did anybody have to work for it without pay? Which one has the longest trip? What surprised you?\"",
+   "watch": [
+    {
+     "see": "Asks back more than once.",
+     "means": "Your child has got the trick.",
+     "next": "Ask, \"And before that?\""
+    },
+    {
+     "see": "Stops at \"from the store.\"",
+     "means": "That is what one sees.",
+     "next": "Say, \"The store got it from somewhere. What does the label say?\""
+    },
+    {
+     "see": "Finds two sources that differ.",
+     "means": "Your child is doing real work.",
+     "next": "Say, \"So we write maybe. Which one tells how it knows?\""
+    }
+   ],
+   "safety": "Take the things down yourself. No knives, cans with sharp edges, cleaning things or medicine. Use the internet with you beside your child."
+  },
+  "one-ordinary-day": {
+   "title": "One ordinary day",
+   "materials": "Paper, a pencil and an envelope.",
+   "setup": "The day to write about is {day}.",
+   "say": "Ask your child to write or draw what nobody would think of writing down: {look}. Under each thing goes one sentence for somebody who has never seen it, and the date with day, month and year. Ask, \"Which word will they not understand? What does this page not tell? Whose day would look different?\" Put it in the envelope and write on it: open in {when}.",
+   "watch": [
+    {
+     "see": "Explains something ordinary.",
+     "means": "Your child sees their own time from outside.",
+     "next": "Ask, \"What will they find funny?\""
+    },
+    {
+     "see": "Writes only about something special.",
+     "means": "Your child thinks the rest is boring.",
+     "next": "Ask, \"What did you do with your hands today? What did you hear?\""
+    },
+    {
+     "see": "Does not want you to read it.",
+     "means": "It is private.",
+     "next": "Leave it closed."
+    }
+   ],
+   "safety": "No address, no full names, no numbers. Your child decides who reads it."
+  },
+  "is-that-really-so": {
+   "title": "Is that really so?",
+   "materials": "The internet or a library, used together, and paper.",
+   "setup": "Read this out like news: {tale}.",
+   "say": "Ask, \"Do you believe it? How sure are you, from 0 to 10? Who could know? Where may it be written down?\" Look in two places together, such as a museum, a dictionary or an encyclopedia. Then tell your child what is known: {truth}. Ask, \"How sure are you now? Why do people like to tell the first story?\" Your child writes it anew with proved, likely or nobody knows.",
+   "watch": [
+    {
+     "see": "Changes the number.",
+     "means": "Your child lets a source count.",
+     "next": "Ask, \"What would you need to see for a 10?\""
+    },
+    {
+     "see": "Says then all of it is made up.",
+     "means": "Your child is let down by the first story.",
+     "next": "Say, \"No, some things we know well. How can one tell?\""
+    },
+    {
+     "see": "Believes the nicer one.",
+     "means": "It is nicer.",
+     "next": "Say, \"You may like it as a story. Which one do we put in the book?\""
+    }
+   ],
+   "safety": "Use the internet with you beside your child.",
+   "values": {
+    "no: others made it before him; he taught farmers much about peanuts and soil": "No, others made it before him. He taught farmers much about peanuts and soil",
+    "no: the big crack came in the first half of the 1800s; and that it rang on that very day was made up in a story of 1847": "No, the big crack came in the first half of the 1800s. That it rang on that very day was made up in a story of 1847",
+    "nobody knows; there is no proof; the first notes in English are from the 1600s": "Nobody knows, and there is no proof. The first notes in English are from the 1600s",
+    "no: older recipes used mushrooms, oysters or walnuts; the word may come from a fish sauce in China": "No, older recipes used mushrooms, oysters or walnuts. The word may come from a fish sauce in China"
+   }
+  }
+ },
+ "lines": {
+  "word": "Who gave English this word? Tap one. Then tap the check mark.",
+  "word.why": "The clue names a place or a piece of the old language.",
+  "word.m1": "Inuit and their neighbors in the Arctic have built kayaks for thousands of years. Inuit live there today.",
+  "word.m2": "The Spanish took over the word. People in the Caribbean who are Taíno keep the name alive today.",
+  "word.m3": "The Aztecs spoke Nahuatl. More than a million people in Mexico speak it today.",
+  "word.m4": "People from Portugal brought a small guitar in the 1800s. Hawaiians made it their own and named it.",
+  "word.m5": "The word comes from an Aboriginal language of the Sydney region.",
+  "word.m6": "Swahili had taken the word from Arabic. Words travel more than once.",
+  "word.m7": "Many words that begin with al- came from Arabic.",
+  "word.m8": "First it meant a massage. Washing hair came later.",
+  "word.m9": "A teacher named Fröbel thought up the name in 1840.",
+  "word.m10": "The play is from 1920. The robots in it look like people.",
+  "word.m11": "It was put together from two old Greek words. So was the word telescope, for seeing far.",
+  "word.m12": "The word came by way of Spanish. The Inca spoke Quechua, and millions of people in the Andes speak it today.",
+  "odd.stop": "What does it show? Tap one. Then tap the check mark.",
+  "odd.stop.why": "Red paint faded too quickly then. Since 1954 stop signs have been red.",
+  "odd.keys": "Why is it still so? Tap one. Then tap the check mark.",
+  "odd.keys.why": "The machine is gone and the row stayed. Keyboards in France begin with A Z E R T Y.",
+  "odd.broadway": "What do we learn? Tap one. Then tap the check mark.",
+  "odd.broadway.why": "The path was older than the city. Lenape people were pushed out of their homeland. Their nations live today in Oklahoma, Wisconsin and Ontario.",
+  "odd.thursday": "What does that show? Tap one. Then tap the check mark.",
+  "odd.thursday.why": "Monday is the day of the moon. Names stay when the reason is forgotten.",
+  "odd.curb": "Who has it easier now? Tap one. Then tap the check mark.",
+  "odd.curb.why": "One group pushed for it, and all who roll something use it.",
+  "odd.recipe": "Which one is the real soup? Tap one. Then tap the check mark.",
+  "odd.recipe.why": "People cook with what there is. Each change tells about a time and a place.",
+  "odd.newcustom": "Is it a tradition? Tap one. Then tap the check mark.",
+  "odd.newcustom.why": "Each custom had a first time. This one is lucky, because somebody knows when.",
+  "odd.hopscotch": "What do we say? Tap one. Then tap the check mark.",
+  "odd.hopscotch.why": "A nice story is no proof. The first note about a thing is not its first day.",
+  "odd.boring": "Who may like to read it? Tap one. Then tap the check mark.",
+  "odd.boring.why": "Ordinary days are what we would most like to know about the past. Few people wrote them down.",
+  "odd.potato": "What about Irish potato soup? Tap one. Then tap the check mark.",
+  "odd.potato.why": "Farmers in what is now Peru and Bolivia grew potatoes for thousands of years. Ships brought them to Europe later."
+ }
+}

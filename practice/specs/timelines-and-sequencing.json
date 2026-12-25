@@ -1,0 +1,674 @@
+{
+ "topic": "timelines-and-sequencing",
+ "understand": {
+  "order": "a timeline puts events in order, the earliest at one end, and says when each was",
+  "scale": "the same length must always mean the same time: then one sees long gaps and crowded parts",
+  "bc": "years before year 1 are called BC (or BCE) and count down: 2600 BC is earlier than 30 BC",
+  "long": "some things are a point, some are a stretch: a war, a life, a kingdom; stretches can overlap",
+  "unit": "choose hours, years or hundreds of years to fit what you want to show",
+  "pick": "somebody chooses what goes on it; ask what is missing",
+  "cause": "earlier does not mean: the reason for"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "orders dated events, also BC"
+  },
+  "unit": {
+   "claim": "recognize",
+   "does": "chooses the unit for a timeline"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads distance, overlap and choice from a timeline"
+  },
+  "paper": {
+   "claim": "transfer",
+   "does": "lays events out to scale and is surprised by the gaps"
+  },
+  "life": {
+   "claim": "produce",
+   "does": "draws two lives as bars and finds what overlaps"
+  },
+  "pick": {
+   "claim": "explain",
+   "does": "makes two timelines of one stretch and sees that somebody chooses"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: what comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the three in a mixed order",
+   "suggests": "may not have compared each pair, or may be guessing",
+   "next": "take two at a time and ask: which of these comes first?"
+  },
+  "bc-backward": {
+   "looks": "takes the larger BC number for the later year",
+   "suggests": "with other years that is so",
+   "next": "draw it: going left from year 1 the numbers grow"
+  },
+  "order-without-distance": {
+   "looks": "knows the order and not how far apart",
+   "suggests": "on many timelines all gaps look alike",
+   "next": "ask: how many years is that? lay one step for each hundred"
+  },
+  "before-so-because": {
+   "looks": "takes what came first for the reason",
+   "suggests": "one thing after the other sounds like a story",
+   "next": "ask: how could the first have led to the second?"
+  },
+  "one-at-a-time": {
+   "looks": "thinks one thing had to end before the next began",
+   "suggests": "a line looks like a row of beads",
+   "next": "draw both as bars, one under the other"
+  },
+  "all-of-it-is-there": {
+   "looks": "thinks a timeline shows everything",
+   "suggests": "it looks finished",
+   "next": "ask: who chose these?"
+  },
+  "too-small-unit": {
+   "looks": "picks a unit that is much too small",
+   "suggests": "may not feel how long it is",
+   "next": "ask: how many of them would you need?"
+  },
+  "too-big-unit": {
+   "looks": "picks a unit that is much too big",
+   "suggests": "may not feel how short it is",
+   "next": "ask: would you see two events apart?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "old",
+      "steps": [
+       "2600 BC: the Great Pyramid in Egypt",
+       "196 BC: the Rosetta Stone is carved",
+       "30 BC: Queen Cleopatra dies",
+       "the year 100: a birthday invitation in a Roman fort"
+      ]
+     },
+     {
+      "id": "world",
+      "steps": [
+       "about 1000: a Japanese lady writes a long novel",
+       "1325: Tenochtitlan is founded in Mexico",
+       "about 1440: a printing press in Germany",
+       "1519: Magellan’s ships leave Spain and sail west"
+      ]
+     },
+     {
+      "id": "signs",
+      "steps": [
+       "1821: Sequoyah’s signs for Cherokee",
+       "1825: Louis Braille shows his dots",
+       "1844: a telegraph message from Washington to Baltimore",
+       "1876: Bell’s patent for the telephone"
+      ]
+     },
+     {
+      "id": "travel",
+      "steps": [
+       "1325: Ibn Battuta leaves Morocco",
+       "1903: the Wright brothers fly",
+       "1921: Bessie Coleman gets her license",
+       "1962: John Glenn flies around the Earth",
+       "1969: two men walk on the moon"
+      ]
+     },
+     {
+      "id": "rights",
+      "steps": [
+       "1898: Wong Kim Ark wins in court",
+       "1955: Claudette Colvin keeps her seat",
+       "1977: Judith Heumann and others sit in",
+       "2004: Wangari Maathai gets the Nobel Prize"
+      ]
+     },
+     {
+      "id": "backward",
+      "steps": [
+       "500 BC",
+       "100 BC",
+       "the year 1",
+       "the year 100",
+       "the year 500"
+      ]
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "which-unit-fits",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "h": "hours",
+     "y": "years",
+     "c": "hundreds of years"
+    },
+    "items": [
+     {
+      "t": "One Saturday, from waking up to bedtime",
+      "g": "h",
+      "e": {
+       "y": "too-big-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A bus trip that leaves at nine and gets there at three",
+      "g": "h",
+      "e": {
+       "y": "too-big-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "How bread is made: mix, wait, bake, eat",
+      "g": "h",
+      "e": {
+       "y": "too-big-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A soccer day with three games",
+      "g": "h",
+      "e": {
+       "y": "too-big-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A night at the hospital, for the nurse",
+      "g": "h",
+      "e": {
+       "y": "too-big-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A thunderstorm, from the first cloud to the sun",
+      "g": "h",
+      "e": {
+       "y": "too-big-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "The day of a school play",
+      "g": "h",
+      "e": {
+       "y": "too-big-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "The life of Marie Curie",
+      "g": "y",
+      "e": {
+       "h": "too-small-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A dog, from puppy to old dog",
+      "g": "y",
+      "e": {
+       "h": "too-small-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "Your time at school, from first grade to the last",
+      "g": "y",
+      "e": {
+       "h": "too-small-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A president’s two terms",
+      "g": "y",
+      "e": {
+       "h": "too-small-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "How an apple tree grows until it bears fruit",
+      "g": "y",
+      "e": {
+       "h": "too-small-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A town pool: built, closed, opened again",
+      "g": "y",
+      "e": {
+       "h": "too-small-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "A singer’s ten albums",
+      "g": "y",
+      "e": {
+       "h": "too-small-unit",
+       "c": "too-big-unit"
+      }
+     },
+     {
+      "t": "Egypt, from the pyramids to Cleopatra",
+      "g": "c",
+      "e": {
+       "h": "too-small-unit",
+       "y": "too-small-unit"
+      }
+     },
+     {
+      "t": "How writing went from clay to screens",
+      "g": "c",
+      "e": {
+       "h": "too-small-unit",
+       "y": "too-small-unit"
+      }
+     },
+     {
+      "t": "The Great Wall, from the first walls to the last",
+      "g": "c",
+      "e": {
+       "h": "too-small-unit",
+       "y": "too-small-unit"
+      }
+     },
+     {
+      "t": "All the queens and kings of England",
+      "g": "c",
+      "e": {
+       "h": "too-small-unit",
+       "y": "too-small-unit"
+      }
+     },
+     {
+      "t": "How potatoes came from the Andes to the whole world",
+      "g": "c",
+      "e": {
+       "h": "too-small-unit",
+       "y": "too-small-unit"
+      }
+     },
+     {
+      "t": "The English language, from its beginnings to today",
+      "g": "c",
+      "e": {
+       "h": "too-small-unit",
+       "y": "too-small-unit"
+      }
+     },
+     {
+      "t": "A forest and a river since the last ice age",
+      "g": "c",
+      "e": {
+       "h": "too-small-unit",
+       "y": "too-small-unit"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "read-the-line",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "line",
+    "items": [
+     {
+      "id": "cleo",
+      "show": "The Great Pyramid: about 2600 BC. Queen Cleopatra: 30 BC. First people on the moon: 1969.",
+      "a": "To the moon landing",
+      "no": {
+       "To the pyramid, for both are in Egypt": "order-without-distance",
+       "To both alike, for she is in the middle": "order-without-distance"
+      }
+     },
+     {
+      "id": "same",
+      "show": "In 1325 Tenochtitlan was founded in Mexico. In 1325 Ibn Battuta left Morocco.",
+      "a": "Two places had a big year at once",
+      "no": {
+       "He went there to found it": "before-so-because",
+       "One of the two dates must have been written down wrong": "one-at-a-time"
+      }
+     },
+     {
+      "id": "lives",
+      "show": "Harriet Tubman lived from about 1822 to 1913. Marie Curie lived from 1867 to 1934.",
+      "a": "Yes, for more than 40 years",
+      "no": {
+       "No, for Tubman was born first": "one-at-a-time",
+       "Only in one single year": "order-without-distance"
+      }
+     },
+     {
+      "id": "gap",
+      "show": "Kim draws dots for 1900, 1910 and 2010, each two inches from the next.",
+      "a": "The second gap has to be longer",
+      "no": {
+       "Nothing, for the order of the dots is right": "order-without-distance",
+       "2010 belongs on the left": "starts-at-the-end"
+      }
+     },
+     {
+      "id": "cause",
+      "show": "In 1903 the Wright brothers flew. In 1904 a boy named Tom learned to swim.",
+      "a": "No, it only came first",
+      "no": {
+       "Yes, for it was the year before": "before-so-because",
+       "Yes, for nothing else is on the line": "all-of-it-is-there"
+      }
+     },
+     {
+      "id": "missing",
+      "show": "A timeline of a town: 1820 first farm, 1850 railroad, 1900 town hall. Menominee people had lived there long before.",
+      "a": "It starts too late",
+      "no": {
+       "Nothing, for a timeline shows all that happened": "all-of-it-is-there",
+       "The railroad has to come first": "swaps-two-steps"
+      }
+     },
+     {
+      "id": "crowd",
+      "show": "On one timeline there are nine dots from 1990 to 2020 and only one from 1400 to 1700.",
+      "a": "More was chosen from later years",
+      "no": {
+       "In 300 years only one thing happened": "all-of-it-is-there",
+       "The years were longer then": "order-without-distance"
+      }
+     },
+     {
+      "id": "bc",
+      "show": "Two clay jars. One is from 700 BC, the other from 300 BC.",
+      "a": "The one from 700 BC",
+      "no": {
+       "The one from 300 BC": "bc-backward",
+       "They are about the same age": "order-without-distance"
+      }
+     },
+     {
+      "id": "century",
+      "show": "A sign says: built in the 18th century.",
+      "a": "1750",
+      "no": {
+       "1850": "order-without-distance",
+       "1950": "order-without-distance"
+      }
+     },
+     {
+      "id": "stretch",
+      "show": "Building the big church took from 1220 to 1258.",
+      "a": "As a bar, for it took a while",
+      "no": {
+       "As one dot at 1220, for then it began": "one-at-a-time",
+       "Not at all, for it has two dates": "one-at-a-time"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "walk-through-time",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "walk": "at each sheet one name of a person who may have lived then, made up or real"
+     },
+     {
+      "walk": "at each slip: what did people there not know yet?"
+     },
+     {
+      "walk": "at each slip: what did they have for supper, perhaps?"
+     },
+     {
+      "walk": "stop where you would like to spend one day, and say why"
+     }
+    ]
+   },
+   "materials": "a roll of toilet paper, at least 50 sheets, laid along a hallway or outside; slips of paper, a pencil; books to hold it down",
+   "setup": "one sheet is 100 years | the end with you is today",
+   "ask": "child writes the slips: first flight, 1903 | printing press, about 1440 | Cahokia, a large city on the Mississippi, about 1050 | Claudia’s birthday invitation, about 100 | Cleopatra dies, 30 BC | the Great Pyramid, about 2600 BC | first let child guess where each belongs, then count sheets: today back to the year is how many hundreds? | walk beside it and say: {walk} | ask: where is it crowded, where empty? what could be in the empty part? | ask: how many sheets for a grown-up of 50? (half a sheet)",
+   "watch": [
+    {
+     "see": "is amazed at the distance to the pyramid",
+     "means": "sees that long ago is not one time",
+     "next": "say: the first dinosaurs would need about two million sheets"
+    },
+    {
+     "see": "puts all slips an equal way apart",
+     "means": "thinks of order only",
+     "next": "count sheets for the first two together"
+    },
+    {
+     "see": "gets stuck at 30 BC",
+     "means": "counting past year 1 is new",
+     "next": "count to year 1 first, that is about 20 sheets, and then on"
+    }
+   ],
+   "safety": "nobody runs on it: it slips; keep it off the stairs; take it up at the end"
+  },
+  {
+   "id": "two-lines-one-story",
+   "can": "life",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Rosa, born 1890, sails to New York in 1908, runs a bakery from 1915 to 1950, dies in 1962",
+      "b": "Sam, born 1940, gets his first bicycle in 1950, drives a bus from 1965 to 2000",
+      "scale": "half an inch for ten years",
+      "when": "Rosa closed the bakery"
+     },
+     {
+      "a": "Kofi, born 1930 in Ghana, teaches from 1952 to 1990, dances on independence day in 1957",
+      "b": "Ama, born 1950, learns from Kofi from 1956 to 1962, becomes a doctor in 1976",
+      "scale": "one inch for ten years",
+      "when": "he danced on independence day"
+     },
+     {
+      "a": "Lin, born 1905, a cook on a train from 1925 to 1948, learns to swim in 1950",
+      "b": "Joe, born 1935, rides in that train in 1945, builds boats from 1955 to 1999",
+      "scale": "half an inch for ten years",
+      "when": "Lin learned to swim"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil",
+   "setup": "two made-up people: {a} | {b} | one line for each, one under the other; {scale}",
+   "ask": "child draws both lines to scale, with a dot for a day and a bar for a stretch | ask: when were both alive? how old was the second when {when}? | could they have met? where? | child invents one more event for each and puts it in at the right spot | ask: what is not on these lines, though it mattered to them?",
+   "watch": [
+    {
+     "see": "draws a bar where the lines overlap",
+     "means": "sees time side by side",
+     "next": "ask: what else was going on in the world then?"
+    },
+    {
+     "see": "starts both lines at the same edge",
+     "means": "takes birth for the zero",
+     "next": "say: the same year has to lie under the same year"
+    },
+    {
+     "see": "wants to do its own life",
+     "means": "likes that",
+     "next": "gladly, if the child asks for it; it alone chooses what goes on it"
+    }
+   ],
+   "safety": "made-up lives: nobody has to give a birth date, a move or a loss; some children do not know their beginnings"
+  },
+  {
+   "id": "who-chose-the-dots",
+   "can": "pick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "flying and space",
+      "two": "the rights of people who were shut out"
+     },
+     {
+      "one": "toys and games",
+      "two": "medicine"
+     },
+     {
+      "one": "your state",
+      "two": "another country"
+     },
+     {
+      "one": "music",
+      "two": "animals that nearly died out or came back"
+     }
+    ]
+   },
+   "materials": "two strips of paper, a pencil; a library book or the internet, together",
+   "setup": "the stretch is 1900 to 2000 | strip one is about {one}, strip two about {two}",
+   "ask": "each of you takes one strip and looks for five events with a year; nobody shows it | lay the strips side by side | ask: is one of them wrong? | ask: would you think that they are about the same 100 years? | ask: is there something on one that touches something on the other? how could one find out whether it led to it? | together choose five for one strip: what had to go, and who may mind?",
+   "watch": [
+    {
+     "see": "gives a reason for each choice",
+     "means": "sees that a timeline is made",
+     "next": "ask: what would somebody in Kenya or Peru have put in?"
+    },
+    {
+     "see": "puts on whatever it finds first",
+     "means": "is quick",
+     "next": "ask: which of them changed something for many people?"
+    },
+    {
+     "see": "says: because of the first one the second one happened",
+     "means": "looks for a story",
+     "next": "ask: how? if we cannot say how, we write: before"
+    }
+   ],
+   "safety": "on the internet together"
+  }
+ ],
+ "left_out": {
+  "your birth, your first step, your grandparents": "only if the child asks for it; adopted and foster children may not know these things",
+  "a line across the room at neck height": "taken out: somebody can run into it",
+  "exact dates by heart": "the dates stand in the item"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "https://en.wikipedia.org/wiki/Rosetta_Stone",
+  "https://en.wikipedia.org/wiki/Cleopatra",
+  "https://en.wikipedia.org/wiki/Vindolanda_tablets",
+  "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+  "https://en.wikipedia.org/wiki/Tenochtitlan",
+  "https://en.wikipedia.org/wiki/Printing_press",
+  "https://en.wikipedia.org/wiki/Machu_Picchu",
+  "https://en.wikipedia.org/wiki/Sequoyah",
+  "https://en.wikipedia.org/wiki/Louis_Braille",
+  "https://en.wikipedia.org/wiki/Morse_code",
+  "https://en.wikipedia.org/wiki/Telephone",
+  "https://en.wikipedia.org/wiki/Ibn_Battuta",
+  "https://en.wikipedia.org/wiki/Wright_Flyer",
+  "https://en.wikipedia.org/wiki/Bessie_Coleman",
+  "https://en.wikipedia.org/wiki/Apollo_11",
+  "https://en.wikipedia.org/wiki/Harriet_Tubman",
+  "https://en.wikipedia.org/wiki/Marie_Curie",
+  "https://en.wikipedia.org/wiki/Cahokia",
+  "https://dare.uva.nl/id/2bb13441-2a21-4a37-bfe2-8d81d6ad3dfc",
+  "from memory, please check: no year zero; first dinosaurs over 200 million years ago; Ghana independent in 1957; where Menominee people live today",
+  "https://en.wikipedia.org/wiki/Magellan_expedition",
+  "https://www.salisburycathedral.org.uk/the-cathedral-that-moved/ (the church 1220 to 1258)"
+ ],
+ "lines": {
+  "old": "which one is the earliest?",
+  "old.why": "before year 1 the numbers count down: 2600 BC is earlier than 196 BC",
+  "world": "which one is the earliest?",
+  "world.why": "more than 300 years lie between the first two, and about 80 between the last two",
+  "signs": "which one is the earliest?",
+  "signs.why": "four ways to send words within 55 years",
+  "travel": "which one is the earliest?",
+  "travel.why": "from the first flight to the moon it took 66 years, and before that nearly 600 years passed on this line",
+  "rights": "which one is the earliest?",
+  "rights.why": "more than 100 years lie between the first and the last",
+  "backward": "which one is the earliest?",
+  "backward.why": "BC years count down to year 1, and then the years count up; there is no year zero",
+  "unit": "you draw a timeline of it. which steps do you mark?",
+  "unit.h": "it all happens within one day",
+  "unit.y": "it takes some years, at most a lifetime",
+  "unit.c": "it is much longer than one life",
+  "line.cleo": "To which is Cleopatra closer in time?",
+  "line.cleo.why": "about 2,570 years after the pyramid, and about 2,000 years before the moon landing",
+  "line.same": "What does that tell?",
+  "line.same.why": "things happen at the same time in different places, and people there may know nothing of each other",
+  "line.lives": "Were they alive at the same time?",
+  "line.lives.why": "both were alive from 1867 to 1913; draw two bars, one under the other, and look where they lie side by side",
+  "line.gap": "What is not right?",
+  "line.gap.why": "ten years and a hundred years cannot be the same length; the second gap must be ten times as long",
+  "line.cause": "Did the flight make him swim?",
+  "line.cause.why": "first and then does not mean because; one has to show how one led to the other",
+  "line.missing": "What is wrong with it?",
+  "line.missing.why": "whoever draws the line chooses where it starts; Menominee people live in Wisconsin today",
+  "line.crowd": "What does that mean?",
+  "line.crowd.why": "what is close to us is easier to find; ask what else happened in the empty stretch",
+  "line.bc": "Which one is older?",
+  "line.bc.why": "before year 1 a larger number lies further back; between them are 400 years",
+  "line.century": "Which year fits?",
+  "line.century.why": "the first hundred years are the 1st century; so the 18th goes from 1701 to 1800, and the 1700s belong to it",
+  "line.stretch": "How do you draw that?",
+  "line.stretch.why": "a dot is for something that happened on one day; a bar shows how long it went on"
+ }
+}

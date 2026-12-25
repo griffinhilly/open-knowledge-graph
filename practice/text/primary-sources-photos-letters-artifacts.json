@@ -1,0 +1,176 @@
+{
+ "title": "Primary sources: photos, letters and things",
+ "intro": "Your child is learning that a primary source comes from the time itself, and a secondary source was made later about it. Your child also looks in three steps: what do I see, what do I think, what do I want to know?",
+ "errors": {
+  "wrong-group": {
+   "means": "The two groups may not be clear to your child yet, or it may be a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "old-is-enough": {
+   "means": "Your child may take everything that tells of old times for a primary source. An old story sounds like an old thing.",
+   "next": "Ask, \"Was the one who made it there?\""
+  },
+  "young-does-not-count": {
+   "means": "Your child may think sources must be old or famous, and leave out new or ordinary things.",
+   "next": "Ask, \"What will people in 100 years want to have from today?\""
+  },
+  "says-more-than-it-shows": {
+   "means": "Your child may be filling the gaps with their own ideas, and claim more than the source shows.",
+   "next": "Say, \"Put your finger on it. Where do you see that?\""
+  },
+  "trusts-it-blindly": {
+   "means": "Your child may think a source from the time must be true, since the person was there.",
+   "next": "Ask, \"Why might somebody have written it like that?\""
+  },
+  "throws-it-out": {
+   "means": "Your child may have been let down by the source, and drop it because it is not perfect.",
+   "next": "Ask, \"What can it still tell us?\""
+  }
+ },
+ "tasks": {
+  "from-then-or-made-later": {
+   "title": "From then, or later?",
+   "about": "This checks whether your child can tell a source from the time itself from one made later."
+  },
+  "what-can-it-tell": {
+   "title": "What can it tell?",
+   "about": "This checks whether your child can say what a source shows and what it cannot."
+  },
+  "mystery-thing": {
+   "title": "Mystery thing",
+   "materials": "One thing your child does not know, checked by you, and a sheet with three columns: I see, I think, I want to know.",
+   "setup": "Check the thing first. For example, use {thing}. You know what it is and do not tell.",
+   "say": "Give two minutes for column one: only what one can see, feel or measure, without a guess. Column two holds guesses, each with \"because I see\". Column three holds questions. Answer only yes or no to three of them. Then your child says what it may have been for, and how sure from 0 to 10. Tell, and ask, \"Which clue was the best? Which one led you off the track?\"",
+   "watch": [
+    {
+     "see": "Says \"I think, because I see.\"",
+     "means": "Your child keeps the two apart.",
+     "next": "Ask, \"Which other thing would leave the same mark?\""
+    },
+    {
+     "see": "Calls out a name at once.",
+     "means": "Your child wants to solve it.",
+     "next": "Say, \"Maybe. First tell me five things that you see.\""
+    },
+    {
+     "see": "Says \"I do not know.\"",
+     "means": "Your child may think there is a right answer.",
+     "next": "Ask, \"Where would a hand hold it? What is worn?\""
+    }
+   ],
+   "safety": "Check it first: no blades or points, no broken glass, no old paint (it may hold lead), no battery, medicine or weapon. Small parts are a choking risk for a child under 3 or one who mouths things. Wash hands afterward. No digging around in attics or sheds."
+  },
+  "read-a-photo": {
+   "title": "Read a photo",
+   "materials": "An old photo from a library book or a museum page, found by you, and a sheet of paper.",
+   "setup": "Look at the photo yourself first. Choose a photo with {what}, and cover the words under it.",
+   "say": "Divide it into four parts with paper strips, and your child tells what is in each. Then ask, \"Who held the camera? What did this person want us to see? {ask}\" Your child writes a line to go under it, with only what is sure. Uncover the real line and ask, \"What is new? Is there something in it that one cannot see? What could be just outside the picture?\"",
+   "watch": [
+    {
+     "see": "Asks about the person with the camera.",
+     "means": "Your child knows that a photo has a maker.",
+     "next": "Ask, \"What would the people in it have liked to show?\""
+    },
+    {
+     "see": "Tells a whole story.",
+     "means": "Your child has a lively mind.",
+     "next": "Ask, \"Which part do you see, and which part do you add?\""
+    },
+    {
+     "see": "Sees something sad in it.",
+     "means": "Your child takes it in.",
+     "next": "Stop and talk, and look for what the people did for each other."
+    }
+   ],
+   "safety": "Look at the photo first: no dead or badly hurt people. No family photos are needed.",
+   "values": {
+    "did they stop for it, or did they go on?": "Did they stop for it, or did they go on?",
+    "why this street, on this day?": "Why this street, on this day?",
+    "who told them how to stand?": "Who told them how to stand?",
+    "would somebody else have taken it from the other side?": "Would somebody else have taken it from the other side?"
+   }
+  },
+  "a-letter-with-gaps": {
+   "title": "A letter with gaps",
+   "materials": "Paper and a pencil.",
+   "setup": "This is a made-up letter. Read it out, then lay it down: \"{text}\"",
+   "say": "Ask, \"Who writes, and to whom? How can you tell? When may that be? Which word helps? What does the writer not say, but one can feel?\" Your child writes the answer to the letter, with one question in it. Ask, \"What would we need to find out whether it is true?\"",
+   "watch": [
+    {
+     "see": "Points to a word for each answer.",
+     "means": "Your child reads like a historian.",
+     "next": "Ask, \"Which word could also mean something else?\""
+    },
+    {
+     "see": "Says the writer is sad, and does not know why.",
+     "means": "Your child has a good ear.",
+     "next": "Ask, \"At which sentence did you think so?\""
+    },
+    {
+     "see": "Thinks the letter is real.",
+     "means": "It sounds real.",
+     "next": "Say, \"I read a made-up one. How could one have found that out?\""
+    }
+   ]
+  },
+  "which-source-would-help": {
+   "title": "Which source would help?",
+   "materials": "Eight slips of paper: photo, letter, diary, newspaper, old map, tool or toy, song or story told by heart, list or bill.",
+   "setup": "The question is, \"{q}\"",
+   "say": "Your child picks three slips that may help, and says for each what it could tell and what it could not. Ask, \"Whose voice is not in these three?\" For you: {who}. Ask, \"Which slip could help there? Where would one look: a library, a museum, a Native nation, an old person?\" If you both like, look for one real source together, on the internet side by side.",
+   "watch": [
+    {
+     "see": "Chooses two kinds that complete each other.",
+     "means": "Your child knows that one is not enough.",
+     "next": "Ask, \"What if the two do not agree?\""
+    },
+    {
+     "see": "Always takes the photo.",
+     "means": "One sees something in it at once.",
+     "next": "Ask, \"Does it tell what people thought?\""
+    },
+    {
+     "see": "Says nobody knows.",
+     "means": "Your child may be right for a part of it.",
+     "next": "Ask, \"Which part could one know?\""
+    }
+   ],
+   "safety": "Use the internet together.",
+   "values": {
+    "what did children eat in 1900?": "What did children eat in 1900?",
+    "how did a village move away when a dam was built?": "How did a village move away when a dam was built?",
+    "what did Ojibwe families do in the spring 200 years ago?": "What did Ojibwe families do in the spring 200 years ago?",
+    "what was it like to work in a mill at twelve?": "What was it like to work in a mill at twelve?",
+    "for you: poor families have left few letters; school lists, shop bills and memories help": "poor families have left few letters. School lists, shop bills and memories help",
+    "for you: ask also the people who had to go, not only the company": "ask also the people who had to go, not only the company",
+    "for you: much was told by heart, not written; Ojibwe people tell and do much of it today, such as boiling maple sap into sugar": "much was told by heart, not written. Ojibwe people tell and do much of it today, such as boiling maple sap into sugar",
+    "for you: photos and interviews from about 1910 exist; ask who took them and why": "photos and interviews from about 1910 exist. Ask who took them and why"
+   }
+  }
+ },
+ "lines": {
+  "when": "Is it from the time itself, or made later? Tap one. Then tap the check mark.",
+  "when.then": "Somebody made or used it at that time.",
+  "when.later": "Somebody made it afterward, from what others had left.",
+  "tells.onfim": "What can we tell? Tap one. Then tap the check mark.",
+  "tells.onfim.why": "Onfim was about six or seven and lived in Novgorod. One boy’s homework does not speak for all children.",
+  "tells.claudia": "What does it tell us? Tap one. Then tap the check mark.",
+  "tells.claudia.why": "An ordinary note can tell what no history book of the time did.",
+  "tells.mother": "What could the photo not tell us? Tap one. Then tap the check mark.",
+  "tells.mother.why": "She was Florence Owens Thompson, born in what is now Oklahoma. It took over 40 years until people knew her name.",
+  "tells.smile": "What can we say? Tap one. Then tap the check mark.",
+  "tells.smile.why": "A photo was something special, and people sat still for it. It does not show an ordinary day.",
+  "tells.letter": "How can both be real? Tap one. Then tap the check mark.",
+  "tells.letter.why": "Ask of each source, \"For whom was it?\"",
+  "tells.list": "What does the book not tell? Tap one. Then tap the check mark.",
+  "tells.list.why": "The book shows the view of the man who kept it. One has to look for their voices elsewhere: in interviews, songs and letters.",
+  "tells.two": "What do you do? Tap one. Then tap the check mark.",
+  "tells.two.why": "That they won is sure. How it felt depends on who writes.",
+  "tells.spoon": "What is a careful guess? Tap one. Then tap the check mark.",
+  "tells.spoon.why": "Maybe is a good word. The marks and the size speak for it.",
+  "tells.phone": "Is he right? Tap one. Then tap the check mark.",
+  "tells.phone.why": "For somebody who asks how children talked this year, it is just the thing.",
+  "tells.memory": "What can we use? Tap one. Then tap the check mark.",
+  "tells.memory.why": "People remember some things well and others not. So one lays sources side by side."
+ }
+}

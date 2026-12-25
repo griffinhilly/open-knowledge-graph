@@ -1,0 +1,572 @@
+{
+ "topic": "right-and-wrong",
+ "understand": {
+  "three": "three questions people have used for a long time: what comes of it, for everybody? is there a rule or a promise? what kind of person does this?",
+  "apart": "often all three say the same; sometimes they pull apart, and that is what makes it hard",
+  "better": "hard does not mean that anything goes: some reasons are better than others",
+  "norule": "hurting somebody for fun is wrong also where no rule forbids it; a broken dress rule hurts nobody",
+  "meant": "by accident or on purpose makes a difference; either way one can help to put it right",
+  "gut": "a feeling is a good reason to look closer, not the last word; neither is: all do it, or: nobody saw it",
+  "harm": "if a grown-up hurts a child, that is wrong, whatever the grown-up says; the child tells a grown-up they trust, and goes on telling until one helps"
+ },
+ "can": {
+  "look": {
+   "claim": "recognize",
+   "does": "tells what a reason looks at"
+  },
+  "miss": {
+   "claim": "explain",
+   "does": "sees what somebody has left out"
+  },
+  "lamps": {
+   "claim": "produce",
+   "does": "holds three questions up to one hard case"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "finds where a good rule pinches"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "puts something right after a mistake"
+  }
+ },
+ "errors": {
+  "mixes-result-and-rule": {
+   "looks": "mixes what comes of it with a rule or promise",
+   "suggests": "many rules are there because of what comes of it",
+   "next": "ask: does the sentence tell what will happen, or what was agreed?"
+  },
+  "mixes-person-and-rule": {
+   "looks": "mixes a rule with what kind of person one wants to be",
+   "suggests": "both sound like: one should",
+   "next": "ask: does it speak of a rule, or of what somebody is like?"
+  },
+  "not-seen-is-fine": {
+   "looks": "goes by whether somebody sees it",
+   "suggests": "being caught is what one feels first",
+   "next": "ask: how is it for the other one, seen or not?"
+  },
+  "only-because-of-a-rule": {
+   "looks": "thinks that things are wrong only when a rule says so",
+   "suggests": "rules are what one hears most",
+   "next": "ask: and if nobody had made a rule: would it still hurt?"
+  },
+  "all-do-it-or-says-so": {
+   "looks": "goes by many people, or by the one in charge",
+   "suggests": "they usually know",
+   "next": "ask: can many be wrong? can a grown-up be wrong?"
+  },
+  "anything-goes": {
+   "looks": "thinks that a hard question has no better or worse answers",
+   "suggests": "people disagree, so it seems all the same",
+   "next": "ask: which of these reasons would you be glad to hear if it were about you?"
+  },
+  "only-the-result": {
+   "looks": "looks only at what happened, not at what was meant",
+   "suggests": "the damage is the same",
+   "next": "ask: did both want it to happen?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-reason-look-at",
+   "can": "look",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "look",
+    "groups": {
+     "o": "what comes of it",
+     "u": "a rule or a promise",
+     "k": "what kind of person does it"
+    },
+    "items": [
+     {
+      "t": "Then he has no money for the bus tonight.",
+      "g": "o",
+      "e": {
+       "u": "mixes-result-and-rule"
+      }
+     },
+     {
+      "t": "A small child could trip over it.",
+      "g": "o",
+      "e": {
+       "u": "mixes-result-and-rule"
+      }
+     },
+     {
+      "t": "It made three people happy.",
+      "g": "o",
+      "e": {
+       "u": "mixes-result-and-rule"
+      }
+     },
+     {
+      "t": "The soup would run out for the others.",
+      "g": "o",
+      "e": {
+       "u": "mixes-result-and-rule"
+      }
+     },
+     {
+      "t": "She would cry all evening.",
+      "g": "o",
+      "e": {
+       "u": "mixes-result-and-rule"
+      }
+     },
+     {
+      "t": "The plants will dry up if I forget.",
+      "g": "o",
+      "e": {
+       "u": "mixes-result-and-rule"
+      }
+     },
+     {
+      "t": "After that, nobody would get any sleep.",
+      "g": "o",
+      "e": {
+       "u": "mixes-result-and-rule"
+      }
+     },
+     {
+      "t": "I gave my word.",
+      "g": "u",
+      "e": {
+       "o": "mixes-result-and-rule",
+       "k": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "It is hers, so I have to ask first.",
+      "g": "u",
+      "e": {
+       "o": "mixes-result-and-rule",
+       "k": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "What if everybody did that?",
+      "g": "u",
+      "e": {
+       "o": "mixes-result-and-rule",
+       "k": "mixes-person-and-rule"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "One turn each, we said.",
+      "g": "u",
+      "e": {
+       "o": "mixes-result-and-rule",
+       "k": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "Everyone has the right to be heard.",
+      "g": "u",
+      "e": {
+       "o": "mixes-result-and-rule",
+       "k": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "Treat others as you want to be treated.",
+      "g": "u",
+      "e": {
+       "o": "mixes-result-and-rule",
+       "k": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "We agreed on it on Monday.",
+      "g": "u",
+      "e": {
+       "o": "mixes-result-and-rule",
+       "k": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "I do not want to be a sneak.",
+      "g": "k",
+      "e": {
+       "u": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "A brave friend would speak up.",
+      "g": "k",
+      "e": {
+       "u": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "That would be greedy of me.",
+      "g": "k",
+      "e": {
+       "u": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "Patient people wait for the slow ones.",
+      "g": "k",
+      "e": {
+       "u": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "I would like to be someone people can trust.",
+      "g": "k",
+      "e": {
+       "u": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "An honest person does not hide it.",
+      "g": "k",
+      "e": {
+       "u": "mixes-person-and-rule"
+      }
+     },
+     {
+      "t": "It takes a generous heart to do that.",
+      "g": "k",
+      "e": {
+       "u": "mixes-person-and-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-left-out",
+   "can": "miss",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "left",
+    "items": [
+     {
+      "id": "purse",
+      "show": "Ana finds a purse on a bench. “Nobody saw me,” she says, “so it is fine to keep it.”",
+      "a": "whoever lost it",
+      "no": {
+       "how much money is in it": "not-in-the-story",
+       "who saw it": "not-seen-is-fine"
+      }
+     },
+     {
+      "id": "norule",
+      "show": "A new club has no rules yet. Tom kicks others for fun. “No rule says that I must not!”",
+      "a": "It is wrong, for it hurts.",
+      "no": {
+       "It is fine until there is a rule.": "only-because-of-a-rule",
+       "It is fine; no rule is broken.": "only-because-of-a-rule"
+      }
+     },
+     {
+      "id": "green",
+      "show": "On team day all wear green. Leo forgot and came in blue.",
+      "a": "Leo has hurt nobody.",
+      "no": {
+       "It is as bad as taking something away.": "only-because-of-a-rule",
+       "Leo does not care about the team at all.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "tower",
+      "show": "Ida trips and knocks over Sam’s tower. Max knocks one over to see Sam cry.",
+      "a": "Max wanted it to happen.",
+      "no": {
+       "Ida’s tower was the taller one.": "not-in-the-story",
+       "None, both towers fell.": "only-the-result"
+      }
+     },
+     {
+      "id": "late",
+      "show": "Kim promised Ben to come at four. On the way a little neighbor sat crying with a cut knee. Kim got the child’s mother and came late.",
+      "a": "Helping weighed more just then.",
+      "no": {
+       "Late is late, so Kim did wrong.": "only-because-of-a-rule",
+       "Promises do not count for much anyway.": "anything-goes"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "The whole row copies the answers. “If all do it, it must be right,” says Finn.",
+      "a": "Many can be wrong together.",
+      "no": {
+       "What all do is right.": "all-do-it-or-says-so",
+       "It is fine if unseen.": "not-seen-is-fine"
+      }
+     },
+     {
+      "id": "last",
+      "show": "It feels good to Raj to have the last word. The others have gone quiet.",
+      "a": "how it is for the others",
+      "no": {
+       "if all do the same": "all-do-it-or-says-so",
+       "who heard it": "not-seen-is-fine"
+      }
+     },
+     {
+      "id": "hard",
+      "show": "Eva could keep a promise to one friend or help another. There is a good reason for each. “Then it is all the same,” says Jo.",
+      "a": "No, she can still weigh them.",
+      "no": {
+       "Yes, nobody can know.": "anything-goes",
+       "No, the louder one wins.": "all-do-it-or-says-so"
+      }
+     },
+     {
+      "id": "boss",
+      "show": "A grown-up hurts Nora and says: “It is right, because I am the grown-up.”",
+      "a": "It is wrong. Nora tells someone.",
+      "no": {
+       "Grown-ups decide what is right and wrong.": "all-do-it-or-says-so",
+       "It is right if there is a rule for it.": "only-because-of-a-rule"
+      }
+     },
+     {
+      "id": "pot",
+      "show": "Tom broke the neighbor’s flower pot by accident. Nobody has noticed.",
+      "a": "Say so, and help to replace it.",
+      "no": {
+       "Wait to see whether anybody asks about it.": "not-seen-is-fine",
+       "Say that the wind must have done it.": "not-seen-is-fine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-lamps",
+   "can": "lamps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "You find a ten-dollar bill on the floor of the library.",
+      "pull": "somebody misses it; a rule: what is not mine I hand in; an honest person would ask at the desk; here all three point the same way"
+     },
+     {
+      "case": "Your friend asks: is there a surprise party for me? There is.",
+      "pull": "a plain yes spoils the fun; a plain no is not true; a kind and honest person may look for a third way: ask me again on Sunday"
+     },
+     {
+      "case": "You see that a friend cheats in a board game with little ones.",
+      "pull": "the little ones lose for no reason; the rules of the game; a loyal friend, or a fair one? perhaps speak to the friend alone first"
+     },
+     {
+      "case": "You promised to play with Ben. Now another friend, who is sad, asks for you.",
+      "pull": "who needs it more? a promise is a promise; what would a caring person do? perhaps ask Ben whether all three can play"
+     }
+    ]
+   },
+   "materials": "three slips of paper: what comes of it, for everybody? | is there a rule or a promise? | what kind of person do I want to be?",
+   "setup": "read: {case}",
+   "ask": "your child lays down the slips one after another, like three lamps, and says what each one shows | ask: do they point the same way? where do they pull apart? | some thoughts: {pull} | then your child says what they would do, and the strongest reason | ask: whom would it be hardest for? is there a third way? | you say what you would do; it may be something else",
+   "watch": [
+    {
+     "see": "finds something under each slip",
+     "means": "looks from more than one side",
+     "next": "ask: which one weighs most here? always?"
+    },
+    {
+     "see": "answers at once: that is wrong",
+     "means": "has a clear feeling",
+     "next": "say: maybe; what does the feeling see? use the slips"
+    },
+    {
+     "see": "says what you want to hear",
+     "means": "it feels like a test",
+     "next": "tell a time when you did not know what was right"
+    },
+    {
+     "see": "the three slips say the same",
+     "means": "often they do",
+     "next": "fine; take a case in which they pull apart"
+    }
+   ],
+   "safety": "made-up cases; not something your child did this week"
+  },
+  {
+   "id": "where-does-the-rule-pinch",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "always tell the truth",
+      "pinch": "somebody asks what they will get for their birthday",
+      "keep": "people must be able to believe each other"
+     },
+     {
+      "rule": "always share",
+      "pinch": "your toothbrush, or a medicine that is only for you",
+      "keep": "nobody should have to go without while others have plenty"
+     },
+     {
+      "rule": "always keep a promise",
+      "pinch": "you promised to keep quiet, and now somebody is in danger",
+      "keep": "others count on it; danger weighs more"
+     },
+     {
+      "rule": "never interrupt",
+      "pinch": "the pot is boiling over",
+      "keep": "everybody should be able to finish"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a good rule: {rule}",
+   "ask": "ask: what is it good for? | then: find a case where it pinches, so that keeping it would do more harm than good | one such case: {pinch} | ask: does the case show that the rule is bad? | what the rule protects: {keep} | make it better: always ..., except when ... | try the new rule on two cases of your own",
+   "watch": [
+    {
+     "see": "finds a case and keeps the rule",
+     "means": "knows that a rule can be good and have limits",
+     "next": "ask: who decides when it is an exception?"
+    },
+    {
+     "see": "throws the rule away",
+     "means": "one hole looks like the end of it",
+     "next": "ask: how would a week without this rule be?"
+    },
+    {
+     "see": "uses the exception for oneself",
+     "means": "that is tempting",
+     "next": "ask: would you allow the same to the others?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "if it fits, say it clearly: a promise to keep quiet does not count when somebody is hurt or in danger; then a grown-up you trust must know"
+  },
+  {
+   "id": "putting-it-right",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Leo borrowed a book and left it out in the rain.",
+      "way": "tell it; say sorry; dry it, or work out how to replace it; next time keep it indoors"
+     },
+     {
+      "story": "Ida laughed when Omar gave a wrong answer. Now he does not raise his hand.",
+      "way": "say: I laughed, and that was unkind; wait and listen; next time help him or be quiet"
+     },
+     {
+      "story": "Kim blamed the dog for the broken vase. The dog was shut out for it.",
+      "way": "tell the truth; let the dog in; help to clear up, but a grown-up picks up the pieces"
+     },
+     {
+      "story": "Ben told Mia that she was not invited. That was not true.",
+      "way": "say: I lied to you, you are invited; listen to how it was; perhaps she does not want to come now, and that is up to her"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a story: {story}",
+   "ask": "ask: what happened, and to whom? was it meant? | then: what would put it right? find three steps: say what I did; do something for the one it happened to; what I will do next time | one way: {way} | ask: what if the other one is still angry? answer: they may be; one has done one’s part | ask: is this person bad now? answer: no, somebody who did something wrong and can mend it",
+   "watch": [
+    {
+     "see": "finds something that helps the other one",
+     "means": "thinks past the word sorry",
+     "next": "ask: which step is the hardest?"
+    },
+    {
+     "see": "stops at: say sorry",
+     "means": "the usual end",
+     "next": "ask: is the book dry now? what else?"
+    },
+    {
+     "see": "wants a punishment",
+     "means": "wrong things often end that way",
+     "next": "ask: what does the other one get from that?"
+    },
+    {
+     "see": "tells of something your child did",
+     "means": "needs a calm ear",
+     "next": "thank your child for telling; mend it together, without a lecture"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which way of thinking is the true one": "people who study it differ",
+  "faith and family rules": "private",
+  "who is to blame, is a lie ever all right, being brave": "pages of their own",
+  "cases about killing or dying": "not for this"
+ },
+ "sources": [
+  "https://www.psych.uni-goettingen.de/de/development/pdfs/josephsrakoczyinpresscogdev.pdf (summary only: children from about three tell harm from a broken custom)",
+  "https://plato.stanford.edu/entries/aristotle-ethics/ (opened in part)"
+ ],
+ "lines": {
+  "look": "what does this reason look at?",
+  "look.o": "it tells what will happen, and to whom",
+  "look.u": "it names a rule for all, a right or something one has promised",
+  "look.k": "it names a quality: brave, greedy, fair, patient",
+  "look.r10": "it asks for a rule that could hold for all",
+  "left.purse": "whom or what does Ana leave out?",
+  "left.purse.why": "the owner misses the purse, seen or not; she can hand it in with a grown-up",
+  "left.norule": "what is right?",
+  "left.norule.why": "hurting for fun is wrong with or without a rule",
+  "left.green": "what is fair to say?",
+  "left.green.why": "a custom such as a color is something people agree on; it is not the same as harm",
+  "left.tower": "what is the difference?",
+  "left.tower.why": "what one meant counts; Ida can still say sorry and help to build it up",
+  "left.late": "what is fair to say?",
+  "left.late.why": "the promise still counts: Kim can tell Ben what happened and say sorry for the wait",
+  "left.copy": "what is right?",
+  "left.copy.why": "the number of people is no reason; what matters is what they do",
+  "left.last": "what should Raj look at?",
+  "left.last.why": "a good feeling is not enough; it matters what it did to the others",
+  "left.hard": "what do you say?",
+  "left.hard.why": "who needs it more? what can wait? hard questions have better and worse answers",
+  "left.boss": "what is true?",
+  "left.boss.why": "being grown-up gives nobody the right to hurt; Nora tells a grown-up she trusts, and the next one if the first does not help; it is not her fault",
+  "left.pot": "which step thinks of the neighbor, too?",
+  "left.pot.why": "an accident is no crime; telling it lets one put it right"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "title": "Near and far places",
+ "intro": "Your child is learning that far can mean how many miles, how long it takes or how hard it feels, and that these need not agree. Near and far are always compared with something.",
+ "errors": {
+  "time-is-distance": {
+   "means": "One often says two hours away.",
+   "next": "Ask, \"Is that miles or minutes?\""
+  },
+  "feeling-is-distance": {
+   "means": "Dull ways feel long.",
+   "next": "Ask, \"Could one measure it?\""
+  },
+  "longer-time-so-farther": {
+   "means": "Mostly, what takes longer is farther.",
+   "next": "Ask, \"How did they travel?\""
+  },
+  "other-country-is-far": {
+   "means": "On the map another country has another color.",
+   "next": "Ask, \"Where is the border?\""
+  },
+  "slips-in-the-steps": {
+   "means": "There are several steps at once.",
+   "next": "Draw the inches one by one and write the miles below."
+  },
+  "straight-is-the-road": {
+   "means": "On the map one sees the straight line.",
+   "next": "Ask, \"Is there a lake or a hill in between?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have read the question the other way around.",
+   "next": "Say the first words of the question again and ask, \"Where do we start?\""
+  },
+  "swaps-two-steps": {
+   "means": "Two of the steps may seem close.",
+   "next": "Compare just those two and ask, \"Which comes first?\""
+  }
+ },
+ "tasks": {
+  "miles-minutes-or-feeling": {
+   "title": "Miles, minutes or feeling?",
+   "about": "This checks whether your child can tell miles, time and feeling apart."
+  },
+  "work-out-the-way": {
+   "title": "Work out the way",
+   "about": "This checks whether your child can work with a map scale and with travel times."
+  },
+  "from-near-to-far": {
+   "title": "From near to far",
+   "about": "This checks whether your child can put places in order from near to far."
+  },
+  "distances-on-a-string": {
+   "title": "Distances on a strip",
+   "materials": "A strip of paper about 5 feet long, taped together from sheets, a ruler and small paper flags.",
+   "setup": "The start is at one end. Tell your child the places, {places}. The scale is {scale}.",
+   "say": "Your child first sets the flags by guessing. Then your child works out the inches, with your help or a calculator, and moves the flags. Answer: {len}. Ask, \"What surprised you? How long would a strip to the Moon have to be, at this scale?\" At 50 miles for an inch it is about 400 feet, longer than a football field. Roll the strip up afterward.",
+   "watch": [
+    {
+     "see": "Guesses first and then corrects.",
+     "means": "Your child learns from the gap.",
+     "next": "Ask, \"Why did it seem nearer to you?\""
+    },
+    {
+     "see": "Puts the other country farther away.",
+     "means": "Another country can sound far.",
+     "next": "Look at the border on a map together."
+    },
+    {
+     "see": "Finds the sums too much.",
+     "means": "These are long numbers.",
+     "next": "You do the sums and your child sets the flags."
+    }
+   ]
+  },
+  "near-and-still-far": {
+   "title": "Near and still far",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"This is near in miles, and still far: {what}.\"",
+   "say": "Your child draws it and marks what is in the way. Ask, \"For whom is it far? Is there somebody for whom it is not?\" Think of three things that would bring it nearer. Some are {near}. Ask, \"Who would have to build or pay for it? Would anybody be against it?\" Then turn it around and find something that is many miles away and yet easy to reach.",
+   "watch": [
+    {
+     "see": "Asks for whom it is far.",
+     "means": "Your child sees that far is not only miles.",
+     "next": "Ask, \"Who could be asked about it?\""
+    },
+    {
+     "see": "Says just walk.",
+     "means": "Your child is thinking of their own legs.",
+     "next": "Ask, \"And with a stroller? In winter?\""
+    },
+    {
+     "see": "Misses somebody who lives far away.",
+     "means": "The word has touched something.",
+     "next": "Listen. Perhaps write a card or call together."
+    }
+   ],
+   "safety": "This is on paper only. Nobody tries out a highway, water or a mountain."
+  },
+  "three-looks-at-one-far-place": {
+   "title": "Three looks, far away",
+   "materials": "A globe or a map, and two or three sources, such as a book, a film or a page that you open together.",
+   "setup": "The place is {place}. The question is, \"{q}\"",
+   "say": "Each of you first says what you expect. Then look in two sources of different kinds. Write down what fits, what surprised you, and what you still do not know. Use no sentence with all or always. Compare with your own place and find one thing that is alike and one that is not. Ask, \"What would somebody there want to ask about us?\"",
+   "watch": [
+    {
+     "see": "Finds that something does not fit the picture in their mind.",
+     "means": "Your child learns something.",
+     "next": "Ask, \"Where did the first picture come from?\""
+    },
+    {
+     "see": "Writes that they are all like that.",
+     "means": "One source can look like the whole.",
+     "next": "Ask, \"In the city, too? The rich and the poor, the old and the young?\""
+    },
+    {
+     "see": "Knows the place well.",
+     "means": "Your child may have family there.",
+     "next": "Let your child tell only what they like."
+    }
+   ],
+   "safety": "You do the searching online. No chats and no contact with strangers."
+  }
+ },
+ "lines": {
+  "far": "What does this sentence tell? Tap one. Then tap the check mark.",
+  "far.m": "You could lay a tape along it.",
+  "far.z": "You need a clock. It depends on how you travel.",
+  "far.f": "Somebody else could feel it another way.",
+  "way.scale": "How far is it, in a straight line? Tap one. Then tap the check mark.",
+  "way.scale.why": "3 times 10 miles. That is the straight line, and the road may be longer.",
+  "way.scale2": "How many inches is that on the map? Tap one. Then tap the check mark.",
+  "way.scale2.why": "4 times 50 is 200.",
+  "way.scale3": "Which map helps you to walk through a town? Tap one. Then tap the check mark.",
+  "way.scale3.why": "On map B a whole town would be a dot.",
+  "way.time": "Who has come farther? Tap one. Then tap the check mark.",
+  "way.time.why": "8 miles are more than 2. The bus is just faster.",
+  "way.snail": "Is that near or far? Tap one. Then tap the check mark.",
+  "way.snail.why": "On foot it is about two hours, by car about ten minutes.",
+  "way.border": "Which is nearer to Detroit? Tap one. Then tap the check mark.",
+  "way.border.why": "The middles of the two towns are about a mile apart. Chicago is more than 200 miles away.",
+  "way.lake": "How far does the car drive? Tap one. Then tap the check mark.",
+  "way.lake.why": "A boat takes the short way. The car has to follow the road.",
+  "way.hill": "Why does the trip take half a day? Tap one. Then tap the check mark.",
+  "way.hill.why": "The villages are near in miles and far in hours.",
+  "way.globe": "Why does it look curved on the map? Tap one. Then tap the check mark.",
+  "way.globe.why": "A flat map has to stretch some places. Try the string on a globe.",
+  "way.near": "What does this show? Tap one. Then tap the check mark.",
+  "way.near.why": "You can learn about far places, and find out new things close by.",
+  "ny": "From New York, as a bird flies, which is the nearest? Tap them in order. Then tap the check mark.",
+  "ny.why": "About 80, 190, 710, 1,630, 2,450, 3,500 and 6,700 miles.",
+  "up": "Straight up, which is the nearest? Tap them in order. Then tap the check mark.",
+  "up.why": "The airliner is about 7 miles up and the station about 250. The Moon is about 239,000 and the Sun about 93 million.",
+  "in": "One lies inside the other. Which is the smallest? Tap them in order. Then tap the check mark.",
+  "in.why": "Each one holds the one before it."
+ }
+}

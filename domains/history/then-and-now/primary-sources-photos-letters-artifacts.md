@@ -24,56 +24,76 @@ status: draft
 # Exploring Clues from the Past
 
 ## Core Idea
-Old photographs, handwritten letters, worn coins, and forgotten tools are clues that real people left behind. When you hold an old object or study a faded photograph, you are doing detective work — figuring out who used this, when they lived, and what their life was like. Every scratch, stain, and fold tells part of a story. The excitement of history begins when you look closely at something old and start asking questions.
+A primary source is something from the time itself, such as a photo, a letter, a diary or a tool, made or used by people who were there. A secondary source was made later about it, such as a schoolbook or a movie. Say first what you see, then what you think. One source shows one view, so ask who made it, for whom and why.
 
 ## How It's Best Learned
-Bring real old objects into the room — a grandparent's photograph, an antique coin, a postcard from decades ago, a tool whose purpose is not obvious. Let children pick them up, turn them over, and examine them closely. Ask: What do you notice? What do you think this was used for? Who might have owned this? How old do you think it is? What clues help you figure that out? Visit a museum or dig through a family attic and treat every discovery as a mystery to investigate.
+1. Look for two minutes and say only what you see.
+2. Then say what you think, starting with "because I see".
+3. Ask what you want to know.
+4. Ask, "Who made it? For whom? Why?"
+5. Ask, "What is just outside the photo? What does the letter leave out?"
+6. Look for a second source, best from somebody who saw it differently.
+
+A grown-up checks an old thing before you touch it: no blades or points, no broken glass, no old paint (it may hold lead), no battery, medicine or weapon. Small parts are a choking risk for a child under 3 or one who mouths things. Wash your hands afterward. No digging around in attics or sheds. Things found in the ground stay there, so tell a grown-up.
+
+You need nothing from your own family. Libraries and museums show many photos and letters.
+
+If you are stuck, divide the photo into four parts and look at one after the other.
 
 ## Common Misconceptions
-- Thinking clues from the past have to be very old or from famous people — a photograph from your parents' childhood is a clue about the past too.
-- Believing one object tells the whole story — a single letter or photo only shows one moment from one person's life, and there is always more to discover.
-- Assuming old things are fragile and boring — many are surprisingly sturdy, and every one has a story waiting to be uncovered.
+- Your child thinks everything about old times is a primary source. Ask, "Was the one who made it there?"
+- Your child thinks a source has to be old or famous. Say that a note from your lunch table is a source about this year.
+- Your child thinks a photo shows everything. Explain that somebody chose where to stand and when to press.
+- Your child thinks people who were there are always right. They may leave things out or mix up a day, so look for a second source.
+- Your child thinks a source with a mistake is useless. Ask, "What can it still tell?"
+- Your child thinks no letters means no story. Many people could not write or were not asked. Songs, things and told stories help.
 
 ## Questions
 
 ```yaml
-- question: "You find an old coin in your grandmother's drawer. It has a date on it and a picture you do not recognize. What is the first thing a good detective would do?"
+- question: "Which one is a primary source about a flood in 1937?"
   type: multiple-choice
-  options: ["Throw it away because it is old", "Look closely at the details — the date, the picture, any words — and ask questions about what they mean", "Assume it is not important", "Put it back without looking at it"]
-  answer: 1
-  explanation: "A good detective examines the evidence carefully. The date tells you when the coin was made, the picture and words give clues about where it came from, and asking questions is how you start piecing the story together."
+  options: ["A photo that was taken on that day", "A movie about the flood, made in 2010", "A page about it in your schoolbook", "A song about it, written last year"]
+  answer: 0
+  explanation: "It was made when it happened. The others were made later, from what people had left." 
 
 - question: "An old photograph can only tell you what people looked like, nothing else."
   type: true-false
   answer: false
   explanation: "An old photograph can tell you much more than how people looked. The clothes they wore, the buildings behind them, the objects in the room, even whether they are smiling or serious — all of these are clues about how people lived, what they valued, and what the world around them was like."
 
-- question: "You find a handwritten letter in an old box. The handwriting is hard to read and some words are unfamiliar. What can you still figure out from it?"
+- question: "A soldier’s letter home says: I am well. His diary says: I could not sleep, it is cold. What should you ask?"
   type: multiple-choice
-  options: ["Nothing — if you cannot read every word, the letter is useless", "You can look at the date, the names, the greeting and closing, and any words you can read to piece together who wrote it and why", "Only the color of the ink", "You should ignore it and look for a typed letter instead"]
-  answer: 1
-  explanation: "Even if you cannot read every word, a letter is full of clues. The date tells you when it was written. The greeting tells you who it was written to. Any names or places you can read help you figure out the story. Detective work means using whatever clues you have."
+  options: ["Which of the two should I throw away?", "How much did the paper for them cost?", "Why are soldiers so bad at spelling?", "Who was each of the two written for?"]
+  answer: 3
+  explanation: "He may not have wanted to worry his family. Both are real, and each tells a part." 
 
 - question: "Only objects from hundreds of years ago count as clues about the past."
   type: true-false
   answer: false
-  explanation: "A toy from 20 years ago, a photograph from your parents' wedding, or a phone from 2005 are all clues about the past. The past does not have to be ancient to be worth exploring — even recent history is full of things that have changed."
+  explanation: "A toy from 20 years ago, a photo from a wedding 20 years ago, or a phone from 2005 are all clues about the past. The past does not have to be ancient to be worth exploring. Even recent history is full of things that have changed."
 
-- question: "Imagine you found an old tool in your attic that you have never seen before. Describe what you would look at and what questions you would ask to figure out what it was used for."
+- question: "A museum photo shows a tool that you do not know. What would you look for, and what would you ask?"
   type: short-answer
-  answer: "I would look at the shape, size, and material — is it made of metal, wood, or something else? Are there any worn spots that show where someone gripped it? Does it have sharp edges, moving parts, or special shapes that hint at its purpose? I would ask: What job could this do? Is it for cooking, building, farming, or something else? How old does it look? Who in my family might know what it is?"
-  explanation: "A good answer shows careful observation — looking at physical details like material, wear, and shape — and asks questions that connect those details to possible uses. This is the detective mindset: examine first, then hypothesize."
+  answer: "I would look at the shape, the size and what it is made of, and where it is worn. I would ask who used it and for what."
+  explanation: "A good answer first says what one can see, and then what one thinks. With a real old tool, a grown-up looks at it first." 
 
 ```
 
 ## Explainer
 
-Imagine opening a dusty box in your attic and finding a faded **photograph** of a woman you have never met, a **letter** written in handwriting you can barely read, and a small metal **tool** you have never seen before. Each of these objects is a clue — a piece of evidence left behind by someone who lived before you. And just like a detective at a crime scene, your job is to look closely, notice details, and start asking questions.
+About 1250 a boy named Onfim, six or seven years old, scratched letters into birch bark. He also drew himself as a rider. That bark is a **primary source**, because it comes from the time itself. A movie about knights was made later. It is a **secondary source**.
 
-Start with the **photograph**. Who is this person? Look at what she is wearing — are the clothes old-fashioned? Look at the background — is she standing in front of a building you recognize? Is there a date written on the back? Even without knowing her name, you can start to figure out when she lived and what her world looked like. Every detail is a clue.
+Primary sources can be photos, letters, diaries, toys, tools and lists. A note from your lunch table is one too, for somebody who asks about this year.
 
-Now look at the **letter**. The handwriting is hard to read, but you can make out a date at the top and a name at the bottom. The paper is yellowed and thin. Some of the words are unfamiliar. But you can read enough to tell it is someone writing to a family member, telling them about their new home. Suddenly, this is not just an old piece of paper — it is a real person sharing real feelings with someone they loved.
+**Look in three steps:** I see. I think, because. I want to know.
 
-The **tool** is the trickiest mystery. It is made of metal and wood, and you have no idea what it does. But look closely: one end is worn smooth, which means someone gripped it there over and over. There is a sharp edge on the other end. It is small enough to fit in one hand. Could it be a kitchen tool? A farming tool? A craft tool? You might not solve the mystery right away, but the act of looking, wondering, and guessing is exactly what historians do every day.
+**Ask who made it, for whom and why.** In 1936 Dorothea Lange took a photo of a worried mother in a camp. The photo did not tell her name. More than 40 years later people learned it: Florence Owens Thompson, born in what is now Oklahoma. She had not liked how the photo was used.
 
-The most exciting thing about exploring old objects is that every single one connects you to a real person. Someone held that coin, wrote that letter, stood for that photograph. When you examine these clues carefully and ask good questions, you are reaching across time and touching a piece of someone else's life. That is what makes history come alive — not reading about the past in a book, but holding a piece of it in your hands.
+A letter may leave things out so that nobody worries. A list kept by a slaveholder gives first names and prices, and not what the people thought. Look for their voices elsewhere.
+
+**One source is not enough,** so look for a second one.
+
+A grown-up looks at old things first, for sharp edges, old paint and small parts. What lies in the ground stays there.
+
+You need no attic. Libraries and museums have thousands of photos and letters.

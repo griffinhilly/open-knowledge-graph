@@ -1,0 +1,561 @@
+{
+ "topic": "trading-and-exchange",
+ "understand": {
+  "trade": "a trade: both sides agree, each gives something and gets something; a gift asks for nothing back; a loan comes back",
+  "both": "both can gain from a trade, for the same thing is worth more to one than to the other",
+  "match": "a direct swap, also called barter, works only if each one wants just what the other one has",
+  "money": "money helps because nearly everybody takes it: one can sell to one person and buy from another, later, elsewhere; it also makes prices easy to compare",
+  "past": "people did not first live by swapping alone and then invent money: among people who knew each other there were gifts, sharing and owing; swapping was mostly for strangers or when money was short",
+  "fair": "fair is a trade in which both know what they get, both really want it and nobody is pressed",
+  "food": "food is not swapped at school: a food allergy can be deadly"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells trade, gift and loan apart"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "says why a trade works or does not"
+  },
+  "swap": {
+   "claim": "produce",
+   "does": "swaps so that both are better off"
+  },
+  "chain": {
+   "claim": "transfer",
+   "does": "finds a way when no direct swap works"
+  },
+  "coin": {
+   "claim": "transfer",
+   "does": "finds out what makes good money"
+  }
+ },
+ "errors": {
+  "gift-for-trade": {
+   "looks": "takes a gift for a trade, or the other way around",
+   "suggests": "something changes hands both times",
+   "next": "ask: does something come back for it?"
+  },
+  "loan-for-trade": {
+   "looks": "mixes borrowing with trading",
+   "suggests": "both have something afterward",
+   "next": "ask: who owns it in the end?"
+  },
+  "one-must-lose": {
+   "looks": "thinks that one of the two loses in each trade",
+   "suggests": "the thing is only worth one amount, it seems",
+   "next": "ask: what was it worth to each of them?"
+  },
+  "price-is-in-the-thing": {
+   "looks": "goes by size, weight or what it once cost",
+   "suggests": "one can see that",
+   "next": "ask: who would want it, and how much?"
+  },
+  "forgets-the-other-side": {
+   "looks": "forgets that the other one has to want it, too",
+   "suggests": "thinks of what one would like to have",
+   "next": "ask: what does the other one need?"
+  },
+  "pressed-is-fine": {
+   "looks": "takes a trade for fair though somebody was fooled or pressed",
+   "suggests": "both said yes",
+   "next": "ask: would they have said yes if they had known?"
+  },
+  "all-swapped-once": {
+   "looks": "thinks that everybody swapped before there was money",
+   "suggests": "it is told that way in many books",
+   "next": "say: among neighbors people gave, shared and remembered who owed what"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "trade-gift-or-loan",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "swap",
+    "groups": {
+     "t": "a trade",
+     "g": "a gift",
+     "l": "a loan"
+    },
+    "items": [
+     {
+      "t": "Ana gives Ben two stickers for his marble.",
+      "g": "t",
+      "e": {
+       "g": "gift-for-trade",
+       "l": "loan-for-trade"
+      }
+     },
+     {
+      "t": "Dad pays six dollars and takes the paint home.",
+      "g": "t",
+      "e": {
+       "g": "gift-for-trade",
+       "l": "loan-for-trade"
+      }
+     },
+     {
+      "t": "Lea paints the fence and gets twenty dollars for it.",
+      "g": "t",
+      "e": {
+       "g": "gift-for-trade",
+       "l": "loan-for-trade"
+      }
+     },
+     {
+      "t": "A potter hands over a jug and receives a basket.",
+      "g": "t",
+      "e": {
+       "g": "gift-for-trade",
+       "l": "loan-for-trade"
+      }
+     },
+     {
+      "t": "Raj repairs a bike, and its owner fixes his roof.",
+      "g": "t",
+      "e": {
+       "g": "gift-for-trade",
+       "l": "loan-for-trade"
+      }
+     },
+     {
+      "t": "Two collectors swap stamps.",
+      "g": "t",
+      "e": {
+       "g": "gift-for-trade",
+       "l": "loan-for-trade"
+      }
+     },
+     {
+      "t": "The store takes the coins and hands out a comb.",
+      "g": "t",
+      "e": {
+       "g": "gift-for-trade",
+       "l": "loan-for-trade"
+      }
+     },
+     {
+      "t": "Mia brings Joe flowers, just because.",
+      "g": "g",
+      "e": {
+       "t": "gift-for-trade",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "Sam lets his cousin keep the old scooter for good.",
+      "g": "g",
+      "e": {
+       "t": "gift-for-trade",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "On the box it says: free, please take one.",
+      "g": "g",
+      "e": {
+       "t": "gift-for-trade",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "Grandma knits a scarf for Finn’s birthday.",
+      "g": "g",
+      "e": {
+       "t": "gift-for-trade",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "Kim leaves her drawing on the bus driver’s seat for him.",
+      "g": "g",
+      "e": {
+       "t": "gift-for-trade",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "Tom hands down his small boots to Leo.",
+      "g": "g",
+      "e": {
+       "t": "gift-for-trade",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "Somebody pays for a stranger’s ticket and walks away.",
+      "g": "g",
+      "e": {
+       "t": "gift-for-trade",
+       "l": "wrong-group"
+      }
+     },
+     {
+      "t": "Ida takes a book from the library until Friday.",
+      "g": "l",
+      "e": {
+       "t": "loan-for-trade",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "May I use your pencil for this one line?",
+      "g": "l",
+      "e": {
+       "t": "loan-for-trade",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "Uncle Ed gets the ladder on Monday and returns it on Tuesday.",
+      "g": "l",
+      "e": {
+       "t": "loan-for-trade",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "The bank gives out money that is paid back month by month.",
+      "g": "l",
+      "e": {
+       "t": "loan-for-trade",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "Nora wears her sister’s hat for the play.",
+      "g": "l",
+      "e": {
+       "t": "loan-for-trade",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "Can you lend me a dollar until tomorrow?",
+      "g": "l",
+      "e": {
+       "t": "loan-for-trade",
+       "g": "wrong-group"
+      }
+     },
+     {
+      "t": "Eva has Max’s sled for the weekend.",
+      "g": "l",
+      "e": {
+       "t": "loan-for-trade",
+       "g": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-does-it-work",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "both",
+      "show": "Ana has two of the same card, Ben has two of another. They swap one each. Both now have two different ones.",
+      "a": "both of them",
+      "no": {
+       "nobody, for the number of cards is the same": "one-must-lose",
+       "the one who asked first": "one-must-lose"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "A hatter needs shoes. The shoemaker has shoes, but wants no hat.",
+      "a": "Each must want what the other has.",
+      "no": {
+       "Hats weigh so much less than a pair of shoes.": "price-is-in-the-thing",
+       "The shoemaker finds the hat ugly.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "chain",
+      "show": "A hatter needs shoes. The shoemaker wants a lamp. The lampmaker wants a hat.",
+      "a": "swap the hat for a lamp",
+      "no": {
+       "offer the shoemaker two hats, not just one": "forgets-the-other-side",
+       "wait until the shoes are cheaper": "forgets-the-other-side"
+      }
+     },
+     {
+      "id": "money",
+      "show": "With money the hatter sells a hat to anybody and buys shoes on another day.",
+      "a": "Others will take it from him, too.",
+      "no": {
+       "The paper is as useful as shoes.": "price-is-in-the-thing",
+       "He likes the picture on it.": "price-is-in-the-thing"
+      }
+     },
+     {
+      "id": "big",
+      "show": "Leo swaps a huge cardboard box for a tiny shell from Zoe. Both are glad.",
+      "a": "Yes, both knew and wanted it.",
+      "no": {
+       "No, for the box is so much bigger than the shell.": "price-is-in-the-thing",
+       "Yes, for Zoe lost more than Leo.": "one-must-lose"
+      }
+     },
+     {
+      "id": "broken",
+      "show": "Tom swaps his toy robot for Sam’s puzzle. He does not say that the robot is broken.",
+      "a": "No, Sam did not know.",
+      "no": {
+       "Yes, for both of them have said yes to it.": "pressed-is-fine",
+       "No, for in a swap one always loses.": "one-must-lose"
+      }
+     },
+     {
+      "id": "press",
+      "show": "A big girl tells Finn: “You swap with me, or you cannot play.”",
+      "a": "That is pressure, not a trade.",
+      "no": {
+       "Fair, Finn gets something.": "pressed-is-fine",
+       "Finn should say yes.": "pressed-is-fine"
+      }
+     },
+     {
+      "id": "past",
+      "show": "Long ago, in a village where all knew each other, a man needed a pot.",
+      "a": "as a gift, or owing for it",
+      "no": {
+       "only by finding a potter who wanted his goat": "all-swapped-once",
+       "by mail": "not-in-the-story"
+      }
+     },
+     {
+      "id": "snack",
+      "show": "At school somebody wants to swap snacks with Kim.",
+      "a": "keep it, and swap nothing to eat",
+      "no": {
+       "swap, if both of them would like to": "pressed-is-fine",
+       "swap only half": "pressed-is-fine"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "An umbrella costs the same all year. On a wet day Eva would give a lot for one; on a dry day, nothing.",
+      "a": "What a thing is worth can change.",
+      "no": {
+       "Rain makes an umbrella better.": "price-is-in-the-thing",
+       "Eva is not good at sums.": "not-in-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "swap-till-nobody-wants-to",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "things": "ten drawn cards: boat, tent, drum, kite, lamp, ball, hat, book, globe, bike",
+      "twist": "draw a new card: rain for a week; which cards are worth more now?"
+     },
+     {
+      "things": "ten slips with jobs: water the plants, fold socks, sweep, set the table, feed the fish, sort the paper, dust, make the bed, wipe the table, empty the basket",
+      "twist": "one job takes twice as long; who still wants it?"
+     },
+     {
+      "things": "ten strips of colored paper, no two alike",
+      "twist": "each of you may tear one strip in two; what is half worth?"
+     }
+    ]
+   },
+   "materials": "{things} | paper and pencil",
+   "setup": "mix the ten and deal out five each, without choosing",
+   "ask": "each gives every one of their own five points in secret: 1 is dull, 5 is great; add them up | now swap, one for one or two for one; both have to say yes | stop when nobody wants to swap any more | give points again to what you have now, and add up | ask: who has more points than before? how can both have more, though nothing new has come in? | {twist}",
+   "watch": [
+    {
+     "see": "both have more points",
+     "means": "has seen what trade can do",
+     "next": "ask: where did the points come from?"
+    },
+    {
+     "see": "will not give anything away",
+     "means": "giving feels like losing",
+     "next": "say: you may keep all; which one would you like from mine?"
+    },
+    {
+     "see": "talks you into a swap that you do not want",
+     "means": "good at talking",
+     "next": "say: no thanks; ask: may one do that? when is it too much?"
+    },
+    {
+     "see": "is sorry about a swap",
+     "means": "happens to grown-ups, too",
+     "next": "agree on: undo is allowed until the end of the round"
+    }
+   ],
+   "safety": "no food, and nothing that is dear to anybody"
+  },
+  {
+   "id": "the-long-way-to-the-shoes",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "has": "the weaver has cloth and wants a bucket",
+      "others": "the smith has a bucket and wants a stool; the carpenter has a stool and wants a basket; the basket maker has a basket and wants cloth",
+      "path": "cloth for basket, basket for stool, stool for bucket: three swaps"
+     },
+     {
+      "has": "the hatter has a hat and wants shoes",
+      "others": "the shoemaker has shoes and wants a lamp; the lampmaker has a lamp and wants a rope; the rope maker has a rope and wants a hat",
+      "path": "hat for rope, rope for lamp, lamp for shoes: three swaps"
+     },
+     {
+      "has": "the potter has a jug and wants a blanket",
+      "others": "the shepherd has a blanket and wants a broom; the broom maker has a broom and wants a bell; the bell maker has a bell and wants a jug",
+      "path": "jug for bell, bell for broom, broom for blanket: three swaps"
+     }
+    ]
+   },
+   "materials": "eight slips: four with what each one has, four with what each one wants",
+   "setup": "{has} | {others}",
+   "ask": "lay the slips out as four people | your child looks for the way: with whom does one have to begin? | way: {path} | count the swaps | now bring in money: each one sells what they have for a coin and buys what they want | count again: how many people does each one have to talk to? | ask: what gets easier? what could still go wrong? (nobody takes this coin; somebody has none)",
+   "watch": [
+    {
+     "see": "starts from the end: who wants mine?",
+     "means": "works backward, a good plan",
+     "next": "say: tell me how you found the beginning"
+    },
+    {
+     "see": "tries at random",
+     "means": "the chain is hard to see",
+     "next": "put an arrow from each wish to the one who has it"
+    },
+    {
+     "see": "says: they could just give it to each other",
+     "means": "that was often so among people who knew each other",
+     "next": "ask: when does that work well? when does it not?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-makes-good-money",
+   "can": "coin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "a": [
+      "big round stones",
+      "leaves from the tree",
+      "ice cubes",
+      "feathers from one rare bird"
+     ],
+     "b": [
+      "buttons with a stamp",
+      "shells from a far beach",
+      "slips of paper with a signature"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up island wants money. two ideas: {a}, or {b}",
+   "ask": "your child tests both with five questions: can one carry it? does it last? can one count it and give change? can anybody make it at home? will the others take it? | choose the better one, or think of a third | ask: what happens if somebody finds a whole mountain of it? | ask: what is a dollar bill good for, apart from buying? then why does everybody take it? | ask: are there things that should not be for sale?",
+   "watch": [
+    {
+     "see": "finds that trust matters most",
+     "means": "has found the heart of it",
+     "next": "ask: how could one lose this trust?"
+    },
+    {
+     "see": "chooses the prettiest one",
+     "means": "beauty has been a reason, too",
+     "next": "ask the five questions about it"
+    },
+    {
+     "see": "talks about money at home",
+     "means": "may be a worry",
+     "next": "listen; your child need not explain anything; say who takes care of it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "swapping food, in class or at lunch": "allergies; replaced by cards and slips",
+  "swapping online or with strangers": "not safe; one line in the lesson",
+  "what the family earns or can buy": "private",
+  "needs, wants, what one gives up": "in needs-vs-wants and scarcity-and-opportunity-cost"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Barter (opened: no known society lived on barter alone; it was mostly used between strangers or when money was short)",
+  "https://en.wikipedia.org/wiki/History_of_money (opened)",
+  "review/2026-12-24-danger/danger-4.json (swapping food: allergy)",
+  "the shells and the big stones as real money: from memory"
+ ],
+ "lines": {
+  "swap": "what is this?",
+  "swap.t": "each one gives something and keeps what they get",
+  "swap.g": "one gives, and nothing has to come back",
+  "swap.l": "the thing goes back to its owner, or the money is paid back",
+  "why.both": "who has won?",
+  "why.both.why": "for Ana Ben’s card was worth more than her second one, and the other way around",
+  "why.hat": "why does the direct swap fail?",
+  "why.hat.why": "a direct swap needs two people who each want what the other one has",
+  "why.chain": "what can the hatter do first?",
+  "why.chain.why": "then the lamp goes to the shoemaker; that works, but one has to find all of them",
+  "why.money": "why does the shoemaker take the money?",
+  "why.money.why": "money works because nearly everybody trusts that others will take it",
+  "why.big": "was that fair?",
+  "why.big.why": "size does not count; what counts is what each one would rather have",
+  "why.broken": "was that fair?",
+  "why.broken.why": "to say yes one has to know what one gets; Tom can tell and undo the swap",
+  "why.press": "what is right?",
+  "why.press.why": "a trade needs a free yes; Finn may say no and tell a grown-up",
+  "why.past": "how did he often get one, as far as we know?",
+  "why.past.why": "people shared, gave and remembered who owed whom; swapping on the spot was more for strangers",
+  "why.snack": "what is right?",
+  "why.snack.why": "some people get dangerously ill from a food, and one cannot see what is in it; swap a sticker instead",
+  "why.rain": "what does this show?",
+  "why.rain.why": "the worth lies not only in the thing; it also depends on who wants it, and when"
+ }
+}

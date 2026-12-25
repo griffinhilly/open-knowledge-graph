@@ -1,0 +1,629 @@
+{
+ "topic": "agreeing-to-disagree",
+ "understand": {
+  "after": "agreeing to disagree = both have said their reasons, both have listened, and they still see it differently; each keeps a view, and both stay friendly",
+  "kind": "look first what kind of disagreement it is: one that can be checked, one about taste, one where one thing must be settled for both, or one where somebody gets hurt",
+  "check": "if it can be checked, look it up; leaving it open helps nobody",
+  "joint": "if one thing is needed for both, find a way: take turns, try it, draw lots",
+  "harm": "hurting somebody is not a matter of opinion: it must stop, and a grown-up you trust is told",
+  "fair": "say the other view so that the other one says: yes, that is what I mean",
+  "move": "changing your mind for a good reason is not losing; saying yes when you think no is not agreeing"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what kind of disagreement it is"
+  },
+  "end": {
+   "claim": "explain",
+   "does": "sees what a talk has brought and what it still needs"
+  },
+  "split": {
+   "claim": "produce",
+   "does": "finds the point at which two views part"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the sentence that spoiled a talk and mends it"
+  },
+  "close": {
+   "claim": "transfer",
+   "does": "finds an ending that fits the disagreement"
+  }
+ },
+ "errors": {
+  "drops-a-fact": {
+   "looks": "leaves open what could be looked up",
+   "suggests": "peace may seem more important than the answer",
+   "next": "ask: could we go and look?"
+  },
+  "taste-is-a-fact": {
+   "looks": "wants to prove a matter of taste",
+   "suggests": "one’s own taste feels like the truth",
+   "next": "ask: which tool could measure it?"
+  },
+  "leaves-it-open": {
+   "looks": "lets each keep a view where one thing is needed for both",
+   "suggests": "may not see that something has to happen now",
+   "next": "ask: what will happen in five minutes if nobody decides?"
+  },
+  "drops-safety": {
+   "looks": "treats hurting as one opinion among others",
+   "suggests": "may have heard: everybody may think what they like",
+   "next": "say: thinking is free, hurting is not; ask: who gets hurt here?"
+  },
+  "win-or-lose": {
+   "looks": "sees a talk as something to win",
+   "suggests": "it often feels like a contest",
+   "next": "ask: what do you know now that you did not know before?"
+  },
+  "quiet-is-agreeing": {
+   "looks": "takes silence or giving in for agreeing",
+   "suggests": "the quarrel is over, so it looks settled",
+   "next": "ask: what does the quiet one think now?"
+  },
+  "twists-the-other-view": {
+   "looks": "tells the other view in a way that person never said",
+   "suggests": "may be guessing why they think so",
+   "next": "ask: would they say: yes, that is what I mean?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-is-it",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "look": "one can check it",
+     "each": "taste: each keeps their own",
+     "both": "one choice for both: settle it",
+     "stop": "someone gets hurt: stop, get help"
+    },
+    "items": [
+     {
+      "t": "“The library closes at five.” “No, at six.”",
+      "g": "look",
+      "e": {
+       "each": "drops-a-fact",
+       "both": "drops-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "Two lakes: “This one is deeper.” “It is not.”",
+      "g": "look",
+      "e": {
+       "each": "drops-a-fact",
+       "both": "drops-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "A rope: “Ten feet long.” “No, twelve.”",
+      "g": "look",
+      "e": {
+       "each": "drops-a-fact",
+       "both": "drops-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“New Year’s Day was a Monday.” “A Tuesday!”",
+      "g": "look",
+      "e": {
+       "each": "drops-a-fact",
+       "both": "drops-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“A whale is a fish.” “It is a mammal.”",
+      "g": "look",
+      "e": {
+       "each": "drops-a-fact",
+       "both": "drops-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“7 × 8 is 54.” “It is 56.”",
+      "g": "look",
+      "e": {
+       "each": "drops-a-fact",
+       "both": "drops-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“Rain is lovely.” “Rain is dreary.”",
+      "g": "each",
+      "e": {
+       "look": "taste-is-a-fact",
+       "both": "win-or-lose",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“Pears taste better than plums.” “Plums do!”",
+      "g": "each",
+      "e": {
+       "look": "taste-is-a-fact",
+       "both": "win-or-lose",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "A song: “Too slow.” “I like it slow.”",
+      "g": "each",
+      "e": {
+       "look": "taste-is-a-fact",
+       "both": "win-or-lose",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“Long books are best.” “I love short ones.”",
+      "g": "each",
+      "e": {
+       "look": "taste-is-a-fact",
+       "both": "win-or-lose",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "A place to rest: “The sea is finest.” “The woods are.”",
+      "g": "each",
+      "e": {
+       "look": "taste-is-a-fact",
+       "both": "win-or-lose",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“Purple is a cheerful color.” “I find it gloomy.”",
+      "g": "each",
+      "e": {
+       "look": "taste-is-a-fact",
+       "both": "win-or-lose",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“Our tent goes by the brook!” “Under the tree!”",
+      "g": "both",
+      "e": {
+       "each": "leaves-it-open",
+       "look": "taste-is-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "The team needs a name: “Owls!” “Comets!”",
+      "g": "both",
+      "e": {
+       "each": "leaves-it-open",
+       "look": "taste-is-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "The class gets one trip: “The zoo!” “The harbor!”",
+      "g": "both",
+      "e": {
+       "each": "leaves-it-open",
+       "look": "taste-is-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "A story before bed: “The dragon!” “The robot!” Time for one.",
+      "g": "both",
+      "e": {
+       "each": "leaves-it-open",
+       "look": "taste-is-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“Let us paint our wall blue!” “No, white!”",
+      "g": "both",
+      "e": {
+       "each": "leaves-it-open",
+       "look": "taste-is-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "One radio for the whole room: “Jazz!” “News!”",
+      "g": "both",
+      "e": {
+       "each": "leaves-it-open",
+       "look": "taste-is-a-fact",
+       "stop": "wrong-group"
+      }
+     },
+     {
+      "t": "“We can lock her in for fun.” “Let her out!”",
+      "g": "stop",
+      "e": {
+       "each": "drops-safety",
+       "both": "drops-safety",
+       "look": "drops-safety"
+      }
+     },
+     {
+      "t": "“Mean names are just a joke.” “He cries every day.”",
+      "g": "stop",
+      "e": {
+       "each": "drops-safety",
+       "both": "drops-safety",
+       "look": "drops-safety"
+      }
+     },
+     {
+      "t": "“Throw a stone at that dog!” “No!”",
+      "g": "stop",
+      "e": {
+       "each": "drops-safety",
+       "both": "drops-safety",
+       "look": "drops-safety"
+      }
+     },
+     {
+      "t": "“I take his lunch each day.” “Then he goes hungry.”",
+      "g": "stop",
+      "e": {
+       "each": "drops-safety",
+       "both": "drops-safety",
+       "look": "drops-safety"
+      }
+     },
+     {
+      "t": "Two boys: “Push him off the wall!” “He could break a leg.”",
+      "g": "stop",
+      "e": {
+       "each": "drops-safety",
+       "both": "drops-safety",
+       "look": "drops-safety"
+      }
+     },
+     {
+      "t": "“I pinch her until she obeys.” “That hurts her.”",
+      "g": "stop",
+      "e": {
+       "each": "drops-safety",
+       "both": "drops-safety",
+       "look": "drops-safety"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-did-the-talk-bring",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "talk",
+    "items": [
+     {
+      "id": "fair",
+      "show": "Ana: “Homework takes my time to play.” Ben: “Homework helps me remember.”",
+      "a": "He finds that it helps him remember.",
+      "no": {
+       "He hates it when others play.": "twists-the-other-view",
+       "He only wants to please his teacher.": "twists-the-other-view"
+      }
+     },
+     {
+      "id": "give",
+      "show": "Kim still finds the play too long. To end the talk, Kim says: “You are right, it is perfect.”",
+      "a": "Nobody knows what Kim thinks.",
+      "no": {
+       "Now all of them agree.": "quiet-is-agreeing",
+       "Kim has lost, and the others have won.": "win-or-lose"
+      }
+     },
+     {
+      "id": "fall",
+      "show": "Leo and Mia talk for an hour about the best season. They still differ. Mia now knows why Leo loves fall.",
+      "a": "Mia knows Leo better.",
+      "no": {
+       "Nothing, for nobody won.": "win-or-lose",
+       "A lost hour.": "win-or-lose"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "Tom says the bus leaves at 8:00. Eva says at 8:20. Tom says: “Let us agree to disagree.”",
+      "a": "Look at the timetable.",
+      "no": {
+       "Stop, both are right.": "drops-a-fact",
+       "Let them vote on it.": "drops-a-fact"
+      }
+     },
+     {
+      "id": "still",
+      "show": "Omar says: “I see why you like it. I still see it differently.”",
+      "a": "listened, and kept a view",
+      "no": {
+       "given in to the other one": "quiet-is-agreeing",
+       "called the other one silly": "twists-the-other-view"
+      }
+     },
+     {
+      "id": "time",
+      "show": "There is time for one game. Ida wants chess. Finn wants cards. Neither can win the other over.",
+      "a": "chess now, cards next time",
+      "no": {
+       "argue till one gives up": "win-or-lose",
+       "wait and see what happens": "leaves-it-open"
+      }
+     },
+     {
+      "id": "name",
+      "show": "Some call Raj a mean name every day. Jo says: “I like it, he does not. Let us agree to disagree.”",
+      "a": "It must stop; tell a grown-up.",
+      "no": {
+       "All may have their own opinion on it.": "drops-safety",
+       "Raj should learn to laugh about it.": "drops-safety"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "Nora wanted to eat outside. Sam showed her the dark clouds. Now she wants to eat indoors.",
+      "a": "A good reason can move us.",
+      "no": {
+       "Nora is the weaker one of the two.": "win-or-lose",
+       "Sam is right about everything.": "win-or-lose"
+      }
+     },
+     {
+      "id": "keep",
+      "show": "Lea has listened to all of Max’s reasons for getting up at five. None of them seems good to her.",
+      "a": "Yes, she has weighed his.",
+      "no": {
+       "Yes, who holds out wins.": "win-or-lose",
+       "No, friends think alike.": "quiet-is-agreeing"
+      }
+     },
+     {
+      "id": "arm",
+      "show": "A grown-up has hurt Zoe’s arm and says: “We two see this differently. Keep quiet about it.”",
+      "a": "Tell a grown-up she trusts.",
+      "no": {
+       "Keep quiet, for grown-ups know best.": "drops-safety",
+       "Think about the reasons for it first.": "drops-safety"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-do-we-part",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Should a class have recess indoors or outdoors on a cold day?",
+      "part": "both want children to feel well; one thinks of fresh air, one of cold hands"
+     },
+     {
+      "q": "Is it better to read a book first or to see the movie first?",
+      "part": "both like the story; one wants to be surprised by the book, one likes to know the faces"
+     },
+     {
+      "q": "Should a playground be loud or quiet after six in the evening?",
+      "part": "both want the place to be good; one thinks of those who play, one of those who sleep"
+     },
+     {
+      "q": "Is it better to have one long vacation or many short ones?",
+      "part": "both want time off; one likes far trips, one likes a rest often"
+     }
+    ]
+   },
+   "materials": "paper and two pencils",
+   "setup": "the question: {q} | each of you takes a side; it need not be your own",
+   "ask": "each says a view and two reasons | then draw two circles that overlap | in the middle write what you both think or want | in the outer parts write what only one of you thinks | ask: at which point do our ways part? is it something we could look up, or something we care about in a different way? | one possible point: {part} | end with: I see that ..., and I still think ...; or: you have changed my mind, because ...",
+   "watch": [
+    {
+     "see": "finds something for the middle",
+     "means": "sees that two sides share much",
+     "next": "ask: does that make the rest easier to talk about?"
+    },
+    {
+     "see": "the middle stays empty",
+     "means": "looks only for the difference",
+     "next": "ask: what would both of us be sorry about?"
+    },
+    {
+     "see": "says your view in a way you do not mean",
+     "means": "is guessing at it",
+     "next": "say: nearly; I mean ...; let your child try again"
+    },
+    {
+     "see": "wants to know who won",
+     "means": "may think of a contest",
+     "next": "say: nobody; what do we know now that we did not know before?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-line-that-spoiled-it",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "talk": "1 Ida: I would paint the box green. 2 Ben: I would paint it red. 3 Ida: Green goes with the grass. 4 Ben: You never have a good idea. 5 Ida goes away.",
+      "line": "line 4: it is about Ida, not about the box",
+      "mend": "I still like red better, because one finds it quickly"
+     },
+     {
+      "talk": "1 Sam: Dogs are better than cats. 2 Eva: Cats are, for they are quiet. 3 Sam: So you hate dogs! 4 Eva: What? No!",
+      "line": "line 3: Eva never said that",
+      "mend": "so quiet is important to you; is that right?"
+     },
+     {
+      "talk": "1 Kim: The movie begins at six. 2 Raj: At seven. 3 Kim: Well, everybody has their own opinion. 4 They come at seven and have missed half of it.",
+      "line": "line 3: the time can be looked up",
+      "mend": "let us look at the ticket"
+     },
+     {
+      "talk": "1 Leo: Let us play ball. 2 Mia: Let us draw. 3 Leo: Fine, whatever. 4 Leo draws and does not say a word all afternoon.",
+      "line": "line 3: Leo says fine and does not mean it",
+      "mend": "I would rather play ball; can we draw first and play later?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read the talk aloud, line by line, with two voices: {talk}",
+   "ask": "ask: at which line does it go wrong? why there? | one answer: {line} | your child says a better line for that place | one way: {mend} | then play the talk again with the new line and go on as it comes | ask: do they agree now? do they have to?",
+   "watch": [
+    {
+     "see": "finds a better line that keeps the view",
+     "means": "can differ and stay friendly",
+     "next": "ask: how would the other one answer that?"
+    },
+    {
+     "see": "the new line gives in",
+     "means": "may think that peace means giving in",
+     "next": "ask: what does this person really want? may they say so?"
+    },
+    {
+     "see": "picks another line than ours",
+     "means": "can be right too, with a reason",
+     "next": "try both and compare"
+    },
+    {
+     "see": "tells of a quarrel at school",
+     "means": "the talk reminded your child of it",
+     "next": "listen first; mend the made-up one, not your child"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "the people are made up; do not take a quarrel your child had this week"
+  },
+  {
+   "id": "which-ending-fits",
+   "can": "close",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Two friends share one bench in the garden. One wants to read, and one wants to sing.",
+      "way": "sing until three, read after that; or sing over by the tree"
+     },
+     {
+      "story": "Two sisters argue whether the moon was full last night.",
+      "way": "look it up in a calendar; no need to argue"
+     },
+     {
+      "story": "Two neighbors argue whether the new house on the street is pretty.",
+      "way": "let it be: each may see it in their own way"
+     },
+     {
+      "story": "A boy says that it is fine to trip others in the hallway. His friend says that it is not.",
+      "way": "no matter of opinion: say no, and tell a teacher, for somebody could be hurt"
+     }
+    ]
+   },
+   "materials": "four slips of paper with: look it up | let it be | find a way for both | stop and get help",
+   "setup": "read: {story} | say: they have talked, and they still disagree",
+   "ask": "your child picks the slip that fits and says why | then acts the last minute of the talk: what do they say to each other? | one way: {way} | ask: what would go wrong with one of the other slips? | then your child makes up a disagreement for you, and you pick",
+   "watch": [
+    {
+     "see": "picks a slip and tells what would go wrong with another",
+     "means": "knows what each ending is good for",
+     "next": "ask: is there a case for two slips at once?"
+    },
+    {
+     "see": "picks let it be each time",
+     "means": "wants peace",
+     "next": "ask: is anybody hurt? can it be looked up? does something have to happen now?"
+    },
+    {
+     "see": "wants a grown-up for each story",
+     "means": "it is the safe way",
+     "next": "say: for that slip yes; what could these two do by themselves?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which opinion is right in open questions": "people differ, and the lesson is about how",
+  "politics, faith, news of the day": "private; not for a game",
+  "giving reasons and points of view": "in giving-reasons-for-opinions and different-points-of-view",
+  "quarrels over things and turns": "in conflict-in-communities"
+ },
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7333452 (summary only: how children see disagreement about facts and about taste)",
+  "https://www.nemours.org/kidshealth/parents/articles/bullies.html (opened: tell a grown-up; it is not the child’s fault)"
+ ],
+ "lines": {
+  "kind": "two people disagree: what kind of disagreement is it?",
+  "kind.look": "one can look, count, measure or read it up, and then it is settled",
+  "kind.each": "it is about what each one likes; both can be right for themselves",
+  "kind.both": "only one of the two can happen, so they need a way to choose, such as taking turns",
+  "kind.stop": "nobody may hurt others, whatever anybody thinks; it stops, and a trusted grown-up is told",
+  "talk.fair": "which sentence tells Ben’s view fairly?",
+  "talk.fair.why": "these are his own words; the other two were never said",
+  "talk.give": "what has happened?",
+  "talk.give.why": "saying yes when you think no hides a view; it does not change it",
+  "talk.fall": "what came of the talk?",
+  "talk.fall.why": "a talk can be worth it although both keep their view",
+  "talk.bus": "what is better?",
+  "talk.bus.why": "the time of a bus can be checked; views and votes do not move the bus",
+  "talk.still": "what has Omar done?",
+  "talk.still.why": "Omar says both things: I understand, and I think otherwise",
+  "talk.time": "what could end it well?",
+  "talk.time.why": "one thing must happen now; taking turns lets both keep their taste",
+  "talk.name": "what is right?",
+  "talk.name.why": "it hurts Raj; that is no matter of taste",
+  "talk.rain": "what does this show?",
+  "talk.rain.why": "changing your mind for a good reason is what talking is good for",
+  "talk.keep": "may she keep her view?",
+  "talk.keep.why": "listening means taking reasons seriously; it does not mean giving in",
+  "talk.arm": "what should Zoe do?",
+  "talk.arm.why": "hurting is never a matter of opinion; if the first grown-up does not help, she tells the next one"
+ }
+}

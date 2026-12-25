@@ -21,61 +21,77 @@ status: draft
 # Exploring Why Questions
 
 ## Core Idea
-Not all "why?" questions are the same. Some ask for a cause ("Why did the glass break?"), some ask for a reason ("Why should I be kind?"), and some ask for a purpose ("Why do we have schools?"). Learning to recognize what kind of "why?" you are asking helps you figure out what kind of answer to look for. It also helps you realize that some of the deepest "why?" questions may not have a single final answer -- and that is what makes them worth exploring.
+Not all whys ask the same thing. One asks what made something happen. Why is the path wet? The sprinkler ran. Another asks what something is for. Why does a cup have a handle? It lets you hold hot tea. A third asks why it is right to do something. Why give the ball back? It belongs to Ben. An answer can be true and still be of the wrong kind. Some whys have no answer that all accept, and one can still weigh ideas on them.
 
 ## How It's Best Learned
-Give students a list of "why?" questions and have them sort them into categories: cause-why, reason-why, and purpose-why. Discuss how the kind of answer changes depending on the type of question. Practice turning a simple "why?" into a deeper exploration by following it through multiple levels.
+1. Take one thing, such as a fence.
+2. Ask three whys: why is it leaning? What is it for? Why should I not climb over it?
+3. Answer each one. Read question and answer together. Do they fit?
+4. Take something from nature, such as a cloud. Which why does not work? Nobody made it for something.
+5. Ask why of one answer. Does the kind of why change?
+6. Try one with no sure answer: why do people make music? Find two ideas and say what speaks for each.
+
+If you get stuck, ask: do I want to know what happened, what it is for, or what I should do?
 
 ## Common Misconceptions
-- That all "why?" questions work the same way -- different types of "why?" need different types of answers.
-- That if a "why?" question does not have a definite answer, it is not worth asking -- the questions without final answers are often the most important ones.
-- That only experts can explore deep "why?" questions -- anyone can follow a chain of reasoning and discover something interesting.
+- You may think: every thing is for something. A cup is. Rocks and rain were not made for anybody. Ask what made them so.
+- You may think: a true answer is a good answer. Tents are made of cloth is true, and it is no reason to share one.
+- You may think: there are two answers, so one is wrong. A drill made the hole, and the hole is for birds. Both are right.
+- You may think: there is no sure answer, so there is no use. Some ideas still hold up better than others.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between a cause-why question and a reason-why question?"
+- question: "Why did the bread burn? Which answer tells what made it happen?"
   type: multiple-choice
   options:
-    - "There is no difference"
-    - "A cause-why asks what made something happen; a reason-why asks what justifies a belief or action"
-    - "Cause-why is for science and reason-why is for math"
-    - "Cause-why is easier and reason-why is harder"
-  answer: 1
-  explanation: "'Why did the ball fall?' asks for a cause (gravity pulled it). 'Why should I share my toys?' asks for a reason (it is kind and fair). Recognizing the difference helps you know what kind of answer to look for."
+    - "The oven was too hot."
+    - "Bread is for eating."
+    - "One should not waste bread."
+  answer: 0
+  explanation: "It tells what brought it about. The others tell what bread is for and what one should do."
 
-- question: "If a 'why?' question does not have a definite answer, it is not worth asking."
+- question: "'Rocks are pointy so that animals do not sit on them.' Is this a good answer to why rocks are pointy?"
   type: true-false
   answer: false
-  explanation: "Some of the most important questions in all of human thinking -- like 'why do we exist?' or 'why is there something rather than nothing?' -- may not have definite answers. But exploring them deepens our understanding and sharpens our thinking."
+  explanation: "Nobody made rocks for that. They broke and wore down into their shapes. Things that people make are for something. Rocks are not."
 
-- question: "'Why do we have schools?' What type of 'why?' question is this?"
+- question: "Why do towns have schools? What does this question ask?"
   type: multiple-choice
   options:
-    - "A cause-why question -- asking what event created schools"
-    - "A purpose-why question -- asking what goal or aim schools are meant to serve"
-    - "A math question"
-    - "A question that has no answer"
-  answer: 1
-  explanation: "This is a purpose-why question: it asks what schools are for, what goals they serve. A cause-why version would be 'what historical events led to the creation of schools?' Both are valid but different questions."
+    - "what schools are for"
+    - "what made one school close"
+    - "why one should be on time"
+  answer: 0
+  explanation: "People set up schools because they want something with them: that children can learn together."
 
 - question: "Anyone, including kids, can explore deep 'why?' questions and discover interesting ideas."
   type: true-false
   answer: true
   explanation: "You do not need to be an expert to ask 'why?' and follow the reasoning. Some of the freshest insights come from people who are encountering a question for the first time, because they have not yet learned to take things for granted."
 
-- question: "Pick one 'why?' question and identify whether it is a cause-why, reason-why, or purpose-why. Then try to go two levels deeper by asking 'why?' about your answer."
+- question: "Ask two different kinds of why about a clock and answer them."
   type: short-answer
-  answer: "A good answer picks a question, correctly identifies its type, and then demonstrates chain reasoning. For example: 'Why do we sleep? This is a cause-why question -- it asks what makes sleep happen. Answer: our bodies need rest to repair and our brains need to process memories. Why do our brains need to process memories? Because experiences during the day create connections that need to be organized. Why do they need to be organized? So we can learn and remember things effectively.'"
-  explanation: "A strong answer correctly classifies the question type and demonstrates the ability to follow a reasoning chain, showing that each 'why?' leads to a deeper level of understanding."
+  answer: "What are the hands for? They point to the time. Why did it stop? The battery is empty."
+  explanation: "The first tells what something is for. The second tells what made something happen."
 ```
 
 ## Explainer
 
-You already know that asking "why?" is powerful. But did you know that not all "why?" questions are the same? When you ask "why did the bridge collapse?", you are looking for a **cause** -- what physical thing made it happen. When you ask "why should I be honest?", you are looking for a **reason** -- a justification for a value or behavior. And when you ask "why do we have hospitals?", you are looking for a **purpose** -- what goal something is trying to achieve. These are three very different types of "why?"
+Why sounds like one question, and it is at least three.
 
-Understanding the difference matters because **the type of "why?" tells you what kind of answer to look for.** A cause-why question gets a scientific or factual answer. A reason-why question gets a philosophical or moral answer. A purpose-why question gets an answer about goals and intentions. If you mix them up, you might end up confused -- looking for a scientific cause when what you really want is a moral justification, or vice versa.
+One asks what made something happen. Why did the kite come down? The wind dropped.
 
-Here is something else interesting: some "why?" questions have clear answers, and some do not. "Why does a ball fall when you drop it?" has a clear answer (gravity). But "why is there something rather than nothing?" is a question that philosophers and scientists have explored for thousands of years without reaching a final answer. **That does not make it a bad question.** In fact, the questions without easy answers are often the most important ones, because they push us to the very edges of human understanding.
+One asks what something is for. Why does a key have teeth? They fit one lock, and people made it for that.
 
-The skill of exploring "why?" questions well involves three things: **recognizing what kind of "why?" you are asking**, **following the reasoning chain** (each answer leads to a new "why?"), and **being comfortable with uncertainty** when the chain runs into a mystery. Every great philosopher, scientist, and inventor has been someone who could not stop asking "why?" -- and who kept exploring even when the answers were not easy. That is a skill you can start practicing right now.
+One asks why something is right or wise. Why keep a promise? Sam is counting on it.
+
+One thing can have more than one answer. Why is there a hole in the birdhouse? A drill made it, and birds need a door. Both are right.
+
+An answer can be true and still not fit. Why should I share my tent? Because tents are made of cloth. That is true, and it is no reason to share.
+
+Be careful with nature. In a study, many children said that rocks are pointy for a purpose, such as to keep animals off. But nobody made rocks for something. Ask what made them so.
+
+You can ask why of each answer. Look whether the kind of why changes.
+
+Some whys have no last word. Why is there anything at all? People have asked this for thousands of years. Then collect ideas and ask what speaks for each one. Keep the best one until you find a better.

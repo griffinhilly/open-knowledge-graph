@@ -1,0 +1,137 @@
+{
+ "title": "Can animals think?",
+ "intro": "Your child is learning to tell what an animal does from what we conclude goes on in its mind, and how to find out more. Thinking is not one thing, so an animal may do one kind and not another.",
+ "errors": {
+  "guess-taken-for-seen": {
+   "means": "We read faces and tails without noticing that we do.",
+   "next": "Ask, \"What exactly did it do? Could a camera show it?\""
+  },
+  "seen-taken-for-guess": {
+   "means": "The action may look clever to your child.",
+   "next": "Ask, \"Could a camera show it?\""
+  },
+  "just-like-us": {
+   "means": "It looks like what we do, so your child may give it a human thought.",
+   "next": "Ask, \"Is there a simpler explanation?\""
+  },
+  "no-mind-at-all": {
+   "means": "Your child may have heard that it is only instinct.",
+   "next": "Ask, \"What did it do that was new?\""
+  },
+  "more-than-the-test": {
+   "means": "One good result can feel like the whole answer.",
+   "next": "Ask, \"How many animals? Which task?\""
+  }
+ },
+ "tasks": {
+  "seen-or-concluded": {
+   "title": "Seen or concluded?",
+   "about": "This checks whether your child can tell what was seen from what was concluded."
+  },
+  "what-does-the-test-show": {
+   "title": "What the test shows",
+   "about": "This checks whether your child can say what a test shows and what it does not show."
+  },
+  "two-explanations": {
+   "title": "Two explanations",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"People tell that {what}.\" This is a test on paper, so you only plan it.",
+   "say": "Ask, \"What might go on in the animal?\" Find two explanations, a simple one and one with more thinking in it. Simple: {simple}. More: {more}. Then plan a test. Ask, \"What do we change, and only that? What would we see if the simple one is right? What if the other one is?\" One test: {test}. Ask, \"Would one animal be enough?\"",
+   "watch": [
+    {
+     "see": "Finds a test in which the two differ.",
+     "means": "Your child is thinking like a researcher.",
+     "next": "Ask, \"What else could it be?\""
+    },
+    {
+     "see": "Has only the clever explanation.",
+     "means": "It is the nicer story.",
+     "next": "Ask, \"How could it happen without any thinking?\""
+    },
+    {
+     "see": "Has only the simple one.",
+     "means": "Your child may have heard that animals only react.",
+     "next": "Ask, \"What would you have to see to change your mind?\""
+    },
+    {
+     "see": "Wants to try it on a pet.",
+     "means": "That is a good idea, with care.",
+     "next": "A grown-up decides. Do nothing that scares the animal, takes away its food or hurts it."
+    }
+   ],
+   "safety": "This is a plan on paper. Look at animals from a distance, and never touch, chase, feed or pick up a wild one."
+  },
+  "what-would-we-have-to-see": {
+   "title": "What would we see?",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Thinking is many things. Today we take one: {kind}.\"",
+   "say": "Your child chooses an animal and draws two pictures. Ask, \"What would it do if it can do this? What would it do if it cannot?\" One idea: {eg}. Ask, \"Could it do the same without this kind of thinking? How would we rule that out? Can a human baby do it? Can a computer?\" End by asking, \"What does our word thinking mean, then? Say it in your own words.\" People who study this differ, too.",
+   "watch": [
+    {
+     "see": "Draws two pictures with a real difference.",
+     "means": "Your child has turned a big word into something one can look for.",
+     "next": "Ask, \"How often would it have to happen?\""
+    },
+    {
+     "see": "Says we can just see that it thinks.",
+     "means": "It feels clear to your child.",
+     "next": "Ask, \"What would somebody say who does not believe it?\""
+    },
+    {
+     "see": "Asks what it feels like for the animal.",
+     "means": "This is a very old question.",
+     "next": "Say, \"Nobody knows for sure.\" Ask, \"How do I know what it is like for you?\""
+    }
+   ]
+  },
+  "thinking-without-a-word": {
+   "title": "Thinking without words",
+   "materials": "What the task needs: paper and a pencil, or spoons, forks and pencils, or scissors for you.",
+   "setup": "Make a rule: from now on nobody says a word, also not whispered.",
+   "say": "Do this task: {task}. When it is done, talk again. Ask, \"Did you hear words in your head, or did you see or feel it?\" Some people say words, some say pictures, and both are fine. Ask, \"What does it mean when an animal has no words? What can it still do, and what may be hard without words?\"",
+   "watch": [
+    {
+     "see": "Says \"I just saw it.\"",
+     "means": "Your child has noticed thinking without words.",
+     "next": "Ask, \"When do you need words?\""
+    },
+    {
+     "see": "Says \"I talked in my head.\"",
+     "means": "Many people do.",
+     "next": "Try again while humming, so that the words are busy."
+    },
+    {
+     "see": "Cannot say how.",
+     "means": "It is hard to notice.",
+     "next": "That is fine. Do another one and stop in the middle to ask."
+    }
+   ],
+   "safety": "You do any cutting. Use table forks only."
+  }
+ },
+ "lines": {
+  "seen": "Could a camera show this, or is it a guess about the animal's mind? Tap one. Then tap the check mark.",
+  "seen.s": "You could see or hear it, count it or film it.",
+  "seen.g": "Nobody can film a thought or a feeling. It may be true, and we find out in a roundabout way.",
+  "test.hans": "What had Hans learned? Tap one. Then tap the check mark.",
+  "test.hans.why": "People held themselves stiffly and relaxed at the right tap, without knowing it. Seeing that is clever, and it is not arithmetic.",
+  "test.sand": "What does this show? Tap one. Then tap the check mark.",
+  "test.sand.why": "About three of four stones went into the water, too many for luck. More tests show how much they understood.",
+  "test.wide": "What does this add? Tap one. Then tap the check mark.",
+  "test.wide.why": "The crows were good at one part and not at another. Thinking can have gaps.",
+  "test.wasp": "What can we say about her? Tap one. Then tap the check mark.",
+  "test.wasp.why": "This wasp did her steps again and again. Some wasps of a related kind did it in other ways.",
+  "test.portia": "What does this speak for? Tap one. Then tap the check mark.",
+  "test.portia.why": "The spider goes on although it cannot see the prey. Many had thought that spiders could only react.",
+  "test.mirror": "What is fair to say? Tap one. Then tap the check mark.",
+  "test.mirror.why": "Dogs go by smell. A test must fit the animal.",
+  "test.three": "What may one write? Tap one. Then tap the check mark.",
+  "test.three.why": "Three animals are few. Say how many did what.",
+  "test.jar": "What does this show? Tap one. Then tap the check mark.",
+  "test.jar.why": "Turning a lid takes several steps. We do not know what it is like for the octopus.",
+  "test.baby": "What does this show? Tap one. Then tap the check mark.",
+  "test.baby.why": "The baby remembers the ball and looks for it, without a word.",
+  "test.rex": "How could they find out? Tap one. Then tap the check mark.",
+  "test.rex.why": "Without the bus, one of the two explanations falls away. Change one thing and look."
+ }
+}

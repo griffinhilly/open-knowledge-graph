@@ -21,57 +21,81 @@ status: draft
 # Standing Up for Others
 
 ## Core Idea
-Standing up for someone means saying or doing something when you see someone being treated unfairly — even when it is uncomfortable or risky. It might mean telling a bully to stop, including someone who is being left out, or telling an adult about something that is not right. You do not have to be the biggest or bravest person in the room to stand up for others — small actions make a big difference.
+Standing up for somebody means doing something so that a person who is treated unfairly is not alone with it. Your own safety comes first. Nobody steps into a fight, so get a grown-up. Small safe things count: do not laugh, sit with the person, say what is true, ask how they are, get a grown-up. Stopping it is the grown-ups' job. If the first one does not help, tell the next one.
 
 ## How It's Best Learned
-Role-play scenarios where someone is being teased, excluded, or treated unfairly and practice different ways to intervene. Discuss the difference between situations where you can handle it yourself and situations where you need an adult. Read stories about children who stood up for others and discuss what gave them the courage. Create a class pledge to be 'upstanders' instead of bystanders.
+1. Begin with a made-up story. Do not act out the hurting, only the help.
+2. Collect safe things: do not laugh; move over; say, "That is not true, I was there"; talk of something else; ask afterward, "Are you all right?"; get a grown-up.
+3. Sort them into what a child can do and what a grown-up must do. Stepping into a fight, holding somebody, following somebody and talking to the other family are for grown-ups only.
+4. Practice one question: "What would you like me to do?"
+5. Say clearly, "If somebody hits, threatens or has a weapon, get away and get help." Call 911 if there is danger now.
+6. Say it also about grown-ups: "If one hurts or shames a child, tell another grown-up. You can always tell me." Never ask, "Has that happened to you?" If your child tells you of such a thing, do not question or test it: listen, believe and act.
+
+If your child did nothing and feels bad, say, "Many people freeze. What could you still do now?" One kind word counts.
+
+If your child tells you what happened to a friend, say thank you, act yourself and tell your child what you will do.
+
+If you are stuck, ask, "How would the person notice that somebody is on their side?"
 
 ## Common Misconceptions
-- Thinking standing up for someone means you have to physically confront the person being unfair; telling an adult or supporting the person afterward counts too.
-- Believing that standing up for others will always make the situation worse; research shows that bystander intervention usually improves the outcome.
-- Assuming you should only stand up for your friends; fairness applies to everyone, not just people you know well.
+- Your child thinks one has to step in between. Say, "Never. Get a grown-up. That is standing up for somebody."
+- Your child thinks only the strong can do it. Ask, "What is hard about sitting down beside somebody?"
+- Your child thinks it will surely stop it. Say, "It often helps, and sometimes it goes on all the same." If it does not, that is not your child's fault. Tell them to tell a grown-up.
+- Your child thinks it is only for friends. Ask, "Would it be less unfair if you did not like the person?"
+- Your child thinks telling is telling tales. Say, "Telling tales gets somebody into trouble. This gets somebody out of it."
+- Your child thinks grown-ups are always right. Say, "No. If one hurts a child, tell another one."
 
 ## Questions
 
 ```yaml
 - question: "What does standing up for someone mean?"
   type: multiple-choice
-  options: ["Always physically fighting the person who is being unfair", "Saying or doing something when you see someone being treated unfairly", "Staying quiet so you do not get in trouble", "Only helping people you know really well"]
-  answer: 1
-  explanation: "Standing up for someone means saying or doing something when you see unfairness — that could be telling someone to stop, including someone who is left out, or telling an adult about the situation."
+  options: ["Fighting the person who is being unfair, as hard as you can", "Staying quiet so that you do not get into trouble", "Helping so that the person is not alone with it", "Helping only your best friends"]
+  answer: 2
+  explanation: "It can be small: sit beside them, say what you saw, get a grown-up. Nobody has to fight." 
 
 - question: "To stand up for someone, you have to be the biggest or bravest person."
   type: true-false
   answer: false
-  explanation: "You do not have to be big or super brave. Small actions like including someone, saying 'stop that', or telling an adult make a big difference."
+  explanation: "You do not have to be big or super brave. Small safe things count: sit with the person, say what you saw, get a grown-up."
 
-- question: "True or false: Standing up for others will always make the situation worse."
+- question: "If you tried to help and it goes on, that is your fault."
   type: true-false
   answer: false
-  explanation: "Research shows that when bystanders speak up, the situation usually improves. People are less likely to be mean when someone says it is not okay."
+  explanation: "It does not always stop when somebody helps. You did a good thing. Stopping it is a job for grown-ups, so tell one, and the next one if the first does not help." 
 
-- question: "You see someone being teased during lunch and they look sad. What are good ways to stand up for them?"
+- question: "Two big boys are hitting somebody. How do you help best?"
   type: multiple-choice
-  options: ["Ignore it because it is not your problem", "Join in with the teasing so you do not get teased", "Ask them to sit with you or tell a teacher", "Laugh so the mean kids do not target you"]
-  answer: 2
-  explanation: "Including the person (asking them to sit with you) or telling an adult are both ways to stand up for someone without getting into a physical confrontation."
+  options: ["Run and tell a grown-up about it at once", "Jump in between them, because you are brave", "Hold the bigger one from behind until it stops", "Film it, so that there is proof"]
+  answer: 0
+  explanation: "A child who steps in can get badly hurt. A grown-up can stop it. If nobody is near and there is danger, call 911." 
 
-- question: "Describe a time you stood up for someone, or a time you wish you had."
+- question: "Some children laugh at how Ben talks. Name two safe things that somebody nearby could do."
   type: short-answer
-  answer: "I saw someone sitting alone at lunch looking sad. I asked them to sit with my friends. They felt better and we found out they were new."
-  explanation: "A good answer shows a concrete action taken or wished for, and demonstrates understanding that small acts of kindness count as standing up for people."
+  answer: "Not laugh, and ask Ben to come along to another place. Tell a teacher what happened."
+  explanation: "A good answer is safe and helps Ben. It need not stop the others, because grown-ups have to do that." 
 ```
 
 ## Explainer
 
-**Standing up for someone means saying or doing something when you see someone being treated unfairly — even when it is uncomfortable or risky**. It might mean telling a bully to stop, including someone who is being left out, or telling an adult about something that is not right. You do not have to be the biggest or bravest person in the room to stand up for others — small actions make a huge difference.
+The window is broken, and all point at Raj. You saw that the wind did it, and you say so. That is **standing up for somebody**.
 
-**There are many ways to stand up for someone**, and not all of them look like a big confrontation. Including someone who is alone is standing up for them. Saying 'Stop, that is not funny' is standing up for them. Telling a teacher about bullying is standing up for them. Sitting with someone everyone else is ignoring is standing up for them. These quiet actions often work better than big confrontations.
+You can do it in many ways.
 
-**Standing up for others takes courage**. You might worry that the mean kids will target you next. You might worry people will think you are weird for being kind. These are real worries, and they make it harder to speak up. But here is the thing: **when even one person stands up, others often follow**. When people see that someone thinks the teasing is not okay, they are less likely to keep doing it. One person standing up can change everything.
+- Do not laugh.
+- Move over and say, "Sit here."
+- When a story goes around, say, "We do not know that."
+- Talk of something else.
+- Ask afterward, "Are you all right? What would you like me to do?"
 
-**Standing up for others does not mean only helping your friends**. It means speaking up when fairness is on the line. Maybe it is someone you do not know well. Maybe it is someone you do not even like that much. **Fairness and kindness apply to everyone, not just people you choose as friends**. Everyone deserves to be treated with respect.
+You need not like the person, because unfair is unfair. You need not be big or loud. You may be afraid. Then tell a grown-up, and that is standing up for somebody, too.
 
-**One of the most important things to know is when to get an adult**. If someone is being hurt, if bullying is severe, or if you are unsure what to do, **telling an adult is standing up for someone too**. It is not tattling or being weak — it is being smart and getting help from people with more power.
+**Your safety comes first.** Never step into a fight, do not hold or push anybody, and do not follow anybody. If somebody hits, threatens or has a weapon, get away and get a grown-up. Call 911 if there is danger now.
 
-**Standing up for others is one of the bravest things you can do**. It shows that you care about fairness, that you have compassion, and that you are willing to be uncomfortable to do the right thing. The world needs more people like that. When you stand up for others, you are not just helping them in that moment — you are helping create a community where everyone feels safer and kinder.
+Say where, who and what you saw. If the first grown-up does not help, tell the next one. Sometimes it goes on although you helped. That is not your fault, and grown-ups have to stop it.
+
+Grown-ups can do wrong too. If a teacher, a coach or somebody in a family hurts, scares or shames a child, do not argue with that person. Tell another grown-up you trust.
+
+A friend may say, "Somebody hurts me, but tell nobody." Tell a grown-up all the same, at once.
+
+A pencil helps, too. If a bench can only be reached by steps, write a letter with a grown-up and ask for a second one.

@@ -1,0 +1,568 @@
+{
+ "topic": "primary-sources-photos-letters-artifacts",
+ "understand": {
+  "first": "a primary source is something from the time itself: made, written, worn or used by people who were there; a secondary source was made later about it",
+  "about": "it depends on the question: a movie of 1995 about Rome tells about 1995, not about Rome",
+  "three": "look in three steps: what do I see? what do I think? what do I want to know?",
+  "maker": "ask who made it, for whom and why; a photo is framed and posed, a letter leaves things out",
+  "more": "one source is one view; look for a second one and for people who left no letters",
+  "care": "old things are looked at with care and with a grown-up; what is found in the ground stays where it is"
+ },
+ "can": {
+  "first": {
+   "claim": "recognize",
+   "does": "tells a source from the time from a later one"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "says what a source shows, and no more"
+  },
+  "look": {
+   "claim": "produce",
+   "does": "looks closely before naming, and keeps seeing and guessing apart"
+  },
+  "photo": {
+   "claim": "explain",
+   "does": "reads an old photo in three rounds and asks what is outside it"
+  },
+  "letter": {
+   "claim": "explain",
+   "does": "reads what a letter says, what it leaves out and for whom it was"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "looks for sources that could answer a question, also for people who left no letters"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "old-is-enough": {
+   "looks": "takes everything that tells of old times for a primary source",
+   "suggests": "old story sounds like old thing",
+   "next": "ask: was the one who made it there?"
+  },
+  "young-does-not-count": {
+   "looks": "leaves out things because they are new or ordinary",
+   "suggests": "thinks sources must be old or famous",
+   "next": "ask: what will people in 100 years want to have from today?"
+  },
+  "says-more-than-it-shows": {
+   "looks": "claims more than the source shows",
+   "suggests": "fills the gaps with its own ideas",
+   "next": "ask: put your finger on it: where do you see that?"
+  },
+  "trusts-it-blindly": {
+   "looks": "thinks a source from the time must be true",
+   "suggests": "they were there, after all",
+   "next": "ask: why might somebody have written it like that?"
+  },
+  "throws-it-out": {
+   "looks": "drops a source because it is not perfect",
+   "suggests": "was let down by it",
+   "next": "ask: what can it still tell us?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "from-then-or-made-later",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "when",
+    "groups": {
+     "then": "from the time itself",
+     "later": "made later about it"
+    },
+    "items": [
+     {
+      "t": "The flood of 1937: a photo taken from a roof that day",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "The flood of 1937: a movie with actors, 2010",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "The flood of 1937: a letter from May 1937",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "The flood of 1937: a chapter in your schoolbook",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "Life in Rome: a shoe found in the mud of a fort",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "Life in Rome: a painting of soldiers from 1880",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "Life in Rome: a note on thin wood from the year 100",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "Life in Rome: a plastic helmet from the toy store",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "School in 1955: a report card from 1955",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "School in 1955: a website that explains it",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "School in 1955: a lunch box used that year",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "School in 1955: a novel written last year",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "A strike in 1912: a sign that a worker carried",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "A strike in 1912: a statue put up in 1990",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "A strike in 1912: the newspaper of the next morning",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "A strike in 1912: a talk by a teacher today",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "Your class this year: a note passed at lunch",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "Your class this year: a book about it in 2090",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     },
+     {
+      "t": "Your class this year: a chat between two of you",
+      "g": "then",
+      "e": {
+       "later": "young-does-not-count"
+      }
+     },
+     {
+      "t": "Your class this year: a play about it in 50 years",
+      "g": "later",
+      "e": {
+       "then": "old-is-enough"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-can-it-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tells",
+    "items": [
+     {
+      "id": "onfim",
+      "show": "About 1250 a boy named Onfim scratched letters into birch bark. Beside them he drew himself as a rider and as a wild beast.",
+      "a": "He practiced writing, and he drew",
+      "no": {
+       "All children could write then": "says-more-than-it-shows",
+       "He was a rider in a war when he was small": "trusts-it-blindly"
+      }
+     },
+     {
+      "id": "claudia",
+      "show": "About the year 100 Claudia Severa asked a friend in a Roman fort to come to her birthday. The thin piece of wood was found in the 1900s.",
+      "a": "Birthdays were kept in that family",
+      "no": {
+       "All Romans had big birthday parties": "says-more-than-it-shows",
+       "Nothing, for it is only an invitation": "throws-it-out"
+      }
+     },
+     {
+      "id": "mother",
+      "show": "A photo of 1936 shows a worried woman with her children in a camp. The photographer did not write down her name. Later the woman said that she had not liked how it was used.",
+      "a": "Who she was and what she thought",
+      "no": {
+       "That she looked worried on that day": "says-more-than-it-shows",
+       "Nothing, for a photo shows everything": "trusts-it-blindly"
+      }
+     },
+     {
+      "id": "smile",
+      "show": "A family photo of 1890. Nobody smiles. All wear their best clothes.",
+      "a": "They dressed up for the photo",
+      "no": {
+       "They were an unhappy family": "says-more-than-it-shows",
+       "They wore such clothes every day": "trusts-it-blindly"
+      }
+     },
+     {
+      "id": "letter",
+      "show": "A soldier writes home: “I am well, the food is fine.” In his diary of that day: “Cold. Bread again. I could not sleep.”",
+      "a": "He did not want to worry them",
+      "no": {
+       "The letter must have been written by another man": "throws-it-out",
+       "The diary must be a lie": "trusts-it-blindly"
+      }
+     },
+     {
+      "id": "list",
+      "show": "A farmer’s book from 1850 lists 40 cows, 12 pigs and the first names of 9 enslaved people, with prices.",
+      "a": "What those nine people thought and felt",
+      "no": {
+       "That people were put on a list like cows and pigs": "says-more-than-it-shows",
+       "Anything that we can use": "throws-it-out"
+      }
+     },
+     {
+      "id": "two",
+      "show": "About the same game one newspaper says: “A great win!” The other one says: “A lucky win.”",
+      "a": "See what both agree on",
+      "no": {
+       "Believe the one you read first": "trusts-it-blindly",
+       "Believe neither of them": "throws-it-out"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "A small spoon with tooth marks is found in an old house. There is no name on it.",
+      "a": "Maybe a small child used it",
+      "no": {
+       "A girl named Ann used it": "says-more-than-it-shows",
+       "It tells nothing without a name": "throws-it-out"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "Tom says: “Our chat from last week is no source. It is not old.”",
+      "a": "No, it shows how you talked",
+      "no": {
+       "Yes, a source has to be 100 years old": "young-does-not-count",
+       "Yes, for nobody famous is in it": "young-does-not-count"
+      }
+     },
+     {
+      "id": "memory",
+      "show": "Mrs. Lee was at the big storm as a girl. She tells about it 60 years later. She is sure that it was a Monday; the newspaper says Friday.",
+      "a": "What she saw, and the paper’s day",
+      "no": {
+       "Nothing, for she got the day wrong": "throws-it-out",
+       "All, for she was there": "trusts-it-blindly"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "mystery-thing",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a darning egg, a honey dipper or a tea strainer"
+     },
+     {
+      "thing": "a cassette, a slide or a floppy disk"
+     },
+     {
+      "thing": "a key with no lock, or a ticket from a trip"
+     },
+     {
+      "thing": "a picture of an old tool, from a museum page, with the title covered"
+     }
+    ]
+   },
+   "materials": "one thing that your child does not know, checked by you; a sheet with three columns: I see, I think, I want to know",
+   "setup": "for example: {thing} | you know what it is and do not tell",
+   "ask": "column 1, two minutes: only what one can see, feel or measure, without a guess | column 2: guesses, each with: because I see… | column 3: questions | you answer only yes or no to three questions | then your child says what it may have been for, and how sure it is, from 0 to 10 | tell; ask: which clue was the best? which one led you off the track?",
+   "watch": [
+    {
+     "see": "says: I think, because I see",
+     "means": "keeps the two apart",
+     "next": "ask: which other thing would leave the same mark?"
+    },
+    {
+     "see": "calls out a name at once",
+     "means": "wants to solve it",
+     "next": "say: may be; first five things that you see"
+    },
+    {
+     "see": "says: I do not know",
+     "means": "thinks there is a right answer",
+     "next": "ask: where would a hand hold it? what is worn?"
+    }
+   ],
+   "safety": "you check it first: no blades or points, no broken glass, no old paint (it may hold lead), no battery, medicine or weapon | small parts are a choking risk for a child under 3 or one who mouths things | hands washed afterward | no digging around in attics or sheds"
+  },
+  {
+   "id": "read-a-photo",
+   "can": "photo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "people at work",
+      "ask": "did they stop for it, or did they go on?"
+     },
+     {
+      "what": "a street",
+      "ask": "why this street, on this day?"
+     },
+     {
+      "what": "children in a school",
+      "ask": "who told them how to stand?"
+     },
+     {
+      "what": "a feast or a march",
+      "ask": "would somebody else have taken it from the other side?"
+     }
+    ]
+   },
+   "materials": "an old photo from a library book or a museum page, found by you; a sheet of paper",
+   "setup": "cover the words under it | choose a photo with {what}",
+   "ask": "round 1: divide it into four parts with paper strips; child tells what is in each | round 2: ask: who held the camera? what did this person want us to see? {ask} | round 3: child writes a line to go under it, with only what is sure | uncover the real line: what is new? is there something in it one cannot see? | ask: what could be just outside the picture?",
+   "watch": [
+    {
+     "see": "asks about the person with the camera",
+     "means": "knows that a photo has a maker",
+     "next": "ask: what would the people in it have liked to show?"
+    },
+    {
+     "see": "tells a whole story",
+     "means": "has a lively mind",
+     "next": "ask: which part do you see, and which part do you add?"
+    },
+    {
+     "see": "sees something sad in it",
+     "means": "takes it in",
+     "next": "stop and talk; look for what the people did for each other"
+    }
+   ],
+   "safety": "you look at the photo first: no dead or badly hurt people | no family photos needed"
+  },
+  {
+   "id": "a-letter-with-gaps",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "Dear Rosa, the ship took eleven days. I have found work in a bakery and a bed at Mrs. Klein’s. The bread here is soft and has no taste. Tell Mother that I eat well. Is the dog still waiting at the gate? Your brother Anton"
+     },
+     {
+      "text": "Dear Grandpa, the new house has a light that you turn on at the wall! Father says we must not touch it all the time. I have not found any friends yet, but there is a good tree. Does my hen lay? Your Ida"
+     },
+     {
+      "text": "Dear Sam, they have put the telephone in at the store. Eleven people stood around it and nobody knew what to say. In the end Mr. Ott shouted: hello. I will write to you anyway, for a call costs too much. Ben"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "a made-up letter; read it out, then lay it down: “{text}”",
+   "ask": "ask: who writes? to whom? how can you tell? | ask: when may that be? which word helps? | ask: what does the writer not say, but one can feel it? | child writes the answer to the letter, with one question in it | ask: what would we need to find out whether it is true?",
+   "watch": [
+    {
+     "see": "points to a word for each answer",
+     "means": "reads like a historian",
+     "next": "ask: which word could also mean something else?"
+    },
+    {
+     "see": "says: she is sad, and does not know why",
+     "means": "has a good ear",
+     "next": "ask: at which sentence did you think so?"
+    },
+    {
+     "see": "thinks the letter is real",
+     "means": "it sounds real",
+     "next": "say: I read a made-up one; how could one have found that out?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-source-would-help",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "what did children eat in 1900?",
+      "who": "for you: poor families have left few letters; school lists, shop bills and memories help"
+     },
+     {
+      "q": "how did a village move away when a dam was built?",
+      "who": "for you: ask also the people who had to go, not only the company"
+     },
+     {
+      "q": "what did Ojibwe families do in the spring 200 years ago?",
+      "who": "for you: much was told by heart, not written; Ojibwe people tell and do much of it today, such as boiling maple sap into sugar"
+     },
+     {
+      "q": "what was it like to work in a mill at twelve?",
+      "who": "for you: photos and interviews from about 1910 exist; ask who took them and why"
+     }
+    ]
+   },
+   "materials": "eight slips of paper: photo, letter, diary, newspaper, old map, tool or toy, song or story told by heart, list or bill",
+   "setup": "the question: {q}",
+   "ask": "child picks three slips that may help, and says for each: what could it tell? what could it not tell? | ask: whose voice is not in these three? {who} | ask: which slip could help there? | ask: where would one look: library, museum, a Native nation, an old person? | if you both like, look for one real source together",
+   "watch": [
+    {
+     "see": "chooses two kinds that complete each other",
+     "means": "knows that one is not enough",
+     "next": "ask: what if the two do not agree?"
+    },
+    {
+     "see": "always takes the photo",
+     "means": "one sees something at once",
+     "next": "ask: does it tell what people thought?"
+    },
+    {
+     "see": "says: nobody knows",
+     "means": "may be right for a part of it",
+     "next": "ask: which part could one know?"
+    }
+   ],
+   "safety": "on the internet together"
+  }
+ ],
+ "left_out": {
+  "a photo or an object from your own family": "not every family has such things or wants to show them; the family lessons have voluntary ways",
+  "digging through an attic": "taken out: old paint, sharp tools, dust",
+  "keeping things found in the ground": "they belong where they are; a museum can be told"
+ },
+ "sources": [
+  "https://www.nps.gov/teachers/classrooms/primary-and-secondary-sources-in-archeology.htm",
+  "https://en.wikipedia.org/wiki/Onfim",
+  "https://en.wikipedia.org/wiki/Vindolanda_tablets",
+  "https://en.wikipedia.org/wiki/Migrant_Mother",
+  "plain reasoning",
+  "from memory, please check: few people smiled in early photos",
+  "https://www.mnhs.org/mnopedia/search/index/thing/maple-sugaring-and-ojibwe (summary only)",
+  "https://www.nps.gov/articles/000/iskigamizigan-sugarbush.htm"
+ ],
+ "lines": {
+  "when": "is it from the time itself, or made later?",
+  "when.then": "somebody made or used it at that time",
+  "when.later": "somebody made it afterward, from what others had left",
+  "tells.onfim": "What can we tell?",
+  "tells.onfim.why": "he was about six or seven and lived in Novgorod; one boy’s homework does not speak for all children",
+  "tells.claudia": "What does it tell us?",
+  "tells.claudia.why": "an ordinary note can tell what no history book of the time did",
+  "tells.mother": "What could the photo not tell us?",
+  "tells.mother.why": "she was Florence Owens Thompson, born in what is now Oklahoma; it took over 40 years until people knew her name",
+  "tells.smile": "What can we say?",
+  "tells.smile.why": "a photo was something special, and people sat still for it; it does not show an ordinary day",
+  "tells.letter": "How can both be real?",
+  "tells.letter.why": "ask of each source: for whom was it?",
+  "tells.list": "What does the book not tell?",
+  "tells.list.why": "the book shows the view of the man who kept it; one has to look for their voices elsewhere: in interviews, songs and letters",
+  "tells.two": "What do you do?",
+  "tells.two.why": "that they won is sure; how it felt depends on who writes",
+  "tells.spoon": "What is a careful guess?",
+  "tells.spoon.why": "maybe is a good word; the marks and the size speak for it",
+  "tells.phone": "Is he right?",
+  "tells.phone.why": "for somebody who asks how children talked this year, it is just the thing",
+  "tells.memory": "What can we use?",
+  "tells.memory.why": "people remember some things well and others not; so one lays sources side by side"
+ }
+}

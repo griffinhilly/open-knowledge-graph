@@ -22,24 +22,34 @@ status: draft
 # Old vs New Technology
 
 ## Core Idea
-Technology means the tools and machines people create to solve problems and make life easier. Long ago, people used simple tools like candles for light, washboards for laundry, and letters sent by horse for communication. Today, we have electric lights, washing machines, and instant messages. By comparing old and new technology, we can see how inventions build on each other and how people have always been creative problem-solvers.
+Technology is what people make to get a job done. Compare an old thing and a new one by the job. New things are built from old ideas. Something is won and something is lost with each change, and not for all alike.
 
 ## How It's Best Learned
-Set up a "technology museum" in the classroom with old objects (or pictures of them) next to their modern replacements: a typewriter and a laptop, a rotary phone and a smartphone, a record player and a music streaming app. Let children handle safe old objects and discuss what problem each one solved. Play a matching game: match the old technology to the new technology that replaced it.
+1. Pick a job, not a machine, such as hearing music, finding the way or keeping milk cold.
+2. Ask, "How was it done 20, 100 and 1,000 years ago?"
+3. Look for the idea that went from one thing to the next. The keys of a typewriter are on your phone.
+4. For each thing, make two lists: what is good and what is lost.
+5. Ask, "Who cannot use the new one? How could it be changed?" You can find out by talking it through. Nobody walks around with closed eyes or bound hands.
+6. Old things are only for looking until a grown-up has checked them for sharp edges, old paint, batteries and cords.
+
+If you are stuck, ask somebody older, "Which thing do you miss?"
 
 ## Common Misconceptions
-- Children may think old technology did not work well (old tools solved real problems effectively with what was available at the time).
-- Some children believe new technology appears out of nowhere (each invention builds on earlier ideas and inventions).
-- Children may think technology only means electronic devices (a wheel, a plow, and a pencil are all technology too).
+- Your child thinks old things did not work. Tell them that people flew to the moon with slide rules at hand.
+- Your child thinks an invention comes out of nowhere. Explain that cards with holes ran looms before they ran computers.
+- Your child thinks one person did it. Say that several people were working on a telephone in 1876.
+- Your child thinks new is better at everything. Point out that a paper map needs no battery.
+- Your child thinks old means gone. Tell them that people still use the abacus and buy records.
+- Your child thinks a thing that works for them works for all. Ask, "Who cannot see, hear, reach or pay for it?"
 
 ## Questions
 
 ```yaml
-- question: "Which pair shows an old technology and the new technology that replaced it?"
+- question: "Phones once had one number per key and a cord in the wall. What did a cord phone do better than a cell phone?"
   type: multiple-choice
-  options: ["A bicycle and a skateboard", "A candle and an electric light bulb", "A book and a pencil", "A hat and a coat"]
-  answer: 1
-  explanation: "A candle was used for light long ago, and an electric light bulb is the newer technology that replaced it for most lighting needs. Both solve the same problem — providing light — but in different ways."
+  options: ["It never ran out of battery", "It took much better photos", "It could be used on the bus", "It showed who was calling"]
+  answer: 0
+  explanation: "An old phone with a cord had no battery that could run down. New things win something and lose something."
 
 - question: "Technology only means computers and electronic devices."
   type: true-false
@@ -51,11 +61,11 @@ Set up a "technology museum" in the classroom with old objects (or pictures of t
   answer: "People invented new technology to solve problems faster, more easily, or more safely. For example, electric lights replaced candles because they were brighter, safer, and did not need to be relit."
   explanation: "A good answer explains that people invent new technology to improve on the old — to be faster, safer, easier to use, or able to do things the old technology could not do. The key idea is that invention is driven by the desire to solve problems better."
 
-- question: "What was used to wash clothes before washing machines were invented?"
+- question: "Cards with holes ran weaving looms in 1804. What did people do with the idea in 1890?"
   type: multiple-choice
-  options: ["A dishwasher", "People washed clothes by hand using water, soap, and a washboard", "A vacuum cleaner", "Clothes did not need to be washed"]
-  answer: 1
-  explanation: "Before washing machines, people washed clothes by hand. They would scrub clothes on a washboard, a ridged board that helped loosen dirt, using water and homemade soap. It was hard, time-consuming work."
+  options: ["They forgot all about the cards for good", "They made warmer cloth for the winter", "They sent letters with them in the mail", "They used such cards to count people"]
+  answer: 3
+  explanation: "Machines read the holes for the US census. Later such cards fed computers. Ideas get borrowed." 
 
 - question: "Every new invention is created from scratch with no connection to older inventions."
   type: true-false
@@ -65,12 +75,27 @@ Set up a "technology museum" in the classroom with old objects (or pictures of t
 
 ## Explainer
 
-Think about all the tools and machines you use in a single day. You might turn on an **electric light**, use a **microwave** to heat your food, ride in a **car** to school, and look something up on a **computer**. Now imagine doing all of those things without any of that technology. How would you see in the dark? How would you cook? How would you get to school? How would you find information?
+Do not ask which thing is better. Ask, **"Which job does it do?"** Here are some older things and their jobs.
 
-People who lived long ago faced all the same challenges — they needed light, food, transportation, and information — but they solved those problems with different **technology**. For light, they used **candles and oil lamps**. For cooking, they used **wood-burning stoves and open fires**. For transportation, they used **horses, boats, and their own two feet**. For information, they relied on **books, letters, and word of mouth**.
+- Music at home: a **phonograph**, from 1877
+- A movie at home: a **videotape**
+- A large sum: a **slide rule**
+- The way: a **paper map**
+- A question: an **encyclopedia**
+- A clean letter: a **typewriter**
+- Quick news: a **telegram**
+- Cold milk: an **icebox** with a block of ice
+- Clean shirts: a **washboard**
+- The hour: a **sundial**
+- A picture: **film** in a camera
+- Counting all people: **punched cards**
 
-The word "technology" does not just mean gadgets and screens. **Technology is any tool people create to solve a problem.** A stone axe is technology. A wheel is technology. A plow, a sail, a printing press — all technology. Humans have been inventing technology for thousands of years, and each new invention built on the ideas that came before it.
+**Ideas travel.** Cards with holes ran a loom in 1804, counted people in 1890 and later fed computers. The row of keys on your screen comes from typewriters.
 
-That is one of the most interesting things about technology: **it builds on itself**. The telephone was invented because people wanted to talk over long distances. Then someone improved the telephone so it did not need a wire — the cell phone. Then someone added a camera, a computer, and the internet to the cell phone — the smartphone. Each step made the technology more powerful, but they are all connected.
+Think of calls. First, people at a board plugged them in. Then came dials, buttons and voices. The people at the boards lost their work.
 
-When you compare old technology with new technology, you can see a pattern: people identify a **problem**, create a **tool** to solve it, and then keep **improving** that tool over time. This pattern has been going on throughout all of human history, and it continues today. The technology of the future will build on the technology you use right now.
+**Something is won and something is lost.** You can take 500 photos, but you may spend less time on each. You can use GPS, but not without a battery. Old ways live on, too: the abacus, braille, records and paper.
+
+**Ask who is left out.** A glass screen has nothing to feel for somebody who is blind. Words under TV shows were made for Deaf people and now help many.
+
+People can ask for better things. That, too, is how technology changes.

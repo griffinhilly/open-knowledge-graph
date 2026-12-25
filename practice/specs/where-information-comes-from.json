@@ -1,0 +1,685 @@
+{
+ "topic": "where-information-comes-from",
+ "understand": {
+  "chain": "each piece of information has come a way: somebody saw it, measured it or worked it out, and others passed it on",
+  "how": "the best question is: how do they know? seen it, heard it from somebody, or worked it out from traces",
+  "fit": "no source is best for everything: for train times the timetable, for the meaning of a word the dictionary, for what it was like the one who was there",
+  "limits": "one who was there knows what it was like, and saw only a part; one who has compared many knows more of the whole",
+  "copies": "ten pages that copied from one are one source, not ten",
+  "date": "old can be fine for a poem and useless for a timetable",
+  "bot": "a chatbot puts together text that sounds right; it can make things up; check it with a source that shows how it knows"
+ },
+ "can": {
+  "how": {
+   "claim": "recognize",
+   "does": "tells seeing, hearsay and working out apart"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "finds the source that fits the question"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "sees where a source is weak for this question"
+  },
+  "trail": {
+   "claim": "produce",
+   "does": "follows a fact back to where it began"
+  },
+  "whisper": {
+   "claim": "explain",
+   "does": "shows how a message changes on its way"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "works something out from traces and says how sure"
+  }
+ },
+ "errors": {
+  "hearsay-for-seen": {
+   "looks": "takes what was passed on for something seen",
+   "suggests": "it is told as if one had been there",
+   "next": "ask: was this person there?"
+  },
+  "worked-out-for-seen": {
+   "looks": "takes a conclusion for something seen",
+   "suggests": "it seems so clear",
+   "next": "ask: did somebody watch it happen, or are there only traces?"
+  },
+  "many-copies-many-sources": {
+   "looks": "counts copies as if they were sources",
+   "suggests": "many seem to agree",
+   "next": "ask: from whom did each one have it?"
+  },
+  "famous-knows-all": {
+   "looks": "trusts somebody for being known, sure or well spoken",
+   "suggests": "it sounds right",
+   "next": "ask: how do they know this?"
+  },
+  "never-too-old": {
+   "looks": "does not look at the date",
+   "suggests": "it is printed",
+   "next": "ask: could it have changed since then?"
+  },
+  "one-best-for-all": {
+   "looks": "has one best source for everything",
+   "suggests": "it has often been right",
+   "next": "ask: is it made for this question?"
+  },
+  "trust-nobody": {
+   "looks": "throws a source away because it can be wrong",
+   "suggests": "mistakes make one careful",
+   "next": "ask: what is it good for all the same?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "picks a close neighbor of the right answer",
+   "suggests": "may be settling on the first one that seems to fit",
+   "next": "read all three, then try each one before choosing"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer the clue does not fit",
+   "suggests": "may be new, or a guess",
+   "next": "read the clue again and say in own words what it tells"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-do-they-know",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "know",
+    "groups": {
+     "s": "was there: saw, heard or measured it",
+     "h": "got it from somebody else",
+     "w": "worked it out from traces"
+    },
+    "items": [
+     {
+      "t": "“I counted nine ducks on the pond this morning.”",
+      "g": "s",
+      "e": {
+       "h": "hearsay-for-seen",
+       "w": "worked-out-for-seen"
+      }
+     },
+     {
+      "t": "“Right beside the band it was so loud that my ears rang.”",
+      "g": "s",
+      "e": {
+       "h": "hearsay-for-seen",
+       "w": "worked-out-for-seen"
+      }
+     },
+     {
+      "t": "“My thermometer shows 41 degrees.”",
+      "g": "s",
+      "e": {
+       "h": "hearsay-for-seen",
+       "w": "worked-out-for-seen"
+      }
+     },
+     {
+      "t": "“We watched the egg hatch.”",
+      "g": "s",
+      "e": {
+       "h": "hearsay-for-seen",
+       "w": "worked-out-for-seen"
+      }
+     },
+     {
+      "t": "“The box is six pounds, so says my scale.”",
+      "g": "s",
+      "e": {
+       "h": "hearsay-for-seen",
+       "w": "worked-out-for-seen"
+      }
+     },
+     {
+      "t": "“I heard the bell ring twice.”",
+      "g": "s",
+      "e": {
+       "h": "hearsay-for-seen",
+       "w": "worked-out-for-seen"
+      }
+     },
+     {
+      "t": "“I was on the boat when the whale came up.”",
+      "g": "s",
+      "e": {
+       "h": "hearsay-for-seen",
+       "w": "worked-out-for-seen"
+      }
+     },
+     {
+      "t": "“I have it from my cousin: the bridge is closed.”",
+      "g": "h",
+      "e": {
+       "s": "hearsay-for-seen",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "“In the book it says that whales sing.”",
+      "g": "h",
+      "e": {
+       "s": "hearsay-for-seen",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "“Everybody at school is talking about it.”",
+      "g": "h",
+      "e": {
+       "s": "hearsay-for-seen",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "“I got a call: snow has fallen in the hills.”",
+      "g": "h",
+      "e": {
+       "s": "hearsay-for-seen",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "“Grandma told me how her street used to look.”",
+      "g": "h",
+      "e": {
+       "s": "hearsay-for-seen",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "“I read it on a poster.”",
+      "g": "h",
+      "e": {
+       "s": "hearsay-for-seen",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "“A friend of a friend has met her.”",
+      "g": "h",
+      "e": {
+       "s": "hearsay-for-seen",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "“The street is wet all over, so it has rained.”",
+      "g": "w",
+      "e": {
+       "s": "worked-out-for-seen",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“I see crumbs and an open lid: somebody was at the box.”",
+      "g": "w",
+      "e": {
+       "s": "worked-out-for-seen",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“These bones are huge. The animal was, too.”",
+      "g": "w",
+      "e": {
+       "s": "worked-out-for-seen",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“I count 80 rings: the tree is about 80 years old.”",
+      "g": "w",
+      "e": {
+       "s": "worked-out-for-seen",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“Small footprints beside big ones: two were here.”",
+      "g": "w",
+      "e": {
+       "s": "worked-out-for-seen",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“The candle is half gone. It burned for hours.”",
+      "g": "w",
+      "e": {
+       "s": "worked-out-for-seen",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“There are sea shells in this rock: here was once a sea.”",
+      "g": "w",
+      "e": {
+       "s": "worked-out-for-seen",
+       "h": "wrong-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-source-that-fits",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "fits",
+    "pairs": [
+     {
+      "q": "what does the word gloomy mean?",
+      "a": "dictionary",
+      "near": [
+       "encyclopedia",
+       "map"
+      ]
+     },
+     {
+      "q": "when does the last bus leave today?",
+      "a": "timetable",
+      "near": [
+       "calendar",
+       "diary"
+      ]
+     },
+     {
+      "q": "which town lies north of the lake?",
+      "a": "map",
+      "near": [
+       "encyclopedia",
+       "timetable"
+      ]
+     },
+     {
+      "q": "on which weekday is June 1 this year?",
+      "a": "calendar",
+      "near": [
+       "timetable",
+       "dictionary"
+      ]
+     },
+     {
+      "q": "how warm is it on the balcony right now?",
+      "a": "thermometer",
+      "near": [
+       "weather forecast",
+       "calendar"
+      ]
+     },
+     {
+      "q": "will it rain tomorrow?",
+      "a": "weather forecast",
+      "near": [
+       "thermometer",
+       "diary"
+      ]
+     },
+     {
+      "q": "how does this new alarm clock get set?",
+      "a": "manual",
+      "near": [
+       "timetable",
+       "dictionary"
+      ]
+     },
+     {
+      "q": "a first overview: what are volcanoes?",
+      "a": "encyclopedia",
+      "near": [
+       "dictionary",
+       "manual"
+      ]
+     },
+     {
+      "q": "what did Grandpa feel on his first day at sea?",
+      "a": "diary",
+      "near": [
+       "encyclopedia",
+       "map"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "on which page is the part about owls?",
+      "a": "index of the book",
+      "near": [
+       "encyclopedia",
+       "dictionary"
+      ]
+     },
+     {
+      "q": "which team won last night?",
+      "a": "today’s newspaper",
+      "near": [
+       "diary",
+       "encyclopedia"
+      ]
+     },
+     {
+      "q": "which books by this writer can I borrow?",
+      "a": "library catalog",
+      "near": [
+       "index of the book",
+       "today’s newspaper"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-weak-spot",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "weak",
+    "items": [
+     {
+      "id": "copy",
+      "show": "Ten pages say that the old tower has 300 steps. All ten copied it from one page.",
+      "a": "one",
+      "no": {
+       "ten": "many-copies-many-sources",
+       "none, pages lie": "trust-nobody"
+      }
+     },
+     {
+      "id": "year",
+      "show": "In a guide from 1998 it says: the museum opens at ten.",
+      "a": "whether that is still so",
+      "no": {
+       "nothing, for a printed book is always checked": "never-too-old",
+       "who drew the cover": "not-in-the-story"
+      }
+     },
+     {
+      "id": "actor",
+      "show": "A famous actor says on TV: “This lake is the deepest in the land.”",
+      "a": "how the actor knows it",
+      "no": {
+       "how many people like the actor": "famous-knows-all",
+       "in which films they were": "famous-knows-all"
+      }
+     },
+     {
+      "id": "witness",
+      "show": "Kim was at the big storm and tells what it was like in her cellar. Somebody asks how many roofs were lost in the whole state.",
+      "a": "an office that counted all",
+      "no": {
+       "Kim, for she was there herself": "one-best-for-all",
+       "nobody, for storms are much too fast": "trust-nobody"
+      }
+     },
+     {
+      "id": "witness2",
+      "show": "Somebody wants to know how it sounded in a cellar during the storm.",
+      "a": "Kim, who sat in one",
+      "no": {
+       "the office that has counted all the lost roofs": "one-best-for-all",
+       "a weather map of that whole day": "one-best-for-all"
+      }
+     },
+     {
+      "id": "bot",
+      "show": "A chatbot names a book about owls, with title and writer. The library has never heard of it.",
+      "a": "The chatbot made it up.",
+      "no": {
+       "The library lost it.": "famous-knows-all",
+       "The owls hid it.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "One book says that the Moon is 238,855 miles away, another says about 226,000 miles.",
+      "a": "Yes, the distance changes.",
+      "no": {
+       "No, one of the two must be lying to us.": "trust-nobody",
+       "Yes, for a printed number is right.": "famous-knows-all"
+      }
+     },
+     {
+      "id": "ad",
+      "show": "On the package of a pen it says: “The best pen there is!”",
+      "a": "those who want to sell it",
+      "no": {
+       "people who have tested all the pens there are": "famous-knows-all",
+       "nobody, for it is only print": "not-in-the-story"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "Leo finds a mistake in his favorite animal book: one wrong number.",
+      "a": "use it, and check what matters",
+      "no": {
+       "throw the book away": "trust-nobody",
+       "trust the wrong number": "famous-knows-all"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ana measured the pond herself. Ben, who does not know her, measured it, too. Both found 40 feet.",
+      "a": "Neither copied the other.",
+      "no": {
+       "Forty is a round number.": "not-in-the-story",
+       "Two is a lot of people.": "many-copies-many-sources"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-it-back",
+   "can": "trail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fact": "this carton holds one quart",
+      "trail": "the print on it, the machine that fills it, a measuring cup with which one can check"
+     },
+     {
+      "fact": "the date of today",
+      "trail": "the phone, a clock somewhere that sets all phones, people who agreed on the calendar, the Sun"
+     },
+     {
+      "fact": "the Moon is on average about 239,000 miles away",
+      "trail": "the book, scientists; they send light to mirrors on the Moon and time how long it takes to come back"
+     },
+     {
+      "fact": "how a pet or a toy got its name",
+      "trail": "somebody who tells it, somebody who was there"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a fact: {fact}",
+   "ask": "your child writes it on the right of the sheet | then ask: from whom do we have it? write that to its left, with an arrow | and they? again to the left, until somebody saw it, measured it or decided it | where you do not know, put a question mark | a possible trail: {trail} | ask: where could a mistake have slipped in? where could we check it ourselves? | check one place, if you can",
+   "watch": [
+    {
+     "see": "leaves a question mark",
+     "means": "can bear not knowing",
+     "next": "say: nobody can follow everything back; whom do we trust here, and why?"
+    },
+    {
+     "see": "stops at: from the internet",
+     "means": "it seems to be the beginning",
+     "next": "ask: who put it there? how did they know?"
+    },
+    {
+     "see": "says: then one can never know anything",
+     "means": "a big thought",
+     "next": "ask: what could you check yourself this very minute?"
+    }
+   ],
+   "safety": "online you do the looking; do not climb or open anything to check"
+  },
+  {
+   "id": "the-message-on-its-way",
+   "can": "whisper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "msg": "On Tuesday three gray geese landed on the roof of the red barn, and one of them had a blue ring on its leg.",
+      "probe": "Tuesday, three, gray, red barn, one, blue ring"
+     },
+     {
+      "msg": "The small ferry to Pine Island goes at ten past four, but not on days with a north wind.",
+      "probe": "small, Pine Island, ten past four, not, north wind"
+     },
+     {
+      "msg": "Mrs. Bell found her lost green umbrella behind the third shelf in the library.",
+      "probe": "Mrs. Bell, green, behind, third shelf, library"
+     }
+    ]
+   },
+   "materials": "paper and pencil | two or more people; with two, you wait ten minutes between the steps",
+   "setup": "read aloud once: {msg}",
+   "ask": "the first one tells it on to the second, from memory, the second to the third; or your child tells it to you after ten minutes, and you tell it back ten minutes later | the last one writes it down | compare with the first one: {probe}: what is still there? what is new? what is gone? | do it again, and now each one may write something down | ask: what does that tell about stories that have gone through many mouths? | nobody has lied, and still it is different",
+   "watch": [
+    {
+     "see": "notices that small words matter",
+     "means": "the word not can turn it all around",
+     "next": "ask: which mistake would be the worst?"
+    },
+    {
+     "see": "laughs at the one who got it wrong",
+     "means": "it is funny",
+     "next": "say: that is how all our heads work; now you be the third one"
+    },
+    {
+     "see": "says: writing is better",
+     "means": "has found a reason for sources",
+     "next": "ask: and if the first one had written it down wrong?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-happened-here",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "scene": [
+      "a table with two cups, one chair pushed back, a wet spoon and an open book",
+      "a coat rack with one wet coat, one dry one and a single glove on the floor",
+      "a desk with pencil shavings, three crumpled sheets and a finished drawing"
+     ],
+     "role": [
+      "a reporter",
+      "a researcher in a thousand years",
+      "a detective"
+     ]
+    }
+   },
+   "materials": "things for the scene, without breakable cups | paper and pencil",
+   "setup": "you set it up while your child is out of the room: {scene}",
+   "ask": "your child is {role} and may look for two minutes, without touching | then writes three lists: I see; I conclude from it; I do not know | tells the story, and says at each part: sure, likely or guessed | then you say what you had in mind | ask: which trace misled us? whom could one have asked? | swap roles",
+   "watch": [
+    {
+     "see": "keeps seeing and concluding apart",
+     "means": "that is the main thing",
+     "next": "ask: what else could this trace mean?"
+    },
+    {
+     "see": "tells a whole story as if it had been there",
+     "means": "has imagination",
+     "next": "ask: which of it is on the first list?"
+    },
+    {
+     "see": "is far off",
+     "means": "traces can mislead",
+     "next": "say: the thinking was good; the traces fitted both"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fact or opinion, news and advertising": "in media-and-news",
+  "which family member tells wrong things": "private; hurts",
+  "searching alone, having an account": "a grown-up does the searching",
+  "one ranking of all sources": "it depends on the question"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Primary_source (opened)",
+  "https://en.wikipedia.org/wiki/Chatbot (opened: can give false answers that sound right)",
+  "https://science.nasa.gov/moon/facts/ (opened: 238,855 miles on average)",
+  "https://en.wikipedia.org/wiki/Orbit_of_the_Moon (opened: nearest point 225,700 miles on average) | https://en.wikipedia.org/wiki/Lunar_distance (opened: light sent to mirrors on the Moon and timed)"
+ ],
+ "lines": {
+  "know": "how does this person know it?",
+  "know.s": "their own eyes, ears or tools",
+  "know.h": "others told or wrote it; one would have to ask them",
+  "know.w": "nobody watched; the traces point to it",
+  "fits": "where would you look first?",
+  "fits.why": "this source is made for just this question",
+  "fits.m9": "he wrote it down himself, on that very day",
+  "weak.copy": "how many sources are that, really?",
+  "weak.copy.why": "if the first one is wrong, all are; somebody who has counted would be a second source",
+  "weak.year": "what should you check?",
+  "weak.year.why": "opening times change; for a poem from 1998 the date would not matter",
+  "weak.actor": "what would you want to know?",
+  "weak.actor.why": "being known does not make one know about lakes; who has measured it?",
+  "weak.witness": "who can answer that better?",
+  "weak.witness.why": "Kim knows what it was like; for the whole, somebody has to gather many reports",
+  "weak.witness2": "who can answer that best?",
+  "weak.witness2.why": "the source has to fit the question; here the one who was there is best",
+  "weak.bot": "what may have happened?",
+  "weak.bot.why": "it puts words together that sound right; so check with a source that shows how it knows",
+  "weak.moon": "can both be right?",
+  "weak.moon.why": "the first is the average; the Moon’s path is not quite a circle, and at its nearest it is mostly at about 226,000 miles",
+  "weak.ad": "who wrote that?",
+  "weak.ad.why": "that need not be a lie, but it is praise; a test by others would tell more",
+  "weak.wrong": "what is sensible?",
+  "weak.wrong.why": "good sources make mistakes, too; many correct them in the next printing",
+  "weak.two": "why is that strong?",
+  "weak.two.why": "two who found it out each for themselves count for more than ten who copied"
+ }
+}

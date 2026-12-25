@@ -1,0 +1,541 @@
+{
+ "topic": "conflict-in-communities",
+ "understand": {
+  "what": "a conflict is there when people want things that do not go together, or seem not to; it can be loud or quiet",
+  "why": "behind what somebody demands there is a reason; two demands can clash though the reasons fit together",
+  "ways": "several ways out: something that fits both reasons, taking turns, meeting in the middle, drawing lots, letting an agreed person decide",
+  "words": "say what happened, how it is for you and what you would like; no names",
+  "many": "in a community one asks all who are touched by it, also those who say little",
+  "notthis": "if somebody hurts, threatens or picks on you again and again, that is no conflict to be talked out between two: tell a grown-up you trust"
+ },
+ "can": {
+  "dig": {
+   "claim": "recognize",
+   "does": "tells a demand from the reason behind it"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds the way out that fits the reasons"
+  },
+  "say": {
+   "claim": "produce",
+   "does": "says a complaint so that the other one can listen"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans a shared place for several groups"
+  },
+  "mid": {
+   "claim": "transfer",
+   "does": "helps two made-up people to find a way"
+  }
+ },
+ "errors": {
+  "takes-demand-for-reason": {
+   "looks": "takes the demand for the reason behind it",
+   "suggests": "people begin with what they demand",
+   "next": "ask: why do they want that? is the answer in the sentence?"
+  },
+  "takes-reason-for-demand": {
+   "looks": "takes the reason for a demand",
+   "suggests": "a reason sounds like a wish, too",
+   "next": "ask: does it tell the other one what to do?"
+  },
+  "one-must-lose": {
+   "looks": "picks a way in which one side gets nothing",
+   "suggests": "a conflict looks like a game to be won",
+   "next": "ask: how will the other one act next week?"
+  },
+  "half-for-each": {
+   "looks": "splits down the middle though something better is there",
+   "suggests": "half and half sounds fair",
+   "next": "ask: what does each one need it for?"
+  },
+  "talk-it-out-with-a-bully": {
+   "looks": "wants the one who is being hurt to talk it out alone",
+   "suggests": "talking is mostly good",
+   "next": "say: here a grown-up has to step in"
+  },
+  "just-swallow-it": {
+   "looks": "lets one keep quiet though something is wrong",
+   "suggests": "quiet looks like peace",
+   "next": "ask: how will it be for this one tomorrow?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "demand-or-reason",
+   "can": "dig",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "dem",
+    "groups": {
+     "f": "a demand: do this!",
+     "g": "a reason: why it matters"
+    },
+    "items": [
+     {
+      "t": "“No drums after six!”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“Cut down that tree!”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“The dog must stay inside.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“Give us the field on Fridays.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“Move your bikes!”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“This gate stays shut.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“We want the big room.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“Nobody parks here any more.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“Stop the bells.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“Build a fence, and do it soon.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“The light has to go off at nine.”",
+      "g": "f",
+      "e": {
+       "g": "takes-demand-for-reason"
+      }
+     },
+     {
+      "t": "“My baby wakes up from it.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“It takes the sun from my tomatoes.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“I was bitten once, and I am scared.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“Our game is on Saturday, and we need practice.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“I cannot get past with my wheelchair.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“Otherwise the goats run into the road.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“There are thirty of us.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“The ambulance could not get through.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“I work at night and sleep in the morning.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“Balls keep landing in my flowers.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     },
+     {
+      "t": "“It shines right onto my pillow.”",
+      "g": "g",
+      "e": {
+       "f": "takes-reason-for-demand"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-fits",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fits",
+    "items": [
+     {
+      "id": "orange",
+      "show": "Ana and Ben both want the last orange. Ana needs the peel for a cake. Ben wants the juice.",
+      "a": "Ana gets the peel, Ben the juice.",
+      "no": {
+       "Cut it in half, so that both get the same.": "half-for-each",
+       "Whoever saw it first gets the whole orange.": "one-must-lose"
+      }
+     },
+     {
+      "id": "drums",
+      "show": "Kim drums at six. The baby next door goes to sleep at six. Kim could play at any time after school.",
+      "a": "Kim drums at four.",
+      "no": {
+       "Kim gives up drumming for good.": "one-must-lose",
+       "Kim drums for half as long, at six.": "half-for-each"
+      }
+     },
+     {
+      "id": "window",
+      "show": "In a workshop Leo wants fresh air. Ida does not want the wind to blow her papers about.",
+      "a": "open the window in the next room",
+      "no": {
+       "open this window only halfway": "half-for-each",
+       "leave it shut, for papers matter more than air does": "one-must-lose"
+      }
+     },
+     {
+      "id": "field",
+      "show": "Two teams want the same field at the same hour, and there is only one. Both have a game on Saturday.",
+      "a": "take turns, week by week",
+      "no": {
+       "the stronger team gets it every week": "one-must-lose",
+       "one team says nothing and stays home": "just-swallow-it"
+      }
+     },
+     {
+      "id": "pushed",
+      "show": "For weeks a bigger boy has been pushing Tom around and taking his cap. Tom is scared.",
+      "a": "Tom tells a grown-up, who steps in.",
+      "no": {
+       "Tom and the boy both give in.": "talk-it-out-with-a-bully",
+       "Tom waits until it stops.": "just-swallow-it"
+      }
+     },
+     {
+      "id": "hear",
+      "show": "The street talks about a new playground. Six people talk. Mrs. Oak, who lives right beside it, says nothing.",
+      "a": "ask Mrs. Oak what she thinks",
+      "no": {
+       "be glad that she agrees": "just-swallow-it",
+       "vote before she speaks": "one-must-lose"
+      }
+     },
+     {
+      "id": "say",
+      "show": "Raj’s bike stood in front of Eva’s door again. Eva is angry.",
+      "a": "I could not get out. Please use the rack.",
+      "no": {
+       "You are always so selfish, and everybody here says so!": "one-must-lose",
+       "Oh, it is nothing.": "just-swallow-it"
+      }
+     },
+     {
+      "id": "good",
+      "show": "Two groups argued about the yard. In the end they planted a hedge: quiet on one side, ball games on the other. Before, nobody had liked the yard.",
+      "a": "Something better can come of it.",
+      "no": {
+       "Conflicts are always bad.": "not-in-the-story",
+       "The louder group was right.": "one-must-lose"
+      }
+     },
+     {
+      "id": "calm",
+      "show": "Max is so angry that he is shaking. Nora wants to talk right now.",
+      "a": "talk after a break",
+      "no": {
+       "shout until it is out": "one-must-lose",
+       "never speak of it again": "just-swallow-it"
+      }
+     },
+     {
+      "id": "mid",
+      "show": "Zoe helps Finn and Lea to settle a quarrel about a kite.",
+      "a": "to let both tell their side",
+      "no": {
+       "to say who is the bad one": "one-must-lose",
+       "to decide for them after hearing Finn": "one-must-lose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-doors-one-wall",
+   "can": "mid",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Mr. Reed practices the trumpet each evening",
+      "b": "Ms. Lund has to get up at four",
+      "ra": "he has a concert soon, and the evening is the only time he is home",
+      "rb": "without sleep she is afraid of making mistakes at work",
+      "way": "a room at the music school twice a week; a mute; before seven only"
+     },
+     {
+      "a": "the Bakers’ tree hangs over the fence",
+      "b": "the Smiths want it cut",
+      "ra": "birds nest in it",
+      "rb": "the leaves stop up their gutter",
+      "way": "cut only the branch over the gutter, in the fall, when the nest is empty"
+     },
+     {
+      "a": "the upstairs children roller-skate in the hall",
+      "b": "the man below bangs on the ceiling",
+      "ra": "it is raining, and they need to move",
+      "rb": "he has bad headaches",
+      "way": "soft shoes and a slow dance indoors; skates outside when it is dry; he says when he has a bad day"
+     }
+    ]
+   },
+   "materials": "four slips of paper",
+   "setup": "two made-up neighbors: {a}; {b} | write what each one wants on a slip each, and turn over two more slips with the reasons: {ra} | {rb}",
+   "ask": "you play the two neighbors; your child is the one in the middle | rule 1: each one tells their side, and nobody cuts in | rule 2: the one in the middle repeats: so for you it is about ... | rule 3: only then look for ways, five of them, silly ones, too | turn over the reasons: which way fits both? | one way: {way} | ask: what if no way fits both? (turns, lots, ask somebody both trust)",
+   "watch": [
+    {
+     "see": "repeats what each one said",
+     "means": "listens before solving",
+     "next": "as the neighbor say: yes, that is just it"
+    },
+    {
+     "see": "decides at once who is right",
+     "means": "wants to end it",
+     "next": "as the other neighbor say: you have not heard me yet"
+    },
+    {
+     "see": "finds only: half each",
+     "means": "a well-known way out",
+     "next": "ask: what do they need it for?"
+    },
+    {
+     "see": "says that it is like that at home",
+     "means": "the talk is close to life",
+     "next": "listen; do not make a game of it; if your child is afraid of somebody, get help"
+    }
+   ],
+   "safety": "made-up people only"
+  },
+  {
+   "id": "say-it-so-they-can-hear-it",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "angry": "You always take my stuff, you thief!",
+      "better": "My markers were gone, and I could not finish. Please ask me first."
+     },
+     {
+      "angry": "Your stupid dog again!",
+      "better": "Your dog barked from two to four, and I could not read. Could he be inside then?"
+     },
+     {
+      "angry": "You never listen!",
+      "better": "I said something and you went on talking. I would like to finish my sentence."
+     },
+     {
+      "angry": "This is our place, get lost!",
+      "better": "We wanted to go on with our game. Can we share the yard?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you say the angry sentence in a funny voice: {angry}",
+   "ask": "your child turns it into a sentence with three parts: what happened; how it is for me; what I would like | one way: {better} | say both to each other: which one would make you want to listen? | ask: what may the other one answer? it may be no | then your child makes up an angry sentence, and you turn it around | ask: when is a loud STOP right? answer: when somebody hurts you or does not stop",
+   "watch": [
+    {
+     "see": "says what happened with no name-calling",
+     "means": "keeps the deed and the person apart",
+     "next": "ask: which word made the difference?"
+    },
+    {
+     "see": "says: I feel that you are mean",
+     "means": "sounds like the new way and is the old one",
+     "next": "ask: what did they do? say just that"
+    },
+    {
+     "see": "finds it silly",
+     "means": "it sounds stiff",
+     "next": "say it in your own words; only the three parts count"
+    }
+   ],
+   "safety": "when somebody hurts or scares your child, nice sentences are not the job: stop, get away, tell a grown-up"
+  },
+  {
+   "id": "one-yard-four-wishes",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "an empty yard between three houses",
+      "a hall that a small town may use",
+      "a strip of grass by the school, away from the road"
+     ],
+     "extra": [
+      "after half a year a fifth group comes: people with wheelchairs",
+      "after a month the money is down by half",
+      "one group says: nobody asked us"
+     ]
+    }
+   },
+   "materials": "a big sheet of paper, pencils | four slips: we want to play ball | we want to grow vegetables | we want to sit in peace | we want to hold parties",
+   "setup": "a made-up place: {place} | four groups, one slip each",
+   "ask": "your child asks each group: why? and writes a reason on the slip (you answer for them) | then draws a plan: what can be in one place at different times? what needs its own corner? | each group says: one thing I like, one thing that is hard for me | change the plan once | then: {extra} | ask: what now? who should decide in the end: a vote, lots, a council? what would the smallest group say to that?",
+   "watch": [
+    {
+     "see": "uses time, not only space",
+     "means": "finds more than half and half",
+     "next": "ask: who sees to it that they keep to it?"
+    },
+    {
+     "see": "gives the largest group everything",
+     "means": "most votes feel like fair",
+     "next": "ask as the smallest group: and we?"
+    },
+    {
+     "see": "wants all to be glad",
+     "means": "kind, and not always possible",
+     "next": "ask: who gets less here? how could one tell them?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "real quarrels in the family or on the street": "private",
+  "conflicts between countries, current disputes": "not here",
+  "calming down, a quarrel between two friends": "in dealing-with-conflict"
+ },
+ "sources": [
+  "https://www.pon.harvard.edu/daily/conflict-resolution/what-is-conflict-resolution-and-how-does-it-work/ (opened: look for the interests behind positions; the orange story is a made-up case here and claims nothing)",
+  "https://www.nemours.org/kidshealth/parents/articles/bullies.html (opened: tell a grown-up; let the school know; it is not the child’s fault) | https://www.vic.gov.au/mediation-in-schools (opened: peer mediation is not for severe bullying and is hard with a great difference in power)",
+  "plain reasoning; all people and quarrels are made up"
+ ],
+ "lines": {
+  "dem": "what do we hear: a demand, or the reason behind one?",
+  "dem.f": "it says what the other one must do or leave",
+  "dem.g": "it says what somebody needs, or is worried about",
+  "fits.orange": "what fits both reasons?",
+  "fits.orange.why": "each one gets all of what they need; half each would leave both with too little",
+  "fits.drums": "what fits both reasons?",
+  "fits.drums.why": "Kim still plays, and the baby sleeps",
+  "fits.window": "what fits both?",
+  "fits.window.why": "air comes in, and the papers stay where they are",
+  "fits.field": "what is fair here?",
+  "fits.field.why": "sometimes nothing fits both at once; then turns or lots are a fair way",
+  "fits.pushed": "what is right?",
+  "fits.pushed.why": "this is no conflict between two equals; somebody is being hurt again and again, and once would be enough to tell; it is not Tom’s fault",
+  "fits.hear": "what should somebody do?",
+  "fits.hear.why": "silence is no yes; it touches her more than anybody",
+  "fits.say": "which sentence will help most?",
+  "fits.say.why": "it says what happened and what she would like, and it calls Raj no names",
+  "fits.good": "what does this show?",
+  "fits.good.why": "because they argued, they looked at the yard anew",
+  "fits.calm": "what is a good next step?",
+  "fits.calm.why": "one listens better when one is calm; but the talk does take place",
+  "fits.mid": "what is Zoe’s job?",
+  "fits.mid.why": "the two find their own way; Zoe sees to it that both are heard"
+ }
+}

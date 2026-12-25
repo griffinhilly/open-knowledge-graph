@@ -1,0 +1,620 @@
+{
+ "topic": "old-vs-new-technology",
+ "understand": {
+  "chain": "new things are built from old ideas: cards with holes ran looms, later counted people, later fed computers",
+  "job": "compare by the job: what was it for, what does it need, who can use it?",
+  "trade": "something is won and something is lost with each change; new is not better at everything",
+  "side": "old ways live on beside new ones: abacus, braille, paper",
+  "left": "a new thing can shut people out; when they speak up, it gets better for many",
+  "people": "behind each change stand many people, not one genius; some lose their work by it"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "finds the older thing by the job it did"
+  },
+  "chain": {
+   "claim": "recognize",
+   "does": "orders steps in the growth of a tool"
+  },
+  "trade": {
+   "claim": "recognize",
+   "does": "names a gain and a loss, and who is left out"
+  },
+  "numbers": {
+   "claim": "transfer",
+   "does": "sends a picture as a row of numbers, as machines do"
+  },
+  "left": {
+   "claim": "produce",
+   "does": "improves a thing for somebody who is left out"
+  },
+  "visitor": {
+   "claim": "explain",
+   "does": "explains a thing of today through what was there before"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "knows part of the story",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the order back to front",
+   "suggests": "may have mixed up which end to start from",
+   "next": "read the question again: what comes first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has the three in a mixed order",
+   "suggests": "may not have compared each pair, or may be guessing",
+   "next": "take two at a time and ask: which of these comes first?"
+  },
+  "new-wins-always": {
+   "looks": "thinks the new thing is better at everything",
+   "suggests": "new things look clever",
+   "next": "ask: and when the power is out? when it is lost? when it costs a lot?"
+  },
+  "old-was-useless": {
+   "looks": "thinks the old thing did not work",
+   "suggests": "only knows it as junk",
+   "next": "ask: how did people get the job done with it for 100 years?"
+  },
+  "out-of-nowhere": {
+   "looks": "thinks a thing was invented all at once",
+   "suggests": "the story names one inventor",
+   "next": "ask: which idea was there before?"
+  },
+  "forgets-somebody": {
+   "looks": "does not see who cannot use it",
+   "suggests": "it works for the child",
+   "next": "ask: and if you could not see it, hear it, reach it or pay for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-this-job-before",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "before",
+    "pairs": [
+     {
+      "q": "Multiply large numbers: today a calculator",
+      "a": "a slide rule",
+      "near": [
+       "a sundial",
+       "punched cards"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Find the way in a strange city: today GPS",
+      "a": "a paper map",
+      "near": [
+       "an encyclopedia",
+       "a sundial"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "Look up how whales sleep: today a search",
+      "a": "an encyclopedia",
+      "near": [
+       "a paper map",
+       "a typewriter"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "Write a clean letter: today a computer",
+      "a": "a typewriter",
+      "near": [
+       "punched cards",
+       "a telegram"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Send ten words across the land in an hour: today a message",
+      "a": "a telegram",
+      "near": [
+       "a phonograph",
+       "a typewriter"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Hear music at home without a band: today streaming",
+      "a": "a phonograph",
+      "near": [
+       "a videotape",
+       "a telegram"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "Watch a movie at home: today streaming",
+      "a": "a videotape",
+      "near": [
+       "a phonograph",
+       "film in a camera"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "Keep milk cold: today a refrigerator",
+      "a": "an icebox",
+      "near": [
+       "a washboard",
+       "a sundial"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "Get stains out of a shirt: today a machine",
+      "a": "a washboard",
+      "near": [
+       "an icebox",
+       "a slide rule"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "Tell the hour: today a phone",
+      "a": "a sundial",
+      "near": [
+       "a paper map",
+       "a slide rule"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "Take a picture: today a chip in a phone",
+      "a": "film in a camera",
+      "near": [
+       "a videotape",
+       "a phonograph"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "Count all people in a country: today computers",
+      "a": "punched cards",
+      "near": [
+       "an encyclopedia",
+       "a typewriter"
+      ],
+      "w": "m12"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "one-idea-after-the-other",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "writing",
+      "steps": [
+       "marks pressed into wet clay",
+       "a printing press with metal letters",
+       "a typewriter with keys",
+       "a keyboard on a computer",
+       "a keyboard on a glass screen"
+      ]
+     },
+     {
+      "id": "pictures",
+      "steps": [
+       "a bull painted on a cave wall",
+       "a camera with a roll of film",
+       "a camera that stores numbers",
+       "a phone with a camera in it"
+      ]
+     },
+     {
+      "id": "sums",
+      "steps": [
+       "counting on fingers",
+       "an abacus with beads",
+       "a slide rule",
+       "a calculator for the pocket",
+       "an app on a phone"
+      ]
+     },
+     {
+      "id": "calls",
+      "steps": [
+       "a person at a board plugs the call in",
+       "one turns a dial with holes",
+       "one presses buttons",
+       "one says a name to the phone"
+      ]
+     },
+     {
+      "id": "holes",
+      "steps": [
+       "a string of cards runs a loom",
+       "cards count a whole nation",
+       "cards tell a computer what to do",
+       "a program on a screen"
+      ]
+     },
+     {
+      "id": "sound",
+      "steps": [
+       "somebody sings or plays",
+       "a cylinder that a needle runs on",
+       "a flat record",
+       "a cassette tape",
+       "a song from the internet"
+      ]
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-is-won-and-lost",
+   "can": "trade",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "swap",
+    "items": [
+     {
+      "id": "gps",
+      "show": "Ida uses GPS, Raj a paper map. In the hills the phone finds no signal and its battery is low.",
+      "a": "Raj, with the map",
+      "no": {
+       "Ida, for newer things are better": "new-wins-always",
+       "Nobody": "old-was-useless"
+      }
+     },
+     {
+      "id": "film",
+      "show": "With film one had 24 pictures and paid for each. Today one can take 500 on one day.",
+      "a": "Taking time for each one",
+      "no": {
+       "Nothing at all, for more is always better": "new-wins-always",
+       "Only some bad photos": "old-was-useless"
+      }
+     },
+     {
+      "id": "board",
+      "show": "Around 1920 thousands of women worked at telephone boards. Then machines connected the calls.",
+      "a": "The women at the boards",
+      "no": {
+       "Nobody, for calls got quicker": "new-wins-always",
+       "The machine builders": "forgets-somebody"
+      }
+     },
+     {
+      "id": "captions",
+      "show": "In the 1970s words were put under TV shows for Deaf people. Today many others read them, too.",
+      "a": "Someone in a loud room",
+      "no": {
+       "Nobody else": "forgets-somebody",
+       "Only people who work at the TV station": "forgets-somebody"
+      }
+     },
+     {
+      "id": "screen",
+      "show": "A shop has only a flat glass screen for ordering. Ben is blind.",
+      "a": "Buttons to feel, or a voice",
+      "no": {
+       "A much brighter screen": "forgets-somebody",
+       "Nothing, for screens are modern": "new-wins-always"
+      }
+     },
+     {
+      "id": "glenn",
+      "show": "In 1890 machines read cards with holes. The idea came partly from looms that wove patterns by such cards.",
+      "a": "Ideas get borrowed",
+      "no": {
+       "The machine came out of nowhere": "out-of-nowhere",
+       "Looms could count people": "old-was-useless"
+      }
+     },
+     {
+      "id": "inventor",
+      "show": "A book says: “One man invented the telephone.” In 1876 several people were working on such a thing.",
+      "a": "He got the patent; others were close",
+      "no": {
+       "He thought it all up alone, without any help": "out-of-nowhere",
+       "Nobody invented it": "out-of-nowhere"
+      }
+     },
+     {
+      "id": "abacus",
+      "show": "Mr. Ito adds long lists on his abacus as fast as his neighbor on a calculator.",
+      "a": "An old tool can be quick",
+      "no": {
+       "He is cheating": "old-was-useless",
+       "He has never heard of calculators": "new-wins-always"
+      }
+     },
+     {
+      "id": "disk",
+      "show": "Grandpa’s photos from 1998 are on a disk that no computer here can read. His mother’s photo of 1930 is on paper.",
+      "a": "The one from 1930",
+      "no": {
+       "The ones from 1998, for they are newer": "new-wins-always",
+       "Neither of them, for both are too old": "old-was-useless"
+      }
+     },
+     {
+      "id": "price",
+      "show": "A new app shows when the bus comes. The paper timetable is taken away. Mrs. Bell has no smartphone.",
+      "a": "People without a phone",
+      "no": {
+       "A nicer color for the app": "forgets-somebody",
+       "Nothing, for all have one": "forgets-somebody"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "send-a-picture-by-numbers",
+   "can": "numbers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "size": "6 by 6",
+      "then": "send a letter of the alphabet"
+     },
+     {
+      "size": "8 by 8",
+      "then": "send a face, first in 8 by 8, then in 4 by 4: what is still there?"
+     },
+     {
+      "size": "8 by 8",
+      "then": "use 0, 1 and 2, where 2 is gray"
+     },
+     {
+      "size": "10 by 10",
+      "then": "you make one mistake on purpose; your child finds it"
+     }
+    ]
+   },
+   "materials": "squared paper, two pencils",
+   "setup": "you sit back to back | each has a square of {size} boxes | your child draws a picture by making boxes black",
+   "ask": "child reads it to you row by row: 1 for black, 0 for white | you fill in the boxes | compare | then: {then} | say: a fax machine and a phone camera do nearly that, with far more boxes; a man had an idea for sending pictures by wire in 1843 | ask: what do more boxes do? what if one number is wrong? how could one say the same with fewer numbers?",
+   "watch": [
+    {
+     "see": "finds a shorter way, such as five times 0",
+     "means": "has hit on what computers do as well",
+     "next": "say: that is called compressing; how much shorter is it?"
+    },
+    {
+     "see": "the picture is shifted",
+     "means": "a number got lost",
+     "next": "ask: how could we notice that at the end of each row?"
+    },
+    {
+     "see": "gets bored in the middle",
+     "means": "numbers are dull; machines do not mind",
+     "next": "take a smaller square"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-cannot-use-it",
+   "can": "left",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a ticket machine with a glass screen, high up",
+      "who": "a woman in a wheelchair"
+     },
+     {
+      "thing": "an alarm clock that rings",
+      "who": "a man who is Deaf"
+     },
+     {
+      "thing": "a washing machine with flat buttons one cannot feel",
+      "who": "a man who is blind"
+     },
+     {
+      "thing": "an app in English with many words",
+      "who": "a grandfather who reads Vietnamese"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the thing: {thing} | who comes to it: {who}",
+   "ask": "ask: what happens? act it out in slow motion, as you, not as a copy of that person | ask: how was it done before? is there something good in the old way? | child draws the thing anew so that {who} can use it | ask: who else is helped by it? | ask: whom should one ask before building it? (those who need it) | a real thing near you? write to the company or the town together",
+   "watch": [
+    {
+     "see": "changes the thing, not the person",
+     "means": "has the main idea",
+     "next": "ask: what does it cost? what would a cheaper way be?"
+    },
+    {
+     "see": "says: somebody can help them",
+     "means": "that is kind",
+     "next": "ask: and if nobody is there? would you like to ask each time?"
+    },
+    {
+     "see": "draws a machine that can do all",
+     "means": "has fun",
+     "next": "ask: which part could be built tomorrow?"
+    }
+   ],
+   "safety": "nobody walks around with closed eyes or bound hands"
+  },
+  {
+   "id": "a-visitor-from-1900",
+   "can": "visitor",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a text message",
+      "ask": "who carries it? must one pay by the word?",
+      "had": "letters that people kept in a box for 50 years"
+     },
+     {
+      "thing": "a video call",
+      "ask": "is the lady inside the glass? can she smell our soup?",
+      "had": "visits on Sunday, without a word before"
+     },
+     {
+      "thing": "a refrigerator",
+      "ask": "where do you put the ice in? who brings it?",
+      "had": "the ice man, who knew the whole street"
+     },
+     {
+      "thing": "a photo on a phone",
+      "ask": "where is the paper? how many may one take?",
+      "had": "one photo of the whole family, on the wall"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you are a visitor from the year 1900 and know only: letters, telegrams, horses, trains, gas lamps, books | your child shows you {thing}",
+   "ask": "child explains it without words that you cannot know | you ask politely back: {ask} | child looks for something you do know that is a bit like it | at the end you say: in my time we had {had}; what have you lost? | swap: your child is the visitor and picks a thing",
+   "watch": [
+    {
+     "see": "finds a bridge: it is like a letter, only…",
+     "means": "explains from what the other one knows",
+     "next": "ask: and where is it not like that?"
+    },
+    {
+     "see": "says: it just works",
+     "means": "nobody has asked before",
+     "next": "ask as the visitor: is there a small man in it?"
+    },
+    {
+     "see": "says that people in 1900 were dumb",
+     "means": "has not seen their things",
+     "next": "say as the visitor: I can harness a horse in the dark; can you?"
+    }
+   ],
+   "safety": "talk about it; do not open any device"
+  }
+ ],
+ "left_out": {
+  "try old household ways": "long-ago-vs-today and technology-in-everyday-life have them",
+  "old objects to handle": "primary-sources-photos-letters-artifacts"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Slide_rule",
+  "https://en.wikipedia.org/wiki/Encyclopedia",
+  "https://en.wikipedia.org/wiki/Typewriter",
+  "https://en.wikipedia.org/wiki/Morse_code",
+  "https://en.wikipedia.org/wiki/Phonograph",
+  "https://en.wikipedia.org/wiki/VHS",
+  "https://en.wikipedia.org/wiki/Icebox",
+  "https://en.wikipedia.org/wiki/Washing_machine",
+  "https://en.wikipedia.org/wiki/Sundial",
+  "https://en.wikipedia.org/wiki/Kodak",
+  "https://en.wikipedia.org/wiki/Punched_card",
+  "https://en.wikipedia.org/wiki/Jacquard_machine",
+  "https://en.wikipedia.org/wiki/Cuneiform",
+  "https://en.wikipedia.org/wiki/Printing_press",
+  "https://en.wikipedia.org/wiki/Lascaux",
+  "https://en.wikipedia.org/wiki/Digital_camera",
+  "https://en.wikipedia.org/wiki/Camera_phone",
+  "https://en.wikipedia.org/wiki/Abacus",
+  "https://en.wikipedia.org/wiki/Calculator",
+  "https://en.wikipedia.org/wiki/Telephone",
+  "https://en.wikipedia.org/wiki/Telephone_exchange",
+  "https://en.wikipedia.org/wiki/Rotary_dial",
+  "https://en.wikipedia.org/wiki/Push-button_telephone",
+  "https://en.wikipedia.org/wiki/Closed_captioning",
+  "https://en.wikipedia.org/wiki/Fax",
+  "from memory, please check: about 24 pictures on a roll; washing took a day or more; flat records and cassettes",
+  "https://www.history.com/news/rise-fall-telephone-switchboard-operators",
+  "https://en.wikipedia.org/wiki/Telegram_style (opened: charged by the number of words)",
+  "https://about.att.com/newsroom/2019/100_years_dial_phones.html (summary only)"
+ ],
+ "lines": {
+  "before.m1": "two rulers that slide along each other; engineers used it until the 1970s",
+  "before.m2": "it needs no battery and shows more at one look; you have to find yourself on it",
+  "before.m3": "many thick books from A to Z; people had checked them, and they grew old on the shelf",
+  "before.m4": "each key struck a letter onto the paper; a mistake stayed",
+  "before.m5": "tapped through a wire in dots and dashes; one paid by the word, so people wrote short",
+  "before.m6": "invented in 1877; a needle ran along a groove",
+  "before.m7": "a plastic case with a long tape; one had to wind it back",
+  "before.m8": "a cupboard with a big block of ice in it that somebody brought every few days",
+  "before.m9": "a board with ridges to rub on; washing for a family took a day or more",
+  "before.m10": "shadow clocks are at least 3,500 years old; they do not work at night",
+  "before.m11": "about 24 pictures on a roll, and one saw them days later",
+  "before.m12": "in 1890 machines read the holes for the US census",
+  "before": "what did people use for this before?",
+  "before.why": "ask what the thing had to do, and which old thing could do just that",
+  "writing": "writing: which came first?",
+  "writing.why": "clay more than 5,000 years ago; the press about 1440; typewriters around 1870; the computer took over their keys, and the phone took them from there",
+  "pictures": "pictures: which came first?",
+  "pictures.why": "the cave at Lascaux about 17,000 years ago or more; the Kodak in 1888; a camera without film in 1975; camera phones in 1999",
+  "sums": "doing sums: which came first?",
+  "sums.why": "slide rules from the 1620s; pocket calculators from the 1970s; some people still use an abacus and are fast",
+  "calls": "calling somebody: which came first?",
+  "calls.why": "the dial came in the early 1900s; buttons in 1963; the people at the boards lost their jobs bit by bit",
+  "holes": "cards with holes: which came first?",
+  "holes.why": "looms in 1804; the US census in 1890; computers in the 20th century: one idea in new hands",
+  "sound": "music at home: which came first?",
+  "sound.why": "the phonograph of 1877 had cylinders; people still sing and still buy records",
+  "swap.gps": "Who is better off now?",
+  "swap.gps.why": "each tool has places where it is good; many hikers carry both",
+  "swap.film": "What got lost?",
+  "swap.film.why": "one looked longer before pressing; on the other side, mistakes cost nothing now",
+  "swap.board": "Who lost work by it?",
+  "swap.board.why": "a new machine can help many and take the work of some; a fair town asks what they will do next",
+  "swap.captions": "Who else is helped?",
+  "swap.captions.why": "also people who learn English; what is made for some often helps many",
+  "swap.screen": "What would help?",
+  "swap.screen.why": "the old buttons could be felt; new things can keep what was good, and people can ask for it",
+  "swap.glenn": "What do we see?",
+  "swap.glenn.why": "a weaver’s trick became a step on the way to the computer",
+  "swap.inventor": "What is fairer to say?",
+  "swap.inventor.why": "Alexander Graham Bell got the US patent; many made it better; most inventions have a crowd behind them",
+  "swap.abacus": "What is true?",
+  "swap.abacus.why": "children in Japan still learn it; the skill sits in the person",
+  "swap.disk": "Which one can we look at?",
+  "swap.disk.why": "paper needs only eyes; things on a disk need the right machine",
+  "swap.price": "What was not thought of?",
+  "swap.price.why": "a sheet of paper at the stop costs little and helps them; one can write to the bus company"
+ }
+}

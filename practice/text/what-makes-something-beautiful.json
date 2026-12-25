@@ -1,0 +1,150 @@
+{
+ "title": "What makes something beautiful?",
+ "intro": "Your child is learning three views: beauty is in the thing, it is in the one who looks or listens, or it comes about when the two meet. The question is open, and one can give reasons.",
+ "errors": {
+  "thing-and-looker-swapped": {
+   "means": "Both views speak about the same shell.",
+   "next": "Ask, \"Would it still be beautiful with nobody there?\""
+  },
+  "overlooks-that-it-takes-two": {
+   "means": "One half is easier to hear than the other.",
+   "next": "Ask, \"Does the speaker name one or two?\""
+  },
+  "not-what-this-view-says": {
+   "means": "Your child may be giving their own view.",
+   "next": "Say the view again in one sentence, then ask, \"And so?\""
+  },
+  "only-for-the-eyes": {
+   "means": "Beautiful is mostly said of what one sees.",
+   "next": "Ask, \"What is beautiful with your eyes shut?\""
+  },
+  "price-or-fame": {
+   "means": "A price or a famous name can seem to be a proof.",
+   "next": "Ask, \"What in the thing itself do you see?\""
+  },
+  "no-reason-given": {
+   "means": "To your child it may feel plain enough to say again.",
+   "next": "Ask, \"Which part of it?\""
+  },
+  "all-must-agree": {
+   "means": "With sums, one of two different answers is wrong.",
+   "next": "Ask, \"What does each one notice?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "where-does-beauty-live": {
+   "title": "Where does beauty live?",
+   "about": "This checks whether your child can tell which view somebody speaks for."
+  },
+  "what-follows-from-it": {
+   "title": "What follows?",
+   "about": "This checks whether your child can say what follows from a view."
+  },
+  "three-minutes-on-one-thing": {
+   "title": "Three minutes of looking",
+   "materials": "You need {thing}, and a clock.",
+   "setup": "Before you start, each of you says beautiful, not beautiful, or hard to say.",
+   "say": "Look for three minutes and take turns saying one thing that you notice. When it gets quiet, wait, and then more comes. Some have found {more}. Then ask, \"What would you say now, beautiful or not? Has anything changed, the thing or how you look?\" Whoever still finds it dull says one thing that they noticed.",
+   "watch": [
+    {
+     "see": "Finds something after the quiet.",
+     "means": "Looking takes time.",
+     "next": "Ask, \"Would you have seen it in ten seconds?\""
+    },
+    {
+     "see": "Still finds it dull.",
+     "means": "That is a fair result.",
+     "next": "Ask, \"What would you rather look at for three minutes?\" Do that one."
+    },
+    {
+     "see": "Says beautiful to please you.",
+     "means": "It may sound like the right answer.",
+     "next": "Say something that you find dull about it."
+    }
+   ],
+   "safety": "Do not look into the lamp. Never look at the sun. With a leaf, use only plants you know are safe: no climbing plants on trunks (poison ivy, dead ones too), no berries or mushrooms, nothing in the mouth, and wash hands. No climbing on sills. A hand is looked at, not judged."
+  },
+  "a-museum-on-the-windowsill": {
+   "title": "A windowsill museum",
+   "materials": "A shelf or a table, small cards and a pencil.",
+   "setup": "Open a museum with five things. Its name is \"{theme}\".",
+   "say": "Your child looks for the things at home. Some that would do: {eg}. Your child writes a card for each one that begins \"Beautiful because ...\" The reason must point to something that a visitor can see, hear, feel or be told. Then you are the visitor. Ask at one thing, \"I do not see it. Can you show me?\" At the end you each choose one thing to add, and say why.",
+   "watch": [
+    {
+     "see": "Gives a reason that points to something in the thing.",
+     "means": "One can talk about beauty.",
+     "next": "Ask, \"Could somebody notice that and still not like it?\""
+    },
+    {
+     "see": "Writes \"because it is nice\".",
+     "means": "That is how it starts.",
+     "next": "Ask, \"Which part? What if that part were gone?\""
+    },
+    {
+     "see": "Asks if it is right.",
+     "means": "Your child is looking for an answer key.",
+     "next": "Say, \"There is none. Is the reason clear to a visitor?\""
+    }
+   ],
+   "safety": "Use only your own things. Small things are a choking risk for a child under 3 or one who mouths things, so keep small ones out of reach."
+  },
+  "borrow-somebody-else-s-eyes": {
+   "title": "Borrow their eyes",
+   "materials": "Paper and a pencil.",
+   "setup": "The person is {who}, someone you both know well. The question is, \"Is there {what} that you find beautiful?\"",
+   "say": "Your child asks, \"What in it? Since when? Was there a time when you did not find it so?\" Your child listens to the end and writes down one sentence. Then, if one can, your child goes to it or listens to it, looks for exactly that, and tells the person, \"I found it,\" or \"I do not find it yet.\" At home, ask, \"Does one have to like it to understand it? Is it in the thing, in the person, or both?\"",
+   "watch": [
+    {
+     "see": "Finds what the other one meant.",
+     "means": "Your child can follow another eye or ear.",
+     "next": "Ask, \"Do you like it, too, now?\" One need not."
+    },
+    {
+     "see": "Says that is not beautiful.",
+     "means": "One's own taste is quick.",
+     "next": "Ask, \"What did the other one say about it? Can you find that part?\""
+    },
+    {
+     "see": "Meets a person who does not want to say.",
+     "means": "It can be private.",
+     "next": "Say thank you and ask somebody else."
+    }
+   ],
+   "safety": "Ask only people you both know well, and be there."
+  }
+ },
+ "lines": {
+  "beau": "Where is beauty for this speaker? Tap one. Then tap the check mark.",
+  "beau.t": "For this speaker it is there, whether anybody notices it or not.",
+  "beau.v": "For this speaker it is a feeling in a person, not a part of the thing.",
+  "beau.b": "This speaker names both: the thing and the one who meets it.",
+  "foll.valley": "What does this view say? Tap one. Then tap the check mark.",
+  "foll.valley.why": "For this view nobody has to look.",
+  "foll.valley2": "What does this view say? Tap one. Then tap the check mark.",
+  "foll.valley2.why": "For this view it takes somebody who feels it.",
+  "foll.song": "Who is wrong, by this view? Tap one. Then tap the check mark.",
+  "foll.song.why": "Each one feels what they feel. This view knows no wrong here.",
+  "foll.song2": "What could this view say about Ben? Tap one. Then tap the check mark.",
+  "foll.song2.why": "If beauty is in the song, one can overlook it. Perhaps Ben hears it on the third listen.",
+  "foll.bridge": "Which answer gives a reason? Tap one. Then tap the check mark.",
+  "foll.bridge.why": "The reason points to something that Leo can look at, too.",
+  "foll.shut": "What can you still find beautiful? Tap one. Then tap the check mark.",
+  "foll.shut.why": "Beauty is not only for the eyes. It is in sounds, smells and ideas, too.",
+  "foll.sad": "Can something sad be beautiful? Tap one. Then tap the check mark.",
+  "foll.sad.why": "Many people seek out sad songs and stories because these move them.",
+  "foll.museum": "What is fair to say? Tap one. Then tap the check mark.",
+  "foll.museum.why": "A price tells what somebody paid. Tom could say what he sees, and hear what others see.",
+  "foll.proof": "What may she mean? Tap one. Then tap the check mark.",
+  "foll.proof.why": "People also call ideas beautiful, often when something hard becomes clear in a few steps.",
+  "foll.city": "What has changed? Tap one. Then tap the check mark.",
+  "foll.city.why": "The sounds are the same. Paying attention can change what one finds."
+ }
+}

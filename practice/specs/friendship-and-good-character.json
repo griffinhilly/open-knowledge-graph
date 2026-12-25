@@ -1,0 +1,565 @@
+{
+ "topic": "friendship-and-good-character",
+ "understand": {
+  "three": "Aristotle, a thinker in ancient Greece, named three things that can hold friends together: fun, being useful to each other, and liking who the other one is and wishing them well for their own sake",
+  "mix": "most friendships have more than one of them; fun and help are good things, too",
+  "honest": "a friend can say a hard thing in a way that is true and kind: about the thing that was done, not about the whole person",
+  "deeds": "good character shows in what somebody does again and again, more than in what they say about themselves",
+  "practice": "listening, keeping a promise, being glad for others: such things can be practiced; nobody does them every day",
+  "number": "one friend, many or none just now: the number says nothing about how good a person is"
+ },
+ "can": {
+  "three": {
+   "claim": "recognize",
+   "does": "tells what holds two friends together in a story"
+  },
+  "honest": {
+   "claim": "recognize",
+   "does": "finds the sentence that is both true and kind"
+  },
+  "deeds": {
+   "claim": "explain",
+   "does": "judges a quality by deeds"
+  },
+  "hard": {
+   "claim": "transfer",
+   "does": "tells a story in which being a good friend is hard"
+  },
+  "practice": {
+   "claim": "transfer",
+   "does": "chooses one small thing to practice"
+  }
+ },
+ "errors": {
+  "fun-for-use": {
+   "looks": "mixes enjoying time together with being of use",
+   "suggests": "both can happen in one hour",
+   "next": "ask: would they still meet if it were no fun? if it were no help?"
+  },
+  "deep-taken-for-fun": {
+   "looks": "overlooks that somebody wishes the other one well",
+   "suggests": "fun is easier to see",
+   "next": "ask: what does this one get out of it? nothing? then what is it?"
+  },
+  "sweet-but-false": {
+   "looks": "picks the nice sentence that is not true",
+   "suggests": "being nice feels like being good",
+   "next": "ask: what will happen when your friend finds out?"
+  },
+  "true-but-cruel": {
+   "looks": "picks the sentence that hurts the person",
+   "suggests": "it holds something true",
+   "next": "ask: is it about the thing, or about the whole person?"
+  },
+  "goes-along": {
+   "looks": "goes along with something dangerous or false",
+   "suggests": "a friend seems to be one who joins in",
+   "next": "ask: what could happen? who would be sorry?"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-holds-them-together",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "hold",
+    "groups": {
+     "f": "having fun",
+     "u": "being useful to each other",
+     "w": "wishing the other one well"
+    },
+    "items": [
+     {
+      "t": "They laugh at the same jokes.",
+      "g": "f",
+      "e": {
+       "u": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Each Saturday they race their bikes.",
+      "g": "f",
+      "e": {
+       "u": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "They make up silly songs.",
+      "g": "f",
+      "e": {
+       "u": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "With Mia the long bus ride is never dull.",
+      "g": "f",
+      "e": {
+       "u": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Both love the same card game.",
+      "g": "f",
+      "e": {
+       "u": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Ben does funny voices, and Kim cannot stop giggling.",
+      "g": "f",
+      "e": {
+       "u": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "They go to every ball game side by side.",
+      "g": "f",
+      "e": {
+       "u": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "One has the ball, and the other has the yard.",
+      "g": "u",
+      "e": {
+       "f": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Ida is good at math, Tom at spelling. They swap.",
+      "g": "u",
+      "e": {
+       "f": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "They share the ride to work to save money.",
+      "g": "u",
+      "e": {
+       "f": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Each feeds the other’s cat on trips.",
+      "g": "u",
+      "e": {
+       "f": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Lea lends the tools, and Raj does the repairs.",
+      "g": "u",
+      "e": {
+       "f": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "One has a boat, and the other has nets.",
+      "g": "u",
+      "e": {
+       "f": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "They trade notes before each test.",
+      "g": "u",
+      "e": {
+       "f": "fun-for-use",
+       "w": "wrong-group"
+      }
+     },
+     {
+      "t": "Sam is glad about Eva’s prize, though Sam lost.",
+      "g": "w",
+      "e": {
+       "f": "deep-taken-for-fun",
+       "u": "deep-taken-for-fun"
+      }
+     },
+     {
+      "t": "Omar sat with Finn when Finn was ill and no fun.",
+      "g": "w",
+      "e": {
+       "f": "deep-taken-for-fun",
+       "u": "deep-taken-for-fun"
+      }
+     },
+     {
+      "t": "Nora admires how fair Zoe is.",
+      "g": "w",
+      "e": {
+       "f": "deep-taken-for-fun",
+       "u": "deep-taken-for-fun"
+      }
+     },
+     {
+      "t": "Max tells Leo a hard truth so that Leo can put it right.",
+      "g": "w",
+      "e": {
+       "f": "deep-taken-for-fun",
+       "u": "deep-taken-for-fun"
+      }
+     },
+     {
+      "t": "Far apart now, they still hope that the other is happy.",
+      "g": "w",
+      "e": {
+       "f": "deep-taken-for-fun",
+       "u": "deep-taken-for-fun"
+      }
+     },
+     {
+      "t": "Ana gave up her turn, so that Jo could go home early.",
+      "g": "w",
+      "e": {
+       "f": "deep-taken-for-fun",
+       "u": "deep-taken-for-fun"
+      }
+     },
+     {
+      "t": "Ivy likes who Ren is, also on dull days.",
+      "g": "w",
+      "e": {
+       "f": "deep-taken-for-fun",
+       "u": "deep-taken-for-fun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "true-and-kind",
+   "can": "honest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "items": [
+     {
+      "id": "song",
+      "show": "Ben’s song has some wrong notes. The show is tomorrow. Ben asks how it was.",
+      "a": "The start is great. The end is still shaky.",
+      "no": {
+       "It was perfect. Do not change a single thing.": "sweet-but-false",
+       "That was awful.": "true-but-cruel"
+      }
+     },
+     {
+      "id": "tooth",
+      "show": "Ida is about to give a speech. Something green is stuck on a tooth.",
+      "a": "Psst, there is green on your tooth.",
+      "no": {
+       "You look wonderful, go right ahead!": "sweet-but-false",
+       "Look, everybody, look at those teeth!": "true-but-cruel"
+      }
+     },
+     {
+      "id": "rude",
+      "show": "Omar was rude to a new student and asks: “Was I okay?”",
+      "a": "That was rude. You can fix it.",
+      "no": {
+       "Sure, you did nothing wrong at all.": "sweet-but-false",
+       "You are just a rude person, as always.": "true-but-cruel"
+      }
+     },
+     {
+      "id": "horse",
+      "show": "Lea drew a horse. You thought that it was a cow. Lea asks what you see.",
+      "a": "I saw a cow first. I like the mane.",
+      "no": {
+       "It is the best horse in the whole world!": "sweet-but-false",
+       "You cannot draw.": "true-but-cruel"
+      }
+     },
+     {
+      "id": "roof",
+      "show": "Max plans to jump off the shed roof and wants you to watch.",
+      "a": "No, that is dangerous. I will get help.",
+      "no": {
+       "Good plan. I will watch.": "goes-along",
+       "Fine, if you like.": "goes-along"
+      }
+     },
+     {
+      "id": "race",
+      "show": "Zoe started late, ran fast at the end and came in last. Zoe asks you why.",
+      "a": "You started late. Your finish was fast.",
+      "no": {
+       "All of the others must have been cheating.": "sweet-but-false",
+       "You lost because you are slow, as always.": "true-but-cruel"
+      }
+     },
+     {
+      "id": "cover",
+      "show": "Raj wants you to say that he was at your home. He was not.",
+      "a": "I will not say that. It is not true.",
+      "no": {
+       "Fine, I will say you were here.": "goes-along",
+       "You are a liar.": "true-but-cruel"
+      }
+     },
+     {
+      "id": "gift",
+      "show": "Eva gives you a hat. You will hardly wear it.",
+      "a": "You thought of me! Thank you.",
+      "no": {
+       "Just what I always wanted!": "sweet-but-false",
+       "What should I do with that?": "true-but-cruel"
+      }
+     },
+     {
+      "id": "joke",
+      "show": "Sam tells you the same joke for the fifth time and asks: “Good one?”",
+      "a": "It is. I know it by heart now.",
+      "no": {
+       "I never heard that one before, ha ha!": "sweet-but-false",
+       "Your jokes bore everybody.": "true-but-cruel"
+      }
+     },
+     {
+      "id": "story",
+      "show": "Nora asks if her story is ready for the contest. The ending is missing.",
+      "a": "I like it. It still needs an ending.",
+      "no": {
+       "It is ready. Send it off this very minute!": "sweet-but-false",
+       "You never finish anything.": "true-but-cruel"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words-or-deeds",
+   "can": "deeds",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "says": "I am the most loyal friend there is",
+      "did": "told a friend’s private worry to three people; did not come when the friend moved house",
+      "quality": "loyal"
+     },
+     {
+      "who": "Jo",
+      "says": "I am not very brave",
+      "did": "told a big boy to stop teasing; went to the teacher when it went on",
+      "quality": "brave"
+     },
+     {
+      "who": "Ren",
+      "says": "You can always rely on me",
+      "did": "brought back every book on the day; forgot one, called and brought it at once",
+      "quality": "reliable"
+     },
+     {
+      "who": "Ivo",
+      "says": "I share everything",
+      "did": "gave away the broken crayons; hid the new ones",
+      "quality": "generous"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "a made-up person, {who}, says: {says} | what {who} did: {did}",
+   "ask": "ask: is {who} {quality}? what makes you say so: the words or the deeds? | ask: is this enough to know? what else would you want to see? | turn it around: what would somebody do who really is {quality}? find two things, small ones | ask: can one be {quality} on Monday and not on Tuesday? what then?",
+   "watch": [
+    {
+     "see": "goes by the deeds",
+     "means": "sees where character shows",
+     "next": "ask: and what if somebody only does it when others look?"
+    },
+    {
+     "see": "goes by the words",
+     "means": "we often believe what people say of themselves",
+     "next": "ask: how would a friend of theirs tell it?"
+    },
+    {
+     "see": "says: a bad person",
+     "means": "judges the whole person by one thing",
+     "next": "say: this was one thing; what could they do tomorrow?"
+    },
+    {
+     "see": "starts to list deeds of a real child",
+     "means": "the talk is close to life",
+     "next": "stay with the made-up person; no lists about real children"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "when-it-is-hard",
+   "can": "hard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hard": "a friend wins what the other one wanted",
+      "idea": "being glad for the friend and a bit sad, both at once"
+     },
+     {
+      "hard": "a friend copies homework again and again",
+      "idea": "saying no to copying, and offering to explain it"
+     },
+     {
+      "hard": "a friend laughs at somebody who stutters",
+      "idea": "saying: stop, that hurts; and going over to the one who was laughed at"
+     },
+     {
+      "hard": "a friend is ill for weeks and cannot play",
+      "idea": "a small thing each few days, though it is no fun"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "make up two people; no names of children you know | what makes it hard: {hard}",
+   "ask": "your child tells or draws the story up to the hard place | stop there: ask: what would be easy? what would a good friend do? why is that hard? | one idea: {idea} | then tell it to the end | ask: what did the other one feel? would they still be friends? | ask: which of the three was in it: fun, being useful, wishing the other one well?",
+   "watch": [
+    {
+     "see": "the friend in the story does something that costs something",
+     "means": "knows that friendship is more than fun",
+     "next": "ask: what helped them to do it?"
+    },
+    {
+     "see": "everything ends well at once",
+     "means": "likes good endings",
+     "next": "ask: and if the friend is cross at first?"
+    },
+    {
+     "see": "the good friend gives in to everything",
+     "means": "may think that a friend never says no",
+     "next": "ask: what may this friend say no to?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up people; your child need not tell about real friends"
+  },
+  {
+   "id": "one-small-thing-to-practice",
+   "can": "practice",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "listening to the end",
+      "how": "let the other one finish, count to two, then speak"
+     },
+     {
+      "thing": "keeping a small promise",
+      "how": "say only what you can do, draw it on your hand or on a slip, and do it"
+     },
+     {
+      "thing": "being glad for somebody",
+      "how": "say one true thing that the other one did well"
+     },
+     {
+      "thing": "asking a real question",
+      "how": "ask about something they told you the last time"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you both practice the same thing for three days: {thing} | how: {how}",
+   "ask": "say: friends are people we practice with, at home too | in the evening each of you may say: once it worked, once I forgot | no counting, no points | after three days ask: was it easier on the third day? what got in the way? | choose something else, or stop",
+   "watch": [
+    {
+     "see": "notices when it did not work",
+     "means": "that is how practice goes",
+     "next": "tell of a time when you forgot"
+    },
+    {
+     "see": "wants points or a prize",
+     "means": "used to that",
+     "next": "say: this one has no points; how was it for the other person?"
+    },
+    {
+     "see": "says: I have no friends",
+     "means": "may be so, may be today",
+     "next": "listen; the number says nothing about how good a person is; practice at home counts just as much"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "warning signs, being pressed, bullying": "in healthy-friendships",
+  "keeping a friendship going, secrets that must be told": "in keeping-friends",
+  "the child’s own friends": "private; only if the child wants to"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/aristotle-ethics/ (opened in part)"
+ ],
+ "lines": {
+  "hold": "what does this sentence say about what holds the two together?",
+  "hold.f": "it tells of something they enjoy together",
+  "hold.u": "each one gets some help or some thing out of it",
+  "hold.w": "it tells of liking who the other one is, or of wishing them well, with nothing to get for it",
+  "kind.song": "which answer is true and kind?",
+  "kind.song.why": "it says what is good and what still needs work, so Ben can practice",
+  "kind.tooth": "which one is true and kind?",
+  "kind.tooth.why": "said softly, it helps in time and shames nobody",
+  "kind.rude": "which one is true and kind?",
+  "kind.rude.why": "it is about what was done, and it says that it can be put right",
+  "kind.horse": "which one is true and kind?",
+  "kind.horse.why": "it is honest about what you saw, and it names something good",
+  "kind.roof": "what does a good friend say?",
+  "kind.roof.why": "a good friend does not go along with danger; a grown-up must know at once",
+  "kind.race": "which one is true and kind?",
+  "kind.race.why": "it tells what happened, and Zoe can do something with it",
+  "kind.cover": "what does an honest friend say?",
+  "kind.cover.why": "it says no to the lie and does not run down the person; if he is in trouble or in danger, a grown-up helps",
+  "kind.gift": "which one is true and kind?",
+  "kind.gift.why": "one can thank for the thought without saying something false",
+  "kind.joke": "which one is true and kind?",
+  "kind.joke.why": "it is true, with a smile, and hurts nobody",
+  "kind.story": "which one is true and kind?",
+  "kind.story.why": "Nora can still do something about it"
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "title": "Old and new technology",
+ "intro": "Your child is learning to compare old and new things by the job they do. New things are built from old ideas, something is won and something is lost with each change, and some old ways live on.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of the story and mix up two things that are alike in some way.",
+   "next": "Put the two side by side and ask, \"Which word in the clue fits only one of them?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this one yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  },
+  "starts-at-the-end": {
+   "means": "Your child may have mixed up which end to start from.",
+   "next": "Read the question again and ask, \"What comes first?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not have compared each pair, or may be guessing.",
+   "next": "Take two at a time and ask, \"Which of these comes first?\""
+  },
+  "new-wins-always": {
+   "means": "Your child may think the new thing is better at everything, since new things look clever.",
+   "next": "Ask, \"And when the power is out? When it is lost? When it costs a lot?\""
+  },
+  "old-was-useless": {
+   "means": "Your child may only know the old thing as junk, and think it did not work.",
+   "next": "Ask, \"How did people get the job done with it for 100 years?\""
+  },
+  "out-of-nowhere": {
+   "means": "Your child may think a thing was invented all at once, as when a story names one inventor.",
+   "next": "Ask, \"Which idea was there before?\""
+  },
+  "forgets-somebody": {
+   "means": "The thing works for your child, who may not yet see that others cannot use it.",
+   "next": "Ask, \"And if you could not see it, hear it, reach it or pay for it?\""
+  }
+ },
+ "tasks": {
+  "what-did-this-job-before": {
+   "title": "What did this job before?",
+   "about": "This checks whether your child can name the older thing that did the same job."
+  },
+  "one-idea-after-the-other": {
+   "title": "One idea after another",
+   "about": "This checks whether your child can put steps of one idea in the order they came."
+  },
+  "what-is-won-and-lost": {
+   "title": "Won and lost",
+   "about": "This checks whether your child can say what a change wins, what it loses and who is left out."
+  },
+  "send-a-picture-by-numbers": {
+   "title": "A picture by numbers",
+   "materials": "Squared paper and two pencils.",
+   "setup": "Sit back to back. Each of you has a square of {size} boxes. Your child draws a picture by making boxes black.",
+   "say": "Your child reads it to you row by row, 1 for black and 0 for white. Fill in your boxes and compare. After that, {then}. Say, \"A fax machine and a phone camera do nearly that, with far more boxes. A man had an idea for sending pictures by wire in 1843.\" Ask, \"What do more boxes do? What if one number is wrong? How could you say the same with fewer numbers?\"",
+   "watch": [
+    {
+     "see": "Finds a shorter way, such as five times 0.",
+     "means": "Your child has hit on what computers do as well.",
+     "next": "Say, \"That is called compressing. How much shorter is it?\""
+    },
+    {
+     "see": "Gets a shifted picture.",
+     "means": "A number got lost.",
+     "next": "Ask, \"How could we notice that at the end of each row?\""
+    },
+    {
+     "see": "Gets bored in the middle.",
+     "means": "Numbers are dull. Machines do not mind.",
+     "next": "Take a smaller square."
+    }
+   ],
+   "values": {
+    "send a face, first in 8 by 8, then in 4 by 4: what is still there?": "send a face, first in 8 by 8 and then in 4 by 4, and ask what is still there",
+    "you make one mistake on purpose; your child finds it": "make one mistake on purpose and let your child find it"
+   }
+  },
+  "who-cannot-use-it": {
+   "title": "Who cannot use it?",
+   "materials": "Paper and a pencil.",
+   "setup": "The thing is {thing}. The one who comes to it is {who}. Act it out at a table, not at the real machine.",
+   "say": "Ask, \"What happens?\" Act it out in slow motion, as yourself, not as a copy of that person. Ask, \"How was it done before? Is there something good in the old way?\" Your child draws the thing anew so that {who} can use it. Ask, \"Who else is helped by it? Whom should one ask before building it?\" The answer is those who need it. If there is a real thing like it near you, write to the company or the town together.",
+   "watch": [
+    {
+     "see": "Changes the thing, not the person.",
+     "means": "Your child has the main idea.",
+     "next": "Ask, \"What does it cost? What would a cheaper way be?\""
+    },
+    {
+     "see": "Says that somebody can help them.",
+     "means": "That is kind.",
+     "next": "Ask, \"And if nobody is there? Would you like to ask each time?\""
+    },
+    {
+     "see": "Draws a machine that can do everything.",
+     "means": "Your child is having fun.",
+     "next": "Ask, \"Which part could be built tomorrow?\""
+    }
+   ],
+   "safety": "Nobody walks around with closed eyes or bound hands."
+  },
+  "a-visitor-from-1900": {
+   "title": "A visitor from 1900",
+   "materials": "Nothing is needed.",
+   "setup": "You are a visitor from the year 1900. You know only letters, telegrams, horses, trains, gas lamps and books. Your child shows you {thing}.",
+   "say": "Your child explains it without words you cannot know. Ask politely back, \"{ask}\" Your child looks for something you do know that is a bit like it. At the end say, \"In my time we had {had}. What have you lost?\" Then swap: your child is the visitor and picks a thing.",
+   "watch": [
+    {
+     "see": "Finds a bridge, such as \"It is like a letter, only faster.\"",
+     "means": "Your child explains from what the other one knows.",
+     "next": "Ask, \"And where is it not like that?\""
+    },
+    {
+     "see": "Says it just works.",
+     "means": "Nobody has asked your child before.",
+     "next": "Ask as the visitor, \"Is there a small man in it?\""
+    },
+    {
+     "see": "Says that people in 1900 were dumb.",
+     "means": "Your child has not seen their things.",
+     "next": "Say as the visitor, \"I can harness a horse in the dark. Can you?\""
+    }
+   ],
+   "safety": "Talk about it. Do not open any device.",
+   "values": {
+    "who carries it? must one pay by the word?": "Who carries it? Must one pay by the word?",
+    "is the lady inside the glass? can she smell our soup?": "Is the lady inside the glass? Can she smell our soup?",
+    "where do you put the ice in? who brings it?": "Where do you put the ice in? Who brings it?",
+    "where is the paper? how many may one take?": "Where is the paper? How many may one take?"
+   }
+  }
+ },
+ "lines": {
+  "before": "What did people use for this before? Tap one. Then tap the check mark.",
+  "before.why": "Ask what the thing had to do, and which old thing could do just that.",
+  "before.m1": "A slide rule is two rulers that slide along each other. Engineers used it until the 1970s.",
+  "before.m2": "A paper map needs no battery and shows more at one look. You have to find yourself on it.",
+  "before.m3": "An encyclopedia was many thick books from A to Z. People had checked them, and they grew old on the shelf.",
+  "before.m4": "Each key of a typewriter struck a letter onto the paper. A mistake stayed.",
+  "before.m5": "A telegram was tapped through a wire in dots and dashes. One paid by the word, so people wrote short.",
+  "before.m6": "The phonograph was invented in 1877. A needle ran along a groove.",
+  "before.m7": "A videotape was a plastic case with a long tape. One had to wind it back.",
+  "before.m8": "An icebox was a cupboard with a big block of ice in it. Somebody brought ice every few days.",
+  "before.m9": "A washboard has ridges to rub on. Washing for a family took a day or more.",
+  "before.m10": "Shadow clocks are at least 3,500 years old. They do not work at night.",
+  "before.m11": "A roll of film held about 24 pictures, and one saw them days later.",
+  "before.m12": "In 1890 machines read the holes for the US census.",
+  "writing": "Writing: which came first? Tap them in order. Then tap the check mark.",
+  "writing.why": "Clay came more than 5,000 years ago, the press about 1440 and typewriters around 1870. The computer took over their keys, and the phone took them from there.",
+  "pictures": "Pictures: which came first? Tap them in order. Then tap the check mark.",
+  "pictures.why": "The cave at Lascaux was painted about 17,000 years ago or more. The Kodak came in 1888, a camera without film in 1975 and camera phones in 1999.",
+  "sums": "Doing sums: which came first? Tap them in order. Then tap the check mark.",
+  "sums.why": "Slide rules date from the 1620s and pocket calculators from the 1970s. Some people still use an abacus and are fast.",
+  "calls": "Calling somebody: which came first? Tap them in order. Then tap the check mark.",
+  "calls.why": "The dial came in the early 1900s and buttons in 1963. The people at the boards lost their jobs bit by bit.",
+  "holes": "Cards with holes: which came first? Tap them in order. Then tap the check mark.",
+  "holes.why": "Looms had the cards in 1804, the US census in 1890 and computers in the 20th century. It was one idea in new hands.",
+  "sound": "Music at home: which came first? Tap them in order. Then tap the check mark.",
+  "sound.why": "The phonograph of 1877 had cylinders. People still sing and still buy records.",
+  "swap.gps": "Who is better off now? Tap one. Then tap the check mark.",
+  "swap.gps.why": "Each tool has places where it is good. Many hikers carry both.",
+  "swap.film": "What got lost? Tap one. Then tap the check mark.",
+  "swap.film.why": "One looked longer before pressing. On the other side, mistakes cost nothing now.",
+  "swap.board": "Who lost work by it? Tap one. Then tap the check mark.",
+  "swap.board.why": "A new machine can help many and take the work of some. A fair town asks what they will do next.",
+  "swap.captions": "Who else is helped? Tap one. Then tap the check mark.",
+  "swap.captions.why": "Also people who learn English. What is made for some often helps many.",
+  "swap.screen": "What would help? Tap one. Then tap the check mark.",
+  "swap.screen.why": "The old buttons could be felt. New things can keep what was good, and people can ask for it.",
+  "swap.glenn": "What do we see? Tap one. Then tap the check mark.",
+  "swap.glenn.why": "A weaver’s trick became a step on the way to the computer.",
+  "swap.inventor": "What is fairer to say? Tap one. Then tap the check mark.",
+  "swap.inventor.why": "Alexander Graham Bell got the US patent. Many made the telephone better. Most inventions have a crowd behind them.",
+  "swap.abacus": "What is true? Tap one. Then tap the check mark.",
+  "swap.abacus.why": "Children in Japan still learn the abacus. The skill sits in the person.",
+  "swap.disk": "Which one can we look at? Tap one. Then tap the check mark.",
+  "swap.disk.why": "Paper needs only eyes. Things on a disk need the right machine.",
+  "swap.price": "What was not thought of? Tap one. Then tap the check mark.",
+  "swap.price.why": "A sheet of paper at the stop costs little and helps them. One can write to the bus company."
+ }
+}

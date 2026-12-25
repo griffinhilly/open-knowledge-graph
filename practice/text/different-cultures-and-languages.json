@@ -1,0 +1,147 @@
+{
+ "title": "Different cultures and languages",
+ "intro": "Your child is learning that a culture is what a group of people share and pass on, and that it changes. A fair sentence about people asks who, where and when.",
+ "errors": {
+  "one-country-one-language": {
+   "means": "On maps it often looks that way.",
+   "next": "Ask, \"Who else lives there? And here?\""
+  },
+  "all-the-same-there": {
+   "means": "One picture may stand for all the people.",
+   "next": "Ask, \"All of them? Would that be true of our street?\""
+  },
+  "mine-is-normal": {
+   "means": "One does not notice one's own way.",
+   "next": "Ask, \"How would our way look to them?\""
+  },
+  "sign-is-only-gestures": {
+   "means": "One sees only hands.",
+   "next": "Say, \"It has its own words and rules, just as spoken languages do.\""
+  },
+  "never-changes": {
+   "means": "One often sees old pictures.",
+   "next": "Ask, \"What was different here when your grandparents were small?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "It may be new to your child, or a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "words-that-traveled": {
+   "title": "Words that traveled",
+   "about": "This checks whether your child can match a word with the language it came from."
+  },
+  "is-it-fair-to-say": {
+   "title": "Is it fair to say?",
+   "about": "This checks whether your child can tell a fair sentence about people from one that lumps them together."
+  },
+  "a-greeting-has-rules": {
+   "title": "A greeting has rules",
+   "materials": "You need nothing for this.",
+   "setup": "Here is a greeting {greet}. Say who uses it, and where.",
+   "say": "Try it with each other, slowly and with respect, as you would learn a dance step. Its rules: {rule}. Then look at your own. Ask, \"How do you greet at home, at school, on the phone? What rules does ours have? Who starts? How close does one stand? What would seem rude?\" Write the rules down for somebody who has never seen it. Nobody has to be touched who does not want to.",
+   "watch": [
+    {
+     "see": "Finds rules in the greeting at home.",
+     "means": "Your child sees that one's own way is a way, too.",
+     "next": "Ask, \"Who taught you that?\""
+    },
+    {
+     "see": "Giggles.",
+     "means": "New things can feel funny.",
+     "next": "Say, \"Ours may look funny to them.\" Try it once more, politely."
+    },
+    {
+     "see": "Says they are weird.",
+     "means": "Your child takes the known way for the normal one.",
+     "next": "Play a visitor who has never seen a handshake and ask, \"Why do you shake my arm?\""
+    },
+    {
+     "see": "Says we do it in another way.",
+     "means": "Families and places differ.",
+     "next": "Be glad and learn it."
+    }
+   ]
+  },
+  "visitor-from-far-away": {
+   "title": "Visitor from far away",
+   "materials": "You need nothing for this.",
+   "setup": "Play a visitor who has never seen this: {what}.",
+   "say": "Your child explains it to you, step by step. You ask politely, and really do not know, \"{ask}\" After five questions swap roles. Ask, \"Which rule did you find that nobody ever says aloud? Do all people on our street do it like this? How could one find out without being rude?\" Say, \"Every group has such rules. Those of others stand out, and our own do not.\"",
+   "watch": [
+    {
+     "see": "Finds a rule that nobody says aloud.",
+     "means": "Your child can look at their own way from outside.",
+     "next": "Ask, \"What is it good for?\""
+    },
+    {
+     "see": "Says that is just how it is.",
+     "means": "One's own way can feel like nature.",
+     "next": "Ask, \"Did babies know that?\""
+    },
+    {
+     "see": "Tells how others do it.",
+     "means": "Your child is comparing.",
+     "next": "Ask, \"How do you know? All of them, or one family?\""
+    }
+   ],
+   "safety": "If your family has just moved, or lives with several ways, your child tells only what they like."
+  },
+  "crack-the-language": {
+   "title": "Crack the language",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down these words, without the name of the language: {list}.",
+   "say": "Say, \"This is a code. How does it say more than one?\" Your child compares and marks what changes. Then ask, \"{q}\" Answer: {a}. The language is {lang}. Ask, \"Who speaks it?\" Find a place on a map where one can hear it. Ask, \"How does English do it? Is that the only way?\" Think of one mouse and two mice. Make up a third way to say more than one.",
+   "watch": [
+    {
+     "see": "Finds the change and uses it.",
+     "means": "Your child is thinking like a language researcher.",
+     "next": "Ask, \"How sure are you, with so few words?\""
+    },
+    {
+     "see": "Adds an -s.",
+     "means": "That is the way your child knows.",
+     "next": "Say, \"That is the English way. Look at what this one does.\""
+    },
+    {
+     "see": "Already speaks this language.",
+     "means": "Your child is the expert here.",
+     "next": "Let your child be the teacher, if they like. If not, take another one."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "trav": "Which language did this English word come from? Tap one. Then tap the check mark.",
+  "trav.why": "English took the word from there, sometimes by way of other languages.",
+  "say.swiss": "Which is true? Tap one. Then tap the check mark.",
+  "say.swiss.why": "The law of the country names all four.",
+  "say.india": "What is a good question? Tap one. Then tap the check mark.",
+  "say.india.why": "There is no language called Indian. The girl may say as much as she likes, or nothing.",
+  "say.asl": "What is true? Tap one. Then tap the check mark.",
+  "say.asl.why": "American Sign Language has its own grammar. British Sign Language is another language.",
+  "say.hongi": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "say.hongi.why": "It belongs to the Māori and to certain moments. A handshake looks just as odd if you do not know it.",
+  "say.whistle": "What does the whistling do? Tap one. Then tap the check mark.",
+  "say.whistle.why": "The sounds of Spanish are turned into whistles, so one can say almost anything.",
+  "say.jambo": "What is wrong with that? Tap one. Then tap the check mark.",
+  "say.jambo.why": "Swahili is one of Africa's languages, spoken in East Africa. There people mostly greet in other ways than just jambo.",
+  "say.house": "What is missing? Tap one. Then tap the check mark.",
+  "say.house.why": "One picture shows one house. There are apartment buildings, too.",
+  "say.two": "Which is true? Tap one. Then tap the check mark.",
+  "say.two.why": "Many people live with two languages or more.",
+  "say.shoes": "What is a good thing to do? Tap one. Then tap the check mark.",
+  "say.shoes.why": "Ida is a guest. In Ida's home Mei can ask the same.",
+  "say.old": "What does the film show? Tap one. Then tap the check mark.",
+  "say.old.why": "Festival clothes are for festivals. People's everyday life changes, there as here."
+ }
+}

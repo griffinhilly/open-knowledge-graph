@@ -1,0 +1,150 @@
+{
+ "title": "Thought experiments",
+ "intro": "Your child is learning to use a made-up case to find something out about a real question. They accept the setup, think on inside it, and say why they think so.",
+ "errors": {
+  "changes-the-setup": {
+   "means": "The case feels odd, or a way out is easier.",
+   "next": "Say, \"Just suppose that it is so. What then?\""
+  },
+  "calls-thinking-an-escape": {
+   "means": "The sentence sounds odd because the case is odd.",
+   "next": "Ask, \"Does it leave the setup as it is?\""
+  },
+  "takes-it-for-real": {
+   "means": "The story is told like a true one.",
+   "next": "Ask, \"Does it have to have happened for us to learn from it?\""
+  },
+  "just-a-story": {
+   "means": "The story is the fun part.",
+   "next": "Ask, \"What do we want to know with it?\""
+  },
+  "nothing-ever-settled": {
+   "means": "Your child may have heard that there is no right answer.",
+   "next": "Ask, \"Does this case fit the rule or not?\""
+  },
+  "thinking-is-enough": {
+   "means": "The thought may have been convincing.",
+   "next": "Ask, \"How could one look?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "inside-or-out": {
+   "title": "Inside or out?",
+   "about": "This checks whether your child can think inside a made-up setup without changing it."
+  },
+  "what-does-the-case-do": {
+   "title": "What does it test?",
+   "about": "This checks whether your child can say what a made-up case tests or shows."
+  },
+  "suppose-and-turn-one-knob": {
+   "title": "Suppose, then change one",
+   "materials": "You need nothing for this.",
+   "setup": "Say, \"Just suppose: {case}.\"",
+   "say": "Ask, \"What would be different by noon?\" Go on to the evening. Ask, \"Would you want it? Why?\" The question behind it is \"{q}\" Then change one thing: {knob}. Ask, \"Does your answer change? Then what was it that mattered?\" You say what you think, and one thing that you are unsure about.",
+   "watch": [
+    {
+     "see": "Thinks several steps on.",
+     "means": "Your child follows the setup.",
+     "next": "Ask, \"And what would come of that?\""
+    },
+    {
+     "see": "Looks for a way out.",
+     "means": "The case may feel tight, or your child is full of ideas.",
+     "next": "Say, \"Good way out! Now suppose there is none.\""
+    },
+    {
+     "see": "Changes the answer when the one thing changes.",
+     "means": "Your child has found out what matters.",
+     "next": "Say that aloud: \"So for you it is about ...\""
+    },
+    {
+     "see": "Asks what the right answer is.",
+     "means": "Your child is used to having one.",
+     "next": "Say, \"Here people differ. Which reason is the strongest?\""
+    }
+   ]
+  },
+  "a-case-that-breaks-the-rule": {
+   "title": "Break the rule",
+   "materials": "Paper and a pencil.",
+   "setup": "Write down this rule: {rule}.",
+   "say": "Ask, \"Does it sound right? Then let us try to break it.\" Your child looks for two kinds of cases: something that fits the rule and still is none, and something that is one and does not fit. Some that work: {breaks}. Then mend the rule, only as much as needed. One try: {mend}. Then you try to break the new one. After three rounds stop. It need not be perfect.",
+   "watch": [
+    {
+     "see": "Finds a case.",
+     "means": "Your child can test a rule in thought.",
+     "next": "Ask, \"Which word of the rule is to blame?\""
+    },
+    {
+     "see": "Defends the rule, as in \"then a rock is a chair\".",
+     "means": "That is a way, too.",
+     "next": "Ask, \"Would you say so in a furniture store?\""
+    },
+    {
+     "see": "Is annoyed that it breaks again.",
+     "means": "Your child wants to be finished.",
+     "next": "Say, \"Each break taught us something.\" Read the first rule and the last one."
+    }
+   ]
+  },
+  "build-your-own-suppose": {
+   "title": "Build your own",
+   "materials": "Paper and a pencil.",
+   "setup": "Here is the question: {q}",
+   "say": "Your child makes a case for it in three steps. First ask, \"What might matter here? Choose one thing.\" Second, say, \"Suppose you change just that one thing, and leave the rest as it is.\" Third, your child asks somebody, \"What would you say now, and why?\" Try it on two people. Ask, \"Did they answer the question, or did they look for a way out? What could be clearer?\" Funny is fine, with animals, robots or tiny towns. Nobody has to get hurt in it.",
+   "watch": [
+    {
+     "see": "Changes just one thing.",
+     "means": "Your child has seen what makes a case work.",
+     "next": "Ask, \"What would you learn if they say yes? And if they say no?\""
+    },
+    {
+     "see": "Tells a long story.",
+     "means": "The story is taking over.",
+     "next": "Ask, \"Which sentence is the important one?\" Cross out the rest."
+    },
+    {
+     "see": "Cannot start.",
+     "means": "The question is wide.",
+     "next": "Offer a beginning: \"Suppose there were a town in which ...\""
+    },
+    {
+     "see": "Makes the case scary.",
+     "means": "Big questions can do that.",
+     "next": "Let it end well, or take another one."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "in": "The setup: for one day nobody can see you. What does this sentence do? Tap one. Then tap the check mark.",
+  "in.i": "It takes the setup as it is and asks what follows.",
+  "in.o": "Now it is another setup, or none.",
+  "in.r18": "It is a good question, too, but it is another setup.",
+  "in.r22": "Then being unseen does nothing. The setup has lost its point.",
+  "case.ring": "Which question does the ring test? Tap one. Then tap the check mark.",
+  "case.ring.why": "The ring takes away one thing, being seen. What is left of doing right then?",
+  "case.balls": "What does this show? Tap one. Then tap the check mark.",
+  "case.balls.why": "The same rule says slower and faster. So something in the rule must be wrong.",
+  "case.light": "Did he have to run that fast? Tap one. Then tap the check mark.",
+  "case.light.why": "Nobody can run that fast. One can still ask what would follow.",
+  "case.copy": "Which question does it test? Tap one. Then tap the check mark.",
+  "case.copy.why": "All else is the same. Only one of the two has been with you for years.",
+  "case.rule": "What does the table do? Tap one. Then tap the check mark.",
+  "case.rule.why": "One case that does not fit is enough. The rule needs mending.",
+  "case.two": "What should stay the same in that town? Tap one. Then tap the check mark.",
+  "case.two.why": "If you change only the thanks, you can see what the thanks do.",
+  "case.ice": "How can he find out whether it is so? Tap one. Then tap the check mark.",
+  "case.ice.why": "For a question about how the world is, one looks. Thinking tells you what to look for.",
+  "case.differ": "Was it a waste of time? Tap one. Then tap the check mark.",
+  "case.differ.why": "Some cases have a clear result. Others show where people differ and why.",
+  "case.gift": "What is a good next step for Ida? Tap one. Then tap the check mark.",
+  "case.gift.why": "The socks were a gift all the same. Perhaps a gift is something one is given for nothing.",
+  "case.escape": "What has Tom done? Tap one. Then tap the check mark.",
+  "case.escape.why": "In life his idea is great. Here we want to know which one he would choose, and why."
+ }
+}

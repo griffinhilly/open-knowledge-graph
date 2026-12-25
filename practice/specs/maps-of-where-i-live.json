@@ -1,0 +1,599 @@
+{
+ "topic": "maps-of-where-i-live",
+ "understand": {
+  "date": "a map shows a place at one time; look for the date first",
+  "two": "two maps of one place differ for two reasons: the place has changed, or the mapmaker chose to show other things",
+  "choice": "each map is made by somebody for something; what is missing on it may still be there",
+  "old": "on old maps one finds what is gone: a railroad, a creek, farms, houses; one can ask why",
+  "whose": "maps show whose view it is: a Catawba map of about 1721 puts the Catawba town of Nasaw and its neighbors in the middle, in circles, and the English towns at the edge, in squares",
+  "privacy": "a map with your home, school or way marked on it is not for strangers"
+ },
+ "can": {
+  "two": {
+   "claim": "recognize",
+   "does": "tells a change in the place from a choice of the mapmaker"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "picks the kind of map that answers a question"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads date, purpose and point of view of a map"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "shows change by drawing one made-up place at three dates"
+  },
+  "library": {
+   "claim": "transfer",
+   "does": "compares an old map of the area with a new one"
+  },
+  "purpose": {
+   "claim": "explain",
+   "does": "makes two maps of one place for two different people"
+  }
+ },
+ "errors": {
+  "shares-too-much": {
+   "looks": "would post a map with home, school and the way there",
+   "suggests": "is proud of it and does not think of strangers",
+   "next": "ask: what could a stranger find out from it?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "mixes up two that are alike in some way",
+   "suggests": "knows part of the story",
+   "next": "put the two side by side: which word in the clue fits only one of them?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that does not fit at all",
+   "suggests": "has not met it yet, or is guessing",
+   "next": "read the lesson lines again, two at a time"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "map-is-the-place": {
+   "looks": "thinks that what is not on the map is not there",
+   "suggests": "takes a map for a photo",
+   "next": "ask: what did this map want to help with?"
+  },
+  "forgets-the-date": {
+   "looks": "takes an old map for today",
+   "suggests": "did not look for the date",
+   "next": "ask: when was it made? what may have changed?"
+  },
+  "only-one-right-map": {
+   "looks": "thinks one map is right and the other one wrong",
+   "suggests": "has mostly seen one kind",
+   "next": "ask: what is each one good for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "changed-or-drawn-differently",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "two",
+    "groups": {
+     "place": "the place has changed",
+     "map": "only the map is different"
+    },
+    "items": [
+     {
+      "t": "Old map: a railroad. New map: a bike path in its place.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: farms. New map: 300 houses on the same land.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: a wooden bridge. New map: a stone one downstream.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: an open creek. New map: it runs in a pipe under Water Street.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: Elm School. New map: homes in the old school.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: a pond. New map: a parking lot in the same spot.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: one road. New map: a highway was built beside it.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: a forest. New map: a lake behind a dam.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: King Street. New map: the town has renamed it Tubman Street.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: an island. New map: sand has joined it to the shore.",
+      "g": "place"
+     },
+     {
+      "t": "Old map: the hills in brown. New map: the hills left out.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: north at the top. New map: south at the top.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: the river in blue. New map: the river in black.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: the whole state. New map: one town in it.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: the train line with bends. New map: drawn as a straight line.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: a book stands for the library. New map: an L stands for it.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: words in English. New map: words in Spanish.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: street names on the streets. New map: the names in a list.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: the small paths drawn in. New map: only the big ones drawn.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     },
+     {
+      "t": "Old map: a tiny church drawn. New map: a cross stands for the church.",
+      "g": "map",
+      "e": {
+       "place": "map-is-the-place"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-map-helps",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "which",
+    "pairs": [
+     {
+      "q": "Do I need rain boots tomorrow?",
+      "a": "a weather map",
+      "near": [
+       "a map of the climate",
+       "a trail map"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "Is it mostly warm there in winter, year after year?",
+      "a": "a map of the climate",
+      "near": [
+       "a weather map",
+       "a globe"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "At which stop do I change trains?",
+      "a": "a subway map",
+      "near": [
+       "a road map",
+       "a floor plan"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "How steep is the path up the mountain?",
+      "a": "a trail map",
+      "near": [
+       "a road map",
+       "a weather map"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "Which highway takes us to the next town?",
+      "a": "a road map",
+      "near": [
+       "a subway map",
+       "a map of the states"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "Where are the restrooms in the museum?",
+      "a": "a floor plan",
+      "near": [
+       "a trail map",
+       "a picture from space"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "What stood on this street in 1905?",
+      "a": "an old city map",
+      "near": [
+       "a road map",
+       "a picture from space"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "How green is this city, seen from above?",
+      "a": "a picture from space",
+      "near": [
+       "an old city map",
+       "a trail map"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "How big is Greenland really, next to Africa?",
+      "a": "a globe",
+      "near": [
+       "a map of the states",
+       "a picture from space"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "Who are the neighbors of Kansas?",
+      "a": "a map of the states",
+      "near": [
+       "a globe",
+       "an old city map"
+      ],
+      "w": "m10"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-does-this-map-tell",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "told",
+    "items": [
+     {
+      "id": "notshown",
+      "show": "A road map of the county shows no school. Kim says: “So there is no school here.”",
+      "a": "Road maps may leave schools out",
+      "no": {
+       "Right, for a map shows all that there is": "map-is-the-place",
+       "Then the map is broken": "only-one-right-map"
+      }
+     },
+     {
+      "id": "date",
+      "show": "Raj finds a map with a ferry on it. The ferry is not there. In the corner it says 1962.",
+      "a": "The map is older than he thought",
+      "no": {
+       "The ferry must be late today": "forgets-the-date",
+       "The person who drew it told a lie": "only-one-right-map"
+      }
+     },
+     {
+      "id": "nodate",
+      "show": "A map has no date. It shows a highway that was opened in 1958, and no mall. The mall was built in 1975.",
+      "a": "Between 1958 and 1975",
+      "no": {
+       "Before 1958, for it looks old": "forgets-the-date",
+       "After 1975, for it has a highway": "forgets-the-date"
+      }
+     },
+     {
+      "id": "catawba",
+      "show": "A Catawba map from about 1721 shows Native nations as circles, with the Catawba in the middle. The English towns are squares at the edge.",
+      "a": "How the makers saw their world",
+      "no": {
+       "That the Catawba could not measure": "only-one-right-map",
+       "That the English towns were square": "map-is-the-place"
+      }
+     },
+     {
+      "id": "babylon",
+      "show": "A clay map more than 2,500 years old shows Babylon large, and the sea around everything.",
+      "a": "Somebody in Babylonia",
+      "no": {
+       "Somebody who had seen the whole Earth": "map-is-the-place",
+       "A sailor far away": "map-is-the-place"
+      }
+     },
+     {
+      "id": "fire",
+      "show": "Old insurance maps show each house in a town: brick in pink, wood in yellow.",
+      "a": "To see how easily a house may burn",
+      "no": {
+       "To make the map look nicer": "map-is-the-place",
+       "For the houses were pink and yellow": "map-is-the-place"
+      }
+     },
+     {
+      "id": "empty",
+      "show": "An old map shows a wide white space and the word: empty. Shoshone families lived there.",
+      "a": "What the mapmaker knew",
+      "no": {
+       "The land, for the map says so": "map-is-the-place",
+       "Nothing, for maps cannot be wrong": "only-one-right-map"
+      }
+     },
+     {
+      "id": "subway",
+      "show": "On the subway map two stops lie far apart. In the street it is a walk of three minutes.",
+      "a": "Nothing, it shows the order of stops",
+      "no": {
+       "It is out of date": "forgets-the-date",
+       "All of it, for it does not show the streets as they are": "only-one-right-map"
+      }
+     },
+     {
+      "id": "post",
+      "show": "Eva has drawn a fine map: her home, her school and the way she walks alone. She wants to post it.",
+      "a": "Keep it off the internet",
+      "no": {
+       "Post it, but without a title": "shares-too-much",
+       "Post it, for maps are for everybody": "shares-too-much"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-town-three-dates",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "town": "Millbend: a mill, then a factory, then homes in the factory"
+     },
+     {
+      "town": "Sandy Point: a fishing place, then a ferry, then a bridge"
+     },
+     {
+      "town": "Cedar Fork: farms, then a railroad stop, then a highway"
+     },
+     {
+      "town": "Lakeside: a forest, then a dam and a lake, then a park"
+     }
+    ]
+   },
+   "materials": "three thin sheets of paper that one can see through, a pencil, crayons",
+   "setup": "a made-up town: {town} | dates: 1880, 1950, today | each sheet has the same river and the same hill, traced",
+   "ask": "first sheet, 1880: a key with five signs, a north arrow, the date, then the town | lay the second sheet on top and trace what stayed; then add what is new and leave out what is gone | the same for today | you get only the maps and say what must have happened between them | ask: what stayed on all three? who gained, who lost? | ask: what happened that no map shows?",
+   "watch": [
+    {
+     "see": "things stay, go and come",
+     "means": "thinks about time, not only about space",
+     "next": "ask: why did the road go around here?"
+    },
+    {
+     "see": "three quite different towns",
+     "means": "forgot to trace",
+     "next": "say: the river stays; what else would people not tear down?"
+    },
+    {
+     "see": "no date, no key",
+     "means": "knows it all by itself",
+     "next": "read it wrong on purpose: is this a cow or a church?"
+    }
+   ],
+   "safety": "a made-up town, not the real one"
+  },
+  {
+   "id": "then-and-now-in-the-library",
+   "can": "library",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "find": "the river or the shore"
+     },
+     {
+      "find": "the railroad"
+     },
+     {
+      "find": "the oldest bridge"
+     },
+     {
+      "find": "the main street"
+     }
+    ]
+   },
+   "materials": "an old and a new map of your county or city center, from the library, a historical society or usgs.gov (old maps, free), found together; a list for notes",
+   "setup": "an adult looks for the maps with your child | choose the city center, or a place with a river or a railroad; you need not look at your own street",
+   "ask": "find on both: {find} | then make three lists: stayed, gone, new | pick one thing that is gone: what may have happened? where could we look it up? | ask: what does the old map say about the people who lived here first? does it name them? | look it up on the page of a Native nation of your area | ask: what will be on the map in 50 years?",
+   "watch": [
+    {
+     "see": "finds something on both maps to start from",
+     "means": "knows how to lay them side by side",
+     "next": "ask: which way did the town grow?"
+    },
+    {
+     "see": "gets lost",
+     "means": "the maps have different sizes",
+     "next": "look for the river or the railroad on both, and go on from there"
+    },
+    {
+     "see": "says that the old one is wrong",
+     "means": "takes today for the right one",
+     "next": "ask: was it right in its year?"
+    }
+   ],
+   "safety": "do not mark your home, your school or your way on it; do not post it | on the internet together, no address typed in | old paper maps stay on the table; turn them with clean, dry hands"
+  },
+  {
+   "id": "leave-out-on-purpose",
+   "can": "purpose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "somebody in a wheelchair",
+      "two": "somebody who wants to climb and run"
+     },
+     {
+      "one": "a family with a hungry baby",
+      "two": "somebody who looks for birds"
+     },
+     {
+      "one": "the person who picks up the trash",
+      "two": "somebody who comes for the first time"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the place: a made-up park with a pond, two gates, a playground, steps, a ramp, benches, a hill, a café and six big trees | one map is for {one}, the other for {two}",
+   "ask": "child draws both, each with no more than six things on it | you get them without being told: which is for whom? | ask: what did you leave out here, and why? | ask: is one of them wrong? | ask: who might be cross that something is missing?",
+   "watch": [
+    {
+     "see": "leaves out different things",
+     "means": "sees that a map has a job",
+     "next": "ask: what would a map for a dog look like?"
+    },
+    {
+     "see": "puts all in both",
+     "means": "does not want to leave out anything",
+     "next": "say: only six; what does {one} need most?"
+    },
+    {
+     "see": "makes one of them pretty and one poor",
+     "means": "thinks there is one real map",
+     "next": "ask: which one would {two} take along?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "view from above, key, compass": "maps-and-directions-basics",
+  "draw your school and the streets around it": "taken out: a findable map of a child",
+  "satellite view of the own home": "not needed; city center or river"
+ },
+ "sources": [
+  "https://blogs.loc.gov/maps/2016/11/celebrating-native-american-cartography-the-catawba-deerskin-map/",
+  "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World",
+  "https://en.wikipedia.org/wiki/Sanborn_maps",
+  "https://en.wikipedia.org/wiki/Subway_map",
+  "https://en.wikipedia.org/wiki/Catawba_people",
+  "https://en.wikipedia.org/wiki/Shoshone",
+  "plain reasoning",
+  "https://fisher.lib.virginia.edu/collections/maps/sanborn/web/details.html (brick red, wood frame yellow)",
+  "https://www.loc.gov/collections/sanborn-maps/about-this-collection/ (summary only: brick reddish or pink)",
+  "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past"
+ ],
+ "lines": {
+  "two": "two maps of one place. what is different?",
+  "two.place": "something there is really different: built, filled in, moved, joined or renamed",
+  "two.map": "the place is the same; somebody chose to show it in another way",
+  "which.m1": "a weather map shows what weather is on its way",
+  "which.m2": "climate is what the weather is usually like over many years",
+  "which.m3": "it shows the order of the stops; the lines are drawn straighter than they are",
+  "which.m4": "its lines show how high the ground is; close lines mean steep",
+  "which.m5": "it shows roads and how far it is",
+  "which.m6": "it shows the inside of one building",
+  "which.m7": "only a map from that time can show it",
+  "which.m8": "a photo shows trees and roofs; it has no names on it unless somebody adds them",
+  "which.m9": "a globe shows the whole Earth, and nothing is stretched; a flat map has to stretch something, and Greenland often looks far too big",
+  "which.m10": "it shows borders, which nobody can see on the ground",
+  "which": "which map helps here?",
+  "which.why": "ask: what does this map show, and what does it leave out?",
+  "told.notshown": "What do you say?",
+  "told.notshown.why": "what is not on a map can still be there",
+  "told.date": "What has happened?",
+  "told.date.why": "look for the date first; perhaps there is a bridge now",
+  "told.nodate": "When was it made, most likely?",
+  "told.nodate.why": "what is on it and what is missing give a first and a last year; careful: things can also be left out",
+  "told.catawba": "What does it show best?",
+  "told.catawba.why": "it shows who was linked with whom, like a subway map; the Catawba Nation lives in South Carolina today",
+  "told.babylon": "Who made it, most likely?",
+  "told.babylon.why": "people often draw their own place large and in the middle",
+  "told.fire": "Why did they need that?",
+  "told.fire.why": "they were made for fire insurance; today people use them to find out what stood where",
+  "told.empty": "What was empty?",
+  "told.empty.why": "many maps by settlers left Native people out; Shoshone people live today in Wyoming, Idaho, Nevada and other states",
+  "told.subway": "What is wrong with the map?",
+  "told.subway.why": "it is made for riding, not for walking",
+  "told.post": "What is best?",
+  "told.post.why": "strangers could read from it where she is and when; a map of a made-up town can go up"
+ }
+}

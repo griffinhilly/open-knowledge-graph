@@ -1,0 +1,163 @@
+{
+ "title": "Where information comes from",
+ "intro": "Your child is learning that each piece of information has come a way: somebody saw it, measured it or worked it out, and others passed it on. The best question is how they know.",
+ "errors": {
+  "hearsay-for-seen": {
+   "means": "It is told as if one had been there.",
+   "next": "Ask, \"Was this person there?\""
+  },
+  "worked-out-for-seen": {
+   "means": "It can seem so clear.",
+   "next": "Ask, \"Did somebody watch it happen, or are there only traces?\""
+  },
+  "many-copies-many-sources": {
+   "means": "Many seem to agree.",
+   "next": "Ask, \"From whom did each one have it?\""
+  },
+  "famous-knows-all": {
+   "means": "It sounds right.",
+   "next": "Ask, \"How do they know this?\""
+  },
+  "never-too-old": {
+   "means": "It is printed, so your child may not look at the date.",
+   "next": "Ask, \"Could it have changed since then?\""
+  },
+  "one-best-for-all": {
+   "means": "It has often been right.",
+   "next": "Ask, \"Is it made for this question?\""
+  },
+  "trust-nobody": {
+   "means": "Mistakes make one careful.",
+   "next": "Ask, \"What is it good for all the same?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may be settling on the first one that seems to fit.",
+   "next": "Read all three, then try each one before choosing."
+  },
+  "does-not-know-it-yet": {
+   "means": "It may be new to your child, or a guess.",
+   "next": "Read the clue again and say in your own words what it tells."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "how-do-they-know": {
+   "title": "How do they know?",
+   "about": "This checks whether your child can tell seeing, hearsay and working out apart."
+  },
+  "the-source-that-fits": {
+   "title": "The source that fits",
+   "about": "This checks whether your child can find the source that fits a question."
+  },
+  "where-is-the-weak-spot": {
+   "title": "Where is it weak?",
+   "about": "This checks whether your child can see where a source is weak for a question."
+  },
+  "follow-it-back": {
+   "title": "Follow it back",
+   "materials": "Paper and a pencil.",
+   "setup": "Here is a fact: {fact}.",
+   "say": "Your child writes the fact on the right of the sheet. Ask, \"From whom do we have it?\" Write that to its left, with an arrow. Ask, \"And they?\" Go on to the left until somebody saw it, measured it or decided it. Where you do not know, put a question mark. A possible trail is {trail}. Ask, \"Where could a mistake have slipped in? Where could we check it ourselves?\" Check one place, if you can.",
+   "watch": [
+    {
+     "see": "Leaves a question mark.",
+     "means": "Your child can bear not knowing.",
+     "next": "Say, \"Nobody can follow everything back.\" Ask, \"Whom do we trust here, and why?\""
+    },
+    {
+     "see": "Stops at the internet.",
+     "means": "It seems to be the beginning.",
+     "next": "Ask, \"Who put it there? How did they know?\""
+    },
+    {
+     "see": "Says then one can never know anything.",
+     "means": "That is a big thought.",
+     "next": "Ask, \"What could you check yourself this very minute?\""
+    }
+   ],
+   "safety": "You do the looking online. Do not climb or open anything to check."
+  },
+  "the-message-on-its-way": {
+   "title": "A message on its way",
+   "materials": "Paper and a pencil, and two or more people. With two, you wait ten minutes between the steps.",
+   "setup": "Read this aloud once: \"{msg}\"",
+   "say": "The first one tells it on to the second, from memory, and the second to the third. With two, your child tells it to you after ten minutes, and you tell it back ten minutes later. The last one writes it down. Compare with the first one: {probe}. Ask, \"What is still there? What is new? What is gone?\" Do it again, and now each one may write something down. Ask, \"What does that tell about stories that have gone through many mouths?\" Nobody has lied, and still it is different.",
+   "watch": [
+    {
+     "see": "Notices that small words matter.",
+     "means": "The word not can turn it all around.",
+     "next": "Ask, \"Which mistake would be the worst?\""
+    },
+    {
+     "see": "Laughs at the one who got it wrong.",
+     "means": "It is funny.",
+     "next": "Say, \"That is how all our heads work. Now you be the third one.\""
+    },
+    {
+     "see": "Says writing is better.",
+     "means": "Your child has found a reason for sources.",
+     "next": "Ask, \"And if the first one had written it down wrong?\""
+    }
+   ]
+  },
+  "what-happened-here": {
+   "title": "What happened here?",
+   "materials": "Things for the scene, without breakable cups, and paper and a pencil.",
+   "setup": "Set up this scene while your child is out of the room: {scene}.",
+   "say": "Your child is {role} and may look for two minutes, without touching. Then your child writes three lists: I see, I conclude from it, and I do not know. Your child tells the story, and says at each part whether it is sure, likely or guessed. Then you say what you had in mind. Ask, \"Which trace misled us? Whom could one have asked?\" Swap roles.",
+   "watch": [
+    {
+     "see": "Keeps seeing and concluding apart.",
+     "means": "That is the main thing.",
+     "next": "Ask, \"What else could this trace mean?\""
+    },
+    {
+     "see": "Tells a whole story as if they had been there.",
+     "means": "Your child has imagination.",
+     "next": "Ask, \"Which of it is on the first list?\""
+    },
+    {
+     "see": "Is far off.",
+     "means": "Traces can mislead.",
+     "next": "Say, \"The thinking was good. The traces fitted both.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "know": "How does this person know it? Tap one. Then tap the check mark.",
+  "know.s": "They used their own eyes, ears or tools.",
+  "know.h": "Others told or wrote it. You would have to ask them.",
+  "know.w": "Nobody watched it. The traces point to it.",
+  "fits": "Where would you look first? Tap one. Then tap the check mark.",
+  "fits.why": "This source is made for just this question.",
+  "fits.m9": "Grandpa wrote it down himself, on that very day.",
+  "weak.copy": "How many sources are that, really? Tap one. Then tap the check mark.",
+  "weak.copy.why": "If the first one is wrong, all are. Somebody who has counted would be a second source.",
+  "weak.year": "What should you check? Tap one. Then tap the check mark.",
+  "weak.year.why": "Opening times change. For a poem from 1998 the date would not matter.",
+  "weak.actor": "What would you want to know? Tap one. Then tap the check mark.",
+  "weak.actor.why": "Being known does not make one know about lakes. Who has measured it?",
+  "weak.witness": "Who can answer that better? Tap one. Then tap the check mark.",
+  "weak.witness.why": "Kim knows what it was like. For the whole, somebody has to gather many reports.",
+  "weak.witness2": "Who can answer that best? Tap one. Then tap the check mark.",
+  "weak.witness2.why": "The source has to fit the question. Here the one who was there is best.",
+  "weak.bot": "What may have happened? Tap one. Then tap the check mark.",
+  "weak.bot.why": "A chatbot puts words together that sound right. So check with a source that shows how it knows.",
+  "weak.moon": "Can both be right? Tap one. Then tap the check mark.",
+  "weak.moon.why": "The first is the average. The Moon's path is not quite a circle. At its nearest it is mostly at about 226,000 miles.",
+  "weak.ad": "Who wrote that? Tap one. Then tap the check mark.",
+  "weak.ad.why": "That need not be a lie, but it is praise. A test by others would tell more.",
+  "weak.wrong": "What is sensible? Tap one. Then tap the check mark.",
+  "weak.wrong.why": "Good sources make mistakes, too. Many correct them in the next printing.",
+  "weak.two": "Why is that strong? Tap one. Then tap the check mark.",
+  "weak.two.why": "Two who each found it out for themselves count for more than ten who copied."
+ }
+}

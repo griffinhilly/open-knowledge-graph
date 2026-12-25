@@ -1,0 +1,549 @@
+{
+ "topic": "thought-experiments-for-kids",
+ "understand": {
+  "what": "a thought experiment sets up a made-up case on purpose, to find out something about a real question",
+  "keep": "one accepts the setup and thinks on inside it: what would follow? why do I think so?",
+  "one": "a good one changes just one thing and leaves the rest as it is",
+  "test": "it can test a rule: one case that does not fit shows that the rule needs mending",
+  "clear": "some have a clear result, such as Galileo’s tied balls; others leave good thinkers divided",
+  "real": "it does not replace looking: whether something is so in the world, one has to test"
+ },
+ "can": {
+  "inside": {
+   "claim": "recognize",
+   "does": "thinks inside the setup instead of changing it"
+  },
+  "tests": {
+   "claim": "explain",
+   "does": "says what a made-up case tests or shows"
+  },
+  "run": {
+   "claim": "produce",
+   "does": "thinks a case through and changes one thing"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a case for a question of their own"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds a case that does not fit a rule and mends the rule"
+  }
+ },
+ "errors": {
+  "changes-the-setup": {
+   "looks": "escapes from the made-up case or changes it",
+   "suggests": "the case feels odd, or a way out is easier",
+   "next": "say: just suppose that it is so; what then?"
+  },
+  "calls-thinking-an-escape": {
+   "looks": "takes a thought inside the case for a way out",
+   "suggests": "the sentence sounds odd because the case is odd",
+   "next": "ask: does it leave the setup as it is?"
+  },
+  "takes-it-for-real": {
+   "looks": "takes the made-up case for a report",
+   "suggests": "the story is told like a true one",
+   "next": "ask: does it have to have happened for us to learn from it?"
+  },
+  "just-a-story": {
+   "looks": "sees only the story, not the question behind it",
+   "suggests": "the story is the fun part",
+   "next": "ask: what do we want to know with it?"
+  },
+  "nothing-ever-settled": {
+   "looks": "thinks that no thought experiment shows anything",
+   "suggests": "has heard that there is no right answer",
+   "next": "ask: does this case fit the rule or not?"
+  },
+  "thinking-is-enough": {
+   "looks": "takes thinking for a test in the world",
+   "suggests": "the thought was convincing",
+   "next": "ask: how could one look?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "inside-or-out",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "in",
+    "groups": {
+     "i": "thinks inside the setup",
+     "o": "changes it or escapes from it"
+    },
+    "items": [
+     {
+      "t": "Would I still say sorry if nobody knew that it was me?",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "People would talk about me as if I were not there.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "I would have to speak up, or they would bump into me.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "Nobody would thank me. Would I help all the same?",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "My friends might feel spied on.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "If I waved, nobody would wave back.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "By evening I might feel lonely.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "Would it be fair to peek at the cards?",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "I could find out what I do when no one looks.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "At the counter I would be skipped every time.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "Leaving a note would be a way to talk.",
+      "g": "i",
+      "e": {
+       "o": "calls-thinking-an-escape"
+      }
+     },
+     {
+      "t": "That cannot happen, so I will not think about it.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "I would rather be able to fly.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "The others have glasses that show me anyway.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "Let us say it lasts for one second only.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "I would wake up, and it was a dream.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "I say a magic word, and they see me again.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "What if everybody else is invisible, and I am not?",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "There is no such thing as invisible people.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "On that day I am the only person on Earth.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "My robot goes instead of me, and it can be seen.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      }
+     },
+     {
+      "t": "It is a day on which nobody would look for me.",
+      "g": "o",
+      "e": {
+       "i": "changes-the-setup"
+      },
+      "w": "r22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-case-do",
+   "can": "tests",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "case",
+    "items": [
+     {
+      "id": "ring",
+      "show": "In an old Greek book by Plato, somebody tells of a ring that makes its owner invisible. Nobody could ever be caught.",
+      "a": "Do we do right only because we are seen?",
+      "no": {
+       "How could one build a ring that works like this?": "just-a-story",
+       "Was the ring made of gold?": "just-a-story"
+      }
+     },
+     {
+      "id": "balls",
+      "show": "Some said: the heavier, the faster it falls. Galileo thought: tie a light ball to a heavy one. The slow light one should hold the heavy one back. But together they are heavier, so they should be faster.",
+      "a": "The rule fights with itself.",
+      "no": {
+       "Tied balls always fall more slowly than loose ones.": "takes-it-for-real",
+       "It shows nothing.": "nothing-ever-settled"
+      }
+     },
+     {
+      "id": "light",
+      "show": "When he was sixteen, Albert Einstein asked himself what one would see when running beside a beam of light.",
+      "a": "No, he thought it through.",
+      "no": {
+       "Yes, or it is a lie.": "takes-it-for-real",
+       "No, so it was no use.": "nothing-ever-settled"
+      }
+     },
+     {
+      "id": "copy",
+      "show": "A machine makes a perfect copy of your old, worn-out toy bear. Nobody can tell them apart. You may keep one.",
+      "a": "Does the past of a thing count?",
+      "no": {
+       "How do copy machines work?": "just-a-story",
+       "What do bears cost?": "just-a-story"
+      }
+     },
+     {
+      "id": "rule",
+      "show": "Kim’s rule: a thing with four legs is an animal. Ben says: “Think of a table.”",
+      "a": "It shows that the rule does not fit.",
+      "no": {
+       "It shows that tables are animals.": "takes-it-for-real",
+       "Nothing, a table is silly.": "nothing-ever-settled"
+      }
+     },
+     {
+      "id": "two",
+      "show": "You want to know whether people share because they get thanks. In your made-up town nobody ever says thank you.",
+      "a": "all the rest",
+      "no": {
+       "nothing, make everything different there": "changes-the-setup",
+       "only the weather": "changes-the-setup"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "Leo thinks hard and is sure: a big ice cube takes longer to melt than a small one.",
+      "a": "put both on a plate and watch",
+      "no": {
+       "think it over again, only harder": "thinking-is-enough",
+       "ask who else feels sure": "thinking-is-enough"
+      }
+     },
+     {
+      "id": "differ",
+      "show": "Two friends think about the ring that makes invisible. They come to different answers, and both have reasons.",
+      "a": "No, each now knows better why.",
+      "no": {
+       "No, for any answer will do.": "nothing-ever-settled",
+       "Yes, rings like that are not real.": "takes-it-for-real"
+      }
+     },
+     {
+      "id": "gift",
+      "show": "Ida’s rule: a gift is something one wants. Raj says: “Suppose I get socks that I did not want at all.”",
+      "a": "mend the rule",
+      "no": {
+       "say that nobody gives socks": "changes-the-setup",
+       "give up on rules and on thinking": "nothing-ever-settled"
+      }
+     },
+     {
+      "id": "escape",
+      "show": "The setup: rain is coming, and you may save one of two chalk drawings, your own or a stranger’s. Tom says: “I put a big roof over both.”",
+      "a": "He has left the setup.",
+      "no": {
+       "He has solved the question that was asked.": "changes-the-setup",
+       "He has cheated at a game.": "not-in-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "suppose-and-turn-one-knob",
+   "can": "run",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "every present in the world is given without a name on it",
+      "q": "do we give in order to be thanked?",
+      "knob": "the name comes out after one year"
+     },
+     {
+      "case": "you may swap your worn-out favorite toy for a new one that looks just like it",
+      "q": "does the past of a thing count?",
+      "knob": "nobody tells you that it has been swapped"
+     },
+     {
+      "case": "a machine tells you at breakfast all that will happen that day",
+      "q": "would it be good to know everything?",
+      "knob": "it tells you only the nice things"
+     },
+     {
+      "case": "everybody can hear what the others think of their drawings",
+      "q": "should one say everything that one thinks?",
+      "knob": "one can hear it only if one asks"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: just suppose: {case}",
+   "ask": "ask: what would be different by noon? go on to the evening | ask: would you want it? why? | the question behind it: {q} | then turn one knob: {knob} | ask: does your answer change? then what was it that mattered? | you say what you think, and one thing that you are unsure about",
+   "watch": [
+    {
+     "see": "thinks several steps on",
+     "means": "follows the setup",
+     "next": "ask: and what would come of that?"
+    },
+    {
+     "see": "looks for a way out",
+     "means": "the case feels tight, or your child is full of ideas",
+     "next": "say: good way out! now suppose there is none"
+    },
+    {
+     "see": "the answer changes with the knob",
+     "means": "has found out what matters",
+     "next": "say that aloud: so for you it is about ..."
+    },
+    {
+     "see": "asks: what is the right answer?",
+     "means": "used to that",
+     "next": "say: here people differ; which reason is the strongest?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-case-that-breaks-the-rule",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "a chair is a thing one can sit on",
+      "breaks": "a rock, a horse, the floor",
+      "mend": "a thing made for one person to sit on"
+     },
+     {
+      "rule": "a game is something that somebody wins",
+      "breaks": "throwing a ball back and forth, playing house",
+      "mend": "something one does for fun and by some rules"
+     },
+     {
+      "rule": "a present is something wrapped up",
+      "breaks": "a song for a birthday, a wrapped sandwich",
+      "mend": "something that one gives away for nothing"
+     },
+     {
+      "rule": "a story is something in a book",
+      "breaks": "a story told in the dark, a cookbook",
+      "mend": "somebody tells what happened, made up or true"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down the rule: {rule}",
+   "ask": "ask: does it sound right? then let us try to break it | your child looks for two kinds of cases: something that fits the rule and still is none; something that is one and does not fit | some that work: {breaks} | then mend the rule, only as much as needed | one try: {mend} | then you try to break the new one | after three rounds stop: it need not be perfect",
+   "watch": [
+    {
+     "see": "finds a case",
+     "means": "can test a rule in thought",
+     "next": "ask: which word of the rule is to blame?"
+    },
+    {
+     "see": "defends the rule: then a rock is a chair",
+     "means": "that is a way, too",
+     "next": "ask: would you say so in a furniture store?"
+    },
+    {
+     "see": "is annoyed that it breaks again",
+     "means": "wants to be finished",
+     "next": "say: each break taught us something; read the first rule and the last one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-your-own-suppose",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "q": [
+      "what makes a friend a friend?",
+      "does it count if one helps by accident?",
+      "is it better to be good at one thing or a bit good at many?",
+      "would it be fair if all had exactly the same?"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "the question: {q}",
+   "ask": "your child makes a case for it, in three steps | 1 what might matter here? choose one thing | 2 suppose: change just that one thing, and leave the rest as it is | 3 ask somebody: what would you say now, and why? | try it on two people | ask: did they answer the question, or did they look for a way out? what could be clearer? | funny is fine: animals, robots, tiny towns; nobody has to get hurt in it",
+   "watch": [
+    {
+     "see": "changes just one thing",
+     "means": "has seen what makes it work",
+     "next": "ask: what would you learn if they say yes? and if they say no?"
+    },
+    {
+     "see": "tells a long story",
+     "means": "the story is taking over",
+     "next": "ask: which sentence is the important one? cross out the rest"
+    },
+    {
+     "see": "cannot start",
+     "means": "the question is wide",
+     "next": "offer a beginning: suppose there were a town in which ..."
+    },
+    {
+     "see": "the case becomes scary",
+     "means": "big questions can do that",
+     "next": "let it end well, or take another one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "cases about dying, killing, losing a parent, having to hurt someone": "not for this",
+  "a boat with new planks, a runaway trolley": "pages of their own",
+  "if this, then what happens": "in what-would-happen-if"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/thought-experiment/ (opened)",
+  "https://sites.pitt.edu/~jdnorton/Goodies/Chasing_the_light/ (opened: Einstein was 16; what the thought did for the theory is not clear)",
+  "https://plato.stanford.edu/entries/callicles-thrasymachus/ (opened in part)"
+ ],
+ "lines": {
+  "in": "the setup: for one day nobody can see you. what does this sentence do?",
+  "in.i": "it takes the setup as it is and asks what follows",
+  "in.o": "now it is another setup, or none",
+  "in.r18": "a good question, too, but it is another setup",
+  "in.r22": "then being unseen does nothing; the setup has lost its point",
+  "case.ring": "which question does the ring test?",
+  "case.ring.why": "the ring takes away one thing, being seen; what is left of doing right then?",
+  "case.balls": "what does this show?",
+  "case.balls.why": "the same rule says slower and faster; so something in it must be wrong",
+  "case.light": "did he have to run that fast?",
+  "case.light.why": "nobody can run that fast; one can still ask what would follow",
+  "case.copy": "which question does it test?",
+  "case.copy.why": "all else is the same; only one of the two has been with you for years",
+  "case.rule": "what does the table do?",
+  "case.rule.why": "one case that does not fit is enough: the rule needs mending",
+  "case.two": "what should stay the same in that town?",
+  "case.two.why": "if one changes only the thanks, one can see what the thanks do",
+  "case.ice": "how can he find out whether it is so?",
+  "case.ice.why": "for a question about how the world is, one looks; thinking tells one what to look for",
+  "case.differ": "was it a waste of time?",
+  "case.differ.why": "some cases have a clear result, others show where people differ and why",
+  "case.gift": "what is a good next step for Ida?",
+  "case.gift.why": "the socks were a gift all the same; perhaps: a gift is something one is given for nothing",
+  "case.escape": "what has Tom done?",
+  "case.escape.why": "in life his idea is great; here one wants to know which one he would choose, and why"
+ }
+}

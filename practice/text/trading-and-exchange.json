@@ -1,0 +1,153 @@
+{
+ "title": "Trading and exchange",
+ "intro": "Your child is learning that in a trade both sides agree, each gives something and gets something, and both can gain. A gift asks for nothing back, and a loan comes back.",
+ "errors": {
+  "gift-for-trade": {
+   "means": "Something changes hands both times.",
+   "next": "Ask, \"Does something come back for it?\""
+  },
+  "loan-for-trade": {
+   "means": "In both, each one has something afterward.",
+   "next": "Ask, \"Who owns it in the end?\""
+  },
+  "one-must-lose": {
+   "means": "The thing may seem to be worth only one amount.",
+   "next": "Ask, \"What was it worth to each of them?\""
+  },
+  "price-is-in-the-thing": {
+   "means": "One can see size and weight.",
+   "next": "Ask, \"Who would want it, and how much?\""
+  },
+  "forgets-the-other-side": {
+   "means": "Your child is thinking of what they would like to have.",
+   "next": "Ask, \"What does the other one need?\""
+  },
+  "pressed-is-fine": {
+   "means": "Both said yes.",
+   "next": "Ask, \"Would they have said yes if they had known?\""
+  },
+  "all-swapped-once": {
+   "means": "It is told that way in many books.",
+   "next": "Say, \"Among neighbors people gave, shared and remembered who owed what.\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "trade-gift-or-loan": {
+   "title": "Trade, gift or loan?",
+   "about": "This checks whether your child can tell a trade, a gift and a loan apart."
+  },
+  "why-does-it-work": {
+   "title": "Why does it work?",
+   "about": "This checks whether your child can say why a trade works or does not."
+  },
+  "swap-till-nobody-wants-to": {
+   "title": "Swap until you stop",
+   "materials": "You need {things}. Also paper and a pencil.",
+   "setup": "Mix the ten and deal out five each, without choosing.",
+   "say": "Each of you gives every one of your own five things points, from 1 for dull to 5 for great, without showing the other, and adds them up. Now swap, one for one or two for one, and both have to say yes. Stop when nobody wants to swap any more. Give points again to what you have now, and add up. Ask, \"Who has more points than before? How can both have more, though nothing new has come in?\" Then try this: {twist}",
+   "watch": [
+    {
+     "see": "Sees that both have more points.",
+     "means": "Your child has seen what trade can do.",
+     "next": "Ask, \"Where did the points come from?\""
+    },
+    {
+     "see": "Will not give anything away.",
+     "means": "Giving can feel like losing.",
+     "next": "Say, \"You may keep all. Which one would you like from mine?\""
+    },
+    {
+     "see": "Talks you into a swap that you do not want.",
+     "means": "Your child is good at talking.",
+     "next": "Say, \"No, thanks.\" Ask, \"May one do that? When is it too much?\""
+    },
+    {
+     "see": "Is sorry about a swap.",
+     "means": "That happens to grown-ups, too.",
+     "next": "Agree that undo is allowed until the end of the round."
+    }
+   ],
+   "safety": "Swap no food, and nothing that is dear to anybody."
+  },
+  "the-long-way-to-the-shoes": {
+   "title": "The long way round",
+   "materials": "Eight slips: four with what each one has and four with what each one wants.",
+   "setup": "Read this: {has}. And {others}.",
+   "say": "Lay the slips out as four people. Your child looks for the way. Ask, \"With whom does one have to begin?\" The way is {path}. Count the swaps. Now bring in money: each one sells what they have for a coin and buys what they want. Count again. Ask, \"How many people does each one have to talk to? What gets easier? What could still go wrong?\" Perhaps nobody takes this coin, or somebody has none.",
+   "watch": [
+    {
+     "see": "Starts from the end and asks who wants theirs.",
+     "means": "Your child works backward, a good plan.",
+     "next": "Say, \"Tell me how you found the beginning.\""
+    },
+    {
+     "see": "Tries at random.",
+     "means": "The chain is hard to see.",
+     "next": "Put an arrow from each wish to the one who has it."
+    },
+    {
+     "see": "Says they could just give it to each other.",
+     "means": "That was often so among people who knew each other.",
+     "next": "Ask, \"When does that work well? When does it not?\""
+    }
+   ]
+  },
+  "what-makes-good-money": {
+   "title": "What makes good money?",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"A made-up island wants money. There are two ideas: {a}, or {b}.\"",
+   "say": "Your child tests both with five questions. Can one carry it? Does it last? Can one count it and give change? Can anybody make it at home? Will the others take it? Choose the better one, or think of a third. Ask, \"What happens if somebody finds a whole mountain of it? What is a dollar bill good for, apart from buying? Then why does everybody take it? Are there things that should not be for sale?\"",
+   "watch": [
+    {
+     "see": "Finds that trust matters most.",
+     "means": "Your child has found the heart of it.",
+     "next": "Ask, \"How could one lose this trust?\""
+    },
+    {
+     "see": "Chooses the prettiest one.",
+     "means": "Beauty has been a reason, too.",
+     "next": "Ask the five questions about it."
+    },
+    {
+     "see": "Talks about money at home.",
+     "means": "It may be a worry.",
+     "next": "Listen. Your child need not explain anything. Say who takes care of it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "swap": "What is this? Tap one. Then tap the check mark.",
+  "swap.t": "Each one gives something and keeps what they get.",
+  "swap.g": "One gives, and nothing has to come back.",
+  "swap.l": "The thing goes back to its owner, or the money is paid back.",
+  "why.both": "Who has won? Tap one. Then tap the check mark.",
+  "why.both.why": "For Ana, Ben's card was worth more than her second one, and the other way around.",
+  "why.hat": "Why does the direct swap fail? Tap one. Then tap the check mark.",
+  "why.hat.why": "A direct swap needs two people who each want what the other one has.",
+  "why.chain": "What can the hatter do first? Tap one. Then tap the check mark.",
+  "why.chain.why": "Then the lamp goes to the shoemaker. That works, but one has to find all of them.",
+  "why.money": "Why does the shoemaker take the money? Tap one. Then tap the check mark.",
+  "why.money.why": "Money works because nearly everybody trusts that others will take it.",
+  "why.big": "Was that fair? Tap one. Then tap the check mark.",
+  "why.big.why": "Size does not count. What counts is what each one would rather have.",
+  "why.broken": "Was that fair? Tap one. Then tap the check mark.",
+  "why.broken.why": "To say yes you have to know what you get. Tom can tell Sam and undo the swap.",
+  "why.press": "What is right? Tap one. Then tap the check mark.",
+  "why.press.why": "A trade needs a free yes. Finn may say no and tell a grown-up.",
+  "why.past": "How did he often get one, as far as we know? Tap one. Then tap the check mark.",
+  "why.past.why": "People shared, gave and remembered who owed whom. Swapping on the spot was more for strangers.",
+  "why.snack": "What is right? Tap one. Then tap the check mark.",
+  "why.snack.why": "Some people get dangerously ill from a food, and one cannot see what is in it. Swap a sticker instead.",
+  "why.rain": "What does this show? Tap one. Then tap the check mark.",
+  "why.rain.why": "The worth is not only in the thing. It also depends on who wants it, and when."
+ }
+}

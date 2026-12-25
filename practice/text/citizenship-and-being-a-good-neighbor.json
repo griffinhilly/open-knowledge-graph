@@ -1,0 +1,147 @@
+{
+ "title": "Citizens and good neighbors",
+ "intro": "Your child is learning that citizen has two meanings: somebody who belongs to a country by law, and somebody who does their part for the place where they live. Everybody who lives somewhere can be a good neighbor.",
+ "errors": {
+  "helps-without-asking": {
+   "means": "Helping seems good in any case.",
+   "next": "Ask, \"Does this person want it? Who has to know where you are?\""
+  },
+  "takes-on-danger": {
+   "means": "Your child wants to be helpful or brave.",
+   "next": "Say, \"Here your job is to stay away and tell.\""
+  },
+  "does-not-dare": {
+   "means": "Your child may think that only grown-ups count.",
+   "next": "Ask, \"What could go wrong here? Nothing? Then you can.\""
+  },
+  "only-with-papers": {
+   "means": "The word citizen has two meanings.",
+   "next": "Ask, \"Does the clean bench care who wiped it?\""
+  },
+  "mixes-the-two-meanings": {
+   "means": "It is the same word for both.",
+   "next": "Ask, \"Is this about the law, or about what somebody does?\""
+  },
+  "someone-else-will": {
+   "means": "Many people share it.",
+   "next": "Ask, \"And if all think so?\""
+  },
+  "only-if-seen": {
+   "means": "Big things are in the news.",
+   "next": "Ask, \"Whose day gets better by it?\""
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "do-ask-or-tell": {
+   "title": "Do, ask or tell?",
+   "about": "This checks whether your child can tell what to do alone, what to ask about first and what to leave to grown-ups."
+  },
+  "whose-day-gets-better": {
+   "title": "Whose day gets better?",
+   "about": "This checks whether your child can say whom a deed helps and what the two meanings of citizen are."
+  },
+  "a-plan-for-something-shared": {
+   "title": "Plan a shared thing",
+   "materials": "Paper and a pencil, and four toy figures or buttons.",
+   "setup": "Something is shared: {thing}. Who uses it: {users}.",
+   "say": "Put down a figure for each user. Your child lets each one say what they need and what bothers them. Then your child makes a plan: what goes where, what each one does, and two rules at most. Test it by playing one day with the figures. Ask, \"Does it work for all?\" Change one thing. Ask, \"What happens if one does not keep to it? What if everyone thinks somebody else will do it?\"",
+   "watch": [
+    {
+     "see": "Thinks of the one who says little.",
+     "means": "Your child sees all who share it.",
+     "next": "Ask, \"How did you notice?\""
+    },
+    {
+     "see": "Lets one figure give all the orders.",
+     "means": "That is quick.",
+     "next": "Ask, \"What would the others say after a week?\""
+    },
+    {
+     "see": "Writes nine rules.",
+     "means": "Your child wants it to be really good.",
+     "next": "Ask, \"Which two would do nearly everything?\""
+    }
+   ],
+   "safety": "Small things such as buttons are a choking risk for a child under 3 or one who mouths things. Keep them out of reach."
+  },
+  "two-pairs-of-eyes-on-a-place": {
+   "title": "Two pairs of eyes",
+   "materials": "Paper and a pencil.",
+   "setup": "Go or look together at {place}. Imagine being {for}.",
+   "say": "Each of you looks for three things: something that is good here, something that is in the way, and somebody who does work here that one hardly notices. Only look and draw, and touch and pick up nothing. At home ask, \"What did only one of us see?\" Choose one thing that you can do yourselves, such as moving your own bikes out of the way. Choose one that a grown-up can report, and ask, \"Whom would you tell?\" Write or draw the message together, and you send it.",
+   "watch": [
+    {
+     "see": "Sees something with the eyes of the other person.",
+     "means": "Your child thinks of others who use the place.",
+     "next": "Ask, \"Who could change that?\""
+    },
+    {
+     "see": "Sees only what is bad.",
+     "means": "Faults are easier to spot.",
+     "next": "Ask, \"What would you miss if it were gone?\""
+    },
+    {
+     "see": "Wants to repair or clean it on the spot.",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Today we only look.\" Ask, \"What is ours to do?\""
+    }
+   ],
+   "safety": "Keep the window closed, open less than 4 inches, or guarded. A screen does not stop a fall. Keep away from blind and curtain cords. No climbing on sills. On the way your child stays beside you, away from cars, and touches no trash."
+  },
+  "thanks-for-unseen-work": {
+   "title": "Thanks for unseen work",
+   "materials": "Paper and pencils.",
+   "setup": "Name something that just seems to happen: {work}.",
+   "say": "Ask, \"Who does it? What would it look like after a month if nobody did it?\" Your child draws that. Something to find out: {q} Your child makes a thank-you card that says what the person does and what is better because of it. Ask, \"What could we do to make this work a bit easier?\" Do it for a week. You hand over the card, or you do it together, if it is somebody you know.",
+   "watch": [
+    {
+     "see": "Writes what is better because of it.",
+     "means": "Your child sees what the work is good for.",
+     "next": "Say, \"They will know that you really looked.\""
+    },
+    {
+     "see": "Writes just thank you.",
+     "means": "That is a start.",
+     "next": "Ask, \"For what? How would they know that you mean them?\""
+    },
+    {
+     "see": "Had thought that it happened by itself.",
+     "means": "Most of us do.",
+     "next": "Look for one more such thing."
+    }
+   ],
+   "safety": "No visit and no letter to strangers without you."
+  }
+ },
+ "lines": {
+  "do": "What is right for you here? Tap one. Then tap the check mark.",
+  "do.d": "It is your own doing and hurts nobody.",
+  "do.a": "It has to do with a neighbor or a place away from home. Your grown-up knows and comes along.",
+  "do.t": "It can hurt you, or somebody needs a grown-up fast.",
+  "do.r21": "Get well away and tell a grown-up at once. The grown-up calls 911.",
+  "whose.paper": "Which is true? Tap one. Then tap the check mark.",
+  "whose.paper.why": "Everybody who lives somewhere can care for the place.",
+  "whose.vote": "Which meaning of citizen is this? Tap one. Then tap the check mark.",
+  "whose.vote.why": "Here the word says who belongs to a country by law.",
+  "whose.good": "Which meaning is this? Tap one. Then tap the check mark.",
+  "whose.good.why": "The teacher speaks about what Ben does.",
+  "whose.tap": "What is likely? Tap one. Then tap the check mark.",
+  "whose.tap.why": "If all wait for somebody, nobody calls. You tell your grown-up, and your grown-up calls the city.",
+  "whose.mow": "What should Leo do first? Tap one. Then tap the check mark.",
+  "whose.mow.why": "Perhaps Mr. Lee wants no help, or he loves some of these weeds.",
+  "whose.bench": "Who should take care of it? Tap one. Then tap the check mark.",
+  "whose.bench.why": "Shared things last when everybody does a little.",
+  "whose.ball": "What would a good neighbor do? Tap one. Then tap the check mark.",
+  "whose.ball.why": "Both get what they need. Ida plays, and the nurse sleeps.",
+  "whose.small": "Does that count? Tap one. Then tap the check mark.",
+  "whose.small.why": "It is measured by the one who was helped.",
+  "whose.new": "What is a good way? Tap one. Then tap the check mark.",
+  "whose.new.why": "Say a friendly hello, with a grown-up. No visits alone in somebody's home.",
+  "whose.glass": "What is Zoe's part? Tap one. Then tap the check mark.",
+  "whose.glass.why": "Zoe stays away from the glass. The grown-up clears it up and keeps the little ones back."
+ }
+}

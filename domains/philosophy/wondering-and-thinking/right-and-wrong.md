@@ -24,61 +24,83 @@ status: draft
 # Right and Wrong
 
 ## Core Idea
-How do we decide what is right and what is wrong? Some things seem obviously wrong, like hurting someone on purpose. But many situations are harder to figure out. Philosophers have spent thousands of years thinking about this question, and they have come up with different ways to decide: Does it help or hurt people? Is it following a good rule? Is it what a good person would do? Learning to think about right and wrong carefully -- instead of just going with your gut -- is one of the most important skills you can develop.
+How do we find out what is right? People have thought about it for thousands of years. Three questions help. What comes of it, for everybody? Is there a rule or a promise? What kind of person does this? Often all three point the same way. When they pull apart, it is hard, and it is worth thinking about. Hard does not mean that anything goes. Nobody has the right to hurt you, no grown-up either. Tell a grown-up you trust.
 
 ## How It's Best Learned
-Present moral dilemmas appropriate for kids: a friend asks you to cover for them, you find money on the ground, a classmate is being excluded. Have students discuss what they would do and why, focusing on the reasons behind their choices rather than just the choices themselves.
+1. Write three questions on slips: what comes of it, for everybody? Is there a rule or a promise? What kind of person do I want to be?
+2. Take a made-up case: you find ten dollars on the library floor.
+3. Hold each question up to it.
+4. Do they point the same way? Take a harder one: your friend asks whether there is a surprise party.
+5. Say what you would do, and your strongest reason. Look for a third way.
+6. Then take a story in which something went wrong. Which three steps put it right?
+
+If you get stuck, ask: how would it be if I were the other one?
+
+A promise to keep quiet does not count when somebody is hurt or in danger. Tell a grown-up you trust.
 
 ## Common Misconceptions
-- That right and wrong are always obvious -- many real situations involve difficult choices where the right thing to do is not clear.
-- That if something feels right, it must be right -- feelings are important, but they can be misleading and should be examined.
-- That there is always one perfectly right answer -- sometimes there are trade-offs and no perfect choice.
+- You may think: nobody saw it, so it is fine. The one who lost the purse misses it all the same.
+- You may think: there is no rule, so I may. Kicking hurts also where no rule forbids it.
+- You may think: all do it, so it is right. Many can be wrong together.
+- You may think: it feels right, so it is right. Look at how it is for the others.
+- You may think: people disagree, so anything goes. Some reasons are still better than others.
+- You may think: grown-ups are always right. A grown-up who hurts a child does wrong. Tell another one you trust.
 
 ## Questions
 
 ```yaml
-- question: "What is one way philosophers suggest we can figure out if something is right or wrong?"
+- question: "'I gave my word.' What does this reason look at?"
   type: multiple-choice
   options:
-    - "Ask the most popular person what they think"
-    - "Think about whether it helps or hurts people"
-    - "Do whatever is easiest"
-    - "Flip a coin"
+    - "what comes of it"
+    - "a promise that was made"
+    - "what others may think of me"
   answer: 1
-  explanation: "One major approach to ethics is thinking about consequences -- whether an action helps or hurts the people involved. This is one of several tools philosophers use for moral reasoning."
+  explanation: "It says that something was promised. Another reason could look at what comes of it: a friend would wait in the cold."
 
 - question: "If something feels right to you, it is always the right thing to do."
   type: true-false
   answer: false
   explanation: "Feelings are an important starting point, but they can be influenced by habit, selfishness, or limited information. Good moral thinking involves checking your feelings against reasons and considering how your actions affect others."
 
-- question: "You find a wallet with money in it on the playground. Nobody is around. What kind of thinking would help you decide what to do?"
+- question: "Ana finds a purse. 'Nobody saw me, so I can keep it.' What does Ana leave out?"
   type: multiple-choice
   options:
-    - "Think only about what you want"
-    - "Think about how the owner would feel, what a rule about honesty would say, and what a good person would do"
-    - "Think about whether you would get caught"
-    - "Do not think at all -- just act on instinct"
+    - "who else may have been there"
+    - "the person who lost it"
+    - "how much money is in it"
   answer: 1
-  explanation: "Good moral thinking considers multiple angles: the consequences for others (the owner's feelings), principles (honesty), and character (what kind of person you want to be). Thinking only about getting caught is self-interest, not moral reasoning."
+  explanation: "The owner misses it, seen or not. Ana can hand it in together with a grown-up."
 
 - question: "There is always one perfectly right answer to every moral question."
   type: true-false
   answer: false
   explanation: "Many moral situations involve genuine trade-offs and difficult choices where more than one option has good reasons behind it. Recognizing this complexity is a sign of mature moral thinking."
 
-- question: "Describe a situation where it is hard to decide what the right thing to do is. What makes it hard?"
+- question: "Describe a made-up case in which it is hard to know what is right. What pulls in which direction?"
   type: short-answer
-  answer: "A good answer describes a real dilemma where two values conflict. For example: 'If a friend did something wrong and an adult asks you what happened, it is hard because you want to be honest but you also want to be loyal to your friend. Both honesty and loyalty are good things, but in this situation they pull you in different directions.'"
-  explanation: "A strong answer identifies a genuine conflict between two good values and explains why the tension makes the decision difficult, rather than presenting a situation with an obvious right answer."
+  answer: "My friend asks if there is a surprise party. I want to be honest. I also do not want to spoil it. I could say: ask me again on Sunday."
+  explanation: "Two good things pull apart here. When somebody is hurt or in danger, it is not hard: a grown-up you trust must know."
 ```
 
 ## Explainer
 
-You probably already have a pretty good sense of right and wrong. You know it is wrong to steal, wrong to hurt people, and wrong to lie. But have you noticed that sometimes it is hard to figure out the right thing to do? What if telling the truth would hurt someone's feelings? What if helping one person means you cannot help another? **These tricky situations are where moral thinking really matters.**
+You find a purse on a bench. What now?
 
-Philosophers have come up with different ways to think about right and wrong. One approach asks: **what are the consequences?** If an action helps people and reduces suffering, that is a reason to think it is right. Another approach asks: **is there a good rule here?** For example, "treat others the way you want to be treated" is a rule that works in many situations. A third approach asks: **what would a good person do?** Instead of focusing on the action or the rule, you think about the kind of person you want to be.
+The first question is: what comes of it, for everybody? Somebody has no money for the bus.
 
-Here is what makes moral thinking really interesting: these different approaches sometimes give you different answers. Imagine you found out about a surprise party for a friend, and the friend asks you directly, "Is there a party for me?" The rule approach says be honest. The consequences approach says a small lie protects the surprise and makes your friend happier. The character approach asks what a kind and trustworthy person would do. **There is no simple formula that always gives you the right answer.**
+The second is: is there a rule or a promise? What is not mine I hand in.
 
-That does not mean anything goes. Even though moral questions can be difficult, **some answers are clearly better than others**. An answer that considers how other people feel, follows good principles, and comes from genuine care is much better than one based on selfishness or laziness. The goal is not to find a perfect answer every time -- it is to take the question seriously and think it through carefully. That is what it means to be a moral thinker.
+The third is: what kind of person do I want to be? One that people can trust.
+
+Here all three point the same way, and often it is so.
+
+Sometimes they pull apart. A friend asks about the surprise party. "No" is not true, and "yes" spoils it. Look for a third way, such as: ask me again on Sunday.
+
+People who think about this for a living still differ on how to weigh the three. That does not mean that anything goes. "Nobody saw it", "all do it" and "it feels good" are weak reasons.
+
+Some wrongs need no rule. Kicking for fun hurts, rule or not. The wrong color on team day hurts nobody.
+
+By accident is not the same as on purpose. Still say so and help to put it right.
+
+One thing is not hard. Nobody may hurt you, no grown-up either, whatever they say. Tell a grown-up you trust, and the next one if the first does not help.

@@ -1,0 +1,544 @@
+{
+ "topic": "understanding-different-families",
+ "understand": {
+  "inside": "families differ not only in who belongs to them but in how they do things: meals, bedtime, language, money, feast days, who cooks, who decides",
+  "same": "the same need is met in many ways: comfort, food, saying good night, being together over a distance",
+  "not-know": "one cannot see from outside how a family lives; one family with a grandmother is not like the next one with a grandmother",
+  "ask": "a kind question leaves room and can be left unanswered; a pushing one asks somebody to explain why their family is as it is",
+  "guest": "as a guest one looks, asks and joins in as far as one likes; one need not do it the same way at home",
+  "limit": "different rules are fine; hitting, scaring, leaving a child without food or care, or a touch that has to be kept secret is not a family’s way: tell a grown-up, also outside the family"
+ },
+ "can": {
+  "ask": {
+   "claim": "recognize",
+   "does": "tells a question that leaves room from one that pushes"
+  },
+  "read": {
+   "claim": "recognize",
+   "does": "reads what a story says about a family, without adding own habits"
+  },
+  "need": {
+   "claim": "transfer",
+   "does": "finds different good ways for one need"
+  },
+  "guest": {
+   "claim": "produce",
+   "does": "finds a polite way when another home does it differently"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "knows that harm is not just another way of being a family"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "pushes-for-a-reason": {
+   "looks": "takes a pushing question for a kind one",
+   "suggests": "is curious and means no harm",
+   "next": "ask: could the person easily say: I would rather not?"
+  },
+  "avoids-all-questions": {
+   "looks": "thinks that one may not ask anything",
+   "suggests": "may be afraid to hurt somebody",
+   "next": "ask: would you like to be asked this one?"
+  },
+  "goes-by-own-family": {
+   "looks": "takes it that others do it as at home",
+   "suggests": "home is what one knows best",
+   "next": "ask: does the story say that?"
+  },
+  "sees-something-missing": {
+   "looks": "takes a difference for a lack",
+   "suggests": "may have heard: poor thing",
+   "next": "ask: what does the story say they have?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "room-or-push",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "ask",
+    "groups": {
+     "room": "leaves room",
+     "push": "pushes"
+    },
+    "items": [
+     {
+      "t": "Who would you like to bring to the play?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "What do you call your grandmother?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "Is there something that you do not eat?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "Why do you like that soup so much?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "Would you like to tell me about your picture?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "Who taught you that game?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "What do you do at home on a rainy Sunday?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "Do you take your shoes off at your home?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "Which song do you sing on birthdays, if you have them?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "How do you say good night at your home?",
+      "g": "room",
+      "e": {
+       "push": "avoids-all-questions"
+      }
+     },
+     {
+      "t": "Why do you not have a dad?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      }
+     },
+     {
+      "t": "Which of your two moms is the real one?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      },
+      "w": "real"
+     },
+     {
+      "t": "Do you not feel sad that you were adopted?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      },
+      "w": "sad"
+     },
+     {
+      "t": "What did your brother do, that he is in foster care?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      },
+      "w": "foster"
+     },
+     {
+      "t": "When do you go back to your real family?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      },
+      "w": "real"
+     },
+     {
+      "t": "Why is your mother so old?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      }
+     },
+     {
+      "t": "Who left, your mom or your dad?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      }
+     },
+     {
+      "t": "How come you do not look like your parents?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      }
+     },
+     {
+      "t": "Can your family not pay for the trip?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      }
+     },
+     {
+      "t": "Do you ever have a normal supper?",
+      "g": "push",
+      "e": {
+       "room": "pushes-for-a-reason"
+      },
+      "w": "normal"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-do-we-know-about-them",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "fam",
+    "items": [
+     {
+      "id": "birthday",
+      "show": "Ruth’s family does not keep birthdays. On the first snow day of the year they all stay up late and bake.",
+      "a": "They have a feast of their own",
+      "no": {
+       "Ruth never has a nice day at home": "sees-something-missing",
+       "They forgot her birthday": "goes-by-own-family"
+      }
+     },
+     {
+      "id": "supper",
+      "show": "At Omar’s home nobody eats at one table on workdays. At nine they all drink tea on his mother’s bed and tell about the day.",
+      "a": "At nine, over tea",
+      "no": {
+       "Never, for they do not eat at one table": "goes-by-own-family",
+       "At supper, as in every family": "goes-by-own-family"
+      }
+     },
+     {
+      "id": "grandpa",
+      "show": "Two children in the class live with a grandfather. Lea’s is strict and sings. Jan’s jokes all day and hates music.",
+      "a": "The same kind of family can be quite different",
+      "no": {
+       "Children with a grandfather all have to be quiet": "goes-by-own-family",
+       "One of the two is not a real family": "sees-something-missing"
+      }
+     },
+     {
+      "id": "sister",
+      "show": "After school Kim’s big sister cooks, and Kim does the dishes. Their father comes home at eight and reads to them.",
+      "a": "All three of them",
+      "no": {
+       "Only the father, for he is the grown-up": "goes-by-own-family",
+       "Nobody, for the father is away": "sees-something-missing"
+      }
+     },
+     {
+      "id": "far",
+      "show": "Ali’s mother works on a ship for months. Each Sunday she calls, and Ali shows her his homework.",
+      "a": "She takes part from far away",
+      "no": {
+       "She does not want to see his homework": "sees-something-missing",
+       "She comes home each Sunday": "goes-by-own-family"
+      }
+     },
+     {
+      "id": "talk",
+      "show": "In Eva’s family everybody talks at once and loudly. Tom’s family eats without many words.",
+      "a": "We cannot tell from that",
+      "no": {
+       "Tom’s, for a loud family always quarrels": "goes-by-own-family",
+       "Eva’s, the loud one": "goes-by-own-family"
+      }
+     },
+     {
+      "id": "money",
+      "show": "Finn gets no pocket money. When he needs something, they talk about it at home.",
+      "a": "They decide about money together",
+      "no": {
+       "His family must be poor": "goes-by-own-family",
+       "His parents do not trust him with anything": "sees-something-missing"
+      }
+     },
+     {
+      "id": "foster",
+      "show": "Nia has lived with the Bells for a year. She calls them by their first names. On Fridays she sees her brother.",
+      "a": "She has people in more than one home",
+      "no": {
+       "She does not like the Bells very much": "goes-by-own-family",
+       "She has no family": "sees-something-missing"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ben has two dads. One of them always burns the toast. Ben likes it like that.",
+      "a": "Not much: it is breakfast",
+      "no": {
+       "That a home with two dads has no good food": "sees-something-missing",
+       "That Ben has to make do": "sees-something-missing"
+      }
+     },
+     {
+      "id": "invite",
+      "show": "You want to invite Lin. You do not know who lives with her.",
+      "a": "Dear Lin and family",
+      "no": {
+       "Dear Lin, Mom and Dad": "goes-by-own-family",
+       "Dear Lin, who are your parents?": "pushes-for-a-reason"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-need-three-homes",
+   "can": "need",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "need": "somebody is ill in bed",
+      "ideas": "soup from the neighbor; the brother reads aloud; a call to Grandma, who knows a song"
+     },
+     {
+      "need": "a small one cannot sleep",
+      "ideas": "a lamp in the hall; two in one bed; a story on the phone; warm milk"
+     },
+     {
+      "need": "there is something to celebrate",
+      "ideas": "pancakes in the evening; everybody dances; a letter from each to the one"
+     },
+     {
+      "need": "two of them have quarreled",
+      "ideas": "a walk around the block; one cooks, the other one sets the table; a note under the door"
+     }
+    ]
+   },
+   "materials": "paper folded into three parts, a pencil",
+   "setup": "on top write what happens: {need} | below there are three made-up homes: a father with two sons; a grandmother, an aunt and a girl; two mothers with a baby and a foster child",
+   "ask": "child invents for each home how they do it; each in another way | some ideas: {ideas} | ask: which way would you like to try? | ask: what is the same in all three? | then: a fourth home moves in; your child makes it up | ask: is there a home here that does it best? (no: each has found its way)",
+   "watch": [
+    {
+     "see": "finds three ways that all help",
+     "means": "may see the need behind the habit",
+     "next": "ask: what could the three learn from each other?"
+    },
+    {
+     "see": "gives all of them the same way",
+     "means": "takes it from what it knows",
+     "next": "say: this home has no car; this one has a baby asleep; what now?"
+    },
+    {
+     "see": "says that something is missing in one home",
+     "means": "may have heard that",
+     "next": "ask: what do they need here, and who gives it?"
+    },
+    {
+     "see": "tells how it is at home",
+     "means": "likes to share it",
+     "next": "listen; do not ask further; no: and why is it like that with us?"
+    }
+   ],
+   "safety": "made-up families; nobody has to tell about their own"
+  },
+  {
+   "id": "a-guest-for-one-evening",
+   "can": "guest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Mrs. Sato, the grandmother",
+      "way": "shoes stay at the door, and everybody gets slippers",
+      "say": "oh, shall I take mine off here?"
+     },
+     {
+      "who": "Ben, the big brother",
+      "way": "he cooks, and nobody starts until everybody has said one good thing about the day",
+      "say": "may I listen first and say mine at the end?"
+     },
+     {
+      "who": "Mr. Haddad, the father",
+      "way": "one eats with bread instead of a fork",
+      "say": "can you show me how you hold it?"
+     },
+     {
+      "who": "Lena, one of the two mothers",
+      "way": "they sing before eating",
+      "say": "I do not know the song; I will listen"
+     }
+    ]
+   },
+   "materials": "none; a table and two chairs if you like",
+   "setup": "your child is a guest at a made-up home; you are {who} | what is different here: {way}",
+   "ask": "play the first five minutes | your child sees what is different and finds out what to do: look, ask, join in, or say kindly that it would rather not | one way: {say} | then ask: what did you notice first? what did you like? what will you do differently at home, and what not? | swap: you are the guest, and your child makes up a rule for the home",
+   "watch": [
+    {
+     "see": "asks kindly",
+     "means": "knows how to find out",
+     "next": "ask: what if nobody has time to explain it?"
+    },
+    {
+     "see": "says: we do that the right way at home",
+     "means": "home feels right",
+     "next": "say, as {who}: with us this is right; ask: can both be?"
+    },
+    {
+     "see": "does everything without a question",
+     "means": "wants to be polite",
+     "next": "say: you may also say no, thank you; above all when something feels bad to you"
+    },
+    {
+     "see": "makes fun of it",
+     "means": "may feel unsure",
+     "next": "ask: how would it be if somebody laughed at our way?"
+    }
+   ],
+   "safety": "say at the end: as a guest too you may always say no to a hug or a kiss, to a secret and to anything that scares you, and you can call me to come and get you"
+  },
+  {
+   "id": "different-or-not-safe",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fine": "at Ida’s home everybody goes to bed at eight, also on Saturdays",
+      "harm": "at Max’s home he gets no supper for days when he has been loud"
+     },
+     {
+      "fine": "in Raj’s family one does not call grown-ups by their first names",
+      "harm": "in Eva’s family an uncle hits whoever talks back"
+     },
+     {
+      "fine": "Tom may not play at other homes before his father has met the people there",
+      "harm": "Lou is locked in alone for a whole day"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk, this is no quiz | read out both: 1 {fine} | 2 {harm}",
+   "ask": "say: the first is a different way; one may find it odd, and it hurts nobody | the second is not a different way; no family rule makes that all right, in no kind of family | say: a child it happens to did nothing wrong | ask: whom could that child tell? | say: a teacher, a neighbor, a doctor, a relative; if the first one does not help, the next one; 911 if there is danger now | ask: is there anything about this that you would like to ask me?",
+   "watch": [
+    {
+     "see": "hears the difference",
+     "means": "may know where the limit is",
+     "next": "say: and if you are not sure, you can tell a grown-up and need not decide it yourself"
+    },
+    {
+     "see": "says: but that is how it is with some people",
+     "means": "may know such a thing",
+     "next": "stay calm; say: it may happen, and it is still not all right; you can tell me"
+    },
+    {
+     "see": "becomes quiet",
+     "means": "may be thinking of somebody",
+     "next": "say: you can tell me now or later; I will not be angry"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up homes; do not ask your child to compare them with your own or with a friend’s | if somebody at home hurts or scares you, too: do this talk only when it is safe; National Domestic Violence Hotline 1-800-799-7233, day or night, or text START to 88788"
+  }
+ ],
+ "left_out": {
+  "who can belong to a family": "family-structures has the words and the pictures",
+  "draw your own family": "private; family-structures offers it for those who like",
+  "feast days of the faiths": "holidays-and-traditions"
+ },
+ "sources": [
+  "plain reasoning",
+  "practice/specs/family-structures.json",
+  "practice/specs/family-feelings-and-dynamics.json (hotline numbers)",
+  "https://www.thehotline.org/"
+ ],
+ "lines": {
+  "ask": "somebody asks a classmate this. does it leave room, or does it push?",
+  "ask.room": "it can be answered with something small, or with: I would rather not",
+  "ask.push": "it asks somebody to explain or defend their family",
+  "ask.real": "the word real says that some of them do not count; they do",
+  "ask.sad": "it tells the person how to feel",
+  "ask.foster": "a child is never in foster care because of something it did wrong",
+  "ask.normal": "what is on the table is normal in that home",
+  "fam.birthday": "What do we know?",
+  "fam.birthday.why": "families choose different days; not keeping birthdays is no sad thing by itself",
+  "fam.supper": "When are they all together?",
+  "fam.supper.why": "supper is one way to be together; tea on the bed is another",
+  "fam.grandpa": "What does it show?",
+  "fam.grandpa.why": "who belongs to a family does not tell how it is inside",
+  "fam.sister": "Who does something for the others?",
+  "fam.sister.why": "each does a part, at a different time of day",
+  "fam.far": "What do we know?",
+  "fam.far.why": "people can look after each other over a long way, and he may still miss her",
+  "fam.talk": "Which family gets on well?",
+  "fam.talk.why": "loud can be merry and quiet can be cozy; one would have to know more",
+  "fam.money": "What do we know?",
+  "fam.money.why": "families handle money in different ways, whether they have much or little",
+  "fam.foster": "What do we know?",
+  "fam.foster.why": "names tell nothing about liking; and her brother and the Bells can both belong to her",
+  "fam.two": "What is special about this story?",
+  "fam.two.why": "it is an ordinary morning in an ordinary family",
+  "fam.invite": "What do you write?",
+  "fam.invite.why": "it fits whoever belongs to her, and nobody has to explain"
+ }
+}

@@ -21,29 +21,41 @@ status: draft
 # Maps of Where I Live
 
 ## Core Idea
-Maps are drawings that show what a place looks like from above. They help us find where things are — streets, buildings, parks, rivers, and borders. Maps of the same area can look very different depending on when they were made. Comparing old maps with new maps of your community shows how places grow and change over time. Learning to read and draw simple maps is also a key skill for understanding both geography and history.
+A map shows a place at one time, so look for the date. Two maps of a place can differ because the place has changed, or because the mapmaker chose to show other things. Old maps show what is gone and make you ask why. Each map is made by somebody for some purpose.
 
 ## How It's Best Learned
-Have children draw a simple map of their classroom, then their school, then their neighborhood. Compare old maps of the local area with current maps (many libraries and historical societies have old maps). Use online mapping tools to look at satellite views of the school and neighborhood. Go on a short walk and have children map what they see. Discuss: what was here before and what might be here in the future?
+1. Look for the date on a map before anything else.
+2. With a grown-up, get an old and a new map of the city center or the county from the library. Turn old paper maps on the table with clean, dry hands. If you use the internet, do it together, with no address typed in.
+3. Find something that is on both, such as a river or a railroad.
+4. Make three lists: stayed, gone, new.
+5. For each difference, ask, "Has the place changed, or did somebody only draw it in another way?"
+6. Invent a town and draw it for 1880, 1950 and today, with the same river on all three.
+7. Ask who is not on the old map.
+
+Do not mark your home, your school or the way you walk, and do not post such a map.
+
+If you are stuck, put a finger on the river on both maps and follow it.
 
 ## Common Misconceptions
-- Children may think maps are exact photographs of a place (maps are simplified drawings that use symbols to represent real things).
-- Some children believe maps have always looked the same (maps change as places change, and older maps may show features that no longer exist).
-- Children may not realize that maps can show many different things — not just roads, but elevation, population, weather, and more.
+- Your child thinks a map shows all there is. Tell them that a road map may leave out schools.
+- Your child thinks the new map is right and the old one wrong. Say that the old one was right in its year.
+- Your child thinks each difference means the place has changed. Point out that colors and signs are only chosen.
+- Your child thinks empty on an old map means nobody lived there. Often it means that the mapmaker did not know or did not say.
+- Your child thinks the map with the measured streets is the only real kind. Show a subway map, which shows the order of the stops.
 
 ## Questions
 
 ```yaml
-- question: "What is a map?"
+- question: "A map shows no school in your town. What does that tell you?"
   type: multiple-choice
-  options: ["A photograph taken from the ground", "A drawing that shows what a place looks like from above, using symbols for real things", "A painting of a beautiful landscape", "A list of street names"]
-  answer: 1
-  explanation: "A map is a drawing that shows a place as if you were looking down from above. Maps use symbols — like lines for roads, blue for water, and small shapes for buildings — to represent real features of a place."
+  options: ["There is no school in the whole town", "All the schools there have been closed", "The map must be broken or very wrong", "This map may simply leave schools out"]
+  answer: 3
+  explanation: "A map shows what it was made for. Other things can be there all the same." 
 
-- question: "An old map of your neighborhood would look exactly the same as a new map."
+- question: "Two maps of one town look different, so the town must have changed."
   type: true-false
   answer: false
-  explanation: "Old and new maps of the same place usually look different because places change over time. New roads are built, buildings go up or come down, neighborhoods expand, and natural features may change. Comparing old and new maps is a great way to see how a place has changed."
+  explanation: "It may have changed. But it may also be that one map shows roads and the other one hills. Look at the dates and at what each map is for." 
 
 - question: "Why is it useful to compare an old map of your town with a new map?"
   type: short-answer
@@ -52,7 +64,7 @@ Have children draw a simple map of their classroom, then their school, then thei
 
 - question: "On a map, what does the color blue usually represent?"
   type: multiple-choice
-  options: ["Mountains", "Forests", "Water, like rivers, lakes, or oceans", "Buildings"]
+  options: ["High mountains", "Thick forests", "Rivers and lakes", "Tall buildings"]
   answer: 2
   explanation: "On most maps, blue is used to show water — rivers, lakes, ponds, and oceans. This is a widely used map convention that helps readers quickly identify bodies of water."
 
@@ -64,12 +76,16 @@ Have children draw a simple map of their classroom, then their school, then thei
 
 ## Explainer
 
-Have you ever looked down from a high place — maybe from a tall building, an airplane, or even a hilltop? When you look down, you can see how streets connect, where buildings are, and how a park or river fits into the landscape. A **map** shows you that same view on a piece of paper or a screen.
+Before anything else, look for the **date** on a map. A map tells about its own year.
 
-Maps use **symbols** to represent real things. A blue line might be a river. A gray line might be a road. A small square might be a building. A green area might be a park. Learning to read these symbols is like learning a new language — once you know what they mean, a map can tell you a lot about a place.
+Think of two maps of one town. On the map of 1910 there is a railroad, and on the one of today a bike path. The **place has changed**. Now think of a river that is blue on one map and black on the other. The river is the same. **Only the map is different.**
 
-One of the most interesting things you can do is compare an **old map** of your area with a **new map**. You might notice that a road was not there 50 years ago, or that a neighborhood used to be farmland. Maybe a river has been moved or a building that stood for 100 years has been torn down. These differences show you how your community has **changed over time** — and that is history you can see with your own eyes.
+Different questions need different maps. You need a weather map for tomorrow's rain, a subway map for the stops, a trail map for steep hills and a floor plan for a museum. A climate map shows how warm it mostly is, and a road map shows highways. A map of the states shows who borders whom. An old city map shows what stood there in 1905, and a picture from space shows how green a city is. A globe stretches nothing. What is missing on a map may still be there.
 
-You can make your own maps too. Start by **drawing your classroom** — where is the door? The teacher's desk? Your seat? Then try drawing your school and the streets around it. Drawing a map helps you pay attention to details you might normally overlook and gives you a better understanding of the places you know.
+Maps also show how the maker sees the world. A Catawba map from about 1721 shows Native nations as circles, with the Catawba in the middle. The English towns are squares at the edge. The Catawba Nation lives in South Carolina today.
 
-Maps have been made by humans for thousands of years. Some of the oldest maps are scratched into stone or painted on walls. Today, we have **satellite images** and digital maps on our phones that update in real time. But the basic purpose of a map has always been the same: to help people understand **where things are** and how places relate to each other.
+Some old maps leave a white space where Native families lived. Only the knowledge of the mapmaker was empty.
+
+**Try it.** Invent a town and draw it for 1880, 1950 and today. Then, with a grown-up, look for an old map of your city center in the library.
+
+A map with your home, your school or your way on it is not for strangers and not for the internet.

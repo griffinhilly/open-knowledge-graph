@@ -22,61 +22,85 @@ status: draft
 # What Makes You You
 
 ## Core Idea
-You are you -- but what exactly makes you "you"? Is it your body? Your memories? Your personality? If you changed your name, would you still be you? If you forgot everything, would you still be you? These are questions about personal identity, and they are some of the deepest puzzles in philosophy. Thinking about what makes you who you are helps you understand yourself and what you value most about being a person.
+The same can mean two things: the very same one, or one just like it. You have changed since you were small, and it is still you. What keeps you one person? One view says it is your living body. Another says it is memories and thoughts that hang together. People who study it still differ. Whatever the answer, a person counts just as much with a new name, a new look or a weak memory.
 
 ## How It's Best Learned
-Have students make a list of things that make them "them" (name, memories, body, personality traits, relationships, interests). Then ask: if we removed one of these, would you still be you? Remove them one by one and discuss which ones feel most essential. Use stories about characters who change dramatically and ask whether they are "still the same person."
+1. Sort these: the very same one, or two that are alike? Your bike after it was painted. A key and its spare.
+2. Think of a soccer team that has played for forty years. All the players are new. Why is it the same team?
+3. Make up a silly story: a cook and a cat swap bodies overnight, and the memories go along. Where is the cook now?
+4. Find one reason for each side: where the body is, and where the memories are.
+5. Make a portrait of somebody in a book, with no face and no name.
+
+You do not have to tell private things or show photos.
+
+If you get stuck, ask: was there a moment when one went and another came?
+
+If the question feels eerie, stop and do something else.
 
 ## Common Misconceptions
-- That your identity is just your name or what you look like -- identity goes much deeper than surface characteristics.
-- That you are the same person you were when you were a baby -- you have changed enormously, which raises interesting questions about what stays the same.
-- That there is one simple answer to "what makes you you" -- philosophers have been debating this for centuries with no single agreed-upon answer.
+- You may think: I have changed, so I am somebody else. Changed is not swapped: the puppy became the dog.
+- You may think: two that look alike are the same. You could put both on the table.
+- You may think: my name makes me me. Somebody can take a new name and go on being the same person.
+- You may think: after seven years the whole body is new. Some parts are replaced quickly, others stay for life.
+- You may think: nobody knows, so any answer will do. Each view has cases that it explains well and cases that are hard for it.
 
 ## Questions
 
 ```yaml
-- question: "Which of these captures the deepest part of what makes you 'you'?"
+- question: "Which two are the very same one?"
   type: multiple-choice
   options:
-    - "Your name and what you look like"
-    - "Your memories, personality, values, and how you experience the world"
-    - "The clothes you wear"
-    - "What school you go to"
+    - "a key and its spare"
+    - "your bike before and after it was painted"
+    - "two cookies from one cookie cutter, side by side"
   answer: 1
-  explanation: "While external things like name and appearance are part of who you are, most philosophers think identity goes deeper -- your memories, personality, values, and inner experience are more central to what makes you you."
+  explanation: "There was only one bike all the time. It has changed. The others are two that are alike."
 
-- question: "You are exactly the same person you were when you were a baby."
-  type: true-false
-  answer: false
-  explanation: "You have changed enormously since you were a baby -- your body, your knowledge, your personality, your abilities. Yet most people feel like they are still 'the same person.' This tension between change and sameness is one of the core puzzles of personal identity."
-
-- question: "If you woke up tomorrow with a completely different body but all your memories and personality were the same, would you still be you?"
+- question: "At five Max was shy. At ten he is loud. 'I am somebody else now!' In what way is he right?"
   type: multiple-choice
   options:
-    - "No -- your body is what makes you you"
-    - "Most people would say yes, because your memories and personality feel more central to identity than your physical body"
-    - "This question is impossible to think about"
-    - "You would be a completely new person with no connection to your past"
+    - "There are two of him now."
+    - "He has changed a great deal."
+    - "The shy one never lived."
   answer: 1
-  explanation: "Most people and many philosophers believe that memories, personality, and inner experience are more central to identity than physical appearance. If everything about your mind stayed the same, most would say you are still you."
+  explanation: "Somebody else can mean: not like before. It is still Max who was shy at five."
+
+- question: "One view says: you are your memories and thoughts. In a story a prince's memories wake up in a shoemaker's body. Where is the prince, by this view?"
+  type: multiple-choice
+  options:
+    - "still in the castle"
+    - "in the shoemaker's body"
+    - "nowhere, he has turned into nobody"
+  answer: 1
+  explanation: "Where the memories are, there he is, says this view. Another view says: he is where his own body is. People still differ."
 
 - question: "There is one simple, agreed-upon answer to the question 'what makes you you.'"
   type: true-false
   answer: false
   explanation: "Philosophers have been debating personal identity for centuries. Some emphasize the body, some emphasize memory and consciousness, some emphasize continuity over time. It remains one of the great unsolved puzzles in philosophy."
 
-- question: "Make a list of the three things you think are most essential to being 'you.' If you had to give up one, which would it be and why?"
+- question: "A soccer team has played for forty years. All the players are new. Why do we still call it the same team?"
   type: short-answer
-  answer: "Answers will vary. A good answer picks three specific things (like memories, personality, relationships, body, interests) and explains why each matters. Then it makes a thoughtful choice about which could be given up, with reasoning. For example: 'My memories, my sense of humor, and my family. If I had to give up one, maybe my sense of humor, because I could develop a new one -- but without my memories, I would not know who I am, and without my family, I would lose the people who matter most.'"
-  explanation: "A strong answer shows genuine reflection on what matters most about one's own identity and demonstrates the ability to rank and reason about abstract personal qualities."
+  answer: "One season followed on the other. New players came while old ones were still there. They kept the name and the town."
+  explanation: "Something can change bit by bit and go on. Many people think that it is a little like that with a person, too."
 ```
 
 ## Explainer
 
-Here is a question that might seem easy at first but gets harder the more you think about it: **what makes you you?** You might point to your body, but your body changes constantly -- the cells in your body are replaced over time, and you look very different from when you were a baby. You might say it is your name, but if you changed your name, you would still feel like yourself. So what is it?
+The puppy from spring is a big dog now. It is the very same dog. Your ball and the one in the store are two, though they look alike.
 
-Many philosophers think the answer has something to do with **memory and consciousness** -- the stream of experiences, thoughts, and feelings that flows through your mind. You remember yesterday, and yesterday you remembered the day before that, and so on, forming a chain that connects your present self to your past self. This chain of memories gives you the feeling of being one continuous person over time.
+You, too, have changed. You are taller, you know more, you like other things. And it is still you.
 
-But memories are tricky too. You probably cannot remember anything from when you were one year old. Does that mean you were a different person back then? And what about the fact that memories can be fuzzy or even wrong? If you "remember" something that did not actually happen, does that change who you are? These questions do not have easy answers, and that is exactly what makes them so fascinating.
+What makes it so? Thinkers have several answers.
 
-Here is what might be the deepest part of this puzzle: **you are constantly changing**, and yet you feel like the same person. Your interests change, your opinions change, your body changes, your friendships change. The "you" of five years ago was different in many ways from the "you" of today. And the "you" of five years from now will be different again. Yet through all that change, something holds it together -- something that feels like "you." Figuring out what that something is -- that is one of philosophy's greatest adventures. **The fact that you can even ask the question "what makes me me?" is itself part of what makes you remarkable.**
+One answer is your body. It has lived and grown without a break. Many tiny parts of it are replaced again and again, though not all. Many in the brain stay for life.
+
+Another answer is your memories and thoughts. You remember last year, and last year you remembered the year before, link by link like a chain.
+
+Each answer has a hard case. Hardly anybody remembers being a baby. Most first memories are from the age of three or four. And in deep sleep without dreams you remember nothing.
+
+The thinker John Locke told of a prince whose memories wake up in a shoemaker's body. Where is the prince? The two views answer differently.
+
+Nobody has the last word. You can weigh it.
+
+One thing does not hang on the answer. People count just as much when they change their name, look different or forget a lot.

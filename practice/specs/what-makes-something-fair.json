@@ -1,0 +1,541 @@
+{
+ "topic": "what-makes-something-fair",
+ "understand": {
+  "ideas": "the same for each, by need, by the work done, the same chance for each: each idea gives another result; one can work out what each one gives",
+  "way": "two questions: was the way of deciding fair? and is the result one that people can live with?",
+  "luck": "bad luck or a lost game is not unfair treatment; then nobody did it",
+  "chance": "the same rule for all can leave somebody out; then one changes the thing so that all have a chance",
+  "ways": "fair ways: draw lots, take turns, one cuts and the other chooses, longest wait first",
+  "differ": "people who all want to be fair can differ about which idea fits; one can ask what speaks for each",
+  "treat": "being treated worse because of skin, language, faith, a disability or being a girl or a boy is unfair: tell a grown-up you trust"
+ },
+ "can": {
+  "luck": {
+   "claim": "recognize",
+   "does": "tells unfair treatment from bad luck"
+  },
+  "work": {
+   "claim": "produce",
+   "does": "works out what each idea of fair gives"
+  },
+  "cut": {
+   "claim": "transfer",
+   "does": "uses a fair way of sharing and says why it works"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "shares one amount in three ways and says who would object"
+  },
+  "lose": {
+   "claim": "explain",
+   "does": "speaks for the one who comes off worse"
+  }
+ },
+ "errors": {
+  "bad-luck-is-unfair": {
+   "looks": "calls bad luck or a lost game unfair",
+   "suggests": "it feels just as bad",
+   "next": "ask: who did it? could anybody have done it otherwise?"
+  },
+  "unfair-is-just-luck": {
+   "looks": "takes unfair treatment for bad luck",
+   "suggests": "may be used to it",
+   "next": "ask: did somebody decide this? would they want it for themselves?"
+  },
+  "uses-another-idea": {
+   "looks": "shares by another idea than the one named",
+   "suggests": "one idea feels like the only one",
+   "next": "read which idea is asked for, and say it in your own words"
+  },
+  "slips-in-the-sum": {
+   "looks": "takes a number from the story, or shares wrongly",
+   "suggests": "may have lost the thread",
+   "next": "draw it: one circle for each part"
+  },
+  "same-rule-is-enough": {
+   "looks": "thinks that the same rule for all settles it",
+   "suggests": "same sounds like fair",
+   "next": "ask: can each one really do it?"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "unfair-or-bad-luck",
+   "can": "luck",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "luck",
+    "groups": {
+     "u": "treated unfairly",
+     "l": "bad luck or a lost game"
+    },
+    "items": [
+     {
+      "t": "Tom peeked before the lots were drawn.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "Ana’s vote was not counted.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "They changed the rule when Kim was about to win.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "Two players were told the answers before the quiz.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "Eva had to start ten steps behind, for no reason.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "Lea may not join because of the color of her skin.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The judge gave his own nephew extra points.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "Sam did the work, and Leo said that it was his.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "Four were loud, and only Ida had to go out.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "They skipped Raj, though it was his turn.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      }
+     },
+     {
+      "t": "Ren may not play because he has an accent.",
+      "g": "u",
+      "e": {
+       "l": "unfair-is-just-luck"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Lots were drawn, and Nora got the short one.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "It rained on the day of Ben’s picnic.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "Max ran his best and came in second.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "The coin fell on tails, and Zoe had said heads.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "Finn had a cold on the day of the trip.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "Jo rolled a one, three times in a row.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "Mia’s team lost a close game by one goal.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "The wind blew Ivy’s kite into the lake.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "The last blue cup was gone when Omar’s turn came.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "The cards that Lin was dealt were poor.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     },
+     {
+      "t": "Ana took a guess, and it was wrong.",
+      "g": "l",
+      "e": {
+       "u": "bad-luck-is-unfair"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-idea-give",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "give",
+    "items": [
+     {
+      "id": "bake1",
+      "show": "Ana baked for 3 hours, Ben for 2, Kim for 1. There are 12 muffins. They share by the work done.",
+      "a": "6",
+      "no": {
+       "3": "slips-in-the-sum",
+       "4": "uses-another-idea"
+      }
+     },
+     {
+      "id": "bake2",
+      "show": "Ana baked for 3 hours, Ben for 2, Kim for 1. There are 12 muffins. They share by the work done.",
+      "a": "2",
+      "no": {
+       "1": "slips-in-the-sum",
+       "4": "uses-another-idea"
+      }
+     },
+     {
+      "id": "bake3",
+      "show": "Ana baked for 3 hours, Ben for 2, Kim for 1. There are 12 muffins. Each one is to get the same.",
+      "a": "4",
+      "no": {
+       "3": "slips-in-the-sum",
+       "6": "uses-another-idea"
+      }
+     },
+     {
+      "id": "beds",
+      "show": "There are 10 blankets for two cabins. The cold cabin needs 7 of them. They share by need.",
+      "a": "3",
+      "no": {
+       "5": "uses-another-idea",
+       "7": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "read",
+      "show": "Four children share 20 minutes at a screen. Sam sees badly and needs twice as long as each of the others. They share by need.",
+      "a": "8",
+      "no": {
+       "5": "uses-another-idea",
+       "10": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "wait",
+      "show": "Ana has waited since 3:00, Ben since 2:30, Kim since 2:50. The rule: who has waited longest is next.",
+      "a": "Ben",
+      "no": {
+       "Ana": "slips-in-the-sum",
+       "Kim": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "cut",
+      "show": "Leo cuts the sandwich in two. Mia may choose first.",
+      "a": "He gets the piece that is left.",
+      "no": {
+       "He wants Mia to have the large one for once.": "not-in-the-story",
+       "Mia has asked for it.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "hat",
+      "show": "Twenty want to go on the trip. There are five seats. All twenty names go into a hat, and five are drawn.",
+      "a": "Each had the same chance.",
+      "no": {
+       "Everybody got to go.": "not-in-the-story",
+       "The five best ones were picked.": "uses-another-idea"
+      }
+     },
+     {
+      "id": "shelf",
+      "show": "All may take a book from the top shelf. Kim is in a wheelchair and cannot reach it.",
+      "a": "a lower shelf",
+      "no": {
+       "the same rule, said again to all": "same-rule-is-enough",
+       "more time at the top shelf": "same-rule-is-enough"
+      }
+     },
+     {
+      "id": "pay",
+      "show": "Four friends eat out. “Each of us pays the same,” says Tom. Ida had only a glass of juice.",
+      "a": "I had much less than you.",
+      "no": {
+       "I came last, so I will not pay a thing.": "not-in-the-story",
+       "Juice is good for me.": "not-in-the-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-cuts-one-chooses",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "a strip of paper with stickers or stars drawn on it, more at one end",
+      "note": "the longer piece need not be the better one"
+     },
+     {
+      "stuff": "a lump of playdough with a nice color swirl on one side",
+      "note": "one may want more, the other the swirl"
+     },
+     {
+      "stuff": "ten things from a drawer that you do not both like equally well",
+      "note": "five and five is not the only way to make two good heaps"
+     },
+     {
+      "stuff": "the last hour of the afternoon: one makes two halves of it with different things in them",
+      "note": "one may like the late half better"
+     }
+    ]
+   },
+   "materials": "{stuff} | scissors with blunt ends for paper",
+   "setup": "two people share it: {stuff} | the rule: one makes two parts, the other one chooses first",
+   "ask": "before you begin ask: what will the one who divides try to do? why? | do it; then swap jobs with something new | ask: were the parts the same? was each of you content? | something to notice: {note} | ask: would you rather divide or choose? why? | ask: how could three people do it?",
+   "watch": [
+    {
+     "see": "divides by what the other one likes",
+     "means": "has understood that worth differs",
+     "next": "ask: did you gain by it, or did both?"
+    },
+    {
+     "see": "cuts one part much bigger",
+     "means": "did not think ahead",
+     "next": "let it run; the next cut will be another one"
+    },
+    {
+     "see": "says: exactly half is the only fair way",
+     "means": "fair means the same to them",
+     "next": "ask: half of the length, or half of the stars?"
+    }
+   ],
+   "safety": "scissors blunt, sitting down | playdough from a shop: not for eating, many contain wheat; keep small pieces from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "twenty-four-three-ways",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "work": "Ana pulled weeds for 1 hour, Ben for 2, Kim for 3",
+      "need": "at home Ana has 6 to feed, Ben 4, Kim 2",
+      "all": "same: 8, 8, 8; by work: 4, 8, 12; by need: 12, 8, 4"
+     },
+     {
+      "work": "Ana carried 2 buckets, Ben 2, Kim 4",
+      "need": "at home Ana has 1 to feed, Ben 2, Kim 1",
+      "all": "same: 8, 8, 8; by work: 6, 6, 12; by need: 6, 12, 6"
+     },
+     {
+      "work": "Ana worked for 4 days, Ben for 1, Kim for 1",
+      "need": "at home Ana has 2 to feed, Ben 5, Kim 5",
+      "all": "same: 8, 8, 8; by work: 16, 4, 4; by need: 4, 10, 10"
+     }
+    ]
+   },
+   "materials": "24 slips of paper for 24 loaves | paper and pencil",
+   "setup": "24 loaves of bread are to be shared by Ana, Ben and Kim | {work} | {need}",
+   "ask": "your child shares three times and writes it down: the same for each; by the work; by need | answer: {all} | then for each way: who is glad? who objects, and what would that one say? | ask: which way would you choose here? would you choose the same for a prize? for medicine? | ask: could one mix two ways? (first enough for all, the rest by work)",
+   "watch": [
+    {
+     "see": "finds who objects each time",
+     "means": "sees that every idea has a price",
+     "next": "ask: is there a way with which all three can live?"
+    },
+    {
+     "see": "shares by the same idea each time",
+     "means": "one idea feels like fair itself",
+     "next": "say: play by this rule just once; what comes out?"
+    },
+    {
+     "see": "the sum does not come out",
+     "means": "the numbers got in the way",
+     "next": "lay the slips one round at a time: one for each hour, or one for each person at home"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "speak-for-the-one-who-lost",
+   "can": "lose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "The oldest always chooses the movie. The rule is five years old.",
+      "voice": "I will never be the oldest; let us take turns"
+     },
+     {
+      "case": "The school gives a prize for the most books read. One child reads slowly and works at it every day.",
+      "voice": "I try as hard; could there also be a prize for sticking with it?"
+     },
+     {
+      "case": "The club votes, and the same four always win against the same three.",
+      "voice": "we are never heard; could we choose every third time?"
+     },
+     {
+      "case": "Names were drawn for the front seats. One who did not get a seat cannot see from the back.",
+      "voice": "the draw was fair; but from back there I see nothing at all"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read: {case}",
+   "ask": "you speak for the rule; your child speaks for the one who comes off worse | your child begins: it is not fair, because ... | one way: {voice} | you answer once, honestly | then together: was the way of deciding unfair, or the result, or is it just bad luck? | find a change that you could both live with | swap roles with a rule of your own",
+   "watch": [
+    {
+     "see": "gives a reason, not only: unfair!",
+     "means": "can speak for somebody",
+     "next": "say: this reason made me think"
+    },
+    {
+     "see": "says at once what the rule-maker wants to hear",
+     "means": "may want to be on the strong side",
+     "next": "ask: how is it to sit in the back each time?"
+    },
+    {
+     "see": "finds that it was only bad luck",
+     "means": "can be right",
+     "next": "ask: what could one still do for the one who is sad?"
+    },
+    {
+     "see": "tells of being treated unfairly",
+     "means": "needs a calm ear",
+     "next": "listen; write down what happened; if it is about skin, language, faith, a disability, or being a girl or a boy, or if somebody is hurting your child: talk to the school or whoever is in charge now, and go on until it stops"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which idea a word belongs to; a fence and boxes; what one must know first": "in understanding-fairness",
+  "how a town shares money and taxes": "current disputes",
+  "the words equality and equity": "not needed; the ideas are there"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Divide_and_choose (opened)",
+  "all numbers worked out by program"
+ ],
+ "lines": {
+  "luck": "was somebody treated unfairly, or was it bad luck?",
+  "luck.u": "somebody decided or did this, and could have done it fairly",
+  "luck.l": "it is sad, and nobody was unfair",
+  "luck.r6": "nobody may be shut out for that; it is not her fault, and a grown-up must know",
+  "luck.r11": "how somebody speaks is no reason to shut them out; a grown-up must know",
+  "give.bake1": "how many does Ana get?",
+  "give.bake1.why": "6 hours of work and 12 muffins make 2 for each hour; 3 hours: 6",
+  "give.bake2": "how many does Kim get?",
+  "give.bake2.why": "2 muffins for each hour; 1 hour: 2",
+  "give.bake3": "how many does Ana get?",
+  "give.bake3.why": "12 muffins for 3 people: 4 each, whoever worked longer",
+  "give.beds": "how many go to the warm cabin?",
+  "give.beds.why": "by need the cold cabin gets more; half and half would be 5 each",
+  "give.read": "how many minutes does Sam get?",
+  "give.read.why": "4, 4, 4 and 8 make 20, and 8 is twice 4",
+  "give.wait": "who is next?",
+  "give.wait.why": "Ben came first, so he has waited longest",
+  "give.cut": "why will Leo try to cut it evenly?",
+  "give.cut.why": "if one piece is smaller, he will most likely be left with it; so the rule helps him to be fair",
+  "give.hat": "why do many people call this fair?",
+  "give.hat.why": "the way was fair, though fifteen are sad; that is bad luck",
+  "give.shelf": "what gives Kim the same chance?",
+  "give.shelf.why": "the rule was the same for all, and it still left Kim out",
+  "give.pay": "what may Ida say?",
+  "give.pay.why": "the same for each is one idea; pay what you had is another; they can talk about it"
+ }
+}

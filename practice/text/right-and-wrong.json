@@ -1,0 +1,165 @@
+{
+ "title": "Right and wrong",
+ "intro": "Your child is learning three questions to ask: what comes of it for everybody, whether there is a rule or a promise, and what kind of person does this. Some reasons are better than others, even when a question is hard.",
+ "errors": {
+  "mixes-result-and-rule": {
+   "means": "Many rules are there because of what comes of an action.",
+   "next": "Ask, \"Does the sentence tell what will happen, or what was agreed?\""
+  },
+  "mixes-person-and-rule": {
+   "means": "Both can sound like \"one should\".",
+   "next": "Ask, \"Does it speak of a rule, or of what somebody is like?\""
+  },
+  "not-seen-is-fine": {
+   "means": "Being caught is what one feels first.",
+   "next": "Ask, \"How is it for the other one, seen or not?\""
+  },
+  "only-because-of-a-rule": {
+   "means": "Rules are what a child hears most.",
+   "next": "Ask, \"And if nobody had made a rule, would it still hurt?\""
+  },
+  "all-do-it-or-says-so": {
+   "means": "Many people, or the one in charge, usually seem to know.",
+   "next": "Ask, \"Can many be wrong? Can a grown-up be wrong?\""
+  },
+  "anything-goes": {
+   "means": "People disagree, so it may seem all the same.",
+   "next": "Ask, \"Which of these reasons would you be glad to hear if it were about you?\""
+  },
+  "only-the-result": {
+   "means": "The damage is the same either way.",
+   "next": "Ask, \"Did both want it to happen?\""
+  },
+  "wrong-group": {
+   "means": "The groups may not be clear to your child yet.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "not-in-the-story": {
+   "means": "Your child may have read fast, or may be guessing.",
+   "next": "Read the story again together and put a finger on the words that show it."
+  }
+ },
+ "tasks": {
+  "what-does-the-reason-look-at": {
+   "title": "What does it look at?",
+   "about": "This checks whether your child can tell what a reason looks at."
+  },
+  "what-was-left-out": {
+   "title": "What was left out?",
+   "about": "This checks whether your child can see what somebody has left out."
+  },
+  "three-lamps": {
+   "title": "Three lamps",
+   "materials": "Three slips of paper that say: what comes of it for everybody, is there a rule or a promise, and what kind of person do I want to be.",
+   "setup": "Read this: {case}",
+   "say": "Your child lays down the slips one after another, like three lamps, and says what each one shows. Ask, \"Do they point the same way? Where do they pull apart?\" Some thoughts: {pull}. Then your child says what they would do, and the strongest reason. Ask, \"Whom would it be hardest for? Is there a third way?\" You say what you would do. It may be something else.",
+   "watch": [
+    {
+     "see": "Finds something under each slip.",
+     "means": "Your child looks from more than one side.",
+     "next": "Ask, \"Which one weighs most here? Does it always?\""
+    },
+    {
+     "see": "Answers at once that it is wrong.",
+     "means": "Your child has a clear feeling.",
+     "next": "Say, \"Maybe. What does the feeling see?\" Then use the slips."
+    },
+    {
+     "see": "Says what you want to hear.",
+     "means": "It may feel like a test.",
+     "next": "Tell of a time when you did not know what was right."
+    },
+    {
+     "see": "Finds the same thing on all three slips.",
+     "means": "Often they do agree.",
+     "next": "That is fine. Take a case in which they pull apart."
+    }
+   ],
+   "safety": "Use made-up cases, not something your child did this week."
+  },
+  "where-does-the-rule-pinch": {
+   "title": "Where the rule pinches",
+   "materials": "Paper and a pencil.",
+   "setup": "Here is a good rule: {rule}.",
+   "say": "Ask, \"What is it good for? Can you find a case where keeping it would do more harm than good?\" One such case: {pinch}. Ask, \"Does the case show that the rule is bad?\" What the rule protects: {keep}. Make the rule better: \"Always ..., except when ...\" Try the new rule on two cases of your own.",
+   "watch": [
+    {
+     "see": "Finds a case and keeps the rule.",
+     "means": "Your child knows that a rule can be good and have limits.",
+     "next": "Ask, \"Who decides when it is an exception?\""
+    },
+    {
+     "see": "Throws the rule away.",
+     "means": "One hole can look like the end of it.",
+     "next": "Ask, \"How would a week without this rule be?\""
+    },
+    {
+     "see": "Uses the exception only for themselves.",
+     "means": "That is tempting.",
+     "next": "Ask, \"Would you allow the same to the others?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "If it fits, say it clearly: a promise to keep quiet does not count when somebody is hurt or in danger. Then a grown-up you trust must know."
+  },
+  "putting-it-right": {
+   "title": "Putting it right",
+   "materials": "You need nothing for this.",
+   "setup": "Here is a story: {story}",
+   "say": "Ask, \"What happened, and to whom? Was it meant? What would put it right?\" Find three steps: say what I did, do something for the one it happened to, and say what I will do next time. One way: {way}. Ask, \"What if the other one is still angry?\" They may be, and one has done one's part. Ask, \"Is this person bad now?\" No, this is somebody who did something wrong and can mend it.",
+   "watch": [
+    {
+     "see": "Finds something that helps the other one.",
+     "means": "Your child thinks past the word sorry.",
+     "next": "Ask, \"Which step is the hardest?\""
+    },
+    {
+     "see": "Stops at saying sorry.",
+     "means": "That is the usual end.",
+     "next": "Ask, \"Is the book dry now? What else?\""
+    },
+    {
+     "see": "Wants a punishment.",
+     "means": "Wrong things often end that way.",
+     "next": "Ask, \"What does the other one get from that?\""
+    },
+    {
+     "see": "Tells of something they did.",
+     "means": "Your child needs a calm ear.",
+     "next": "Thank your child for telling. Mend it together, without a lecture."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "look": "What does this reason look at? Tap one. Then tap the check mark.",
+  "look.o": "It tells what will happen, and to whom.",
+  "look.u": "It names a rule for all, a right or a promise.",
+  "look.k": "It names what a person is like, such as brave, greedy, fair or patient.",
+  "look.r10": "It asks for a rule that could hold for all.",
+  "left.purse": "Whom or what does Ana leave out? Tap one. Then tap the check mark.",
+  "left.purse.why": "The owner misses the purse, seen or not. Ana can hand it in with a grown-up.",
+  "left.norule": "What is right? Tap one. Then tap the check mark.",
+  "left.norule.why": "Hurting for fun is wrong with or without a rule.",
+  "left.green": "What is fair to say? Tap one. Then tap the check mark.",
+  "left.green.why": "A custom such as a color is something people agree on. It is not the same as harm.",
+  "left.tower": "What is the difference? Tap one. Then tap the check mark.",
+  "left.tower.why": "What one meant counts. Ida can still say sorry and help to build it up.",
+  "left.late": "What is fair to say? Tap one. Then tap the check mark.",
+  "left.late.why": "The promise still counts. Kim can tell Ben what happened and say sorry for the wait.",
+  "left.copy": "What is right? Tap one. Then tap the check mark.",
+  "left.copy.why": "The number of people is no reason. What matters is what they do.",
+  "left.last": "What should Raj look at? Tap one. Then tap the check mark.",
+  "left.last.why": "A good feeling is not enough. It matters what it did to the others.",
+  "left.hard": "What do you say? Tap one. Then tap the check mark.",
+  "left.hard.why": "Who needs it more? What can wait? Hard questions have better and worse answers.",
+  "left.boss": "What is true? Tap one. Then tap the check mark.",
+  "left.boss.why": "No grown-up has the right to hurt. It is not Nora's fault. She tells a grown-up she trusts, and the next if that one does not help.",
+  "left.pot": "Which step thinks of the neighbor, too? Tap one. Then tap the check mark.",
+  "left.pot.why": "An accident is no crime. Telling it lets one put it right."
+ }
+}

@@ -1,0 +1,600 @@
+{
+ "topic": "what-is-happiness",
+ "understand": {
+  "two": "happy can mean two things: a good feeling right now, and being content with one’s life on the whole",
+  "have": "having something is not the same as being happy with it",
+  "views": "thinkers differ: for some, happiness is feeling good; for Aristotle it was living well: using what one can do and being good to others",
+  "money": "money helps, above all when there is too little for food, a home and a doctor; on average more money goes with somewhat more happiness; it is far from everything",
+  "link": "things that go with happiness, such as eating with others, need not all bring it; it can also be the other way around",
+  "sad": "a person with a good life is sad, angry or bored at times",
+  "differ": "different people need different things for it; one may ask, and nobody has to be happy"
+ },
+ "can": {
+  "sorts": {
+   "claim": "recognize",
+   "does": "tells a good moment, a life on the whole and having something apart"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "says what a view or a study says, and no more"
+  },
+  "last": {
+   "claim": "explain",
+   "does": "thinks about which joys fade and which come back"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans for somebody who likes other things"
+  },
+  "views": {
+   "claim": "transfer",
+   "does": "holds two views up to one life"
+  }
+ },
+ "errors": {
+  "moment-for-life": {
+   "looks": "takes a good moment for a good life, or the other way around",
+   "suggests": "one word is used for both",
+   "next": "ask: is this about now, or about the whole of it?"
+  },
+  "having-is-happy": {
+   "looks": "takes having or winning something for being happy",
+   "suggests": "both often come together",
+   "next": "ask: does the sentence say how it feels?"
+  },
+  "money-is-all": {
+   "looks": "thinks that things or money settle it",
+   "suggests": "wishes feel like that",
+   "next": "ask: do you know a story of somebody who had all of it and was not glad?"
+  },
+  "money-is-nothing": {
+   "looks": "says that money or things do not matter at all",
+   "suggests": "it is often said so",
+   "next": "ask: and if there is not enough for food or a doctor?"
+  },
+  "never-sad": {
+   "looks": "thinks that happy people are never sad",
+   "suggests": "on pictures they always smile",
+   "next": "ask: can both be true on one day?"
+  },
+  "goes-with-is-brings": {
+   "looks": "takes two things that go together for cause and effect",
+   "suggests": "it is the nearest guess",
+   "next": "ask: could it be the other way around?"
+  },
+  "mine-is-for-all": {
+   "looks": "takes what pleases one person for what pleases all",
+   "suggests": "one knows oneself best",
+   "next": "ask: what would this person say?"
+  },
+  "mixes-up-the-views": {
+   "looks": "gives what the other view would say",
+   "suggests": "the two are close",
+   "next": "say the view again in one sentence first"
+  },
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "not-in-the-story": {
+   "looks": "picks something that the little story does not say",
+   "suggests": "may have read fast, or may be guessing",
+   "next": "read the story again together and put a finger on the words that show it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "moment-life-or-having",
+   "can": "sorts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "hap",
+    "groups": {
+     "m": "a good feeling right now",
+     "l": "content with life on the whole",
+     "h": "only what somebody has or got"
+    },
+    "items": [
+     {
+      "t": "“Whee!” shouts Ana on the slide.",
+      "g": "m",
+      "e": {
+       "l": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Ben licks the ice cream and beams.",
+      "g": "m",
+      "e": {
+       "l": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Kim giggles through the whole movie.",
+      "g": "m",
+      "e": {
+       "l": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“Ahh,” says Sam in the warm bath.",
+      "g": "m",
+      "e": {
+       "l": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "A song comes on, and Leo has to dance.",
+      "g": "m",
+      "e": {
+       "l": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Ida jumps for joy at the goal.",
+      "g": "m",
+      "e": {
+       "l": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Nora grins as the kite goes up.",
+      "g": "m",
+      "e": {
+       "l": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“Some days are hard, and I like my life,” says Raj.",
+      "g": "l",
+      "e": {
+       "m": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Looking back on the year, Mia is content.",
+      "g": "l",
+      "e": {
+       "m": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“I would not swap lives with anyone,” says old Joe.",
+      "g": "l",
+      "e": {
+       "m": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Tom is sad today and still finds his life a good one.",
+      "g": "l",
+      "e": {
+       "m": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Eva thinks of all her days and says: eight out of ten.",
+      "g": "l",
+      "e": {
+       "m": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "“These have been good years,” says the nurse.",
+      "g": "l",
+      "e": {
+       "m": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Ren finds that things go well for him, year after year.",
+      "g": "l",
+      "e": {
+       "m": "moment-for-life",
+       "h": "wrong-group"
+      }
+     },
+     {
+      "t": "Zoe has forty toy cars.",
+      "g": "h",
+      "e": {
+       "m": "having-is-happy",
+       "l": "having-is-happy"
+      }
+     },
+     {
+      "t": "The Bells live in a bigger house now.",
+      "g": "h",
+      "e": {
+       "m": "having-is-happy",
+       "l": "having-is-happy"
+      }
+     },
+     {
+      "t": "Finn got the newest phone.",
+      "g": "h",
+      "e": {
+       "m": "having-is-happy",
+       "l": "having-is-happy"
+      }
+     },
+     {
+      "t": "Lea came in first.",
+      "g": "h",
+      "e": {
+       "m": "having-is-happy",
+       "l": "having-is-happy"
+      }
+     },
+     {
+      "t": "Jo found ten dollars.",
+      "g": "h",
+      "e": {
+       "m": "having-is-happy",
+       "l": "having-is-happy"
+      }
+     },
+     {
+      "t": "Omar is famous in three towns.",
+      "g": "h",
+      "e": {
+       "m": "having-is-happy",
+       "l": "having-is-happy"
+      }
+     },
+     {
+      "t": "Ivy has a boat with a red sail.",
+      "g": "h",
+      "e": {
+       "m": "having-is-happy",
+       "l": "having-is-happy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-really-say",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "says",
+    "items": [
+     {
+      "id": "bike",
+      "show": "In week one Leo beams on the new bike. In week ten it is just his bike.",
+      "a": "One gets used to new things.",
+      "no": {
+       "New things never bring any joy at all.": "not-in-the-story",
+       "The bike was bad.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "money",
+      "show": "Many people were asked. On average, those with more money were somewhat happier. Many with little were happy, too.",
+      "a": "Money can help, and it is not all.",
+      "no": {
+       "Whoever has a lot of money is a happy person.": "money-is-all",
+       "Money plays no part.": "money-is-nothing"
+      }
+     },
+     {
+      "id": "meal",
+      "show": "People who often eat with others say more often that they are happy.",
+      "a": "Happy people may get invited more.",
+      "no": {
+       "Nothing, meals make us happy.": "goes-with-is-brings",
+       "Whoever eats alone is unhappy.": "mine-is-for-all"
+      }
+     },
+     {
+      "id": "move",
+      "show": "Eva’s best friend has moved away. Eva is sad. She says: “I have a good life.”",
+      "a": "Yes, a good life has sad days.",
+      "no": {
+       "No, happy people never cry.": "never-sad",
+       "Yes, she is not really sad.": "never-sad"
+      }
+     },
+     {
+      "id": "bridge",
+      "show": "Aristotle said: a happy life is living well, using what you can do and being good to others. Kim spends a hard, muddy day helping to build a footbridge.",
+      "a": "It belongs to a good life.",
+      "no": {
+       "It was lost, for it was no fun.": "mixes-up-the-views",
+       "Only the rest after it counts.": "mixes-up-the-views"
+      }
+     },
+     {
+      "id": "sofa",
+      "show": "One view says: happiness is feeling good, and nothing else. Max lies on the sofa all day with a film, and it feels great.",
+      "a": "It was a happy day.",
+      "no": {
+       "It was a lost day, for nothing got done.": "mixes-up-the-views",
+       "It was a sad day.": "mixes-up-the-views"
+      }
+     },
+     {
+      "id": "sofa2",
+      "show": "Aristotle said: a happy life is using what you can do and being good to others. Max lies on the sofa each day of the year, and it feels great.",
+      "a": "Something is missing.",
+      "no": {
+       "It is perfect, for it feels good.": "mixes-up-the-views",
+       "It is the happiest year of all.": "mixes-up-the-views"
+      }
+     },
+     {
+      "id": "gift",
+      "show": "Some people spent a little money on others, some on themselves. In some tests those who gave felt a little happier, in others not.",
+      "a": "Giving may cheer one a little.",
+      "no": {
+       "Giving makes all happy.": "mine-is-for-all",
+       "Giving is no use.": "not-in-the-story"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "Ida loves loud parties. Ren loves an evening alone with a puzzle. “Poor Ren!” says Ida.",
+      "a": "Ren may like it that way.",
+      "no": {
+       "Ren has to learn to like parties.": "mine-is-for-all",
+       "Puzzles are more fun than parties are.": "mine-is-for-all"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "Researchers want to know how happy people in a town are.",
+      "a": "They ask the people.",
+      "no": {
+       "They count the smiles on the street.": "moment-for-life",
+       "They look at what people own.": "having-is-happy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-does-it-last",
+   "can": "last",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a new toy",
+      "b": "learning to whistle",
+      "t": "the toy gets normal; whistling can be used again and again"
+     },
+     {
+      "a": "winning a race",
+      "b": "running with a friend each week",
+      "t": "the win is over quickly and is nice to remember; the runs come back"
+     },
+     {
+      "a": "a very big ice cream",
+      "b": "a garden bed of one’s own",
+      "t": "the ice cream is great and gone; the bed is work, and something new comes up"
+     },
+     {
+      "a": "a day at a fair",
+      "b": "a song that one sings together",
+      "t": "the fair is a high point; the song can be had any evening"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, two colored pencils",
+   "setup": "made-up Pip gets two things: {a} and {b} | draw a line along the strip: day 1, day 7, day 30, a year",
+   "ask": "your child draws two curves: how glad is Pip about each on day 1, day 7, day 30, after a year? | say why the curve goes up or down | one way to see it: {t} | ask: does a short joy count less? what could make a joy come back? | you draw your own curves; compare",
+   "watch": [
+    {
+     "see": "one curve comes up again",
+     "means": "sees that some joys return",
+     "next": "ask: what does Pip have to do for it?"
+    },
+    {
+     "see": "both lines stay at the top",
+     "means": "today it feels as if it would last",
+     "next": "ask: which present from long ago is still great? which one lies in a drawer?"
+    },
+    {
+     "see": "draws the opposite of yours",
+     "means": "people differ",
+     "next": "fine; ask for the reason, change nothing"
+    },
+    {
+     "see": "says: short joys are bad",
+     "means": "a wish for one right answer",
+     "next": "say: an ice cream may be just an ice cream"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-good-year-for-somebody-else",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Bo, a lighthouse keeper who loves quiet and is good at repairing things",
+      "more": "time alone, something to mend, a letter now and then"
+     },
+     {
+      "who": "Lu, a cook who loves noise and people and hates getting up early",
+      "more": "evenings with guests, late mornings, somebody to teach"
+     },
+     {
+      "who": "Ari, who has moved to a new town and plays the drums",
+      "more": "a room where noise is fine, two people who play along, time"
+     },
+     {
+      "who": "Mrs. Oak, who is eighty, laughs a lot and cannot walk far",
+      "more": "visitors, a seat at the window, something she is asked for"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up person: {who}",
+   "ask": "plan first a good day, then a good year for this person | a rule: not what you would like, but what this person would | some ideas: {more} | put in one day on which things go wrong: what helps then? | ask: what in the plan costs money? what does not? | ask: how could we find out whether we were right? (ask the person)",
+   "watch": [
+    {
+     "see": "plans things that your child would not like",
+     "means": "can look from somebody else’s side",
+     "next": "ask: how did you know?"
+    },
+    {
+     "see": "the plan is full of presents",
+     "means": "presents are easy to think of",
+     "next": "ask: what does this person do all day?"
+    },
+    {
+     "see": "every day is fun",
+     "means": "happy sounds like always",
+     "next": "ask: what if one night the light goes out, or the soup burns?"
+    },
+    {
+     "see": "begins to talk about being unhappy",
+     "means": "the talk has opened a door",
+     "next": "listen; if it goes on for weeks, or your child no longer enjoys anything, ask the doctor or somebody at school"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "only made-up people; your child need not say how happy they are"
+  },
+  {
+   "id": "two-views-one-life",
+   "can": "views",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "life": "Tia sails around the world. It is cold and lonely, she is often afraid, and she would do it again.",
+      "one": "little good feeling on most days",
+      "two": "she uses all that she can do"
+     },
+     {
+      "life": "Mo has a job that bores him, and every evening three hours of games that he loves.",
+      "one": "three good hours a day",
+      "two": "much of what he can do is asleep; one may ask what he does for others"
+     },
+     {
+      "life": "June looks after twelve goats. She is tired each night, and she laughs often.",
+      "one": "laughing counts, being tired counts against it",
+      "two": "she does something well, and somebody needs it"
+     },
+     {
+      "life": "Kit gets everything that he wishes for on the same day.",
+      "one": "it feels good, at least for a while",
+      "two": "he never has to try, and gives nothing"
+     }
+    ]
+   },
+   "materials": "two slips: happiness is feeling good | happiness is living well: using what you can do, being good to others",
+   "setup": "read about a made-up life: {life}",
+   "ask": "lay down the first slip: what would somebody say who believes this? | then the second slip | some thoughts: feeling good: {one}; living well: {two} | ask: which view fits this life better? is something missing in both? | your child writes a third slip: happiness is ... | then you test it on the same life",
+   "watch": [
+    {
+     "see": "speaks for a view that is not their own",
+     "means": "can keep a view and a person apart",
+     "next": "ask: what is the best thing in that view?"
+    },
+    {
+     "see": "says: he is happy, basta",
+     "means": "has one picture of happy",
+     "next": "ask: what would the other slip say?"
+    },
+    {
+     "see": "the third slip fits only one person",
+     "means": "a start",
+     "next": "try it on another life and mend it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how happy the child or the family is": "private",
+  "noticing a happy feeling, a smile that does not tell": "in feeling-happy",
+  "which view is the right one": "people have differed for over two thousand years"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/aristotle-ethics/ (opened in part)",
+  "https://knowledge.wharton.upenn.edu/article/does-money-buy-happiness-heres-what-the-research-says/ (opened: for most people happiness rises with income)",
+  "https://www.worldhappiness.report/ed/2025/executive-summary/ (opened: sharing meals goes with a better life; people are asked how they find their lives)",
+  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272434 (opened: sums up the earlier tests: one clear effect, one with none, a small one among 5,199 people) | https://journals.lib.sfu.ca/index.php/ujp/article/view/2974 (opened: none among 1,950)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068796/ (summary only: Killingsworth, Kahneman, Mellers 2023)"
+ ],
+ "lines": {
+  "hap": "what does this sentence tell us?",
+  "hap.m": "it tells of a moment",
+  "hap.l": "it looks at a long time, good days and bad",
+  "hap.h": "it does not say how it feels; one would have to ask",
+  "says.bike": "what does this show?",
+  "says.bike.why": "the joy was real; it got smaller as the bike became normal",
+  "says.money": "what is a fair sentence?",
+  "says.money.why": "on average is not each one; and with too little for food or a doctor, money matters a great deal",
+  "says.meal": "what else could be behind it?",
+  "says.meal.why": "two things go together; which one brings the other, or both a bit, takes more study",
+  "says.move": "can both be true?",
+  "says.move.why": "a day is small in a whole life; and sad may be sad",
+  "says.bridge": "what would he say about that day?",
+  "says.bridge.why": "for him the doing counted, not only the feeling",
+  "says.sofa": "what does this view say?",
+  "says.sofa.why": "for this view only the feeling counts; you may see it otherwise",
+  "says.sofa2": "what would he say?",
+  "says.sofa2.why": "rest is fine; a whole year of it leaves out what Max can do, and the others",
+  "says.gift": "what is a fair sentence?",
+  "says.gift.why": "the effect is small and was not found each time; giving is also good for the one who gets it",
+  "says.quiet": "what does Ida overlook?",
+  "says.quiet.why": "people differ; Ida could ask",
+  "says.ask": "how do they mostly find out?",
+  "says.ask.why": "they ask, for example: how good is your life, from 0 to 10? a smile or a big car does not tell"
+ }
+}

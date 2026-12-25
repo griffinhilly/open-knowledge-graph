@@ -1,0 +1,172 @@
+{
+ "title": "Understanding different families",
+ "intro": "Your child is learning that families differ in how they do things, and that the same need is met in many ways. One cannot see from outside how a family lives, and different rules are fine, but hurting is not.",
+ "errors": {
+  "wrong-group": {
+   "means": "The two groups may not be clear to your child yet, or it may be a guess.",
+   "next": "Do two together and say the reason aloud each time."
+  },
+  "pushes-for-a-reason": {
+   "means": "Your child is curious and means no harm, and may take a pushing question for a kind one.",
+   "next": "Ask, \"Could the person easily say, I would rather not?\""
+  },
+  "avoids-all-questions": {
+   "means": "Your child may be afraid to hurt somebody, and think one may not ask anything.",
+   "next": "Ask, \"Would you like to be asked this one?\""
+  },
+  "goes-by-own-family": {
+   "means": "Your child knows home best, and may take it that others do it as at home.",
+   "next": "Ask, \"Does the story say that?\""
+  },
+  "sees-something-missing": {
+   "means": "Your child may have heard people say poor thing, and take a difference for a lack.",
+   "next": "Ask, \"What does the story say they have?\""
+  }
+ },
+ "tasks": {
+  "room-or-push": {
+   "title": "Leaves room, or pushes?",
+   "about": "This checks whether your child can tell a kind question from a pushing one."
+  },
+  "what-do-we-know-about-them": {
+   "title": "What do we know?",
+   "about": "This checks whether your child can say what a story about a family does and does not tell."
+  },
+  "one-need-three-homes": {
+   "title": "One need, three homes",
+   "materials": "Paper folded into three parts, and a pencil.",
+   "setup": "On top, write what happens: {need}. Below are three made-up homes: a father with two sons; a grandmother, an aunt and a girl; two mothers with a baby and a foster child.",
+   "say": "Your child makes up for each home how they do it, each in another way. Some ideas are {ideas}. Ask, \"Which way would you like to try? What is the same in all three?\" Then a fourth home moves in, and your child makes it up. Ask, \"Is there a home here that does it best?\" The answer is no, since each has found its way.",
+   "watch": [
+    {
+     "see": "Finds three ways that all help.",
+     "means": "Your child may see the need behind the habit.",
+     "next": "Ask, \"What could the three learn from each other?\""
+    },
+    {
+     "see": "Gives all of them the same way.",
+     "means": "Your child takes it from what they know.",
+     "next": "Say, \"This home has no car. This one has a baby asleep. What now?\""
+    },
+    {
+     "see": "Says that something is missing in one home.",
+     "means": "Your child may have heard that.",
+     "next": "Ask, \"What do they need here, and who gives it?\""
+    },
+    {
+     "see": "Tells how it is at home.",
+     "means": "Your child likes to share it.",
+     "next": "Listen and do not ask further. Do not ask, \"And why is it like that with us?\""
+    }
+   ],
+   "safety": "These are made-up families. Nobody has to tell about their own.",
+   "values": {
+    "soup from the neighbor; the brother reads aloud; a call to Grandma, who knows a song": "soup from the neighbor, the brother reading aloud, or a call to Grandma, who knows a song",
+    "a lamp in the hall; two in one bed; a story on the phone; warm milk": "a lamp in the hall, two in one bed, a story on the phone or warm milk",
+    "pancakes in the evening; everybody dances; a letter from each to the one": "pancakes in the evening, everybody dancing, or a letter from each to the one",
+    "a walk around the block; one cooks, the other one sets the table; a note under the door": "a walk around the block, one cooking while the other sets the table, or a note under the door"
+   }
+  },
+  "a-guest-for-one-evening": {
+   "title": "A guest for one evening",
+   "materials": "Nothing is needed. Use a table and two chairs if you like.",
+   "setup": "Your child is a guest at a made-up home, and you are {who}. What is different here: {way}.",
+   "say": "Play the first five minutes. Your child sees what is different and finds out what to do: look, ask, join in, or say kindly that they would rather not. One way: \"{say}\" Then ask, \"What did you notice first? What did you like? What will you do differently at home, and what not?\" Swap: you are the guest, and your child makes up a rule. At the end say, \"As a guest too you may always say no to a hug or a kiss, to a secret and to anything that scares you. You can call me to come and get you.\"",
+   "watch": [
+    {
+     "see": "Asks kindly.",
+     "means": "Your child knows how to find out.",
+     "next": "Ask, \"What if nobody has time to explain it?\""
+    },
+    {
+     "see": "Says we do that the right way at home.",
+     "means": "Home feels right.",
+     "next": "Say, as {who}, \"With us this is right.\" Ask, \"Can both be?\""
+    },
+    {
+     "see": "Does everything without a question.",
+     "means": "Your child wants to be polite.",
+     "next": "Say, \"You may also say no, thank you, above all when something feels bad to you.\""
+    },
+    {
+     "see": "Makes fun of it.",
+     "means": "Your child may feel unsure.",
+     "next": "Ask, \"How would it be if somebody laughed at our way?\""
+    }
+   ],
+   "safety": "Say at the end: as a guest too you may always say no to a hug or a kiss, to a secret and to anything that scares you, and you can call me to come and get you.",
+   "values": {
+    "oh, shall I take mine off here?": "Oh, shall I take mine off here?",
+    "may I listen first and say mine at the end?": "May I listen first and say mine at the end?",
+    "can you show me how you hold it?": "Can you show me how you hold it?",
+    "I do not know the song; I will listen": "I do not know the song. I will listen."
+   }
+  },
+  "different-or-not-safe": {
+   "title": "Different, or not safe?",
+   "materials": "Nothing is needed.",
+   "setup": "Talk. This is no quiz. Read out both. First: \"{fine}.\" Second: \"{harm}.\"",
+   "say": "Say, \"The first is a different way. One may find it odd, and it hurts nobody. The second is not a different way. No family rule makes that all right, in no kind of family. A child it happens to did nothing wrong.\" Ask, \"Whom could that child tell?\" Say, \"A teacher, a neighbor, a doctor, a relative. If the first one does not help, the next one. Call 911 if there is danger now.\" Ask, \"Is there anything about this that you would like to ask me?\"",
+   "watch": [
+    {
+     "see": "Hears the difference.",
+     "means": "Your child may know where the limit is.",
+     "next": "Say, \"If you are not sure, you can tell a grown-up and need not decide it yourself.\""
+    },
+    {
+     "see": "Says that is how it is with some people.",
+     "means": "Your child may know such a thing.",
+     "next": "Stay calm and say, \"It may happen, and it is still not all right. You can tell me.\""
+    },
+    {
+     "see": "Becomes quiet.",
+     "means": "Your child may be thinking of somebody.",
+     "next": "Say, \"You can tell me now or later. I will not be angry.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "These are made-up homes. Do not ask your child to compare them with your own or with a friend's. If somebody at home hurts or scares you, too, do this talk only when it is safe. National Domestic Violence Hotline 1-800-799-7233, day or night, or text START to 88788.",
+   "values": {
+    "at Ida’s home everybody goes to bed at eight, also on Saturdays": "At Ida’s home everybody goes to bed at eight, also on Saturdays",
+    "at Max’s home he gets no supper for days when he has been loud": "At Max’s home he gets no supper for days when he has been loud",
+    "in Raj’s family one does not call grown-ups by their first names": "In Raj’s family one does not call grown-ups by their first names",
+    "in Eva’s family an uncle hits whoever talks back": "In Eva’s family an uncle hits whoever talks back",
+    "Tom may not play at other homes before his father has met the people there": "Tom may not play at other homes before his father has met the people there",
+    "Lou is locked in alone for a whole day": "Lou is locked in alone for a whole day"
+   }
+  }
+ },
+ "lines": {
+  "ask": "Somebody asks a classmate this. Does it leave room, or does it push? Tap one. Then tap the check mark.",
+  "ask.room": "It can be answered with something small, or with \"I would rather not\".",
+  "ask.push": "It asks somebody to explain or defend their family.",
+  "ask.real": "The word real says that some of them do not count. They do.",
+  "ask.sad": "It tells the person how to feel.",
+  "ask.foster": "A child is never in foster care because of something they did wrong.",
+  "ask.normal": "What is on the table is normal in that home.",
+  "fam.birthday": "What do we know? Tap one. Then tap the check mark.",
+  "fam.birthday.why": "Families choose different days. Not keeping birthdays is no sad thing by itself.",
+  "fam.supper": "When are they all together? Tap one. Then tap the check mark.",
+  "fam.supper.why": "Supper is one way to be together, and tea on the bed is another.",
+  "fam.grandpa": "What does it show? Tap one. Then tap the check mark.",
+  "fam.grandpa.why": "Who belongs to a family does not tell how it is inside.",
+  "fam.sister": "Who does something for the others? Tap one. Then tap the check mark.",
+  "fam.sister.why": "Each does a part, at a different time of day.",
+  "fam.far": "What do we know? Tap one. Then tap the check mark.",
+  "fam.far.why": "People can look after each other over a long way, and he may still miss her.",
+  "fam.talk": "Which family gets on well? Tap one. Then tap the check mark.",
+  "fam.talk.why": "Loud can be merry and quiet can be cozy. One would have to know more.",
+  "fam.money": "What do we know? Tap one. Then tap the check mark.",
+  "fam.money.why": "Families handle money in different ways, whether they have much or little.",
+  "fam.foster": "What do we know? Tap one. Then tap the check mark.",
+  "fam.foster.why": "Names tell nothing about liking. Her brother and the Bells can both belong to her.",
+  "fam.two": "What is special about this story? Tap one. Then tap the check mark.",
+  "fam.two.why": "It is an ordinary morning in an ordinary family.",
+  "fam.invite": "What do you write? Tap one. Then tap the check mark.",
+  "fam.invite.why": "It fits whoever belongs to her, and nobody has to explain."
+ }
+}

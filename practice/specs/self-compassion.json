@@ -1,0 +1,594 @@
+{
+ "topic": "self-compassion",
+ "understand": {
+  "what": "being kind to yourself = speaking to yourself as to a good friend, above all when something goes wrong or hurts",
+  "three": "three steps: say what is hard; remember that it happens to others too; ask: what do I need now?",
+  "middle": "it lies between two ditches: tearing yourself down, and making excuses; kind and honest: that was my mistake, and I can do something now",
+  "try": "in one study with 86 students, those who were told to be kind to themselves after a hard test studied longer for the next one; another study with 84 students found no such difference; so it does not make people lazy, as far as we know, and it is no magic",
+  "share": "kind words to yourself are not all you need: when somebody hurts you or you feel bad for many days, a grown-up has to help"
+ },
+ "can": {
+  "voice": {
+   "claim": "recognize",
+   "does": "tells harsh words, excuses and kind honest words apart"
+  },
+  "need": {
+   "claim": "recognize",
+   "does": "picks what would really help the person now"
+  },
+  "friend": {
+   "claim": "transfer",
+   "does": "finds fair words for somebody who scolds themselves"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "goes through three steps for somebody in a story"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a common doubt about being kind to yourself"
+  },
+  "list": {
+   "claim": "produce",
+   "does": "may collect small things that do them good"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "too-hard-on-self": {
+   "looks": "takes a harsh sentence for an honest one",
+   "suggests": "may think that it helps to be strict",
+   "next": "ask: would you say that to a friend?"
+  },
+  "lets-self-off": {
+   "looks": "takes an excuse for kindness",
+   "suggests": "it feels better at that moment",
+   "next": "ask: what is true in it? what was my part?"
+  },
+  "hides-it": {
+   "looks": "picks acting as if nothing were wrong",
+   "suggests": "may have heard: do not make a fuss",
+   "next": "ask: what is hard about it right now?"
+  },
+  "carries-it-alone": {
+   "looks": "leaves a heavy thing with the child alone",
+   "suggests": "may think that one has to manage by oneself",
+   "next": "ask: who could help to carry this?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "harsh-excuse-or-kind",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "voice",
+    "groups": {
+     "harsh": "tears me down",
+     "exc": "makes an excuse",
+     "kind": "kind and honest"
+    },
+    "items": [
+     {
+      "t": "I spilled it. I ruin everything I touch.",
+      "g": "harsh",
+      "e": {
+       "kind": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "One mistake, and all of it is worthless.",
+      "g": "harsh",
+      "e": {
+       "kind": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "I will never get this right.",
+      "g": "harsh",
+      "e": {
+       "kind": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "Everybody can do it except me.",
+      "g": "harsh",
+      "e": {
+       "kind": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "I lost again. I knew that I am useless.",
+      "g": "harsh",
+      "e": {
+       "kind": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "I forgot it. What a bad friend I am.",
+      "g": "harsh",
+      "e": {
+       "kind": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "I am tired, but I do not deserve a rest.",
+      "g": "harsh",
+      "e": {
+       "kind": "too-hard-on-self",
+       "exc": "wrong-group"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "I spilled it because the table is silly.",
+      "g": "exc",
+      "e": {
+       "kind": "lets-self-off"
+      }
+     },
+     {
+      "t": "It is only her cup, so who cares?",
+      "g": "exc",
+      "e": {
+       "kind": "lets-self-off"
+      }
+     },
+     {
+      "t": "I will say that Tom did it.",
+      "g": "exc",
+      "w": "tom",
+      "e": {
+       "kind": "lets-self-off"
+      }
+     },
+     {
+      "t": "I hit him, but he looked at me first.",
+      "g": "exc",
+      "w": "hit",
+      "e": {
+       "kind": "lets-self-off"
+      }
+     },
+     {
+      "t": "I lost only because the others are cheats.",
+      "g": "exc",
+      "e": {
+       "kind": "lets-self-off"
+      }
+     },
+     {
+      "t": "I forgot it. She should have reminded me.",
+      "g": "exc",
+      "e": {
+       "kind": "lets-self-off"
+      }
+     },
+     {
+      "t": "I did not practice, and the song is bad anyway.",
+      "g": "exc",
+      "e": {
+       "kind": "lets-self-off"
+      }
+     },
+     {
+      "t": "I spilled it. I will get a cloth.",
+      "g": "kind",
+      "e": {
+       "exc": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "This is hard, and many get stuck here.",
+      "g": "kind",
+      "e": {
+       "exc": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "I shouted. It hurt him, and I am sorry.",
+      "g": "kind",
+      "e": {
+       "harsh": "wrong-group",
+       "exc": "wrong-group"
+      },
+      "w": "sorry"
+     },
+     {
+      "t": "I lost, and it stings. I did like playing.",
+      "g": "kind",
+      "e": {
+       "exc": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "I am tired, so I will rest and go on later.",
+      "g": "kind",
+      "e": {
+       "exc": "too-hard-on-self",
+       "harsh": "wrong-group"
+      },
+      "w": "later"
+     },
+     {
+      "t": "I forgot it. I can tell her today.",
+      "g": "kind",
+      "e": {
+       "exc": "too-hard-on-self"
+      }
+     },
+     {
+      "t": "I did not practice. Tomorrow I will try ten minutes.",
+      "g": "kind",
+      "e": {
+       "exc": "too-hard-on-self"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-do-i-need-now",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "need",
+    "items": [
+     {
+      "id": "sum",
+      "show": "Kim has worked on one problem for an hour. Her eyes hurt.",
+      "a": "Take a break, then ask somebody",
+      "no": {
+       "Go on until it is done, whatever it takes": "too-hard-on-self",
+       "Throw the book away": "lets-self-off"
+      }
+     },
+     {
+      "id": "clay",
+      "show": "Raj’s clay bowl has cracked. He thinks: such things happen only to me.",
+      "a": "Clay cracks for many people, for potters too",
+      "no": {
+       "It cracks only for people with no talent for it": "too-hard-on-self",
+       "It was a silly bowl": "hides-it"
+      }
+     },
+     {
+      "id": "mean",
+      "show": "Ida has said something mean to Ben. Now she thinks: I am a monster.",
+      "a": "I did a mean thing, and I can say sorry",
+      "no": {
+       "I am a monster, and nobody should like me": "too-hard-on-self",
+       "Ben is too touchy": "lets-self-off"
+      }
+     },
+     {
+      "id": "fine",
+      "show": "Leo misses his friend a lot. He tells himself: I am fine, I am fine.",
+      "a": "This is hard for me today",
+      "no": {
+       "Others have it much worse than I do": "hides-it",
+       "I am fine, and nothing is the matter": "hides-it"
+      }
+     },
+     {
+      "id": "daily",
+      "show": "Every day a girl tells Zoe that she is ugly. Zoe tries hard to be kind to herself.",
+      "a": "A grown-up who makes it stop",
+      "no": {
+       "Even more kind words to herself": "carries-it-alone",
+       "A thicker skin, so that it does not hurt her": "carries-it-alone"
+      }
+     },
+     {
+      "id": "weeks",
+      "show": "Tom has felt bad for weeks. Nothing that he tells himself helps.",
+      "a": "Tell a grown-up he trusts",
+      "no": {
+       "Say the kind words more often and louder": "carries-it-alone",
+       "Wait for it to go": "carries-it-alone"
+      }
+     },
+     {
+      "id": "draw",
+      "show": "Eva’s drawing of a horse looks like a dog. Her sister’s looks real. Her sister is fourteen.",
+      "a": "I am learning, and she has drawn for years",
+      "no": {
+       "I am the worst at drawing in this whole family": "too-hard-on-self",
+       "Horses are dull": "lets-self-off"
+      }
+     },
+     {
+      "id": "goal",
+      "show": "Omar let two goals in. In bed he goes over them again and again.",
+      "a": "What would I say to Finn if it were him?",
+      "no": {
+       "I have to think of it until I know what I did": "too-hard-on-self",
+       "The ball was bad": "lets-self-off"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "Nora broke a glass. Nobody saw it.",
+      "a": "I will get a grown-up",
+      "no": {
+       "I will hide it, and then it never happened": "lets-self-off",
+       "I am so clumsy, I break everything": "too-hard-on-self"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "be-my-friend",
+   "can": "friend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "harsh": "I burned the rice again. I cannot do anything right!",
+      "kind": "the rice burned; I was on the phone; next time I will set a timer"
+     },
+     {
+      "harsh": "I forgot my friend’s birthday. I am a terrible person!",
+      "kind": "I forgot it, and I am sorry about that; I can call her now"
+     },
+     {
+      "harsh": "I got lost, and everybody had to wait. How stupid of me!",
+      "kind": "that street is hard to find; I will write down the way"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you play somebody who is cross with themselves: {harsh} | say it out loud, not too sadly",
+   "ask": "your child is a good friend and answers | repeat your child’s words, but to yourself: I, not you | ask: how did that sound? is it true as well as kind? | one way: {kind} | then swap, if your child likes: your child plays somebody from a story, you are the friend | ask: why is it easier to be fair to a friend?",
+   "watch": [
+    {
+     "see": "says something kind that is also true",
+     "means": "has a fair voice for others",
+     "next": "say: you can borrow that voice for yourself"
+    },
+    {
+     "see": "says: no, you are the best!",
+     "means": "wants to comfort",
+     "next": "ask: would I believe that? what is true and still kind?"
+    },
+    {
+     "see": "gives you advice at once",
+     "means": "wants to mend it",
+     "next": "say: thank you; first I would like to hear that it was hard"
+    },
+    {
+     "see": "says harsh things about themselves in earnest",
+     "means": "may talk to themselves like that",
+     "next": "stop the play; say what you see: that is a hard thing to say to yourself; ask what happened; do not argue it away"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": "a small, light slip, nothing that would worry your child"
+  },
+  {
+   "id": "three-small-steps",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Mia",
+      "story": "Mia forgot her words on the stage. Everybody waited.",
+      "way": "that was awful, my face was hot; nearly everybody on a stage has forgotten something once; I would like a drink, and somebody to sit with me"
+     },
+     {
+      "who": "Sam",
+      "story": "Sam’s best friend is ill, and the weekend is empty.",
+      "way": "I had looked forward to it so much; many children wait for a friend; I could draw him something and ask Dad for a game"
+     },
+     {
+      "who": "Ana",
+      "story": "Ana was mean to her little brother, and now he does not want to play.",
+      "way": "I feel bad about it; brothers and sisters everywhere are mean sometimes; I need to say sorry, and then a quiet corner"
+     }
+    ]
+   },
+   "materials": "three slips of paper: it is hard | others know this | what do I need?",
+   "setup": "the story: {story}",
+   "ask": "lay the three slips in a row | your child walks along them with a finger and says for {who}: 1 what is hard; 2 who else may know this; 3 what {who} needs now | one way: {way} | ask: which step is the hardest? | who likes may put a hand on the heart or on the arm, or take a slow breath; who does not, leaves it",
+   "watch": [
+    {
+     "see": "finds a need that fits",
+     "means": "may see that kindness is something one does",
+     "next": "ask: and if nobody has time for it right now?"
+    },
+    {
+     "see": "leaves out the first step",
+     "means": "wants to get away from the hard part",
+     "next": "say: we stay there for one sentence"
+    },
+    {
+     "see": "says: others have it worse",
+     "means": "may have been told so",
+     "next": "say: that may be; it is hard all the same; the second slip says only: you are not the only one"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "a story; do not ask: and what is hard for you? your child may tell"
+  },
+  {
+   "id": "will-it-make-me-lazy",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "If I am kind to myself, I will get lazy.",
+      "view": "in one study with 86 students, those who were told to be kind to themselves after a hard test studied longer for the next one; one study is not the last word, but nothing in it shows that kindness makes people lazy"
+     },
+     {
+      "claim": "Being kind to yourself is only an excuse.",
+      "view": "an excuse says: it was not me; being kind says: it was me, and I can do something about it"
+     },
+     {
+      "claim": "It is selfish. First come the others.",
+      "view": "both have room; somebody who is worn out has little to give; and you count, too"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: somebody says: {claim}",
+   "ask": "ask: what is right in it? what is not? | one answer: {view} | ask: which coach would you learn more from: one who shouts that you are hopeless, or one who says: that went wrong, try it like this? why?",
+   "watch": [
+    {
+     "see": "tells kindness from an excuse",
+     "means": "has the main idea",
+     "next": "ask: find a sentence that is kind, honest and not an excuse"
+    },
+    {
+     "see": "says that one has to be strict",
+     "means": "may have seen it work, or may be spoken to like that",
+     "next": "say: one can be strict about the work and kind to the person"
+    },
+    {
+     "see": "says: nobody is ever kind to me",
+     "means": "is telling you something",
+     "next": "listen; ask what happened; do not turn it into a lesson"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "for-a-hard-day",
+   "can": "list",
+   "mode": "DO",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "about": "child",
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "kind": [
+      "for the body: a blanket, a glass of water, a walk with somebody",
+      "for the ears: a song, quiet, somebody who reads aloud",
+      "for the hands: clay, a puzzle, stroking the cat",
+      "people: whom I can sit beside or call"
+     ]
+    }
+   },
+   "materials": "paper, a pencil",
+   "setup": "on a good day | say: we make a list for a hard day; you decide what goes on it",
+   "ask": "start with this kind of thing: {kind} | your child writes or draws five small things; they cost nothing and one can do them today | you make your own list, too | hang it up or put it away, as your child likes | on a hard day ask only: do you want your list?",
+   "watch": [
+    {
+     "see": "finds things quickly",
+     "means": "knows what helps",
+     "next": "nothing more; do not improve the list"
+    },
+    {
+     "see": "writes only screens and sweets",
+     "means": "they are nice",
+     "next": "say: fine; ask: and one for when we are on the road?"
+    },
+    {
+     "see": "finds nothing",
+     "means": "may not know it yet",
+     "next": "watch for a week what does your child good, and tell it what you saw"
+    },
+    {
+     "see": "feels bad on most days, or stops doing what it used to like",
+     "means": "may need more than a list",
+     "next": "talk to your child’s doctor or the school counselor"
+    }
+   ],
+   "safety": "nobody checks the list | nothing with candles or matches"
+  }
+ ],
+ "left_out": {
+  "one thing or the whole person": "self-esteem-what-you-are-good-at has the game",
+  "a letter to yourself after a bad day": "offered in the lesson, not asked for",
+  "how kind are you to yourself?": "never scored"
+ },
+ "sources": [
+  "https://www.scientificamerican.com/article/the-self-compassion-solution/",
+  "https://988lifeline.org/"
+ ],
+ "lines": {
+  "voice": "something went wrong. how does this voice talk to itself?",
+  "voice.harsh": "it makes one thing into the whole person, or takes away what everybody needs",
+  "voice.exc": "it leaves out what I did, or acts as if it did not matter",
+  "voice.kind": "it says what is so, without names, and leaves a way to go on",
+  "voice.rest": "everybody needs rest; nobody has to earn it",
+  "voice.tom": "it moves the blame to somebody else",
+  "voice.hit": "being looked at is no reason to hit; the voice puts the blame on him",
+  "voice.sorry": "it owns the mistake and calls nobody names",
+  "voice.later": "resting and going on later is looking after yourself; it is no excuse",
+  "need.sum": "What would be kind to herself?",
+  "need.sum.why": "a rest and some help let her go on",
+  "need.clay": "What is kind and true?",
+  "need.clay.why": "it hurts less when one knows that it happens to others",
+  "need.mean": "What is kind and honest?",
+  "need.mean.why": "one mean thing is not the whole Ida; and Ben still needs the sorry",
+  "need.fine": "What could he say to himself?",
+  "need.fine.why": "saying what is so is the first step; then one can find out what one needs",
+  "need.daily": "What else does she need?",
+  "need.daily.why": "it is not her fault, and it is not hers to bear; a grown-up has to stop it",
+  "need.weeks": "What now?",
+  "need.weeks.why": "some things are too heavy for one person; if the first grown-up does not help, he tells the next one",
+  "need.draw": "What is kind and true?",
+  "need.draw.why": "it is true, and it leaves room to go on",
+  "need.goal": "What may help him?",
+  "need.goal.why": "for a friend we often find fairer words than for ourselves",
+  "need.glass": "What is kind and honest?",
+  "need.glass.why": "she says what happened, and a grown-up picks up the pieces so that nobody gets cut"
+ }
+}

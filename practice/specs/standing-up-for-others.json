@@ -1,0 +1,547 @@
+{
+ "topic": "standing-up-for-others",
+ "understand": {
+  "what": "standing up for somebody = doing something so that a person who is treated unfairly is not alone with it",
+  "ways": "many ways: do not laugh; invite the person over; say what is true; say that it is not all right, if you feel safe; ask afterward how they are; get a grown-up",
+  "safe": "your own safety comes first; never step into a fight, never hold or push anybody; if somebody hits, threatens or has a weapon: get away and get a grown-up; 911 if there is danger now",
+  "job": "stopping it is a job for grown-ups; if the first one does not help, tell the next one; if it goes on, that is not your fault",
+  "ask": "ask the person: what would you like me to do? do not make a show of helping; danger is the exception: then you tell at once, asked or not",
+  "grown": "if a grown-up hurts, scares or shames a child, you do not argue with that grown-up; tell another one you trust",
+  "who": "it counts for people you do not know or do not like, too"
+ },
+ "can": {
+  "safe": {
+   "claim": "recognize",
+   "does": "tells what a child can safely do from what a grown-up has to do"
+  },
+  "move": {
+   "claim": "recognize",
+   "does": "picks a safe move that helps the person"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "asks the person instead of taking over"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "writes a short letter to change something unfair"
+  },
+  "grown": {
+   "claim": "explain",
+   "does": "knows to tell another grown-up when a grown-up hurts a child"
+  }
+ },
+ "errors": {
+  "wrong-group": {
+   "looks": "picks another group, with no clear pattern",
+   "suggests": "the groups may not be clear yet, or it may be a guess",
+   "next": "do two together and say the reason aloud each time"
+  },
+  "steps-into-danger": {
+   "looks": "picks something that brings the child into danger",
+   "suggests": "may think that courage means to go in",
+   "next": "ask: who can do that without getting hurt? go and get that person"
+  },
+  "gives-its-power-away": {
+   "looks": "thinks that a safe small thing is not for children",
+   "suggests": "may think that only grown-ups count",
+   "next": "ask: what does it change for the one who is alone?"
+  },
+  "looks-away": {
+   "looks": "picks waiting or looking away",
+   "suggests": "may be afraid, or think that somebody else will do it",
+   "next": "ask: how would the person know that anybody saw it?"
+  },
+  "pays-back": {
+   "looks": "picks being mean back",
+   "suggests": "wants it to be fair",
+   "next": "say: then two people are hurt; what helps the first one?"
+  },
+  "takes-over": {
+   "looks": "decides for the person who was hurt",
+   "suggests": "wants to help fast",
+   "next": "ask: what would that person like?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "yours-or-a-grown-ups",
+   "can": "safe",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "sortInto",
+   "params": {
+    "ask": "job",
+    "groups": {
+     "you": "a child can do that",
+     "big": "leave that to grown-ups"
+    },
+    "items": [
+     {
+      "t": "Move over: come and sit with us.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Do not laugh when the others laugh.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Say: I was there, and she did not do it.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Ask later: are you all right?",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Fetch the teacher on duty.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      },
+      "w": "fetch"
+     },
+     {
+      "t": "Pull the talk away: did you see the game last night?",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Do not send the mean picture on.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Tell a second grown-up when the first does nothing.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      },
+      "w": "second"
+     },
+     {
+      "t": "Walk to class beside the one they tease.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Tell a grown-up what you saw, and where.",
+      "g": "you",
+      "e": {
+       "big": "gives-its-power-away"
+      }
+     },
+     {
+      "t": "Stand between two who are hitting each other.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Take a stick away from somebody who is angry.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Hold the bigger boy’s arms.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Go to the other child’s home and complain.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Search a bag for the stolen phone.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Follow them after school to see where they live.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Decide which punishment is right.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Step up to a grown-up who hits a child, and say: stop.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      },
+      "w": "hitting"
+     },
+     {
+      "t": "Find out who sends the threats online.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     },
+     {
+      "t": "Make sure that the two are never alone together.",
+      "g": "big",
+      "e": {
+       "you": "steps-into-danger"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-could-one-do-here",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "about": "story",
+   "gen": "askAbout",
+   "params": {
+    "ask": "move",
+    "items": [
+     {
+      "id": "blame",
+      "show": "The window is broken. All point at Raj. You saw that the wind did it.",
+      "a": "Say what you saw",
+      "no": {
+       "Tell him later that you knew it": "looks-away",
+       "Blame the one who shouted first": "pays-back"
+      }
+     },
+     {
+      "id": "joke",
+      "show": "Tom tells a joke about people who stutter. Ben stutters. All look at Ben.",
+      "a": "Start to talk about something else",
+      "no": {
+       "Tell a joke about Tom’s big ears": "pays-back",
+       "Laugh a little, so that it is over quickly": "looks-away"
+      }
+     },
+     {
+      "id": "gossip",
+      "show": "At lunch they say that Mia steals. Mia is not there. You do not know whether it is true.",
+      "a": "Say: we do not know that",
+      "no": {
+       "Pass it on, but only to one friend": "looks-away",
+       "Say that the others steal as well": "pays-back"
+      }
+     },
+     {
+      "id": "ask",
+      "show": "Two girls made fun of Eva’s shoes. Now they are gone, and Eva sits on the stairs.",
+      "a": "Ask: would you like me to stay?",
+      "no": {
+       "Tell the whole class what has happened to her": "takes-over",
+       "Give her your old shoes": "takes-over"
+      }
+     },
+     {
+      "id": "fight",
+      "show": "Behind the gym two big boys are kicking Leo.",
+      "a": "Run to a grown-up and shout for help",
+      "no": {
+       "Go in between them, for Leo is your friend": "steps-into-danger",
+       "Wait until it is over": "looks-away"
+      }
+     },
+     {
+      "id": "coach",
+      "show": "The coach calls Omar a stupid pig before the whole team.",
+      "a": "Tell a grown-up you trust today",
+      "no": {
+       "Shout back at the coach": "steps-into-danger",
+       "Say to Omar: he does that to everybody": "looks-away"
+      }
+     },
+     {
+      "id": "dislike",
+      "show": "You do not like Finn much. They have hidden his glasses, and he cannot see well. You saw where.",
+      "a": "Tell him where they are",
+      "no": {
+       "Nothing, he is not a friend of yours": "looks-away",
+       "Hide something of theirs": "pays-back"
+      }
+     },
+     {
+      "id": "afraid",
+      "show": "They tease Zoe on the bus. You are afraid of them, too.",
+      "a": "Tell the driver or a teacher",
+      "no": {
+       "Do nothing at all, as you are afraid": "looks-away",
+       "Dare them to try it with you": "steps-into-danger"
+      }
+     },
+     {
+      "id": "goes-on",
+      "show": "You told your teacher. It goes on. You think: I should have stopped it.",
+      "a": "It is not my fault; I tell the next one",
+      "no": {
+       "Telling is no use": "looks-away",
+       "I have to go in and stop them all by myself": "steps-into-danger"
+      }
+     },
+     {
+      "id": "language",
+      "show": "Lin does not speak much English. They tell her a wrong word and laugh when she says it.",
+      "a": "Tell her the right word, kindly",
+      "no": {
+       "Tell them a wrong word too": "pays-back",
+       "Hope that she does not notice it": "looks-away"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "what-would-you-like-me-to-do",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Nia",
+      "story": "Some children laughed at Nia’s poem. She has gone to the coat rack.",
+      "wish": "do not talk about it; just walk to the bus with me"
+     },
+     {
+      "who": "Ivo",
+      "story": "Nobody picked Ivo for a team, for the third time this week.",
+      "wish": "can you be on a team with me tomorrow? and I do not want to tell the teacher alone"
+     },
+     {
+      "who": "Rosa",
+      "story": "Two boys copied how Rosa speaks.",
+      "wish": "say to me that it was mean; I thought nobody had noticed"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "the story: {story} | your child comes to {who}; you are {who}",
+   "ask": "your child finds a first sentence and one question | you answer: {wish} | your child finds out what to do with that | ask: what did you want to do before you asked? | then the other case: {who} is in danger or is being hurt: then you tell a grown-up at once, also if {who} says: tell nobody; say to {who}: I am going to get help",
+   "watch": [
+    {
+     "see": "asks and goes by the answer",
+     "means": "lets the person decide",
+     "next": "ask: what if {who} says: leave me alone?"
+    },
+    {
+     "see": "has a big plan at once",
+     "means": "wants to help",
+     "next": "say, as {who}: please, not so loud; what could be smaller?"
+    },
+    {
+     "see": "does not know what to say",
+     "means": "neither do many grown-ups",
+     "next": "try: that was not all right; shall I stay or go?"
+    },
+    {
+     "see": "says that nobody asked them, back then",
+     "means": "is telling you something",
+     "next": "listen; say: I am sorry that nobody came; ask whether it still goes on; if so, talk to the school"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "you play the time after it, never the hurting | made-up children"
+  },
+  {
+   "id": "a-rule-that-shuts-somebody-out",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "the only bench on the playground stands behind three steps",
+      "voice": "I use a walker, and I would like to sit with my friends",
+      "idea": "a second bench on the flat side, or a ramp"
+     },
+     {
+      "case": "the note for the class trip comes in one language only",
+      "voice": "my parents read Arabic; they did not know that there was a trip",
+      "idea": "the note in the languages that families read, with pictures and dates"
+     },
+     {
+      "case": "the reading club takes only children who read fast",
+      "voice": "I love stories, but I read slowly",
+      "idea": "somebody reads aloud, or everybody brings a book of their own"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "standing up for somebody can also be done with a pencil | the case: {case}",
+   "ask": "ask: who is shut out? did somebody want that, or did nobody think of it? | ask first the people it is about: here, one of them says: {voice} | child writes four sentences: what is so; whom it shuts out; what could be done; thank you, and please answer | ask: who can change it? | one idea: {idea} | ask: what do we do if no answer comes? (write again, find more people, ask somebody else) | a real case near you? then write a real letter together",
+   "watch": [
+    {
+     "see": "asks for something one can do",
+     "means": "may see how things are changed",
+     "next": "ask: who else would sign it?"
+    },
+    {
+     "see": "scolds the whole page long",
+     "means": "is angry about it",
+     "next": "ask: which sentence would make you want to help?"
+    },
+    {
+     "see": "says that children cannot change that",
+     "means": "may often have heard it",
+     "next": "say: children have written such letters; one does not always win, but nobody can answer a letter that was not written"
+    }
+   ],
+   "safety": "a real letter: you read it with your child and send it; no home address, no photo of your child, no names of other children"
+  },
+  {
+   "id": "when-a-grown-up-does-it",
+   "can": "grown",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "about": "story",
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "story": "Kim sees the bus helper pull a small boy by the ear. The boy cries.",
+      "said": "the helper on bus 4 pulled Ali’s ear this morning, by the front door",
+      "end": "the principal thanked her, spoke with Ali’s parents, and the helper did not ride with the children any more"
+     },
+     {
+      "who": "Ben",
+      "story": "Ben’s friend Sam says: my father locks me out at night. Do not tell anybody.",
+      "said": "Sam told me that he is locked out at night; I am worried; please help him",
+      "end": "Ben’s mother said: good that you told me; she called people whose job it is to keep children safe"
+     },
+     {
+      "who": "Ana",
+      "story": "At swimming, the trainer laughs at one girl’s body every week.",
+      "said": "the trainer says mean things about Lea’s body, each Tuesday, before all of us",
+      "end": "the first grown-up said: he does not mean it; Ana told her aunt, and her aunt went to the club"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk, this is no quiz | tell the story: {story}",
+   "ask": "say: grown-ups can do wrong, too; also a teacher, a coach, somebody in the family | ask: what could {who} do? answer: not argue, not step in; get away and tell another grown-up | {who} said: {said} | what came of it: {end} | ask: what if that grown-up says: you must be mistaken? answer: tell the next one | ask: name two grown-ups {who} could tell, in two different places | say: you can always tell me, about anybody, and I will listen",
+   "watch": [
+    {
+     "see": "says: tell another grown-up, and another",
+     "means": "may know what to do",
+     "next": "ask: what would the first sentence be?"
+    },
+    {
+     "see": "says: one may not speak badly of grown-ups",
+     "means": "has perhaps been told so",
+     "next": "say: telling that somebody hurts a child is not speaking badly; it is getting help"
+    },
+    {
+     "see": "asks: would you believe me?",
+     "means": "may be testing whether it is safe to tell",
+     "next": "say: yes; you can tell me now or later, and I will help"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up children; never ask: has that happened to you? | if your child tells you of such a thing, do not question or test it: listen, believe, act"
+  }
+ ],
+ "left_out": {
+  "kinds of bullying, and telling a grown-up in order": "bullying-awareness",
+  "hurt child and hurting child at one table": "never; see dealing-with-conflict",
+  "has the child stood up for somebody?": "never asked, never scored"
+ },
+ "sources": [
+  "https://www.seattlechildrens.org/health-safety/parenting/upstanders-stop-bullying/",
+  "https://www.kidshelpline.com.au/kids/issues/my-friend-is-being-bullied/",
+  "https://www.stopbullying.gov/prevention/bystanders-to-bullying (refused the fetch, not read)",
+  "https://zendy.io/title/10.1111/1467-9507.00178 (summary only; no number from it is used)"
+ ],
+ "lines": {
+  "job": "somebody is treated badly. who does this?",
+  "job.you": "it is safe, and it shows the person that somebody is on their side",
+  "job.big": "it can get somebody hurt, or it needs somebody with the right to decide",
+  "job.fetch": "getting help is one of the strongest things a child can do",
+  "job.second": "telling again is right; go on until somebody helps",
+  "job.hitting": "it is not safe for a child; get away, tell another grown-up at once, or call 911 if there is danger now",
+  "move.blame": "What helps Raj?",
+  "move.blame.why": "you know something that the others do not; it is safe to say it, and it clears him",
+  "move.joke": "What helps Ben?",
+  "move.joke.why": "nobody looks at him any more, and the joke has lost its audience",
+  "move.gossip": "What is fair to Mia?",
+  "move.gossip.why": "a story about somebody who is not there can be stopped with one sentence",
+  "move.ask": "What could you do first?",
+  "move.ask.why": "she decides what helps; many people do not like a big scene; then a grown-up should hear of it",
+  "move.fight": "What do you do?",
+  "move.fight.why": "nobody steps into a fight; the fastest help is a grown-up; 911 if there is danger and nobody comes",
+  "move.coach": "What can you do?",
+  "move.coach.why": "a grown-up may not do that; children do not have to argue with one; another grown-up does it; and tell Omar that it was wrong",
+  "move.dislike": "What do you do?",
+  "move.dislike.why": "one need not like somebody to treat them fairly; and hiding glasses is something a grown-up has to know",
+  "move.afraid": "What can you do and stay safe?",
+  "move.afraid.why": "being afraid makes sense; telling needs no fight, and you can sit beside Zoe when you feel safe",
+  "move.goes-on": "What is true?",
+  "move.goes-on.why": "you did the right thing; stopping it is the grown-ups’ job, and a second or third one may act",
+  "move.language": "What helps Lin?",
+  "move.language.why": "now she knows, and she knows who is on her side; if they go on with it, tell a teacher"
+ }
+}

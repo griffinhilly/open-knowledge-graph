@@ -1,0 +1,159 @@
+{
+ "title": "National symbols and landmarks",
+ "intro": "Your child is learning that a symbol stands for something one cannot see, and a landmark is a place people remember and visit. Somebody chose or made each one, and it may mean different things to different people.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may know part of the story and mix up two that are alike in some way.",
+   "next": "Put the two side by side and ask, \"Which word in the clue fits only one of them?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this one yet, or may be guessing.",
+   "next": "Read the lesson lines again, two at a time."
+  },
+  "always-been-so": {
+   "means": "Your child may think the symbol was always there and always meant the same.",
+   "next": "Ask, \"Who chose it, and when?\""
+  },
+  "only-one-meaning": {
+   "means": "Your child may have heard one story, and think a symbol means the same to all.",
+   "next": "Ask, \"Who may feel different when they see it?\""
+  },
+  "just-a-thing": {
+   "means": "Your child may see only stone, cloth or metal, if nobody has told what it stands for.",
+   "next": "Ask, \"Why would people travel far to see it?\""
+  },
+  "story-is-proof": {
+   "means": "Your child may take a nice story for a fact, since it is told everywhere.",
+   "next": "Ask, \"How old is that story?\""
+  }
+ },
+ "tasks": {
+  "what-is-it": {
+   "title": "Which symbol or landmark?",
+   "about": "This checks whether your child can tell symbols and landmarks apart from a clue."
+  },
+  "what-does-it-mean-to-whom": {
+   "title": "What does it mean?",
+   "about": "This checks whether your child can say what a symbol or landmark means, to whom, and how that may change."
+  },
+  "a-sign-for-an-island": {
+   "title": "A sign for an island",
+   "materials": "Paper and crayons.",
+   "setup": "Say, \"An island has become a country: {isle}.\"",
+   "say": "Your child asks three islanders first, and you answer as each of them: \"What are you proud of? What do you not want to forget?\" Your child draws a flag or a sign with at most three colors and one shape, and tells what each part stands for. Then one islander says, \"{but}\" Your child decides to change it or keep it, and says why. Ask, \"Would somebody understand it without words?\"",
+   "watch": [
+    {
+     "see": "Makes each part stand for something.",
+     "means": "Your child has got what a symbol is.",
+     "next": "Ask, \"What will people think of it in 100 years?\""
+    },
+    {
+     "see": "Makes it pretty, and that is all.",
+     "means": "Your child likes to draw.",
+     "next": "Ask, \"What does the blue stand for?\""
+    },
+    {
+     "see": "Gets cross about the islander.",
+     "means": "Your child had worked hard.",
+     "next": "Say, \"Real flags took long quarrels, too. Canada argued for months.\""
+    }
+   ],
+   "values": {
+    "I see only fish; where are we who bake?": "I see only fish. Where are we who bake?",
+    "that is the color of the other village": "That is the color of the other village.",
+    "our people had a sign for this island long ago; did you ask us?": "Our people had a sign for this island long ago. Did you ask us?"
+   }
+  },
+  "two-people-one-place": {
+   "title": "Two people, one place",
+   "materials": "Nothing is needed. Use a picture from a library book if you like.",
+   "setup": "The place to talk about is {place}.",
+   "say": "Read out both. First: \"{a}.\" Second: \"{b}.\" Your child says each view in its own words, so that the person would say, \"Yes, that is what I mean.\" Ask, \"What do both know? Where do they differ?\" Your child writes a sign for visitors in four sentences, with both on it. Ask, \"What could be done so that it gets fairer? What have people really asked for?\"",
+   "watch": [
+    {
+     "see": "Gives both views fairly.",
+     "means": "Your child can stand in two places.",
+     "next": "Ask, \"Which one did you know before?\""
+    },
+    {
+     "see": "Tells only one.",
+     "means": "That one is closer to your child.",
+     "next": "Say the other one again, starting with \"I\"."
+    },
+    {
+     "see": "Asks which one is right.",
+     "means": "Your child wants it settled.",
+     "next": "Say, \"The facts can be checked. How one feels about them can differ.\""
+    }
+   ],
+   "safety": "You may tell your own view last. Your child need not share it.",
+   "values": {
+    "four presidents stand there for the country; my grandfather helped to carve it": "Four presidents stand there for the country. My grandfather helped to carve it",
+    "I am Lakota; the Black Hills are sacred to us; a treaty promised them to us, and they were taken": "I am Lakota. The Black Hills are sacred to us. A treaty promised them to us, and they were taken",
+    "I am Anangu; the rock is sacred to us; we ask guests not to climb": "I am Anangu. The rock is sacred to us. We ask guests not to climb",
+    "here our laws are made, and Freedom stands on top": "Here our laws are made, and Freedom stands on top"
+   }
+  },
+  "money-in-your-hand": {
+   "title": "Money in your hand",
+   "materials": "A few coins or a bill, and a magnifying glass. Keep the glass out of the sun.",
+   "setup": "Look closely. Your child describes first and names later. Then ask, \"{q}\"",
+   "say": "Ask, \"What is on the front, and what is on the back? Who and what is there, and which words? Which part is a person, which a symbol, which a place? Who may have chosen that? What did they want us to think of? Who or what is not on it?\" Your child draws the back of a new coin and says what it stands for.",
+   "watch": [
+    {
+     "see": "Sees that somebody chose it.",
+     "means": "Your child reads it as a message.",
+     "next": "Ask, \"Who should be on the next one?\""
+    },
+    {
+     "see": "Says only that it is a man.",
+     "means": "Your child does not know him.",
+     "next": "Read the words around him together."
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them before and after, and wash hands.",
+   "values": {
+    "which year is on it, and how old were you then?": "Which year is on it, and how old were you then?",
+    "which animal or plant do you find, and why that one?": "Which animal or plant do you find, and why that one?",
+    "which words are not in English? look them up together": "Which words are not in English? Let's look them up together."
+   }
+  }
+ },
+ "lines": {
+  "sym": "Which one is it? Tap one. Then tap the check mark.",
+  "sym.why": "Look for what fits only this one.",
+  "sym.m1": "The Statue of Liberty was dedicated in New York in 1886. A broken chain at the feet stands for the end of slavery.",
+  "sym.m2": "The Liberty Bell hangs in Philadelphia. Words about liberty for all are written on it.",
+  "sym.m3": "By law the bald eagle has been the national bird only since December 2024.",
+  "sym.m4": "The Lincoln Memorial opened in 1922. The \"I Have a Dream\" speech was there in 1963.",
+  "sym.m5": "The money for the Washington Monument ran out for more than 20 years. Then the stone came from another place.",
+  "sym.m6": "Mount Rushmore was carved from 1927 to 1941. The Lakota call the mountain Six Grandfathers and want the Black Hills back.",
+  "sym.m7": "The Eiffel Tower was built from 1887 to 1889. It should have stood for 20 years.",
+  "sym.m8": "The Taj Mahal was begun about 1631 for Mumtaz Mahal.",
+  "sym.m9": "The best-known parts of the Great Wall are from the Ming time, 1368 to 1644.",
+  "sym.m10": "This flag of Canada dates from 1965.",
+  "sym.m11": "Uluru was given back to the Anangu in 1985. Climbing ended in 2019, as they had asked.",
+  "sym.m12": "Ancestors of the Shona people built Great Zimbabwe from the 1000s on. Shona people live there today.",
+  "sym.m13": "Machu Picchu was built in the 1400s. Millions of people in the Andes speak Quechua, the language of the Inca, today.",
+  "mean.bell": "What had they read on it? Tap one. Then tap the check mark.",
+  "mean.bell.why": "The bell speaks of liberty for all the inhabitants. And millions of people were still enslaved.",
+  "mean.rush": "What is true? Tap one. Then tap the check mark.",
+  "mean.rush.why": "In 1980 the Supreme Court said that money was owed for the land. The Lakota have not taken it. They want the hills.",
+  "mean.chain": "What does it stand for? Tap one. Then tap the check mark.",
+  "mean.chain.why": "The Frenchman who thought of the statue was against slavery.",
+  "mean.poem": "What do we learn? Tap one. Then tap the check mark.",
+  "mean.poem.why": "Emma Lazarus wrote the poem in 1883. People arriving by ship made it come true for the statue.",
+  "mean.green": "Why? Tap one. Then tap the check mark.",
+  "mean.green.why": "After about 20 years she was green all over. The green layer protects the copper.",
+  "mean.flag": "What may happen if a state is added? Tap one. Then tap the check mark.",
+  "mean.flag.why": "The 13 stripes stand for the first 13 states. The flag of today is from 1960.",
+  "mean.eiffel": "What has changed? Tap one. Then tap the check mark.",
+  "mean.eiffel.why": "A thing can become a symbol, though nobody planned it.",
+  "mean.southafrica": "Why a new one? Tap one. Then tap the check mark.",
+  "mean.southafrica.why": "The old flag stood for a government that had kept Black people down.",
+  "mean.zimb": "Why did they want that? Tap one. Then tap the check mark.",
+  "mean.zimb.why": "Ancestors of the Shona built it. Those in power sometimes bend history. The free country took its name.",
+  "mean.anthem": "What is right? Tap one. Then tap the check mark.",
+  "mean.anthem.why": "In the US public schools may not force anybody to salute the flag. When others sing, one can be quiet and kind beside them."
+ }
+}

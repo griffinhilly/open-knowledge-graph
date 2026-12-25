@@ -20,61 +20,87 @@ status: draft
 # Different Cultures and Languages
 
 ## Core Idea
-A culture is the way of life shared by a group of people — including their language, food, clothing, music, art, and traditions. There are thousands of different cultures and languages around the world. Each culture has its own special ways of doing things, and all of them are valuable. Learning about different cultures helps us understand the rich variety of human life.
+A culture is what a group of people share and pass on: a language, stories, what is polite, how one celebrates. One country can have many languages and ways of life, and one person can belong to several. What is usual for you is new for somebody else, and the other way around. Words travel too: tsunami comes from Japanese, and canoe from Taíno. People speak more than 7,000 languages.
 
 ## How It's Best Learned
-Learn to say "hello" in five different languages. Taste foods from different cultures during a class food day. Listen to music from around the world and compare instruments and rhythms. Read folktales from different cultures and discuss what values each story teaches. Invite family members to share traditions from their cultural background.
+1. Play a visitor who has never seen how you greet each other. Somebody explains it, and you ask: who starts? How close do you stand?
+2. Learn a greeting with its rules. In Swahili in East Africa one says hujambo, and the other answers sijambo.
+3. Crack a language: mtu is person and watu is people; mwanafunzi is student and wanafunzi is students. So how does Swahili say more than one?
+4. How does English do it? Is that the only way?
+5. Look up where three words come from: tsunami, canoe and robot.
+6. When you read "they all do this", ask: all of them? Where? When?
+
+You tell about your own family only if you like.
+
+If you get stuck, ask: what would our way look like to them?
 
 ## Common Misconceptions
-- Children may think their own culture is the normal one and others are unusual or wrong.
-- Some children believe everyone in a country speaks the same language and has the same customs.
-- Children may think culture is only about food and clothing, not realizing it also includes values, stories, and ways of thinking.
+- You may think: our way is the normal one. It is normal for us. A visitor may wonder about it.
+- You may think: one country, one language. Switzerland names four in its law. India has hundreds.
+- You may think: they are all like that. One photo shows one house. Would one photo show your whole street?
+- You may think: sign language is the same all over the world. There are many, each with its own words and rules.
+- You may think: cultures stay as they were. They change, there as here.
+- You may think: one can belong to only one. Many people are at home in two or more.
 
 ## Questions
 
 ```yaml
-- question: "What is a culture?"
+- question: "In a book it says: 'In Africa people say jambo.' What is wrong with that?"
   type: multiple-choice
   options:
-    - "The type of building people live in"
-    - "The way of life shared by a group of people, including their language, food, and traditions"
-    - "The weather in a certain place"
-    - "A kind of school"
+    - "Nothing, jambo is African."
+    - "Africa has very many languages."
+    - "All of Africa speaks Swahili."
   answer: 1
-  explanation: "A culture is the way of life shared by a group of people. It includes their language, food, clothing, music, art, stories, values, and traditions. Culture shapes how people live, celebrate, and understand the world."
+  explanation: "Swahili is one of them. It is spoken in East Africa. A fair sentence names the people and the place."
 
-- question: "There is only one language spoken in most countries."
-  type: true-false
-  answer: false
-  explanation: "Many countries have people who speak several different languages. India, for example, has hundreds of languages. Even in the United States, people speak English, Spanish, Chinese, Arabic, and many other languages. Language diversity exists almost everywhere."
+- question: "In Switzerland people speak German, French, Italian or Romansh, depending on where they live. What does this show?"
+  type: multiple-choice
+  options:
+    - "Everybody there speaks a language called Swiss."
+    - "One country can have many languages."
+    - "One of the four must be the real one."
+  answer: 1
+  explanation: "The law of the country names all four. In the United States, too, people speak hundreds of languages."
 
 - question: "Name two ways that cultures can be different from each other."
   type: short-answer
   answer: "Cultures can differ in the languages people speak and the foods they eat. They can also differ in the music they play, the holidays they celebrate, the clothes they wear, and the stories they tell."
   explanation: "A good answer names at least two specific aspects of culture — language, food, music, clothing, holidays, art, values, or traditions — and shows understanding that these can vary from one group to another."
 
-- question: "About how many languages are spoken in the world today?"
+- question: "About how many languages do people speak today?"
   type: multiple-choice
   options:
-    - "About 10"
-    - "About 100"
-    - "About 7,000"
-    - "About 50"
-  answer: 2
-  explanation: "There are about 7,000 languages spoken in the world today. That is an incredible number. Some languages are spoken by billions of people (like Mandarin Chinese, English, and Spanish), while others are spoken by only a few hundred people in small communities."
+    - "about 70"
+    - "about 7,000"
+    - "about 7,000,000"
+  answer: 1
+  explanation: "It is more than 7,000. A few have a billion speakers or more. Many have only a small number. The count changes, for it is not always clear what is one language."
 
-- question: "Every culture has something valuable to offer."
+- question: "Sign language is the same all over the world."
   type: true-false
-  answer: true
-  explanation: "Every culture has developed its own wisdom, art, stories, and traditions over many generations. Each one offers a unique way of understanding the world. No culture is better or worse than another — they are all valuable parts of human life."
+  answer: false
+  explanation: "There are many sign languages. American Sign Language has its own words and rules. British Sign Language is another one."
 ```
 
 ## Explainer
 
-If you could travel around the world, you would notice something amazing: people everywhere live in wonderfully different ways. The food in Japan looks and tastes different from the food in Mexico. The music in West Africa sounds different from the music in Ireland. The clothes people wear in India look different from what people wear in Norway. These differences are all part of **culture** — the shared way of life of a group of people.
+Kim says tsunami, kayak and yogurt in one morning and has used words from three languages: Japanese, Inuktitut and Turkish. Words travel. English has taken tomato from Nahuatl, canoe from Taíno, shampoo from Hindi, safari from Swahili and robot from Czech. Kindergarten comes from German, ski from Norwegian, ukulele from Hawaiian, mosquito from Spanish, and boomerang from Dharug in Australia.
 
-**Culture** includes many things. It includes the **language** people speak — and there are about 7,000 languages in the world. It includes the **food** people cook and eat, which is shaped by what grows locally, what has been passed down through generations, and what tastes good to that community. Culture includes **music and art**, **clothing**, **stories and legends**, **holidays and celebrations**, and even the **values** people hold — like whether a culture emphasizes family, independence, community, or respect for elders.
+A culture is what a group shares and passes on: language, stories, music, what is polite, how one celebrates.
 
-**Language** is one of the most fascinating parts of culture. Words are how we share ideas, tell stories, and connect with each other. When people speak different languages, they are using different sounds and patterns to express the same human thoughts and feelings. You say "hello," someone in Spain says "hola," someone in Japan says "konnichiwa," and someone in Swahili says "jambo." Different words, same warm greeting.
+You hardly notice your own. Look at it like a visitor. Who says hello first? How close do you stand?
 
-Here is something important: no culture is better or more important than any other. Each one has been shaped by geography, history, and the creativity of its people over hundreds or thousands of years. When you learn about a culture different from your own — trying their food, hearing their music, learning their stories — you are not just collecting facts. You are expanding your understanding of what it means to be human. The world is a much more interesting place because of its cultural diversity, and every culture has something valuable to teach us.
+Here is an example with names. At a formal welcome, the Māori of New Zealand press noses together. It is called hongi and stands for sharing the breath of life.
+
+Be careful with "they all". In Switzerland the law names four languages, and in India people speak hundreds. And one photo shows one house.
+
+Many people are at home in two languages or more. They need not choose.
+
+Languages are not only spoken. American Sign Language is a full language with its own rules. On the island of La Gomera people can whistle Spanish from valley to valley.
+
+People speak more than 7,000 languages. Some have only a few speakers left.
+
+Cultures change, there as here.
+
+If you do not know how something is done, look first, then ask politely. Nobody has to tell you about their family.
